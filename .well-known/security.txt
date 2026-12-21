@@ -1,0 +1,5 @@
+Contact: mailto:ahmedhr.business@gmail.com
+Expires: 2027-12-31T23:59:00.000Z
+Preferred-Languages: ar, en
+Canonical: https://khabeeralbeit.com/.well-known/security.txt
+Policy: https://khabeeralbeit.com/no-codes.html

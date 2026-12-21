@@ -1,3 +1,5 @@
+/* kbFrameBust: منع تضمين صفحات الموقع جوه iframe على مواقع تانية (clickjacking). */
+(function(){try{if(window.top!==window.self){window.top.location=window.self.location.href;}}catch(e){document.documentElement.style.display='none';}})();
 /* خبير البيت — حماية النسخ (ردع، مش منع مطلق) */
 (function () {
   'use strict';
