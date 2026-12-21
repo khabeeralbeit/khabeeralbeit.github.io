@@ -14870,5 +14870,68 @@
    "Si ve este código y el aire acondicionado funciona normalmente, el dispositivo permanece en modo de prueba; salga reiniciando.",
    "Si el aire acondicionado no funciona correctamente después de salir del modo de prueba, comuníquese con un centro de servicio autorizado."
   ]
+ },
+ "bef23b3a07": {
+  "sym": "Códigos 4C, 4E y E1 en la lavadora Samsung: No entra agua a la lavadora.",
+  "cause": "El código significa que no entra agua en la lavadora. Samsung dice que hay que asegurarse: el grifo está abierto, las mangueras no están obstruidas, el grifo no está congelado, la presión es adecuada y el agua fría y caliente está conectada correctamente. Además, el filtro de malla puede estar obstruido.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Asegúrese de que el grifo esté completamente abierto y que el agua de la casa esté corriendo.",
+   "Asegúrese de que la manguera de entrada no esté rígida ni obstruida y que no se congele en invierno.",
+   "Limpie el filtro de malla en la conexión de la manguera; la obstrucción es una causa común.",
+   "Asegúrese de que la manguera de agua fría esté realmente conectada al grifo de agua fría; si está conectada al agua caliente, la ropa puede mancharse.",
+   "Tenga cuidado: **Todos los botones funcionarán mal durante 3 minutos** después de que aparezca el código; espere antes de volver a intentarlo."
+  ]
+ },
+ "dfee04d3fc": {
+  "sym": "Códigos 5C y 5E en la lavadora Samsung: El agua no drena",
+  "cause": "Esto significa que la lavadora no puede drenar el agua: la manguera de drenaje está congelada u obstruida, o está instalada incorrectamente, o el filtro de residuos está obstruido.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Asegúrese de que la manguera de drenaje no esté congelada ni bloqueada.",
+   "Asegúrate de que la manguera esté instalada correctamente según el tipo de conexión que tengas (fregadero o desagüe de piso).",
+   "Limpie el filtro de residuos.",
+   "Extienda la manguera hasta el desagüe; cualquier torsión impide el drenaje.",
+   "Si el código no es válido, llame al centro de servicio de Samsung."
+  ]
+ },
+ "bf029cc597": {
+  "sym": "Códigos dC y dE en la lavadora Samsung: La puerta está abierta",
+  "cause": "El código significa que la lavadora está funcionando y la puerta no está cerrada correctamente, o que hay ropa atascada en la puerta.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Cierra bien la puerta y asegúrate de que se trabe escuchando un sonido.",
+   "Mire la junta: retire cualquier residuo atrapado entre la puerta y la junta.",
+   "Ejecute el ciclo nuevamente."
+  ]
+ },
+ "32dc31f47d": {
+  "sym": "Códigos OC, OE y OF en la lavadora Samsung: agua extra",
+  "cause": "El código significa que el agua aumentó y se desbordó del tambor.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Ejecute el primer ciclo de centrifugado para drenar el exceso de agua.",
+   "Si el código aún aparece después de la tarde, llame al centro de servicio de Samsung."
+  ]
+ },
+ "867396fa95": {
+  "sym": "Códigos Ub y UE en la lavadora Samsung: El centrifugado no funciona",
+  "cause": "El código significa que el centrifugado no se realiza debido a una carga desequilibrada, o que la lavadora no está sobre un suelo plano.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Distribuya la ropa en el tambor de manera uniforme y redistribuya la carga.",
+   "Asegúrese de que la lavadora esté sobre un suelo nivelado y estable.",
+   "Si solo lava una prenda, es posible que la lavadora le solicite que revise la carga y agregue otra prenda pequeña.",
+   "Empezar de nuevo la tarde."
+  ]
+ },
+ "487221bdd9": {
+  "sym": "Códigos AC y AE en la lavadora Samsung: Conexión de la placa",
+  "cause": "El código significa un problema en la conexión entre la placa principal y la placa secundaria.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague la lavadora, espere un minuto y vuelva a encenderla.",
+   "Si el código no funciona, llame al centro de servicio de Samsung; el problema está en los tableros y no se solucionará desde el exterior."
+  ]
  }
 }

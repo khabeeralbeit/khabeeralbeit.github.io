@@ -14872,5 +14872,68 @@
    "If you see this code and the air conditioner is working normally, the device remains in test mode - exit it by restarting.",
    "If the air conditioner does not work properly after exiting test mode, contact an authorized service center."
   ]
+ },
+ "bef23b3a07": {
+  "sym": "Codes 4C, 4E, and E1 in the Samsung washing machine: Water does not enter the washing machine.",
+  "cause": "The code means that water does not enter the washing machine. Samsung says to make sure: the faucet is open, the hoses are not clogged, the faucet is not frozen, the pressure is adequate, and the hot and cold are connected correctly. Also, the mesh filter may be clogged.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Make sure that the tap is fully open and that the water in the house is running.",
+   "Make sure that the inlet hose is not stiff or clogged, and that it does not freeze in the winter.",
+   "Clean the mesh filter at the hose connection — blockage is a common cause.",
+   "Make sure that the cold water hose is actually connected to the cold tap - if it is connected to the hot one, the laundry may stain.",
+   "Take care: **All buttons will malfunction for 3 minutes** after the code appears - wait before you try again."
+  ]
+ },
+ "dfee04d3fc": {
+  "sym": "Codes 5C and 5E in the Samsung washing machine: The water does not drain",
+  "cause": "This means that the washing machine is unable to drain the water: the drain hose is frozen or clogged, or it is installed incorrectly, or the residue filter is clogged.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Make sure that the drain hose is not frozen or blocked.",
+   "Make sure that the hose is installed correctly according to the type of connection you have (sink or floor drain).",
+   "Clean the debris filter.",
+   "Extend the hose all the way to the drain — any twist prevents draining.",
+   "If the code is invalid, call the Samsung service center."
+  ]
+ },
+ "bf029cc597": {
+  "sym": "dC and dE codes in the Samsung washing machine: The door is open",
+  "cause": "The code means that the washing machine is running and the door is not closed properly - or there are clothes jammed in the door.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Close the door well and make sure it locks by hearing a sound.",
+   "Look at the gasket: Remove any debris stuck between the door and the gasket.",
+   "Run the cycle again."
+  ]
+ },
+ "32dc31f47d": {
+  "sym": "OC, OE, and OF codes in the Samsung washing machine: extra water",
+  "cause": "The code means that the water has increased and overflowed from the drum.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Run the first spin cycle to drain the excess water.",
+   "If the code still appears after the afternoon, call the Samsung service center."
+  ]
+ },
+ "867396fa95": {
+  "sym": "Ub and UE codes in the Samsung washing machine: Spinning does not work",
+  "cause": "The code means that the spin is not done due to an unbalanced load, or that the washing machine is not on a flat floor.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Spread the clothes in the drum evenly and redistribute the load.",
+   "Make sure that the washing machine is on a level and stable floor.",
+   "If you only wash one item, the washing machine may ask you to check the load — add another small item.",
+   "Start the afternoon again."
+  ]
+ },
+ "487221bdd9": {
+  "sym": "AC and AE codes in the Samsung washing machine: Board connection",
+  "cause": "The code means a problem in the connection between the main board and the sub-board.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn the washing machine off, wait a minute, and turn it on again.",
+   "If the code is broken, call the Samsung service center - the problem is in the boards and it will not be solved from the outside."
+  ]
  }
 }

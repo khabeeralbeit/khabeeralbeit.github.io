@@ -14872,5 +14872,68 @@
    "Bu kodu görürseniz ve klima normal çalışıyorsa cihaz test modunda kalır; yeniden başlatarak çıkın.",
    "Test modundan çıktıktan sonra klima düzgün çalışmıyorsa yetkili servis merkeziyle iletişime geçin."
   ]
+ },
+ "bef23b3a07": {
+  "sym": "Samsung çamaşır makinesindeki 4C, 4E ve E1 kodları: Çamaşır makinesine su girmiyor.",
+  "cause": "Kod, suyun çamaşır makinesine girmediği anlamına gelir. Samsung, musluğun açık olduğundan, hortumların tıkalı olmadığından, musluğun donmadığından, basıncın yeterli olduğundan ve sıcak ve soğuk bağlantılarının doğru olduğundan emin olmanızı söylüyor. Ayrıca ağ filtresi tıkanmış olabilir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Musluğun tamamen açık olduğundan ve evdeki suyun aktığından emin olun.",
+   "Giriş hortumunun sert veya tıkalı olmadığından ve kışın donmadığından emin olun.",
+   "Hortum bağlantısındaki örgü filtreyi temizleyin — tıkanma yaygın bir nedendir.",
+   "Soğuk su hortumunun gerçekten soğuk musluğa bağlı olduğundan emin olun; sıcak olana bağlanırsa çamaşırlar lekelenebilir.",
+   "Dikkatli olun: **Kod göründükten sonra 3 dakika boyunca tüm düğmeler arızalanacaktır** - tekrar denemeden önce bekleyin."
+  ]
+ },
+ "dfee04d3fc": {
+  "sym": "Samsung çamaşır makinesindeki 5C ve 5E Kodları: Su tahliye edilmiyor",
+  "cause": "Bu, çamaşır makinesinin suyu tahliye edemediği anlamına gelir: tahliye hortumu donmuş veya tıkalı ya da yanlış takılmış ya da kalıntı filtresi tıkanmış.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Tahliye hortumunun donmadığından veya tıkanmadığından emin olun.",
+   "Kullandığınız bağlantı türüne (lavabo veya yer gideri) göre hortumun doğru şekilde takıldığından emin olun.",
+   "Kalıntı filtresini temizleyin.",
+   "Hortumu gidere kadar uzatın; herhangi bir bükülme, tahliyeyi engeller.",
+   "Kod geçersizse Samsung servis merkezini arayın."
+  ]
+ },
+ "bf029cc597": {
+  "sym": "Samsung çamaşır makinesindeki dC ve dE kodları: Kapak açık",
+  "cause": "Kod, çamaşır makinesinin çalıştığı ve kapağın düzgün kapatılmadığı veya kapakta çamaşırların sıkıştığı anlamına gelir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kapıyı iyice kapatın ve ses duyarak kilitlendiğinden emin olun.",
+   "Contaya bakın: Kapı ile conta arasına sıkışan kalıntıları temizleyin.",
+   "Döngüyü tekrar çalıştırın."
+  ]
+ },
+ "32dc31f47d": {
+  "sym": "Samsung çamaşır makinesinde OC, OE ve OF kodları: ekstra su",
+  "cause": "Kod, suyun arttığı ve tamburdan taştığı anlamına gelir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Fazla suyu boşaltmak için ilk sıkma döngüsünü çalıştırın.",
+   "Öğleden sonra kod hala görünüyorsa Samsung servis merkezini arayın."
+  ]
+ },
+ "867396fa95": {
+  "sym": "Samsung çamaşır makinesinde Ub ve UE kodları: Sıkma çalışmıyor",
+  "cause": "Kod, dengesiz yükten dolayı sıkma işleminin yapılmadığı veya çamaşır makinesinin düz bir zemin üzerinde olmadığı anlamına gelir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çamaşırları tamburun içine eşit şekilde dağıtın ve yükü yeniden dağıtın.",
+   "Çamaşır makinesinin düz ve sağlam bir zemin üzerinde olduğundan emin olun.",
+   "Yalnızca bir çamaşır yıkarsanız, çamaşır makinesi sizden yükü kontrol etmenizi isteyebilir; başka bir küçük çamaşır ekleyin.",
+   "Öğleden sonra yeniden başlayın."
+  ]
+ },
+ "487221bdd9": {
+  "sym": "Samsung çamaşır makinesinde AC ve AE kodları: Kart bağlantısı",
+  "cause": "Kod, ana kart ile alt kart arasındaki bağlantıda sorun olduğu anlamına gelir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çamaşır makinesini kapatın, bir dakika bekleyin ve tekrar açın.",
+   "Kod bozuksa Samsung servis merkezini arayın; sorun kartlardadır ve dışarıdan çözülmeyecektir."
+  ]
  }
 }
