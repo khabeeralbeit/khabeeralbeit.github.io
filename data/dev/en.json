@@ -13861,5 +13861,57 @@
    "Try a regular wash. If C9 is still visible, there is a possibility that the motor's grommet is broken and it will require a technician.",
    "Important: Perform this reset only once — repeating it will tire the motor."
   ]
+ },
+ "ba53aa8c60": {
+  "sym": "Codes i10, i11, AL5, C1, and F1 in the Zanussi dishwasher: No water entering",
+  "cause": "All of these codes mean the same: No water entering the washing machine. The most common reasons: the faucet is closed or the pressure is low, the inlet hose is stiff, or the hose filter is clogged with lime.",
+  "steps": [
+   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Make sure that the washing machine tap is fully open - if it is locked, turn off the electricity in the washing machine and open the tap properly.",
+   "Make sure the water in the house is running: Turn on another tap. If there is no water at all, the problem is in the water network, not in the washing machine.",
+   "Do not operate other devices that take water at the same time - this reduces the pressure.",
+   "Measure the pressure using the Zanussi method: You must fill a 5-liter bucket in 30 seconds from the tap. If you can't, the pressure will be too low and the washing machine will not work properly.",
+   "Look at the inlet hose: If it is kinked, kinked, or damaged, unplug the washing machine and turn off the water immediately. If the hose is damaged, a technician must inspect it.",
+   "Close the tap, remove the inlet hose, and clean the filter in the connection from lime and sediment, then put the hose back on tightly."
+  ]
+ },
+ "bd1f3a3ace": {
+  "sym": "Codes i20, C2, F2, and AL6 in the Zanussi dishwasher: It does not drain",
+  "cause": "It means a problem with draining the water: a clogged internal filter, or the drain hose is installed incorrectly, or a clog in the sink drain, or a (blowing plug) is still in place in the drain after installation.",
+  "steps": [
+   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Make sure that the sink drain is not blocked - if the sink drains normally, then the washing machine needs to clean the filter.",
+   "Clean the washing machine filter and sink area from food residue and fats.",
+   "Make sure that the drain hose is installed correctly: its length does not exceed 4 meters, the drain entry point is between 40 and 85 cm, and the hose is not broken or damaged.",
+   "If the washing machine is still installed new or has been moved: Make sure that the drain plug (the drain plug) has been removed from the drain.",
+   "If there is a water filter (Roosmosis) connected to the same drain, make sure that its hose is installed correctly - the wrong installation will settle in the washing machine path and block it."
+  ]
+ },
+ "f5daaf0c9e": {
+  "sym": "Code i30 in the Zanussi dishwasher: Internal leakage (flood prevention device)",
+  "cause": "i30 means that there is water collected in the base of the washing machine, so the flood prevention device has worked and the pump has been running all the time. Zanussi says that this often requires a technician visit, but there are steps that must be taken first.",
+  "steps": [
+   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Close the water tap immediately so that there is no flooding.",
+   "Make sure that the washing machine is flat, level, and installed correctly.",
+   "Arrange the baskets as directed: Do not place anything large (such as an oven tray) that will prevent the water spray from rotting.",
+   "Clean the filters, water sprayers, and sink, and make sure that the door gaskets are clean and intact.",
+   "Check and drain any clogs in the drain hose — it could be in the pipes of the house itself.",
+   "Unplug the washing machine and leave it turned off all night with the tap turned off, then turn the power back on, turn on the water, and run a program.",
+   "If the i30 starts up again, turn off the tap and call maintenance - the leak is still there and you need a technician."
+  ]
+ },
+ "61102c3cbc": {
+  "sym": "iC0, iC1, iC2, and iC3 codes in the Zanussi dishwasher: control or communication malfunction",
+  "cause": "These codes indicate a malfunction in the electronic control or communication between the parts of the washing machine. Sometimes it comes from a temporary software problem, excess foam, or leftover food in the filter and tank.",
+  "steps": [
+   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Disconnect the washing machine from the socket or breaker.",
+   "Check the washing machine filter and sink area: food residue, excess foam, or deposits.",
+   "Clean all filters thoroughly, and remove any foam or residue from the tank.",
+   "Restore the electricity, choose a suitable program and start a cycle.",
+   "If the washing machine operates normally, that's it. If another code appears, look for its meaning on the codes page.",
+   "If these codes come back constantly, do not use the washing machine and call maintenance — repetition means a real electronic malfunction."
+  ]
  }
 }

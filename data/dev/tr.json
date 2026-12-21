@@ -13861,5 +13861,57 @@
    "Düzenli yıkamayı deneyin. C9 hala görünüyorsa motor contasının kırılmış olma ihtimali vardır ve bir teknisyene ihtiyaç duyulur.",
    "Önemli: Bu sıfırlamayı yalnızca bir kez yapın; tekrarlanması motoru yorar."
   ]
+ },
+ "ba53aa8c60": {
+  "sym": "Zanussi bulaşık makinesinde i10, i11, AL5, C1 ve F1 kodları: Su girmiyor",
+  "cause": "Bu kodların hepsi aynı anlama geliyor: Çamaşır makinesine su girmiyor. En yaygın nedenleri: Musluğun kapalı olması veya basıncın düşük olması, giriş hortumunun sert olması veya hortum filtresinin kireçle tıkanması.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çamaşır makinesi musluğunun tamamen açık olduğundan emin olun - kilitliyse çamaşır makinesinin elektriğini kapatın ve musluğu düzgün bir şekilde açın.",
+   "Evdeki suyun aktığından emin olun: Başka bir musluğu açın. Hiç su yoksa sorun çamaşır makinesinde değil su şebekesindedir.",
+   "Aynı anda su alan başka cihazları çalıştırmayın; bu, basıncı azaltır.",
+   "Zanussi yöntemini kullanarak basıncı ölçün: 5 litrelik bir kovayı musluktan 30 saniyede doldurmalısınız. Bunu yapmazsanız basınç çok düşük olacak ve çamaşır makinesi düzgün çalışmayacaktır.",
+   "Giriş hortumuna bakın: Kıvrılmış, bükülmüş veya hasar görmüşse, çamaşır makinesinin fişini çekin ve suyu derhal kapatın. Hortum hasar görmüşse bir teknisyenin incelemesi gerekir.",
+   "Musluğu kapatın, giriş hortumunu çıkarın ve bağlantıdaki filtreyi kireç ve tortulardan temizleyin, ardından hortumu tekrar sıkıca takın."
+  ]
+ },
+ "bd1f3a3ace": {
+  "sym": "Zanussi bulaşık makinesinde i20, C2, F2 ve AL6 kodları: Tahliye etmiyor",
+  "cause": "Suyun tahliyesinde bir sorun olduğu anlamına gelir: dahili filtre tıkalı veya tahliye hortumu yanlış takılmış veya lavabo giderinde tıkanıklık var veya kurulumdan sonra tahliyede bir (üfleme tapası) hala yerinde duruyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Lavabo tahliyesinin tıkalı olmadığından emin olun; lavabo normal şekilde tahliye ediliyorsa, çamaşır makinesinin filtreyi temizlemesi gerekir.",
+   "Çamaşır makinesi filtresini ve lavabo alanını yemek artıklarından ve yağlardan temizleyin.",
+   "Tahliye hortumunun doğru takıldığından emin olun: uzunluğu 4 metreyi geçmez, tahliye giriş noktası 40 ila 85 cm arasındadır ve hortum kırık veya hasarlı değildir.",
+   "Çamaşır makinesi hala yeni kurulmuşsa veya taşınmışsa: Tahliye tapasının (tahliye tapası) tahliyeden çıkarıldığından emin olun.",
+   "Aynı gidere bağlı bir su filtresi (Roosmosis) varsa hortumunun doğru takıldığından emin olun - yanlış kurulum çamaşır makinesinin yoluna yerleşecek ve onu tıkayacaktır."
+  ]
+ },
+ "f5daaf0c9e": {
+  "sym": "Zanussi bulaşık makinesinde i30 kodu: İç sızıntı (su baskını önleme cihazı)",
+  "cause": "i30, çamaşır makinesinin tabanında su toplandığı, dolayısıyla su baskını önleme cihazının çalıştığı ve pompanın sürekli çalıştığı anlamına gelir. Zanussi, bunun genellikle bir teknisyen ziyareti gerektirdiğini ancak öncelikle atılması gereken adımlar olduğunu söylüyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Su baskını olmaması için su musluğunu derhal kapatın.",
+   "Çamaşır makinesinin düz, düz olduğundan ve doğru şekilde kurulduğundan emin olun.",
+   "Sepetleri talimatlara uygun şekilde düzenleyin: Spreylenen suyun çürümesini engelleyecek büyük (fırın tepsisi gibi) herhangi bir şey koymayın.",
+   "Filtreleri, su püskürtücüleri ve lavaboyu temizleyin, kapı contalarının temiz ve sağlam olduğundan emin olun.",
+   "Tahliye hortumundaki tıkanıklıkları kontrol edin ve boşaltın; bu tıkanıklık evin kendi borularında olabilir.",
+   "Çamaşır makinesinin fişini çekin ve tüm gece boyunca musluğu kapalı olarak kapalı bırakın, ardından gücü tekrar açın, suyu açın ve bir program çalıştırın.",
+   "i30 tekrar başlarsa musluğu kapatın ve bakımı arayın; sızıntı hala oradadır ve bir teknisyene ihtiyacınız vardır."
+  ]
+ },
+ "61102c3cbc": {
+  "sym": "Zanussi bulaşık makinesindeki iC0, iC1, iC2 ve iC3 kodları: kontrol veya iletişim arızası",
+  "cause": "Bu kodlar, elektronik kontrolde veya çamaşır makinesinin parçaları arasındaki iletişimde bir arıza olduğunu gösterir. Bazen geçici bir yazılım probleminden, aşırı köpükten veya filtre ve tankta yiyecek artıklarından kaynaklanabilir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çamaşır makinesinin fişini prizden veya şalterden ayırın.",
+   "Çamaşır makinesi filtresini ve lavabo alanını kontrol edin: yemek artıkları, aşırı köpük veya tortular.",
+   "Tüm filtreleri iyice temizleyin ve tanktaki köpük veya kalıntıları giderin.",
+   "Elektriği geri yükleyin, uygun bir program seçin ve bir döngü başlatın.",
+   "Çamaşır makinesi normal çalışıyorsa, hepsi bu. Başka bir kod görünürse kodlar sayfasında anlamını arayın.",
+   "Bu kodlar sürekli olarak geri geliyorsa, çamaşır makinesini kullanmayın ve bakım çağırın; tekrarlanması gerçek bir elektronik arıza anlamına gelir."
+  ]
  }
 }

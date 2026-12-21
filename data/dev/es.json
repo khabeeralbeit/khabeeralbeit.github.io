@@ -13859,5 +13859,57 @@
    "Pruebe con un lavado regular. Si C9 aún está visible, existe la posibilidad de que el ojal del motor esté roto y será necesario acudir a un técnico.",
    "Importante: Realice este reinicio solo una vez; repetirlo cansará el motor."
   ]
+ },
+ "ba53aa8c60": {
+  "sym": "Códigos i10, i11, AL5, C1 y F1 en el lavavajillas Zanussi: No entra agua",
+  "cause": "Todos estos códigos significan lo mismo: No entra agua en la lavadora. Las razones más comunes: el grifo está cerrado o la presión es baja, la manguera de entrada está rígida o el filtro de la manguera está obstruido con cal.",
+  "steps": [
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Asegúrese de que el grifo de la lavadora esté completamente abierto; si está bloqueado, apague la electricidad en la lavadora y abra el grifo correctamente.",
+   "Asegúrese de que el agua de la casa esté corriendo: abra otro grifo. Si no hay nada de agua, el problema está en la red de agua, no en la lavadora.",
+   "No utilice otros dispositivos que tomen agua al mismo tiempo; esto reduce la presión.",
+   "Mide la presión mediante el método Zanussi: Debes llenar un balde de 5 litros en 30 segundos desde el grifo. Si no puedes, la presión será demasiado baja y la lavadora no funcionará correctamente.",
+   "Mire la manguera de entrada: si está torcida, doblada o dañada, desenchufe la lavadora y cierre el agua inmediatamente. Si la manguera está dañada, un técnico debe inspeccionarla.",
+   "Cierre el grifo, retire la manguera de entrada y limpie el filtro de la conexión de cal y sedimentos, luego vuelva a colocar la manguera firmemente."
+  ]
+ },
+ "bd1f3a3ace": {
+  "sym": "Códigos i20, C2, F2 y AL6 en el lavavajillas Zanussi: No drena",
+  "cause": "Significa un problema con el drenaje del agua: un filtro interno obstruido, o la manguera de drenaje está instalada incorrectamente, o una obstrucción en el desagüe del fregadero, o un (tapón de soplado) todavía está en su lugar en el desagüe después de la instalación.",
+  "steps": [
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Asegúrese de que el desagüe del fregadero no esté bloqueado; si el fregadero drena normalmente, entonces la lavadora necesita limpiar el filtro.",
+   "Limpiar el filtro de la lavadora y la zona del fregadero de restos de comida y grasas.",
+   "Asegúrese de que la manguera de drenaje esté instalada correctamente: su longitud no exceda los 4 metros, el punto de entrada del drenaje esté entre 40 y 85 cm y la manguera no esté rota ni dañada.",
+   "Si la lavadora todavía está instalada nueva o se ha movido: Asegúrese de que se haya quitado el tapón de drenaje (el tapón de drenaje).",
+   "Si hay un filtro de agua (Roosmosis) conectado al mismo desagüe, asegúrese de que su manguera esté instalada correctamente; una instalación incorrecta se asentará en el camino de la lavadora y la bloqueará."
+  ]
+ },
+ "f5daaf0c9e": {
+  "sym": "Código i30 en el lavavajillas Zanussi: Fuga interna (dispositivo antiinundación)",
+  "cause": "i30 significa que hay agua recogida en la base de la lavadora, por lo que el dispositivo antiinundación ha funcionado y la bomba ha estado funcionando todo el tiempo. Zanussi dice que esto a menudo requiere la visita de un técnico, pero hay pasos que se deben tomar primero.",
+  "steps": [
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Cierre el grifo de agua inmediatamente para que no se produzcan inundaciones.",
+   "Asegúrese de que la lavadora esté plana, nivelada y correctamente instalada.",
+   "Organice las cestas como se indica: No coloque nada grande (como una bandeja de horno) que impida que el agua rociada se pudra.",
+   "Limpie los filtros, los rociadores de agua y el fregadero, y asegúrese de que las juntas de la puerta estén limpias e intactas.",
+   "Revise y drene cualquier obstrucción en la manguera de drenaje; podría estar en las tuberías de la propia casa.",
+   "Desenchufe la lavadora y déjela apagada toda la noche con el grifo cerrado, luego vuelva a encenderla, abra el agua y ejecute un programa.",
+   "Si el i30 vuelve a arrancar, cierra el grifo y llama a mantenimiento; la fuga sigue ahí y necesitas un técnico."
+  ]
+ },
+ "61102c3cbc": {
+  "sym": "Códigos iC0, iC1, iC2 e iC3 en el lavavajillas Zanussi: mal funcionamiento del control o comunicación",
+  "cause": "Estos códigos indican un mal funcionamiento en el control electrónico o la comunicación entre las piezas de la lavadora. A veces se debe a un problema temporal de software, exceso de espuma o restos de comida en el filtro y el tanque.",
+  "steps": [
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desconecte la lavadora del tomacorriente o del disyuntor.",
+   "Revisar el filtro de la lavadora y la zona del fregadero: restos de comida, exceso de espuma o depósitos.",
+   "Limpie todos los filtros a fondo y elimine cualquier espuma o residuo del tanque.",
+   "Restablecer la electricidad, elegir un programa adecuado e iniciar un ciclo.",
+   "Si la lavadora funciona normalmente, eso es todo. Si aparece otro código, busque su significado en la página de códigos.",
+   "Si estos códigos aparecen constantemente, no utilice la lavadora y llame al mantenimiento; la repetición significa un mal funcionamiento electrónico real."
+  ]
  }
 }
