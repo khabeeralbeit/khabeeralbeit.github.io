@@ -15,8 +15,8 @@
 
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
-<link rel="stylesheet" href="styles.css?v=202612211637">
-<link rel="preload" href="app.js?v=202612211637" as="script">
+<link rel="stylesheet" href="styles.css?v=202612211639">
+<link rel="preload" href="app.js?v=202612211639" as="script">
 <style>#boot{max-width:820px;margin:20px auto;padding:0 16px;font:16px/1.8 system-ui,'Noto Sans',sans-serif;color:#15202b}#boot p{margin:0 0 10px}#boot .bl{display:inline-block;width:9px;height:9px;border-radius:50%;background:#0d3b66;opacity:.3;margin-inline-end:5px;animation:bp 1s infinite alternate}#boot .bl:nth-child(2){animation-delay:.18s}#boot .bl:nth-child(3){animation-delay:.36s}@keyframes bp{to{opacity:1}}</style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4118549984665069" crossorigin="anonymous"></script>
 </head>
@@ -58,7 +58,7 @@
   </div>
 </div>
 <footer class="foot"><div id="footContact" class="footc"></div><p id="footNote"></p></footer>
-<script src="app.js?v=202612211637"></script>
+<script src="app.js?v=202612211639"></script>
 <script>
 /* comments are not part of the first paint: pull them in once the page is up */
 window.addEventListener('load',function(){setTimeout(function(){import('./comments.js').then(function(m){window.__mountComments=m.mountComments;}).catch(function(){});},700);});
@@ -79,6 +79,7 @@ window.addEventListener('load',function(){setTimeout(function(){import('./commen
   var bar=document.getElementById('pwaBar'),go=document.getElementById('pwaGo'),hint=document.getElementById('pwaHint'),x=document.getElementById('pwaX');
   if(!bar) return;
   var standalone = (window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches) || navigator.standalone===true;
+  if(/[?&]nopwa=1/.test(location.search)) standalone = true;
   if(standalone || localStorage.getItem('pwaHide')==='1') return;
   var ua=navigator.userAgent||'';
   var isIOS=/iPad|iPhone|iPod/.test(ua) || (navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
