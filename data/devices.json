@@ -23385,6 +23385,364 @@
    "url": "https://acerrorcode.com/articles/unionaire-ac-error-codes.html",
    "level": "2 - الفنيين",
    "id": "e64164eb4c"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Sharp",
+   "sym": "كود 1-0: قصر في ثرمستور الكويل الداخلي",
+   "cause": "حساس حرارة الكويل الداخلي (الثرمستور) قرايته مقفولة (قصر).",
+   "steps": [
+    "اقفل التكييف من القاطع دقيقة ورجّعه.",
+    "لو الكود رجع، الثرمستور أو توصيله محتاج فحص وتغيير — فني معتمد."
+   ],
+   "src": "SHARP — قايمة أكواد الأعطال الرسمية (Sharp Air App، جدول التشخيص)",
+   "url": "https://global.sharp/smartapp/air/support/airconerror/",
+   "level": "1 - الشركة المصنعة",
+   "id": "390fb696fd"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Sharp",
+   "sym": "كود 1-1: قصر في ثرمستور حرارة الجو الخارجي",
+   "cause": "حساس حرارة الهوا الخارجي قرايته مقفولة (قصر).",
+   "steps": [
+    "اقفل القاطع دقيقة ورجّعه.",
+    "لو الكود رجع، الحساس محتاج تغيير — فني معتمد."
+   ],
+   "src": "SHARP — قايمة أكواد الأعطال الرسمية (Sharp Air App، جدول التشخيص)",
+   "url": "https://global.sharp/smartapp/air/support/airconerror/",
+   "level": "1 - الشركة المصنعة",
+   "id": "1d97624ee3"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Sharp",
+   "sym": "كود 2-0: حرارة الكومبروسر عالية",
+   "cause": "الكومبروسر سخن أكتر من الحد، والحماية فصلته.",
+   "steps": [
+    "اقفل التكييف وسيبه يبرد 20 دقيقة.",
+    "نضّف كويل الوحدة الخارجية واتأكد إن سحب الهوا مفتوح.",
+    "لو الكود بيتكرر، فني معتمد يفحص الشحنة والتهوية."
+   ],
+   "src": "SHARP — قايمة أكواد الأعطال الرسمية (Sharp Air App، جدول التشخيص)",
+   "url": "https://global.sharp/smartapp/air/support/airconerror/",
+   "level": "1 - الشركة المصنعة",
+   "id": "ca29ae6669"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Sharp",
+   "sym": "كود 2-2: حرارة كويل الوحدة الخارجية عالية",
+   "cause": "كويل الوحدة الخارجية سخن أكتر من الحد المسموح.",
+   "steps": [
+    "نضّف الكويل الخارجي من التراب والورق.",
+    "اتأكد إن مفيش حاجة سادة سحب الهوا حوالين الوحدة.",
+    "لو الكود رجع، فني معتمد."
+   ],
+   "src": "SHARP — قايمة أكواد الأعطال الرسمية (Sharp Air App، جدول التشخيص)",
+   "url": "https://global.sharp/smartapp/air/support/airconerror/",
+   "level": "1 - الشركة المصنعة",
+   "id": "b458fc5804"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Sharp",
+   "sym": "كود 2-3: حرارة كويل الوحدة الداخلية عالية",
+   "cause": "كويل الوحدة الداخلية سخن أكتر من الحد (غالبًا فلاتر مسدودة أو سحب هوا ضعيف).",
+   "steps": [
+    "نضّف فلاتر الوحدة الداخلية.",
+    "اتأكد إن مفيش حاجة سادة مدخل أو مخرج الهوا.",
+    "لو الكود رجع، فني معتمد."
+   ],
+   "src": "SHARP — قايمة أكواد الأعطال الرسمية (Sharp Air App، جدول التشخيص)",
+   "url": "https://global.sharp/smartapp/air/support/airconerror/",
+   "level": "1 - الشركة المصنعة",
+   "id": "b305bae2ae"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Sharp",
+   "sym": "كود 2-4: حرارة موديول IPM عالية",
+   "cause": "موديول القدرة في الوحدة الخارجية سخن زيادة، فالحماية فصلت.",
+   "steps": [
+    "اقفل التكييف وسيبه يبرد.",
+    "اتأكد إن الوحدة الخارجية مش متغطية والهوا حوالينها مفتوح.",
+    "لو الكود رجع، فني معتمد يفحص الموديول والتهوية."
+   ],
+   "src": "SHARP — قايمة أكواد الأعطال الرسمية (Sharp Air App، جدول التشخيص)",
+   "url": "https://global.sharp/smartapp/air/support/airconerror/",
+   "level": "1 - الشركة المصنعة",
+   "id": "adc2743f97"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Sharp",
+   "sym": "كود 5-0: دايرة مفتوحة في ثرمستور الكويل الداخلي",
+   "cause": "حساس حرارة الكويل الداخلي قرايته مقطوعة (دايرة مفتوحة).",
+   "steps": [
+    "اقفل القاطع دقيقة ورجّعه.",
+    "لو الكود رجع، الثرمستور محتاج تغيير — فني معتمد."
+   ],
+   "src": "SHARP — قايمة أكواد الأعطال الرسمية (Sharp Air App، جدول التشخيص)",
+   "url": "https://global.sharp/smartapp/air/support/airconerror/",
+   "level": "1 - الشركة المصنعة",
+   "id": "b8c1c581f8"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Sharp",
+   "sym": "كود 5-1: دايرة مفتوحة في ثرمستور الجو الخارجي",
+   "cause": "حساس حرارة الهوا الخارجي قرايته مقطوعة.",
+   "steps": [
+    "اقفل القاطع دقيقة ورجّعه.",
+    "لو الكود رجع، الحساس محتاج تغيير — فني معتمد."
+   ],
+   "src": "SHARP — قايمة أكواد الأعطال الرسمية (Sharp Air App، جدول التشخيص)",
+   "url": "https://global.sharp/smartapp/air/support/airconerror/",
+   "level": "1 - الشركة المصنعة",
+   "id": "f54c4c8e27"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Sharp",
+   "sym": "كود 6-0: زيادة تيار الدي سي",
+   "cause": "البوردة قاست تيار DC أعلى من المسموح في دايرة الإنفرتر.",
+   "steps": [
+    "اقفل القاطع دقيقة ورجّعه.",
+    "لو الكود رجع، البوردة الخارجية أو الكومبروسر — فني معتمد."
+   ],
+   "src": "SHARP — قايمة أكواد الأعطال الرسمية (Sharp Air App، جدول التشخيص)",
+   "url": "https://global.sharp/smartapp/air/support/airconerror/",
+   "level": "1 - الشركة المصنعة",
+   "id": "997de13942"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Sharp",
+   "sym": "كود 7-0: زيادة تيار المتردد (AC)",
+   "cause": "البوردة قاست تيار AC أعلى من المسموح.",
+   "steps": [
+    "اقفل القاطع دقيقة ورجّعه.",
+    "لو الكود رجع، فني معتمد يفحص الكومبروسر والبوردة."
+   ],
+   "src": "SHARP — قايمة أكواد الأعطال الرسمية (Sharp Air App، جدول التشخيص)",
+   "url": "https://global.sharp/smartapp/air/support/airconerror/",
+   "level": "1 - الشركة المصنعة",
+   "id": "a83d3040eb"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Sharp",
+   "sym": "كود 9-4: عطل صمام رباعي الاتجاهات أو تسريب غاز",
+   "cause": "الكود بيشير لعطل في الصمام الرباعي أو تسريب في دايرة التبريد.",
+   "steps": [
+    "اقفل التكييف ومتحاولش تفتح أي وصلة في دايرة الفريون.",
+    "فني تبريد معتمد هو اللي بيكشف التسريب ويصلّحه."
+   ],
+   "src": "SHARP — قايمة أكواد الأعطال الرسمية (Sharp Air App، جدول التشخيص)",
+   "url": "https://global.sharp/smartapp/air/support/airconerror/",
+   "level": "1 - الشركة المصنعة",
+   "id": "b07d5518f0"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Sharp",
+   "sym": "كود 10-0: عطل في بيانات EEPROM للوحدة الخارجية",
+   "cause": "البوردة الخارجية مش قادرة تقرا بياناتها المحفوظة.",
+   "steps": [
+    "اقفل القاطع دقيقة ورجّعه.",
+    "لو الكود رجع، البوردة الخارجية محتاجة تغيير — فني معتمد."
+   ],
+   "src": "SHARP — قايمة أكواد الأعطال الرسمية (Sharp Air App، جدول التشخيص)",
+   "url": "https://global.sharp/smartapp/air/support/airconerror/",
+   "level": "1 - الشركة المصنعة",
+   "id": "94d43c42aa"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Sharp",
+   "sym": "كود 11-0: عطل دوران مروحة الوحدة الخارجية",
+   "cause": "مروحة الوحدة الخارجية مش بتلف زي ما البوردة طلبت.",
+   "steps": [
+    "اقفل التكييف وافصل الكهربا، وشوف مفيش حاجة واقفة في وش الريشة.",
+    "لو الكود رجع، المروحة أو الدرايفر — فني معتمد."
+   ],
+   "src": "SHARP — قايمة أكواد الأعطال الرسمية (Sharp Air App، جدول التشخيص)",
+   "url": "https://global.sharp/smartapp/air/support/airconerror/",
+   "level": "1 - الشركة المصنعة",
+   "id": "abf67be743"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Sharp",
+   "sym": "كود 11-2: مروحة الوحدة الخارجية مقفولة",
+   "cause": "ريشة المروحة الخارجية محبوسة أو الموتور مقفول.",
+   "steps": [
+    "افصل الكهربا وشوف مفيش حاجة محبوسة في الريشة.",
+    "لو الكود رجع، الموتور محتاج تغيير — فني معتمد."
+   ],
+   "src": "SHARP — قايمة أكواد الأعطال الرسمية (Sharp Air App، جدول التشخيص)",
+   "url": "https://global.sharp/smartapp/air/support/airconerror/",
+   "level": "1 - الشركة المصنعة",
+   "id": "ed1b3e2ee0"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Sharp",
+   "sym": "كود 13-0: الكومبروسر مش بيدور عند التشغيل",
+   "cause": "البوردة حاولت تشغّل الكومبروسر ومحصلش دوران.",
+   "steps": [
+    "اقفل القاطع دقيقة ورجّعه.",
+    "لو الكود رجع، الكومبروسر أو البوردة — فني معتمد."
+   ],
+   "src": "SHARP — قايمة أكواد الأعطال الرسمية (Sharp Air App، جدول التشخيص)",
+   "url": "https://global.sharp/smartapp/air/support/airconerror/",
+   "level": "1 - الشركة المصنعة",
+   "id": "370b243a44"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Sharp",
+   "sym": "كود 14-0: حماية من زيادة الجهد (PAM)",
+   "cause": "دايرة PAM فصلت بسبب جهد كهربا أعلى من المسموح.",
+   "steps": [
+    "اتأكد إن كهربا البيت مستقرة وإن القاطع مش بيفصل.",
+    "لو الكود رجع مع كهربا سليمة، البوردة — فني معتمد."
+   ],
+   "src": "SHARP — قايمة أكواد الأعطال الرسمية (Sharp Air App، جدول التشخيص)",
+   "url": "https://global.sharp/smartapp/air/support/airconerror/",
+   "level": "1 - الشركة المصنعة",
+   "id": "f555baf5e6"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Sharp",
+   "sym": "كود 17-0: دايرة تواصل مفتوحة بين الوحدتين",
+   "cause": "خط التواصل التسلسلي بين الوحدة الداخلية والخارجية مقطوع.",
+   "steps": [
+    "اقفل القاطع دقيقة ورجّعه.",
+    "اتأكد إن الكابل بين الوحدتين سليم ومش مقضوض.",
+    "لو الكود رجع، كابل التواصل أو البوردتين — فني معتمد."
+   ],
+   "src": "SHARP — قايمة أكواد الأعطال الرسمية (Sharp Air App، جدول التشخيص)",
+   "url": "https://global.sharp/smartapp/air/support/airconerror/",
+   "level": "1 - الشركة المصنعة",
+   "id": "89cb983295"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Sharp",
+   "sym": "كود 18-1: توصيل غلط في خط التواصل",
+   "cause": "أسلاك التواصل بين الوحدتين متوصلة غلط، فالإشارة مش بتوصل صح.",
+   "steps": [
+    "متعملش أي إعادة توصيل بنفسك — الكهربا في الخط ده مش بسيطة.",
+    "فني معتمد يراجع ترتيب الأسلاك على الطرفين."
+   ],
+   "src": "SHARP — قايمة أكواد الأعطال الرسمية (Sharp Air App، جدول التشخيص)",
+   "url": "https://global.sharp/smartapp/air/support/airconerror/",
+   "level": "1 - الشركة المصنعة",
+   "id": "5d7cf0e539"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Sharp",
+   "sym": "كود 19-0: عطل في مروحة الوحدة الداخلية",
+   "cause": "مروحة الوحدة الداخلية فيها عطل (سرعة أو دوران).",
+   "steps": [
+    "اقفل التكييف وافصل الكهربا، ونضّف الفلاتر.",
+    "لو الكود رجع، موتور المروحة أو البوردة — فني معتمد."
+   ],
+   "src": "SHARP — قايمة أكواد الأعطال الرسمية (Sharp Air App، جدول التشخيص)",
+   "url": "https://global.sharp/smartapp/air/support/airconerror/",
+   "level": "1 - الشركة المصنعة",
+   "id": "1969b429a1"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Sharp",
+   "sym": "كود 20-0: عطل في بيانات EEPROM للوحدة الداخلية",
+   "cause": "البوردة الداخلية مش قادرة تقرا بياناتها المحفوظة.",
+   "steps": [
+    "اقفل القاطع دقيقة ورجّعه.",
+    "لو الكود رجع، البوردة الداخلية محتاجة تغيير — فني معتمد."
+   ],
+   "src": "SHARP — قايمة أكواد الأعطال الرسمية (Sharp Air App، جدول التشخيص)",
+   "url": "https://global.sharp/smartapp/air/support/airconerror/",
+   "level": "1 - الشركة المصنعة",
+   "id": "e78f457c15"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Sharp",
+   "sym": "كود 26-1: عطل في ثرمستور حرارة الغرفة",
+   "cause": "حساس حرارة الغرفة في الوحدة الداخلية قرايته غلط.",
+   "steps": [
+    "اقفل القاطع دقيقة ورجّعه.",
+    "لو الكود رجع، الحساس محتاج تغيير — فني معتمد."
+   ],
+   "src": "SHARP — قايمة أكواد الأعطال الرسمية (Sharp Air App، جدول التشخيص)",
+   "url": "https://global.sharp/smartapp/air/support/airconerror/",
+   "level": "1 - الشركة المصنعة",
+   "id": "00e83effca"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Sharp",
+   "sym": "كود 28-2: البانل الأمامي أو الفلتر مش مقفول صح",
+   "cause": "البانل الأمامي أو شبكة الفلتر مش راكبة في مكانها صح.",
+   "steps": [
+    "اقفل التكييف وافصل الكهربا.",
+    "ركّب الفلتر والبانل الأمامي في مكانهم واضغط عليهم لحد ما يقفلوا.",
+    "لو الكود رجع، الفني يراجع مفصلات البانل."
+   ],
+   "src": "SHARP — قايمة أكواد الأعطال الرسمية (Sharp Air App، جدول التشخيص)",
+   "url": "https://global.sharp/smartapp/air/support/airconerror/",
+   "level": "1 - الشركة المصنعة",
+   "id": "e0c1d17455"
   }
  ]
 }
