@@ -14811,5 +14811,66 @@
    "Talk to an air conditioning technician - the compressor is not a piece that should be changed or checked without measuring equipment.",
    "Sign on the indoor unit: Power lamp + Timer + Preheating flashing."
   ]
+ },
+ "7dde2027a4": {
+  "sym": "Codes E2 to E8 in Zanussi air conditioning: Compressor and Freon protection",
+  "cause": "These codes are protections and malfunctions in the cooling circuit: E2 protection against freezing, E3 blockage in the circuit or leakage of Freon, E4 protection from high compressor expulsion temperature, E5 protection from overcurrent, E6 failure of connection between the internal and external unit, E8 protection against high overheating.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Read the code and record it before doing anything.",
+   "E2, E3, E4, E5 and E8: Turn off the air conditioner and turn it on again. If the problem persists, contact an authorized service center.",
+   "E6 (connecting the two units): Call an authorized service center at length - this code cannot be switched on or off.",
+   "If the code returns after rebooting, do not try to turn on the air conditioner by force - these faults are in the compressor or Freon and require a technician."
+  ]
+ },
+ "9171bab527": {
+  "sym": "F1 to F9 and FH codes in Zanussi air conditioning: Sensors and frequency limits",
+  "cause": "F1 The room temperature sensor in the indoor unit is open or closed, F2 The indoor unit duct sensor, F3 The air temperature sensor in the outdoor unit, F4 The outdoor unit duct sensor, F5 The exhaust sensor, F6 The increased load limit, F8 The increased current limit, F9 The high expulsion temperature limit, FH The freezing limit.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Read the code and record it.",
+   "Turn off the air conditioner and turn it on again. If the problem persists, contact an authorized service center.",
+   "If the code comes back, call an authorized service center - these sensors and frequency limits need a measuring device and a technician."
+  ]
+ },
+ "fb54b8747a": {
+  "sym": "H1, H3, H4, H5, H6 and HC codes in Zanussi air conditioning: defrost and protections",
+  "cause": "H1 means natural defrost (periodic defrosting, not a malfunction). H3 overload protection on the compressor, H4 and H6 indoor unit fan (no feedback from the motor), H5 IPM protection, HC PFC protection.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "If code H1: This is a normal periodic defrost - leave the air conditioner to complete its cycle and do nothing.",
+   "If H3, H5 or HC: Turn off the air conditioner and turn it on again. If the problem persists, contact an authorized service center (in the case of H5 and HC: request a visit from an installation technician).",
+   "If H4 or H6: The indoor unit fan does not turn on - contact an authorized service center."
+  ]
+ },
+ "5c1c052968": {
+  "sym": "L3, L9, LP, LU and EU codes in Zanussi air conditioning: outdoor fan, current and limits",
+  "cause": "L3 malfunction in the outdoor unit fan motor (DC), L9 current protection, LP the indoor and outdoor unit do not match, LU is a frequency limit due to power, EU is a frequency limit due to the temperature of the module.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Read the code and record it.",
+   "LP (the two units do not match): Talk to the dealer from whom you purchased — this is a component compatibility issue, not an operational malfunction.",
+   "Rest of the codes (L3, L9, LU, and EU): Turn off the air conditioner and turn it on again. If the problem persists, contact an authorized service center."
+  ]
+ },
+ "fc31bc1ca4": {
+  "sym": "Codes EE, PH, PL, U7 and C5 in Zanussi air conditioning: board, voltage and valve",
+  "cause": "EE problem reading memory (EEPROM), PH high voltage protection, PL low voltage protection, U7 abnormal change in the 4-way valve, C5 jumper cap malfunction.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Read the code and record it.",
+   "Turn off the air conditioner and turn it on again. If the problem persists, contact an authorized service center.",
+   "If EE or C5 is preferred: Ask for a technician visit - countries in the factory or cap room.",
+   "If PH or PL: Make sure the electricity is stable. If the voltage is not stable, this is a power problem, not an air conditioning problem."
+  ]
+ },
+ "a7b82c3c16": {
+  "sym": "Po, P1, P2, and P3 codes in Zanussi air conditioning: Test mode frequencies",
+  "cause": "These codes are not faults: Po, P1, P2, and P3 appear in test mode and show the compressor frequency — the lowest frequency, the rated frequency, the maximum frequency, and the average frequency.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "If you see this code and the air conditioner is working normally, the device remains in test mode - exit it by restarting.",
+   "If the air conditioner does not work properly after exiting test mode, contact an authorized service center."
+  ]
  }
 }

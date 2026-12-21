@@ -14809,5 +14809,66 @@
    "Habla con un técnico en aire acondicionado: el compresor no es una pieza que deba cambiarse o revisarse sin un equipo de medición.",
    "Señal en la unidad interior: Lámpara de encendido + Temporizador + Precalentamiento parpadeando."
   ]
+ },
+ "7dde2027a4": {
+  "sym": "Códigos E2 a E8 en aire acondicionado Zanussi: Protección compresor y freón",
+  "cause": "Estos códigos son protecciones y mal funcionamiento en el circuito de refrigeración: E2 protección contra congelamiento, E3 bloqueo en el circuito o fuga de freón, E4 protección contra alta temperatura de expulsión del compresor, E5 protección contra sobrecorriente, E6 falla de conexión entre la unidad interna y externa, E8 protección contra alto sobrecalentamiento.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Lea el código y regístrelo antes de hacer cualquier cosa.",
+   "E2, E3, E4, E5 y E8: Apague el aire acondicionado y vuelva a encenderlo. Si el problema persiste, comuníquese con un centro de servicio autorizado.",
+   "E6 (conectando las dos unidades): Llame extensamente a un centro de servicio autorizado; este código no se puede activar ni desactivar.",
+   "Si el código regresa después de reiniciar, no intente encender el aire acondicionado a la fuerza; estas fallas están en el compresor o en el freón y requieren un técnico."
+  ]
+ },
+ "9171bab527": {
+  "sym": "Códigos F1 a F9 y FH en aire acondicionado Zanussi: Sensores y límites de frecuencia",
+  "cause": "F1 El sensor de temperatura ambiente en la unidad interior está abierto o cerrado, F2 El sensor del conducto de la unidad interior, F3 El sensor de temperatura del aire en la unidad exterior, F4 El sensor del conducto de la unidad exterior, F5 El sensor de escape, F6 El límite de carga aumentado, F8 El límite de corriente aumentado, F9 El límite de temperatura alta de expulsión, FH El límite de congelación.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Lea el código y regístrelo.",
+   "Apague el aire acondicionado y vuelva a encenderlo. Si el problema persiste, comuníquese con un centro de servicio autorizado.",
+   "Si vuelve a aparecer el código, llame a un centro de servicio autorizado; estos sensores y límites de frecuencia necesitan un dispositivo de medición y un técnico."
+  ]
+ },
+ "fb54b8747a": {
+  "sym": "Códigos H1, H3, H4, H5, H6 y HC en aire acondicionado Zanussi: desescarche y protecciones",
+  "cause": "H1 significa desescarche natural (descongelado periódico, no mal funcionamiento). Protección contra sobrecarga H3 en el compresor, ventilador de la unidad interior H4 y H6 (sin retroalimentación del motor), protección H5 IPM, protección HC PFC.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Si el código H1: Este es un deshielo periódico normal: deje que el aire acondicionado complete su ciclo y no haga nada.",
+   "Si H3, H5 o HC: Apague el aire acondicionado y vuelva a encenderlo. Si el problema persiste contactar con un centro de servicio autorizado (en el caso de H5 y HC: solicitar la visita de un técnico instalador).",
+   "Si H4 o H6: El ventilador de la unidad interior no se enciende; comuníquese con un centro de servicio autorizado."
+  ]
+ },
+ "5c1c052968": {
+  "sym": "Códigos L3, L9, LP, LU y EU en aire acondicionado Zanussi: ventilador exterior, corriente y límites",
+  "cause": "L3 mal funcionamiento en el motor del ventilador de la unidad exterior (DC), protección de corriente L9, LP la unidad interior y exterior no coinciden, LU es un límite de frecuencia debido a la potencia, EU es un límite de frecuencia debido a la temperatura del módulo.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Lea el código y regístrelo.",
+   "LP (las dos unidades no coinciden): hable con el distribuidor al que le compró; se trata de un problema de compatibilidad de componentes, no de un mal funcionamiento operativo.",
+   "Resto de códigos (L3, L9, LU y EU): Apagar el aire acondicionado y volver a encenderlo. Si el problema persiste, comuníquese con un centro de servicio autorizado."
+  ]
+ },
+ "fc31bc1ca4": {
+  "sym": "Códigos EE, PH, PL, U7 y C5 en aire acondicionado Zanussi: placa, voltaje y válvula",
+  "cause": "EE problema de lectura de memoria (EEPROM), protección de alto voltaje PH, protección de bajo voltaje PL, U7 cambio anormal en la válvula de 4 vías, mal funcionamiento de la tapa del puente C5.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Lea el código y regístrelo.",
+   "Apague el aire acondicionado y vuelva a encenderlo. Si el problema persiste, comuníquese con un centro de servicio autorizado.",
+   "Si se prefiere EE o C5: Solicite una visita de un técnico - países en la fábrica o sala de tapas.",
+   "Si es PH o PL: asegúrese de que la electricidad sea estable. Si el voltaje no es estable, se trata de un problema de energía, no de aire acondicionado."
+  ]
+ },
+ "a7b82c3c16": {
+  "sym": "Códigos Po, P1, P2 y P3 en el aire acondicionado Zanussi: frecuencias del modo de prueba",
+  "cause": "Estos códigos no son fallas: Po, P1, P2 y P3 aparecen en el modo de prueba y muestran la frecuencia del compresor: la frecuencia más baja, la frecuencia nominal, la frecuencia máxima y la frecuencia promedio.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Si ve este código y el aire acondicionado funciona normalmente, el dispositivo permanece en modo de prueba; salga reiniciando.",
+   "Si el aire acondicionado no funciona correctamente después de salir del modo de prueba, comuníquese con un centro de servicio autorizado."
+  ]
  }
 }

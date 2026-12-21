@@ -14811,5 +14811,66 @@
    "Bir klima teknisyeniyle görüşün; kompresör, ölçüm ekipmanı olmadan değiştirilmesi veya kontrol edilmesi gereken bir parça değildir.",
    "İç ünitedeki işaret: Güç lambası + Zamanlayıcı + Ön ısıtma yanıp sönüyor."
   ]
+ },
+ "7dde2027a4": {
+  "sym": "Zanussi klimasında E2 ila E8 kodları: Kompresör ve Freon koruması",
+  "cause": "Bu kodlar soğutma devresindeki korumalar ve arızalardır: Donmaya karşı E2 koruması, devrede E3 tıkanması veya Freon sızıntısı, yüksek kompresör çıkış sıcaklığından E4 koruması, aşırı akımdan E5 koruması, iç ve dış ünite arasındaki bağlantı arızasında E6, yüksek aşırı ısınmaya karşı E8 koruması.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Herhangi bir şey yapmadan önce kodu okuyun ve kaydedin.",
+   "E2, E3, E4, E5 ve E8: Klimayı kapatıp tekrar açın. Sorun devam ederse yetkili bir servis merkezine başvurun.",
+   "E6 (iki üniteyi birbirine bağlama): Yetkili servis merkezini uzun süre arayın - bu kod açılıp kapatılamaz.",
+   "Yeniden başlatmanın ardından kod geri dönerse, klimayı zorla açmaya çalışmayın; bu arızalar kompresörde veya Freondadır ve bir teknisyen gerektirir."
+  ]
+ },
+ "9171bab527": {
+  "sym": "Zanussi klimada F1 ila F9 ve FH kodları: Sensörler ve frekans sınırları",
+  "cause": "F1 İç ünitedeki oda sıcaklık sensörü açık veya kapalı, F2 İç ünite kanal sensörü, F3 Dış ünitedeki hava sıcaklık sensörü, F4 Dış ünite kanal sensörü, F5 Egzoz sensörü, F6 Arttırılmış yük limiti, F8 Arttırılmış akım limiti, F9 Yüksek tahliye sıcaklığı limiti, FH Donma limiti.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kodu okuyun ve kaydedin.",
+   "Klimayı kapatıp tekrar açın. Sorun devam ederse yetkili bir servis merkezine başvurun.",
+   "Kod geri gelirse yetkili servis merkezini arayın - bu sensörler ve frekans limitleri için bir ölçüm cihazı ve bir teknisyene ihtiyaç vardır."
+  ]
+ },
+ "fb54b8747a": {
+  "sym": "Zanussi iklimlendirmesinde H1, H3, H4, H5, H6 ve HC kodları: buz çözme ve korumalar",
+  "cause": "H1, doğal buz çözme anlamına gelir (periyodik buz çözme, arıza değil). Kompresörde H3 aşırı yük koruması, H4 ve H6 iç ünite fanı (motordan geri bildirim yok), H5 IPM koruması, HC PFC koruması.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "H1 kodu varsa: Bu normal bir periyodik buz çözmedir - klimayı kendi döngüsünü tamamlamaya bırakın ve hiçbir şey yapmayın.",
+   "H3, H5 veya HC ise: Klimayı kapatıp tekrar açın. Sorun devam ederse yetkili servis merkeziyle iletişime geçin (H5 ve HC durumunda: kurulum teknisyeninin ziyaretini talep edin).",
+   "H4 veya H6 ise: İç ünite fanı açılmıyor - yetkili servis merkeziyle iletişime geçin."
+  ]
+ },
+ "5c1c052968": {
+  "sym": "Zanussi klimada L3, L9, LP, LU ve EU kodları: dış fan, akım ve limitler",
+  "cause": "Dış ünite fan motorunda (DC) L3 arızası, L9 akım koruması, LP iç ve dış ünite eşleşmiyor, LU güce bağlı bir frekans limitidir, EU modülün sıcaklığına bağlı bir frekans limitidir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kodu okuyun ve kaydedin.",
+   "LP (iki ünite eşleşmiyor): Satın aldığınız satıcıyla görüşün; bu bir bileşen uyumluluğu sorunudur, operasyonel bir arıza değil.",
+   "Geri kalan kodlar (L3, L9, LU ve EU): Klimayı kapatıp tekrar açın. Sorun devam ederse yetkili bir servis merkezine başvurun."
+  ]
+ },
+ "fc31bc1ca4": {
+  "sym": "Zanussi klimasında EE, PH, PL, U7 ve C5 kodları: kart, voltaj ve vana",
+  "cause": "EE problem okuma belleği (EEPROM), PH yüksek voltaj koruması, PL düşük voltaj koruması, 4 yollu vanada U7 anormal değişikliği, C5 bağlantı kablosu kapağı arızası.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kodu okuyun ve kaydedin.",
+   "Klimayı kapatıp tekrar açın. Sorun devam ederse yetkili bir servis merkezine başvurun.",
+   "EE veya C5 tercih edilirse: Bir teknisyenin ziyaret etmesini isteyin - fabrikadaki veya üretim odasındaki ülkeler.",
+   "PH veya PL ise: Elektriğin stabil olduğundan emin olun. Voltaj sabit değilse bu bir klima sorunu değil, güç sorunudur."
+  ]
+ },
+ "a7b82c3c16": {
+  "sym": "Zanussi iklimlendirmesinde Po, P1, P2 ve P3 kodları: Test modu frekansları",
+  "cause": "Bu kodlar arıza değildir: Po, P1, P2 ve P3 test modunda görünür ve kompresör frekansını (en düşük frekans, nominal frekans, maksimum frekans ve ortalama frekans) gösterir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Bu kodu görürseniz ve klima normal çalışıyorsa cihaz test modunda kalır; yeniden başlatarak çıkın.",
+   "Test modundan çıktıktan sonra klima düzgün çalışmıyorsa yetkili servis merkeziyle iletişime geçin."
+  ]
  }
 }
