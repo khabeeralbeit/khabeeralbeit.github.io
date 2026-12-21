@@ -14062,5 +14062,76 @@
    "If it comes back, do not use the washing machine and call a technician - these codes will not be solved from the outside.",
    "Write the exact code shown and tell it to the technician to save diagnosis time."
   ]
+ },
+ "235ca2b1a6": {
+  "sym": "Codes F05 and F18 in the Indesit washing machine: It does not drain",
+  "cause": "F05 means the washing machine is unable to drain water (and the door may remain closed). The most common reason: The pump filter is clogged. F18 means a malfunction in the drain pump itself in certain models.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Clean the pump filter: Behind the small door under the front of the device - place towels and a tray before opening it, unscrew the filter counterclockwise and remove any residue, look at the pump cavity, and screw the filter back on tightly.",
+   "Make sure that the drain hose is not brittle or blocked, and that its height is not too high.",
+   "If the filter is clean and the code is good, the pump or its connection needs a technical inspection.",
+   "Note: The door remains closed as long as there is water in the drum - when the drain is loose, the door opens."
+  ]
+ },
+ "c0f29fdda0": {
+  "sym": "Codes F08 and F16 in the Indesit washing machine: Door lock",
+  "cause": "F08 (or F16 in certain models) means that the door lock does not work. Correct: The door is not locked, or there is something jammed in the gasket, or the lock itself is broken.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Open the door and close it firmly, and make sure that there are no clothes stuck inside.",
+   "If the door is locked well and the code is valid, the door lock or its connection needs a technical inspection."
+  ]
+ },
+ "898f158cba": {
+  "sym": "F01 and F15 codes in the Indesit washing machine: Control board",
+  "cause": "F01 means a malfunction in the main electronic board, and F15 has the same meaning in models that use it as the main board code.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn off the power to the washing machine from the socket for two minutes, then turn it on again.",
+   "If the code is off, it remains a temporary voltage fluctuation.",
+   "If it comes back, the board needs a technical diagnosis - changing the board is expensive, so make sure first that the other suspected causes have subsided."
+  ]
+ },
+ "183611f781": {
+  "sym": "Codes F02, F06 and F07 in the Indesit washing machine: motor and drum",
+  "cause": "These codes indicate a problem with the motor: motor burns (the most common cause in appliances that are 5 years old), a locked drum, or a dead motor speed sensor (tachogenerator).",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Disconnect the electricity, and try to twist the drum with your hand: if it is twisted freely, nothing will be closed.",
+   "If the drum is not damaged, there is something standing in the way - remove it.",
+   "If the drum is damaged freely and the code is broken, the coals or the speed sensor need a technical inspection and replacement."
+  ]
+ },
+ "6fc6a40a64": {
+  "sym": "Codes F03, F04, F14 and F17 in the Indesit washing machine: temperature sensor and water level",
+  "cause": "F03 Problem reading the temperature sensor (NTC). F04, F14, F17 Problems with the pressure switch and water level: incorrect reading, disconnected or cut pressure switch hose, or foam clogged in the system.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Disconnect the electricity and check the pressure switch hose from both sides (at the drum and at the switch) — a disconnected or cut hose is a common cause.",
+   "Make sure there is no excess foam - reduce the powder and try.",
+   "Look for any leaks: If water comes out of the drum during washing, the level is reading incorrectly.",
+   "If the hose is intact, the pressure switch or the sensor need a technical inspection."
+  ]
+ },
+ "5a58c03f11": {
+  "sym": "Code F09 in the Indesit washing machine: Overheating",
+  "cause": "F09 means overheating or a malfunction in the heating relay: the safety thermostat has worked, or the temperature sensor is reading incorrectly, or a heater relay is stuck, or a malfunction in the cooler.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Let the washing machine cool completely before you try to start it again.",
+   "If the code comes back after it has cooled, there is a malfunction in the relay or the board - you need a technician, and do not operate the device until he checks."
+  ]
+ },
+ "766e6774da": {
+  "sym": "F10, F11, F12, and F13 codes in the Indesit washing machine: Water inlet",
+  "cause": "These codes are about water inlet: F13, a problem with the inlet or feed valve, and F11 and F12 for appliances that have two inlets (hot and cold) — F11 means no hot inlet, and F12 means no mixing (two problems at the same time). F10 in old models means there is no cold entry, and in other models it means a malfunction of the motor control.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Make sure that the tap (or both taps in two-inlet appliances) is fully open.",
+   "Check the inlet filter and clean it, and make sure that the pressure is sufficient and the hose is not stiff.",
+   "Make sure that the device actually has two hoses before you deal with F11 or F12 - these codes are for older models with only two ports.",
+   "If the code is valid with water and proper pressure, the inlet valve needs technical inspection."
+  ]
  }
 }

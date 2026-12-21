@@ -14060,5 +14060,76 @@
    "Si vuelve a aparecer, no utilices la lavadora y llama a un técnico; estos códigos no se solucionarán desde el exterior.",
    "Escriba el código exacto que se muestra y dígaselo al técnico para ahorrar tiempo de diagnóstico."
   ]
+ },
+ "235ca2b1a6": {
+  "sym": "Códigos F05 y F18 en la lavadora Indesit: No drena",
+  "cause": "F05 significa que la lavadora no puede drenar el agua (y la puerta puede permanecer cerrada). La razón más común: el filtro de la bomba está obstruido. F18 significa un mal funcionamiento en la propia bomba de drenaje en ciertos modelos.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Limpie el filtro de la bomba: Detrás de la pequeña puerta debajo de la parte frontal del dispositivo: coloque toallas y una bandeja antes de abrirlo, desenrosque el filtro en el sentido contrario a las agujas del reloj y elimine cualquier residuo, observe la cavidad de la bomba y vuelva a atornillar firmemente el filtro.",
+   "Asegúrese de que la manguera de drenaje no esté quebradiza ni bloqueada y que su altura no sea demasiado alta.",
+   "Si el filtro está limpio y el código es bueno, la bomba o su conexión necesita una inspección técnica.",
+   "Nota: La puerta permanece cerrada mientras haya agua en el tambor; cuando el drenaje está flojo, la puerta se abre."
+  ]
+ },
+ "c0f29fdda0": {
+  "sym": "Códigos F08 y F16 en la lavadora Indesit: Cerradura de la puerta",
+  "cause": "F08 (o F16 en ciertos modelos) significa que la cerradura de la puerta no funciona. Correcto: la puerta no está cerrada con llave, hay algo atascado en la junta o la cerradura misma está rota.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Abra la puerta y ciérrela firmemente, y asegúrese de que no haya ropa atrapada en el interior.",
+   "Si la puerta está bien cerrada y el código es válido, la cerradura de la puerta o su conexión necesitan una inspección técnica."
+  ]
+ },
+ "898f158cba": {
+  "sym": "Códigos F01 y F15 en la lavadora Indesit: Tablero de control",
+  "cause": "F01 significa un mal funcionamiento en la placa electrónica principal, y F15 tiene el mismo significado en los modelos que lo usan como código de la placa principal.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague la lavadora desde el tomacorriente durante dos minutos y luego vuelva a encenderla.",
+   "Si el código está desactivado, sigue siendo una fluctuación de voltaje temporal.",
+   "Si vuelve a aparecer, la placa necesita un diagnóstico técnico; cambiar la placa es costoso, así que asegúrese primero de que las otras causas sospechosas hayan desaparecido."
+  ]
+ },
+ "183611f781": {
+  "sym": "Códigos F02, F06 y F07 en la lavadora Indesit: motor y tambor",
+  "cause": "Estos códigos indican un problema con el motor: quemaduras en el motor (la causa más común en electrodomésticos que tienen 5 años), tambor bloqueado o sensor de velocidad del motor muerto (tacogenerador).",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desconecte la electricidad e intente girar el tambor con la mano: si lo gira libremente, no se cerrará nada.",
+   "Si el tambor no está dañado, hay algo que se interpone en su camino: retírelo.",
+   "Si el tambor está dañado libremente y el código está roto, las brasas o el sensor de velocidad necesitan una inspección técnica y reemplazo."
+  ]
+ },
+ "6fc6a40a64": {
+  "sym": "Códigos F03, F04, F14 y F17 en la lavadora Indesit: sensor de temperatura y nivel de agua",
+  "cause": "F03 Problema al leer el sensor de temperatura (NTC). F04, F14, F17 Problemas con el presostato y el nivel de agua: lectura incorrecta, manguera del presostato desconectada o cortada, o espuma obstruida en el sistema.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desconecte la electricidad y revise la manguera del interruptor de presión desde ambos lados (en el tambor y en el interruptor); una manguera desconectada o cortada es una causa común.",
+   "Asegúrese de que no quede exceso de espuma; reduzca el polvo y pruebe.",
+   "Busque fugas: si sale agua del tambor durante el lavado, el nivel está leyendo incorrectamente.",
+   "Si la manguera está intacta, el interruptor de presión o el sensor necesitan una inspección técnica."
+  ]
+ },
+ "5a58c03f11": {
+  "sym": "Código F09 en la lavadora Indesit: Sobrecalentamiento",
+  "cause": "F09 significa sobrecalentamiento o un mal funcionamiento en el relé de calefacción: el termostato de seguridad ha funcionado, o el sensor de temperatura está leyendo incorrectamente, o un relé del calentador está atascado, o un mal funcionamiento en el refrigerador.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Deje que la lavadora se enfríe por completo antes de intentar ponerla en marcha de nuevo.",
+   "Si el código vuelve después de que se haya enfriado, hay un mal funcionamiento en el relé o en la placa; necesita un técnico y no opere el dispositivo hasta que él lo verifique."
+  ]
+ },
+ "766e6774da": {
+  "sym": "Códigos F10, F11, F12 y F13 en la lavadora Indesit: Entrada de agua",
+  "cause": "Estos códigos se refieren a la entrada de agua: F13, un problema con la válvula de entrada o alimentación, y F11 y F12 para aparatos que tienen dos entradas (fría y caliente): F11 significa que no hay entrada de agua caliente y F12 significa que no hay mezcla (dos problemas al mismo tiempo). F10 en modelos antiguos significa que no hay entrada de frío y en otros modelos significa un mal funcionamiento del control del motor.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Asegúrese de que el grifo (o ambos grifos en aparatos de dos entradas) esté completamente abierto.",
+   "Compruebe el filtro de entrada y límpielo, y asegúrese de que la presión sea suficiente y que la manguera no esté rígida.",
+   "Asegúrese de que el dispositivo tenga dos mangueras antes de utilizar F11 o F12; estos códigos son para modelos más antiguos con solo dos puertos.",
+   "Si el código es válido con agua y presión adecuada, la válvula de entrada necesita inspección técnica."
+  ]
  }
 }

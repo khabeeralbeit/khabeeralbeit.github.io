@@ -14062,5 +14062,76 @@
    "Geri gelmesi durumunda çamaşır makinesini kullanmayınız ve tekniker çağırınız - bu kodlar dışarıdan çözülmeyecektir.",
    "Gösterilen kodu tam olarak yazın ve teşhis süresinden tasarruf etmek için bunu teknisyene söyleyin."
   ]
+ },
+ "235ca2b1a6": {
+  "sym": "Indesit çamaşır makinesinde F05 ve F18 kodları: Tahliye yapmıyor",
+  "cause": "F05, çamaşır makinesinin suyu tahliye edemediği (ve kapağın kapalı kalabileceği) anlamına gelir. En yaygın neden: Pompa filtresi tıkalı. F18, bazı modellerde drenaj pompasının kendisinde bir arıza olduğu anlamına gelir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Pompa filtresini temizleyin: Cihazın ön kısmının altındaki küçük kapının arkasına, açmadan önce havlu ve bir tepsi yerleştirin, filtreyi saat yönünün tersine çevirerek çıkarın ve kalıntıları temizleyin, pompa boşluğuna bakın ve filtreyi tekrar sıkıca vidalayın.",
+   "Tahliye hortumunun kırılgan veya tıkalı olmadığından ve yüksekliğinin çok yüksek olmadığından emin olun.",
+   "Filtre temiz ve kodu iyiyse pompanın veya bağlantısının teknik incelemeye ihtiyacı vardır.",
+   "Not: Tamburda su olduğu sürece kapak kapalı kalır; drenaj gevşek olduğunda kapı açılır."
+  ]
+ },
+ "c0f29fdda0": {
+  "sym": "Indesit çamaşır makinesindeki F08 ve F16 kodları: Kapı kilidi",
+  "cause": "F08 (veya bazı modellerde F16), kapı kilidinin çalışmadığı anlamına gelir. Doğru: Kapı kilitli değil veya contada bir şey sıkışmış veya kilidin kendisi kırılmış.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kapıyı açıp sıkıca kapatın ve içine herhangi bir kıyafet sıkışmadığından emin olun.",
+   "Kapı iyi kilitlenmişse ve kod geçerliyse kapı kilidinin veya bağlantısının teknik incelemeye ihtiyacı vardır."
+  ]
+ },
+ "898f158cba": {
+  "sym": "Indesit çamaşır makinesinde F01 ve F15 kodları: Kontrol kartı",
+  "cause": "F01 ana elektronik kartta arıza anlamına gelir, F15 ise ana kart kodu olarak onu kullanan modellerde aynı anlama gelir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çamaşır makinesine giden elektriği iki dakika süreyle prizden kapatın, ardından tekrar açın.",
+   "Kod kapalıysa geçici bir voltaj dalgalanması olarak kalır.",
+   "Tekrar ortaya çıkarsa, kartın teknik bir teşhise ihtiyacı vardır; kartı değiştirmek pahalıdır, bu nedenle öncelikle diğer şüpheli nedenlerin ortadan kalktığından emin olun."
+  ]
+ },
+ "183611f781": {
+  "sym": "Indesit çamaşır makinesinde F02, F06 ve F07 kodları: motor ve tambur",
+  "cause": "Bu kodlar motorda bir sorun olduğunu gösterir: motor yanıkları (5 yıllık cihazlarda en yaygın neden), kilitli tambur veya ölü motor hız sensörü (takojeneratör).",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Elektriği kesin ve tamburu elinizle döndürmeye çalışın: serbestçe bükülürse hiçbir şey kapanmaz.",
+   "Tambur hasar görmemişse, önünde duran bir şey var demektir; onu çıkarın.",
+   "Tamburun serbestçe hasar görmesi ve kodun bozulması durumunda, kömürlerin veya hız sensörünün teknik olarak kontrol edilmesi ve değiştirilmesi gerekir."
+  ]
+ },
+ "6fc6a40a64": {
+  "sym": "Indesit çamaşır makinesinde F03, F04, F14 ve F17 kodları: sıcaklık sensörü ve su seviyesi",
+  "cause": "F03 Sıcaklık sensörünü (NTC) okuma sorunu. F04, F14, F17 Basınç anahtarı ve su seviyesi ile ilgili sorunlar: yanlış okuma, basınç anahtarı hortumunun bağlantısı kesilmiş veya kesilmiş veya sistemde köpük tıkanmış.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Elektriği kesin ve basınç şalteri hortumunu her iki taraftan kontrol edin (tamburda ve şalterde) — bağlantısı kesilmiş veya kesilmiş bir hortum yaygın bir nedendir.",
+   "Fazla köpük olmadığından emin olun - tozu azaltın ve deneyin.",
+   "Sızıntı olup olmadığına bakın: Yıkama sırasında tamburdan su çıkıyorsa seviye yanlış okunuyor demektir.",
+   "Hortum sağlamsa basınç şalterinin veya sensörün teknik açıdan kontrol edilmesi gerekir."
+  ]
+ },
+ "5a58c03f11": {
+  "sym": "Indesit çamaşır makinesinde F09 kodu: Aşırı ısınma",
+  "cause": "F09, aşırı ısınma veya ısıtma rölesinde arıza anlamına gelir: emniyet termostatı çalışmış veya sıcaklık sensörü yanlış okuyor veya ısıtıcı rölesi sıkışmış veya soğutucuda arıza var.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Tekrar çalıştırmayı denemeden önce çamaşır makinesinin tamamen soğumasını bekleyin.",
+   "Kod soğuduktan sonra geri gelirse, rölede veya kartta bir arıza vardır - bir teknisyene ihtiyacınız vardır ve o kontrol edene kadar cihazı çalıştırmayın."
+  ]
+ },
+ "766e6774da": {
+  "sym": "Indesit çamaşır makinesindeki F10, F11, F12 ve F13 kodları: Su girişi",
+  "cause": "Bu kodlar su girişi ile ilgilidir: F13, giriş veya besleme vanasında sorun var ve iki girişi (sıcak ve soğuk) olan cihazlar için F11 ve F12 — F11 sıcak giriş yok, F12 ise karışım yok (aynı anda iki sorun) anlamına geliyor. F10 eski modellerde soğuk girişin olmadığı, diğer modellerde ise motor kumandasında arıza olduğu anlamına gelir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Musluğun (veya iki girişli cihazlarda her iki musluğun) tamamen açık olduğundan emin olun.",
+   "Giriş filtresini kontrol edip temizleyin, basıncın yeterli olduğundan ve hortumun sert olmadığından emin olun.",
+   "F11 veya F12 ile uğraşmadan önce cihazın aslında iki hortumu olduğundan emin olun - bu kodlar yalnızca iki bağlantı noktasına sahip eski modeller içindir.",
+   "Kod su ve uygun basınçta geçerliyse, giriş vanasının teknik muayeneye ihtiyacı vardır."
+  ]
  }
 }
