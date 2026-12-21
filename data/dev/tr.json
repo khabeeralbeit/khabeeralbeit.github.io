@@ -7627,7 +7627,7 @@
   "sym": "Kod 2-7: Su sızıntısı.",
   "cause": "Lavabodan, hortumlardan veya contalardan sızıntı. · Model aralığı: DDW-G1211F ve benzeri (sembol bir grup ampul olarak görünür)",
   "steps": [
-   "Vanayı kapatın, elektriği kesin ve sızıntının kaynağını görün; Ve eğer belirgin değilse bakım."
+   "Vanayı kapatın, elektriği kesin ve kaçağın nereden geldiğini bulun; bulamazsanız servis çağırın."
   ]
  },
  "e003f0e077": {
@@ -7934,7 +7934,7 @@
   "sym": "Kod E6: Su sızıntısı.",
   "cause": "Kapı contalarından, hortumlardan veya lavabodan sızıntı. · Model aralığı: HV60340UK ve benzerleri",
   "steps": [
-   "Vanayı kapatın, elektriği kesin ve sızıntının yerini kontrol edin (contalar, hortumlar); Ve eğer belirgin değilse bakım."
+   "Vanayı kapatın, elektriği kesin ve kaçağın nereden geldiğini bulun; bulamazsanız servis çağırın."
   ]
  },
  "95d65fd319": {
@@ -7983,7 +7983,7 @@
   "sym": "Kod 1-12: Su sızıntısı.",
   "cause": "Lavabodan, hortumlardan veya contalardan sızıntı. · Model aralığı: HV520E40UK ve benzeri (sembol bir grup ampul olarak görünür)",
   "steps": [
-   "Vanayı kapatın, elektriği kesin, sızıntının kaynağını kontrol edin ve görünmüyorsa bakım yapın."
+   "Vanayı kapatın, elektriği kesin ve kaçağın nereden geldiğini bulun; bulamazsanız servis çağırın."
   ]
  },
  "485c8db7ff": {

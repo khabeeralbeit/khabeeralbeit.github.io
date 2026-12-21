@@ -7772,7 +7772,7 @@
   "sym": "Código 2-7: Fuga de agua.",
   "cause": "Fugas del fregadero, mangueras o juntas. · Gama de modelos: DDW-G1211F y similares (el símbolo aparece como un grupo de bombillas)",
   "steps": [
-   "Cierre la válvula, desconecte la electricidad y observe el origen de la fuga; Y mantenimiento si no es aparente."
+   "Cierre la válvula, desconecte la corriente y busque de dónde viene la fuga; llame al servicio técnico si no lo encuentra."
   ]
  },
  "e003f0e077": {
@@ -8079,7 +8079,7 @@
   "sym": "Código E6: Fuga de agua.",
   "cause": "Fugas en las juntas de las puertas, las mangueras o el fregadero. · Gama de modelos: HV60340UK y similares",
   "steps": [
-   "Cierre la válvula, desconecte la electricidad y verifique la ubicación de la fuga (juntas, mangueras); Y mantenimiento si no es aparente."
+   "Cierre la válvula, desconecte la corriente y busque de dónde viene la fuga; llame al servicio técnico si no lo encuentra."
   ]
  },
  "95d65fd319": {
@@ -8128,7 +8128,7 @@
   "sym": "Código 1-12: Fuga de agua.",
   "cause": "Fugas del fregadero, mangueras o juntas. · Gama de modelos: HV520E40UK y similares (el símbolo aparece como un grupo de bombillas)",
   "steps": [
-   "Cerrar la válvula, desconectar la electricidad, comprobar el origen de la fuga y realizar el mantenimiento si no es visible."
+   "Cierre la válvula, desconecte la corriente y busque de dónde viene la fuga; llame al servicio técnico si no lo encuentra."
   ]
  },
  "485c8db7ff": {

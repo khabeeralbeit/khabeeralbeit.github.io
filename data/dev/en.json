@@ -7802,7 +7802,7 @@
   "sym": "Code 2-7: Water leakage.",
   "cause": "Leakage from the sink, hoses or gaskets. · Model range: DDW-G1211F and the like (the symbol appears as a group of bulbs)",
   "steps": [
-   "Close the valve, disconnect the electricity, and see the source of the leak; And maintenance if it is not apparent."
+   "Close the valve, disconnect the power, and find where the leak is coming from; call service if you cannot find it."
   ]
  },
  "e003f0e077": {
@@ -8109,7 +8109,7 @@
   "sym": "Code E6: Water leakage.",
   "cause": "Leakage from door gaskets, hoses, or sink. · Model range: HV60340UK and the like",
   "steps": [
-   "Close the valve, disconnect the electricity, and check the location of the leak (gaskets, hoses); And maintenance if it is not apparent."
+   "Close the valve, disconnect the power, and find where the leak is coming from; call service if you cannot find it."
   ]
  },
  "95d65fd319": {
@@ -8158,7 +8158,7 @@
   "sym": "Code 1-12: Water leakage.",
   "cause": "Leakage from the sink, hoses or gaskets. · Model range: HV520E40UK and similar (the symbol appears as a group of bulbs)",
   "steps": [
-   "Close the valve, disconnect the electricity, check the source of the leak, and perform maintenance if it is not visible."
+   "Close the valve, disconnect the power, and find where the leak is coming from; call service if you cannot find it."
   ]
  },
  "485c8db7ff": {
