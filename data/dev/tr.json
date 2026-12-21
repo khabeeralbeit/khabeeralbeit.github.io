@@ -13994,5 +13994,73 @@
    "Altta su varsa: Suyu ve elektriği kesin, cihazın arkasına bir havlu koyun, 10-15 cm eğin ve 30-40 saniye bekledikten sonra tekrar yerine koyun.",
    "Su girişini ve tahliyesini kontrol edin, hortum filtresini ve su vanasını temizleyin, ardından bir program çalıştırın."
   ]
+ },
+ "b054ee1bb9": {
+  "sym": "Şeker çamaşır makinesi kodu E02: Su girmiyor veya kapısı kapalı değil.",
+  "cause": "Candy kılavuzundaki E02, suyun girmesi veya kapağın kilitlenmesiyle ilgili bir sorun anlamına gelir: Çamaşır makinesi su alamıyor. Sebepleri: Musluk kapalı, hortum ölü veya tıkalı, kum filtresi tıkalı, su basıncı düşük veya kapı düzgün kapatılmamış.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Musluğun açık ve çalışır durumda olduğundan ve giriş hortumunun ölü veya tıkalı olmadığından emin olun; bükülmüş veya hasar görmüşse ayarlayın veya değiştirin.",
+   "Kum filtresini (hortum bağlantısındaki küçük filtre) kontrol edin ve tıkanmışsa temizleyin.",
+   "Su basıncının 0,3 MPa'dan az olmadığından emin olun - düşükse musluğu tamamen açın veya basıncın normale dönmesini bekleyin.",
+   "Tahliye hortumu ve giriş hortumunun montaj kılavuzunda belirtildiği gibi doğru yükseklikte olduğundan emin olun.",
+   "Kapıyı iyice kapatın ve kapı ile conta arasına kıyafet sıkışmadığını görün."
+  ]
+ },
+ "b6309382da": {
+  "sym": "Şeker çamaşır makinesinde E03 ve E20 kodları: Suyu tahliye etmez.",
+  "cause": "E03 ve E20 tahliye devresinde sorun olduğu anlamına gelir: Çamaşır makinesi suyu tahliye edemiyor. Büyük olasılıkla pompaya veya tahliye hortumuna bir şey sıkışmıştır.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Tahliye pompası filtresini tüylerden ve küçük kalıntılardan (madeni para, toplu iğne) temizleyin.",
+   "Banyodaki drenaj borusunun temiz olduğundan ve tıkalı olmadığından emin olun ve deneme yapmak için serbest bir drenaj (lavabo gibi) kullanmayı deneyin.",
+   "Tahliye hortumunu kontrol edin: tıkalıysa temizleyin, hasarlıysa değiştirin.",
+   "Su normal şekilde lavaboya boşalırsa çamaşır makinesi sağlam kalır ve tıkanıklık evin giderindedir."
+  ]
+ },
+ "73f956e0ae": {
+  "sym": "Candy çamaşır makinesindeki Kod E04: Çok fazla toz veya çok fazla su",
+  "cause": "E04 Çoğu durumda, bunun nedeni çok fazla toz veya çok fazla köpük olması veya tambura çok fazla su girmesi (maksimum seviyenin üzerinde) ve bu genellikle aşırı doldurulmuş doldurma vanasından kaynaklanır.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Toz miktarını azaltın ve çamaşır makinesi için doğru türde olduğundan emin olun; aşırı köpük en yaygın nedendir.",
+   "Musluğun açık olduğundan ve giriş hortumunun ölü veya tıkalı olmadığından emin olun.",
+   "Kum filtresini kontrol edin ve tıkanmışsa temizleyin.",
+   "Su basıncının yeterli olduğundan emin olun (0,3 MPa'dan az olmamalıdır).",
+   "Az miktarda toz ve uygun basınçla kod görünmeye devam ederse, doldurma vanasının hasar görmüş olması ihtimali vardır ve bu bir teknisyen gerektirir."
+  ]
+ },
+ "1a6e836dd9": {
+  "sym": "Candy çamaşır makinesindeki E06 Kodu: Yük dengeli değil",
+  "cause": "E06, tamburdaki yükün dengesiz olduğu anlamına gelir - çamaşır makinesi çamaşırların bir tarafta yığıldığını hissediyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kapağı açın ve çamaşırları tamburun içine eşit şekilde dağıtın.",
+   "Ağır veya büyük eşyaları (battaniye, kilim) çıkarın ve tek başına yıkayın.",
+   "Dağıtımdan sonra Era programını tekrar çalıştırın."
+  ]
+ },
+ "cc0c2c44d6": {
+  "sym": "Candy çamaşır makinesindeki E08 Kodu: Motor kilitli veya hız sensörü",
+  "cause": "E08, motorun kilitli olduğu veya hız sensöründe sorun olduğu anlamına gelir - motor çok yüksek hızda çalışır ve durur veya hiç dönmüyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Yükün çok fazla olmadığından ve elbisenin hasar görmesini önlediğinden emin olun - bazı kıyafetleri çıkarın.",
+   "Çamaşır makinesi üstten yüklemeli ise tambur kapılarının düzgün kapatıldığından emin olun.",
+   "Çamaşır makinesinin bulunduğu yerin çok soğuk (5 dereceden az) olmamasına dikkat edin. Cihaz hala soğuk bir yerden (örneğin bir depo) geliyorsa, açmadan önce en az bir saat bekleyin.",
+   "Çamaşır makinesini sıfırlayın: fişi prizden çekin, bir dakika bekleyin ve tekrar takın.",
+   "Kod bozulursa bir teknisyeni arayın."
+  ]
+ },
+ "a01164fd29": {
+  "sym": "Candy çamaşır makinesinde E05, E07, E09, E11, E12, E13, E15, E17, E21 ve E22 kodları: Dahili devreler",
+  "cause": "Bu kodların tamamı çamaşır makinesinin içindeki devreleri ifade eder: E05 elektrik, E07 kapı kilidi, E09 elektronik kartı, E11, E13, E15 ve E17 elektronik devresi, E12 kurutma sistemi, E21 su seviyesi okuma, E22 ısıtma suyu. Candy ilk karşılamayı ve ardından teknisyeni önerir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Sıfırlama: Çamaşır makinesinin fişini çekin, bir dakika bekleyin ve tekrar takın.",
+   "Programı çalıştırın ve kodun geri gelip gelmediğine bakın.",
+   "Geri gelmesi durumunda çamaşır makinesini kullanmayınız ve tekniker çağırınız - bu kodlar dışarıdan çözülmeyecektir.",
+   "Gösterilen kodu tam olarak yazın ve teşhis süresinden tasarruf etmek için bunu teknisyene söyleyin."
+  ]
  }
 }

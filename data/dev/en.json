@@ -13994,5 +13994,73 @@
    "If there is water in the bottom: Disconnect the water and electricity, put a towel behind the device, tilt it 10-15 cm and wait 30-40 seconds, then put it back.",
    "Check the water inlet and drain, clean the hose filter and water valve, then run a cycle."
   ]
+ },
+ "b054ee1bb9": {
+  "sym": "Code E02 in the Candy washing machine: Water is not entering or the door is not closed.",
+  "cause": "E02 in the Candy manual means a problem with water entering or locking the door: The washing machine is unable to take water. Reasons: The tap is closed, the hose is dead or clogged, the sand filter is clogged, the water pressure is low, or the door is not closed properly.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Make sure that the faucet is open and working, and that the inlet hose is not dead or clogged - if it is kinked or damaged, adjust it or change it.",
+   "Check the sand filter (the small filter at the hose connection) and clean it if it is clogged.",
+   "Make sure that the water pressure is not less than 0.3 MPa - if it is low, open the tap completely or wait for the pressure to return to normal.",
+   "Make sure that the drain hose and inlet hose are at the correct height, as the installation manual says.",
+   "Close the door well and see that there are no clothes jammed between the door and the gasket."
+  ]
+ },
+ "b6309382da": {
+  "sym": "Codes E03 and E20 in the Candy washing machine: It does not drain water.",
+  "cause": "E03 and E20 mean a problem in the drain circuit: The washing machine is unable to drain water. Most likely something stuck in the pump or drain hose.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Clean the drain pump filter from lint and small debris (coins, pins).",
+   "Make sure that the drain pipe in the bathroom is clean and not clogged, and try using a free drain (like a sink) to experiment.",
+   "Check the drain hose: if it is clogged, clean it, and if it is damaged, replace it.",
+   "If the water drains into the sink normally, the washing machine remains intact and the clog is in the house drain."
+  ]
+ },
+ "73f956e0ae": {
+  "sym": "Code E04 in the Candy washing machine: Too much powder or too much water",
+  "cause": "E04 In most cases, it is caused by too much powder or too much foam, or too much water entering the drum (above the maximum level), and this is often from an overfilled fill valve.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Reduce the amount of powder and make sure it is the right type for the washing machine - excessive foam is the most common cause.",
+   "Make sure that the tap is open and that the inlet hose is not dead or blocked.",
+   "Check the sand filter and clean it if it is clogged.",
+   "Make sure that the water pressure is sufficient (not less than 0.3 MPa).",
+   "If the code continues to appear with little powder and proper pressure, there is a possibility that the fill valve is damaged and this requires a technician."
+  ]
+ },
+ "1a6e836dd9": {
+  "sym": "Code E06 in the Candy washing machine: The load is not balanced",
+  "cause": "E06 means that the load is not balanced in the drum - the washing machine feels that clothes are piled up in one side.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Open the door and distribute the clothes evenly in the drum.",
+   "Remove any heavy or large item (blanket, rug) and wash it alone.",
+   "Run the era program again after distribution."
+  ]
+ },
+ "cc0c2c44d6": {
+  "sym": "Code E08 in the Candy washing machine: The motor is locked or the speed sensor",
+  "cause": "E08 means that the motor is locked or there is a problem with its speed sensor - the motor clocks at a very high speed and stops, or it does not turn at all.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Make sure that the load is not too much and prevents the suit from getting damaged - remove some clothes.",
+   "If the washing machine is top loading, make sure that the drum doors are closed properly.",
+   "Make sure that the location of the washing machine is not too cold (less than 5 degrees). If the device still comes from a cold place (a warehouse, for example), wait at least an hour before turning it on.",
+   "Reset the washing machine: disconnect the plug, wait a minute, and put it back.",
+   "If the code is broken, call a technician."
+  ]
+ },
+ "a01164fd29": {
+  "sym": "Codes E05, E07, E09, E11, E12, E13, E15, E17, E21 and E22 in the Candy washing machine: Internal circuits",
+  "cause": "All of these codes refer to the circuits inside the washing machine: E05 electrical, E07 door lock, E09 electronic board, E11, E13, E15 and E17 electronic circuit, E12 drying system, E21 reading water level, E22 heating water. Candy recommends the first reception and then the technician.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Reset: Unplug the washing machine plug, wait a minute, and put it back in.",
+   "Run the program and see if the code comes back or not.",
+   "If it comes back, do not use the washing machine and call a technician - these codes will not be solved from the outside.",
+   "Write the exact code shown and tell it to the technician to save diagnosis time."
+  ]
  }
 }

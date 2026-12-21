@@ -13992,5 +13992,73 @@
    "Si hay agua en el fondo: Desconecte el agua y la electricidad, coloque una toalla detrás del dispositivo, inclínelo 10-15 cm y espere 30-40 segundos, luego vuelva a colocarlo.",
    "Verifique la entrada y el drenaje de agua, limpie el filtro de la manguera y la válvula de agua, luego ejecute un ciclo."
   ]
+ },
+ "b054ee1bb9": {
+  "sym": "Código E02 en la lavadora Candy: No entra agua o la puerta no está cerrada.",
+  "cause": "E02 en el manual de Candy significa un problema con la entrada de agua o el bloqueo de la puerta: la lavadora no puede tomar agua. Motivos: El grifo está cerrado, la manguera está muerta u obstruida, el filtro de arena está obstruido, la presión del agua es baja o la puerta no está cerrada correctamente.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Asegúrese de que el grifo esté abierto y funcionando, y que la manguera de entrada no esté muerta ni obstruida; si está torcida o dañada, ajústela o cámbiela.",
+   "Compruebe el filtro de arena (el filtro pequeño en la conexión de la manguera) y límpielo si está obstruido.",
+   "Asegúrese de que la presión del agua no sea inferior a 0,3 MPa; si es baja, abra el grifo por completo o espere a que la presión vuelva a la normalidad.",
+   "Asegúrese de que la manguera de drenaje y la manguera de entrada estén a la altura correcta, como dice el manual de instalación.",
+   "Cierra bien la puerta y comprueba que no haya ropa atascada entre la puerta y la junta."
+  ]
+ },
+ "b6309382da": {
+  "sym": "Códigos E03 y E20 en lavadora Candy: No drena agua.",
+  "cause": "E03 y E20 significan un problema en el circuito de drenaje: La lavadora no puede drenar el agua. Lo más probable es que haya algo atascado en la bomba o en la manguera de drenaje.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Limpie el filtro de la bomba de drenaje de pelusa y residuos pequeños (monedas, alfileres).",
+   "Asegúrese de que la tubería de drenaje del baño esté limpia y no obstruida, e intente usar un drenaje libre (como un lavabo) para experimentar.",
+   "Compruebe la manguera de desagüe: si está obstruida, límpiela y si está dañada, sustitúyala.",
+   "Si el agua drena normalmente en el fregadero, la lavadora permanece intacta y la obstrucción está en el desagüe de la casa."
+  ]
+ },
+ "73f956e0ae": {
+  "sym": "Código E04 en la lavadora Candy: Demasiado polvo o demasiada agua",
+  "cause": "E04 En la mayoría de los casos, es causado por demasiado polvo o demasiada espuma, o demasiada agua que ingresa al tambor (por encima del nivel máximo), y esto suele deberse a una válvula de llenado demasiado llena.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Reduzca la cantidad de polvo y asegúrese de que sea del tipo adecuado para la lavadora; el exceso de espuma es la causa más común.",
+   "Asegúrese de que el grifo esté abierto y que la manguera de entrada no esté muerta ni bloqueada.",
+   "Compruebe el filtro de arena y límpielo si está obstruido.",
+   "Asegúrese de que la presión del agua sea suficiente (no menos de 0,3 MPa).",
+   "Si el código continúa apareciendo con poco polvo y la presión adecuada, existe la posibilidad de que la válvula de llenado esté dañada y esto requiere un técnico."
+  ]
+ },
+ "1a6e836dd9": {
+  "sym": "Código E06 en la lavadora Candy: La carga no está equilibrada",
+  "cause": "E06 significa que la carga no está equilibrada en el tambor: la lavadora siente que la ropa está amontonada en un lado.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Abra la puerta y distribuya la ropa uniformemente en el tambor.",
+   "Retire cualquier artículo pesado o grande (manta, alfombra) y lávelo solo.",
+   "Ejecute el programa era nuevamente después de la distribución."
+  ]
+ },
+ "cc0c2c44d6": {
+  "sym": "Código E08 en la lavadora Candy: El motor está bloqueado o el sensor de velocidad",
+  "cause": "E08 significa que el motor está bloqueado o hay un problema con su sensor de velocidad: el motor funciona a una velocidad muy alta y se detiene, o no gira en absoluto.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Asegúrese de que la carga no sea excesiva y evite que el traje se dañe; quítese algo de ropa.",
+   "Si la lavadora tiene carga superior, asegúrese de que las puertas del tambor estén cerradas correctamente.",
+   "Asegúrese de que la ubicación de la lavadora no esté demasiado fría (menos de 5 grados). Si el dispositivo aún procede de un lugar frío (un almacén, por ejemplo), espera al menos una hora antes de encenderlo.",
+   "Reiniciar la lavadora: desconectar el enchufe, esperar un minuto y volver a enchufarlo.",
+   "Si el código no funciona, llame a un técnico."
+  ]
+ },
+ "a01164fd29": {
+  "sym": "Códigos E05, E07, E09, E11, E12, E13, E15, E17, E21 y E22 en la lavadora Candy: Circuitos internos",
+  "cause": "Todos estos códigos se refieren a los circuitos internos de la lavadora: E05 eléctrico, E07 cerradura de puerta, E09 placa electrónica, E11, E13, E15 y E17 circuito electrónico, E12 sistema de secado, E21 lectura de nivel de agua, E22 agua de calefacción. Candy recomienda la primera recepción y luego el técnico.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Restablecer: desenchufe el enchufe de la lavadora, espere un minuto y vuelva a enchufarlo.",
+   "Ejecute el programa y vea si el código vuelve o no.",
+   "Si vuelve a aparecer, no utilices la lavadora y llama a un técnico; estos códigos no se solucionarán desde el exterior.",
+   "Escriba el código exacto que se muestra y dígaselo al técnico para ahorrar tiempo de diagnóstico."
+  ]
  }
 }
