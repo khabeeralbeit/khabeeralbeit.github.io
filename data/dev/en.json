@@ -3809,6 +3809,7 @@
   "sym": "The dryer runs but does not heat",
   "cause": "An overloaded drum restricts airflow, so the dryer is less efficient, drying takes longer and it can overheat; or the drive belt is at fault and the drum does not turn properly.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Make sure there is space in the drum for air to circulate, and take some clothes out if the load is too big.",
    "Turn the drum by hand: if it turns with some resistance, the belt is still driving it.",
    "Run a cycle and feel the air inside after half a minute.",
@@ -3819,6 +3820,7 @@
   "sym": "The clothes come out damp after a dryer cycle",
   "cause": "A blocked vent: the dryer heats but the clothes stay damp; or weak heat with a very long cycle; or dirty moisture sensors, so the cycle ends after a couple of minutes with the clothes soaking wet.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "First work out whether there is hot air at all.",
    "Set the dryer to Time Dry, turn Eco Dry off, start a cycle, and after 30 seconds open the door and feel the air inside.",
    "If there is some warmth, the problem is not enough heat rather than no heating.",
@@ -3831,6 +3833,7 @@
   "sym": "The Clean filter light is on",
   "cause": "The lint filter needs cleaning, or the filter is clogged and the condenser is clogged too.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Make sure the lint filter is clean.",
    "If the light flashes when you first switch the dryer on, that is the normal reminder to clean the filter before each use: press START and the message goes.",
    "Check the condenser in case it is clogged, and clean it.",
@@ -3841,6 +3844,7 @@
   "sym": "The Empty water container light is on",
   "cause": "The water tank is full: a condensing dryer collects water from the clothes, so water building up is normal and needs emptying.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Empty and clean the water tank.",
    "Before the next load, check the drain hose for a leak.",
    "If the light stays on after emptying, contact service."
@@ -3850,6 +3854,7 @@
   "sym": "Both the tank and the filter lights are on, but the tank is empty and the filter is clean",
   "cause": "On many condensing dryers these two lights come on at the end of every cycle as a reminder to check the water tank and the filter; it does not mean there is a fault.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Check the water tank and the filter at the end of every cycle as part of looking after the machine.",
    "See your model's manual for the details.",
    "If the lights stay on in the middle of a cycle or stop the machine starting, contact service."
@@ -3859,6 +3864,7 @@
   "sym": "How do I clean the lint filter?",
   "cause": "Lint collects on the filter, cuts the airflow and lengthens drying, and the build-up heats the machine.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Make sure the dryer is completely cool before you remove any part.",
    "If a warning symbol shows on the display, the filter needs cleaning.",
    "Open the dryer door: the filter parts sit at the front of the drum in the door opening and lift out easily.",
@@ -4018,6 +4024,7 @@
   "sym": "The tumble dryer stops partway through a cycle",
   "cause": "The water tank is full (if the dryer is not plumbed in), or the drive belt is damaged or broken so the drum does not turn, or there was a power spike, or the machine has a technical fault.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Pull the water tank out of its housing at the top left and empty it, and clean any lint out of it with warm water: the tank is emptied after every cycle.",
    "Open the door and turn the drum by hand: if it turns with no resistance at all, the belt is damaged or broken: contact an authorised service agent.",
    "Unplug the dryer, wait a minute, plug it back in and run a programme again: that deals with a power spike.",
@@ -4028,6 +4035,7 @@
   "sym": "How do I clean the tumble dryer heat exchanger?",
   "cause": "Lint builds up on the heat exchanger and over time stops it removing moisture, so the dryer takes longer and the result is worse: it should be cleaned several times a month if you use the dryer more than twice a week.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Let the dryer cool down and put an absorbent cloth under the maintenance flap: leftover water may come out.",
    "Open the maintenance flap fully.",
    "Turn both levers towards each other.",
@@ -5095,6 +5103,7 @@
   "sym": "Ex21: a fault in the condensation water pump",
   "cause": "The pump that moves the condensation water has a fault: its plug or wiring is loose or shorted, the pump itself has failed, or the triac that feeds it on the board has failed.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Stop the programme and unplug the dryer.",
    "If your model collects water in a tank, check the tank is not full to the top.",
    "The pump and the triac are a technician's job: book a service centre."
@@ -5104,6 +5113,7 @@
   "sym": "Ex22: condensation water pump detection alarm",
   "cause": "The circuit that detects the condensation pump is not reading correctly, so the dryer treats the pump as not running.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Unplug the dryer and wait a minute.",
    "If the code appears as soon as you start a programme, do not keep retrying it.",
    "The detection circuit is on the board: book a service centre."
@@ -5113,6 +5123,7 @@
   "sym": "Ex45: door closed sensing alarm",
   "cause": "The dryer cannot confirm the door is shut: the door micro-switch is faulty or disconnected, or the main board has a fault.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Check the door is fully closed and no clothes are caught in it.",
    "Open and close the door, then start another programme.",
    "If the code returns, the door switch or the board is at fault: book a service centre."
@@ -5122,6 +5133,7 @@
   "sym": "Ex51: the motor power triac is short-circuited",
   "cause": "The triac that feeds the motor is shorted, usually because of the motor itself, its wiring or the board.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Unplug the dryer straight away and do not run it again.",
    "This is a fault in the motor circuit: do not run the appliance before it is checked.",
    "Book a service centre."
@@ -5131,6 +5143,7 @@
   "sym": "Ex52: the motor thermal cut-out has tripped",
   "cause": "The motor's thermal protection tripped because the motor overheated: a heavy load, faulty wiring, or a faulty motor.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Unplug the dryer and let it cool for an hour.",
    "Reduce the load next cycle and clean the lint filter.",
    "If the code returns with a light load, the motor or the board is at fault: book a service centre."
@@ -5140,6 +5153,7 @@
   "sym": "Ex54: the motor is blocked",
   "cause": "The motor cannot turn: the load is too large, the supply voltage is low, or the drive system is jammed.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Unplug the dryer.",
    "Reduce the load and check that the drum turns freely by hand.",
    "If the drum does not turn freely or the code returns, this is a technician's job: book a service centre."
@@ -5149,6 +5163,7 @@
   "sym": "Ex55: inverter board safety alarm",
   "cause": "The inverter board that drives the motor has logged a safety condition, and the document does not name a single cause for it.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Unplug the dryer and wait two minutes.",
    "If the code comes back, do not run the appliance.",
    "The inverter board is a technician's job: book a service centre."
@@ -5158,6 +5173,7 @@
   "sym": "Ex56: the FCV motor plug is not connected",
   "cause": "The FCV motor plug is not seated properly or its wiring is broken, or the motor windings or the FCV board have a fault.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Unplug the dryer.",
    "If the appliance was moved or taken apart recently, ask a technician to check the plug.",
    "Do not take the dryer apart yourself: book a service centre."
@@ -5167,6 +5183,7 @@
   "sym": "E57: the inverter is drawing too much current",
   "cause": "The inverter is drawing more than 15 A: abnormal motor operation or an overload, faulty motor or inverter wiring, or a faulty board.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Unplug the dryer straight away.",
    "Do not run it again before it is checked.",
    "Book a service centre."
@@ -5176,6 +5193,7 @@
   "sym": "E5H: the input voltage is too low",
   "cause": "The input voltage is below 175 V, so the inverter cannot drive the motor properly.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Unplug the appliance and check that the supply is steady.",
    "If the house runs on an inverter or generator, use the dryer on the mains once the voltage settles.",
    "If the voltage stays low, have the household supply checked; if it is fine and the code stays, the board is at fault: book a service centre."
@@ -10707,6 +10725,7 @@
   "sym": "Code Ex31: The conductivity sensor frequency is high",
   "cause": "The conductivity sensor frequency is higher than the range, and this is the reason for the pump’s triac detection circuit on the main board. This code appears only in diagnostic mode.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Disconnect the electricity.",
    "This code does not belong to the owner - a technician must turn on the diagnostic mode and read it.",
    "Maintenance center."
@@ -10716,6 +10735,7 @@
   "sym": "Code Ex32: The frequency of the conductivity sensor is low",
   "cause": "The frequency of the conductivity sensor is less than the range: The drum is not properly connected electrically, or there is a faulty wire, or the main board is faulty. It appears in the diagnosis only.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Disconnect the electricity.",
    "Do not try to repair it yourself - this is a technical inspection.",
    "Maintenance center."
@@ -10725,6 +10745,7 @@
   "sym": "Code Ex53: The motor’s triac sensor circuit is broken",
   "cause": "The triac sensor circuit that operates the motor is faulty, and the defect is in the main board.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Disconnect the electricity.",
    "If the code returns with every program, do not operate the dryer.",
    "The board is changing - maintenance center."
@@ -10734,6 +10755,7 @@
   "sym": "Code Ex58: The inverter draws a high current (more than 4.5 amps)",
   "cause": "Abnormal motor operation or overload, abnormal behavior of the motor/inverter, or the motor itself.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Disconnect the electricity.",
    "Reduce the amount of wear and run a short program: If the code returns with a light load, then it is not a load.",
    "If the motor or inverter comes back - maintenance center."
@@ -10743,6 +10765,7 @@
   "sym": "Code Ex59: No signal from the alternator",
   "cause": "The board did not receive a rotation signal from the tacho for 3 seconds, so it registered that the motor was not turning.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Disconnect the electricity.",
    "Make sure that the drum is not jammed to prevent rolling.",
    "If the suit is free, the tacho, the motor, or its behavior — maintenance center."
@@ -10752,6 +10775,7 @@
   "sym": "Code Ex5A: Overheating of the inverter heatsink",
   "cause": "The temperature of the cooling heatsink reached 88 degrees: continuous operation, the room temperature is high, or the temperature sensor on the inverter board is cut off.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Disconnect the electricity and let the dryer cool.",
    "Make sure that the dryer is not stuck in a closed place and that the ventilation holes are not blocked.",
    "If the code returns after cooling, inverter — maintenance center."
@@ -10761,6 +10785,7 @@
   "sym": "Code Ex5B: Low FCV supply voltage",
   "cause": "The supply voltage to the FCV board is less than necessary: ​​the supply wire, the main board, or the FCV board.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Disconnect the electricity.",
    "If the electricity in the house is low, turn on the dryer when it is low.",
    "If the code is back and the electricity is fine, the unit is a maintenance center."
@@ -10770,6 +10795,7 @@
   "sym": "Code E5C: The input voltage is high.",
   "cause": "The input voltage is 430 volts, and the inverter is disconnected for protection.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Unplug the dryer from the electricity.",
    "Make sure that the electricity is stable and not on a generator or inverter with the wrong voltage.",
    "If the voltage is fine and the code is back, the board — maintenance center."
@@ -10779,6 +10805,7 @@
   "sym": "Code E5d: Error transferring data between the inverter and the main board",
   "cause": "The data between the inverter board and the main board is not transferred correctly, as the two are not synchronized.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Disconnect the power for a minute and then put it back on.",
    "If the code comes back, do not operate the dryer.",
    "Behavior or board — maintenance center."
@@ -10788,6 +10815,7 @@
   "sym": "Code E5F: The inverter board is unable to start the motor",
   "cause": "The inverter board is unable to start the motor at all, and it is most likely a defect in the board, the motor, or its behavior.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Disconnect the electricity.",
    "Do not run the dryer again before the inspection.",
    "Maintenance center - inverter or motor."
@@ -11519,6 +11547,7 @@
   "sym": "Code E55: Safety alarm in the inverter board",
   "cause": "The inverter board (which operates the motor and compressor) has registered a dangerous condition, and the document does not specify a single cause for it.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Unplug the power and wait two minutes.",
    "If the code appears again, do not operate the dryer.",
    "Inverter board - maintenance center."
@@ -11528,6 +11557,7 @@
   "sym": "Code E5B: The FCV power supply voltage is too low",
   "cause": "The power supply voltage to the FCV board is less than necessary: ​​the supply wire, the main board, or the FCV power supply.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Disconnect the electricity.",
    "If the electricity in the house is low, turn on the dryer when it is low.",
    "If the code is back and the electricity is fine, the unit is a maintenance center."
@@ -11537,6 +11567,7 @@
   "sym": "Code Ex61: Hardware fault in the compressor",
   "cause": "The compressor (heat pump) has a hardware fault, so the cooling cycle is not working properly.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Disconnect the electricity.",
    "Do not run the dryer again before the inspection.",
    "Compressor is a technical job - maintenance center."
@@ -11546,6 +11577,7 @@
   "sym": "Code Ex62: Short in the compressor",
   "cause": "The compressor circuit has a short, usually the compressor itself or its conductor.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Disconnect the electricity immediately.",
    "Do not start the dryer again.",
    "Maintenance center - compressor or conductor."
@@ -11555,6 +11587,7 @@
   "sym": "Code Ex63: Compressor alarm",
   "cause": "The board registered a general compressor alarm (internal protection or abnormal operation).",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Disconnect the electricity and let the dryer cool.",
    "Make sure that the ventilation holes around the dryer are not blocked.",
    "If the code comes back, the compressor — maintenance center."
@@ -11564,6 +11597,7 @@
   "sym": "Ex92 code: The user interface board protocol is not compatible",
   "cause": "The interface board protocol version is not compatible with the main board.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Disconnect the electricity.",
    "This happens after changing a panel or board without the correct program.",
    "We need a technician to calibrate copies - maintenance center."
@@ -11573,6 +11607,7 @@
   "sym": "Ex94 code: checksum error in the settings file",
   "cause": "The device configuration file (CCF) is corrupted or the checksum does not match, the board refuses to set up.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Disconnect the power for a minute and then put it back on.",
    "If the code is back, the settings will need to be re-downloaded at a maintenance center."
   ]
@@ -11581,6 +11616,7 @@
   "sym": "Ex97 code: Missing program in CTF",
   "cause": "The program file (CTF) is missing, so the dryer is unable to complete operation.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Disconnect the electricity.",
    "This is a programming defect, not a usage defect.",
    "I need a technician to re-download the program - maintenance center."
@@ -11590,6 +11626,7 @@
   "sym": "Ex98 code: The inverter board protocol is not compatible",
   "cause": "The inverter board protocol version is not compatible with the main board.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Disconnect the electricity.",
    "Do not operate the dryer until the inspection.",
    "We need a technician to calibrate copies - maintenance center."
@@ -11599,6 +11636,7 @@
   "sym": "Code Ex9E: One or more touch buttons are not working.",
   "cause": "The board found that one or more touch buttons on the interface were unresponsive.",
   "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Disconnect the power for a minute and then put it back on.",
    "Try the buttons one by one and see if one of them does not work.",
    "If the problem persists, contact the interface panel — maintenance center."

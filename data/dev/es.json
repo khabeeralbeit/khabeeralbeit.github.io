@@ -3875,6 +3875,7 @@
   "sym": "La secadora funciona pero no calienta",
   "cause": "Una carga excesiva limita el paso del aire, así que la secadora es menos eficaz, el secado tarda más y se puede sobrecalentar; o la correa está mal y el tambor no gira bien.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Compruebe que hay espacio en el tambor para que el aire circule, y saque ropa si la carga es demasiada.",
    "Gire el tambor con la mano: si gira con algo de resistencia, la correa sigue arrastrando.",
    "Arranque un ciclo y toque el aire de dentro a los treinta segundos.",
@@ -3885,6 +3886,7 @@
   "sym": "La ropa sale húmeda después de un ciclo de secadora",
   "cause": "Una salida de aire atascada: la secadora calienta pero la ropa sigue húmeda; o calor flojo con un ciclo muy largo; o sensores de humedad sucios, y el ciclo termina a los dos minutos con la ropa empapada.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Primero averigüe si hay aire caliente.",
    "Ponga la secadora en Time Dry, desactive Eco Dry, arranque un ciclo y a los 30 segundos abra la puerta y note el aire de dentro.",
    "Si hay algo de calor, el problema es que calienta poco, no que no caliente.",
@@ -3897,6 +3899,7 @@
   "sym": "La luz de limpiar el filtro está encendida",
   "cause": "El filtro de pelusa necesita limpieza, o el filtro está atascado y el condensador también.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Compruebe que el filtro de pelusa está limpio.",
    "Si la luz parpadea al encender la secadora, es el aviso normal de limpiar el filtro antes de cada uso: pulse START y el mensaje desaparece.",
    "Revise el condensador por si está atascado y límpielo.",
@@ -3907,6 +3910,7 @@
   "sym": "La luz de vaciar el depósito de agua está encendida",
   "cause": "El depósito de agua está lleno: una secadora de condensación recoge agua de la ropa, así que el agua acumulada es normal y hay que vaciarla.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Vacíe y limpie el depósito de agua.",
    "Antes de la siguiente carga, revise el tubo de desagüe por si hay fugas.",
    "Si la luz sigue encendida después de vaciarlo, llame al servicio técnico."
@@ -3916,6 +3920,7 @@
   "sym": "Están encendidas la luz del depósito y la del filtro, pero el depósito está vacío y el filtro limpio",
   "cause": "En muchas secadoras de condensación estas dos luces se encienden al final de cada ciclo como recordatorio de revisar el depósito de agua y el filtro; no significa que haya una avería.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Revise el depósito de agua y el filtro al final de cada ciclo como parte del cuidado de la máquina.",
    "Consulte el manual de su modelo para los detalles.",
    "Si las luces siguen encendidas a mitad de ciclo o impiden que arranque, llame al servicio técnico."
@@ -3925,6 +3930,7 @@
   "sym": "¿Cómo limpio el filtro de pelusa?",
   "cause": "La pelusa se acumula en el filtro, corta el paso del aire y alarga el secado, y la acumulación calienta la máquina.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Compruebe que la secadora está completamente fría antes de quitar cualquier pieza.",
    "Si aparece un símbolo de aviso en la pantalla, el filtro necesita limpieza.",
    "Abra la puerta: las piezas del filtro están en la parte delantera del tambor, en la boca de la puerta, y se sacan con facilidad.",
@@ -4084,6 +4090,7 @@
   "sym": "La secadora se para a mitad del programa",
   "cause": "El depósito de agua está lleno (si la secadora no está conectada al desagüe), o la correa de arrastre está dañada o rota y el tambor no gira, o hubo un pico de tensión, o la máquina tiene una avería técnica.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Saque el depósito de agua de su alojamiento arriba a la izquierda y vacíelo, y limpie la pelusa con agua templada si tiene: el depósito se vacía después de cada programa.",
    "Abra la puerta y gire el tambor con la mano: si gira sin ninguna resistencia, la correa está dañada o rota; llame a un servicio técnico autorizado.",
    "Desenchufe la secadora, espere un minuto, vuelva a enchufarla y ponga un programa otra vez: eso resuelve un pico de tensión.",
@@ -4094,6 +4101,7 @@
   "sym": "¿Cómo limpio el intercambiador de calor de la secadora?",
   "cause": "La pelusa se acumula en el intercambiador de calor y con el tiempo le impide quitar la humedad, así que la secadora tarda más y el resultado es peor: hay que limpiarlo varias veces al mes si usa la secadora más de dos veces por semana.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Deje que la secadora se enfríe y ponga un paño absorbente bajo la tapa de mantenimiento: puede salir agua.",
    "Abra la tapa de mantenimiento del todo.",
    "Gire las dos palancas una hacia la otra.",
@@ -5161,6 +5169,7 @@
   "sym": "Ex21: fallo en la bomba de agua de condensación",
   "cause": "La bomba que mueve el agua de condensación tiene un fallo: su conector o cableado está suelto o en cortocircuito, la bomba está averiada, o el triac que la alimenta en la placa ha fallado.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Pare el programa y desenchufe la secadora.",
    "Si su modelo recoge el agua en un depósito, compruebe que no está lleno hasta arriba.",
    "La bomba y el triac son trabajo de un técnico: llame a un servicio técnico."
@@ -5170,6 +5179,7 @@
   "sym": "Ex22: alarma de detección de la bomba de condensación",
   "cause": "El circuito que detecta la bomba de condensación no lee bien, así que la secadora cree que la bomba no funciona.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe la secadora y espere un minuto.",
    "Si el código aparece nada más empezar un programa, no lo repita.",
    "El circuito de detección está en la placa: llame a un servicio técnico."
@@ -5179,6 +5189,7 @@
   "sym": "Ex45: alarma de detección de puerta cerrada",
   "cause": "La secadora no confirma que la puerta está cerrada: el microinterruptor de la puerta está averiado o desconectado, o la placa principal tiene un fallo.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Compruebe que la puerta está del todo cerrada y que no hay ropa atrapada.",
    "Abra y cierre la puerta y ponga otro programa.",
    "Si el código vuelve, el interruptor de la puerta o la placa están averiados: llame a un servicio técnico."
@@ -5188,6 +5199,7 @@
   "sym": "Ex51: el triac de potencia del motor está en cortocircuito",
   "cause": "El triac que alimenta el motor está en cortocircuito, normalmente por el motor, su cableado o la placa.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe la secadora de inmediato y no la ponga otra vez.",
    "Es un fallo del circuito del motor: no use el aparato antes de revisarlo.",
    "Llame a un servicio técnico."
@@ -5197,6 +5209,7 @@
   "sym": "Ex52: ha saltado la protección térmica del motor",
   "cause": "La protección térmica del motor saltó porque el motor se calentó: carga grande, cableado defectuoso o motor averiado.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe la secadora y déjela enfriar una hora.",
    "Reduzca la carga en el siguiente ciclo y limpie el filtro de pelusa.",
    "Si el código vuelve con poca ropa, el motor o la placa están averiados: llame a un servicio técnico."
@@ -5206,6 +5219,7 @@
   "sym": "Ex54: el motor está bloqueado",
   "cause": "El motor no puede girar: la carga es demasiado grande, la tensión es baja o el sistema de arrastre está agarrotado.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe la secadora.",
    "Reduzca la carga y compruebe que el tambor gira libre con la mano.",
    "Si el tambor no gira libre o el código vuelve, es trabajo de un técnico: llame a un servicio técnico."
@@ -5215,6 +5229,7 @@
   "sym": "Ex55: alarma de seguridad de la placa inversora",
   "cause": "La placa inversora que mueve el motor ha registrado una condición de seguridad, y el documento no da una sola causa.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe la secadora y espere dos minutos.",
    "Si el código vuelve, no use el aparato.",
    "La placa inversora es trabajo de un técnico: llame a un servicio técnico."
@@ -5224,6 +5239,7 @@
   "sym": "Ex56: el conector del motor FCV no está conectado",
   "cause": "El conector del motor FCV no está bien asentado o su cableado está roto, o los devanados del motor o la placa FCV tienen un fallo.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe la secadora.",
    "Si el aparato se movió o se desmontó hace poco, pida a un técnico que revise el conector.",
    "No desmonte la secadora usted mismo: llame a un servicio técnico."
@@ -5233,6 +5249,7 @@
   "sym": "E57: el inversor consume demasiada corriente",
   "cause": "El inversor consume más de 15 A: funcionamiento anormal del motor o sobrecarga, cableado del motor o del inversor defectuoso, o placa averiada.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe la secadora de inmediato.",
    "No la ponga otra vez antes de revisarla.",
    "Llame a un servicio técnico."
@@ -5242,6 +5259,7 @@
   "sym": "E5H: la tensión de entrada es demasiado baja",
   "cause": "La tensión de entrada está por debajo de 175 V, así que el inversor no puede mover el motor bien.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe el aparato y compruebe que la red es estable.",
    "Si la casa va con inversor o generador, use la secadora en la red cuando la tensión se estabilice.",
    "Si la tensión sigue baja, haga revisar la instalación; si es correcta y el código sigue, la placa está averiada: llame a un servicio técnico."
@@ -10705,6 +10723,7 @@
   "sym": "Código Ex31: La frecuencia del sensor de conductividad es alta",
   "cause": "La frecuencia del sensor de conductividad es superior al rango, y esta es la razón del circuito de detección triac de la bomba en el tablero principal. Este código aparece sólo en modo de diagnóstico.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "Este código no pertenece al propietario; un técnico debe activar el modo de diagnóstico y leerlo.",
    "Centro de mantenimiento."
@@ -10714,6 +10733,7 @@
   "sym": "Código Ex32: La frecuencia del sensor de conductividad es baja",
   "cause": "La frecuencia del sensor de conductividad es menor que el rango: El tambor no está conectado eléctricamente correctamente, hay un cable defectuoso o la placa principal está defectuosa. Aparece sólo en el diagnóstico.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "No intente repararlo usted mismo; se trata de una inspección técnica.",
    "Centro de mantenimiento."
@@ -10723,6 +10743,7 @@
   "sym": "Código Ex53: El circuito del sensor triac del motor está roto",
   "cause": "El circuito del sensor triac que opera el motor está defectuoso y el defecto está en la placa principal.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "Si el código regresa con cada programa, no opere la secadora.",
    "El tablero está cambiando - centro de mantenimiento."
@@ -10732,6 +10753,7 @@
   "sym": "Código Ex58: El inversor consume una corriente alta (más de 4,5 amperios)",
   "cause": "Funcionamiento anormal del motor o sobrecarga, comportamiento anormal del motor/inversor o del motor mismo.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "Reduzca la cantidad de desgaste y ejecute un programa corto: si el código regresa con una carga ligera, entonces no es una carga.",
    "Si el motor o inversor regresa - centro de mantenimiento."
@@ -10741,6 +10763,7 @@
   "sym": "Código Ex59: No hay señal del alternador",
   "cause": "La placa no recibió una señal de rotación del tacómetro durante 3 segundos, por lo que registró que el motor no giraba.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "Asegúrese de que el tambor no esté atascado para evitar que ruede.",
    "Si el traje está libre, el tacómetro, el motor o su comportamiento — centro de mantenimiento."
@@ -10750,6 +10773,7 @@
   "sym": "Código Ex5A: Sobrecalentamiento del disipador de calor del inversor",
   "cause": "La temperatura del disipador de calor de enfriamiento alcanzó los 88 grados: funcionamiento continuo, la temperatura ambiente es alta o el sensor de temperatura en la placa del inversor está cortado.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad y deje que la secadora se enfríe.",
    "Asegúrese de que la secadora no esté atrapada en un lugar cerrado y que los orificios de ventilación no estén bloqueados.",
    "Si el código regresa después del enfriamiento, inversor: centro de mantenimiento."
@@ -10759,6 +10783,7 @@
   "sym": "Código Ex5B: Bajo voltaje de suministro de FCV",
   "cause": "El voltaje de suministro a la placa FCV es menor de lo necesario: el cable de alimentación, la placa principal o la placa FCV.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "Si la electricidad en la casa es baja, encienda la secadora cuando esté baja.",
    "Si el código vuelve y la electricidad está bien, la unidad es un centro de mantenimiento."
@@ -10768,6 +10793,7 @@
   "sym": "Código E5C: El voltaje de entrada es alto.",
   "cause": "El voltaje de entrada es de 430 voltios y el inversor está desconectado por motivos de protección.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe la secadora de la electricidad.",
    "Asegúrese de que la electricidad sea estable y no de un generador o inversor con el voltaje incorrecto.",
    "Si el voltaje está bien y el código vuelve, la placa — centro de mantenimiento."
@@ -10777,6 +10803,7 @@
   "sym": "Código E5d: Error al transferir datos entre el inversor y la placa principal",
   "cause": "Los datos entre la placa del inversor y la placa principal no se transfieren correctamente, ya que los dos no están sincronizados.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la energía por un minuto y luego vuelva a encenderla.",
    "Si el código vuelve a aparecer, no opere la secadora.",
    "Comportamiento o junta directiva — centro de mantenimiento."
@@ -10786,6 +10813,7 @@
   "sym": "Código E5F: La placa del inversor no puede arrancar el motor",
   "cause": "La placa del inversor no puede arrancar el motor en absoluto y lo más probable es que sea un defecto en la placa, el motor o su comportamiento.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "No vuelva a hacer funcionar la secadora antes de la inspección.",
    "Centro de mantenimiento - inversor o motor."
@@ -11517,6 +11545,7 @@
   "sym": "Código E55: Alarma de seguridad en el tablero inversor",
   "cause": "El tablero inversor (que opera el motor y el compresor) ha registrado una condición peligrosa y el documento no especifica una sola causa para ello.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe la alimentación y espere dos minutos.",
    "Si el código aparece nuevamente, no opere la secadora.",
    "Tablero inversor - centro de mantenimiento."
@@ -11526,6 +11555,7 @@
   "sym": "Código E5B: El voltaje de la fuente de alimentación FCV es demasiado bajo",
   "cause": "El voltaje de la fuente de alimentación a la placa FCV es menor de lo necesario: el cable de alimentación, la placa principal o la fuente de alimentación FCV.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "Si la electricidad en la casa es baja, encienda la secadora cuando esté baja.",
    "Si el código vuelve y la electricidad está bien, la unidad es un centro de mantenimiento."
@@ -11535,6 +11565,7 @@
   "sym": "Código Ex61: Falla de hardware en el compresor",
   "cause": "El compresor (bomba de calor) tiene una falla de hardware, por lo que el ciclo de enfriamiento no funciona correctamente.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "No vuelva a hacer funcionar la secadora antes de la inspección.",
    "El compresor es un trabajo técnico - centro de mantenimiento."
@@ -11544,6 +11575,7 @@
   "sym": "Código Ex62: Corto en el compresor",
   "cause": "El circuito del compresor tiene un cortocircuito, generalmente el propio compresor o su conductor.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad inmediatamente.",
    "No vuelva a encender la secadora.",
    "Centro de mantenimiento - compresor o conductor."
@@ -11553,6 +11585,7 @@
   "sym": "Código Ex63: Alarma del compresor",
   "cause": "La placa registró una alarma general del compresor (protección interna o funcionamiento anormal).",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad y deje que la secadora se enfríe.",
    "Asegúrese de que los orificios de ventilación alrededor de la secadora no estén bloqueados.",
    "Si el código vuelve, el compresor — centro de mantenimiento."
@@ -11562,6 +11595,7 @@
   "sym": "Código Ex92: El protocolo de la placa de interfaz de usuario no es compatible",
   "cause": "La versión del protocolo de la placa de interfaz no es compatible con la placa principal.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "Esto sucede después de cambiar un panel o placa sin el programa correcto.",
    "Necesitamos un técnico para calibrar copias - centro de mantenimiento."
@@ -11571,6 +11605,7 @@
   "sym": "Código Ex94: error de suma de verificación en el archivo de configuración",
   "cause": "El archivo de configuración del dispositivo (CCF) está dañado o la suma de verificación no coincide, la placa se niega a configurar.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la energía por un minuto y luego vuelva a encenderla.",
    "Si el código vuelve, será necesario volver a descargar la configuración en un centro de mantenimiento."
   ]
@@ -11579,6 +11614,7 @@
   "sym": "Código Ex97: Falta programa en CTF",
   "cause": "Falta el archivo de programa (CTF), por lo que la secadora no puede completar la operación.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "Este es un defecto de programación, no un defecto de uso.",
    "Necesito que un técnico vuelva a descargar el programa - centro de mantenimiento."
@@ -11588,6 +11624,7 @@
   "sym": "Código Ex98: El protocolo de la placa del inversor no es compatible",
   "cause": "La versión del protocolo de la placa del inversor no es compatible con la placa principal.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "No opere la secadora hasta la inspección.",
    "Necesitamos un técnico para calibrar copias - centro de mantenimiento."
@@ -11597,6 +11634,7 @@
   "sym": "Código Ex9E: Uno o más botones táctiles no funcionan.",
   "cause": "La placa descubrió que uno o más botones táctiles de la interfaz no respondían.",
   "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la energía por un minuto y luego vuelva a encenderla.",
    "Pruebe los botones uno por uno y vea si alguno de ellos no funciona.",
    "Si el problema persiste, comuníquese con el panel de interfaz — centro de mantenimiento."

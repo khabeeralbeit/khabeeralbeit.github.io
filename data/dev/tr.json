@@ -3809,6 +3809,7 @@
   "sym": "Kurutma makinesi çalışıyor ama ısıtmıyor",
   "cause": "Aşırı dolu tambur hava akışını kısıtlar; makine daha verimsiz olur, kurutma uzar ve aşırı ısınabilir; ya da tahrik kayışı sorunludur ve tambur düzgün dönmez.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Havanın dolaşması için tamburda boşluk olduğundan emin olun, yük fazlaysa bir kısmını çıkarın.",
    "Tamburu elle çevirin: bir miktar dirençle dönüyorsa kayış hâlâ tahrik ediyor demektir.",
    "Bir program çalıştırın ve yarım dakika sonra içerideki havayı kontrol edin.",
@@ -3819,6 +3820,7 @@
   "sym": "Kurutma programından sonra çamaşır nemli çıkıyor",
   "cause": "Hava çıkışı (vent) tıkalı: makine ısıtıyor ama çamaşır nemli kalıyor; ya da ısı zayıf ve program çok uzun; ya da nem sensörleri kirli olduğu için program iki dakikada bitiyor ve çamaşır sırılsıklam.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Önce hiç sıcak hava var mı onu belirleyin.",
    "Makineyi Time Dry'a alın, Eco Dry'ı kapatın, bir program başlatın ve 30 saniye sonra kapağı açıp içerideki havayı hissedin.",
    "Hafif bir sıcaklık varsa sorun ısıtmamada değil, ısının yetersizliğindedir.",
@@ -3831,6 +3833,7 @@
   "sym": "Filtre temizle lambası yanıyor",
   "cause": "Hav filtresi temizlenmeli, ya da filtre tıkalı ve kondenser de tıkalı.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Hav filtresinin temiz olduğundan emin olun.",
    "Lamba makineyi ilk açtığınızda yanıp sönüyorsa bu, her kullanımdan önce filtreyi temizleme hatırlatmasıdır: START'a basın, mesaj kaybolur.",
    "Kondenseri tıkalı olabileceği için kontrol edin ve temizleyin.",
@@ -3841,6 +3844,7 @@
   "sym": "Su haznesini boşalt lambası yanıyor",
   "cause": "Su haznesi dolu: yoğuşmalı kurutma makinesi çamaşırdan su toplar, bu yüzden su birikmesi normaldir ve boşaltılması gerekir.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Su haznesini boşaltın ve temizleyin.",
    "Bir sonraki yükten önce tahliye hortumunu sızıntı açısından kontrol edin.",
    "Boşalttıktan sonra lamba yanmaya devam ederse servisi arayın."
@@ -3850,6 +3854,7 @@
   "sym": "Hazne ve filtre lambaları ikisi de yanıyor ama hazne boş ve filtre temiz",
   "cause": "Birçok yoğuşmalı kurutma makinesinde bu iki lamba her programın sonunda su haznesini ve filtreyi kontrol etme hatırlatması olarak yanar; arıza olduğu anlamına gelmez.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Makinenin bakımının bir parçası olarak her programın sonunda su haznesini ve filtreyi kontrol edin.",
    "Ayrıntılar için modelinizin kılavuzuna bakın.",
    "Lambalar programın ortasında yanmaya devam eder ya da makinenin çalışmasını engellerse servisi arayın."
@@ -3859,6 +3864,7 @@
   "sym": "Hav filtresi nasıl temizlenir?",
   "cause": "Hav filtrede birikir, hava akışını keser ve kurutmayı uzatır; birikim makineyi ısıtır.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Herhangi bir parçayı çıkarmadan önce makinenin tamamen soğuduğundan emin olun.",
    "Ekranda uyarı simgesi görünüyorsa filtre temizlenmelidir.",
    "Kurutma makinesinin kapağını açın: filtre parçaları tamburun önünde, kapak ağzındadır ve kolayca çıkar.",
@@ -4018,6 +4024,7 @@
   "sym": "Kurutma makinesi programın ortasında duruyor",
   "cause": "Su haznesi dolu (makine gidere bağlı değilse), ya da tahrik kayışı hasarlı veya kopmuş ve kazan dönmüyor, ya da elektrik dalgalanması oldu, ya da makinede teknik bir arıza var.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Su haznesini sol üstteki yuvasından çekip boşaltın, tüy varsa ılık suyla temizleyin: hazne her programdan sonra boşaltılır.",
    "Kapağı açın ve kazanı elinizle çevirin: hiç direnç olmadan dönüyorsa kayış hasarlı veya kopmuştur: yetkili servisi arayın.",
    "Makinenin fişini çekin, bir dakika bekleyin, tekrar takın ve bir program çalıştırın: bu elektrik dalgalanmasını giderir.",
@@ -4028,6 +4035,7 @@
   "sym": "Kurutma makinesinin ısı eşanjörünü nasıl temizlerim?",
   "cause": "Isı eşanjöründe tüy birikir ve zamanla nemi atmasını engeller; bu yüzden kurutma uzar ve sonuç kötüleşir: haftada ikiden fazla kullanıyorsanız ayda birkaç kez temizlenmelidir.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Makinenin soğumasını bekleyin ve bakım kapağının altına emici bir bez koyun: kalan su akabilir.",
    "Bakım kapağını tamamen açın.",
    "İki kolu birbirine doğru çevirin.",
@@ -5163,6 +5171,7 @@
   "sym": "Ex21: yoğuşma suyu pompasında arıza",
   "cause": "Yoğuşma suyunu taşıyan pompa arızalı: soketi veya kablosu gevşek ya da kısa devre, pompa bozuk, ya da karttaki besleme triyakı arızalı.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Programı durdurun ve kurutma makinesinin fişini çekin.",
    "Modeliniz suyu hazneye topluyorsa haznenin ağzına kadar dolu olmadığını kontrol edin.",
    "Pompa ve triyak teknisyen işi: servisi arayın."
@@ -5172,6 +5181,7 @@
   "sym": "Ex22: yoğuşma pompası algılama alarmı",
   "cause": "Yoğuşma pompasını algılayan devre doğru okumuyor, bu yüzden makine pompayı çalışmıyor sanıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Fişi çekin ve bir dakika bekleyin.",
    "Kod program başlar başlamaz çıkıyorsa tekrar tekrar denemeyin.",
    "Algılama devresi karttadır: servisi arayın."
@@ -5181,6 +5191,7 @@
   "sym": "Ex45: kapı kapalı algılama alarmı",
   "cause": "Makine kapının kapalı olduğunu doğrulayamıyor: kapı mikro anahtarı arızalı ya da bağlı değil, veya ana kartta arıza var.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kapının tam kapalı olduğunu ve kapıya çamaşır sıkışmadığını kontrol edin.",
    "Kapağı açıp kapatın ve başka bir program çalıştırın.",
    "Kod geri gelirse kapı anahtarı veya kart arızalı: servisi arayın."
@@ -5190,6 +5201,7 @@
   "sym": "Ex51: motor güç triyakı kısa devre",
   "cause": "Motoru besleyen triyak kısa devre; genelde motor, kabloları veya kart neden olur.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Fişi hemen çekin ve makineyi bir daha çalıştırmayın.",
    "Bu motor devresinde bir arıza: kontrol edilmeden çalıştırmayın.",
    "Servisi arayın."
@@ -5199,6 +5211,7 @@
   "sym": "Ex52: motor termik koruması devreye girdi",
   "cause": "Motor aşırı ısındığı için termik koruma attı: büyük yük, hatalı kablolama veya arızalı motor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Fişi çekin ve bir saat soğumasını bekleyin.",
    "Sonraki yıkamada yükü azaltın ve hav filtresini temizleyin.",
    "Az yükle de kod geliyorsa motor veya kart arızalı: servisi arayın."
@@ -5208,6 +5221,7 @@
   "sym": "Ex54: motor kilitli",
   "cause": "Motor dönemiyor: yük çok büyük, şebeke gerilimi düşük veya tahrik sistemi sıkışmış.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Fişi çekin.",
    "Yükü azaltın ve tamburun elle serbest döndüğünü kontrol edin.",
    "Tambur serbest dönmüyorsa veya kod geri geliyorsa teknisyen işi: servisi arayın."
@@ -5217,6 +5231,7 @@
   "sym": "Ex55: invertör kartı güvenlik alarmı",
   "cause": "Motoru süren invertör kartı bir güvenlik durumu kaydetti; belge tek bir neden vermiyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Fişi çekin ve iki dakika bekleyin.",
    "Kod geri gelirse makineyi çalıştırmayın.",
    "İnvertör kartı teknisyen işi: servisi arayın."
@@ -5226,6 +5241,7 @@
   "sym": "Ex56: FCV motor soketi takılı değil",
   "cause": "FCV motor soketi yerine oturmamış veya kablosu kopuk, ya da motor sargıları veya FCV kartı arızalı.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Fişi çekin.",
    "Makine yakında taşındıysa veya söküldüyse soketi bir teknisyen kontrol etsin.",
    "Makineyi kendiniz sökmeyin: servisi arayın."
@@ -5235,6 +5251,7 @@
   "sym": "E57: invertör aşırı akım çekiyor",
   "cause": "İnvertör 15 A'dan fazla çekiyor: anormal motor çalışması veya aşırı yük, motor/invertör kablosu arızalı ya da kart arızalı.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Fişi hemen çekin.",
    "Kontrol edilmeden tekrar çalıştırmayın.",
    "Servisi arayın."
@@ -5244,6 +5261,7 @@
   "sym": "E5H: giriş gerilimi çok düşük",
   "cause": "Giriş gerilimi 175 V'un altında, bu yüzden invertör motoru düzgün süremiyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Fişi çekin ve şebekenin sabit olduğunu kontrol edin.",
    "Evde invertör veya jeneratör varsa gerilim oturunca makineyi şebekede kullanın.",
    "Gerilim sürekli düşükse tesisatı kontrol ettirin; gerilim iyiyse ve kod kalıyorsa kart arızalı: servisi arayın."
@@ -10707,6 +10725,7 @@
   "sym": "Code Ex31: İletkenlik sensörü frekansı yüksek",
   "cause": "İletkenlik sensörü frekansı aralıktan yüksek ve pompanın ana karttaki triyak algılama devresinin nedeni budur. Bu kod yalnızca teşhis modunda görünür.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Bu kod sahibine ait değildir - bir teknisyenin teşhis modunu açması ve okuması gerekir.",
    "Bakım merkezi."
@@ -10716,6 +10735,7 @@
   "sym": "Kod Ex32: İletkenlik sensörünün frekansı düşük",
   "cause": "İletkenlik sensörünün frekansı aralıktan az: Tambur elektriksel olarak düzgün bağlanmamış veya hatalı bir kablo var veya ana kart arızalı. Sadece tanıda görünür.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Kendiniz tamir etmeye çalışmayın; bu teknik bir incelemedir.",
    "Bakım merkezi."
@@ -10725,6 +10745,7 @@
   "sym": "Code Ex53: Motorun triyak sensör devresi bozuk",
   "cause": "Motoru çalıştıran triyak sensör devresi arızalı, arıza ana kartta.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Her programda kod geri geliyorsa kurutma makinesini çalıştırmayın.",
    "Kart değişiyor - bakım merkezi."
@@ -10734,6 +10755,7 @@
   "sym": "Kod Ex58: İnvertör yüksek akım çekiyor (4,5 amperden fazla)",
   "cause": "Anormal motor çalışması veya aşırı yük, motor/invertörün veya motorun kendisinin anormal davranışı.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Aşınma miktarını azaltın ve kısa bir program çalıştırın: Kod hafif bir yükle geri dönüyorsa bu bir yük değildir.",
    "Motor veya invertör geri gelirse - bakım merkezi."
@@ -10743,6 +10765,7 @@
   "sym": "Kod Ex59: Alternatörden sinyal yok",
   "cause": "Kart, takodan 3 saniye boyunca dönüş sinyali almadı, bu nedenle motorun dönmediğini kaydetti.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Yuvarlanmayı önlemek için tamburun sıkışmadığından emin olun.",
    "Elbise boşsa, tako, motor veya davranışı — bakım merkezi."
@@ -10752,6 +10775,7 @@
   "sym": "Kod Ex5A: İnverter soğutucusunun aşırı ısınması",
   "cause": "Soğutma soğutucusunun sıcaklığı 88 dereceye ulaştı: sürekli çalışma, oda sıcaklığı yüksek veya invertör kartındaki sıcaklık sensörü kesilmiş.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektrik bağlantısını kesin ve kurutma makinesinin soğumasını bekleyin.",
    "Kurutma makinesinin kapalı bir yere sıkışmadığından ve havalandırma deliklerinin tıkalı olmadığından emin olun.",
    "Soğuduktan sonra kod geri dönerse, invertör — bakım merkezi."
@@ -10761,6 +10785,7 @@
   "sym": "Kod Ex5B: Düşük FCV besleme voltajı",
   "cause": "FCV kartına giden besleme voltajı gerekenden düşük: besleme kablosu, ana kart veya FCV kartı.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Evin elektriği zayıfsa, kurutma makinesini düşük olduğunda açın.",
    "Kod geri geldiyse ve elektrik iyiyse, ünite bir bakım merkezidir."
@@ -10770,6 +10795,7 @@
   "sym": "Kod E5C: Giriş voltajı yüksek.",
   "cause": "Giriş voltajı 430 volttur ve koruma amacıyla invertörün bağlantısı kesilmiştir.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kurutma makinesinin fişini elektrikten çekin.",
    "Elektriğin stabil olduğundan ve yanlış voltajdaki jeneratör veya invertörde olmadığından emin olun.",
    "Voltaj iyiyse ve kod geri geldiyse, kart bakım merkezidir."
@@ -10779,6 +10805,7 @@
   "sym": "Kod E5d: İnvertör ile ana kart arasında veri aktarımında hata",
   "cause": "İnverter kartı ile ana kart arasındaki veriler, ikisi senkronize olmadığından doğru şekilde aktarılmıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Gücü bir dakikalığına kesin ve ardından tekrar açın.",
    "Kod geri gelirse kurutma makinesini çalıştırmayın.",
    "Davranış veya yönetim kurulu — bakım merkezi."
@@ -10788,6 +10815,7 @@
   "sym": "Kod E5F: İnverter kartı motoru başlatamıyor",
   "cause": "İnverter kartı motoru hiç başlatamıyor ve bu büyük olasılıkla kartta, motorda veya davranışında bir kusurdur.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Kontrolden önce kurutucuyu tekrar çalıştırmayın.",
    "Bakım merkezi - invertör veya motor."
@@ -11519,6 +11547,7 @@
   "sym": "Kod E55: İnvertör panosunda güvenlik alarmı",
   "cause": "İnverter kartı (motoru ve kompresörü çalıştıran) tehlikeli bir durum kaydetti ve belge bunun için tek bir neden belirtmiyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Gücü çıkarın ve iki dakika bekleyin.",
    "Kod tekrar belirirse kurutma makinesini çalıştırmayın.",
    "İnvertör panosu - bakım merkezi."
@@ -11528,6 +11557,7 @@
   "sym": "Kod E5B: FCV güç kaynağı voltajı çok düşük",
   "cause": "FCV kartına giden güç kaynağı voltajı gerekenden düşük: besleme kablosu, ana kart veya FCV güç kaynağı.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Evin elektriği zayıfsa, kurutma makinesini düşük olduğunda açın.",
    "Kod geri geldiyse ve elektrik iyiyse, ünite bir bakım merkezidir."
@@ -11537,6 +11567,7 @@
   "sym": "Kod Ex61: Kompresörde donanım hatası",
   "cause": "Kompresörde (ısı pompası) bir donanım hatası var, dolayısıyla soğutma döngüsü düzgün çalışmıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Kontrolden önce kurutucuyu tekrar çalıştırmayın.",
    "Kompresör teknik bir iş – bakım merkezidir."
@@ -11546,6 +11577,7 @@
   "sym": "Kod Ex62: Kompresörde kısa devre",
   "cause": "Kompresör devresinde, genellikle kompresörün kendisinde veya iletkeninde kısa devre vardır.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Derhal elektriği kesin.",
    "Kurutucuyu tekrar çalıştırmayın.",
    "Bakım merkezi - kompresör veya iletken."
@@ -11555,6 +11587,7 @@
   "sym": "Kod Ex63: Kompresör alarmı",
   "cause": "Kart genel bir kompresör alarmı kaydetti (dahili koruma veya anormal çalışma).",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektrik bağlantısını kesin ve kurutma makinesinin soğumasını bekleyin.",
    "Kurutma makinesinin etrafındaki havalandırma deliklerinin kapalı olmadığından emin olun.",
    "Kod geri gelirse kompresör — bakım merkezi."
@@ -11564,6 +11597,7 @@
   "sym": "Ex92 kodu: Kullanıcı arayüz kartı protokolü uyumlu değil",
   "cause": "Arayüz kartı protokol sürümü ana kartla uyumlu değil.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Bu, doğru program olmadan bir panel veya kart değiştirildiğinde meydana gelir.",
    "Kopyaları kalibre etmek için bir teknisyene ihtiyacımız var - bakım merkezi."
@@ -11573,6 +11607,7 @@
   "sym": "Ex94 kodu: ayarlar dosyasında sağlama toplamı hatası",
   "cause": "Cihaz konfigürasyon dosyası (CCF) bozuk veya sağlama toplamı eşleşmiyor, kart kurulumu reddediyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Gücü bir dakikalığına kesin ve ardından tekrar açın.",
    "Kod geri gelirse ayarların bir bakım merkezinde yeniden indirilmesi gerekecektir."
   ]
@@ -11581,6 +11616,7 @@
   "sym": "Ex97 kodu: CTF'de eksik program",
   "cause": "Program dosyası (CTF) eksik, dolayısıyla kurutucu işlemi tamamlayamıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Bu bir kullanım hatası değil, programlama hatasıdır.",
    "Programı yeniden indirmek için bir teknisyene ihtiyacım var - bakım merkezi."
@@ -11590,6 +11626,7 @@
   "sym": "Ex98 kodu: İnverter kartı protokolü uyumlu değil",
   "cause": "İnverter kartı protokol sürümü ana kart ile uyumlu değil.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Kontrole kadar kurutma makinesini çalıştırmayın.",
    "Kopyaları kalibre etmek için bir teknisyene ihtiyacımız var - bakım merkezi."
@@ -11599,6 +11636,7 @@
   "sym": "Kod Ex9E: Bir veya daha fazla dokunmatik düğme çalışmıyor.",
   "cause": "Kart, arayüzdeki bir veya daha fazla dokunmatik düğmenin yanıt vermediğini tespit etti.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Gücü bir dakikalığına kesin ve ardından tekrar açın.",
    "Düğmeleri tek tek deneyin ve herhangi birinin çalışıp çalışmadığını görün.",
    "Sorun devam ederse arayüz paneli bakım merkeziyle iletişime geçin."
