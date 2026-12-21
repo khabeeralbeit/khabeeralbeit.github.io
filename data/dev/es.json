@@ -14299,5 +14299,38 @@
    "Prueba con otro dispositivo en el mismo enchufe: Si tampoco funciona, el problema está en la conexión eléctrica y esto es una obra eléctrica.",
    "Desenchufe la lavadora por un minuto y regrésela. Si el código es válido con la electricidad adecuada, llame al mantenimiento de LG."
   ]
+ },
+ "f7c2fb20f1": {
+  "sym": "Códigos E1, E2 y E3 en aire acondicionado Unionaire: Sensores",
+  "cause": "Estos códigos consultan un sensor que no funciona: sensor de temperatura ambiente E1 (unidad interior), sensor del evaporador E2 dentro de la unidad interior, sensor de unidad exterior E3. La luz POWER parpadea como sistema de diagnóstico.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Cuente los destellos de la lámpara POWER: E1 = POWER parpadeando solo, E2 = POWER + SLEEP parpadeando juntos, E3 = POWER parpadeando solo (diferenciados por el código mostrado o por un número).",
+   "Desenchufe el aire acondicionado y apague su disyuntor antes de cualquier inspección.",
+   "Asegúrese de que el sensor esté instalado en su lugar y que sus cables estén conectados y no rotos; estos sensores pueden dañarse o sus cables pueden soltarse.",
+   "Si el cable está intacto y el código es bueno, un técnico en aire acondicionado debe reemplazar el sensor."
+  ]
+ },
+ "808b72de9c": {
+  "sym": "Código E4 en aire acondicionado Unionaire: El compresor está desconectado",
+  "cause": "E4 significa que el compresor está desconectado: el dispositivo desconecta el compresor para protegerlo de una sobrecarga o corriente alta. La luz ENERGÍA + REFRIGERACIÓN parpadea.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe el aire acondicionado, apague el disyuntor y espere al menos 10 minutos antes de intentar encenderlo nuevamente.",
+   "Limpie los filtros de aire y asegúrese de que la salida de aire no esté bloqueada; la obstrucción aumenta la carga sobre el compresor.",
+   "Asegúrese de que la electricidad sea estable (girando u oscilando): la fluctuación hace que el compresor se desconecte.",
+   "Si el código vuelve después de limpiar y esperar, el compresor o su circuito de funcionamiento necesita un técnico; no intente arrancarlo a la fuerza."
+  ]
+ },
+ "043ec2a9fd": {
+  "sym": "Código E5 en aire acondicionado Unionaire: La refrigeración es débil.",
+  "cause": "E5 significa que el evaporador no está funcionando al nivel requerido. Las razones mencionadas por las fuentes: deficiencia de freón, filtros de aire obstruidos, salida de aire obstruida en la unidad interior, sensor del evaporador sobrecalentado o un problema con el suministro eléctrico.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe el aire acondicionado y limpie los filtros de aire: esto es lo primero y más barato.",
+   "Asegúrese de que la salida de aire de la unidad interior no esté bloqueada (cortinas o muebles frente a ella).",
+   "Asegúrese de que la electricidad sea estable.",
+   "Si los filtros están limpios y el aire está bien y el código es bueno, esto significa una deficiencia de freón o un sensor de desbordamiento; necesita un técnico en aire acondicionado y no intente suministrar freón usted mismo."
+  ]
  }
 }

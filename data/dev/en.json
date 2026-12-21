@@ -14301,5 +14301,38 @@
    "Try another device in the same socket: If it does not work either, the problem is in the electrical connection and this is an electrical work.",
    "Unplug the washing machine for a minute and return it. If the code is valid with proper electricity, call LG maintenance."
   ]
+ },
+ "f7c2fb20f1": {
+  "sym": "E1, E2, and E3 codes in Unionaire air conditioning: Sensors",
+  "cause": "These codes consult a non-working sensor: E1 room temperature sensor (indoor unit), E2 evaporator sensor inside the indoor unit, E3 outdoor unit sensor. The POWER light flashes as a diagnostic system.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Count the flashes on the POWER lamp: E1 = POWER flashing alone, E2 = POWER + SLEEP flashing together, E3 = POWER flashing alone (differentiated by the code shown or by number).",
+   "Unplug the air conditioner and turn off its circuit breaker before any inspection.",
+   "Make sure that the sensor is installed in place and its wires are connected and not broken - these sensors may be damaged or their wires may come loose.",
+   "If the wire is intact and the code is good, the sensor needs to be replaced by an air conditioning technician."
+  ]
+ },
+ "808b72de9c": {
+  "sym": "Code E4 in Unionaire air conditioning: The compressor is disconnected",
+  "cause": "E4 means that the compressor is disconnected - the device disconnects the compressor to protect it from an overload or high current. The POWER + COOLING light is flashing.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the air conditioner, turn off the circuit breaker, and wait at least 10 minutes before trying to turn it on again.",
+   "Clean the air filters and make sure that the air outlet is not blocked - the blockage increases the load on the compressor.",
+   "Make sure that the electricity is stable (rotating or oscillating) - the fluctuation causes the compressor to disconnect.",
+   "If the code comes back after cleaning and waiting, the compressor or its operating circuit needs a technician - do not try to start it by force."
+  ]
+ },
+ "043ec2a9fd": {
+  "sym": "Code E5 in Unionaire air conditioning: The cooling is weak.",
+  "cause": "E5 means that the evaporator is not operating at the required level. The reasons mentioned by the sources: Freon deficiency, clogged air filters, clogged air outlet in the indoor unit, overheated evaporator sensor, or a problem with the electrical supply.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the air conditioner, and clean the air filters - this is the first and cheapest thing.",
+   "Make sure that the air outlet in the indoor unit is not blocked (curtains or furniture in front of it).",
+   "Make sure that the electricity is stable.",
+   "If the filters are clean and the air is fine and the code is good, this means a Freon deficiency or an overflow sensor - you need an air conditioning technician, and do not try to supply Freon yourself."
+  ]
  }
 }

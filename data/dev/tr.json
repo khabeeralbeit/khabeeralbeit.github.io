@@ -14301,5 +14301,38 @@
    "Aynı prizde başka bir cihaz deneyin: O da çalışmıyorsa sorun elektrik bağlantısındadır ve bu bir elektrik işidir.",
    "Çamaşır makinesinin fişini bir dakikalığına prizden çekin ve geri koyun. Kod uygun elektrikle geçerliyse LG bakımını arayın."
   ]
+ },
+ "f7c2fb20f1": {
+  "sym": "Unionaire klimasında E1, E2 ve E3 kodları: Sensörler",
+  "cause": "Bu kodlar çalışmayan bir sensöre başvurur: E1 oda sıcaklık sensörü (iç ünite), iç ünite içindeki E2 evaporatör sensörü, E3 dış ünite sensörü. POWER ışığı bir teşhis sistemi olarak yanıp söner.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "POWER lambasının yanıp sönmelerini sayın: E1 = POWER tek başına yanıp sönüyor, E2 = POWER + SLEEP birlikte yanıp sönüyor, E3 = POWER tek başına yanıp sönüyor (gösterilen koda veya numaraya göre farklılık gösterir).",
+   "Herhangi bir inceleme öncesinde klimanın fişini çekin ve devre kesicisini kapatın.",
+   "Sensörün yerine takıldığından ve kablolarının bağlı olduğundan ve kopmadığından emin olun - bu sensörler hasar görebilir veya kabloları gevşeyebilir.",
+   "Kablo sağlamsa ve kod iyiyse sensörün bir klima teknisyeni tarafından değiştirilmesi gerekir."
+  ]
+ },
+ "808b72de9c": {
+  "sym": "Unionaire klimasında E4 Kodu: Kompresör bağlantısı kesildi",
+  "cause": "E4, kompresör bağlantısının kesildiği anlamına gelir - cihaz, aşırı yükten veya yüksek akımdan korumak için kompresörün bağlantısını keser. GÜÇ + SOĞUTMA ışığı yanıp sönüyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Klimanın fişini çekin, devre kesiciyi kapatın ve tekrar açmayı denemeden önce en az 10 dakika bekleyin.",
+   "Hava filtrelerini temizleyin ve hava çıkışının tıkalı olmadığından emin olun; tıkanıklık kompresör üzerindeki yükü arttırır.",
+   "Elektriğin sabit olduğundan (dönen veya salınan) emin olun - dalgalanma kompresörün bağlantısının kesilmesine neden olur.",
+   "Temizleme ve bekleme sonrasında kod tekrar gelirse kompresör veya çalışma devresinin bir teknisyene ihtiyacı vardır - zorla çalıştırmaya çalışmayın."
+  ]
+ },
+ "043ec2a9fd": {
+  "sym": "Unionaire klimasında E5 kodu: Soğutma zayıf.",
+  "cause": "E5 evaporatörün istenilen seviyede çalışmadığı anlamına gelir. Kaynakların belirttiği nedenler: Freon eksikliği, tıkalı hava filtreleri, iç ünitedeki hava çıkışının tıkalı olması, evaporatör sensörünün aşırı ısınması veya elektrik beslemesinde sorun olması.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Klimanın fişini çekin ve hava filtrelerini temizleyin; bu ilk ve en ucuz şeydir.",
+   "İç ünitedeki hava çıkışının (öndeki perde veya mobilya) engellenmediğinden emin olun.",
+   "Elektriğin stabil olduğundan emin olun.",
+   "Filtreler temiz, hava iyi ve kod iyiyse, bu Freon eksikliği veya taşma sensörü anlamına gelir; bir klima teknisyenine ihtiyacınız var ve Freon'u kendiniz sağlamaya çalışmayın."
+  ]
  }
 }
