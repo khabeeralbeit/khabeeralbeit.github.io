@@ -29326,6 +29326,104 @@
    "url": "https://klimaclassic.blob.core.windows.net/cms/Documents/ajScJm/Faultcodes%20RAS%20&%20RAV%20Fix%20Speed%20&%20MMS%20(E).pdf",
    "level": "1 - الشركة المصنعة",
    "id": "7f077980fa"
+  },
+  {
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "Toshiba",
+   "sym": "كود E3 في ثلاجة توشيبا: حساس الدرج المرن (Flexible Chamber)",
+   "cause": "حساس حرارة الدرج المرن بيقرا قيمة برّه النطاق (أقل من -50° أو أكتر من +60°)، فالثلاجة بتشغّل الدرج بدورة تشغيل/إيقاف ثابتة.",
+   "steps": [
+    "اقفل الثلاجة من الكهربا 5 دقايق وشغّلها تاني وشوف الكود رجع ولا لأ.",
+    "لو رجع على طول، الحساس أو سلكه محتاج فحص فني — متفكش أجزاء بنفسك."
+   ],
+   "src": "Toshiba Lifestyle — دليل استخدام ثلاجة GR-RS905WIA (NaturePure سايد باي سايد)، جدول أكواد الأعطال",
+   "url": "https://www.toshiba-lifestyle.com/content/dam/toshiba-aem/my/refrigerator/side-by-side-refrigerator/gr-rs905wia-pgy(67)---820l-naturepure-side-by-side-iot-refrigerator/GR-RS905WIA-PGY-67-User-Manual.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "8881582d4f"
+  },
+  {
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "Toshiba",
+   "sym": "كود EH في ثلاجة توشيبا: حساس الرطوبة",
+   "cause": "حساس الرطوبة قرايته أقل من 5% أو أكتر من 105%، فالثلاجة بتمشي على نسبة رطوبة ثابتة (85%).",
+   "steps": [
+    "اتأكد إن الباب مقفول كويس ومفيش حاجة سادة فتحات الهوا جوه الثلاجة.",
+    "لو الكود فضل، الحساس محتاج فحص فني."
+   ],
+   "src": "Toshiba Lifestyle — دليل استخدام ثلاجة GR-RS905WIA (NaturePure سايد باي سايد)، جدول أكواد الأعطال",
+   "url": "https://www.toshiba-lifestyle.com/content/dam/toshiba-aem/my/refrigerator/side-by-side-refrigerator/gr-rs905wia-pgy(67)---820l-naturepure-side-by-side-iot-refrigerator/GR-RS905WIA-PGY-67-User-Manual.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "a7de97c5f0"
+  },
+  {
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "Toshiba",
+   "sym": "كود EC في ثلاجة توشيبا: ذاكرة الإعدادات (EEPROM)",
+   "cause": "ذاكرة الإعدادات في البوردة فيها عطل، والكود ده بيظهر غالبًا في وضع الفحص الذاتي بس.",
+   "steps": [
+    "اعمل ريست: افصل الثلاجة من الكهربا دقيقة وشغّلها تاني.",
+    "لو الكود فضل ظاهر، البوردة محتاجة فحص فني."
+   ],
+   "src": "Toshiba Lifestyle — دليل استخدام ثلاجة GR-RS905WIA (NaturePure سايد باي سايد)، جدول أكواد الأعطال",
+   "url": "https://www.toshiba-lifestyle.com/content/dam/toshiba-aem/my/refrigerator/side-by-side-refrigerator/gr-rs905wia-pgy(67)---820l-naturepure-side-by-side-iot-refrigerator/GR-RS905WIA-PGY-67-User-Manual.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "3fdbe13055"
+  },
+  {
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "Toshiba",
+   "sym": "كود L8 أو H8 في ثلاجة توشيبا: ماكينة التلج مش بتلاقي مكانها",
+   "cause": "ماكينة التلج (النص كوب أو المكعبات) مش عارفة تظبط وضع الصفر بتاعها، فمش بتعمل تلج.",
+   "steps": [
+    "شيل درج التلج ونضّفه ورجّعه في مكانه صح، واتأكد إن مفيش تلج متكتل حابس الماكينة.",
+    "شغّل الثلاجة تاني واستنى دورة تلج واحدة.",
+    "لو الكود رجع، الماكينة محتاجة فحص فني."
+   ],
+   "src": "Toshiba Lifestyle — دليل استخدام ثلاجة GR-RS905WIA (NaturePure سايد باي سايد)، جدول أكواد الأعطال",
+   "url": "https://www.toshiba-lifestyle.com/content/dam/toshiba-aem/my/refrigerator/side-by-side-refrigerator/gr-rs905wia-pgy(67)---820l-naturepure-side-by-side-iot-refrigerator/GR-RS905WIA-PGY-67-User-Manual.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "847679160b"
+  },
+  {
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "Toshiba",
+   "sym": "كود L7 أو H7 في ثلاجة توشيبا: حساس صينية التلج",
+   "cause": "حساس حرارة صينية التلج قرايته برّه النطاق (دايرة مفتوحة أو مقفولة)، فماكينة التلج بتقف.",
+   "steps": [
+    "اعمل ريست: افصل الثلاجة من الكهربا دقيقة وشغّلها تاني.",
+    "لو الكود رجع، حساس الصينية محتاج تغيير بفني."
+   ],
+   "src": "Toshiba Lifestyle — دليل استخدام ثلاجة GR-RS905WIA (NaturePure سايد باي سايد)، جدول أكواد الأعطال",
+   "url": "https://www.toshiba-lifestyle.com/content/dam/toshiba-aem/my/refrigerator/side-by-side-refrigerator/gr-rs905wia-pgy(67)---820l-naturepure-side-by-side-iot-refrigerator/GR-RS905WIA-PGY-67-User-Manual.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "9ef47bc642"
+  },
+  {
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "Toshiba",
+   "sym": "كود L9 أو H9 في ثلاجة توشيبا: التلج مش بيتفصل من الصينية",
+   "cause": "ماكينة التلج حاولت تفصل التلج من الصينية ومقدرتش، فبتوقف لحد ما تجرب تاني.",
+   "steps": [
+    "شيل أي تلج متكتل من الصينية وسيبها فاضية.",
+    "شغّل دورة تلج تانية واستنى.",
+    "لو الكود رجع، محتاج فحص فني."
+   ],
+   "src": "Toshiba Lifestyle — دليل استخدام ثلاجة GR-RS905WIA (NaturePure سايد باي سايد)، جدول أكواد الأعطال",
+   "url": "https://www.toshiba-lifestyle.com/content/dam/toshiba-aem/my/refrigerator/side-by-side-refrigerator/gr-rs905wia-pgy(67)---820l-naturepure-side-by-side-iot-refrigerator/GR-RS905WIA-PGY-67-User-Manual.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "88132bf092"
   }
  ]
 }
