@@ -25082,6 +25082,144 @@
    "url": "https://producthelp.whirlpool.com/Dishwashers/Dishwasher/Error_Code_or_Flashing_Lights/Error_Codes",
    "level": "1 - الشركة المصنعة",
    "id": "c24b65765b"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Samsung",
+   "sym": "كود LC أو LE: تسريب مية",
+   "cause": "الغسالة كشفت تسريب مية محتمل، والسبب غالبًا وصلة خرطوم سايبة أو جلدة قديمة أو مضخة الصرف.",
+   "steps": [
+    "اقفل محبس المية.",
+    "اقفل قاطع الكهربا بتاع الغسالة من لوحة الكهربا.",
+    "كلّم فني تركيب معتمد أو مركز صيانة سامسونج."
+   ],
+   "src": "Samsung — أكواد معلومات غسالات الأطباق (دعم Samsung الرسمي)",
+   "url": "https://www.samsung.com/ae/support/home-appliances/displayed-information-codes-on-my-dishwasher/",
+   "level": "1 - الشركة المصنعة",
+   "id": "0b4ac457cd"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Samsung",
+   "sym": "كود 4C أو 4E: مية الدخول مش واصلة",
+   "cause": "الغسالة مش بتاخد مية كفاية: المحبس مقفول، أو الفلتر مسدود، أو الخرطوم متلوي أو متجمد.",
+   "steps": [
+    "اتأكد إن محبس المية مفتوح للآخر.",
+    "اتأكد إن مفيش قطع مية في المنطقة.",
+    "افحص خرطوم الدخول: متلوي؟ متجمد؟ فيه حاجة سادّة؟",
+    "نضّف الفلتر الشبكي على صمام الدخول.",
+    "لو الكود رجع، الصمام أو البوردة — مركز صيانة سامسونج."
+   ],
+   "src": "Samsung — أكواد معلومات غسالات الأطباق (دعم Samsung الرسمي)",
+   "url": "https://www.samsung.com/ae/support/home-appliances/displayed-information-codes-on-my-dishwasher/",
+   "level": "1 - الشركة المصنعة",
+   "id": "aa8a4759cc"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Samsung",
+   "sym": "كود 5C أو 5E: مشكلة في الصرف",
+   "cause": "الغسالة مش بتصرّف صح: خرطوم الصرف متلوي أو مسدود، أو الفلتر مسدود، أو فيه حاجة محبوسة في مضخة الصرف.",
+   "steps": [
+    "اقفل محبس المية.",
+    "افحص خرطوم الصرف: متلوي أو مسدود أو متجمد؟",
+    "نضّف فلتر الغسالة من بقايا الأكل.",
+    "افحص مخرج المضخة مفيش حاجة محبوسة.",
+    "لو الكود رجع، مضخة الصرف أو البوردة — مركز صيانة سامسونج."
+   ],
+   "src": "Samsung — أكواد معلومات غسالات الأطباق (دعم Samsung الرسمي)",
+   "url": "https://www.samsung.com/ae/support/home-appliances/displayed-information-codes-on-my-dishwasher/",
+   "level": "1 - الشركة المصنعة",
+   "id": "eb562841ba"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Samsung",
+   "sym": "كود HC أو HE: مشكلة حرارة في التسخين",
+   "cause": "سخان المية أو دايرة التسخين فيها عطل.",
+   "steps": [
+    "شغّل دورة فاضية بمسحوق للتأكد من العطل.",
+    "لو الكود رجع، اقفل قاطع الكهربا بتاع الغسالة.",
+    "مركز صيانة سامسونج."
+   ],
+   "src": "Samsung — أكواد معلومات غسالات الأطباق (دعم Samsung الرسمي)",
+   "url": "https://www.samsung.com/ae/support/home-appliances/displayed-information-codes-on-my-dishwasher/",
+   "level": "1 - الشركة المصنعة",
+   "id": "2fb1388fbc"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Samsung",
+   "sym": "كود 3C أو 3E: مشكلة في تشغيل المضخة",
+   "cause": "مضخة الغسيل مش بتشتغل زي المتوقع.",
+   "steps": [
+    "اقفل الغسالة وافصل الكهربا.",
+    "شغّلها تاني وشوف الكود رجع ولا لأ.",
+    "لو رجع، مركز صيانة سامسونج."
+   ],
+   "src": "Samsung — أكواد معلومات غسالات الأطباق (دعم Samsung الرسمي)",
+   "url": "https://www.samsung.com/ae/support/home-appliances/displayed-information-codes-on-my-dishwasher/",
+   "level": "1 - الشركة المصنعة",
+   "id": "86fbc960df"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Samsung",
+   "sym": "كود PC أو PE: عطل في صمام تقسيم المية",
+   "cause": "صمام تقسيم المية جوه الغسالة بايظ.",
+   "steps": [
+    "متفتحش الغسالة بنفسك.",
+    "مركز صيانة سامسونج يفحص ويغيّر الصمام."
+   ],
+   "src": "Samsung — أكواد معلومات غسالات الأطباق (دعم Samsung الرسمي)",
+   "url": "https://www.samsung.com/ae/support/home-appliances/displayed-information-codes-on-my-dishwasher/",
+   "level": "1 - الشركة المصنعة",
+   "id": "bf74f3b5b6"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Samsung",
+   "sym": "كود CA: مشكلة تواصل بين البوردتين",
+   "cause": "التواصل بين البوردة الرئيسية والفرعية مقطوع أو فيه سلك مقطوع.",
+   "steps": [
+    "اقفل الكهربا من القاطع دقيقة ورجّعها.",
+    "لو الكود رجع، مركز صيانة سامسونج يفحص التوصيلات."
+   ],
+   "src": "Samsung — أكواد معلومات غسالات الأطباق (دعم Samsung الرسمي)",
+   "url": "https://www.samsung.com/ae/support/home-appliances/displayed-information-codes-on-my-dishwasher/",
+   "level": "1 - الشركة المصنعة",
+   "id": "1d127fa049"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Samsung",
+   "sym": "كود bC2 أو bE2: زرار مضغوط مدة طويلة",
+   "cause": "زرار في اللوحة كان مضغوط أكتر من 30 ثانية، وغالبًا ده خلل مؤقت أو رطوبة على اللوحة.",
+   "steps": [
+    "دوس الأزرار وسيبها ترجع لوضعها.",
+    "لو الشاشة لمس، امسحها بقماشة ناشفة من الرطوبة.",
+    "لو الكود رجع، مركز صيانة سامسونج."
+   ],
+   "src": "Samsung — أكواد معلومات غسالات الأطباق (دعم Samsung الرسمي)",
+   "url": "https://www.samsung.com/ae/support/home-appliances/displayed-information-codes-on-my-dishwasher/",
+   "level": "1 - الشركة المصنعة",
+   "id": "6e4bb784da"
   }
  ]
 }
