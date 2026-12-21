@@ -13958,5 +13958,39 @@
    "Restaure la energía y ejecute un programa. Si camina con normalidad el problema está solucionado.",
    "Si el problema persiste deberá visitar a un técnico de un servicio autorizado."
   ]
+ },
+ "8ca3a464a7": {
+  "sym": "Códigos E30 y C3 en lavadora con secadora Zanussi: Agua en la parte inferior del electrodoméstico",
+  "cause": "E30 o C3 significa que hay agua que llega al fondo del electrodoméstico, generalmente desde la manguera de entrada o la puerta. El dispositivo se apaga solo como protección.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Verifique la manguera de entrada de agua: Cualquier fuga en la conexión entre el grifo y el dispositivo hará que el agua se drene hacia el panel posterior.",
+   "Mire las juntas y la junta: la ropa atascada entre ellas deja la puerta goteando y el agua cae sobre la bandeja de abajo.",
+   "Si hay agua en el fondo: desconecte el agua y la electricidad, coloque una toalla detrás del dispositivo, inclínelo ligeramente (10-15 cm) y espere 30-40 segundos hasta que el agua se escurra sobre la toalla, luego vuelva a colocarla.",
+   "Compruebe el filtro de la manguera de entrada y el filtro de la válvula de agua (en el grifo y en el dispositivo) y límpielos de cal.",
+   "Ejecute un ciclo y vea si el problema se resuelve o no. Si regresas llama a mantenimiento."
+  ]
+ },
+ "6136325d51": {
+  "sym": "Códigos E90, E91, E92, E93 y E94 en lavadora secadora Zanussi: Configuración o conexión de la electrónica",
+  "cause": "La familia E90 significa un problema con la configuración o la conexión entre las partes electrónicas dentro del dispositivo; no es algo que el usuario pueda solucionar por sí mismo.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe el dispositivo, espere de 30 a 60 segundos, vuelva a enchufarlo y ejecute un programa.",
+   "Si el problema persiste, llame a un centro de mantenimiento autorizado y apague el dispositivo hasta que llegue el técnico.",
+   "Escriba el código exacto que se muestra y dígaselo al técnico; le ayudará a identificar el mal funcionamiento más rápidamente."
+  ]
+ },
+ "30f1ee6b60": {
+  "sym": "Códigos EF0 y EF3 en lavadora con secadora Zanussi: Espuma, fuga o carga desequilibrada",
+  "cause": "EF0 o EF3 (o 15 pitidos/parpadeo) significa que se ha activado la protección contra el agua: demasiada espuma del polvo, agua goteando por la puerta o carga desequilibrada.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Reducir el polvo: el aumento de espuma es la razón más común: apague el dispositivo y déjelo encendido durante unas horas hasta que la espuma desaparezca y vuelva a intentarlo.",
+   "Limpie el cajón de polvo y la placa de pulverización situada encima de cal y depósitos.",
+   "Mire la junta: la ropa atascada entre la puerta y el vaso permite que el agua gotee sobre la bandeja de abajo.",
+   "Si hay agua en el fondo: Desconecte el agua y la electricidad, coloque una toalla detrás del dispositivo, inclínelo 10-15 cm y espere 30-40 segundos, luego vuelva a colocarlo.",
+   "Verifique la entrada y el drenaje de agua, limpie el filtro de la manguera y la válvula de agua, luego ejecute un ciclo."
+  ]
  }
 }

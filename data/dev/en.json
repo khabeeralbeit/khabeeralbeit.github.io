@@ -13960,5 +13960,39 @@
    "Restore the power and run a program. If he walks normally, the problem is solved.",
    "If the problem persists, you must visit a technician from an authorized service."
   ]
+ },
+ "8ca3a464a7": {
+  "sym": "Codes E30 and C3 in Zanussi washing machine with dryer: Water at the bottom of the appliance",
+  "cause": "E30 or C3 means that there is water reaching the bottom of the appliance — usually from the inlet hose or the door. The device turns itself off as protection.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check the water inlet hose: Any leakage in the connection between the faucet and the device will cause water to drain into the back panel.",
+   "Look at the gaskets and the gasket: clothes jammed between them leave the door leaking and water falling on the tray below.",
+   "If there is water in the bottom: disconnect the water and electricity, put a towel behind the device, tilt it slightly (10-15 cm) and wait 30-40 seconds until the water drains onto the towel, then put it back.",
+   "Check the inlet hose filter and water valve filter (at the faucet and at the device) and clean them of lime.",
+   "Run a cycle and see if the problem is solved or not. If you come back, call maintenance."
+  ]
+ },
+ "6136325d51": {
+  "sym": "Codes E90, E91, E92, E93 and E94 in Zanussi washer dryer: Settings or connection of electronics",
+  "cause": "The E90 family means a problem with the settings or connection between the electronic parts inside the device - it is not something the user can fix it himself.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the device, wait 30 to 60 seconds, put it back in and run a program.",
+   "If the problem persists, call an authorized maintenance center and shut down the device until the technician comes.",
+   "Write the exact code shown and tell the technician - it will help him identify the malfunction faster."
+  ]
+ },
+ "30f1ee6b60": {
+  "sym": "EF0 and EF3 codes in Zanussi washing machine with dryer: Foaming, leaking, or unbalanced load",
+  "cause": "EF0 or EF3 (or 15 beeps/flashing) means that the water protection has activated: too much foam from the powder, water leaking from the door, or an unbalanced load.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Reduce powder: Increased foam is the most common reason - turn off the device and leave it on for a few hours until the foam subsides and try again.",
+   "Clean the powder drawer and the spray plate above it from lime and deposits.",
+   "Look at the gasket: clothes jammed between the door and the cup allow water to drip onto the tray below.",
+   "If there is water in the bottom: Disconnect the water and electricity, put a towel behind the device, tilt it 10-15 cm and wait 30-40 seconds, then put it back.",
+   "Check the water inlet and drain, clean the hose filter and water valve, then run a cycle."
+  ]
  }
 }

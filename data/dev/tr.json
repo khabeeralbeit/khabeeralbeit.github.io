@@ -13960,5 +13960,39 @@
    "Gücü geri yükleyin ve bir programı çalıştırın. Normal yürürse sorun çözülür.",
    "Sorunun devam etmesi durumunda yetkili servis teknisyenine başvurmalısınız."
   ]
+ },
+ "8ca3a464a7": {
+  "sym": "Zanussi kurutuculu çamaşır makinesinde E30 ve C3 kodları: Cihazın alt kısmında su",
+  "cause": "E30 veya C3, suyun cihazın alt kısmına - genellikle giriş hortumundan veya kapıdan - ulaştığı anlamına gelir. Cihaz koruma olarak kendini kapatır.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Su giriş hortumunu kontrol ediniz: Musluk ile cihaz arasındaki bağlantıda meydana gelen sızıntı, suyun arka panele kaçmasına neden olacaktır.",
+   "Contalara ve contaya bakın: aralarında sıkışan giysiler kapının sızmasına ve aşağıdaki tepsiye su düşmesine neden oluyor.",
+   "Altta su varsa: Suyu ve elektriği kesin, cihazın arkasına bir havlu koyun, hafifçe eğin (10-15 cm) ve su havlunun üzerine akana kadar 30-40 saniye bekleyin, ardından tekrar yerine koyun.",
+   "Giriş hortumu filtresini ve su vanası filtresini (muslukta ve cihazda) kontrol edin ve kireçten arındırın.",
+   "Bir döngü çalıştırın ve sorunun çözülüp çözülmediğine bakın. Geri dönerseniz bakımı arayın."
+  ]
+ },
+ "6136325d51": {
+  "sym": "Zanussi kurutmalı çamaşır makinesinde E90, E91, E92, E93 ve E94 kodları: Ayarlar veya elektronik bağlantı",
+  "cause": "E90 ailesi, ayarlarda veya cihazın içindeki elektronik parçalar arasındaki bağlantıda sorun olduğu anlamına gelir; bu, kullanıcının bunu kendi başına çözebileceği bir şey değildir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Cihazın fişini çekin, 30 ila 60 saniye bekleyin, tekrar takın ve bir program çalıştırın.",
+   "Sorun devam ederse yetkili bakım merkezini arayın ve teknisyen gelene kadar cihazı kapatın.",
+   "Gösterilen kodu tam olarak yazın ve teknisyene söyleyin; bu, arızayı daha hızlı tanımlamasına yardımcı olacaktır."
+  ]
+ },
+ "30f1ee6b60": {
+  "sym": "Zanussi kurutuculu çamaşır makinesindeki EF0 ve EF3 kodları: Köpüklenme, sızıntı veya dengesiz yük",
+  "cause": "EF0 veya EF3 (veya 15 bip sesi/yanıp sönme), su korumasının devreye girdiği anlamına gelir: tozdan çok fazla köpük, kapaktan su sızıyor veya dengesiz yük.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Tozu azaltın: Artan köpük en yaygın nedendir - cihazı kapatın ve köpük azalıncaya kadar birkaç saat açık bırakın ve tekrar deneyin.",
+   "Toz çekmecesini ve üzerindeki püskürtme plakasını kireç ve kalıntılardan temizleyin.",
+   "Contaya bakın: Kapak ile fincan arasına sıkışan giysiler, suyun alttaki tepsiye damlamasına neden oluyor.",
+   "Altta su varsa: Suyu ve elektriği kesin, cihazın arkasına bir havlu koyun, 10-15 cm eğin ve 30-40 saniye bekledikten sonra tekrar yerine koyun.",
+   "Su girişini ve tahliyesini kontrol edin, hortum filtresini ve su vanasını temizleyin, ardından bir program çalıştırın."
+  ]
  }
 }
