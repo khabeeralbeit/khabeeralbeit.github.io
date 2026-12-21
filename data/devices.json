@@ -25310,6 +25310,157 @@
    "url": "https://supporthub.westinghouse.com.au/support-articles/article/front-load-washer-or-washer-dryer-displays-error-e10-e11",
    "level": "1 - الشركة المصنعة",
    "id": "73cb9bb255"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Mabe",
+   "sym": "كود E1: سرعة أعلى من ٦٠ لفة والغطاء مفتوح",
+   "cause": "حساس السرعة قرا سرعة أعلى من ٦٠ لفة في الدقيقة والغطاء مفتوح، وده خطر.",
+   "steps": [
+    "اقفل الغطاء فورًا.",
+    "استنى لما الحلة تقف قبل ما تفتح الغطاء.",
+    "لو الكود رجع والغطاء مقفول، حساس السرعة أو القفل — فني معتمد."
+   ],
+   "src": "Mabe — دليل الخدمة الرسمي (Ingeniería de Servicio)، جدول الأعطال E1–E9",
+   "url": "https://visualizador.serviplus.com.mx/datos_pt/lava/manuales/ManualServicio_Centauro.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "a8c09c88f4"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Mabe",
+   "sym": "كود E2: الموتور وقف والسرعة مش بتقل",
+   "cause": "البوردة فصلت الموتور لكن سرعة الحلة مش بتنزل زي المتوقع.",
+   "steps": [
+    "اقفل الكهربا دقيقة ورجّعها.",
+    "لو الكود رجع، الموتور أو حساس السرعة — فني معتمد."
+   ],
+   "src": "Mabe — دليل الخدمة الرسمي (Ingeniería de Servicio)، جدول الأعطال E1–E9",
+   "url": "https://visualizador.serviplus.com.mx/datos_pt/lava/manuales/ManualServicio_Centauro.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "3e1cfb8c93"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Mabe",
+   "sym": "كود E3: الموتور شغال وحساس السرعة مش حاس بحركة",
+   "cause": "الموتور بيلف بس حساس السرعة مش شايف حركة، وغالبًا فيه غسيل محبوس أو سير أو مكثف.",
+   "steps": [
+    "افتح الغطاء واتأكد إن مفيش حاجة محبوسة بين الحلة والريشة.",
+    "شوف السير مركب صح ومش مقطوع.",
+    "لو الكود رجع، حساس السرعة أو الموتور — فني معتمد."
+   ],
+   "src": "Mabe — دليل الخدمة الرسمي (Ingeniería de Servicio)، جدول الأعطال E1–E9",
+   "url": "https://visualizador.serviplus.com.mx/datos_pt/lava/manuales/ManualServicio_Centauro.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "1ca7d6939d"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Mabe",
+   "sym": "كود E4: قفل الغطاء مش بيقفل أو مش بيفتح بعد ٤٠ ثانية",
+   "cause": "قفل الغطاء مش بيلتقط أو مش بيفتح في الوقت المسموح.",
+   "steps": [
+    "اتأكد إن الغطاء مقفول تمامًا ومفيش حاجة محبوسة في القفل.",
+    "لو الكود رجع، قفل الغطاء أو التوصيلات — فني معتمد."
+   ],
+   "src": "Mabe — دليل الخدمة الرسمي (Ingeniería de Servicio)، جدول الأعطال E1–E9",
+   "url": "https://visualizador.serviplus.com.mx/datos_pt/lava/manuales/ManualServicio_Centauro.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "90f27bd068"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Mabe",
+   "sym": "كود E5: سرعة أعلى من ١٠٠٠ لفة",
+   "cause": "الحلة وصلت لسرعة أعلى من المسموح، وغالبًا السير أو بكرة الموتور.",
+   "steps": [
+    "اقفل الكهربا.",
+    "اتأكد إن الغسالة مش محملة زيادة عن اللازم.",
+    "لو الكود رجع، السير أو البكرات — فني معتمد."
+   ],
+   "src": "Mabe — دليل الخدمة الرسمي (Ingeniería de Servicio)، جدول الأعطال E1–E9",
+   "url": "https://visualizador.serviplus.com.mx/datos_pt/lava/manuales/ManualServicio_Centauro.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "f4711b261b"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Mabe",
+   "sym": "كود E6: قصر في دايرة ريلاي الأمان",
+   "cause": "ريلاي الأمان في البوردة فيه قصر.",
+   "steps": [
+    "اقفل الكهربا واستنى ١٠ ثواني وجرّب.",
+    "لو الكود رجع، البوردة — فني معتمد."
+   ],
+   "src": "Mabe — دليل الخدمة الرسمي (Ingeniería de Servicio)، جدول الأعطال E1–E9",
+   "url": "https://visualizador.serviplus.com.mx/datos_pt/lava/manuales/ManualServicio_Centauro.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "9ec049842d"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Mabe",
+   "sym": "كود E7: قصر في الترياك",
+   "cause": "ترياك على البوردة فيه قصر، وغالبًا بسبب حمل زايد أو غسيل محبوس.",
+   "steps": [
+    "افتح الغطاء واتأكد إن مفيش غسيل محبوس بين الحلة والريشة.",
+    "لو الكود رجع، البوردة — فني معتمد."
+   ],
+   "src": "Mabe — دليل الخدمة الرسمي (Ingeniería de Servicio)، جدول الأعطال E1–E9",
+   "url": "https://visualizador.serviplus.com.mx/datos_pt/lava/manuales/ManualServicio_Centauro.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "45b69e4c20"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Mabe",
+   "sym": "كود E8: المية وصلت لأقصى مستوى (طفح)",
+   "cause": "مستوى المية عدّ الحد الأقصى، وغالبًا صمام دخول مش بيقفل أو خرطوم الحساس مسدود.",
+   "steps": [
+    "اقفل محبس المية فورًا.",
+    "اقفل الكهربا.",
+    "متشغّلش الغسالة قبل ما مستوى المية ينزل.",
+    "لو الكود رجع، صمام الدخول أو حساس المستوى — فني معتمد."
+   ],
+   "src": "Mabe — دليل الخدمة الرسمي (Ingeniería de Servicio)، جدول الأعطال E1–E9",
+   "url": "https://visualizador.serviplus.com.mx/datos_pt/lava/manuales/ManualServicio_Centauro.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "fbd9bf3ab4"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Mabe",
+   "sym": "كود E9: الصمامات بتفتح ومستوى المية مش بيتغير",
+   "cause": "الغسالة بتفتح صمام الدخول ومش حاسة إن المية زادت: مفيش مية أو ضغط ضعيف أو الفلاتر مسدودة.",
+   "steps": [
+    "اتأكد إن محبس المية مفتوح والمية واصلة.",
+    "افحص خراطيم الدخول: متلوية أو مش موصولة؟",
+    "نضّف فلاتر الصمامات.",
+    "لو الكود رجع، الصمام أو حساس المستوى — فني معتمد."
+   ],
+   "src": "Mabe — دليل الخدمة الرسمي (Ingeniería de Servicio)، جدول الأعطال E1–E9",
+   "url": "https://visualizador.serviplus.com.mx/datos_pt/lava/manuales/ManualServicio_Centauro.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "f360f30dba"
   }
  ]
 }
