@@ -1309,7 +1309,7 @@
   "sym": "El termo no calienta el agua",
   "cause": "No llega corriente al termo (interruptor o fusible cortado), o el programa y la temperatura no están ajustados.",
   "steps": [
-   "Apague la alimentación del calentador en el disyuntor antes de hacer cualquier cosa. Si ve chispas, un cable quemado o olor a demonios, no lo encienda y llame a un electricista autorizado.",
+   "Corte la corriente del calentador desde el diferencial antes de hacer cualquier cosa. Si ve chispas, un cable quemado o huele a quemado, no lo encienda y llame a un electricista autorizado.",
    "Mire la caja de fusibles que hay en la pared junto al termo y suba el interruptor (el que tiene forma de palanca).",
    "Gire el mando de delante del termo a la derecha y elija una temperatura entre 10 y 75 grados.",
    "La luz roja con flechas sigue encendida hasta que el agua se calienta y se apaga al llegar a la temperatura elegida.",
@@ -1755,7 +1755,7 @@
   "sym": "El termo eléctrico no calienta el agua",
   "cause": "La cal en la resistencia impide convertir la corriente en calor, o la resistencia está dañada o gastada, o hay un fallo eléctrico en la toma o en algún componente interno.",
   "steps": [
-   "Apague la alimentación del calentador en el disyuntor antes de hacer cualquier cosa. Si ve chispas, un cable quemado o olor a demonios, no lo encienda y llame a un electricista autorizado.",
+   "Corte la corriente del calentador desde el diferencial antes de hacer cualquier cosa. Si ve chispas, un cable quemado o huele a quemado, no lo encienda y llame a un electricista autorizado.",
    "Apague el termo y vuelva a encenderlo al rato: si vuelve a funcionar, era un problema pasajero.",
    "Si sigue sin calentar, es trabajo de un técnico: hay que abrir el termo y ver la cal o cambiar la resistencia.",
    "En zonas de agua dura, plantéese instalar un filtro antical para que el problema no vuelva.",
@@ -3675,6 +3675,7 @@
   "sym": "La lavadora no desagua",
   "cause": "El tubo de desagüe está doblado o atascado, o el filtro de la bomba está tapado de pelo, hilos y suciedad pequeña, o la bomba misma está atascada.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe la lavadora y ponga el programa en OFF.",
    "Revise el tubo de desagüe: tiene que ir recto, sin dobleces ni aplastamientos, y deje al menos 10 cm entre la parte de atrás y la pared.",
    "Abra la tapa de servicio de abajo, ponga un recipiente bajo el tubo pequeño y deje salir el agua despacio: el agua puede estar muy caliente.",
@@ -3687,6 +3688,7 @@
   "sym": "La lavadora no centrifuga",
   "cause": "La ropa no está repartida en el tambor (prendas pesadas como toallas con otras ligeras), o el filtro de la bomba está tapado, y por eso el centrifugado se cancela o baja de velocidad.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Abra la lavadora y reparta la ropa en el tambor, mezclando prendas grandes y pequeñas.",
    "Cierre las cremalleras y los botones de las fundas nórdicas y las fundas de almohada.",
    "Limpie el filtro de la bomba si está tapado y arranque otro ciclo de centrifugado.",
@@ -3697,6 +3699,7 @@
   "sym": "La lavadora vibra mucho al centrifugar",
   "cause": "Los tornillos de transporte siguen puestos (en las lavadoras de carga frontal nuevas), o las cuatro patas no apoyan firmemente en el suelo, o hay una prenda grande o demasiada ropa.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Abra la puerta y empuje el tambor con la mano: si lo nota agarrado al chasis y no se mueve, los tornillos de transporte siguen puestos y hay que quitarlos.",
    "Compruebe que las cuatro patas están en el suelo y bien ajustadas.",
    "Reparta la carga y quite las prendas grandes o el exceso.",
@@ -3707,6 +3710,7 @@
   "sym": "La puerta de la lavadora está bloqueada y no abre",
   "cause": "El ciclo no ha terminado o está en pausa, o la puerta está bloqueada por seguridad porque hay agua en el tambor, o ha habido un corte de luz o una avería eléctrica.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Espere a que termine el ciclo, o reinicie la lavadora y deje que complete.",
    "Si el ciclo ha terminado y la puerta sigue bloqueada: desenchufe la lavadora, espere unos minutos y vuelva a enchufarla; eso libera el bloqueo en muchos casos.",
    "Compruebe que no hay agua en el tambor antes de intentar abrir: la lavadora no abre con agua dentro.",
@@ -3718,6 +3722,7 @@
   "sym": "Código OE en la pantalla de la lavadora",
   "cause": "El filtro de la bomba de desagüe está tapado, o el tubo de desagüe está doblado o aplastado, o el tubo está congelado.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Abra la tapa de servicio de abajo, ponga un recipiente bajo el tubo pequeño y tire del tapón para sacar el agua: el agua puede estar caliente.",
    "Desenrosque la tapa de la bomba, saque el filtro y límpielo con un cepillo de dientes.",
    "Vuelva a poner el tapón del tubo y la tapa de la bomba, y cierre la tapa de servicio.",
@@ -3729,6 +3734,7 @@
   "sym": "La lavadora tarda más de lo normal",
   "cause": "La carga no está equilibrada, así que el centrifugado se cancela y la lavadora hace intentos extra de centrifugado para repartir la ropa, y eso alarga el programa.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Reparta la ropa en el tambor y mezcle prendas grandes y pequeñas.",
    "Cierre cremalleras y botones.",
    "Arranque otro ciclo de centrifugado después de recolocar la ropa.",
@@ -3933,6 +3939,7 @@
   "sym": "El aire acondicionado funciona pero no enfría lo suficiente",
   "cause": "No está en modo refrigeración (los modos de purificación de aire, deshumidificación, AI o ahorro de energía pueden no hacer funcionar la unidad exterior de forma continua), o algo tapa la unidad exterior y el calor no sale, o un filtro sucio o una cortina tapa la salida de aire de la unidad interior.",
   "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Seleccione el modo refrigeración (Cooling) en el mando.",
    "Ponga la temperatura a 18 grados y el ventilador en High, y desactive el ahorro de energía y el modo silencioso.",
    "Déjelo funcionar al menos 30 minutos, compruebe que la unidad exterior ha arrancado y note si el aire sale frío.",
@@ -3944,6 +3951,7 @@
   "sym": "La unidad exterior no arranca",
   "cause": "Algunos modos, como purificación de aire, deshumidificación, AI o ahorro de energía, no hacen funcionar la unidad exterior de forma continua, así que la unidad interior echa aire que no está frío.",
   "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Seleccione el modo refrigeración (Cooling) en el mando.",
    "Ponga la temperatura a 18 grados y el ventilador en High.",
    "Desactive el ahorro de energía y el modo silencioso.",
@@ -3955,6 +3963,7 @@
   "sym": "Gotea agua de la unidad interior",
   "cause": "Un filtro de aire atascado se escarcha y luego se derrite en agua, o el tubo de desagüe está tapado, o la inclinación del desagüe no es la correcta, o la unidad interior se instaló mal, o falta refrigerante y se forma escarcha que luego gotea.",
   "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe el aire acondicionado y baje su diferencial antes de cualquier revisión: el agua conduce la electricidad.",
    "Ponga un recipiente bajo el goteo para no dañar nada.",
    "Limpie el filtro de aire con regularidad: un filtro atascado provoca escarcha y fugas.",
@@ -3966,6 +3975,7 @@
   "sym": "¿Cómo limpio el filtro del aire acondicionado?",
   "cause": "El filtro recoge polvo y pelo, y al taparse reduce el aire y el frío y hace más ruido; algunos filtros (de olores y de virus) no se pueden lavar y hay que cambiarlos.",
   "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague el aire acondicionado y desenchúfelo antes de limpiar.",
    "Empuje el panel frontal hacia arriba y saque el filtro fino.",
    "Límpielo con el aspirador o con un cepillo suave.",
@@ -3978,6 +3988,7 @@
   "sym": "Aparece un código de error en la pantalla del aire acondicionado",
   "cause": "El aparato hace un autodiagnóstico que muestra un código de letras y números cuando hay un fallo de funcionamiento o de instalación.",
   "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apunte el mando al aire acondicionado y pulse a la vez Power, Mode y SET durante 5-7 segundos (modo Smart Install).",
    "La prueba tarda de 7 a 13 minutos, las luces pueden parpadear durante ella y el mando no funciona en ese modo.",
    "Mire los números de la esquina inferior derecha: cuentan de 0 a 99.",
@@ -3990,6 +4001,7 @@
   "sym": "El aire acondicionado hace mucho ruido y enfría poco",
   "cause": "Un filtro sucio o una cortina que tapa la salida de aire de la unidad interior: el poco aire reduce el frío y aumenta el ruido.",
   "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Limpie el filtro de la unidad interior.",
    "Aparte cortinas y muebles de la entrada y de la salida de aire.",
    "Compruebe que nada tapa la unidad exterior.",
@@ -4000,6 +4012,7 @@
   "sym": "La lavadora gotea por la puerta o por debajo",
   "cause": "En una lavadora de carga frontal la fuga suele venir de unos sitios conocidos: el cajón del detergente está atascado o se acumulan restos de detergente hasta que rebosa, o la goma de la puerta tiene pelo, pelusa y restos o se ha roto, o el filtro de la bomba de desagüe no está bien colocado o su tapón está suelto, o hay un problema en la manguera de entrada o de desagüe.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe primero la lavadora.",
    "Averigüe de dónde sale el agua: del cajón del detergente, de la puerta, del filtro de abajo a la izquierda o de las mangueras.",
    "Cajón del detergente: sáquelo del todo, pulse el botón de liberación que hay entre el compartimento del blanqueador y el del suavizante y saque los compartimentos (levante primero el borde delantero, la lengüeta de atrás es frágil). Lávelos con agua templada y una esponja suave, limpie los restos de la cavidad del cajón y déjelos secar del todo antes de volver a ponerlos.",
@@ -4012,6 +4025,7 @@
   "sym": "Olor a moho dentro de la lavadora",
   "cause": "El moho y el olor vienen de la humedad que queda tras un uso repetido sin secarse bien, o de restos acumulados de detergente, suavizante y suciedad, o de poca ventilación con la puerta cerrada después de lavar.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Compruebe que el tambor está vacío y ponga un ciclo solo de centrifugado para vaciar el agua que quede.",
    "Vierta lejía líquida con cloro en el compartimento del detergente hasta la línea del máximo (no en el del blanqueador).",
    "Ponga el programa Self Clean, Self Clean+ o Pure Cycle: tarda alrededor de una hora en carga superior y 4 horas en carga frontal, y si el programa no está, use un ciclo normal.",
@@ -4097,6 +4111,7 @@
   "sym": "Sale un olor malo del aire acondicionado",
   "cause": "Se acumulan humedad y moho en el intercambiador de calor interior, o el filtro de aire está sucio: el agua se condensa en el intercambiador mientras enfría, y si queda mojado el olor se queda atrapado y crece el moho, así que el aire que sale huele a paño húmedo.",
   "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Ponga la temperatura en 20 grados o menos: así el intercambiador se mantiene frío de forma continua y el olor baja.",
    "Después de quitar la refrigeración, ponga el modo ventilador (Fan) unos 30 minutos antes de apagar el aparato: eso seca el agua que queda en el intercambiador.",
    "Saque el filtro de aire y lávelo bien con agua como dice el manual, y déjelo secar del todo en un sitio ventilado y a la sombra; el sol directo puede deformar el filtro.",
@@ -4109,6 +4124,7 @@
   "sym": "¿Cómo leo el código de error del aire acondicionado LG?",
   "cause": "Los códigos de error cambian según el modelo: el de pared los muestra con parpadeos en el led del mando, el de pie en la pantalla, y el cassette con parpadeos a intervalos distintos.",
   "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "De pared o de pie: el primer led da la cifra de las unidades y el segundo la de las decenas; así, si el primer led parpadea 5 veces seguidas, el código es CH05.",
    "De pie con pantalla: la pantalla muestra el código en secuencia, por ejemplo CH y luego 2 y luego 37 = CH237.",
    "Portátil o de ventana: los modelos LCD muestran el código en la pantalla, y los LED lo repiten como CH y 02 y CH y 02.",
@@ -4294,6 +4310,7 @@
   "sym": "El aire acondicionado no enciende nada",
   "cause": "El enchufe está flojo o se calienta, o el aparato está en una regleta y no en una toma dedicada, o ha saltado el diferencial propio del aire acondicionado.",
   "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Mire el enchufe: si está flojo o caliente, desenchúfelo y déjelo enfriar unos 30 minutos, y luego conéctelo bien a la pared.",
    "Quítelo de cualquier regleta y ponga el aparato en una toma dedicada de la pared.",
    "Si por necesidad tiene que usar una regleta, tiene que ser de 16 amperios o más con cable de 2 a 2,5 mm, y el aparato tiene que estar solo en ella.",
@@ -4306,6 +4323,7 @@
   "sym": "El mando no enciende el aire acondicionado",
   "cause": "Las pilas del mando están agotadas, o el mando no es el que venía con el aparato, o ha saltado el diferencial, o hay un fluorescente de tres longitudes de onda en la habitación interfiriendo con la señal.",
   "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Mire la pantalla del mando: si está apagada, cambie las pilas.",
    "Si la pantalla sigue sin encenderse con pilas nuevas, o se enciende y se apaga, el mando está averiado y hay que cambiarlo.",
    "Si la pantalla está normal, pruebe el mando con la cámara del móvil (algunos modelos como el iPhone no lo admiten): apunte el mando a la cámara y pulse un botón; si ve una luz parpadeando, el mando está bien y el problema está en el aparato.",
@@ -4437,6 +4455,7 @@
   "sym": "Código E-30: la puerta no está bien cerrada",
   "cause": "La puerta no está del todo cerrada o hay algo atrapado entre la puerta y el tambor.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Cierre la puerta con firmeza hasta que encaje.",
    "Revise la junta y quite lo que esté atrapado entre la puerta y el tambor.",
    "Vuelva a iniciar el programa."
@@ -4446,6 +4465,7 @@
   "sym": "Código E-10: la colada no llena bien",
   "cause": "Presión de agua baja, manguito de entrada doblado o filtro de la válvula de entrada obstruido.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Compruebe que la presión del grifo no sea demasiado baja.",
    "Estire el manguito de entrada si está doblado o aplastado.",
    "Desenchufe la máquina, abra el filtro de la válvula de entrada y limpie los restos."
@@ -4455,6 +4475,7 @@
   "sym": "Código E-21: el desagüe tarda demasiado",
   "cause": "El tubo de desagüe está obstruido o doblado, o el filtro de la bomba está tapado.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Compruebe que el tubo de desagüe no esté obstruido ni doblado.",
    "Limpie el filtro de la bomba.",
    "Ejecute un programa de desagüe o centrifugado y vuelva a probar."
@@ -4464,6 +4485,7 @@
   "sym": "Código E-12: desbordamiento",
   "cause": "La máquina ha cogido más agua de la debida.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Detenga la máquina y no la use.",
    "Llame al servicio técnico de Toshiba: esto no se resuelve en casa."
   ]
@@ -4472,6 +4494,7 @@
   "sym": "Código E20 o E21: la máquina no desagua",
   "cause": "Filtro de la bomba tapado, tubo de desagüe doblado, desagüe obstruido o altura de desagüe incorrecta.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Asegúrese de que no entren más de 10 cm del tubo en el desagüe.",
    "Asegúrese de que la altura del desagüe no pase de 100 cm.",
    "Limpie el filtro de la bomba.",
@@ -4482,6 +4505,7 @@
   "sym": "Código E40 o E41: la puerta o la tapa no está cerrada",
   "cause": "La puerta no está del todo cerrada, hay algo atrapado en la junta, la carga es excesiva o el bloqueo infantil está activo.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Empuje la puerta hasta oír el clic del cierre.",
    "Quite lo que esté atrapado entre la puerta y la junta.",
    "Reduzca la carga y vuelva a probar.",
@@ -4492,6 +4516,7 @@
   "sym": "Código E01: la puerta no está bien cerrada",
   "cause": "La puerta no está del todo cerrada.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Cierre la puerta hasta oír un clic.",
    "Si el código sigue, apague la máquina y desenchúfela.",
    "Llame al servicio técnico autorizado más cercano."
@@ -4501,6 +4526,7 @@
   "sym": "Código E02: presión o nivel de agua bajo",
   "cause": "El grifo no está del todo abierto o no hay agua de red.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Compruebe que el grifo esté totalmente abierto.",
    "Si el problema sigue, desenchufe la máquina y cierre el grifo.",
    "Llame al servicio técnico autorizado más cercano."
@@ -4510,6 +4536,7 @@
   "sym": "Código E03: fallo de la bomba de desagüe",
   "cause": "La bomba está averiada, su filtro está tapado o su conexión eléctrica falla.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Limpie el filtro de la bomba.",
    "Si el código sigue, llame al servicio técnico autorizado más cercano."
   ]
@@ -4518,6 +4545,7 @@
   "sym": "Código E04: demasiada agua en la máquina",
   "cause": "La máquina ha cogido más agua de la debida.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Deje que la máquina desagüe sola.",
    "Cuando haya vaciado, apáguela, desenchúfela y cierre el grifo.",
    "Llame al servicio técnico autorizado más cercano."
@@ -4527,6 +4555,7 @@
   "sym": "Código E16 / F16: la puerta no está bien bloqueada",
   "cause": "La puerta no está bien cerrada o hay ropa atrapada.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Abra y cierre la puerta otra vez y pulse inicio.",
    "Quite la ropa atrapada en la puerta y ciérrela.",
    "Si el código sigue, apague y encienda la máquina, elija el programa y vuelva a iniciar."
@@ -4536,6 +4565,7 @@
   "sym": "Código E17 / F17: la entrada de agua tarda demasiado",
   "cause": "Presión de agua baja, filtro del manguito de entrada obstruido o manguito doblado.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Mida el caudal del grifo con un cubo: de un grifo totalmente abierto deben salir unos 10 litros por minuto.",
    "Limpie el filtro del manguito de entrada.",
    "Compruebe que el manguito no esté doblado ni obstruido."
@@ -4545,6 +4575,7 @@
   "sym": "Código E18 / F18: el filtro o el tubo de desagüe está obstruido",
   "cause": "El filtro de la bomba está tapado o el tubo de desagüe está obstruido o doblado.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Limpie el filtro de la bomba.",
    "Compruebe que el tubo de desagüe no esté doblado ni obstruido."
   ]
@@ -4553,6 +4584,7 @@
   "sym": "Código E19 / F19: tiempo de calentamiento excedido",
   "cause": "Fallo en el circuito de calentamiento; no se arregla en casa.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Llame al servicio de Siemens y pida una visita.",
    "No abra ni repare el aparato usted mismo."
   ]
@@ -4561,6 +4593,7 @@
   "sym": "Código E20 / F20: calentamiento inesperado",
   "cause": "La máquina calentó cuando no debía.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Reiníciela: apague y encienda la máquina.",
    "Si el código vuelve, llame al servicio de Siemens y pida una visita."
   ]
@@ -4569,6 +4602,7 @@
   "sym": "Código E23: fuga de agua o agua en la base",
   "cause": "La máquina pierde agua o hay agua en la base.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Cierre el grifo de agua de inmediato.",
    "Desenchufe la máquina.",
    "Llame al servicio de Siemens y no use la máquina hasta que la revisen."
@@ -4578,6 +4612,7 @@
   "sym": "Código LOC o LC: bloqueo de mandos activado",
   "cause": "El bloqueo de mandos está activo y los botones no responden.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Pulse el botón de bloqueo de mandos (Control Lock).",
    "Si no lo encuentra, consulte el manual: algunos modelos piden mantenerlo pulsado."
   ]
@@ -4586,6 +4621,7 @@
   "sym": "Código Sud o Sd: demasiada espuma",
   "cause": "Detergente no HE o en exceso, lejía líquida espesa o tubo de desagüe obstruido.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Use detergente HE en la dosis del envase.",
    "Compruebe que el tubo de desagüe no esté doblado ni obstruido.",
    "Si usó lejía líquida espesa, cambie a una líquida normal."
@@ -4595,6 +4631,7 @@
   "sym": "Código F5 E2: la puerta no bloquea bien",
   "cause": "Algo bloquea la puerta o no cierra del todo.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Compruebe que nada bloquee la puerta y que cierre por completo.",
    "Pulse Pausa o Cancelar dos veces y luego el botón de encendido una vez.",
    "Si el código sigue, desconecte la corriente 5 minutos."
@@ -4604,6 +4641,7 @@
   "sym": "Código F7 E1: error de lectura de velocidad del motor",
   "cause": "El motor no alcanza la velocidad que pide el programa.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Compruebe que se hayan quitado los tornillos de transporte.",
    "Compruebe que la carga no sea excesiva.",
    "Pulse Pausa o Cancelar dos veces y luego el botón de encendido una vez."
@@ -4613,6 +4651,7 @@
   "sym": "Código F8 E1: caudal de agua bajo",
   "cause": "El agua llega a la máquina con poco caudal.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Compruebe que el agua de la casa esté abierta y que los grifos frío y caliente estén totalmente abiertos.",
    "Compruebe que los manguitos de entrada no estén doblados.",
    "Si hay dispositivos anti-inundación en la línea, descártelos."
@@ -4622,6 +4661,7 @@
   "sym": "Código F9 E1: el desagüe tarda más de lo normal",
   "cause": "Tubo de desagüe doblado u obstruido, altura de tubo incorrecta o demasiada espuma.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Compruebe que el tubo de desagüe no esté doblado ni obstruido.",
    "Compruebe que la altura del tubo esté entre 99 cm y 244 cm.",
    "Use detergente HE si hay demasiada espuma."
@@ -4631,6 +4671,7 @@
   "sym": "Código U12: puerta abierta",
   "cause": "La puerta no está bien cerrada, hay ropa que impide cerrarla o la carga es excesiva.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Compruebe que ninguna prenda impida cerrar la puerta.",
    "Compruebe que la carga no sea excesiva.",
    "En máquinas de carga superior, compruebe que esté nivelada según la guía de instalación."
@@ -4640,6 +4681,7 @@
   "sym": "Código F02: fallo del circuito del motor",
   "cause": "El tambor no gira o gira de forma intermitente durante el lavado.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Llame al servicio de Hotpoint y pida un técnico.",
    "No reinicie el programa una y otra vez."
   ]
@@ -4648,6 +4690,7 @@
   "sym": "Código F05: obstrucción del desagüe o fallo de la bomba",
   "cause": "La puerta no se abre, o se abre con agua todavía en el tambor.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Limpie el filtro de la bomba si su modelo lo tiene.",
    "Compruebe el tubo de desagüe y la fontanería bajo el fregadero.",
    "Si persiste, llame al servicio de Hotpoint: probablemente haya que cambiar la bomba."
@@ -4657,6 +4700,7 @@
   "sym": "Código F06: fallo del cierre de puerta",
   "cause": "La puerta no se puede abrir ni cerrar, o la máquina no arranca con la puerta cerrada.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Compruebe que no haya obstrucciones en el cierre de la puerta.",
    "Si persiste, llame al servicio de Hotpoint y pida un técnico."
   ]
@@ -4665,6 +4709,7 @@
   "sym": "Código F07: fallo de la placa electrónica o del circuito de calentamiento",
   "cause": "El programa se detiene a medias, o la máquina no calienta y la bomba funciona sin parar.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Llame al servicio de Hotpoint y pida un técnico.",
    "No abra la máquina ni intente reparar la placa usted mismo."
   ]
@@ -4673,6 +4718,7 @@
   "sym": "Código F01: error de entrada de agua",
   "cause": "El grifo está cerrado o hay poca presión, el manguito está pinzado, el filtro de entrada está obstruido o el manguito está congelado.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Compruebe que el grifo esté abierto y la presión no sea baja.",
    "Compruebe que el manguito de entrada no esté pinzado ni doblado.",
    "Desenchufe la máquina y limpie el filtro de entrada.",
@@ -4684,6 +4730,7 @@
   "sym": "Código F24: desbordamiento",
   "cause": "La máquina ha cogido más agua de la debida.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Pause y reinicie el programa.",
    "Si sigue desbordando, cierre el grifo de agua de inmediato.",
    "Llame a un técnico."
@@ -4693,6 +4740,7 @@
   "sym": "Código F13: error de bloqueo de puerta",
   "cause": "La puerta está cerrada pero no se puede bloquear.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague y encienda el aparato.",
    "Reinicie el programa de lavado.",
    "Si el error persiste, llame a un técnico."
@@ -4702,6 +4750,7 @@
   "sym": "Código F14: error de desbloqueo de puerta",
   "cause": "La puerta está cerrada pero no se puede desbloquear.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague y vuelva a encender el aparato.",
    "Si el error persiste, llame a un técnico."
   ]
@@ -4710,6 +4759,7 @@
   "sym": "Código Unb: carga desequilibrada",
   "cause": "La ropa está enredada en el tambor o la carga es muy pequeña.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague, abra la puerta, separe la ropa enredada y vuelva a colocarla.",
    "Cierre la puerta y elija otra vez el programa de centrifugado.",
    "Si la carga es muy pequeña, añada más ropa o un par de toallas y pruebe otra vez."
@@ -4719,6 +4769,7 @@
   "sym": "HE: el agua entra por el lado equivocado",
   "cause": "La máquina está en frío y el agua del grifo frío supera el límite que acepta la máquina (50), así que el sensor lo interpreta como una conexión mal hecha.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Cierre el grifo y desenchufe la máquina antes de tocar cualquier manguito.",
    "Compruebe que el manguito frío está en la entrada fría y el caliente en la entrada caliente.",
    "Abra los grifos y ponga un programa corto en frío para ver si vuelve el código."
@@ -4728,6 +4779,7 @@
   "sym": "E7-1: el motor no gira en sentido horario durante el lavado",
   "cause": "El circuito del motor en sentido horario está cortado o en cortocircuito, y la placa registra un fallo de giro.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe la máquina y espere un minuto.",
    "Compruebe que el conector del motor está bien puesto y no está quemado ni suelto.",
    "Si el conector y el cableado están bien, el fallo está en la placa o en el motor: llame a un servicio técnico autorizado."
@@ -4737,6 +4789,7 @@
   "sym": "E7-2: el motor no gira en sentido antihorario durante el lavado",
   "cause": "El circuito del motor en sentido antihorario está cortado o en cortocircuito, y la placa registra un fallo de giro.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe la máquina y espere un minuto.",
    "Compruebe que el conector del motor está bien puesto y no está quemado ni suelto.",
    "Si el conector y el cableado están bien, el fallo está en la placa o en el motor: llame a un servicio técnico autorizado."
@@ -4746,6 +4799,7 @@
   "sym": "E7-3: el motor no gira durante el centrifugado",
   "cause": "El circuito del motor está cortado o en cortocircuito en el sentido del centrifugado.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe la máquina y espere un minuto.",
    "Compruebe que no hay nada atascado en el tambor que impida el giro.",
    "Si el tambor gira libre, el fallo está en la placa o en el motor: llame a un servicio técnico."
@@ -4755,6 +4809,7 @@
   "sym": "E7-4: el motor no gira en ningún sentido durante el lavado",
   "cause": "El circuito del motor está cortado o en cortocircuito en los dos sentidos, y la placa registra un fallo de giro.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe la máquina y espere un minuto.",
    "Compruebe el conector y el cableado del motor.",
    "El fallo está en la placa o en el motor: llame a un servicio técnico autorizado."
@@ -4764,6 +4819,7 @@
   "sym": "E9: no hay agua en el tambor durante el lavado",
   "cause": "Durante el lavado, no durante el llenado, el sensor no encuentra agua en el tambor, lo que significa que el agua se está escapando o que el tambor no la retiene.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Cierre el grifo y desenchufe la máquina, y mire debajo por si hay alguna fuga antes de nada.",
    "Si ve una fuga, no vuelva a poner la máquina: llame a un técnico.",
    "Si no hay fuga visible, el fallo suele ser el sensor de nivel o la placa: llame a un servicio técnico."
@@ -4773,6 +4829,7 @@
   "sym": "E3: el sensor de vibración y equilibrio está averiado",
   "cause": "El sensor de vibración (MEMS) está averiado o mal montado, así que no lee el movimiento del tambor.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe la máquina.",
    "Si la máquina es nueva o se desmontó hace poco, pida a un técnico que confirme que el sensor está bien montado.",
    "Si el sensor está averiado se cambia; no se repara."
@@ -4782,6 +4839,7 @@
   "sym": "Eb-1: el motor sigue girando al arrancar y no se detiene",
   "cause": "Al arrancar, el motor sigue girando más de un minuto, y la placa registra un fallo general del motor.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe la máquina de inmediato y deje que el motor se pare.",
    "No ponga otro programa antes de revisarla.",
    "El fallo está en la placa o en el motor: llame a un servicio técnico."
@@ -4791,6 +4849,7 @@
   "sym": "E5: la máquina no termina de llenarse en 20 minutos",
   "cause": "El agua de entrada llega débil o está cortada: el grifo está cerrado, el manguito está doblado o congelado, el filtro de entrada está obstruido o la presión es baja.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Cierre el grifo y desenchufe la máquina antes de desmontar nada.",
    "Compruebe que el grifo está abierto y que el manguito no está doblado ni congelado.",
    "Quite el manguito del lado de la máquina y aclare el filtro pequeño con agua, sin herramientas afiladas.",
@@ -4801,6 +4860,7 @@
   "sym": "E1: la máquina no desagua",
   "cause": "El agua no llega al nivel de reinicio en los 15 minutos siguientes al inicio del desagüe: el manguito de desagüe está obstruido o congelado, está subido demasiado o su extremo está metido en agua.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe la máquina y cierre el grifo.",
    "Compruebe que el manguito de desagüe no está doblado ni obstruido y que su extremo no está en el agua.",
    "Mantenga el extremo del manguito en la altura que indica su manual, y nunca por encima de 1,2 m.",
@@ -4811,6 +4871,7 @@
   "sym": "E2: la tapa se abrió durante el ciclo",
   "cause": "La tapa se abrió durante el lavado, el aclarado o el centrifugado, y la máquina se paró por seguridad.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Deje la tapa completamente cerrada.",
    "Pulse inicio/pausa para que el programa continúe.",
    "Si el código vuelve con la tapa cerrada, el interruptor de la tapa está averiado: llame a un servicio técnico."
@@ -4820,6 +4881,7 @@
   "sym": "E2-2: la carga está desequilibrada",
   "cause": "La ropa se juntó en un lado durante el centrifugado, y la máquina intentó corregirlo tres veces sin conseguirlo.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe la máquina y abra la tapa.",
    "Reparta la ropa por igual en el tambor y quite algo si la carga es grande.",
    "Compruebe que la máquina está nivelada sobre un suelo que no esté inclinado.",
@@ -4830,6 +4892,7 @@
   "sym": "E6-1: desbordamiento de agua",
   "cause": "El agua llegó al nivel de emergencia, la bomba de desagüe funcionó y las entradas se cerraron, y el agua se quedó en ese nivel cinco minutos, así que la máquina registró el fallo.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Cierre el grifo y desenchufe la máquina de inmediato, y no intente ponerla otra vez.",
    "Si el agua llegó al suelo, séquela y aleje cualquier enchufe o empalme eléctrico de la zona.",
    "Llame a un técnico: el fallo está en la válvula de entrada, la bomba de desagüe, el sensor de nivel o la placa.",
@@ -4840,6 +4903,7 @@
   "sym": "EA: agua en el tambor durante el centrifugado",
   "cause": "Durante el centrifugado hay agua en el tambor que no debería estar; la máquina intentó corregirlo cinco veces y después mostró el código.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe la máquina y cierre el grifo.",
    "Compruebe que la válvula de entrada cierra bien y que el manguito de desagüe no está obstruido ni subido demasiado.",
    "Una fuga en el tubo de presión es trabajo de un técnico.",
@@ -4850,6 +4914,7 @@
   "sym": "EE-4: el agua de entrada está demasiado caliente",
   "cause": "Al llenar en caliente o templado, el agua pasó de 63 grados, y la máquina abrió el lado frío 30 segundos para enfriarla y aun así no lo consiguió.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Cierre el grifo caliente y pruebe un programa en frío.",
    "Compruebe que el calentador de agua de la casa no está regulado muy alto.",
    "Si el código aparece también en frío, el sensor de temperatura está averiado: llame a un servicio técnico."
@@ -4859,6 +4924,7 @@
   "sym": "E10: la máquina no toma agua para el lavado",
   "cause": "El suministro de agua es débil o está cortado: el grifo está cerrado, el filtro de entrada está obstruido, la válvula de entrada está averiada, hay una fuga en el circuito de agua, o el sensor de presión o la placa tienen un fallo.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Compruebe que el grifo está abierto y que hay agua en la casa.",
    "Desenchufe la máquina, cierre el grifo, quite el manguito del lado de la máquina y aclare el filtro con agua.",
    "Mire si hay alguna fuga visible bajo la máquina; si la hay, no la ponga y llame a un técnico.",
@@ -4869,6 +4935,7 @@
   "sym": "E20: la máquina no desagua",
   "cause": "El recorrido del desagüe está obstruido, la bomba de desagüe o su válvula están averiadas, el manguito de desagüe está mal montado, o el sensor de presión ha fallado.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe la máquina.",
    "Compruebe que el manguito de desagüe no está doblado ni obstruido y que su extremo no está en el agua.",
    "Limpie el filtro de la bomba si el modelo lo tiene.",
@@ -4879,6 +4946,7 @@
   "sym": "E30: el sensor de presión ha fallado o necesita calibración",
   "cause": "El sensor de nivel no lee bien, o una fuga en el circuito de agua o un manguito de desagüe mal montado alteran la lectura.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Cierre el grifo y desenchufe la máquina.",
    "Compruebe que el manguito de desagüe está bien montado y su extremo no está en el agua.",
    "Busque fugas en cualquier unión bajo la máquina.",
@@ -4889,6 +4957,7 @@
   "sym": "E50: fallo en el sistema del motor",
   "cause": "El motor, su cableado o la placa de control tienen un fallo, o el motor está sobrecargado.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe la máquina.",
    "Reduzca la carga y ponga un programa corto: si el código vuelve con poca ropa, la carga no es la causa.",
    "Si el código vuelve, el fallo es el motor o la placa: llame a un servicio técnico."
@@ -4898,6 +4967,7 @@
   "sym": "E60: fuga de corriente del calentador o fallo del relé del calentador",
   "cause": "El relé del calentador ha fallado, hay fuga de corriente entre la resistencia y tierra, la resistencia está abierta, o el cableado está dañado.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Corte la corriente en el cuadro antes de nada y no vuelva a poner la máquina.",
    "Si notó una descarga en el cuerpo de la máquina, manténgala lejos del agua y no la toque.",
    "Es un fallo del circuito del calentador y necesita un técnico: nunca desmonte el calentador usted mismo."
@@ -4907,6 +4977,7 @@
   "sym": "E70: el sensor de temperatura del lavado ha fallado",
   "cause": "El sensor de temperatura (NTC) no lee, o su cableado o la placa tienen un fallo.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe la máquina.",
    "Ponga un programa en frío y otro en caliente y vea en cuál aparece el código.",
    "El sensor se cambia: llame a un servicio técnico."
@@ -4916,6 +4987,7 @@
   "sym": "E91: error de comunicación entre el panel y la placa principal",
   "cause": "La conexión entre el panel y la placa principal está cortada o suelta, o una de las dos placas está averiada.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe la máquina y espere un minuto.",
    "Compruebe que no hay humedad ni agua en el panel de mandos.",
    "El fallo está en el cableado o en la placa: llame a un servicio técnico."
@@ -4925,6 +4997,7 @@
   "sym": "EH0: la frecuencia o la tensión de red están fuera de límites",
   "cause": "La red de la casa está alta, baja o inestable (generador o inversor), o la placa no lee bien la tensión.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe la máquina.",
    "Compruebe que la red es estable; si la máquina va con generador o inversor, pásela a la red.",
    "Si el código vuelve con red estable, hay que revisar la placa: llame a un servicio técnico."
@@ -4934,6 +5007,7 @@
   "sym": "EC0: fallo en la vía de accionamiento del motor",
   "cause": "El triac que acciona el motor ha fallado, o su cableado o la placa tienen un fallo.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe la máquina.",
    "Si el código aparece en cuanto el programa empieza a girar, el fallo es la placa.",
    "La placa se revisa en un servicio técnico; no se repara en casa."
@@ -4943,6 +5017,7 @@
   "sym": "EF0: exceso de espuma o carga desequilibrada",
   "cause": "Demasiado detergente, filtro de desagüe lleno, manguito de desagüe doblado, o ropa acumulada en un lado.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe la máquina.",
    "Use la mitad de detergente en el próximo lavado y emplee detergente para máquinas automáticas.",
    "Limpie el filtro de desagüe y reparta la ropa en el tambor.",
@@ -5256,6 +5331,7 @@
   "sym": "Código E16: La puerta/tapa no está bloqueada.",
   "cause": "La puerta no se cierra hasta el final, algo está atascado o la cerradura está rota. · Gama de modelos: lavadoras Profilo (BSH Türkiye) — aparece el código E18, E:18 o F18 según el modelo",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "El usuario cierra la puerta hasta que escucha un clic y retira los elementos atascados.",
    "Si el código vuelve, el técnico comprobará la cerradura."
   ]
@@ -5264,6 +5340,7 @@
   "sym": "Código E17: Tarda mucho en entrar agua.",
   "cause": "Válvula parcial, baja presión, filtro de manguera obstruido o válvula de entrada. · Gama de modelos: lavadoras Profilo (BSH Türkiye) — aparece el código E18, E:18 o F18 según el modelo",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "El usuario abre la válvula una por una, limpia el filtro de entrada y verifica la presión.",
    "Si el código vuelve, será un técnico."
   ]
@@ -5272,6 +5349,7 @@
   "sym": "Código E18: La lavadora no puede drenar el agua dentro del tiempo permitido.",
   "cause": "Filtro, manguera de drenaje o bomba de escape obstruidos u obstruidos. · Gama de modelos: lavadoras Profilo (BSH Türkiye) — aparece el código E18, E:18 o F18 según el modelo",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "El usuario limpia el filtro de la bomba y endereza la manguera.",
    "Si el código vuelve, el técnico revisará la bomba."
   ]
@@ -5280,6 +5358,7 @@
   "sym": "Código E21: El motor no gira o el tambor está parado.",
   "cause": "Correa floja o rota, sobrecarga o motor/condensador. · Gama de modelos: lavadoras Profilo (BSH Türkiye) — aparece el código E18, E:18 o F18 según el modelo",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "El usuario reduce la carga, distribuye la ropa y experimenta.",
    "Si el código vuelve, el técnico revisará la correa y el motor."
   ]
@@ -5288,6 +5367,7 @@
   "sym": "Código E23: Agua en la base de la lavadora (Protección Aquastop).",
   "cause": "Fugas internas de mangueras, juntas o bomba. · Gama de modelos: lavadoras Profilo (BSH Türkiye) — aparece el código E18, E:18 o F18 según el modelo",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "El usuario cierra la válvula, desconecta la alimentación inmediatamente y llama a un técnico; no se realiza ninguna operación."
   ]
  },
@@ -5295,6 +5375,7 @@
   "sym": "Código E34: La cerradura de la puerta no cierra o no abre.",
   "cause": "Cerradura de puerta o su circuito de control. · Gama de modelos: lavadoras Profilo (BSH Türkiye) — aparece el código E18, E:18 o F18 según el modelo",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "El técnico comprueba la cerradura.",
    "El usuario no abre la puerta."
   ]
@@ -5659,6 +5740,7 @@
   "sym": "Código E0: La tapa está abierta y la lavadora está en modo alarma.",
   "cause": "La tapa está abierta o no cerrada al final. · Gama de modelos: Dawlance Top Load Automatic: los códigos aparecen en el temporizador digital (modelos AWM/DWT)",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "La tapa está abierta o no cerrada al final."
   ]
  },
@@ -5666,6 +5748,7 @@
   "sym": "Código F1: El sensor de nivel de agua está muerto.",
   "cause": "Sensor de presión/nivel o su manguera. · Gama de modelos: Dawlance Top Load Automatic: códigos que aparecen en el temporizador digital (modelos AWM/DWT)",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Sensor de presión/nivel o su manguera."
   ]
  },
@@ -5974,6 +6057,7 @@
   "sym": "Código CL: No es un mal funcionamiento: el indicador de bloqueo para niños está encendido.",
   "cause": "El bloqueo para niños está activado. · Gama de modelos: Lavadoras Videocon: los códigos difieren entre carga frontal y carga superior",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Bloqueo para niños activado."
   ]
  },
@@ -7311,6 +7395,7 @@
   "sym": "Código E5: La bomba de drenaje está obstruida.",
   "cause": "Filtro de bomba obstruido. · Gama de modelos: lavadoras Arçelik: la misma familia que Beko (mismo fabricante), se espera que los códigos coincidan",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Obstruido en el filtro de la bomba."
   ]
  },
@@ -7318,6 +7403,7 @@
   "sym": "Código E8: La lavadora no saca agua.",
   "cause": "La válvula está cerrada, el filtro de entrada está obstruido o la presión es baja. · Gama de modelos: lavadoras Arçelik — misma familia que Beko (mismo fabricante). Se espera que los códigos coincidan",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "La válvula está cerrada, el filtro de entrada está obstruido o la presión es baja."
   ]
  },
@@ -7325,6 +7411,7 @@
   "sym": "Código E12: El nivel del agua ha alcanzado el nivel Aquastop (detección de fugas).",
   "cause": "Fugas de agua en la base. · Gama de modelos: lavadoras Arçelik: la misma familia que Beko (mismo fabricante), se espera que los códigos coincidan",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Fugas de agua en la base."
   ]
  },
@@ -7332,6 +7419,7 @@
   "sym": "Código E17: El aumento de espuma dejó de girar antes de finalizar el programa.",
   "cause": "Polvo extra o polvo que no sea adecuado. · Gama de modelos: lavadoras Arçelik - misma familia que Beko (mismo fabricante), se espera que los códigos coincidan",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Exceso de polvo o polvo inadecuado."
   ]
  },
@@ -7339,6 +7427,7 @@
   "sym": "Código E18: La carga desequilibrada ha detenido el giro.",
   "cause": "Carga baja, excesiva o no distribuida. · Gama de modelos: lavadoras Arçelik — misma familia que Beko (mismo fabricante). Se espera que los códigos coincidan con",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "subcarga, sobrecarga o no distribuido."
   ]
  },
@@ -7346,6 +7435,7 @@
   "sym": "Código E27: El nivel del agua no sube (y la señal de bloqueo de puerta/cruce por cero no se activa).",
   "cause": "La manguera de drenaje no está conectada correctamente o hay un problema con la alimentación. · Gama de modelos: lavadoras Arçelik: la misma familia que Beko (mismo fabricante), se espera que los códigos coincidan",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "La manguera de drenaje no está conectada correctamente o hay un problema con el suministro."
   ]
  },
@@ -7353,6 +7443,7 @@
   "sym": "Código E29: Tensión de funcionamiento fuera de límites.",
   "cause": "El voltaje de la red es inestable. · Gama de modelos: Lavadoras Arçelik - misma familia que Beko (mismo fabricante). Se espera que los códigos coincidan.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "El voltaje de la red es inestable."
   ]
  },
@@ -7360,6 +7451,7 @@
   "sym": "Código E84: Fallo de conexión de red (HomeWhiz).",
   "cause": "Configuración de red o Wi-Fi. · Gama de modelos: lavadoras Arçelik: la misma familia que Beko (mismo fabricante), se espera que los códigos coincidan",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Configuración de red o Wi-Fi."
   ]
  },
@@ -7367,6 +7459,7 @@
   "sym": "Código SC: Mal funcionamiento que requiere servicio autorizado (después de fallar todas las comprobaciones).",
   "cause": "Mal funcionamiento interno de la placa o componentes. · Gama de modelos: lavadoras Arçelik: la misma familia que Beko (mismo fabricante), se espera que los códigos coincidan",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Mal funcionamiento interno de la placa o de los componentes."
   ]
  },
@@ -7381,6 +7474,7 @@
   "sym": "Código E5: La bomba de drenaje está obstruida o el agua no drena.",
   "cause": "Filtro de bomba o manguera de drenaje. · Gama de modelos: lavadoras Grundig - del grupo Arçelik/Beko, se espera que los códigos coincidan (E27 y E84 los encontré en la fuente turca, pero no los agregué)",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Filtro de bomba o manguera de drenaje."
   ]
  },
@@ -7388,6 +7482,7 @@
   "sym": "Código E8: La lavadora no saca agua.",
   "cause": "Llave de paso, válvula de entrada, filtro de entrada o placa. · Gama de modelos: lavadoras Grundig - del grupo Arçelik/Beko, se espera que los códigos coincidan (E27 y E84 los encontré en la fuente turca, pero no los agregué)",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Válvula de control, válvula de entrada, filtro de entrada o placa."
   ]
  },
@@ -7395,6 +7490,7 @@
   "sym": "Código E12: Fuga detectada en la base de la lavadora (Aquastop).",
   "cause": "Fuga interna causada por el sensor de inundación. · Gama de modelos: lavadoras Grundig - del grupo Arçelik/Beko, se espera que los códigos coincidan (E27 y E84 los encontré en la fuente turca, pero no los agregué)",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Fuga interna causada por el sensor de inundación."
   ]
  },
@@ -7402,6 +7498,7 @@
   "sym": "Código E17: El aumento de espuma dejó de apretar.",
   "cause": "Exceso de polvo o tipo de polvo incorrecto. · Gama de modelos: lavadoras Grundig - del grupo Arçelik/Beko, se espera que los códigos coincidan (E27 y E84 los encontré en la fuente turca, pero no los agregué)",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Exceso de polvo o tipo de polvo incorrecto."
   ]
  },
@@ -7409,6 +7506,7 @@
   "sym": "Código E18: La carga no está equilibrada, así que deje de girar.",
   "cause": "Carga aumentada, disminuida o no distribuida. · Gama de modelos: lavadoras Grundig - del grupo Arçelik/Beko, se espera que los códigos coincidan (E27 y E84 los encontré en la fuente turca, pero no los agregué)",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Sobrecarga, subcarga o carga no distribuida."
   ]
  },
@@ -7416,6 +7514,7 @@
   "sym": "Código E29: Tensión de alimentación fuera de límites.",
   "cause": "Un problema eléctrico en el lugar o mal suministro de agua. · Gama de modelos: lavadoras Grundig - del grupo Arçelik/Beko, se espera que los códigos coincidan (E27 y E84 los encontré en la fuente turca, pero no los agregué)",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Un problema eléctrico en el lugar o suministro de agua deficiente."
   ]
  },
@@ -9021,7 +9120,7 @@
   "sym": "Código E1: Mal funcionamiento del Aquastop: Ha funcionado el sistema antiinundación (en los modelos que lo tienen).",
   "cause": "Fuga de agua, active el sistema de protección. · Gama de modelos: GV63320, etc.",
   "steps": [
-   "Cierre la llave y llame al servicio técnico de Gorenje.",
+   "Cierre la llave de agua y llame al servicio técnico de Gorenje.",
    "No opere el dispositivo antes del examen."
   ]
  },
@@ -9102,7 +9201,7 @@
   "sym": "Código F18: Mal funcionamiento técnico: La lavadora se detuvo y apareció el código en la pantalla.",
   "cause": "El mal funcionamiento interno no es una de las causas que el usuario pueda solucionar (normalmente un problema de agua o calefacción). · Gama de modelos: modelos G 7xxx",
   "steps": [
-   "Bloquee la lavadora, cierre la válvula de agua y comuníquese con el servicio técnico de Miele."
+   "Apague la lavadora, cierre la llave de agua y contacte al servicio técnico de Miele."
   ]
  },
  "f49582e928": {
@@ -10163,6 +10262,7 @@
   "sym": "Código E11: Dificultad para sacar agua al momento de lavar",
   "cause": "La lavadora tardó más del límite permitido en llenarse en cualquier nivel, porque el agua es débil, la válvula no está lo suficientemente abierta o la manguera está retorcida.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Asegúrese de que la válvula esté abierta y que el agua de la casa esté corriendo.",
    "Cierre el agua, desconecte la electricidad, controle que la manguera no esté doblada ni bloqueada y limpie el filtro.",
    "Asegúrese de que el extremo de la manguera de drenaje no esté sumergido en agua (esto crea un sifón y evita el llenado).",
@@ -10173,6 +10273,7 @@
   "sym": "Código E40: La puerta está abierta",
   "cause": "La lavadora registra que la puerta está abierta, por lo que no iniciará ni completará el programa.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Cierra la puerta hasta que escuches el cierre.",
    "Si la puerta está cerrada con llave y el código es incorrecto, utilice la llave de la puerta o la cerradura — centro de mantenimiento."
   ]
@@ -10181,6 +10282,7 @@
   "sym": "Código E57: El inversor consume mucha corriente.",
   "cause": "El inversor consume más de 15 amperios: el funcionamiento del motor es anormal o está sobrecargado, o el motor/inversor se comporta de manera errática.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad inmediatamente.",
    "No vuelva a hacer funcionar la lavadora antes de la inspección.",
    "Centro de mantenimiento - motor o inversor."
@@ -10190,6 +10292,7 @@
   "sym": "Código E58: El inversor consume mucha corriente (mínima)",
   "cause": "El inversor consume más de 4,5 amperios: una carga excesiva en el tambor o un problema con el motor o su comportamiento.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "Reduzca la cantidad de ropa y ejecute un programa corto: si el código regresa con una carga ligera, entonces no es una carga.",
    "Si el motor o inversor regresa - centro de mantenimiento."
@@ -10199,6 +10302,7 @@
   "sym": "Código E59: No hay señal del alternador (el motor no está acelerando)",
   "cause": "La placa no recibe una señal de rotación del tacómetro durante 3 segundos, por lo que registra que el motor no está acelerando.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "Asegúrese de que el tambor no esté atascado para evitar que ruede.",
    "Si la caja de cambios está libre y se devuelve el código, el tacómetro, el motor o su comportamiento - un centro de mantenimiento."
@@ -10208,6 +10312,7 @@
   "sym": "Código E5A: Sobrecalentamiento del disipador de calor del inversor",
   "cause": "La temperatura del disipador de calor del inversor alcanzó los 88 grados, muy probablemente funcionamiento continuo o mala ventilación.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad y deje que la lavadora se enfríe.",
    "Asegúrese de que la lavadora no esté atrapada en un lugar cerrado y que los orificios de ventilación no estén bloqueados.",
    "Si el código regresa después del enfriamiento, inversor: centro de mantenimiento."
@@ -10217,6 +10322,7 @@
   "sym": "Código E5C: El voltaje de entrada es alto.",
   "cause": "El voltaje de entrada es de 430 voltios y el inversor está desconectado por motivos de protección.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la lavadora de la electricidad.",
    "Asegúrese de que la electricidad sea estable y no de un generador o inversor con el voltaje incorrecto.",
    "Si el voltaje está bien y el código vuelve, la placa — centro de mantenimiento."
@@ -10226,6 +10332,7 @@
   "sym": "Código E5H: El voltaje de entrada es bajo.",
   "cause": "El voltaje de entrada es inferior a 175 voltios, por lo que el inversor no puede arrancar el motor correctamente.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe la lavadora.",
    "Enciéndelo cuando la electricidad se estabilice (no cuando baje el voltaje).",
    "Si el voltaje está bien y el código está nuevamente, use el inversor o la placa - un centro de mantenimiento."
@@ -10235,6 +10342,7 @@
   "sym": "Código E86: Error al configurar la clave del programa",
   "cause": "La configuración de la clave del programa no coincide con el programa que esperaba la placa, por lo que la placa registró un error.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe la corriente por un minuto, vuelva a encenderla y ejecute otro programa.",
    "Si el código vuelve con todos los programas, la clave del software o la placa base - centro de mantenimiento."
   ]
@@ -10522,6 +10630,7 @@
   "sym": "Código E5E: Falla de comunicación entre el inversor y la placa principal",
   "cause": "No se reciben mensajes entre la placa del inversor y la placa principal, ya que los dos no están sincronizados.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la energía por un minuto y luego vuelva a encenderla.",
    "Si el código vuelve, no encienda la lavadora.",
    "Comportamiento o junta directiva — centro de mantenimiento."
@@ -10531,6 +10640,7 @@
   "sym": "Código E5F: La placa del inversor no puede arrancar el motor",
   "cause": "La placa del inversor no puede arrancar el motor en absoluto y lo más probable es que sea un defecto en la placa, el motor o su comportamiento.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "No vuelva a hacer funcionar la lavadora antes de la inspección.",
    "Centro de mantenimiento - inversor o motor."
@@ -10540,6 +10650,7 @@
   "sym": "Código E6A: El circuito de detección del relé de calefacción está roto",
   "cause": "El circuito de detección que sigue al relé de calefacción está defectuoso, por lo que la placa no está segura de si el calentador está encendido o apagado.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "Si el código regresa con cada programa activo, no utilice programas activos.",
    "Se revisa la placa - centro de mantenimiento."
@@ -10549,6 +10660,7 @@
   "sym": "Código E6H: Falta de coincidencia entre el sensor del relé de calefacción y el relé",
   "cause": "La placa vio que el relé de calefacción estaba en un estado diferente al que decía el sensor, por lo que registró el mal funcionamiento.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "No utilice programas de calefacción hasta el examen.",
    "Circuito de calefacción, trabajos técnicos - centro de mantenimiento."
@@ -10558,6 +10670,7 @@
   "sym": "Código E87: Mal funcionamiento en el procesador de la placa de visualización",
   "cause": "El procesador de la placa de visualización no funciona correctamente, ya que la pantalla y los botones no están seguros.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la energía por un minuto y luego vuelva a encenderla.",
    "Si el código vuelve, es necesario reemplazar el panel de visualización: centro de mantenimiento."
   ]
@@ -10566,6 +10679,7 @@
   "sym": "Código E98: Incompatibilidad entre la placa principal y el inversor",
   "cause": "La versión/configuración de la placa del inversor no son compatibles con la placa principal.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "Esto sucede a menudo después de cambiar la placa base por una que no está programada correctamente.",
    "Necesitamos un técnico para calibrar copias - centro de mantenimiento."
@@ -10848,6 +10962,7 @@
   "sym": "Código E12: Dificultad para sacar agua durante el secado",
   "cause": "La lavadora tardó más del permitido en sacar agua durante la etapa de secado: la válvula, el filtro o la presión.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Asegúrese de que la válvula esté abierta y que el agua de la casa esté corriendo.",
    "Cierre el agua, desconecte la electricidad, retire la manguera y limpie el filtro.",
    "Si el código está roto, la cerradura de entrada — centro de mantenimiento."
@@ -10857,6 +10972,7 @@
   "sym": "Código E13: Fuga de agua",
   "cause": "El sensor de fuga recogió agua en la base de la lavadora, por lo que el enfriador registró el mal funcionamiento.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Cierre la válvula de agua y desconecte la electricidad inmediatamente.",
    "Seque el agua que haya en la base y aleje cualquier enchufe o conexión eléctrica del lugar.",
    "No vuelva a encender la lavadora antes de la inspección; se trata de una fuga y se requiere un técnico.",
@@ -10867,6 +10983,7 @@
   "sym": "Código E21: Dificultad para drenar al momento del lavado",
   "cause": "El agua no drena dentro del tiempo permitido: el filtro o la manguera de drenaje está obstruido o la bomba está sobreutilizada.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad y cierre el agua.",
    "Limpie el filtro de la bomba y asegúrese de que la manguera de drenaje no esté doblada ni bloqueada.",
    "Asegúrese de que el extremo de la manguera esté a la altura correcta.",
@@ -10877,6 +10994,7 @@
   "sym": "Código E22: Dificultad para drenar al momento del secado",
   "cause": "El agua no drena durante la etapa de secado dentro del tiempo permitido.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "Asegúrese de que la manguera de drenaje no esté bloqueada y su extremo no esté sumergido en agua.",
    "Si el código vuelve a aparecer, bomba de drenaje - centro de mantenimiento."
@@ -10886,6 +11004,7 @@
   "sym": "Código E23: Mal funcionamiento en el triac de la bomba de drenaje",
   "cause": "El triac responsable de operar la bomba de drenaje en el enfriador está roto, por lo que la bomba no funciona correctamente.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "No vuelva a hacer funcionar la lavadora antes de la inspección.",
    "Se revisa la placa - centro de mantenimiento."
@@ -10895,6 +11014,7 @@
   "sym": "Código E24: Señal de error del circuito de detección del triac",
   "cause": "El circuito de detección del triac envió una señal de error al procesador y la placa registró el mal funcionamiento.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "Si el código vuelve con cada programa, no utilice la lavadora.",
    "Al-Bordah — centro de mantenimiento."
@@ -10904,6 +11024,7 @@
   "sym": "Código E35: Desbordamiento de agua",
   "cause": "El agua ha alcanzado el nivel de emergencia dentro de la lavadora, por lo que el sistema de protección ha interrumpido el ciclo.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Cierre la válvula de agua y desconecte la electricidad inmediatamente.",
    "Si llega agua al suelo, séquelo y retire cualquier enchufe o conexión eléctrica.",
    "Llame a un técnico - Defecto en la válvula de entrada, sensor de nivel o drenaje.",
@@ -10914,6 +11035,7 @@
   "sym": "Código E41: La puerta está abierta",
   "cause": "La puerta permaneció abierta por más de 15 segundos y el programa estaba funcionando, por lo que la lavadora se detuvo.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Cierra la puerta hasta que escuches el cierre.",
    "Dos Iniciar/Pausar para que se complete el programa.",
    "Si se devuelve el código y la puerta está cerrada, la llave de la puerta — centro de mantenimiento."
@@ -10923,6 +11045,7 @@
   "sym": "Código E42: Problema con la cerradura de la puerta",
   "cause": "La cerradura de la puerta no hace clic o no puedo indicarle a la unidad que está bloqueada.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "Asegúrese de que no haya nada atascado en la puerta y que esté bloqueada con la goma.",
    "Se cambia la cerradura de la puerta — centro de mantenimiento."
@@ -10932,6 +11055,7 @@
   "sym": "Código E43: Mal funcionamiento en el triac que alimenta la cerradura de la puerta",
   "cause": "El triac responsable de alimentar la cerradura de la puerta en el tablero está roto.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "No ponga en marcha la lavadora y no deje la puerta cerrada durante un programa.",
    "Al-Bordah — centro de mantenimiento."
@@ -10941,6 +11065,7 @@
   "sym": "Código E44: Mal funcionamiento en el triac del circuito del sensor de bloqueo de la puerta",
   "cause": "El triac responsable de alimentar el circuito del sensor de bloqueo de la puerta está roto, por lo que la placa no está segura de que la puerta esté bloqueada.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "Asegúrese de que la puerta esté cerrada sobre la goma y que no haya nada atascado.",
    "Al-Bordah — centro de mantenimiento."
@@ -10950,6 +11075,7 @@
   "sym": "Código E45: Señal de error del circuito del sensor de bloqueo de la puerta",
   "cause": "El circuito del sensor de bloqueo de la puerta envió una señal de error al procesador y la placa registró el mal funcionamiento.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "No opere la lavadora hasta la inspección.",
    "La puerta o la cerradura de la puerta - centro de mantenimiento."
@@ -10959,6 +11085,7 @@
   "sym": "Código E51: Cortocircuito en el triac que alimenta el motor",
   "cause": "El triac responsable de alimentar el motor está bloqueado (cortocircuito) y muy probablemente el motor, su comportamiento o el circuito.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad inmediatamente y no vuelva a encender la lavadora.",
    "Se trata de un mal funcionamiento en el circuito del motor; está prohibido operarlo antes de la inspección.",
    "Centro de mantenimiento."
@@ -10968,6 +11095,7 @@
   "sym": "Código E52: No hay señal del generador de velocidad del motor",
   "cause": "La placa no recibe una señal de velocidad del tacómetro, por lo que registró que el motor no está acelerando.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "Asegúrese de que el tambor no esté atascado para evitar que ruede.",
    "Si el traje está libre, el taco o el motor — centro de mantenimiento."
@@ -10977,6 +11105,7 @@
   "sym": "Código E53: Mal funcionamiento en el circuito de detección triac del motor",
   "cause": "El circuito de detección triac envió una señal incorrecta al procesador y la placa registró la falla.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "Si el código vuelve con cada programa, no utilice la lavadora.",
    "Al-Bordah — centro de mantenimiento."
@@ -10986,6 +11115,7 @@
   "sym": "Código E54: Los contactos del relé del motor están pegajosos",
   "cause": "El relé del motor está pegajoso, por lo que suministra un alto voltaje al motor hasta que se supone que debe estar desconectado. Esto es peligroso para el motor.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad inmediatamente.",
    "No vuelva a hacer funcionar la lavadora antes de la inspección.",
    "Tablero o relé del motor — centro de mantenimiento."
@@ -10995,6 +11125,7 @@
   "sym": "Código E61: Calefacción insuficiente al momento del lavado",
   "cause": "La temperatura del agua no alcanza la temperatura requerida en el momento especificado: el calentador, su circuito de suministro o el sensor de temperatura.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "Si el agua que entra está muy fría, intente con otro ciclo después de verificar el control de temperatura.",
    "Calentador o sensor — centro de mantenimiento."
@@ -11004,6 +11135,7 @@
   "sym": "Código E62: Sobrecalentamiento, aumento del tiempo de lavado",
   "cause": "La temperatura de lavado fue de 88 grados durante más de 5 minutos, por lo que la lavadora dejó de proteger.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad y deje que la lavadora se enfríe.",
    "Cierre la válvula de agua caliente y pruebe la de agua fría.",
    "Si el código vuelve, el calentador o el sensor de temperatura - centro de mantenimiento."
@@ -11013,6 +11145,7 @@
   "sym": "Código E66: Mal funcionamiento en el relé de alimentación del calentador",
   "cause": "La placa ve que el relé del calentador está en un estado diferente al que dice la sensación.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "No utilice programas de calefacción hasta el examen.",
    "Circuito de calefacción - centro de mantenimiento."
@@ -11022,6 +11155,7 @@
   "sym": "Código E68: Fuga de corriente a tierra",
   "cause": "El valor de voltaje eléctrico es diferente del valor básico, y esto es una indicación de una fuga de corriente a tierra.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la alimentación del panel inmediatamente y no vuelva a utilizar la lavadora.",
    "Si siente un escozor en el cuerpo de la lavadora, retírela del agua y no la toque.",
    "Existe peligro de relámpago: un técnico debe verificar la conexión a tierra, el calentador y el motor."
@@ -11031,6 +11165,7 @@
   "sym": "Código E69: El calentador está roto",
   "cause": "El circuito del calentador está roto (el calentador en sí o su comportamiento), por lo que el agua no se calienta.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "Si la lavadora solo funciona en modo frío, esto es una indicación de que el calentador está roto.",
    "El calentador o su comportamiento — centro de mantenimiento."
@@ -11040,6 +11175,7 @@
   "sym": "Código E71: El sensor de temperatura de lavado está roto",
   "cause": "El sensor de temperatura de lavado está cerrado o abierto, por lo que el enfriador de agua no puede leer la temperatura del agua.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "Si el código también viene con programas de frío, no utilices la lavadora.",
    "El sensor cambia — centro de mantenimiento."
@@ -11049,6 +11185,7 @@
   "sym": "Código E72: El sensor de temperatura del condensador de secado está roto",
   "cause": "El sensor de temperatura del condensador de secado lee fuera de los límites (cerrado o abierto).",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "No utilizar programas de lavado y secado.",
    "El sensor cambia — centro de mantenimiento."
@@ -11058,6 +11195,7 @@
   "sym": "Código E73: El sensor de temperatura del conducto de secado está roto",
   "cause": "El sensor de temperatura del conducto de secado lee fuera de los límites, por lo que el secado no se controlará correctamente.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "No utilice programas de secado.",
    "El sensor cambia — centro de mantenimiento."
@@ -11067,6 +11205,7 @@
   "sym": "Código E74: El sensor de temperatura de lavado está instalado en el lugar incorrecto",
   "cause": "El sensor de temperatura de lavado no está instalado en el lugar correcto, por lo que su lectura no refleja la temperatura del agua.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "Esto sucede a menudo después del mantenimiento o de cambiar un sensor.",
    "Necesitamos un técnico para ajustar su ubicación: un centro de mantenimiento."
@@ -11076,6 +11215,7 @@
   "sym": "Código E83: Error al leer la clave del software",
   "cause": "La placa no puede leer la posición correcta de la clave del software.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe la corriente por un minuto, vuelva a encenderla y ejecute otro programa.",
    "Si el código vuelve con todos los programas, la clave del software o la placa base - centro de mantenimiento."
   ]
@@ -11084,6 +11224,7 @@
   "sym": "Código E92: Falta de coincidencia entre la placa principal y la placa de visualización",
   "cause": "La versión de la placa principal y la versión de la placa de visualización no son compatibles.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "Esto sucede después de cambiar un panel o placa sin el programa correcto.",
    "Necesitamos un técnico para calibrar copias - centro de mantenimiento."
@@ -11093,6 +11234,7 @@
   "sym": "Código E93: La configuración del dispositivo es incorrecta.",
   "cause": "La configuración básica del dispositivo no es correcta. La placa registró un error de configuración.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "Este es un defecto de programación, no un defecto de uso.",
    "Necesita un técnico para restablecer el centro de mantenimiento."
@@ -11102,6 +11244,7 @@
   "sym": "Código E94: Configuración del ciclo de lavado incorrecta",
   "cause": "La configuración del ciclo de lavado no es consistente con el resto de configuraciones de la máquina.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad.",
    "Pruebe con otro programa después de reiniciar.",
    "Si vuelve, haga que lo restablezcan en un centro de mantenimiento."
@@ -11719,7 +11862,7 @@
   "sym": "Código E1: Error de comunicación entre la unidad interior y exterior",
   "cause": "La unidad interior no recibió una señal de respuesta de la unidad exterior durante 110 segundos y esto sucedió 4 veces seguidas. Causas comunes: conexión incorrecta, conector interno o externo muerto, EEV o reactor.",
   "steps": [
-   "Bloquee el cortador por un minuto y luego regréselo.",
+   "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Asegúrese de que el cable entre las dos unidades esté intacto y no aplastado ni cortado.",
    "Si el código vuelve, utilice el cable de comunicación o las dos placas - un técnico certificado."
   ]
@@ -11728,7 +11871,7 @@
   "sym": "Código E2: Error al detectar la señal de cruce por cero",
   "cause": "La placa no ve la señal de cruce por cero de la electricidad y esto afecta el tiempo de funcionamiento de las piezas.",
   "steps": [
-   "Bloquee el cortador por un minuto y luego regréselo.",
+   "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve, la placa interna es un técnico certificado."
   ]
  },
@@ -11745,7 +11888,7 @@
   "sym": "Código E4: El sensor de temperatura ambiente T1 está abierto o cerrado",
   "cause": "El sensor de temperatura del aire ambiente (T1) tiene una lectura rota o cerrada, ya que el aire acondicionado no puede medir la temperatura del lugar.",
   "steps": [
-   "Bloquee el cortador por un minuto y luego regréselo.",
+   "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve a aparecer, será necesario revisar y cambiar el sensor o su conector: un técnico certificado."
   ]
  },
@@ -11753,7 +11896,7 @@
   "sym": "Código E5: El sensor de temperatura del serpentín de refrigeración T2 está abierto o cerrado",
   "cause": "El sensor de temperatura del serpentín de la unidad interior (T2) tiene una lectura rota o cerrada.",
   "steps": [
-   "Bloquee el cortador por un minuto y luego regréselo.",
+   "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve a aparecer, es necesario reemplazar el sensor - técnico certificado."
   ]
  },
@@ -11770,7 +11913,7 @@
   "sym": "Código E6 o Eb: Error de comunicación entre el tablero de la unidad interior y el tablero de visualización",
   "cause": "La comunicación entre el tablero principal de la unidad interior y el tablero de visualización/pantalla está rota.",
   "steps": [
-   "Bloquee el cortador por un minuto y luego regréselo.",
+   "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve, utilice el cable de pantalla o la placa base: un técnico certificado."
   ]
  },
@@ -11778,7 +11921,7 @@
   "sym": "Código F0: Protección contra sobrecorriente",
   "cause": "La placa se desconectó debido a una corriente superior a la permitida en el circuito de la unidad externa.",
   "steps": [
-   "Bloquee el cortador por un minuto y luego regréselo.",
+   "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve, un técnico certificado revisará el compresor y la placa externa."
   ]
  },
@@ -11786,7 +11929,7 @@
   "sym": "Código F1: El sensor de temperatura del aire exterior T4 está abierto o cerrado.",
   "cause": "El sensor de temperatura del aire exterior (T4) tiene una lectura rota o cerrada.",
   "steps": [
-   "Bloquee el cortador por un minuto y luego regréselo.",
+   "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve a aparecer, es necesario reemplazar el sensor - técnico certificado."
   ]
  },
@@ -11794,7 +11937,7 @@
   "sym": "Código F2: El sensor de temperatura del serpentín de condensación T3 está abierto o cerrado",
   "cause": "El sensor de temperatura del serpentín de la unidad exterior (T3) tiene una lectura rota o cerrada.",
   "steps": [
-   "Bloquee el cortador por un minuto y luego regréselo.",
+   "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve a aparecer, es necesario reemplazar el sensor - técnico certificado."
   ]
  },
@@ -11802,7 +11945,7 @@
   "sym": "Código F3: El sensor de temperatura de escape del compresor T5 está abierto o cerrado",
   "cause": "El sensor de temperatura del tubo de escape (T5) tiene una lectura rota o cerrada.",
   "steps": [
-   "Bloquee el cortador por un minuto y luego regréselo.",
+   "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve a aparecer, es necesario reemplazar el sensor - técnico certificado."
   ]
  },
@@ -11810,7 +11953,7 @@
   "sym": "Código F4: Mal funcionamiento en la configuración de EEPROM de la unidad externa",
   "cause": "La placa externa no puede leer ni escribir sus configuraciones guardadas.",
   "steps": [
-   "Bloquee el cortador por un minuto y luego regréselo.",
+   "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve, la placa externa es un técnico certificado."
   ]
  },
@@ -11826,7 +11969,7 @@
   "sym": "Código P0: Mal funcionamiento del módulo IPM o protección contra sobretensiones IGBT",
   "cause": "El módulo de alimentación (IPM) en la unidad exterior se desconectó debido a una corriente alta.",
   "steps": [
-   "Bloquee el cortador por un minuto y luego regréselo.",
+   "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve, utilice el módulo IPM o la placa externa: un técnico certificado."
   ]
  },
@@ -11835,7 +11978,7 @@
   "cause": "La placa midió un voltaje CC fuera del rango permitido (voltaje alto o bajo).",
   "steps": [
    "Asegúrese de que la electricidad de la casa sea estable y que el disyuntor no esté desconectado.",
-   "Bloquee el cortador por un minuto y luego regréselo.",
+   "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve con electricidad adecuada, la fuente de alimentación externa está certificada por un técnico."
   ]
  },
@@ -11852,7 +11995,7 @@
   "sym": "Código P4: Mal funcionamiento en el accionamiento del compresor inversor",
   "cause": "El circuito de accionamiento del compresor no funciona correctamente (conexión, IPM, ventilador externo, compresor o fuente de alimentación).",
   "steps": [
-   "Bloquee el cortador por un minuto y luego regréselo.",
+   "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve, un técnico certificado revisará la transmisión y el compresor."
   ]
  },
@@ -11885,7 +12028,7 @@
   "sym": "Código 1-1: Cortocircuito en el termistor de temperatura del aire exterior",
   "cause": "El sensor de temperatura del aire exterior indica cerrado (cortocircuito).",
   "steps": [
-   "Bloquee el cortador por un minuto y luego regréselo.",
+   "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve a aparecer, es necesario reemplazar el sensor - técnico certificado."
   ]
  },
@@ -11929,7 +12072,7 @@
   "sym": "Código 5-0: Circuito abierto en el termistor de la bobina interna",
   "cause": "El sensor de temperatura de la bobina interna tiene una lectura rota (circuito abierto).",
   "steps": [
-   "Bloquee el cortador por un minuto y luego regréselo.",
+   "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve a aparecer, es necesario reemplazar el termistor - técnico certificado."
   ]
  },
@@ -11937,7 +12080,7 @@
   "sym": "Código 5-1: Circuito abierto en el termistor de aire exterior",
   "cause": "El sensor de temperatura del aire exterior tiene una lectura rota.",
   "steps": [
-   "Bloquee el cortador por un minuto y luego regréselo.",
+   "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve a aparecer, es necesario reemplazar el sensor - técnico certificado."
   ]
  },
@@ -11945,7 +12088,7 @@
   "sym": "Código 6-0: Aumento de corriente CC",
   "cause": "La placa midió una corriente CC superior a la permitida en el circuito inversor.",
   "steps": [
-   "Bloquee el cortador por un minuto y luego regréselo.",
+   "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve, utilice la placa externa o el compresor - un técnico certificado."
   ]
  },
@@ -11953,7 +12096,7 @@
   "sym": "Código 7-0: Aumento de corriente alterna (CA)",
   "cause": "La placa midió una corriente CA superior a la permitida.",
   "steps": [
-   "Bloquee el cortador por un minuto y luego regréselo.",
+   "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve, un técnico certificado revisará el compresor y el enfriador."
   ]
  },
@@ -11969,7 +12112,7 @@
   "sym": "Código 10-0: Mal funcionamiento en los datos EEPROM de la unidad externa",
   "cause": "La unidad externa no puede leer sus datos guardados.",
   "steps": [
-   "Bloquee el cortador por un minuto y luego regréselo.",
+   "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve, es necesario reemplazar la placa externa - técnico certificado."
   ]
  },
@@ -11993,7 +12136,7 @@
   "sym": "Código 13-0: El compresor no se enciende cuando está en funcionamiento.",
   "cause": "La placa intentó encender el compresor pero no giró.",
   "steps": [
-   "Bloquee el cortador por un minuto y luego regréselo.",
+   "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve, utilice el compresor o la placa: un técnico certificado."
   ]
  },
@@ -12009,7 +12152,7 @@
   "sym": "Código 17-0: Un circuito de comunicación abierto entre las dos unidades",
   "cause": "La línea de comunicación en serie entre las unidades interna y externa está rota.",
   "steps": [
-   "Bloquee el cortador por un minuto y luego regréselo.",
+   "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Asegúrese de que el cable entre las dos unidades esté intacto y no roto.",
    "Si el código vuelve, utilice el cable de comunicación o las dos placas - un técnico certificado."
   ]
@@ -12034,7 +12177,7 @@
   "sym": "Código 20-0: Mal funcionamiento en los datos EEPROM de la unidad interna",
   "cause": "La placa interna no puede leer sus datos guardados.",
   "steps": [
-   "Bloquee el cortador por un minuto y luego regréselo.",
+   "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve, es necesario reemplazar la placa interna - técnico certificado."
   ]
  },
@@ -12042,7 +12185,7 @@
   "sym": "Código 26-1: Mal funcionamiento en el termistor de temperatura ambiente",
   "cause": "El sensor de temperatura ambiente en la unidad interior lee incorrectamente.",
   "steps": [
-   "Bloquee el cortador por un minuto y luego regréselo.",
+   "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve a aparecer, es necesario reemplazar el sensor - técnico certificado."
   ]
  },
@@ -12059,7 +12202,7 @@
   "sym": "Código EH 00 o EH 0A: Mal funcionamiento de la memoria de la placa interna (EEPROM)",
   "cause": "El chip de memoria en la placa de la unidad interna está muerto.",
   "steps": [
-   "Bloquee el cortador por un minuto y luego regréselo.",
+   "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve, es necesario reemplazar la placa de la unidad interna - técnico certificado."
   ]
  },
@@ -12067,7 +12210,7 @@
   "sym": "Código EL 01: Error de comunicación entre la unidad interior y exterior",
   "cause": "No se recibe la señal entre las dos unidades.",
   "steps": [
-   "Bloquee el cortador por un minuto y luego regréselo.",
+   "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Asegúrese de que el cable entre las dos unidades esté intacto y no roto.",
    "Si el código vuelve, utilice el cable o una de las dos placas - un técnico certificado."
   ]
@@ -12076,7 +12219,7 @@
   "sym": "Código EH 02: Error en la comunicación con el puerto de la unidad interior",
   "cause": "Hay un problema con la comunicación interna en el puerto de la unidad interior.",
   "steps": [
-   "Bloquee el cortador por un minuto y luego regréselo.",
+   "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve, es necesario verificar y cambiar la placa interna: un técnico certificado."
   ]
  },
@@ -12084,7 +12227,7 @@
   "sym": "Código EC 51: Mal funcionamiento de la memoria de la placa externa (EEPROM)",
   "cause": "El chip de memoria de la placa de la unidad externa está muerto.",
   "steps": [
-   "Bloquee el cortador por un minuto y luego regréselo.",
+   "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve, es necesario reemplazar la placa de la unidad externa - técnico certificado."
   ]
  },
@@ -12092,7 +12235,7 @@
   "sym": "Código EC 52: Mal funcionamiento en el sensor de tubería de la unidad exterior",
   "cause": "El sensor de temperatura de la tubería en la unidad exterior lee incorrectamente.",
   "steps": [
-   "Bloquee el cortador por un minuto y luego regréselo.",
+   "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve a aparecer, un técnico certificado debe revisar el sensor o la instalación de la tubería."
   ]
  },
@@ -12108,7 +12251,7 @@
   "sym": "Código EH 60: Mal funcionamiento en el sensor de temperatura ambiente",
   "cause": "El sensor de temperatura ambiente en la unidad interior indica incorrectamente o no está en su lugar.",
   "steps": [
-   "Bloquee el cortador por un minuto y luego regréselo.",
+   "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve a aparecer, es necesario instalar o cambiar el sensor: un técnico certificado."
   ]
  },
@@ -12116,7 +12259,7 @@
   "sym": "Código EH 61: Mal funcionamiento en el sensor interno del evaporador",
   "cause": "El sensor de temperatura del evaporador en la unidad interior lee incorrectamente y durante horas la causa puede ser una falta de carga de freón.",
   "steps": [
-   "Bloquee el cortador por un minuto y luego regréselo.",
+   "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve, un técnico certificado verificará el sensor y la carga de freón."
   ]
  },
@@ -12183,7 +12326,7 @@
   "sym": "Código PC 42: Error de rectificación del compresor (arranque)",
   "cause": "El compresor no comienza a girar correctamente y lo más probable es que el motivo esté en el circuito de arranque.",
   "steps": [
-   "Bloquee el cortador por un minuto y luego regréselo.",
+   "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve a aparecer, opere el condensador o el compresor: un técnico certificado."
   ]
  },
@@ -12191,6 +12334,7 @@
   "sym": "Código E31: Señal del sensor de presión electrónico fuera de rango",
   "cause": "El sensor de presión electrónico envía una señal al enfriador fuera del rango permitido, por lo que el ciclo se cierra y la puerta se bloquea.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Corta la luz y el agua por un minuto y vuelve a encenderlos.",
    "Si el código vuelve, el sensor de presión, las conexiones o la placa: un técnico certificado."
   ]
@@ -12199,6 +12343,7 @@
   "sym": "Código E32: La lectura del sensor de presión es inestable al momento del drenaje",
   "cause": "El sensor electrónico tiene una frecuencia inestable durante el drenaje, por lo que el ciclo se detiene temporalmente.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Cierre el agua y limpie el filtro de drenaje y la manguera.",
    "Si vuelve a aparecer el código, el sensor de presión o su enchufe: un técnico certificado."
   ]
@@ -12207,6 +12352,7 @@
   "sym": "Código E38: El nivel del agua no cambia mientras el tambor está girando.",
   "cause": "La estufa no ve ningún cambio en el nivel del agua durante 30 segundos y el tambor está dañado, por lo que se cierra la fase de calentamiento.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Cortar la luz y el agua.",
    "Revisar la correa del motor (si el tambor está cortado, no está dañado).",
    "Limpiar el circuito de presión de depósitos.",
@@ -12217,6 +12363,7 @@
   "sym": "Código E3A: Un problema con el circuito de detección del relé del calentador de agua",
   "cause": "El relé del calentador de agua no puede detectar el estado del relé del calentador, por lo que el ciclo está cerrado.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague la electricidad por un minuto y vuelva a encenderla.",
    "Si el código vuelve, es necesario revisar y cambiar la placa: un técnico certificado."
   ]
@@ -12225,6 +12372,7 @@
   "sym": "Código E82: La placa no puede leer el modo cero en la tecla de programa",
   "cause": "La placa no puede leer el modo parada/cero en la tecla de programa (datos de configuración incorrectos).",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague la electricidad por un minuto y vuelva a encenderla.",
    "Si el código vuelve, es necesario configurar correctamente la placa o cambiarla: un técnico certificado."
   ]
@@ -12233,6 +12381,7 @@
   "sym": "Código E95: Interrupción de la comunicación entre el procesador y la memoria EEPROM",
   "cause": "El procesador no puede comunicarse con la memoria de configuración en la placa.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague la electricidad por un minuto y vuelva a encenderla.",
    "Si el código vuelve, es necesario reemplazar la placa - técnico certificado."
   ]
@@ -12241,6 +12390,7 @@
   "sym": "Código E97: La versión de la clave del programa no coincide con los datos de funcionamiento.",
   "cause": "La versión de la clave del programa es diferente de los datos de configuración en la placa.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague la electricidad por un minuto y vuelva a encenderla.",
    "Si el código vuelve, es necesario configurar o cambiar la placa: un técnico certificado."
   ]
@@ -12249,6 +12399,7 @@
   "sym": "Código EA1: Mal funcionamiento en el sistema de posicionamiento del tambor (DSP)",
   "cause": "El sistema de posicionamiento del tambor no funciona y se salta la fase de posicionamiento.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Compruebe la correa del motor; si el tambor está cortado, no está dañado.",
    "Si el sistema operativo está bien y el código está de regreso, use el sensor DSP o la placa - un técnico certificado."
   ]
@@ -12257,6 +12408,7 @@
   "sym": "Código EA6: Mal funcionamiento al abrir la puerta del tambor (DSP)",
   "cause": "El sistema DSP no puede abrir la tapa del tambor (modelos de carga superior) y el ciclo se detiene temporalmente.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Asegúrese de que no haya nada encima de la tapa o que la atrape.",
    "Si el código vuelve, revise la correa del motor o la cubierta del motor - un técnico certificado."
   ]
@@ -12265,6 +12417,7 @@
   "sym": "Código EC1: La válvula de entrada de agua está cerrada o bloqueada y el medidor está funcionando.",
   "cause": "El medidor de flujo de agua está funcionando, pero la válvula no deja entrar agua, por lo que el ciclo se cierra y la bomba de aguas residuales está funcionando.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Cierre el agua, revise el filtro de malla en la manguera de entrada y límpielo.",
    "Asegúrese de que el grifo esté lo suficientemente abierto.",
    "Si el código vuelve, la válvula o las conexiones - técnico certificado."
@@ -12274,6 +12427,7 @@
   "sym": "Código ED1: La comunicación entre el tablero principal y el tablero de secado está interrumpida",
   "cause": "La comunicación entre el tablero principal y el tablero de secado (WD) está rota.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague la electricidad por un minuto y vuelva a encenderla.",
    "Si el código vuelve, utilice el cable entre las dos placas o una de ellas - un técnico certificado."
   ]
@@ -12282,6 +12436,7 @@
   "sym": "Código ED4: Mal funcionamiento en los relés de secado",
   "cause": "Los relés del circuito de secado no funcionan correctamente y la secadora se apaga.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague la electricidad por un minuto y vuelva a encenderla.",
    "Si el código regresa, la placa es un técnico certificado."
   ]
@@ -12290,6 +12445,7 @@
   "sym": "Código ED6: Interrupción de la comunicación entre la placa principal y la placa de botones",
   "cause": "Se interrumpe la comunicación entre la placa principal y la placa de entrada (botones).",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague la electricidad por un minuto y vuelva a encenderla.",
    "Si el código vuelve, utilice el cable de interfaz o la placa - un técnico certificado."
   ]
@@ -12298,6 +12454,7 @@
   "sym": "Código EF1: El filtro de drenaje está obstruido (el drenaje tarda mucho)",
   "cause": "La etapa de drenaje dura más de lo permitido y lo más probable es que el filtro o la manguera estén obstruidos.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Cortar la luz y el agua.",
    "Desmonte el filtro de drenaje y límpielo de pelusas e hilos.",
    "Asegúrese de que la manguera de drenaje no esté doblada ni atascada.",
@@ -12308,6 +12465,7 @@
   "sym": "Código EF2: Exceso de espuma durante el drenaje",
   "cause": "Demasiado polvo o tipo de espuma, ya que la espuma ralentiza el drenaje.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Ejecute un ciclo de enjuague adicional.",
    "Reduzca la cantidad de polvo a la cantidad recomendada en la caja.",
    "Si se repite el código con un poco de polvo, técnico certificado."
@@ -12317,6 +12475,7 @@
   "sym": "Código EF3: Intervención de la protección Aqua Control (agua en la base)",
   "cause": "Ha llegado agua a la base del dispositivo, por lo que la protección ha activado el desagüe.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Cierre el agua y la electricidad inmediatamente.",
    "No vuelva a operar el dispositivo antes de confirmar la fuente de la fuga.",
    "Un técnico certificado detecta la ubicación de la fuga."
@@ -12326,6 +12485,7 @@
   "sym": "Código EF4: La presión de entrada de agua es baja o no hay señal del medidor",
   "cause": "El agua no ingresa con suficiente presión o el medidor de flujo no detecta el movimiento del agua.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Asegúrese de que el grifo esté completamente abierto.",
    "Compruebe el filtro de malla en la manguera de entrada y límpielo.",
    "Si la presión es débil en toda la casa, el problema está en la red, no en el dispositivo."
@@ -12335,6 +12495,7 @@
   "sym": "Código EF5: Carga desequilibrada en el tambor",
   "cause": "La ropa se amontona en un lado, por lo que se saltan las etapas finales de centrifugado.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Abra la puerta y distribuya la ropa uniformemente en el tambor.",
    "Si el código se repite con carga equilibrada, ayudantes o comentario - técnico certificado."
   ]
@@ -12343,6 +12504,7 @@
   "sym": "Código EH2: Alto voltaje",
   "cause": "La placa midió un voltaje superior al permitido, por lo que se detuvo.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Espere hasta que la electricidad se estabilice e intente.",
    "Si el problema es recurrente, un electricista certificado medirá el voltaje y resolverá el problema en la fuente."
   ]
@@ -12351,6 +12513,7 @@
   "sym": "Código EH3: Bajo voltaje",
   "cause": "La placa midió un voltaje inferior al permitido, por lo que se detuvo.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Espere hasta que la electricidad se estabilice e intente.",
    "Si el problema es recurrente, haga que un electricista certificado mida el voltaje."
   ]
@@ -12359,6 +12522,7 @@
   "sym": "Código E1: La lavadora no drena agua",
   "cause": "La manguera de drenaje está retorcida u obstruida, o la bomba de drenaje está muerta.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Cortar la luz y el agua.",
    "Compruebe la manguera de drenaje: ¿doblada, torcida o demasiado alta?",
    "Limpie el filtro de la bomba de drenaje, si está presente.",
@@ -12369,6 +12533,7 @@
   "sym": "Código E2: La puerta de la lavadora está abierta",
   "cause": "La lavadora ve que la tapa está abierta, por lo que no completa el ciclo.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Cerrar bien la tapa.",
    "Haga clic en Inicio/Pausa nuevamente.",
    "Si el código vuelve y la cubierta está bloqueada, use la llave de la cubierta: un técnico certificado."
@@ -12378,6 +12543,7 @@
   "sym": "Código E3: La carga está desequilibrada o la lavadora no está nivelada",
   "cause": "La ropa está amontonada en un lado o la lavadora está sobre un suelo irregular.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Abra la tapa y distribuya la ropa uniformemente.",
    "Asegúrese de que las cuatro patas de la lavadora estén apoyadas en el suelo y estables.",
    "Si el código se repite con carga equilibrada, los asistentes son técnicos titulados."
@@ -12387,6 +12553,7 @@
   "sym": "Código E4: La lavadora no extrae agua",
   "cause": "El grifo está cerrado, la manguera de entrada está doblada, la presión del agua es baja o la válvula del filtro está obstruida.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Asegúrese de que el grifo esté completamente abierto.",
    "Revise la manguera de entrada: ¿doblada o invertida (caliente/fría)?",
    "Limpie el filtro de malla en la entrada de la válvula.",
@@ -12397,6 +12564,7 @@
   "sym": "Código E6: Mal funcionamiento en el sensor de nivel de agua",
   "cause": "El sensor de nivel de agua no lee correctamente, por lo que el ciclo se detiene.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague la electricidad por un minuto y vuelva a encenderla.",
    "Si el código vuelve, utilice el sensor de nivel - técnico certificado."
   ]
@@ -12405,6 +12573,7 @@
   "sym": "Código E8: Mal funcionamiento de la cerradura de la puerta",
   "cause": "La cerradura de la puerta (tapa) no funciona correctamente y la lavadora no puede asegurarla.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Cierra bien la tapa y vuelve a intentarlo.",
    "Si vuelve a aparecer el código, cierre la puerta con llave: técnico certificado."
   ]
@@ -12413,6 +12582,7 @@
   "sym": "Código E9: Falla de comunicación entre las dos placas",
   "cause": "La comunicación entre el panel de visualización y la placa de alimentación está rota.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague la electricidad por un minuto y vuelva a encenderla.",
    "Si el código vuelve, utilice las dos placas o el cable entre ellas - un técnico certificado."
   ]
@@ -12421,6 +12591,7 @@
   "sym": "Código F2: Protección contra salpicaduras de agua",
   "cause": "El agua ha alcanzado un nivel crítico y la lavadora se ha detenido.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Cierra el agua y la electricidad.",
    "Asegúrese de que la manguera de entrada esté bien atada y no suelta.",
    "Si el código vuelve después de iniciarlo, verifique la válvula de entrada o el sensor de nivel: un técnico certificado."
@@ -12430,6 +12601,7 @@
   "sym": "Código FA: Mal funcionamiento en el sensor de nivel de agua",
   "cause": "El sensor de nivel de agua está muerto.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague la electricidad por un minuto y vuelva a encenderla.",
    "Si el código vuelve a aparecer, es necesario reemplazar el sensor - técnico certificado."
   ]
@@ -12438,6 +12610,7 @@
   "sym": "Código FC: Fallo de comunicación",
   "cause": "La comunicación entre el panel de visualización y la placa de alimentación está interrumpida.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague la electricidad por un minuto y vuelva a encenderla.",
    "Si el código vuelve, un técnico certificado revisará las dos placas y el cable."
   ]
@@ -12446,6 +12619,7 @@
   "sym": "Código FC1: Error de comunicación",
   "cause": "Error en la comunicación interna entre las partes de control.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague la electricidad por un minuto y vuelva a encenderla.",
    "Si el código vuelve, un técnico certificado."
   ]
@@ -12454,6 +12628,7 @@
   "sym": "Código FC2: Falla de comunicación entre el panel de visualización y la placa de alimentación",
   "cause": "No se recibe la señal entre el panel de visualización y la placa de alimentación.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague la electricidad por un minuto y vuelva a encenderla.",
    "Si el código vuelve, un técnico certificado revisará el cable y las dos placas."
   ]
@@ -12462,6 +12637,7 @@
   "sym": "Código OB: La carga está desequilibrada",
   "cause": "La ropa está apilada en una mano y la lavadora se detiene antes de centrifugar.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Abra la tapa y despliegue la ropa.",
    "Presione Inicio/Pausa para completar el ciclo.",
    "Asegúrese de que la lavadora esté nivelada."
@@ -12471,6 +12647,7 @@
   "sym": "Código E2-1: Problema al cerrar la tapa",
   "cause": "El bloqueo de la tapa no se bloquea y la lavadora no se bloquea.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Cierra bien la tapa y prueba.",
    "Si el código vuelve, bloquee la cubierta - técnico certificado."
   ]
@@ -12824,6 +13001,7 @@
   "sym": "Código E10 o E11: Dificultad para sacar agua para lavar",
   "cause": "La lavadora no saca suficiente agua: el grifo está cerrado o la presión es baja, los filtros están obstruidos o la manguera está retorcida.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Asegúrese de que el grifo esté abierto.",
    "Asegúrese de que la presión del agua en la casa no sea débil (la empresa dice 10 litros en aproximadamente un minuto).",
    "Compruebe la manguera de entrada: ¿doblada o agrietada?",
@@ -12835,6 +13013,7 @@
   "sym": "Código E20 o E21: La lavadora no desagua y no centrifuga.",
   "cause": "La etapa de drenaje no termina: un filtro obstruido, una manguera doblada, una altura de drenaje incorrecta o una bomba desbordada.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Ejecute el programa de intercambio si el programa que eligió no tiene intercambio.",
    "Asegúrese de que la salida de drenaje no esté bloqueada.",
    "Compruebe la manguera de drenaje: ¿doblada o apretada?",
@@ -12847,6 +13026,7 @@
   "sym": "Código E40 o E41: La puerta de la lavadora está abierta o no cerrada correctamente.",
   "cause": "La lavadora detecta que la puerta está abierta o mal cerrada.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Cierre bien la puerta y asegúrese de que no quede nada atrapado en ella.",
    "Si la puerta está bloqueada y el código es visible, cierre la puerta o el panel (centro de servicio autorizado)."
   ]
@@ -12855,6 +13035,7 @@
   "sym": "Código E90 o E91: Interrupción de la comunicación interna",
   "cause": "No hay comunicación entre las partes de control electrónico dentro del dispositivo.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague el dispositivo y vuelva a encenderlo.",
    "Desenchufe la alimentación del enchufe durante unos minutos y luego vuelva a encenderla.",
    "Si se devuelve el código, comuníquese con un centro de servicio autorizado."
@@ -12874,6 +13055,7 @@
   "sym": "Código E1: Velocidad superior a 60 rpm con la tapa abierta",
   "cause": "El sensor de velocidad lee una velocidad superior a 60 rpm con la tapa abierta, y esto es peligroso.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Cierre la tapa inmediatamente.",
    "Espere hasta que el tambor se detenga antes de abrir la tapa.",
    "Si el código vuelve y la tapa está cerrada, el sensor de velocidad o la cerradura, un técnico certificado."
@@ -12883,6 +13065,7 @@
   "sym": "Código E2: El motor se detuvo y la velocidad no disminuyó.",
   "cause": "La unidad de potencia desconectó el motor, pero la velocidad del tambor no disminuyó como se esperaba.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague la electricidad por un minuto y vuelva a encenderla.",
    "Si el código vuelve, el motor o el sensor de velocidad - técnico certificado."
   ]
@@ -12891,6 +13074,7 @@
   "sym": "Código E3: El motor está funcionando y el sensor de velocidad no detecta movimiento",
   "cause": "El motor está dando cuerda, pero el sensor de velocidad no detecta movimiento y, a menudo, hay una arandela, una correa o un condensador atrapados.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Abra la tapa y asegúrese de que no quede nada atrapado entre el tambor y la cuchilla.",
    "Mira, la correa está instalada correctamente y no está rota.",
    "Si el código vuelve, el sensor de velocidad o el motor: un técnico certificado."
@@ -12900,6 +13084,7 @@
   "sym": "Código E4: El bloqueo de la tapa no se bloquea o no se abre después de 40 segundos.",
   "cause": "El bloqueo de la tapa no se bloquea o no se abre dentro del tiempo permitido.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Asegúrese de que la tapa esté completamente cerrada y que no quede nada atrapado en la cerradura.",
    "Si el código vuelve, bloquee la cubierta o las conexiones - un técnico certificado."
   ]
@@ -12908,6 +13093,7 @@
   "sym": "Código E5: Velocidad superior a 1000 revoluciones",
   "cause": "El tambor ha alcanzado una velocidad superior a la permitida, muy probablemente la correa o la polea del motor.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague la electricidad.",
    "Asegúrese de que la lavadora no esté sobrecargada.",
    "Si el código vuelve, use la correa o las poleas - un técnico certificado."
@@ -12917,6 +13103,7 @@
   "sym": "Código E6: Un cortocircuito en el circuito del relé de seguridad",
   "cause": "El relé de seguridad en el circuito tiene un cortocircuito.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apaga la electricidad, espera 10 segundos y prueba.",
    "Si el código regresa, la placa es un técnico certificado."
   ]
@@ -12925,6 +13112,7 @@
   "sym": "Código E7: Corto en el triac",
   "cause": "El triac en la placa tiene un cortocircuito, generalmente debido a una sobrecarga o diarrea atrapada.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Abra la tapa y asegúrese de que no quede ropa atrapada entre el tambor y la paleta.",
    "Si el código regresa, la placa es un técnico certificado."
   ]
@@ -12933,6 +13121,7 @@
   "sym": "Código E8: El agua ha alcanzado el nivel máximo (desbordamiento)",
   "cause": "El nivel del agua se considera máximo y lo más probable es que la válvula de entrada no cierre o la manguera del sensor esté bloqueada.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Cierre la válvula de agua inmediatamente.",
    "Apague la electricidad.",
    "No ponga en marcha la lavadora antes de que baje el nivel del agua.",
@@ -12943,6 +13132,7 @@
   "sym": "Código E9: Las válvulas se abren y el nivel del agua no cambia.",
   "cause": "La lavadora abre la válvula de entrada y no siente que el agua haya aumentado: no hay agua, la presión es débil o los filtros están obstruidos.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Asegúrese de que la válvula de agua esté abierta y el agua esté corriendo.",
    "Compruebe las mangueras de entrada: ¿dobladas o no conectadas?",
    "Limpiar los filtros de las válvulas.",
@@ -12953,6 +13143,7 @@
   "sym": "Código E01: La puerta de la lavadora no está cerrada correctamente.",
   "cause": "La lavadora ve que la puerta no está bien cerrada.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Cierre la puerta hasta que escuche un clic.",
    "Si el código aún aparece, apague la lavadora, desconecte el enchufe y comuníquese con un centro de servicio autorizado."
   ]
@@ -12961,6 +13152,7 @@
   "sym": "Código E02: La presión del agua o el nivel del agua es bajo",
   "cause": "El agua no conecta con suficiente presión o el nivel del agua dentro de la lavadora es bajo.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Asegúrese de que el grifo esté completamente abierto.",
    "Asegúrese de que no haya puntos de agua en la zona.",
    "Si el código aún aparece, desenchufe el enchufe, cierre el grifo y comuníquese con un centro de servicio autorizado."
@@ -12970,6 +13162,7 @@
   "sym": "Código E03: La bomba de drenaje o su filtro",
   "cause": "La bomba de drenaje está defectuosa, el filtro está obstruido o su conexión eléctrica no es correcta.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Cortar la luz y el agua.",
    "Limpiar el filtro de la bomba.",
    "Si se devuelve el código, comuníquese con un centro de servicio autorizado."
@@ -12979,6 +13172,7 @@
   "sym": "Código E04: Demasiada agua en la lavadora",
   "cause": "La lavadora tiene más agua que la cantidad permitida.",
   "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Deje que la lavadora escurra el agua por sí sola.",
    "Cuando se acabe el agua, apaga la lavadora y desenchufa el enchufe.",
    "Cerrar el grifo y contactar con un centro de servicio autorizado."

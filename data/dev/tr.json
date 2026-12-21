@@ -1309,7 +1309,7 @@
   "sym": "Termosifon suyu ısıtmıyor",
   "cause": "Termosifona elektrik gelmiyor (anahtar/sigorta kapalı), ya da program ve sıcaklık ayarlı değil.",
   "steps": [
-   "Herhangi bir şey yapmadan önce kesiciden ısıtıcıya giden gücü kapatın. Kıvılcım, yanmış tel veya şeytan kokusu görürseniz cihazı açmayın ve ehliyetli bir elektrikçi çağırın.",
+   "Herhangi bir işlem yapmadan önce şalterden ısıtıcının elektriğini kesin. Kıvılcım, yanmış kablo veya yanık kokusu görürseniz cihazı çalıştırmayın ve yetkili bir elektrikçi çağırın.",
    "Duvardaki termosifonun yanındaki sigorta kutusuna bakın ve anahtarı açın (kol şeklindeki anahtar).",
    "Termosifonun önündeki düğmeyi sağa çevirin ve 10 ile 75 derece arasında bir sıcaklık seçin.",
    "Oklu kırmızı lamba su ısınana kadar yanar, seçtiğiniz dereceye ulaşınca söner.",
@@ -1755,7 +1755,7 @@
   "sym": "Elektrikli termosifon suyu ısıtmıyor",
   "cause": "Isıtıcıdaki kireç tortusu elektriğin ısıya dönüşmesini engelliyor, ya da ısıtıcı bozulmuş veya yıpranmış, ya da prizde veya iç parçada elektrik arızası var.",
   "steps": [
-   "Herhangi bir şey yapmadan önce kesiciden ısıtıcıya giden gücü kapatın. Kıvılcım, yanmış tel veya şeytan kokusu görürseniz cihazı açmayın ve ehliyetli bir elektrikçi çağırın.",
+   "Herhangi bir işlem yapmadan önce şalterden ısıtıcının elektriğini kesin. Kıvılcım, yanmış kablo veya yanık kokusu görürseniz cihazı çalıştırmayın ve yetkili bir elektrikçi çağırın.",
    "Termosifonu kapatın ve bir süre sonra tekrar açın: çalışırsa basit bir sorundu.",
    "Hâlâ ısıtmıyorsa bu teknisyen işidir: ısıtıcıyı söküp kirece bakması veya değiştirmesi gerekir.",
    "Suyu sert olan bölgelerde sorunun tekrarlanmaması için kireç filtresi taktırmayı düşünün.",
@@ -3609,6 +3609,7 @@
   "sym": "Çamaşır makinesi suyu tahliye etmiyor",
   "cause": "Tahliye hortumu bükülmüş veya tıkalı, ya da pompa filtresi saç, iplik ve küçük kirlerle tıkanmış, ya da pompanın kendisi tıkalı.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Çamaşır makinesinin fişini çekin ve programı OFF'a alın.",
    "Tahliye hortumunu kontrol edin: düz gitmeli, bükülmemiş ve ezilmemiş olmalı; makinenin arkası ile duvar arasında en az 10 cm bırakın.",
    "Alttaki servis kapağını açın, küçük hortumun altına bir kap koyun ve suyu yavaşça boşaltın: su çok sıcak olabilir.",
@@ -3621,6 +3622,7 @@
   "sym": "Çamaşır makinesi sıkmıyor",
   "cause": "Çamaşır tamburda eşit dağılmamış (havlu gibi ağır parçalar hafiflerle birlikte), ya da pompa filtresi tıkalı, bu yüzden sıkma iptal ediliyor veya hızı düşüyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Makineyi açın ve çamaşırı tamburda dağıtın, büyük ve küçük parçaları karıştırın.",
    "Nevresim ve yastık kılıflarının fermuar ve düğmelerini kapatın.",
    "Pompa filtresi tıkalıysa temizleyin, sonra yeniden sıkma programı çalıştırın.",
@@ -3631,6 +3633,7 @@
   "sym": "Çamaşır makinesi sıkarken çok titriyor",
   "cause": "Taşıma cıvataları hâlâ takılı (yeni önden yüklemeli makinelerde), ya da dört ayak da yere sağlam basmıyor, ya da tek büyük bir parça veya fazla çamaşır var.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kapağı açın ve tamburu elle itin: şasiye sabitlenmiş gibi hissettiriyorsa ve hiç hareket etmiyorsa taşıma cıvataları hâlâ takılıdır ve çıkarılmalıdır.",
    "Dört ayağın da yerde ve ayarlı olduğundan emin olun.",
    "Yükü dağıtın, büyük parçaları veya fazla miktarı çıkarın.",
@@ -3641,6 +3644,7 @@
   "sym": "Çamaşır makinesinin kapağı kilitli ve açılmıyor",
   "cause": "Program bitmemiş veya duraklatılmış, ya da tamburda su olduğu için kapak güvenlik amacıyla kilitli, ya da elektrik kesintisi veya elektriksel arıza olmuş.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Programın bitmesini bekleyin veya makineyi yeniden başlatıp tamamlamasına izin verin.",
    "Program bittiyse ve kapak hâlâ kilitliyse: makinenin fişini çekin, birkaç dakika bekleyin ve geri takın: bu birçok durumda kapak kilidini bırakır.",
    "Açmayı denemeden önce tamburda su olmadığından emin olun: su varken makine kapağı açmaz.",
@@ -3652,6 +3656,7 @@
   "sym": "Çamaşır makinesi ekranında OE kodu",
   "cause": "Tahliye pompası filtresi tıkalı, ya da tahliye hortumu bükülmüş veya ezilmiş, ya da hortum donmuş.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Alttaki servis kapağını açın, küçük hortumun altına bir kap koyun ve suyu boşaltmak için kapağı çekin: su sıcak olabilir.",
    "Pompa kapağını sökün, filtreyi çıkarın ve diş fırçasıyla temizleyin.",
    "Hortum kapağını ve pompa kapağını geri takın, servis kapağını kapatın.",
@@ -3663,6 +3668,7 @@
   "sym": "Çamaşır makinesi normalden uzun sürüyor",
   "cause": "Yük dengeli değil, bu yüzden sıkma iptal ediliyor ve makine çamaşırı dağıtmak için ek sıkma denemeleri yapıyor, bu da programı uzatıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Çamaşırı tamburda dağıtın ve büyük ile küçük parçaları karıştırın.",
    "Fermuar ve düğmeleri kapatın.",
    "Çamaşırı yeniden yerleştirdikten sonra bir sıkma programı daha çalıştırın.",
@@ -3867,6 +3873,7 @@
   "sym": "Klima çalışıyor ama yeterince soğutmuyor",
   "cause": "Cihaz soğutma modunda değil (hava temizleme, nem alma, AI veya enerji tasarrufu modları dış üniteyi sürekli çalıştırmayabilir), ya da dış ünitenin çevresinde bir şey var ve ısı dışarı çıkamıyor, ya da kirli filtre veya perde iç ünitenin hava çıkışını kapatıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kumandadan soğutma (Cooling) modunu seçin.",
    "Sıcaklığı 18 dereceye, fanı High'a alın; enerji tasarrufu ve sessiz modu kapatın.",
    "En az 30 dakika çalıştırın, dış ünitenin devreye girip girmediğine bakın ve havanın soğuk olup olmadığını kontrol edin.",
@@ -3878,6 +3885,7 @@
   "sym": "Dış ünite çalışmıyor",
   "cause": "Hava temizleme, nem alma, AI veya enerji tasarrufu gibi bazı modlar dış üniteyi sürekli çalıştırmaz, bu yüzden iç ünite soğuk olmayan hava üfler.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kumandadan soğutma (Cooling) modunu seçin.",
    "Sıcaklığı 18 dereceye, fanı High'a alın.",
    "Enerji tasarrufu ve sessiz modu kapatın.",
@@ -3889,6 +3897,7 @@
   "sym": "İç üniteden su damlıyor",
   "cause": "Tıkalı hava filtresi buzlanıp sonra eriyerek suya dönüşür, ya da tahliye hortumu tıkalıdır, ya da tahliye borusunun eğimi yanlıştır, ya da iç ünite hatalı monte edilmiştir, ya da gaz azlığı buzlanma ve ardından damlamaya yol açar.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Herhangi bir kontrol öncesinde klimanın fişini çekin ve şalterini indirin: su elektriği iletir.",
    "Damlama altına bir kap koyun ki bir yere zarar gelmesin.",
    "Hava filtresini düzenli olarak temizleyin: tıkalı filtre buzlanmaya ve sızıntıya yol açar.",
@@ -3900,6 +3909,7 @@
   "sym": "Klima filtresini nasıl temizlerim?",
   "cause": "Filtre toz ve saç toplar; tıkanınca hava akışı ve soğutma azalır, ses artar; bazı filtreler (koku ve virüs filtreleri) yıkanamaz, değiştirilmesi gerekir.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Temizlemeden önce klimayı kapatın ve fişini çekin.",
    "Ön paneli yukarı itin ve ince filtreyi çıkarın.",
    "Süpürgeyle veya yumuşak bir fırçayla temizleyin.",
@@ -3912,6 +3922,7 @@
   "sym": "Klimanın ekranında hata kodu çıkıyor",
   "cause": "Klima, çalışma veya montaj kaynaklı bir arıza olduğunda harf ve rakamlardan oluşan bir kod gösteren kendi kendine teşhis testi yapar.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kumandayı klimaya doğrultun ve Power, Mode ve SET tuşlarına birlikte 5-7 saniye basılı tutun (Smart Install modu).",
    "Test 7 ile 13 dakika sürer, bu sırada lambalar yanıp sönebilir ve kumanda bu modda çalışmaz.",
    "Sağ alt köşedeki rakamlara bakın: 0'dan 99'a kadar sayarlar.",
@@ -3924,6 +3935,7 @@
   "sym": "Klima çok ses yapıyor ve az soğutuyor",
   "cause": "Kirli filtre veya iç ünitenin hava çıkışını kapatan perde: zayıf hava akışı soğutmayı azaltır ve sesi artırır.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "İç ünitenin filtresini temizleyin.",
    "Perdeleri ve mobilyaları hava girişinden ve hava çıkışından uzaklaştırın.",
    "Dış üniteyi kapatan bir şey olmadığından emin olun.",
@@ -3934,6 +3946,7 @@
   "sym": "Çamaşır makinesi kapıdan veya altından su sızdırıyor",
   "cause": "Önden yüklemeli makinelerde sızıntı genelde birkaç bilinen yerden gelir: deterjan çekmecesi tıkanmıştır veya deterjan kalıntısı birikip taşar, ya da kapı contasında saç, tüy ve kalıntı vardır veya conta yırtılmıştır, ya da tahliye pompası filtresi yerine tam oturmamıştır veya kapağı gevşektir, ya da giriş veya tahliye hortumunda bir sorun vardır.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Önce makinenin fişini çekin.",
    "Suyun nereden geldiğini bulun: deterjan çekmecesi, kapı, sol alttaki filtre veya hortumlar.",
    "Deterjan çekmecesi: tamamen dışarı çekin, çamaşır suyu ile yumuşatıcı bölmesi arasındaki serbest bırakma düğmesine basın ve bölmeleri çıkarın (önce ön kenarı kaldırın, arkadaki tırnak hassastır). Ilık suyla ve yumuşak süngerle yıkayın, çekmece yuvasındaki kalıntıları silin ve yerine takmadan önce tamamen kurutun.",
@@ -3946,6 +3959,7 @@
   "sym": "Çamaşır makinesinin içinde küf kokusu",
   "cause": "Küf ve koku, tekrarlanan kullanımdan sonra iyi kurumadan kalan nemden, ya da biriken deterjan, yumuşatıcı ve kir kalıntısından, ya da yıkama sonrası kapı kapalıyken yetersiz havalandırmadan kaynaklanır.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kazanın boş olduğundan emin olun ve kalan suyu boşaltmak için sadece sıkma programını çalıştırın.",
    "Sıvı klorlu çamaşır suyunu deterjan bölmesine maksimum çizgisine kadar dökün (çamaşır suyu bölmesine değil).",
    "Self Clean, Self Clean+ veya Pure Cycle programını çalıştırın: üstten yüklemelide yaklaşık bir saat, önden yüklemelide 4 saat sürer; program yoksa normal program kullanın.",
@@ -4031,6 +4045,7 @@
   "sym": "Klimadan kötü koku geliyor",
   "cause": "İç ısı eşanjöründe nem ve küf birikir, ya da hava filtresi kirlidir: soğutma sırasında eşanjörde su yoğuşur, ıslak kalırsa koku içeride hapsolur ve küf oluşur, bu yüzden çıkan hava nemli havlu gibi kokar.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Sıcaklığı 20 derece veya altına ayarlayın: böylece eşanjör sürekli soğuk kalır ve koku azalır.",
    "Soğutmayı kapattıktan sonra cihazı kapatmadan önce yaklaşık 30 dakika fan modunda çalıştırın: bu, eşanjörde kalan suyu kurutur.",
    "Hava filtresini çıkarın ve kılavuzda yazdığı gibi suyla iyice yıkayın, havalanan ve gölge bir yerde tamamen kurutun: doğrudan güneş filtreyi eğebilir.",
@@ -4043,6 +4058,7 @@
   "sym": "LG klimanın hata kodunu nasıl okurum?",
   "cause": "Hata kodları modele göre değişir: duvar tipi kumandanın LED'inde yanıp sönme sayısıyla, yer tipi ekranda, kaset tipi ise farklı aralıklarla yanıp sönerek gösterir.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Duvar veya yer tipi: ilk LED birler basamağını, ikincisi onlar basamağını verir: yani ilk LED düzenli olarak 5 kez yanıp sönerse kod CH05'tir.",
    "Ekranlı yer tipi: ekran kodu sırayla gösterir, örneğin CH sonra 2 sonra 37 = CH237.",
    "Taşınabilir veya pencere tipi: LCD modeller kodu ekranda gösterir, LED modeller CH sonra 02 sonra CH sonra 02 şeklinde tekrarlar.",
@@ -4228,6 +4244,7 @@
   "sym": "Klima hiç açılmıyor",
   "cause": "Fiş gevşek veya ısınıyor, ya da klima özel bir prize değil çoklu prize bağlı, ya da klimanın kendi sigortası atmış.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Fişe bakın: gevşek veya sıcaksa çekin ve yaklaşık 30 dakika soğumaya bırakın, sonra duvara düzgün takın.",
    "Çoklu prizden çıkarın ve klimayı duvardaki özel prize takın.",
    "Zorunluluktan çoklu priz kullanmanız gerekiyorsa 16 amper veya üstü olmalı, kablosu 2 ile 2,5 mm olmalı ve klima tek başına ona bağlı olmalı.",
@@ -4240,6 +4257,7 @@
   "sym": "Kumanda klimayı açmıyor",
   "cause": "Kumandanın pilleri bitmiş, ya da kumanda cihazla gelen kumanda değil, ya da sigorta atmış, ya da odadaki üç dalga boylu floresan lamba sinyali bozuyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kumandanın ekranına bakın: kapalıysa pilleri değiştirin.",
    "Pillerden sonra ekran hâlâ yanmıyorsa veya yanıp sönüyorsa kumanda arızalıdır ve değişmesi gerekir.",
    "Ekran normalse kumandayı telefon kamerasıyla test edin (iPhone gibi bazı modeller bunu desteklemez): kumandayı kameraya tutup bir düğmeye basın: yanıp sönen bir ışık görürseniz kumanda sağlamdır ve sorun cihazın kendisindedir.",
@@ -4439,6 +4457,7 @@
   "sym": "E-30 kodu: kapak tam kapanmamış",
   "cause": "Kapak tam kapanmamış veya kapak ile tambur arasına bir şey sıkışmış.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kapak yerine oturana kadar sıkıca kapatın.",
    "Contayı kontrol edin ve kapak ile tambur arasına sıkışan ne varsa çıkarın.",
    "Programı yeniden başlatın."
@@ -4448,6 +4467,7 @@
   "sym": "E-10 kodu: makine yeterince su almıyor",
   "cause": "Su basıncı düşük, giriş hortumu bükülmüş veya giriş valfi filtresi tıkalı.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Musluktaki su basıncının düşük olmadığını kontrol edin.",
    "Giriş hortumu bükülmüş veya ezilmişse düzeltin.",
    "Fişi çekin, giriş valfi filtresini açın ve içindeki kalıntıları temizleyin."
@@ -4457,6 +4477,7 @@
   "sym": "E-21 kodu: tahliye çok uzun sürüyor",
   "cause": "Tahliye hortumu tıkalı veya bükülmüş ya da pompa filtresi tıkanmış.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Tahliye hortumunun tıkalı veya bükülü olmadığını kontrol edin.",
    "Pompa filtresini temizleyin.",
    "Tahliye veya sıkma programı çalıştırıp yeniden deneyin."
@@ -4466,6 +4487,7 @@
   "sym": "E-12 kodu: taşma",
   "cause": "Makine olması gerekenden fazla su almış.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Makineyi durdurun ve kullanmayın.",
    "Toshiba servisini arayın; bu evde çözülecek bir durum değil."
   ]
@@ -4474,6 +4496,7 @@
   "sym": "E20 veya E21 kodu: makine suyu tahliye etmiyor",
   "cause": "Pompa filtresi tıkalı, tahliye hortumu bükülmüş, gider tıkalı veya tahliye yüksekliği yanlış.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Tahliye hortumunun gidere en fazla 10 cm girmesini sağlayın.",
    "Tahliye yüksekliğinin 100 cm'yi geçmediğinden emin olun.",
    "Pompa filtresini temizleyin.",
@@ -4484,6 +4507,7 @@
   "sym": "E40 veya E41 kodu: kapak kapanmamış",
   "cause": "Kapak tam kapanmamış, contaya bir şey sıkışmış, yük fazla ya da çocuk kilidi açık.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kilit sesini duyana kadar kapağı itin.",
    "Kapak ile conta arasına sıkışan ne varsa çıkarın.",
    "Yükü azaltıp yeniden deneyin.",
@@ -4494,6 +4518,7 @@
   "sym": "E01 kodu: kapak tam kapanmamış",
   "cause": "Kapak tam kapanmamış.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Klik sesini duyana kadar kapağı kapatın.",
    "Kod devam ederse makineyi kapatın ve fişini çekin.",
    "En yakın yetkili servisi arayın."
@@ -4503,6 +4528,7 @@
   "sym": "E02 kodu: su basıncı veya seviyesi düşük",
   "cause": "Musluk tam açık değil ya da şebeke suyu kesik.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Musluğun tamamen açık olduğunu kontrol edin.",
    "Sorun sürerse makinenin fişini çekin ve musluğu kapatın.",
    "En yakın yetkili servisi arayın."
@@ -4512,6 +4538,7 @@
   "sym": "E03 kodu: tahliye pompası arızası",
   "cause": "Pompa arızalı, filtresi tıkalı veya elektrik bağlantısı sorunlu.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Pompa filtresini temizleyin.",
    "Kod devam ederse en yakın yetkili servisi arayın."
   ]
@@ -4520,6 +4547,7 @@
   "sym": "E04 kodu: makinede fazla su var",
   "cause": "Makine olması gerekenden fazla su almış.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Makinenin suyu kendi tahliye etmesini bekleyin.",
    "Su boşalınca makineyi kapatın, fişini çekin ve musluğu kapatın.",
    "En yakın yetkili servisi arayın."
@@ -4529,6 +4557,7 @@
   "sym": "E16 / F16 kodu: kapak düzgün kilitlenmemiş",
   "cause": "Kapak tam kapanmamış veya araya çamaşır sıkışmış.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kapağı açıp yeniden kapatın ve başlat düğmesine basın.",
    "Kapıya sıkışan çamaşırı çıkarıp kapağı kapatın.",
    "Kod devam ederse makineyi kapatıp açın, programı seçip yeniden başlatın."
@@ -4538,6 +4567,7 @@
   "sym": "E17 / F17 kodu: su girişi çok uzun sürüyor",
   "cause": "Su basıncı düşük, giriş hortumu filtresi tıkalı veya hortum bükülmüş.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Musluktaki akışı kovayla ölçün: tam açık musluktan dakikada yaklaşık 10 litre akmalı.",
    "Giriş hortumundaki filtreyi temizleyin.",
    "Hortumun bükülü veya tıkalı olmadığını kontrol edin."
@@ -4547,6 +4577,7 @@
   "sym": "E18 / F18 kodu: filtre veya tahliye hortumu tıkalı",
   "cause": "Pompa filtresi tıkalı ya da tahliye hortumu tıkalı veya bükülmüş.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Pompa filtresini temizleyin.",
    "Tahliye hortumunun bükülü veya tıkalı olmadığını kontrol edin."
   ]
@@ -4555,6 +4586,7 @@
   "sym": "E19 / F19 kodu: ısıtma süresi aşıldı",
   "cause": "Isıtma devresinde arıza var; evde çözülecek bir iş değil.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Siemens servisini arayıp randevu alın.",
    "Cihazı kendiniz açmayın veya onarmayın."
   ]
@@ -4563,6 +4595,7 @@
   "sym": "E20 / F20 kodu: beklenmeyen ısıtma",
   "cause": "Makine gerekmeyen bir ısıtma yapmış.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Sıfırlayın: makineyi kapatıp yeniden açın.",
    "Kod geri gelirse Siemens servisini arayıp randevu alın."
   ]
@@ -4571,6 +4604,7 @@
   "sym": "E23 kodu: su kaçağı veya tabanda su",
   "cause": "Makineden su kaçıyor ya da taban plakasında su var.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Su musluğunu hemen kapatın.",
    "Makinenin fişini çekin.",
    "Siemens servisini arayın ve kontrol edilene kadar makineyi kullanmayın."
@@ -4580,6 +4614,7 @@
   "sym": "LOC veya LC kodu: kumanda kilidi açık",
   "cause": "Kumanda kilidi etkin olduğu için düğmeler yanıt vermiyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Control Lock düğmesine basın.",
    "Bulamazsanız kılavuza bakın: bazı modellerde düğmeyi basılı tutmak gerekir."
   ]
@@ -4588,6 +4623,7 @@
   "sym": "Sud veya Sd kodu: aşırı köpük",
   "cause": "HE olmayan veya fazla deterjan, koyu sıvı çamaşır suyu ya da tıkalı tahliye hortumu.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Ambalajdaki dozda HE deterjan kullanın.",
    "Tahliye hortumunun bükülü veya tıkalı olmadığını kontrol edin.",
    "Koyu sıvı çamaşır suyu kullandıysanız normal sıvıya geçin."
@@ -4597,6 +4633,7 @@
   "sym": "F5 E2 kodu: kapak düzgün kilitlenmiyor",
   "cause": "Kapağı bir şey engelliyor ya da kapak tam kapanmıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kapağı engelleyen bir şey olmadığını ve tam kapandığını kontrol edin.",
    "Pause veya Cancel'a iki kez, sonra güç düğmesine bir kez basın.",
    "Kod devam ederse 5 dakika elektriği kesin."
@@ -4606,6 +4643,7 @@
   "sym": "F7 E1 kodu: motor hızı okuma hatası",
   "cause": "Motor, programın istediği hıza ulaşamıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Taşıma cıvatalarının söküldüğünü kontrol edin.",
    "Yükün fazla olmadığını kontrol edin.",
    "Pause veya Cancel'a iki kez, sonra güç düğmesine bir kez basın."
@@ -4615,6 +4653,7 @@
   "sym": "F8 E1 kodu: su akışı düşük",
   "cause": "Makineye su az geliyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Ev suyunun açık olduğunu ve sıcak-soğuk muslukların tamamen açık olduğunu kontrol edin.",
    "Giriş hortumlarının bükülü olmadığını kontrol edin.",
    "Hatta taşma koruma cihazı varsa bunları devre dışı bırakın."
@@ -4624,6 +4663,7 @@
   "sym": "F9 E1 kodu: tahliye beklenenden uzun sürüyor",
   "cause": "Tahliye hortumu bükülü veya tıkalı, gider borusu yüksekliği yanlış ya da aşırı köpük.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Tahliye hortumunun bükülü veya tıkalı olmadığını kontrol edin.",
    "Gider borusu yüksekliğinin 99 cm ile 244 cm arasında olduğunu kontrol edin.",
    "Aşırı köpük varsa HE deterjan kullanın."
@@ -4633,6 +4673,7 @@
   "sym": "U12 kodu: kapak açık",
   "cause": "Kapak düzgün kapanmamış, çamaşır kapanmasını engelliyor veya yük fazla.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kapağın kapanmasını engelleyen çamaşır olmadığını kontrol edin.",
    "Yükün fazla olmadığını kontrol edin.",
    "Üstten yüklemeli makinelerde, kurulum kılavuzuna göre düzleştirildiğini kontrol edin."
@@ -4642,6 +4683,7 @@
   "sym": "F02 kodu: motor devresi arızası",
   "cause": "Tambur hiç dönmüyor veya yıkama sırasında kesik kesik dönüyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Hotpoint servisini arayıp teknisyen randevusu alın.",
    "Programı arka arkaya yeniden başlatmayın."
   ]
@@ -4650,6 +4692,7 @@
   "sym": "F05 kodu: gider tıkanıklığı veya pompa sorunu",
   "cause": "Kapak açılmıyor ya da tamburda su varken açılıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Modelinizde varsa pompa filtresini temizleyin.",
    "Tahliye hortumunu ve lavabo altı tesisatı tıkanıklık için kontrol edin.",
    "Sürerse Hotpoint servisini arayın; pompanın değişmesi gerekebilir."
@@ -4659,6 +4702,7 @@
   "sym": "F06 kodu: kapak kilidi arızası",
   "cause": "Kapak açılmıyor veya kapanmıyor ya da kapak kapalıyken makine başlamıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kapak kilidinde engel olup olmadığını kontrol edin.",
    "Sürerse Hotpoint servisini arayıp teknisyen randevusu alın."
   ]
@@ -4667,6 +4711,7 @@
   "sym": "F07 kodu: elektronik kart veya ısıtma devresi arızası",
   "cause": "Program ortada duruyor ya da makine ısıtmıyor ve pompa sürekli çalışıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Hotpoint servisini arayıp teknisyen randevusu alın.",
    "Makineyi açmayın ve kartı kendiniz onarmaya çalışmayın."
   ]
@@ -4675,6 +4720,7 @@
   "sym": "F01 kodu: su girişi hatası",
   "cause": "Musluk kapalı veya basınç düşük, giriş hortumu sıkışmış, giriş filtresi tıkalı ya da hortum donmuş.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Musluğun açık ve basıncın düşük olmadığını kontrol edin.",
    "Giriş hortumunun sıkışmadığını veya bükülmediğini kontrol edin.",
    "Fişi çekin ve giriş filtresini temizleyin.",
@@ -4686,6 +4732,7 @@
   "sym": "F24 kodu: taşma",
   "cause": "Makine olması gerekenden fazla su almış.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Programı duraklatıp yeniden başlatın.",
    "Taşma sürerse su musluğunu hemen kapatın.",
    "Yetkili servisi arayın."
@@ -4695,6 +4742,7 @@
   "sym": "F13 kodu: kapak kilitleme hatası",
   "cause": "Kapak kapalı ama kilitlenmiyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Cihazı kapatıp yeniden açın.",
    "Yıkama programını yeniden başlatın.",
    "Hata sürerse yetkili servisi arayın."
@@ -4704,6 +4752,7 @@
   "sym": "F14 kodu: kapak kilit açma hatası",
   "cause": "Kapak kapalı ama kilidi açılmıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Cihazı kapatıp yeniden açın.",
    "Hata sürerse yetkili servisi arayın."
   ]
@@ -4712,6 +4761,7 @@
   "sym": "Unb kodu: dengesiz yük",
   "cause": "Çamaşır tamburda dolaşmış ya da yük çok az.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Makineyi kapatın, kapağı açın, dolaşan çamaşırı çözüp tekrar yerleştirin.",
    "Kapağı kapatın ve sıkma programını yeniden seçin.",
    "Yük çok azsa biraz daha çamaşır ya da bir iki havlu ekleyip yeniden deneyin."
@@ -4721,6 +4771,7 @@
   "sym": "HE: su yanlış taraftan giriyor",
   "cause": "Makine soğukta çalışıyor ve soğuk musluk suyu makinenin kabul ettiği sınırın (50) üzerinde, bu yüzden sensör bağlantıyı yanlış görüyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Hortumlara dokunmadan önce su musluğunu kapatın ve fişi çekin.",
    "Soğuk hortumun soğuk girişe, sıcak hortumun sıcak girişe takılı olduğunu kontrol edin.",
    "Muslukları açın ve kodun geri gelip gelmediğini görmek için kısa bir soğuk program çalıştırın."
@@ -4730,6 +4781,7 @@
   "sym": "E7-1: motor yıkamada saat yönünde dönmüyor",
   "cause": "Motorun saat yönü devresi kesik veya kısa devre, bu yüzden kart dönüş arızası kaydediyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Fişi çekin ve bir dakika bekleyin.",
    "Motor soketinin yerinde olduğunu, yanık veya gevşek olmadığını kontrol edin.",
    "Soket ve kablolar sağlamsa arıza kartta veya motorda: yetkili servisi arayın."
@@ -4739,6 +4791,7 @@
   "sym": "E7-2: motor yıkamada saat yönünün tersine dönmüyor",
   "cause": "Motorun ters yön devresi kesik veya kısa devre, bu yüzden kart dönüş arızası kaydediyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Fişi çekin ve bir dakika bekleyin.",
    "Motor soketinin yerinde olduğunu, yanık veya gevşek olmadığını kontrol edin.",
    "Soket ve kablolar sağlamsa arıza kartta veya motorda: yetkili servisi arayın."
@@ -4748,6 +4801,7 @@
   "sym": "E7-3: motor sıkma sırasında dönmüyor",
   "cause": "Motor devresi sıkma yönünde kesik veya kısa devre.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Fişi çekin ve bir dakika bekleyin.",
    "Tamburun içinde dönmesini engelleyen bir şey olmadığını kontrol edin.",
    "Tambur serbest dönüyorsa arıza kartta veya motorda: servisi arayın."
@@ -4757,6 +4811,7 @@
   "sym": "E7-4: motor yıkamada iki yönde de dönmüyor",
   "cause": "Motor devresi her iki yönde kesik veya kısa devre, bu yüzden kart dönüş arızası kaydediyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Fişi çekin ve bir dakika bekleyin.",
    "Motor soketini ve kablolarını kontrol edin.",
    "Arıza kartta veya motorda: yetkili servisi arayın."
@@ -4766,6 +4821,7 @@
   "sym": "E9: yıkama sırasında tamburda su yok",
   "cause": "Yıkama sırasında, dolum sırasında değil, sensör tamburda su bulamıyor; bu su kaçağı olduğu ya da tamburun suyu tutmadığı anlamına gelir.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Su musluğunu kapatın ve fişi çekin, her şeyden önce makinenin altına bakıp kaçak izi arayın.",
    "Görünür bir kaçak varsa makineyi bir daha çalıştırmayın: teknisyen çağırın.",
    "Görünür kaçak yoksa arıza genelde seviye sensöründe veya kartta: servisi arayın."
@@ -4775,6 +4831,7 @@
   "sym": "E3: titreşim ve denge sensörü arızalı",
   "cause": "Titreşim sensörü (MEMS) bozuk veya yanlış yere takılmış, bu yüzden tamburun hareketini okuyamıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Fişi çekin.",
    "Makine yeniyse veya yakında sökülüp takıldıysa, sensörün doğru takıldığını bir teknisyen doğrulasın.",
    "Sensör bozuksa değiştirilir; tamir edilmez."
@@ -4784,6 +4841,7 @@
   "sym": "Eb-1: motor çalıştırmada dönmeye devam ediyor ve durmuyor",
   "cause": "Makine çalışınca motor bir dakikadan fazla dönmeye devam ediyor, bu yüzden kart genel motor arızası kaydediyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Fişi hemen çekin ve motorun durmasını bekleyin.",
    "Kontrol edilmeden başka bir program çalıştırmayın.",
    "Arıza kartta veya motorda: servisi arayın."
@@ -4793,6 +4851,7 @@
   "sym": "E5: makine 20 dakikada dolumu bitirmiyor",
   "cause": "Gelen su zayıf veya kesik: musluk kapalı, hortum bükülmüş ya da donmuş, giriş filtresi tıkalı veya su basıncı düşük.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Bir şeyi sökmeden önce musluğu kapatın ve fişi çekin.",
    "Musluğun açık, hortumun bükülmemiş ve donmamış olduğunu kontrol edin.",
    "Hortumu makine tarafından çıkarıp küçük filtreyi suyla yıkayın, keskin alet kullanmayın.",
@@ -4803,6 +4862,7 @@
   "sym": "E1: makine suyu tahliye etmiyor",
   "cause": "Su, tahliye başladıktan sonraki 15 dakikada sıfırlama seviyesine ulaşmıyor: tahliye hortumu tıkalı ya da donmuş, fazla yukarı kaldırılmış veya ucu suyun içinde.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Fişi çekin ve su musluğunu kapatın.",
    "Tahliye hortumunun bükülmemiş, tıkalı olmadığını ve ucunun su içinde olmadığını kontrol edin.",
    "Hortum ucunu kılavuzunuzda yazan yükseklikte tutun, 1,2 metreden yüksek olmasın.",
@@ -4813,6 +4873,7 @@
   "sym": "E2: kapak çevrim sırasında açıldı",
   "cause": "Kapak yıkama, durulama veya sıkma sırasında açıldı, makine güvenlik için durdu.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kapağı tamamen kapalı bırakın.",
    "Programın devam etmesi için başlat/beklet tuşuna basın.",
    "Kapak kapalıyken kod tekrar geliyorsa kapak anahtarı arızalı: servisi arayın."
@@ -4822,6 +4883,7 @@
   "sym": "E2-2: yük dengeli değil",
   "cause": "Çamaşırlar sıkma sırasında bir tarafa toplandı ve makine üç kez kendini düzeltmeye çalışıp başaramadı.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Fişi çekin ve kapağı açın.",
    "Çamaşırları tambura eşit yayın, yük fazlaysa bir kısmını çıkarın.",
    "Makinenin eğimi olmayan bir zeminde düz durduğunu kontrol edin.",
@@ -4832,6 +4894,7 @@
   "sym": "E6-1: su taşması",
   "cause": "Su acil seviyeye ulaştı, tahliye pompası çalıştı ve girişler kapandı, su beş dakika bu seviyede kaldı ve makine arızayı kaydetti.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Su musluğunu kapatın ve fişi hemen çekin, makineyi yeniden çalıştırmayı denemeyin.",
    "Su yere ulaştıysa kurulayın ve fiş ya da elektrik eklerini o bölgeden uzak tutun.",
    "Teknisyen çağırın: arıza giriş valfinde, tahliye pompasında, seviye sensöründe veya kartta.",
@@ -4842,6 +4905,7 @@
   "sym": "EA: sıkma sırasında tamburda su var",
   "cause": "Sıkma sırasında tamburda olmaması gereken su var; makine beş kez düzeltmeye çalıştı ve sonra kodu gösterdi.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Fişi çekin ve su musluğunu kapatın.",
    "Giriş valfinin tam kapandığını, tahliye hortumunun tıkalı ve fazla yukarıda olmadığını kontrol edin.",
    "Basınç hortumundan kaçak varsa bu teknisyen işidir.",
@@ -4852,6 +4916,7 @@
   "sym": "EE-4: gelen su çok sıcak",
   "cause": "Sıcak veya ılık dolumda su 63 dereceyi geçti, makine soğutmak için soğuk tarafı 30 saniye açtı ve yine de düşüremedi.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Sıcak musluğu kapatın ve soğuk bir program deneyin.",
    "Evdeki su ısıtıcısının çok yükseğe ayarlı olmadığını kontrol edin.",
    "Kod soğukta da çıkıyorsa sıcaklık sensörü arızalı: servisi arayın."
@@ -4861,6 +4926,7 @@
   "sym": "E10: makine yıkama için su almıyor",
   "cause": "Su girişi zayıf veya kesik: musluk kapalı, giriş filtresi tıkalı, giriş valfi arızalı, su devresinde kaçak var, ya da basınç sensörü veya kart arızalı.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Musluğun açık ve evde su olduğunu kontrol edin.",
    "Fişi çekin, musluğu kapatın, hortumu makine tarafından çıkarıp filtreyi suyla yıkayın.",
    "Makinenin altında görünür kaçak var mı bakın; kaçak varsa çalıştırmayın ve teknisyen çağırın.",
@@ -4871,6 +4937,7 @@
   "sym": "E20: makine suyu tahliye etmiyor",
   "cause": "Tahliye yolu tıkalı, tahliye pompası veya valfi arızalı, tahliye hortumu yanlış takılmış ya da basınç sensörü arızalı.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Fişi çekin.",
    "Tahliye hortumunun bükülmemiş, tıkalı olmadığını ve ucunun su içinde olmadığını kontrol edin.",
    "Modelde varsa pompa filtresini temizleyin.",
@@ -4881,6 +4948,7 @@
   "sym": "E30: basınç sensörü arızalı veya kalibrasyon gerekiyor",
   "cause": "Su seviye sensörü doğru okumuyor; su devresindeki kaçak veya yanlış takılmış tahliye hortumu okumayı bozuyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Musluğu kapatın ve fişi çekin.",
    "Tahliye hortumunun doğru takıldığını ve ucunun su içinde olmadığını kontrol edin.",
    "Makinenin altındaki ek yerlerinde kaçak olup olmadığına bakın.",
@@ -4891,6 +4959,7 @@
   "sym": "E50: motor sisteminde arıza",
   "cause": "Motor, kabloları veya kontrol kartı arızalı, ya da motor aşırı yüklenmiş.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Fişi çekin.",
    "Yükü azaltın ve kısa bir program çalıştırın: az çamaşırla kod geri geliyorsa yük neden değildir.",
    "Kod geri geliyorsa arıza motorda veya kartta: servisi arayın."
@@ -4900,6 +4969,7 @@
   "sym": "E60: ısıtıcıdan kaçak akım veya ısıtıcı rölesi arızası",
   "cause": "Isıtıcı rölesi arızalı, rezistans ile toprak arasında kaçak akım var, rezistans açık devre ya da kablolar hasarlı.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Her şeyden önce sigortadan elektriği kesin ve makineyi bir daha çalıştırmayın.",
    "Makine gövdesinden elektrik çarpması hissettiyseniz sudan uzak tutun ve dokunmayın.",
    "Bu ısıtıcı devresinde bir arıza ve teknisyen gerekir: ısıtıcıyı kendiniz sökmeyin."
@@ -4909,6 +4979,7 @@
   "sym": "E70: yıkama sıcaklık sensörü arızalı",
   "cause": "Sıcaklık sensörü (NTC) okumuyor, ya da kabloları veya kart arızalı.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Fişi çekin.",
    "Soğuk ve sıcak birer program çalıştırıp kodun hangisinde çıktığına bakın.",
    "Sensör değiştirilir: servisi arayın."
@@ -4918,6 +4989,7 @@
   "sym": "E91: gösterge paneli ile ana kart arasında iletişim hatası",
   "cause": "Gösterge paneli ile ana kart arasındaki bağlantı kopuk veya gevşek, ya da iki karttan biri arızalı.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Fişi çekin ve bir dakika bekleyin.",
    "Kumanda panelinde nem veya su olup olmadığına bakın.",
    "Arıza kabloda veya kartta: servisi arayın."
@@ -4927,6 +4999,7 @@
   "sym": "EH0: şebeke frekansı veya gerilimi sınırların dışında",
   "cause": "Evdeki gerilim yüksek, düşük veya dalgalı (jeneratör ya da invertör), ya da kart gerilimi doğru okumuyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Fişi çekin.",
    "Gerilimin sabit olduğunu kontrol edin; makine jeneratör veya invertörde çalışıyorsa şebekeye alın.",
    "Gerilim sabitken kod tekrar ediyorsa kartın kontrol edilmesi gerekir: servisi arayın."
@@ -4936,6 +5009,7 @@
   "sym": "EC0: motor sürüş yolunda arıza",
   "cause": "Motoru süren triyak arızalı, ya da kabloları veya kart arızalı.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Fişi çekin.",
    "Kod program dönmeye başlar başlamaz çıkıyorsa arıza karttadır.",
    "Kart servis merkezinde kontrol edilir; evde tamir edilmez."
@@ -4945,6 +5019,7 @@
   "sym": "EF0: aşırı köpük veya dengesiz yük",
   "cause": "Fazla deterjan, dolu tahliye filtresi, bükülmüş tahliye hortumu veya bir tarafa toplanmış çamaşır.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Fişi çekin.",
    "Sonraki yıkamada deterjanı yarıya indirin ve otomatik makineler için deterjan kullanın.",
    "Tahliye filtresini temizleyin ve çamaşırı tambura eşit yayın.",
@@ -5248,6 +5323,7 @@
   "sym": "Kod E16: Kapı/kapak kilitli değil.",
   "cause": "Kapı sonuna kadar kilitlenmemiş veya bir şey sıkışmış veya kilit kırılmış. · Model aralığı: Profilo (BSH Türkiye) çamaşır makineleri — modele bağlı olarak kod E18, E:18 veya F18 olarak görünür.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kullanıcı, bir tık sesi duyuncaya kadar kapıyı kapatır ve sıkışan nesneleri çıkarır.",
    "Kod geri gelirse teknisyen kilidi kontrol edecektir."
   ]
@@ -5256,6 +5332,7 @@
   "sym": "Kod E17: Suyun girişi uzun zaman alıyor.",
   "cause": "Valf kısmi, basınç düşük, hortum filtresi veya giriş valfi tıkalı. · Model aralığı: Profilo (BSH Türkiye) çamaşır makineleri — modele bağlı olarak kod E18, E:18 veya F18 olarak görünür.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kullanıcı diğerine vanayı açar, giriş filtresini temizler ve basıncı kontrol eder.",
    "Kod gelirse teknisyen olacaktır."
   ]
@@ -5264,6 +5341,7 @@
   "sym": "Kod E18: Çamaşır makinesi suyu izin verilen sürede tahliye edemiyor.",
   "cause": "Filtre, tahliye hortumu veya egzoz pompası tıkalı veya hasarlı. · Model aralığı: Profilo (BSH Türkiye) çamaşır makineleri — modele bağlı olarak kod E18, E:18 veya F18 olarak görünür.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kullanıcı pompa filtresini temizler ve hortumu düzeltir.",
    "Kod geri gelirse teknisyen pompayı kontrol edecektir."
   ]
@@ -5272,6 +5350,7 @@
   "sym": "Kod E21: Motor dönmüyor veya tambur duruyor.",
   "cause": "Gevşek veya kopmuş kayış, aşırı yük veya motor/kondansatör. · Model aralığı: Profilo (BSH Türkiye) çamaşır makineleri — modele bağlı olarak kod E18, E:18 veya F18 olarak görünür.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kullanıcı yükü azaltır, kıyafetleri dağıtır ve test eder.",
    "Kod geri gelirse teknisyen kayışı ve motoru kontrol edecektir."
   ]
@@ -5280,6 +5359,7 @@
   "sym": "Kod E23: Çamaşır makinesinin tabanında su var (Aquastop koruması).",
   "cause": "Hortumlardan, contalardan veya pompadan dahili sızıntı. · Model aralığı: Profilo (BSH Türkiye) çamaşır makineleri — modele bağlı olarak kod E18, E:18 veya F18 görünür",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kullanıcı vanayı kapatır, elektriği hemen keser ve teknisyeni çağırır — işlem yasaktır."
   ]
  },
@@ -5287,6 +5367,7 @@
   "sym": "Kod E34: Kapı kilidi kilitlenmiyor veya açılmıyor.",
   "cause": "Kapı kilidi veya kontrol devresi. · Model aralığı: Profilo (BSH Türkiye) çamaşır makineleri — modele bağlı olarak kod E18, E:18 veya F18 olarak görünür",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Teknisyen kilidi kontrol eder.",
    "Kullanıcı kapıyı açmıyor."
   ]
@@ -5644,6 +5725,7 @@
   "sym": "Kod E0: Kapak açık ve çamaşır makinesi alarm modunda.",
   "cause": "Kapak ucu açık veya kapalı değil. · Model aralığı: Dawlance Üstten Yüklemeli Otomatik — kodlar dijital zamanlayıcıda görünür (AWM/DWT modelleri)",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kapak sonunda açık veya kapalı değil."
   ]
  },
@@ -5651,6 +5733,7 @@
   "sym": "Kod F1: Su seviye sensörü çalışmıyor.",
   "cause": "Basınç/seviye sensörü veya hortumu. · Model aralığı: Dawlance Üstten Yüklemeli Otomatik — dijital zamanlayıcıda görünen kodlar (AWM/DWT modelleri)",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Basınç/seviye sensörü veya hortumu."
   ]
  },
@@ -5969,6 +6052,7 @@
   "sym": "CL kodu: Arıza değil — çocuk kilidi göstergesi açık.",
   "cause": "Çocuk kilidi etkinleştirildi. · Model aralığı: Videocon çamaşır makineleri - kodlar önden yüklemeli ve üstten yüklemeli arasında farklılık gösterir",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Çocuk kilidi etkinleştirildi."
   ]
  },
@@ -7166,6 +7250,7 @@
   "sym": "Kod E5: Tahliye pompası tıkalı.",
   "cause": "Pompa filtresi tıkalı. · Model aralığı: Arçelik çamaşır makineleri — Beko ile aynı aile (aynı üretici), kodların eşleşmesi bekleniyor",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Pompa filtresinde tıkalı."
   ]
  },
@@ -7173,6 +7258,7 @@
   "sym": "Kod E8: Çamaşır makinesi su çekmiyor.",
   "cause": "Vana kapalı, giriş filtresi tıkalı veya basınç düşük. · Model aralığı: Arçelik çamaşır makineleri — Beko ile aynı aileden (aynı üretici). Kodların eşleşmesi bekleniyor",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Vana kapalı, giriş filtresi tıkalı veya basınç düşük."
   ]
  },
@@ -7180,6 +7266,7 @@
   "sym": "Kod E12: Su seviyesi Aquastop seviyesine ulaştı (kaçak tespiti).",
   "cause": "Tabanda su sızıntısı. · Model aralığı: Arçelik çamaşır makineleri — Beko ile aynı aile (aynı üretici), kodların eşleşmesi bekleniyor",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Tabanda su sızdırıyor."
   ]
  },
@@ -7187,6 +7274,7 @@
   "sym": "Kod E17: Artan köpük program bitmeden dönmeyi durdurdu.",
   "cause": "Uygun olmayan ekstra toz veya toz. · Model aralığı: Arçelik çamaşır makineleri - Beko ile aynı aile (aynı üretici), kodların eşleşmesi bekleniyor",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Fazla toz veya uygun olmayan toz."
   ]
  },
@@ -7194,6 +7282,7 @@
   "sym": "Kod E18: Dengesiz yük dönüşü durdurdu.",
   "cause": "Düşük, aşırı veya dağıtılmamış yük. · Model aralığı: Arçelik çamaşır makineleri — Beko ile aynı aileden (aynı üretici). Kodların",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "yetersiz yük, aşırı yük veya dağıtılmamış ile eşleşmesi beklenir."
   ]
  },
@@ -7201,6 +7290,7 @@
   "sym": "Kod E27: Su seviyesi yükselmiyor (ve kapı kilidi/Sıfır geçiş sinyali yanmıyor).",
   "cause": "Boşaltma hortumu doğru bağlanmamış veya beslemede sorun var. · Model aralığı: Arçelik çamaşır makineleri — Beko ile aynı aile (aynı üretici), kodların eşleşmesi bekleniyor",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Tahliye hortumu doğru bağlanmamış veya beslemede sorun var."
   ]
  },
@@ -7208,6 +7298,7 @@
   "sym": "Kod E29: Çalışma voltajı limitlerin dışında.",
   "cause": "Şebeke voltajı dengesiz. · Model aralığı: Arçelik çamaşır makineleri - Beko ile aynı aileden (aynı üretici). Kodların eşleşmesi bekleniyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Şebeke voltajı dengesiz."
   ]
  },
@@ -7215,6 +7306,7 @@
   "sym": "Kod E84: Ağ bağlantısı hatası (HomeWhiz).",
   "cause": "Ağ veya Wi-Fi ayarları. · Model aralığı: Arçelik çamaşır makineleri — Beko ile aynı aile (aynı üretici), kodların",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Ağ veya Wi-Fi ayarlarıyla eşleşmesi bekleniyor."
   ]
  },
@@ -7222,6 +7314,7 @@
   "sym": "SC kodu: Yetkili servis gerektiren arıza (tüm kontrollerin başarısız olmasından sonra).",
   "cause": "Kart veya bileşenlerin dahili arızası. · Model aralığı: Arçelik çamaşır makineleri — Beko ile aynı aile (aynı üretici), kodların eşleşmesi bekleniyor",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kart veya bileşenlerde dahili arıza."
   ]
  },
@@ -7236,6 +7329,7 @@
   "sym": "Kod E5: Tahliye pompası tıkalı veya su tahliye edilmiyor.",
   "cause": "Pompa filtresi veya tahliye hortumu. · Model aralığı: Grundig çamaşır makineleri - Arçelik/Beko grubundan kodların uyması bekleniyor (E27 ve E84 Türkçe kaynaktan buldum ama eklemedim)",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Pompa filtresi veya tahliye hortumu."
   ]
  },
@@ -7243,6 +7337,7 @@
   "sym": "Kod E8: Çamaşır makinesi su çekmiyor.",
   "cause": "Musluk, giriş valfi, giriş filtresi veya plaka. · Model aralığı: Grundig çamaşır makineleri - Arçelik/Beko grubundan kodların uyması bekleniyor (E27 ve E84 Türkçe kaynaktan buldum ama eklemedim)",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kontrol vanası, giriş vanası, giriş filtresi veya plaka."
   ]
  },
@@ -7250,6 +7345,7 @@
   "sym": "Kod E12: Çamaşır makinesinin tabanında (Aquastop) sızıntı tespit edildi.",
   "cause": "Su baskını sensöründen kaynaklanan dahili sızıntı. · Model aralığı: Grundig çamaşır makineleri - Arçelik/Beko grubundan kodların uyması bekleniyor (E27 ve E84 Türkçe kaynaktan buldum ama eklemedim)",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Su baskını sensöründen kaynaklanan iç sızıntı."
   ]
  },
@@ -7257,6 +7353,7 @@
   "sym": "Kod E17: Artan köpük sıkışmayı durdurdu.",
   "cause": "Fazla toz veya yanlış türde toz. · Model aralığı: Grundig çamaşır makineleri - Arçelik/Beko grubundan, kodların bunlara uyması bekleniyor (E27 ve E84 Türkçe kaynaktan buldum ama eklemedim)",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Fazla toz veya yanlış türde toz."
   ]
  },
@@ -7264,6 +7361,7 @@
   "sym": "Kod E18: Yük dengeli değil, bu nedenle dönmeyi durdurun.",
   "cause": "Artan, azalan veya dağıtılmamış yük. · Model aralığı: Grundig çamaşır makineleri - Arçelik/Beko grubundan kodların uyması bekleniyor (E27 ve E84 Türkçe kaynaktan buldum ama eklemedim)",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Aşırı yük, az yük veya dağıtılmamış yük."
   ]
  },
@@ -7271,6 +7369,7 @@
   "sym": "Kod E29: Besleme voltajı limitlerin dışında.",
   "cause": "Yerde bir elektrik sorunu veya su kaynağının zayıf olması. · Model aralığı: Grundig çamaşır makineleri - Arçelik/Beko grubundan, kodların bunlara uyması bekleniyor (E27 ve E84 Türkçe kaynaktan buldum ama eklemedim)",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Mekanda elektrik sorunu veya su kesintisi var."
   ]
  },
@@ -8876,7 +8975,7 @@
   "sym": "Kod E1: Aquastop arızası: Su baskını önleme sistemi çalıştı (bu özelliğe sahip modellerde).",
   "cause": "Su kaçağı, koruma sistemini devreye alın. · Model aralığı: GV63320 vb.",
   "steps": [
-   "Musluğu kapatın ve Gorenje servisini arayın.",
+   "Su vanasını kapatın ve Gorenje servisini arayın.",
    "Muayene öncesinde cihazı çalıştırmayın."
   ]
  },
@@ -8957,7 +9056,7 @@
   "sym": "Kod F18: Teknik arıza: Çamaşır makinesi durdu ve ekranda kod belirdi.",
   "cause": "Dahili arıza kullanıcının çözebileceği nedenlerden biri değildir (genellikle su veya ısınma sorunu). · Model aralığı: G 7xxx modelleri",
   "steps": [
-   "Çamaşır makinesini kilitleyin, su vanasını kapatın ve Miele Servisi ile iletişime geçin."
+   "Çamaşır makinesini kapatın, su vanasını kapatın ve Miele servisiyle iletişime geçin."
   ]
  },
  "f49582e928": {
@@ -10165,6 +10264,7 @@
   "sym": "Kod E11: Yıkama sırasında su çekme zorluğu",
   "cause": "Suyun zayıf olması, vananın yeterince açık olmaması veya hortumun bükülmesi nedeniyle çamaşır makinesinin herhangi bir seviyede doldurulması izin verilen limitten daha uzun sürdü.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Vananın açık olduğundan ve ev suyunun aktığından emin olun.",
    "Suyu kapatıp elektriği kesin ve hortumun kıvrılmadığından veya tıkanmadığından emin olun ve filtreyi temizleyin.",
    "Tahliye hortumunun ucunun suya batmadığından emin olun (bu sifon oluşturur ve dolmayı önler).",
@@ -10175,6 +10275,7 @@
   "sym": "Kod E40: Kapak açık",
   "cause": "Çamaşır makinesi kapağın açık olduğunu algılıyor ve programı başlatmıyor veya tamamlamıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kilit sesini duyana kadar kapıyı kilitleyin.",
    "Kapı kilitliyse ve kod yanlışsa, kapı anahtarını veya kilit bakım merkezini kullanın."
   ]
@@ -10183,6 +10284,7 @@
   "sym": "Kod E57: İnverter yüksek akım çekiyor.",
   "cause": "İnvertör 15 amperden fazla çekiyor: motor çalışması anormal veya aşırı yüklü ya da motor/inverter düzensiz davranıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Derhal elektriği kesin.",
    "Kontrolden önce çamaşır makinesini tekrar çalıştırmayın.",
    "Bakım merkezi - motor veya invertör."
@@ -10192,6 +10294,7 @@
   "sym": "Kod E58: İnvertör yüksek akım çekiyor (minimum)",
   "cause": "İnverter 4,5 amperden fazla çekiyor: tamburda aşırı yük veya motorda veya davranışında bir sorun.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Çamaşır miktarını azaltın ve kısa program çalıştırın: Kod hafif bir yükle geri dönüyorsa, bu bir yük değildir.",
    "Motor veya invertör geri gelirse - bakım merkezi."
@@ -10201,6 +10304,7 @@
   "sym": "Kod E59: Alternatörden sinyal yok (motor dönmüyor)",
   "cause": "Kart, takodan 3 saniye boyunca dönüş sinyali almaz, bu nedenle motorun dönmediğini kaydeder.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Yuvarlanmayı önlemek için tamburun sıkışmadığından emin olun.",
    "Şanzıman boşsa ve kod döndürülürse, tako, motor veya davranışı - bir bakım merkezi."
@@ -10210,6 +10314,7 @@
   "sym": "Kod E5A: İnverter soğutma bloğunun aşırı ısınması",
   "cause": "İnverter soğutma bloğunun sıcaklığı 88 dereceye ulaştı, büyük olasılıkla sürekli çalışma veya yetersiz havalandırma.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin ve çamaşır makinesinin soğumasını bekleyin.",
    "Çamaşır makinesinin kapalı bir yere sıkışmadığından ve havalandırma deliklerinin tıkalı olmadığından emin olun.",
    "Soğuduktan sonra kod geri dönerse, invertör — bakım merkezi."
@@ -10219,6 +10324,7 @@
   "sym": "Kod E5C: Giriş voltajı yüksek.",
   "cause": "Giriş voltajı 430 volttur ve koruma amacıyla invertörün bağlantısı kesilmiştir.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Çamaşır makinesinin elektrik bağlantısını kesin.",
    "Elektriğin stabil olduğundan ve yanlış voltajdaki jeneratör veya invertörde olmadığından emin olun.",
    "Voltaj iyiyse ve kod geri geldiyse, kart bakım merkezidir."
@@ -10228,6 +10334,7 @@
   "sym": "Kod E5H: Giriş voltajı düşük.",
   "cause": "Giriş voltajı 175 volttan düşük olduğundan invertör motoru düzgün şekilde çalıştıramıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Çamaşır makinesinin fişini çekin.",
    "Elektrik stabil hale geldiğinde açın (voltaj düştüğünde değil).",
    "Voltaj iyiyse ve kod geri geldiyse, invertörü veya kartı - bir bakım merkezini kullanın."
@@ -10237,6 +10344,7 @@
   "sym": "Kod E86: Program anahtarının ayarlanmasında hata",
   "cause": "Program tuşu ayarı, kartın beklediği programla eşleşmiyor, dolayısıyla kart bir hata kaydetti.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Bir dakikalığına gücü kesin, tekrar açın ve başka bir program çalıştırın.",
    "Kod tüm programlarla, yazılım anahtarıyla veya anakart bakım merkeziyle birlikte gelirse."
   ]
@@ -10524,6 +10632,7 @@
   "sym": "Kod E5E: İnvertör ile ana kart arasındaki iletişim hatası",
   "cause": "İnverter kartı ile ana kart arasındaki mesajlar, ikisi senkronize olmadığından alınmıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Gücü bir dakikalığına kesin ve ardından tekrar açın.",
    "Kod geri gelirse çamaşır makinesini çalıştırmayın.",
    "Davranış veya yönetim kurulu — bakım merkezi."
@@ -10533,6 +10642,7 @@
   "sym": "Kod E5F: İnverter kartı motoru başlatamıyor",
   "cause": "İnverter kartı motoru hiç başlatamıyor ve bu büyük olasılıkla kartta, motorda veya davranışında bir kusurdur.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Kontrolden önce çamaşır makinesini tekrar çalıştırmayın.",
    "Bakım merkezi - invertör veya motor."
@@ -10542,6 +10652,7 @@
   "sym": "Kod E6A: Isıtma rölesi algılama devresi bozuk",
   "cause": "Isıtma rölesini takip eden algılama devresi arızalı, dolayısıyla kart ısıtıcının açık veya kapalı olduğundan emin değil.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Her sıcak programda kod geri dönüyorsa, sıcak programları kullanmayın.",
    "Kart kontrol edilir - bakım merkezi."
@@ -10551,6 +10662,7 @@
   "sym": "Kod E6H: Isıtma rölesi sensörü ile röle arasındaki uyumsuzluk",
   "cause": "Kart, ısıtma rölesinin sensörün söylediğinden farklı bir durumda olduğunu gördü ve arızayı kaydetti.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Muayene tarihine kadar ısıtma programlarını kullanmayınız.",
    "Isıtma devresi, teknik çalışma - bakım merkezi."
@@ -10560,6 +10672,7 @@
   "sym": "Kod E87: Ekran kartı işlemcisinde arıza",
   "cause": "Ekran ve düğmeler güvenli olmadığından ekran kartı işlemcisi düzgün çalışmıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Gücü bir dakikalığına kesin ve ardından tekrar açın.",
    "Kod geri gelirse, ekran panelinin bakım merkezinde değiştirilmesi gerekir."
   ]
@@ -10568,6 +10681,7 @@
   "sym": "Kod E98: Ana kart ile invertör arasındaki uyumsuzluk",
   "cause": "İnverter kartının sürümü/ayarları ana kart ile uyumlu değil.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Bu genellikle anakartı doğru programlanmamış bir anakartla değiştirdikten sonra meydana gelir.",
    "Kopyaları kalibre etmek için bir teknisyene ihtiyacımız var - bakım merkezi."
@@ -10850,6 +10964,7 @@
   "sym": "Kod E12: Kurutma sırasında su çekme zorluğu",
   "cause": "Çamaşır makinesinin kurutma aşamasında suyu çekmesi izin verilen süreden daha uzun sürdü: vana, filtre veya basınç.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Vananın açık olduğundan ve ev suyunun aktığından emin olun.",
    "Suyu kapatın, elektriği kesin, hortumu çıkarın ve filtreyi temizleyin.",
    "Şifre bozulursa, giriş kilidi — bakım merkezi."
@@ -10859,6 +10974,7 @@
   "sym": "Kod E13: Su sızıntısı",
   "cause": "Sızıntı sensörü çamaşır makinesinin tabanında su topladı, bu nedenle soğutucu arızayı kaydetti.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Derhal su vanasını kapatın ve elektriği kesin.",
    "Tabandaki suyu kurutun ve varsa fişi veya elektrik bağlantısını ortamdan uzaklaştırın.",
    "Kontrolden önce çamaşır makinesini tekrar çalıştırmayın; bu bir sızıntıdır ve bir teknisyen gereklidir.",
@@ -10869,6 +10985,7 @@
   "sym": "Kod E21: Yıkama sırasında tahliye zorluğu",
   "cause": "Su izin verilen sürede tahliye edilmiyor: filtre veya tahliye hortumu tıkalı veya pompa aşırı kullanılmış.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin ve suyu kapatın.",
    "Pompa filtresini temizleyin ve tahliye hortumunun bükülmediğinden veya tıkanmadığından emin olun.",
    "Hortum ucunun doğru yükseklikte olduğundan emin olun.",
@@ -10879,6 +10996,7 @@
   "sym": "Kod E22: Kurutma sırasında tahliye zorluğu",
   "cause": "Kurutma aşamasında izin verilen süre içerisinde su tahliye olmuyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Tahliye hortumunun tıkalı olmadığından ve ucunun suya batmadığından emin olun.",
    "Kod geri gelirse, pompayı boşaltın — bakım merkezi."
@@ -10888,6 +11006,7 @@
   "sym": "Kod E23: Drenaj pompası triyakında arıza",
   "cause": "Soğutucudaki drenaj pompasını çalıştırmaktan sorumlu olan triyak bozuk, dolayısıyla pompa düzgün çalışmıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Kontrolden önce çamaşır makinesini tekrar çalıştırmayın.",
    "Kart kontrol edilir - bakım merkezi."
@@ -10897,6 +11016,7 @@
   "sym": "Kod E24: Triyak algılama devresinden gelen hata sinyali",
   "cause": "Triyak algılama devresi işlemciye bir hata sinyali gönderdi ve kart arızayı kaydetti.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Her programda kod geliyorsa çamaşır makinesini kullanmayınız.",
    "Al-Bordah — bakım merkezi."
@@ -10906,6 +11026,7 @@
   "sym": "Kod E35: Su taşması",
   "cause": "Çamaşır makinesinin içindeki su acil durum seviyesine ulaştığından koruma sistemi döngüyü kesti.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Derhal su vanasını kapatın ve elektriği kesin.",
    "Zemine su ulaşırsa kurutun ve varsa fişi veya elektrik bağlantısını çıkarın.",
    "Bir teknisyeni arayın - Giriş valfinde, seviye sensöründe veya tahliyede arıza.",
@@ -10916,6 +11037,7 @@
   "sym": "Kod E41: Kapak açık",
   "cause": "Kapak 15 saniyeden fazla açık kaldı ve program çalıştığı için çamaşır makinesi durdu.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kilit sesini duyana kadar kapıyı kilitleyin.",
    "Programın tamamlanması için Dos Başlat/Duraklat.",
    "Kod iade edilirse ve kapı kilitlenirse, kapı anahtarı — bakım merkezi."
@@ -10925,6 +11047,7 @@
   "sym": "Kod E42: Kapı kilidinde sorun",
   "cause": "Kapı kilidi tıklamıyor veya üniteye kilitli olduğunu belirtemiyorum.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Kapının içinde hiçbir şeyin sıkışmadığından ve lastik üzerine kilitlendiğinden emin olun.",
    "Kapı kilidi değiştirildi — bakım merkezi."
@@ -10934,6 +11057,7 @@
   "sym": "Kod E43: Kapı kilidine güç veren triyak arızası",
   "cause": "Karttaki kapı kilidine güç vermekten sorumlu olan triyak bozuk.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Çamaşır makinesini çalıştırmayın ve bir program çalışırken kapağını kilitli bırakmayın.",
    "Al-Bordah — bakım merkezi."
@@ -10943,6 +11067,7 @@
   "sym": "Kod E44: Kapı kilit sensörü devresinde arıza",
   "cause": "Kapı kilit sensörü devresine güç vermekten sorumlu olan triyak bozuk, bu nedenle kart kapının kilitli olduğundan emin değil.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Kapının lastik üzerine kapatıldığından ve hiçbir şeyin sıkışmadığından emin olun.",
    "Al-Bordah — bakım merkezi."
@@ -10952,6 +11077,7 @@
   "sym": "Kod E45: Kapı kilit sensörü devresinden gelen hata sinyali",
   "cause": "Kapı kilit sensörü devresi işlemciye bir hata sinyali gönderdi ve kart arızayı kaydetti.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Kontrole kadar çamaşır makinesini çalıştırmayın.",
    "Kapı veya kapı kilidi — bakım merkezi."
@@ -10961,6 +11087,7 @@
   "sym": "Kod E51: Motora güç veren triyakta kısa devre",
   "cause": "Motora güç vermekten sorumlu olan triyak birbirine kilitlenmiştir (kısa) ve büyük olasılıkla motor, davranışı veya devre kilitlenmiştir.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Derhal elektriği kesin ve çamaşır makinesini tekrar çalıştırmayın.",
    "Bu motor devresindeki bir arızadır - muayeneden önce çalıştırılması yasaktır.",
    "Bakım merkezi."
@@ -10970,6 +11097,7 @@
   "sym": "Kod E52: Motor hız üretecinden sinyal yok",
   "cause": "Kart takodan hız sinyali almadığından motorun dönmediğini kaydetti.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Yuvarlanmayı önlemek için tamburun sıkışmadığından emin olun.",
    "Elbise boşsa, taco veya motor — bakım merkezi."
@@ -10979,6 +11107,7 @@
   "sym": "Kod E53: Motorun triyak algılama devresinde arıza",
   "cause": "Triyak algılama devresi işlemciye yanlış sinyal gönderdi ve kart arızayı kaydetti.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Her programda kod geliyorsa çamaşır makinesini kullanmayınız.",
    "Al-Bordah — bakım merkezi."
@@ -10988,6 +11117,7 @@
   "sym": "Kod E54: Motor rölesi kontakları yapışkan",
   "cause": "Motor rölesi yapışkan olduğundan bağlantısının kesilmesi gerekene kadar motora yüksek voltaj verir. Bu motor için tehlikelidir.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Derhal elektriği kesin.",
    "Kontrolden önce çamaşır makinesini tekrar çalıştırmayın.",
    "Motor kartı veya röle — bakım merkezi."
@@ -10997,6 +11127,7 @@
   "sym": "Kod E61: Yıkama sırasında yetersiz ısıtma",
   "cause": "Su sıcaklığı belirtilen zamanda gerekli sıcaklığa ulaşmıyor: ısıtıcı, besleme devresi veya sıcaklık sensörü.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Giren su çok soğuksa sıcaklık kontrolünü kontrol ettikten sonra başka bir program deneyin.",
    "Isıtıcı veya sensör — bakım merkezi."
@@ -11006,6 +11137,7 @@
   "sym": "Kod E62: Aşırı ısınma, yıkama süresinin uzaması",
   "cause": "Yıkama sıcaklığı 5 dakikadan fazla süre 88 dereceydi, bu nedenle çamaşır makinesi korumayı durdurdu.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin ve çamaşır makinesinin soğumasını bekleyin.",
    "Sıcak vanayı kapatın ve soğuk vanayı deneyin.",
    "Kod geri gelirse ısıtıcı veya sıcaklık sensörü - bakım merkezi."
@@ -11015,6 +11147,7 @@
   "sym": "Kod E66: Isıtıcı besleme rölesinde arıza",
   "cause": "Kart, ısıtıcı rölesinin duyumun söylediğinden farklı bir durumda olduğunu görüyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Muayene tarihine kadar ısıtma programlarını kullanmayınız.",
    "Isıtma devresi - bakım merkezi."
@@ -11024,6 +11157,7 @@
   "sym": "Kod E68: Toprakta akım kaçağı",
   "cause": "Elektrik voltajı değeri temel değerden farklıdır ve bu durum toprağa akım kaçağının göstergesidir.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Derhal panelin elektriğini kesin ve çamaşır makinesini bir daha kullanmayın.",
    "Çamaşır makinesinin gövdesinde bir yanma hissederseniz, makineyi sudan çıkarın ve dokunmayın.",
    "Bu bir yıldırım tehlikesidir; bir teknisyenin topraklamayı, ısıtıcıyı ve motoru kontrol etmesi gerekir."
@@ -11033,6 +11167,7 @@
   "sym": "Kod E69: Isıtıcı bozuk",
   "cause": "Isıtıcı devresi bozuk (ısıtıcının kendisi veya davranışı), dolayısıyla su ısınmıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Çamaşır makinesi sadece soğuk modda çalışıyorsa bu ısıtıcının arızalı olduğunun göstergesidir.",
    "Isıtıcı veya davranışı — bakım merkezi."
@@ -11042,6 +11177,7 @@
   "sym": "Kod E71: Yıkama sıcaklık sensörü arızalı",
   "cause": "Yıkama sıcaklık sensörü kapalı veya açık olduğundan su soğutucu suyun sıcaklığını okuyamıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Kod ayrıca soğuk programlarla birlikte geliyorsa çamaşır makinesini kullanmayın.",
    "Sensör değişir — bakım merkezi."
@@ -11051,6 +11187,7 @@
   "sym": "Kod E72: Kurutucu kondenser sıcaklık sensörü arızalı",
   "cause": "Kurutucu kondenser sıcaklık sensörü limitlerin dışında okuyor (kapalı veya açık).",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Yıkama ve kurutma programlarını kullanmayın.",
    "Sensör değişir — bakım merkezi."
@@ -11060,6 +11197,7 @@
   "sym": "Kod E73: Kurutma kanalı sıcaklık sensörü arızalı",
   "cause": "Kurutma kanalı sıcaklık sensörü limitlerin dışında okuyor bu nedenle kurutma doğru şekilde kontrol edilemeyecek.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Kurutma programlarını kullanmayın.",
    "Sensör değişir — bakım merkezi."
@@ -11069,6 +11207,7 @@
   "sym": "Kod E74: Yıkama sıcaklık sensörü yanlış yere takılmış",
   "cause": "Yıkama sıcaklık sensörü doğru yere takılmadığından okuması suyun sıcaklığını yansıtmıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Bu genellikle bir sensörün bakımından veya değiştirilmesinden sonra meydana gelir.",
    "Konumunu ayarlayacak bir teknisyene, bir bakım merkezine ihtiyacımız var."
@@ -11078,6 +11217,7 @@
   "sym": "Kod E83: Yazılım anahtarı okunurken hata",
   "cause": "Kart, yazılım anahtarının doğru konumunu okuyamıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Bir dakikalığına gücü kesin, tekrar açın ve başka bir program çalıştırın.",
    "Kod tüm programlarla, yazılım anahtarıyla veya anakart bakım merkeziyle birlikte gelirse."
   ]
@@ -11086,6 +11226,7 @@
   "sym": "Kod E92: Ana kart ile ekran kartı arasındaki uyumsuzluk",
   "cause": "Ana kart sürümü ile ekran kartı sürümü uyumlu değil.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Bu, doğru program olmadan bir panel veya kart değiştirildiğinde meydana gelir.",
    "Kopyaları kalibre etmek için bir teknisyene ihtiyacımız var - bakım merkezi."
@@ -11095,6 +11236,7 @@
   "sym": "Kod E93: Cihaz kurulumu yanlış.",
   "cause": "Temel cihaz ayarları doğru değil. Kart bir kurulum hatası kaydetti.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Bu bir kullanım hatası değil, programlama hatasıdır.",
    "Bakım merkezini yeniden kurmak için bir teknisyene ihtiyacınız var."
@@ -11104,6 +11246,7 @@
   "sym": "Kod E94: Yanlış yıkama döngüsü ayarı",
   "cause": "Yıkama döngüsü ayarı, makinenin geri kalan ayarlarıyla tutarlı değil.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Yeniden başlattıktan sonra başka bir program deneyin.",
    "Tekrar gelirse, bir bakım merkezinde sıfırlanmasını sağlayın."
@@ -11721,7 +11864,7 @@
   "sym": "Kod E1: İç ve dış ünite arasındaki iletişim hatası",
   "cause": "İç ünite, dış üniteden 110 saniye boyunca yanıt sinyali alamadı ve bu, arka arkaya 4 kez gerçekleşti. Yaygın nedenler: Yanlış bağlantı, ölü dahili veya harici konnektör, EEV veya reaktör.",
   "steps": [
-   "Kesiciyi bir dakikalığına kilitleyin ve ardından geri koyun.",
+   "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "İki ünite arasındaki kablonun sağlam olduğundan ve ezilmediğinden veya kesilmediğinden emin olun.",
    "Kod geri gelirse, iletişim kablosunu veya iki kartı - sertifikalı bir teknisyeni - kullanın."
   ]
@@ -11730,7 +11873,7 @@
   "sym": "Kod E2: Sıfır geçiş sinyalini algılamada hata",
   "cause": "Kart elektrikten gelen sıfır geçiş sinyalini görmüyor ve bu, parçaların çalışma zamanlamasını etkiliyor.",
   "steps": [
-   "Kesiciyi bir dakikalığına kilitleyin ve ardından geri koyun.",
+   "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod geri gelirse, dahili kart sertifikalı teknisyendir."
   ]
  },
@@ -11747,7 +11890,7 @@
   "sym": "Kod E4: Oda sıcaklık sensörü T1 açık veya kapalı",
   "cause": "Klima mekanın sıcaklığını ölçemediğinden oda hava sıcaklık sensöründe (T1) hatalı veya kapalı okuma var.",
   "steps": [
-   "Kesiciyi bir dakikalığına kilitleyin ve ardından geri koyun.",
+   "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod geri gelirse sensörün veya konnektörünün sertifikalı bir teknisyen tarafından kontrol edilmesi ve değiştirilmesi gerekir."
   ]
  },
@@ -11755,7 +11898,7 @@
   "sym": "Kod E5: Soğutma bobini sıcaklık sensörü T2 açık veya kapalı",
   "cause": "İç ünite bobin sıcaklık sensöründe (T2) bozuk veya kapalı okuma var.",
   "steps": [
-   "Kesiciyi bir dakikalığına kilitleyin ve ardından geri koyun.",
+   "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod geri gelirse sensörün sertifikalı teknisyen tarafından değiştirilmesi gerekir."
   ]
  },
@@ -11772,7 +11915,7 @@
   "sym": "Kod E6 veya Eb: İç ünite kartı ile ekran kartı arasında iletişim hatası",
   "cause": "İç ünitedeki ana kart ile ekran/ekran kartı arasındaki iletişim bozuk.",
   "steps": [
-   "Kesiciyi bir dakikalığına kilitleyin ve ardından geri koyun.",
+   "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod geri gelirse, ekran kablosunu veya anakartı - sertifikalı bir teknisyeni - kullanın."
   ]
  },
@@ -11780,7 +11923,7 @@
   "sym": "Kod F0: Aşırı akım koruması",
   "cause": "Dış ünite devresinde izin verilenden daha yüksek akım nedeniyle kartın bağlantısı kesildi.",
   "steps": [
-   "Kesiciyi bir dakikalığına kilitleyin ve ardından geri koyun.",
+   "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod geri gelirse sertifikalı bir teknisyen kompresörü ve harici kartı kontrol edecektir."
   ]
  },
@@ -11788,7 +11931,7 @@
   "sym": "Kod F1: Dış hava sıcaklık sensörü T4 açık veya kapalı.",
   "cause": "Dış hava sıcaklık sensöründe (T4) kırık veya kapalı okuma var.",
   "steps": [
-   "Kesiciyi bir dakikalığına kilitleyin ve ardından geri koyun.",
+   "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod geri gelirse sensörün sertifikalı teknisyen tarafından değiştirilmesi gerekir."
   ]
  },
@@ -11796,7 +11939,7 @@
   "sym": "Kod F2: Yoğuşma bobini sıcaklık sensörü T3 açık veya kapalı",
   "cause": "Dış ünite bobin sıcaklık sensöründe (T3) bozuk veya kapalı okuma var.",
   "steps": [
-   "Kesiciyi bir dakikalığına kilitleyin ve ardından geri koyun.",
+   "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod geri gelirse sensörün sertifikalı teknisyen tarafından değiştirilmesi gerekir."
   ]
  },
@@ -11804,7 +11947,7 @@
   "sym": "Kod F3: Kompresör egzoz sıcaklık sensörü T5 açık veya kapalı",
   "cause": "Egzoz borusu sıcaklık sensöründe (T5) kırık veya kapalı okuma var.",
   "steps": [
-   "Kesiciyi bir dakikalığına kilitleyin ve ardından geri koyun.",
+   "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod geri gelirse sensörün sertifikalı teknisyen tarafından değiştirilmesi gerekir."
   ]
  },
@@ -11812,7 +11955,7 @@
   "sym": "Kod F4: Dış ünitenin EEPROM ayarlarında arıza",
   "cause": "Harici kart kayıtlı ayarlarını okuyamıyor veya yazamıyor.",
   "steps": [
-   "Kesiciyi bir dakikalığına kilitleyin ve ardından geri koyun.",
+   "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod geri gelirse harici kart sertifikalı teknisyen."
   ]
  },
@@ -11828,7 +11971,7 @@
   "sym": "Kod P0: IPM modülü veya IGBT aşırı gerilim koruması arızası",
   "cause": "Dış ünitedeki güç modülünün (IPM) yüksek akım nedeniyle bağlantısı kesildi.",
   "steps": [
-   "Kesiciyi bir dakikalığına kilitleyin ve ardından geri koyun.",
+   "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod geri gelirse, sertifikalı bir teknisyen olan IPM modülünü veya harici kartı kullanın."
   ]
  },
@@ -11837,7 +11980,7 @@
   "cause": "Kart, izin verilen aralığın (yüksek veya düşük voltaj) dışında bir DC voltajı ölçtü.",
   "steps": [
    "Evin elektriğinin sabit olduğundan ve kesicinin kesik olmadığından emin olun.",
-   "Kesiciyi bir dakikalığına kilitleyin ve ardından geri koyun.",
+   "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod uygun elektrikle geri gelirse, harici güç kaynağı bir teknisyen tarafından onaylanır."
   ]
  },
@@ -11854,7 +11997,7 @@
   "sym": "Kod P4: İnvertör kompresör tahrikinde arıza",
   "cause": "Kompresör tahrik devresinde arıza var (bağlantı, IPM, harici fan, kompresör veya güç kaynağı).",
   "steps": [
-   "Kesiciyi bir dakikalığına kilitleyin ve ardından geri koyun.",
+   "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod geri gelirse sertifikalı bir teknisyen sürücüyü ve kompresörü kontrol edecektir."
   ]
  },
@@ -11887,7 +12030,7 @@
   "sym": "Kod 1-1: Dış hava sıcaklık termistöründe kısa devre",
   "cause": "Dış hava sıcaklık sensörü kapalı (kısa) okuyor.",
   "steps": [
-   "Kesiciyi bir dakikalığına kilitleyin ve ardından geri koyun.",
+   "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod geri gelirse sensörün sertifikalı teknisyen tarafından değiştirilmesi gerekir."
   ]
  },
@@ -11931,7 +12074,7 @@
   "sym": "Kod 5-0: Dahili bobin termistöründe açık devre",
   "cause": "Dahili bobin sıcaklık sensöründe hatalı okuma (açık devre) var.",
   "steps": [
-   "Kesiciyi bir dakikalığına kilitleyin ve ardından geri koyun.",
+   "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod geri gelirse termistörün sertifikalı teknisyen tarafından değiştirilmesi gerekir."
   ]
  },
@@ -11939,7 +12082,7 @@
   "sym": "Kod 5-1: Dış hava termistöründe açık devre",
   "cause": "Dış hava sıcaklık sensöründe hatalı okuma var.",
   "steps": [
-   "Kesiciyi bir dakikalığına kilitleyin ve ardından geri koyun.",
+   "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod geri gelirse sensörün sertifikalı teknisyen tarafından değiştirilmesi gerekir."
   ]
  },
@@ -11947,7 +12090,7 @@
   "sym": "Kod 6-0: Artan DC akımı",
   "cause": "Kart, invertör devresinde izin verilenden daha yüksek bir DC akımı ölçtü.",
   "steps": [
-   "Kesiciyi bir dakikalığına kilitleyin ve ardından geri koyun.",
+   "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod tekrar gelirse, harici kartı veya kompresörü (sertifikalı bir teknisyen) kullanın."
   ]
  },
@@ -11955,7 +12098,7 @@
   "sym": "Kod 7-0: Artan alternatif akım (AC)",
   "cause": "Kart, izin verilenden daha yüksek bir AC akımı ölçtü.",
   "steps": [
-   "Kesiciyi bir dakikalığına kilitleyin ve ardından geri koyun.",
+   "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod geri gelirse sertifikalı bir teknisyen kompresörü ve soğutucuyu kontrol edecektir."
   ]
  },
@@ -11971,7 +12114,7 @@
   "sym": "Kod 10-0: Harici ünitenin EEPROM verilerinde arıza",
   "cause": "Harici sürücü kayıtlı verilerini okuyamıyor.",
   "steps": [
-   "Kesiciyi bir dakikalığına kilitleyin ve ardından geri koyun.",
+   "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod geri gelirse, harici kartın sertifikalı teknisyen tarafından değiştirilmesi gerekir."
   ]
  },
@@ -11995,7 +12138,7 @@
   "sym": "Kod 13-0: Kompresör çalışırken açılmıyor.",
   "cause": "Kart kompresörü açmayı denedi ancak dönmedi.",
   "steps": [
-   "Kesiciyi bir dakikalığına kilitleyin ve ardından geri koyun.",
+   "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod tekrar gelirse, kompresörü veya kartı, sertifikalı bir teknisyeni kullanın."
   ]
  },
@@ -12011,7 +12154,7 @@
   "sym": "Kod 17-0: İki ünite arasında açık iletişim devresi",
   "cause": "Dahili ve harici üniteler arasındaki seri iletişim hattında kesinti var.",
   "steps": [
-   "Kesiciyi bir dakikalığına kilitleyin ve ardından geri koyun.",
+   "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "İki ünite arasındaki kablonun sağlam ve kırık olmadığından emin olun.",
    "Kod geri gelirse, iletişim kablosunu veya iki kartı - sertifikalı bir teknisyeni - kullanın."
   ]
@@ -12036,7 +12179,7 @@
   "sym": "Kod 20-0: Dahili ünitenin EEPROM verilerinde arıza",
   "cause": "Dahili kart kayıtlı verilerini okuyamıyor.",
   "steps": [
-   "Kesiciyi bir dakikalığına kilitleyin ve ardından geri koyun.",
+   "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod geri gelirse, dahili kartın sertifikalı teknisyen tarafından değiştirilmesi gerekir."
   ]
  },
@@ -12044,7 +12187,7 @@
   "sym": "Kod 26-1: Oda sıcaklığı termistöründe arıza",
   "cause": "İç ünitedeki oda sıcaklığı sensörü yanlış okuyor.",
   "steps": [
-   "Kesiciyi bir dakikalığına kilitleyin ve ardından geri koyun.",
+   "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod geri gelirse sensörün sertifikalı teknisyen tarafından değiştirilmesi gerekir."
   ]
  },
@@ -12061,7 +12204,7 @@
   "sym": "Kod EH 00 veya EH 0A: Dahili kart belleği (EEPROM) arızası",
   "cause": "Dahili ünite kartındaki bellek yongası ölü.",
   "steps": [
-   "Kesiciyi bir dakikalığına kilitleyin ve ardından geri koyun.",
+   "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod geri gelirse, iç ünite kartının sertifikalı teknisyen tarafından değiştirilmesi gerekir."
   ]
  },
@@ -12069,7 +12212,7 @@
   "sym": "Code EL 01: İç ve dış ünite arasındaki iletişim hatası",
   "cause": "İki ünite arasındaki sinyal alınmıyor.",
   "steps": [
-   "Kesiciyi bir dakikalığına kilitleyin ve ardından geri koyun.",
+   "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "İki ünite arasındaki kablonun sağlam ve kırık olmadığından emin olun.",
    "Kod geri gelirse, kabloyu veya iki karttan birini (sertifikalı bir teknisyen) kullanın."
   ]
@@ -12078,7 +12221,7 @@
   "sym": "EH Kodu 02: İç ünite portuyla iletişimde hata",
   "cause": "İç ünite portunda dahili iletişimde sorun var.",
   "steps": [
-   "Kesiciyi bir dakikalığına kilitleyin ve ardından geri koyun.",
+   "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod geri gelirse, dahili kartın sertifikalı bir teknisyen tarafından kontrol edilmesi ve değiştirilmesi gerekir."
   ]
  },
@@ -12086,7 +12229,7 @@
   "sym": "EC Kodu 51: Harici kart belleği (EEPROM) arızası",
   "cause": "Dış ünite kartındaki bellek yongası ölü.",
   "steps": [
-   "Kesiciyi bir dakikalığına kilitleyin ve ardından geri koyun.",
+   "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod geri gelirse, dış ünite kartının sertifikalı teknisyen tarafından değiştirilmesi gerekir."
   ]
  },
@@ -12094,7 +12237,7 @@
   "sym": "EC Kodu 52: Dış ünitenin boru sensöründe arıza",
   "cause": "Dış ünitedeki boru sıcaklık sensörü yanlış okuyor.",
   "steps": [
-   "Kesiciyi bir dakikalığına kilitleyin ve ardından geri koyun.",
+   "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod geri gelirse sensör veya boru tesisatının sertifikalı bir teknisyen tarafından kontrol edilmesi gerekir."
   ]
  },
@@ -12110,7 +12253,7 @@
   "sym": "Kod EH 60: Oda sıcaklık sensöründe arıza",
   "cause": "İç ünitedeki oda sıcaklık sensörü yanlış okuyor veya yerinde değil.",
   "steps": [
-   "Kesiciyi bir dakikalığına kilitleyin ve ardından geri koyun.",
+   "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod geri gelirse sensörün sertifikalı bir teknisyen tarafından kurulması veya değiştirilmesi gerekir."
   ]
  },
@@ -12118,7 +12261,7 @@
   "sym": "Kod EH 61: Dahili evaporatör sensöründe arıza",
   "cause": "İç ünitedeki evaporatör sıcaklık sensörü yanlış okuyor ve saatlerce bunun nedeni Freon şarjının eksikliği olabilir.",
   "steps": [
-   "Kesiciyi bir dakikalığına kilitleyin ve ardından geri koyun.",
+   "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod geri gelirse sertifikalı bir teknisyen sensörü ve Freon şarjını kontrol edecektir."
   ]
  },
@@ -12185,7 +12328,7 @@
   "sym": "PC Kodu 42: Kompresör düzeltme hatası (başlatma)",
   "cause": "Kompresör doğru şekilde dönmeye başlamıyor ve nedeni büyük olasılıkla başlatma devresindedir.",
   "steps": [
-   "Kesiciyi bir dakikalığına kilitleyin ve ardından geri koyun.",
+   "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Eğer kod tekrar gelirse, kondansatörü veya kompresörü sertifikalı bir teknisyen tarafından çalıştırınız."
   ]
  },
@@ -12193,6 +12336,7 @@
   "sym": "Kod E31: Elektronik basınç sensörü sinyali aralık dışında",
   "cause": "Elektronik basınç sensörü, soğutucuya izin verilen aralığın dışında bir sinyal gönderir, böylece döngü kapatılır ve kapı kilitlenir.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği ve suyu bir dakikalığına kapatıp tekrar açın.",
    "Kod geri gelirse, basınç sensörü, bağlantılar veya kart - sertifikalı bir teknisyene başvurun."
   ]
@@ -12201,6 +12345,7 @@
   "sym": "Kod E32: Boşaltma sırasında basınç sensörü okuması dengesiz",
   "cause": "Boşaltma sırasında elektronik sensör dengesiz bir frekansa sahiptir, bu nedenle döngü geçici olarak durur.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Suyu kapatın ve tahliye filtresini ve hortumunu temizleyin.",
    "Kod geri gelirse, basınç sensörünü veya fişini - sertifikalı bir teknisyene götürün."
   ]
@@ -12209,6 +12354,7 @@
   "sym": "Kod E38: Tambur dönerken su seviyesi değişmiyor.",
   "cause": "Soba 30 saniye boyunca su seviyesinde bir değişiklik görmez ve kazan hasar görür, bu nedenle ısıtma aşaması kapatılır.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği ve suyu kapatın.",
    "Motor kayışını kontrol edin (tambur kesilmişse hasar görmemiştir).",
    "Basınç devresini tortulardan temizleyin.",
@@ -12219,6 +12365,7 @@
   "sym": "Kod E3A: Su ısıtıcı rölesi algılama devresinde sorun",
   "cause": "Su ısıtıcı rölesi, ısıtıcı rölesinin durumunu algılayamıyor, bu nedenle döngü kapalı.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği bir dakikalığına kapatıp tekrar açın.",
    "Kod geri gelirse, kartın sertifikalı bir teknisyen tarafından kontrol edilmesi ve değiştirilmesi gerekir."
   ]
@@ -12227,6 +12374,7 @@
   "sym": "Kod E82: Kart, program tuşundaki sıfır modunu okuyamıyor",
   "cause": "Kart, program tuşundaki durdurma/sıfır modunu okuyamıyor (yanlış ayar verileri).",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği bir dakikalığına kapatıp tekrar açın.",
    "Kod geri gelirse, kartın doğru şekilde kurulması veya sertifikalı bir teknisyen tarafından değiştirilmesi gerekir."
   ]
@@ -12235,6 +12383,7 @@
   "sym": "Kod E95: İşlemci ile EEPROM belleği arasındaki iletişimin kesilmesi",
   "cause": "İşlemci, karttaki ayar belleğiyle konuşamıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği bir dakikalığına kapatıp tekrar açın.",
    "Kod geri gelirse kartın sertifikalı teknisyen tarafından değiştirilmesi gerekir."
   ]
@@ -12243,6 +12392,7 @@
   "sym": "Kod E97: Program anahtarının sürümü işletim verileriyle eşleşmiyor.",
   "cause": "Program anahtarının sürümü, karttaki ayar verilerinden farklı.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği bir dakikalığına kapatıp tekrar açın.",
    "Kod geri gelirse, kartın sertifikalı bir teknisyen tarafından kurulması veya değiştirilmesi gerekir."
   ]
@@ -12251,6 +12401,7 @@
   "sym": "Kod EA1: Tambur konumlandırma sisteminde (DSP) arıza",
   "cause": "Tambur konumlandırma sistemi çalışmıyor ve konumlandırma aşaması atlanıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Motor kayışını kontrol edin; tambur kesilmişse hasar görmemiştir.",
    "İşletim sistemi iyiyse ve kod geri geldiyse, DSP sensörünü veya kartı - sertifikalı bir teknisyeni - kullanın."
   ]
@@ -12259,6 +12410,7 @@
   "sym": "Kod EA6: Tambur kapısının açılmasında arıza (DSP)",
   "cause": "DSP sistemi varil kapağını açamıyor (üstten yüklemeli modeller) ve döngü geçici olarak duruyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Hiçbir şeyin kapağın üzerinde durmadığından veya kapağı sıkıştırmadığından emin olun.",
    "Kod tekrar gelirse, motor kayışını kontrol edin veya motorun kapağını sertifikalı bir teknisyene yaptırın."
   ]
@@ -12267,6 +12419,7 @@
   "sym": "Kod EC1: Su giriş vanası kapalı veya tıkalı ve sayaç çalışıyor.",
   "cause": "Su debimetresi çalışıyor ancak vana suyun içeri girmesine izin vermiyor, dolayısıyla döngü kapalı ve kanalizasyon pompası çalışıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Suyu kapatın, giriş hortumundaki süzgeç filtreyi kontrol edin ve temizleyin.",
    "Musluğun yeterince açık olduğundan emin olun.",
    "Eğer kod gelirse, vana veya bağlantılar - sertifikalı teknisyen."
@@ -12276,6 +12429,7 @@
   "sym": "Kod ED1: Ana kart ile kurutma kartı arasındaki iletişim kesildi",
   "cause": "Ana kart ile kurutma kartı (WD) arasındaki iletişim kesildi.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği bir dakikalığına kapatıp tekrar açın.",
    "Kod geri gelirse, iki kart arasındaki kabloyu veya bunlardan birini, yani sertifikalı bir teknisyeni kullanın."
   ]
@@ -12284,6 +12438,7 @@
   "sym": "Kod ED4: Kurutma rölelerinde arıza",
   "cause": "Kurutma devresi röleleri arızalı ve kurutucu kapanıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği bir dakikalığına kapatıp tekrar açın.",
    "Eğer kod geri gelirse kart sertifikalı bir teknisyendir."
   ]
@@ -12292,6 +12447,7 @@
   "sym": "Kod ED6: Ana kart ile düğme kartı arasındaki iletişimin kesilmesi",
   "cause": "Ana kart ile giriş kartı (düğmeler) arasındaki iletişim kesildi.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği bir dakikalığına kapatıp tekrar açın.",
    "Kod geri gelirse, arayüz kablosunu veya kartı - sertifikalı bir teknisyeni - kullanın."
   ]
@@ -12300,6 +12456,7 @@
   "sym": "Kod EF1: Tahliye filtresi tıkalı (tahliye uzun sürüyor)",
   "cause": "Tahliye aşaması izin verilenden daha uzun sürüyor ve büyük olasılıkla filtre veya hortum tıkalı.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği ve suyu kapatın.",
    "Tahliye filtresini sökün ve içindeki tüy ve iplikleri temizleyin.",
    "Tahliye hortumunun bükülmediğinden veya sıkışmadığından emin olun.",
@@ -12310,6 +12467,7 @@
   "sym": "Kod EF2: Drenaj sırasında aşırı köpük",
   "cause": "Köpük drenajı yavaşlatacağından çok fazla toz veya köpük türü.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "İlave bir durulama işlemi çalıştırın.",
    "Toz miktarını kutunun üzerinde önerilen miktara kadar azaltın.",
    "Kod biraz tozla tekrarlanırsa sertifikalı bir teknisyene başvurun."
@@ -12319,6 +12477,7 @@
   "sym": "Kod EF3: Aqua Control koruma müdahalesi (tabanda su)",
   "cause": "Su cihazın tabanına ulaştığından koruma tahliyeyi etkinleştirmiştir.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Derhal suyu ve elektriği kapatın.",
    "Sızıntının kaynağını teyit etmeden cihazı tekrar çalıştırmayın.",
    "Sertifikalı bir teknisyen sızıntının yerini tespit eder."
@@ -12328,6 +12487,7 @@
   "sym": "Kod EF4: Su giriş basıncı düşük veya sayaç sinyali yok",
   "cause": "Yeterli basınçla su girmiyor veya debimetre suyun hareketini algılamıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Musluğun sonuna kadar açık olduğundan emin olun.",
    "Giriş hortumundaki gözenekli filtreyi kontrol edin ve temizleyin.",
    "Evin genelinde basınç zayıfsa sorun cihazda değil şebekededir."
@@ -12337,6 +12497,7 @@
   "sym": "Kod EF5: Tamburdaki dengesiz yük",
   "cause": "Çamaşırlar bir tarafta istiflendiğinden son sıkma aşamaları atlanıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kapağı açın ve çamaşırları tamburun içine eşit şekilde dağıtın.",
    "Dengeli bir yük, yardımcılar veya yorum sertifikalı teknisyen ile kod tekrarlanırsa."
   ]
@@ -12345,6 +12506,7 @@
   "sym": "EH2 kodu: Yüksek voltaj",
   "cause": "Kart izin verilenden daha yüksek bir voltaj ölçtü ve bu nedenle durdu.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektrik stabil hale gelene kadar bekleyin ve deneyin.",
    "Sorun tekrarlanıyorsa sertifikalı bir elektrikçi voltajı ölçerek sorunu kaynağında çözecektir."
   ]
@@ -12353,6 +12515,7 @@
   "sym": "EH3 kodu: Düşük voltaj",
   "cause": "Kart izin verilenden daha düşük bir voltaj ölçtü ve bu nedenle durdu.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektrik stabil hale gelene kadar bekleyin ve deneyin.",
    "Sorun tekrarlanıyorsa voltajı sertifikalı bir elektrikçiye ölçtürün."
   ]
@@ -12361,6 +12524,7 @@
   "sym": "Kod E1: Çamaşır makinesi suyu tahliye etmiyor",
   "cause": "Tahliye hortumu bükülmüş veya tıkalı ya da tahliye pompası çalışmıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği ve suyu kapatın.",
    "Tahliye hortumunu kontrol edin: bükülmüş, bükülmüş veya çok mu yüksek?",
    "Varsa tahliye pompası filtresini temizleyin.",
@@ -12371,6 +12535,7 @@
   "sym": "Kod E2: Çamaşır makinesi kapağı açık",
   "cause": "Çamaşır makinesi kapağın açık olduğunu gördüğü için yıkama işlemini tamamlamıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kapağı iyice kapatın.",
    "Tekrar Başlat/Duraklat'a tıklayın.",
    "Kod geri gelirse ve kapak kilitlenirse, sertifikalı bir teknisyen olan kapak anahtarını kullanın."
@@ -12380,6 +12545,7 @@
   "sym": "Kod E3: Yük dengesiz veya çamaşır makinesi düz durmuyor",
   "cause": "Çamaşırlar bir tarafta yığılmış veya çamaşır makinesi düz olmayan bir zemin üzerinde duruyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kapağı açın ve çamaşırları eşit şekilde dağıtın.",
    "Çamaşır makinesinin dört ayağının yerde ve sabit olduğundan emin olun.",
    "Dengeli yükle kodun tekrarlanması durumunda asistanlar sertifikalı teknisyenlerdir."
@@ -12389,6 +12555,7 @@
   "sym": "Kod E4: Çamaşır makinesi su çekmiyor",
   "cause": "Musluk kapalı, giriş hortumu bükülmüş, su basıncı düşük veya filtre vanası tıkalı.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Musluğun sonuna kadar açık olduğundan emin olun.",
    "Giriş hortumunu kontrol edin: bükülmüş veya ters çevrilmiş mi (sıcak/soğuk)?",
    "Vana girişindeki gözenekli filtreyi temizleyin.",
@@ -12399,6 +12566,7 @@
   "sym": "Kod E6: Su seviye sensöründe arıza",
   "cause": "Su seviye sensörü doğru okuma yapmıyor, dolayısıyla döngü duruyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği bir dakikalığına kapatıp tekrar açın.",
    "Kod geri gelirse seviye sensörü sertifikalı teknisyeni kullanın."
   ]
@@ -12407,6 +12575,7 @@
   "sym": "Kod E8: Kapı kilidi arızası",
   "cause": "Kapı kilidi (kapak) arızalı ve çamaşır makinesi kilidi sabitleyemiyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kapağı iyice kapatıp tekrar deneyin.",
    "Kod geri gelirse kapıyı kilitleyin — sertifikalı teknisyen."
   ]
@@ -12415,6 +12584,7 @@
   "sym": "Kod E9: İki kart arasında iletişim hatası",
   "cause": "Ekran paneli ile güç kartı arasındaki iletişim bozuk.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği bir dakikalığına kapatıp tekrar açın.",
    "Kod geri gelirse, iki kartı veya aralarındaki kabloyu - sertifikalı bir teknisyeni - kullanın."
   ]
@@ -12423,6 +12593,7 @@
   "sym": "Kod F2: Su döküntüsü koruması",
   "cause": "Su kritik seviyeye ulaştı ve çamaşır makinesi durdu.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Suyu ve elektriği kapatın.",
    "Giriş hortumunun iyi bağlandığından ve gevşek olmadığından emin olun.",
    "Başlattıktan sonra kod tekrar gelirse, giriş vanasını veya seviye sensörünü sertifikalı bir teknisyenle kontrol edin."
@@ -12432,6 +12603,7 @@
   "sym": "FA kodu: Su seviye sensöründe arıza",
   "cause": "Su seviye sensörü ölü.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği bir dakikalığına kapatıp tekrar açın.",
    "Kod geri gelirse sensörün sertifikalı teknisyen tarafından değiştirilmesi gerekir."
   ]
@@ -12440,6 +12612,7 @@
   "sym": "FC kodu: İletişim hatası",
   "cause": "Ekran paneli ile güç kartı arasındaki iletişim bozuk.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği bir dakikalığına kapatıp tekrar açın.",
    "Kod geri gelirse sertifikalı bir teknisyen iki kartı ve kabloyu kontrol edecektir."
   ]
@@ -12448,6 +12621,7 @@
   "sym": "FC1 kodu: İletişim hatası",
   "cause": "Kontrol parçaları arasındaki dahili iletişimde hata.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği bir dakikalığına kapatıp tekrar açın.",
    "Kod geri gelirse sertifikalı bir teknisyene başvurun."
   ]
@@ -12456,6 +12630,7 @@
   "sym": "Code FC2: Ekran paneli ile güç kartı arasında iletişim hatası",
   "cause": "Ekran kartı ile güç kartı arasındaki sinyal alınmıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği bir dakikalığına kapatıp tekrar açın.",
    "Kod geri gelirse sertifikalı bir teknisyen kabloyu ve iki kartı kontrol edecektir."
   ]
@@ -12464,6 +12639,7 @@
   "sym": "OB kodu: Yük dengesiz",
   "cause": "Çamaşırlar bir elde istifleniyor ve çamaşır makinesi sıkma işleminden önce durduruluyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kapağı açın ve çamaşırları açın.",
    "Döngüyü tamamlamak için Başlat/Duraklat'a basın.",
    "Çamaşır makinesinin düz olduğundan emin olun."
@@ -12473,6 +12649,7 @@
   "sym": "Kod E2-1: Kapağı kapatmada sorun",
   "cause": "Kapak kilidi kilitlenmiyor ve çamaşır makinesi kilitlenmiyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kapağı iyice kapatıp deneyin.",
    "Kod geri gelirse, kapağı kilitleyin — sertifikalı teknisyen."
   ]
@@ -12826,6 +13003,7 @@
   "sym": "Kod E10 veya E11: Yıkama için su çekmede zorluk",
   "cause": "Çamaşır makinesi yeterli su çekmiyor: musluk kapalı veya basınç düşük, filtreler tıkanmış veya hortum bükülmüş.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Musluğun açık olduğundan emin olun.",
    "Evdeki su basıncının zayıf olmadığından emin olun (firma yaklaşık dakikada 10 litre diyor).",
    "Giriş hortumunu kontrol edin: bükülmüş veya çatlamış mı?",
@@ -12837,6 +13015,7 @@
   "sym": "Kod E20 veya E21: Çamaşır makinesi tahliye yapmıyor ve sıkma yapmıyor.",
   "cause": "Tahliye aşaması tamamlanmıyor: filtre tıkanmış, hortum bükülmüş, yanlış tahliye yüksekliği veya pompa taşmış.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Seçtiğiniz program değişimsiz ise değişim programını çalıştırın.",
    "Tahliye çıkışının tıkalı olmadığından emin olun.",
    "Tahliye hortumunu kontrol edin: bükülmüş veya sıkışmış mı?",
@@ -12849,6 +13028,7 @@
   "sym": "Kod E40 veya E41: Çamaşır makinesinin kapağı açık veya düzgün kapatılmamış.",
   "cause": "Çamaşır makinesi kapağın açık olduğunu veya düzgün kapatılmadığını görüyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kapıyı iyice kapatın ve kapıya hiçbir şeyin sıkışmadığından emin olun.",
    "Kapı kilitliyse ve kod görünüyorsa kapıyı veya paneli kilitleyin — yetkili servis merkezi."
   ]
@@ -12857,6 +13037,7 @@
   "sym": "Kod E90 veya E91: Dahili iletişimin kesilmesi",
   "cause": "Cihazın içindeki elektronik kontrol parçaları arasında iletişim yok.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Cihazı kapatıp tekrar açın.",
    "Birkaç dakikalığına elektriği fişten çekin ve ardından tekrar açın.",
    "Kod iade edilirse yetkili servis merkeziyle iletişime geçin."
@@ -12876,6 +13057,7 @@
   "sym": "Kod E1: Kapak açıkken hız 60 rpm'den yüksek",
   "cause": "Hız sensörü, kapak açıkken 60 rpm'den yüksek bir hız okuyor ve bu tehlikelidir.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kapağı hemen kapatın.",
    "Kapağı açmadan önce tamburun durmasını bekleyin.",
    "Kod geri gelirse ve kapak kapatılırsa, hız sensörü veya kilit — sertifikalı bir teknisyene başvurun."
@@ -12885,6 +13067,7 @@
   "sym": "Kod E2: Motor durdu ve hız düşmedi.",
   "cause": "Güç ünitesi motorun bağlantısını kesti ancak tambur hızı beklendiği gibi azalmadı.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği bir dakikalığına kapatıp tekrar açın.",
    "Eğer kod tekrar gelirse motor veya hız sensörü sertifikalı teknisyene başvurun."
   ]
@@ -12893,6 +13076,7 @@
   "sym": "Kod E3: Motor çalışıyor ve hız sensörü hareketi algılamıyor",
   "cause": "Motor dönüyor ancak hız sensörü hareket görmüyor ve genellikle bir yıkayıcı, kayış veya kondansatör sıkışmış durumda.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kapağı açın ve tambur ile bıçak arasına hiçbir şeyin sıkışmadığından emin olun.",
    "Bakın kemer doğru takılmış ve kopuk değil.",
    "Kod geri gelirse, hız sensörü veya motor - sertifikalı bir teknisyene başvurun."
@@ -12902,6 +13086,7 @@
   "sym": "Kod E4: Kapak kilidi 40 saniye sonra kilitlenmiyor veya açılmıyor.",
   "cause": "Kapak kilidi kilitlenmiyor veya izin verilen süre içerisinde açılmıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kapağın tamamen kapalı olduğundan ve kilide hiçbir şeyin sıkışmadığından emin olun.",
    "Kod geri gelirse, kapağı veya bağlantıları sertifikalı bir teknisyene kilitleyin."
   ]
@@ -12910,6 +13095,7 @@
   "sym": "Kod E5: Hız 1000 devirden yüksek",
   "cause": "Tambur, büyük olasılıkla kayış veya motor kasnağı izin verilenden daha yüksek bir hıza ulaştı.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kapatın.",
    "Çamaşır makinesinin aşırı yüklenmediğinden emin olun.",
    "Kod tekrar gelirse, kayışı veya kasnakları sertifikalı bir teknisyen kullanın."
@@ -12919,6 +13105,7 @@
   "sym": "Kod E6: Güvenlik rölesi devresinde kısa devre",
   "cause": "Devredeki güvenlik rölesinde kısa devre var.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kapatıp 10 saniye bekleyip deneyin.",
    "Eğer kod geri gelirse kart sertifikalı bir teknisyendir."
   ]
@@ -12927,6 +13114,7 @@
   "sym": "Kod E7: Triyakta kısa devre",
   "cause": "Karttaki triyakta, genellikle aşırı yük veya sıkışan ishal nedeniyle kısa devre vardır.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kapağı açın ve tambur ile kanat arasında çamaşır kalmadığından emin olun.",
    "Eğer kod geri gelirse kart sertifikalı bir teknisyendir."
   ]
@@ -12935,6 +13123,7 @@
   "sym": "Kod E8: Su maksimum seviyeye ulaştı (taşma)",
   "cause": "Su seviyesi maksimum olarak kabul ediliyor ve büyük olasılıkla giriş vanası kapanmıyor veya sensör hortumu tıkalı.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Su vanasını derhal kapatın.",
    "Elektriği kapatın.",
    "Su seviyesi düşmeden çamaşır makinesini çalıştırmayın.",
@@ -12945,6 +13134,7 @@
   "sym": "Kod E9: Vanalar açılıyor ve su seviyesi değişmiyor.",
   "cause": "Çamaşır makinesi giriş vanasını açıyor ve suyun arttığını hissetmiyor: su yok, basınç zayıf veya filtreler tıkalı.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Su vanasının açık olduğundan ve suyun aktığından emin olun.",
    "Giriş hortumlarını kontrol edin: bükülmüş veya bağlı değil mi?",
    "Valf filtrelerini temizleyin.",
@@ -12955,6 +13145,7 @@
   "sym": "Kod E01: Çamaşır makinesinin kapağı düzgün kapatılmamış.",
   "cause": "Çamaşır makinesi kapağın düzgün kapatılmadığını görüyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Tıklama sesini duyana kadar kapıyı kapatın.",
    "Kod hala görünüyorsa çamaşır makinesini kapatın, fişi prizden çekin ve yetkili servise başvurun."
   ]
@@ -12963,6 +13154,7 @@
   "sym": "Kod E02: Su basıncı veya su seviyesi düşük",
   "cause": "Su yeterli basınçla bağlanmıyor veya çamaşır makinesinin içindeki su seviyesi düşük.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Musluğun sonuna kadar açık olduğundan emin olun.",
    "Bölgede su birikintisi olmadığından emin olun.",
    "Kod hala görünüyorsa, fişi prizden çekin, musluğu kapatın ve yetkili servis merkeziyle iletişime geçin."
@@ -12972,6 +13164,7 @@
   "sym": "Kod E03: Tahliye pompası veya filtresi",
   "cause": "Tahliye pompası arızalı, filtre tıkalı veya elektrik bağlantısı doğru değil.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği ve suyu kapatın.",
    "Pompa filtresini temizleyin.",
    "Kod iade edilirse yetkili servis merkeziyle iletişime geçin."
@@ -12981,6 +13174,7 @@
   "sym": "Kod E04: Çamaşır makinesinde çok fazla su var",
   "cause": "Çamaşır makinesinde izin verilen miktardan fazla su var.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Çamaşır makinesinin suyu kendi kendine boşaltmasını sağlayın.",
    "Su bittiğinde çamaşır makinesini kapatınız ve fişini prizden çekiniz.",
    "Musluğu kapatın ve yetkili servis merkeziyle iletişime geçin."
