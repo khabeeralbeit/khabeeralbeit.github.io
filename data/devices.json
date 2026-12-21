@@ -24765,6 +24765,323 @@
    "url": "https://bekoplc.blob.core.windows.net/bekoupload/manuals/BDFN26431W.pdf",
    "level": "1 - الشركة المصنعة",
    "id": "cbf22889c4"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Whirlpool",
+   "sym": "كود F1E1: عطل في موديول التحكم",
+   "cause": "الشركة بتقول السبب المحتمل: موديول التحكم.",
+   "steps": [
+    "اقفل كهربا الغسالة من القاطع دقيقة كاملة ورجّعها (ريسِت للبوردة).",
+    "لو الكود رجع بعد الريسِت، صيانة معتمدة."
+   ],
+   "src": "Whirlpool — أكواد أعطال غسالات الأطباق (دعم Whirlpool الرسمي)",
+   "url": "https://producthelp.whirlpool.com/Dishwashers/Dishwasher/Error_Code_or_Flashing_Lights/Error_Codes",
+   "level": "1 - الشركة المصنعة",
+   "id": "d412ae24fb"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Whirlpool",
+   "sym": "كود F1E2: خطأ تواصل في التحكم الرئيسي",
+   "cause": "خطأ في التواصل داخل بوردة التحكم الرئيسية.",
+   "steps": [
+    "اقفل الكهربا من القاطع دقيقة ورجّعها.",
+    "لو الكود رجع، صيانة معتمدة."
+   ],
+   "src": "Whirlpool — أكواد أعطال غسالات الأطباق (دعم Whirlpool الرسمي)",
+   "url": "https://producthelp.whirlpool.com/Dishwashers/Dishwasher/Error_Code_or_Flashing_Lights/Error_Codes",
+   "level": "1 - الشركة المصنعة",
+   "id": "d53f494414"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Whirlpool",
+   "sym": "كود F2E1: زرار عالق أو خطأ في لوحة الأزرار",
+   "cause": "زرار في لوحة التحكم عالق أو اللوحة بتبعت إشارة غلط.",
+   "steps": [
+    "شوف مفيش زرار مضغوط أو محبوس في اللوحة.",
+    "اقفل الكهربا دقيقة ورجّعها.",
+    "لو الكود رجع، صيانة معتمدة."
+   ],
+   "src": "Whirlpool — أكواد أعطال غسالات الأطباق (دعم Whirlpool الرسمي)",
+   "url": "https://producthelp.whirlpool.com/Dishwashers/Dishwasher/Error_Code_or_Flashing_Lights/Error_Codes",
+   "level": "1 - الشركة المصنعة",
+   "id": "3c5c4ae4f4"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Whirlpool",
+   "sym": "كود F2E2: خطأ تواصل في التحكم الرئيسي",
+   "cause": "خطأ في التواصل بين أجزاء بوردة التحكم.",
+   "steps": [
+    "اقفل الكهربا دقيقة ورجّعها.",
+    "لو الكود رجع، صيانة معتمدة."
+   ],
+   "src": "Whirlpool — أكواد أعطال غسالات الأطباق (دعم Whirlpool الرسمي)",
+   "url": "https://producthelp.whirlpool.com/Dishwashers/Dishwasher/Error_Code_or_Flashing_Lights/Error_Codes",
+   "level": "1 - الشركة المصنعة",
+   "id": "2f215f8e79"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Whirlpool",
+   "sym": "كود F3E2: عطل في الثرمستور أو حساس العكارة",
+   "cause": "حساس الحرارة (الثرمستور) أو حساس العكارة (OWI) قرايته غلط.",
+   "steps": [
+    "اقفل الكهربا دقيقة ورجّعها.",
+    "لو الكود رجع، الحساس محتاج تغيير — صيانة معتمدة."
+   ],
+   "src": "Whirlpool — أكواد أعطال غسالات الأطباق (دعم Whirlpool الرسمي)",
+   "url": "https://producthelp.whirlpool.com/Dishwashers/Dishwasher/Error_Code_or_Flashing_Lights/Error_Codes",
+   "level": "1 - الشركة المصنعة",
+   "id": "d6b3518a99"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Whirlpool",
+   "sym": "كود F4E2: عطل في نظام التسخين",
+   "cause": "دايرة تسخين المية فيها عطل.",
+   "steps": [
+    "اقفل الكهربا دقيقة ورجّعها.",
+    "لو الكود رجع، السخان أو البوردة — صيانة معتمدة."
+   ],
+   "src": "Whirlpool — أكواد أعطال غسالات الأطباق (دعم Whirlpool الرسمي)",
+   "url": "https://producthelp.whirlpool.com/Dishwashers/Dishwasher/Error_Code_or_Flashing_Lights/Error_Codes",
+   "level": "1 - الشركة المصنعة",
+   "id": "34c7c10e20"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Whirlpool",
+   "sym": "كود F4E3: خطأ في التسخين",
+   "cause": "الغسالة مش قادرة تسخّن المية بشكل صح.",
+   "steps": [
+    "اقفل الكهربا دقيقة ورجّعها.",
+    "لو الكود رجع، صيانة معتمدة."
+   ],
+   "src": "Whirlpool — أكواد أعطال غسالات الأطباق (دعم Whirlpool الرسمي)",
+   "url": "https://producthelp.whirlpool.com/Dishwashers/Dishwasher/Error_Code_or_Flashing_Lights/Error_Codes",
+   "level": "1 - الشركة المصنعة",
+   "id": "e439b27a1c"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Whirlpool",
+   "sym": "كود F6E1: عطل في واجهة الاستخدام أو التحكم الرئيسي",
+   "cause": "واجهة الاستخدام أو بوردة التحكم الرئيسية فيها عطل.",
+   "steps": [
+    "اقفل الكهربا دقيقة ورجّعها.",
+    "لو الكود فضل ظاهر، صيانة معتمدة."
+   ],
+   "src": "Whirlpool — أكواد أعطال غسالات الأطباق (دعم Whirlpool الرسمي)",
+   "url": "https://producthelp.whirlpool.com/Dishwashers/Dishwasher/Error_Code_or_Flashing_Lights/Error_Codes",
+   "level": "1 - الشركة المصنعة",
+   "id": "9ba137076d"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Whirlpool",
+   "sym": "كود F6E3: رغوة زيادة",
+   "cause": "فيه فوم أو رغوة كتير في قاع الغسالة.",
+   "steps": [
+    "شيل الرغوة من القاع.",
+    "شغّل دورة غسيل نظيفة من غير أطباق.",
+    "لو الرغوة بترجع، قلّل كمية المسحوق."
+   ],
+   "src": "Whirlpool — أكواد أعطال غسالات الأطباق (دعم Whirlpool الرسمي)",
+   "url": "https://producthelp.whirlpool.com/Dishwashers/Dishwasher/Error_Code_or_Flashing_Lights/Error_Codes",
+   "level": "1 - الشركة المصنعة",
+   "id": "bd7c835138"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Whirlpool",
+   "sym": "كود F6E4: عطل في عوّامة المية (Float Switch)",
+   "cause": "عوّامة مستوى المية مش شغالة صح، وغالبًا الغسالة مش مستوية.",
+   "steps": [
+    "اتأكد إن الغسالة مستوية على الأرض.",
+    "اقفل الكهربا دقيقة ورجّعها.",
+    "لو الكود رجع، صيانة معتمدة."
+   ],
+   "src": "Whirlpool — أكواد أعطال غسالات الأطباق (دعم Whirlpool الرسمي)",
+   "url": "https://producthelp.whirlpool.com/Dishwashers/Dishwasher/Error_Code_or_Flashing_Lights/Error_Codes",
+   "level": "1 - الشركة المصنعة",
+   "id": "e7b33071b4"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Whirlpool",
+   "sym": "كود F7E2: عطل في موتور الغسيل",
+   "cause": "موتور رشاشات الغسيل فيه عطل.",
+   "steps": [
+    "اقفل الكهربا دقيقة ورجّعها.",
+    "لو الكود رجع، صيانة معتمدة."
+   ],
+   "src": "Whirlpool — أكواد أعطال غسالات الأطباق (دعم Whirlpool الرسمي)",
+   "url": "https://producthelp.whirlpool.com/Dishwashers/Dishwasher/Error_Code_or_Flashing_Lights/Error_Codes",
+   "level": "1 - الشركة المصنعة",
+   "id": "5035fabdc7"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Whirlpool",
+   "sym": "كود F8E2: خطأ كهربائي في صمام دخول المية",
+   "cause": "صمام دخول المية فيه خطأ كهربائي أو تسريب عند الوصلة.",
+   "steps": [
+    "اقفل الكهربا والمية.",
+    "افحص وصلة صمام الدخول من تحت وشوف مفيش تسريب.",
+    "لو الكود رجع، الصمام — صيانة معتمدة."
+   ],
+   "src": "Whirlpool — أكواد أعطال غسالات الأطباق (دعم Whirlpool الرسمي)",
+   "url": "https://producthelp.whirlpool.com/Dishwashers/Dishwasher/Error_Code_or_Flashing_Lights/Error_Codes",
+   "level": "1 - الشركة المصنعة",
+   "id": "296802bb76"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Whirlpool",
+   "sym": "كود F8E4: صمام الدخول سايب مية (الغسالة بتبدأ تصرّف وتمنع التشغيل)",
+   "cause": "صمام دخول المية سايب، فالغسالة بتبدأ تصرّف وتمنع أي تشغيل.",
+   "steps": [
+    "اقفل مية الغسالة.",
+    "دوس زرار Cancel مرة واحدة عشان تسكّت الإنذار.",
+    "متقطعش الكهربا وسيب الباب مقفول.",
+    "صيانة معتمدة تغيّر الصمام."
+   ],
+   "src": "Whirlpool — أكواد أعطال غسالات الأطباق (دعم Whirlpool الرسمي)",
+   "url": "https://producthelp.whirlpool.com/Dishwashers/Dishwasher/Error_Code_or_Flashing_Lights/Error_Codes",
+   "level": "1 - الشركة المصنعة",
+   "id": "a5154e41c8"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Whirlpool",
+   "sym": "كود F8E5: صمام الدخول لازق مفتوح",
+   "cause": "صمام دخول المية لازق في وضع الفتح، والمية بتفضل داخلة.",
+   "steps": [
+    "اقفل مية الغسالة لو تقدر.",
+    "دوس Cancel مرة عشان تسكّت الإنذار، وسيب الباب مقفول.",
+    "متقطعش الكهربا.",
+    "صيانة معتمدة تغيّر الصمام."
+   ],
+   "src": "Whirlpool — أكواد أعطال غسالات الأطباق (دعم Whirlpool الرسمي)",
+   "url": "https://producthelp.whirlpool.com/Dishwashers/Dishwasher/Error_Code_or_Flashing_Lights/Error_Codes",
+   "level": "1 - الشركة المصنعة",
+   "id": "96f44ae2a1"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Whirlpool",
+   "sym": "كود F9E1: الصرف بياخد وقت طويل",
+   "cause": "خط الصرف فيه التواء أو انسداد، فالمية بتطلع ببطء.",
+   "steps": [
+    "اقفل الكهربا والمية.",
+    "افحص خرطوم الصرف: متلوي أو مسدود؟",
+    "نضّف فلتر الغسالة.",
+    "لو الكود رجع، مضخة الصرف — صيانة معتمدة."
+   ],
+   "src": "Whirlpool — أكواد أعطال غسالات الأطباق (دعم Whirlpool الرسمي)",
+   "url": "https://producthelp.whirlpool.com/Dishwashers/Dishwasher/Error_Code_or_Flashing_Lights/Error_Codes",
+   "level": "1 - الشركة المصنعة",
+   "id": "3a6450ef44"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Whirlpool",
+   "sym": "كود F9E2: عطل في موتور الصرف",
+   "cause": "موتور الصرف فيه عطل أو فيه انسداد في مساره.",
+   "steps": [
+    "لو الغسالة جديدة، اتأكد إن سدادة مخرج الصرف اتشالت.",
+    "افحص الصرف والمواسير من الانسداد.",
+    "لو الكود رجع، موتور الصرف — صيانة معتمدة."
+   ],
+   "src": "Whirlpool — أكواد أعطال غسالات الأطباق (دعم Whirlpool الرسمي)",
+   "url": "https://producthelp.whirlpool.com/Dishwashers/Dishwasher/Error_Code_or_Flashing_Lights/Error_Codes",
+   "level": "1 - الشركة المصنعة",
+   "id": "3d1555a944"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Whirlpool",
+   "sym": "كود FAE4 أو F10E4: عطل في صمام التحويل (Diverter)",
+   "cause": "صمام تحويل مسار المية بين الرشاشات فيه عطل.",
+   "steps": [
+    "اقفل الكهربا دقيقة ورجّعها.",
+    "لو الكود رجع، صيانة معتمدة."
+   ],
+   "src": "Whirlpool — أكواد أعطال غسالات الأطباق (دعم Whirlpool الرسمي)",
+   "url": "https://producthelp.whirlpool.com/Dishwashers/Dishwasher/Error_Code_or_Flashing_Lights/Error_Codes",
+   "level": "1 - الشركة المصنعة",
+   "id": "be9f99c943"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Whirlpool",
+   "sym": "كود FAE5 أو F10E5: تسريب من صمام التحويل",
+   "cause": "تسريب مية من صمام التحويل أو من وصلات المية.",
+   "steps": [
+    "افحص تحت الغسالة وشوف فيه تسريب.",
+    "اتأكد إن كل وصلات المية محكمة.",
+    "دوس Cancel مرتين.",
+    "لو التسريب مستمر، صيانة معتمدة."
+   ],
+   "src": "Whirlpool — أكواد أعطال غسالات الأطباق (دعم Whirlpool الرسمي)",
+   "url": "https://producthelp.whirlpool.com/Dishwashers/Dishwasher/Error_Code_or_Flashing_Lights/Error_Codes",
+   "level": "1 - الشركة المصنعة",
+   "id": "4c53a0175f"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Whirlpool",
+   "sym": "كود H2O: الغسالة مش حاسة بمية",
+   "cause": "مية الدخول مش واصلة للغسالة.",
+   "steps": [
+    "اتأكد إن مية الغسالة مفتوحة.",
+    "افحص خرطوم الدخول مش متلوي ولا مطبوق."
+   ],
+   "src": "Whirlpool — أكواد أعطال غسالات الأطباق (دعم Whirlpool الرسمي)",
+   "url": "https://producthelp.whirlpool.com/Dishwashers/Dishwasher/Error_Code_or_Flashing_Lights/Error_Codes",
+   "level": "1 - الشركة المصنعة",
+   "id": "c24b65765b"
   }
  ]
 }
