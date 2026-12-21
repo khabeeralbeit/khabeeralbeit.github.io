@@ -14334,5 +14334,56 @@
    "Make sure that the electricity is stable.",
    "If the filters are clean and the air is fine and the code is good, this means a Freon deficiency or an overflow sensor - you need an air conditioning technician, and do not try to supply Freon yourself."
   ]
+ },
+ "9de4c9cf8d": {
+  "sym": "Codes 0C and 0d in Toshiba air conditioning: Temperature sensor",
+  "cause": "0C means the TA (room temperature) sensor is open or closed - performing the cooling or heating process. 0d means the TC sensor (evaporator temperature) is open or closed.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Important note from Toshiba: These codes are read from the diagnostic memory, and **Do not disconnect the power before reading the code** - disconnecting erases the memory. Reading requires a service remote (WC-C2YE or WH-C2YE), not a regular user remote.",
+   "Read the code from the remote diagnostic memory before doing anything.",
+   "Disconnect the power from the breaker after reading, and check the sensor wire and the connection: cut or loose.",
+   "Measure the resistance of the sensor: it should be about 12.5 kiloohms at 20°, and 10 kiloohms at 25°.",
+   "If the resistance is wrong or the wire is intact and the reading is wrong, the sensor needs to be replaced by an air conditioning technician.",
+   "Indoor unit sign: The power lamp flashes at 5 Hz."
+  ]
+ },
+ "0e7c3ff1a5": {
+  "sym": "Codes 11 and 12 in Toshiba air conditioning: Indoor unit fan or board",
+  "cause": "11 means a malfunction in the indoor unit fan motor (the motor is off or the thermal fuse is open), and 12 means a malfunction in the control board. In both cases, the device stops completely.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Important note from Toshiba: These codes are read from the diagnostic memory, and **Do not disconnect the power before reading the code** - disconnecting erases the memory. Reading requires a service remote (WC-C2YE or WH-C2YE), not a regular user remote.",
+   "Read the code from the diagnostic memory before disconnecting the power.",
+   "After reading, disconnect the electricity from the breaker.",
+   "If 11: Look at the indoor unit fan - if there is a convoy or something standing in its way, this is the reason for the code, and you need a technician.",
+   "If 12: The board needs to be replaced - this is a technical job, not an employee’s job.",
+   "Indoor unit sign: The power lamp is flashing at 5 Hz."
+  ]
+ },
+ "4876a1ccea": {
+  "sym": "Codes 04 and 09 in Toshiba air conditioning: connection cable or no change in temperature.",
+  "cause": "04 means a problem with the connection cable between the indoor and outdoor unit. 09 means that there is no change in the temperature of the internal unit: the compressor is working but not pumping, or the clexon has disconnected, or there is a lack of charge, or a blockage in the pipes, or a weak air flow on the evaporator.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Important note from Toshiba: These codes are read from the diagnostic memory, and **Do not disconnect the power before reading the code** - disconnecting erases the memory. Reading requires a service remote (WC-C2YE or WH-C2YE), not a regular user remote.",
+   "Read the code before disconnecting the electricity.",
+   "Law 04: Disconnect the power and check the connection cable, terminals, and thermal fuse — a loose or cut cable is a common cause.",
+   "If 09: Clean the air filter and make sure that the air outlet is not blocked, and look at the frost condition on the evaporator.",
+   "If 09 is left with clean filters, this means there is a lack of charge or a blockage in the circuit - you need an air conditioning technician.",
+   "Sign of the unit: On + Timer (04), or On + Timer + Preheat (09) light flashes."
+  ]
+ },
+ "22b65fdb54": {
+  "sym": "Code 1d in Toshiba air conditioning: Compressor",
+  "cause": "1d means a malfunction in the compressor - the device is completely disconnected to protect the compressor. Possibilities: compressor coils, or high current consumption.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Important note from Toshiba: These codes are read from the diagnostic memory, and **Do not disconnect the power before reading the code** - disconnecting erases the memory. Reading requires a service remote (WC-C2YE or WH-C2YE), not a regular user remote.",
+   "Read the code from memory before disconnecting the power.",
+   "Disconnect the electricity from the breaker and do not try to turn on the air conditioner again by force.",
+   "Talk to an air conditioning technician - the compressor is not a piece that should be changed or checked without measuring equipment.",
+   "Sign on the indoor unit: Power lamp + Timer + Preheating flashing."
+  ]
  }
 }

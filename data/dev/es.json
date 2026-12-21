@@ -14332,5 +14332,56 @@
    "Asegúrese de que la electricidad sea estable.",
    "Si los filtros están limpios y el aire está bien y el código es bueno, esto significa una deficiencia de freón o un sensor de desbordamiento; necesita un técnico en aire acondicionado y no intente suministrar freón usted mismo."
   ]
+ },
+ "9de4c9cf8d": {
+  "sym": "Códigos 0C y 0d en aire acondicionado Toshiba: Sensor de temperatura",
+  "cause": "0C significa que el sensor TA (temperatura ambiente) está abierto o cerrado, realizando el proceso de enfriamiento o calentamiento. 0d significa que el sensor TC (temperatura del evaporador) está abierto o cerrado.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Nota importante de Toshiba: Estos códigos se leen de la memoria de diagnóstico y **No desconecte la alimentación antes de leer el código**; la desconexión borra la memoria. La lectura requiere un control remoto de servicio (WC-C2YE o WH-C2YE), no un control remoto de usuario normal.",
+   "Lea el código de la memoria de diagnóstico remoto antes de hacer cualquier cosa.",
+   "Desconecte la alimentación del disyuntor después de la lectura y verifique el cable del sensor y la conexión: cortados o sueltos.",
+   "Mida la resistencia del sensor: debe ser de unos 12,5 kiloohmios a 20° y 10 kiloohmios a 25°.",
+   "Si la resistencia es incorrecta o el cable está intacto y la lectura es incorrecta, un técnico en aire acondicionado debe reemplazar el sensor.",
+   "Señal de la unidad interior: la lámpara de encendido parpadea a 5 Hz."
+  ]
+ },
+ "0e7c3ff1a5": {
+  "sym": "Códigos 11 y 12 en aire acondicionado Toshiba: ventilador o placa de la unidad interior",
+  "cause": "11 significa un mal funcionamiento en el motor del ventilador de la unidad interior (el motor está apagado o el fusible térmico está abierto) y 12 significa un mal funcionamiento en el tablero de control. En ambos casos, el dispositivo se detiene por completo.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Nota importante de Toshiba: Estos códigos se leen de la memoria de diagnóstico y **No desconecte la alimentación antes de leer el código**; la desconexión borra la memoria. La lectura requiere un control remoto de servicio (WC-C2YE o WH-C2YE), no un control remoto de usuario normal.",
+   "Lea el código de la memoria de diagnóstico antes de desconectar la alimentación.",
+   "Después de leer, desconecte la electricidad del disyuntor.",
+   "Si 11: Mire el ventilador de la unidad interior; si hay un convoy o algo en su camino, este es el motivo del código y necesita un técnico.",
+   "Si es 12: Es necesario reemplazar la placa; este es un trabajo técnico, no un trabajo de empleado.",
+   "Señal de la unidad interior: La lámpara de encendido parpadea a 5 Hz."
+  ]
+ },
+ "4876a1ccea": {
+  "sym": "Códigos 04 y 09 en aire acondicionado Toshiba: cable de conexión o sin cambio de temperatura.",
+  "cause": "04 significa un problema con el cable de conexión entre la unidad interior y exterior. 09 significa que no hay cambio en la temperatura de la unidad interna: el compresor está funcionando pero no bombea, o el Clexon se ha desconectado, o hay falta de carga, o un bloqueo en las tuberías, o un flujo de aire débil en el evaporador.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Nota importante de Toshiba: Estos códigos se leen de la memoria de diagnóstico y **No desconecte la alimentación antes de leer el código**; la desconexión borra la memoria. La lectura requiere un control remoto de servicio (WC-C2YE o WH-C2YE), no un control remoto de usuario normal.",
+   "Lea el código antes de desconectar la electricidad.",
+   "Ley 04: Desconecte la energía y revise el cable de conexión, terminales y fusible térmico; un cable suelto o cortado es una causa común.",
+   "Si es 09: Limpie el filtro de aire y asegúrese de que la salida de aire no esté bloqueada, y observe la condición de escarcha en el evaporador.",
+   "Si el 09 queda con los filtros limpios, significa que hay falta de carga o bloqueo en el circuito, necesitas un técnico en aire acondicionado.",
+   "Señal de la unidad: La luz Encendido + Temporizador (04) o Encendido + Temporizador + Precalentamiento (09) parpadea."
+  ]
+ },
+ "22b65fdb54": {
+  "sym": "Código 1d en aire acondicionado Toshiba: Compresor",
+  "cause": "1d significa un mal funcionamiento en el compresor; el dispositivo está completamente desconectado para proteger el compresor. Posibilidades: bobinas compresoras o alto consumo de corriente.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Nota importante de Toshiba: Estos códigos se leen de la memoria de diagnóstico y **No desconecte la alimentación antes de leer el código**; la desconexión borra la memoria. La lectura requiere un control remoto de servicio (WC-C2YE o WH-C2YE), no un control remoto de usuario normal.",
+   "Lea el código de la memoria antes de desconectar la alimentación.",
+   "Desconecte la electricidad del disyuntor y no intente encender el aire acondicionado nuevamente a la fuerza.",
+   "Habla con un técnico en aire acondicionado: el compresor no es una pieza que deba cambiarse o revisarse sin un equipo de medición.",
+   "Señal en la unidad interior: Lámpara de encendido + Temporizador + Precalentamiento parpadeando."
+  ]
  }
 }

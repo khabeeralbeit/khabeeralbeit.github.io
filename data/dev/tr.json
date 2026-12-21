@@ -14334,5 +14334,56 @@
    "Elektriğin stabil olduğundan emin olun.",
    "Filtreler temiz, hava iyi ve kod iyiyse, bu Freon eksikliği veya taşma sensörü anlamına gelir; bir klima teknisyenine ihtiyacınız var ve Freon'u kendiniz sağlamaya çalışmayın."
   ]
+ },
+ "9de4c9cf8d": {
+  "sym": "Toshiba klimadaki 0C ve 0d kodları: Sıcaklık sensörü",
+  "cause": "0C, soğutma veya ısıtma işlemini gerçekleştiren TA (oda sıcaklığı) sensörünün açık veya kapalı olduğu anlamına gelir. 0d, TC sensörünün (buharlaştırıcı sıcaklığı) açık veya kapalı olduğu anlamına gelir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Toshiba'dan önemli not: Bu kodlar tanılama belleğinden okunur ve **Kodu okumadan gücü kesmeyin** - bağlantıyı kesmek belleği siler. Okumak için normal bir kullanıcı uzaktan kumandası değil, bir servis uzaktan kumandası (WC-C2YE veya WH-C2YE) gerekir.",
+   "Herhangi bir şey yapmadan önce uzaktan teşhis belleğindeki kodu okuyun.",
+   "Okuduktan sonra kesicinin gücünü kesin ve sensör kablosunu ve bağlantıyı kontrol edin: kesik veya gevşek.",
+   "Sensörün direncini ölçün: 20°'de yaklaşık 12,5 kiloohm ve 25°'de 10 kiloohm olmalıdır.",
+   "Direnç yanlışsa veya kablo sağlamsa ve okuma yanlışsa sensörün bir klima teknisyeni tarafından değiştirilmesi gerekir.",
+   "İç ünite işareti: Güç lambası 5 Hz'de yanıp sönüyor."
+  ]
+ },
+ "0e7c3ff1a5": {
+  "sym": "Toshiba klimada Kod 11 ve 12: İç ünite fanı veya kartı",
+  "cause": "11, iç ünite fan motorunda bir arıza (motor kapalı veya termal sigorta açık) ve 12 ise kontrol panosunda bir arıza anlamına gelir. Her iki durumda da cihaz tamamen durur.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Toshiba'dan önemli not: Bu kodlar tanılama belleğinden okunur ve **Kodu okumadan gücü kesmeyin** - bağlantıyı kesmek belleği siler. Okumak için normal bir kullanıcı uzaktan kumandası değil, bir servis uzaktan kumandası (WC-C2YE veya WH-C2YE) gerekir.",
+   "Gücü kesmeden önce teşhis belleğindeki kodu okuyun.",
+   "Okuduktan sonra kesiciden elektriği kesin.",
+   "11 ise: İç ünite fanına bakın - önünde bir konvoy veya bir engel varsa, kodun nedeni budur ve bir teknisyene ihtiyacınız vardır.",
+   "Eğer 12 ise: Yönetim kurulunun değiştirilmesi gerekiyor - bu teknik bir iştir, çalışanın işi değil.",
+   "İç ünite işareti: Güç lambası 5 Hz'de yanıp sönüyor."
+  ]
+ },
+ "4876a1ccea": {
+  "sym": "Toshiba klimadaki 04 ve 09 kodları: bağlantı kablosu veya sıcaklıkta değişiklik yok.",
+  "cause": "04 iç ve dış ünite arasındaki bağlantı kablosunda sorun olduğu anlamına gelir. 09, iç ünitenin sıcaklığında bir değişiklik olmadığı anlamına gelir: kompresör çalışıyor ancak pompalamıyor veya clexon bağlantısı kesilmiş veya şarj eksikliği veya borularda tıkanıklık var veya evaporatörde zayıf hava akışı var.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Toshiba'dan önemli not: Bu kodlar tanılama belleğinden okunur ve **Kodu okumadan gücü kesmeyin** - bağlantıyı kesmek belleği siler. Okumak için normal bir kullanıcı uzaktan kumandası değil, bir servis uzaktan kumandası (WC-C2YE veya WH-C2YE) gerekir.",
+   "Elektriği kesmeden önce kodu okuyun.",
+   "Yasa 04: Gücü kesin ve bağlantı kablosunu, terminalleri ve termik sigortayı kontrol edin; gevşek veya kesilmiş bir kablo yaygın bir nedendir.",
+   "09 ise: Hava filtresini temizleyin ve hava çıkışının tıkalı olmadığından emin olun ve evaporatördeki donma durumuna bakın.",
+   "09'un filtreleri temiz kalmışsa bu, devrede şarj eksikliği veya tıkanıklık olduğu anlamına gelir; bir klima teknisyenine ihtiyacınız vardır.",
+   "Ünitenin işareti: Açma + Zamanlayıcı (04) veya Açma + Zamanlayıcı + Ön Isıtma (09) ışığı yanıp sönüyor."
+  ]
+ },
+ "22b65fdb54": {
+  "sym": "Toshiba klimasında Kod 1d: Kompresör",
+  "cause": "1d, kompresörde arıza olduğu anlamına gelir - kompresörü korumak için cihazın bağlantısı tamamen kesilir. Olasılıklar: kompresör bobinleri veya yüksek akım tüketimi.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Toshiba'dan önemli not: Bu kodlar tanılama belleğinden okunur ve **Kodu okumadan gücü kesmeyin** - bağlantıyı kesmek belleği siler. Okumak için normal bir kullanıcı uzaktan kumandası değil, bir servis uzaktan kumandası (WC-C2YE veya WH-C2YE) gerekir.",
+   "Gücü kesmeden önce kodu hafızadan okuyun.",
+   "Kesiciden elektriği kesin ve klimayı tekrar zorla açmaya çalışmayın.",
+   "Bir klima teknisyeniyle görüşün; kompresör, ölçüm ekipmanı olmadan değiştirilmesi veya kontrol edilmesi gereken bir parça değildir.",
+   "İç ünitedeki işaret: Güç lambası + Zamanlayıcı + Ön ısıtma yanıp sönüyor."
+  ]
  }
 }
