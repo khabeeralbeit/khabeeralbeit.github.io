@@ -8877,7 +8877,7 @@
   "sym": "Kod E4: Su baskını veya su deposunda sorun.",
   "cause": "Lavaboda çok fazla su var veya şamandıra sıkışmış. · Model aralığı: DW-14F1(S)-MY ve benzeri",
   "steps": [
-   "Vanayı kapatın, elektriği kesin ve suyu çıkarın; Ve şamandırayı kontrol etmek için bakım."
+   "Vanayı kapatın, elektriği kesin, suyu boşaltın ve şamandırayı kontrol etmeleri için servis çağırın."
   ]
  },
  "0147945559": {
@@ -8945,7 +8945,7 @@
   "sym": "Kod F54: Su Baskını Seviye 2: Su baskını koruma sistemi su çekilmesini durdurur.",
   "cause": "Depodaki su arttı ve koruma sistemi çalıştı. · Model aralığı: DI786IXXLSOF ve benzeri",
   "steps": [
-   "İlk su vanasını kapatın, ardından elektriği kesin ve servisi arayın."
+   "Önce su vanasını kapatın, sonra elektriği kesin ve servisi arayın."
   ]
  },
  "02359bff12": {

@@ -9022,7 +9022,7 @@
   "sym": "Código E4: Inundación o problema con el depósito de agua.",
   "cause": "Demasiada agua en el fregadero o el flotador está atascado. · Gama de modelos: DW-14F1(S)-MY y similares",
   "steps": [
-   "Cierre la válvula, desconecte la electricidad y retire el agua; Y mantenimiento para revisar la boya."
+   "Cierre la válvula, desconecte la corriente, retire el agua y llame al servicio técnico para revisar el flotador."
   ]
  },
  "0147945559": {
@@ -9090,7 +9090,7 @@
   "sym": "Código F54: Nivel de inundación 2: El sistema de protección contra inundaciones detiene la extracción de agua.",
   "cause": "Aumento de agua en el tanque y el sistema de protección funcionó. · Gama de modelos: DI786IXXLSOF y similares",
   "steps": [
-   "Cierre la primera válvula de agua, luego desconecte la electricidad y llame al servicio técnico."
+   "Cierre primero la llave de agua, luego desconecte la electricidad y llame al servicio técnico."
   ]
  },
  "02359bff12": {

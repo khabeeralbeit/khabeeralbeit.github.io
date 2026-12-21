@@ -9052,7 +9052,7 @@
   "sym": "Code E4: Flood or problem with the water tank.",
   "cause": "Too much water in the sink or the float is stuck. · Model range: DW-14F1(S)-MY and the like",
   "steps": [
-   "Close the valve, disconnect the electricity, and remove the water; And maintenance to check the buoy."
+   "Close the valve, disconnect the power, remove the water, and call service to check the float switch."
   ]
  },
  "0147945559": {
@@ -9120,7 +9120,7 @@
   "sym": "Code F54: Flood Level 2: Flood protection system stops water withdrawal.",
   "cause": "Increased water in the tank and the protection system worked. · Model range: DI786IXXLSOF and similar",
   "steps": [
-   "Close the first water valve, then disconnect the electricity, and call for service."
+   "Close the water valve first, then disconnect the electricity, and call for service."
   ]
  },
  "02359bff12": {
