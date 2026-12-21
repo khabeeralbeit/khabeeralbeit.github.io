@@ -25220,6 +25220,96 @@
    "url": "https://www.samsung.com/ae/support/home-appliances/displayed-information-codes-on-my-dishwasher/",
    "level": "1 - الشركة المصنعة",
    "id": "6e4bb784da"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Westinghouse",
+   "sym": "كود E10 أو E11: صعوبة في سحب المية للغسيل",
+   "cause": "الغسالة مش بتسحب مية كفاية: الصنبور مقفول أو ضغطه واطي أو الفلاتر مسدودة أو الخرطوم متلوي.",
+   "steps": [
+    "اتأكد إن الصنبور مفتوح.",
+    "اتأكد إن ضغط المية في البيت مش ضعيف (الشركة بتقول ١٠ لتر في حوالي دقيقة).",
+    "افحص خرطوم الدخول: متلوي أو متشقق؟",
+    "نضّف فلتر الخرطوم وفلتر الصمام.",
+    "لو الكود رجع، صمام الدخول — مركز خدمة معتمد."
+   ],
+   "src": "Westinghouse — مقالات أكواد الأعطال في مركز الدعم الرسمي",
+   "url": "https://supporthub.westinghouse.com.au/support-articles/article/front-load-washer-or-washer-dryer-displays-error-e10-e11",
+   "level": "1 - الشركة المصنعة",
+   "id": "dac18f8db4"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Westinghouse",
+   "sym": "كود E20 أو E21: الغسالة مش بتصرّف ومش بتعصر",
+   "cause": "مرحلة الصرف مش بتخلص: فلتر مسدود أو خرطوم متلوي أو ارتفاع الصرف غلط أو مضخة بايظة.",
+   "steps": [
+    "شغّل برنامج صرف لو البرنامج اللي اخترته من غير صرف.",
+    "اتأكد إن مخرج الصرف مش مسدود.",
+    "افحص خرطوم الصرف: متلوي أو مطبوق؟",
+    "نضّف فلتر المضخة من الوبر والخيوط.",
+    "اتأكد إن ارتفاع خرطوم الصرف بين ٦٠ و١٠٠ سم، ومش نازل في الصرف أكتر من ١٠ سم.",
+    "لو الكود رجع، مضخة الصرف — مركز خدمة معتمد."
+   ],
+   "src": "Westinghouse — مقالات أكواد الأعطال في مركز الدعم الرسمي",
+   "url": "https://supporthub.westinghouse.com.au/support-articles/article/front-load-washer-or-washer-dryer-displays-error-e10-e11",
+   "level": "1 - الشركة المصنعة",
+   "id": "1c7ac7c973"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Westinghouse",
+   "sym": "كود E40 أو E41: باب الغسالة مفتوح أو مش مقفول صح",
+   "cause": "الغسالة شايفة إن الباب مفتوح أو مش مقفول كويس.",
+   "steps": [
+    "اقفل الباب كويس واتأكد إن مفيش حاجة محبوسة في الجلدة.",
+    "لو الباب مقفول والكود ظاهر، قفل الباب أو البوردة — مركز خدمة معتمد."
+   ],
+   "src": "Westinghouse — مقالات أكواد الأعطال في مركز الدعم الرسمي",
+   "url": "https://supporthub.westinghouse.com.au/support-articles/article/front-load-washer-or-washer-dryer-displays-error-e10-e11",
+   "level": "1 - الشركة المصنعة",
+   "id": "63017912c4"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Westinghouse",
+   "sym": "كود E90 أو E91: انقطاع التواصل الداخلي",
+   "cause": "مفيش تواصل بين أجزاء التحكم الإلكترونية جوه الجهاز.",
+   "steps": [
+    "اقفل الجهاز وشغّله تاني.",
+    "افصل الكهربا من القابس كام دقيقة ورجّعها.",
+    "لو الكود رجع، مركز خدمة معتمد."
+   ],
+   "src": "Westinghouse — مقالات أكواد الأعطال في مركز الدعم الرسمي",
+   "url": "https://supporthub.westinghouse.com.au/support-articles/article/front-load-washer-or-washer-dryer-displays-error-e10-e11",
+   "level": "1 - الشركة المصنعة",
+   "id": "c70603d535"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Westinghouse",
+   "sym": "كود E1: عطل في نظام دخول المية",
+   "cause": "الغسالة مش بتاخد مية: ضغط المية بره المدى، أو الصنبور مقفول، أو خرطوم الدخول متلوي.",
+   "steps": [
+    "اتأكد إن الصنبور مفتوح والمية واصلة.",
+    "افحص خرطوم الدخول: متلوي أو مطبوق؟",
+    "لو المية داخلة على السخان الساخن وحرارتها أعلى من ٦٠ درجة، لازم صمام خلط.",
+    "لو الكود رجع، صمام الدخول — مركز خدمة معتمد."
+   ],
+   "src": "Westinghouse — مقالات أكواد الأعطال في مركز الدعم الرسمي",
+   "url": "https://supporthub.westinghouse.com.au/support-articles/article/front-load-washer-or-washer-dryer-displays-error-e10-e11",
+   "level": "1 - الشركة المصنعة",
+   "id": "73cb9bb255"
   }
  ]
 }
