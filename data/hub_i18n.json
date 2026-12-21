@@ -3,29 +3,29 @@
   "en": "hair clipper",
   "es": "cortapelos",
   "tr": "saç kesme makinesi",
-  "ur": "بال تراشنے والا",
-  "hi": "बालो का क्लिप"
+  "ur": "ہیئر کلپر",
+  "hi": "हेयर क्लिपर"
  },
  "صاروخ": {
   "en": "angle grinder",
   "es": "amoladora angular",
-  "tr": "açılı taşlama",
-  "ur": "زاویہ چکی",
-  "hi": "कोना चक्की"
+  "tr": "avuç taşlama",
+  "ur": "اینگل گرائنڈر",
+  "hi": "एंगल ग्राइंडर"
  },
  "شنيور": {
   "en": "drill",
-  "es": "perforar",
-  "tr": "delmek",
+  "es": "taladro",
+  "tr": "matkap",
   "ur": "ڈرل",
-  "hi": "छेद करना"
+  "hi": "ड्रिल"
  },
  "مكواة الشعر": {
   "en": "hair straightener",
   "es": "plancha de pelo",
   "tr": "saç düzleştirici",
-  "ur": "بال سیدھے کرنے والا",
-  "hi": "बाल सुलझानेवाला"
+  "ur": "ہیئر سٹریٹنر",
+  "hi": "हेयर स्ट्रेटनर"
  },
  "مكنسة كهربائية": {
   "en": "vacuum cleaner",
@@ -45,19 +45,19 @@
   "en": "steam iron",
   "es": "plancha de vapor",
   "tr": "buharlı ütü",
-  "ur": "بھاپ لوہے",
-  "hi": "भाप वाली इस्तरी"
+  "ur": "سٹیم آئرن",
+  "hi": "स्टीम आयरन"
  },
  "منقّي هواء": {
   "en": "air purifier",
   "es": "purificador de aire",
   "tr": "hava temizleyici",
-  "ur": "ہوا صاف کرنے والا",
-  "hi": "हवा शोधक"
+  "ur": "ایئر پیوریفائر",
+  "hi": "एयर प्यूरीफायर"
  },
  "تلفزيون": {
   "en": "TV",
-  "es": "TELEVISOR",
+  "es": "televisor",
   "tr": "TV",
   "ur": "ٹی وی",
   "hi": "टीवी"
@@ -72,16 +72,16 @@
  "خلاط": {
   "en": "blender",
   "es": "licuadora",
-  "tr": "karıştırıcı",
+  "tr": "blender",
   "ur": "بلینڈر",
   "hi": "ब्लेंडर"
  },
  "هاند بلندر": {
   "en": "hand blender",
   "es": "batidora de mano",
-  "tr": "el blenderi",
+  "tr": "el blenderı",
   "ur": "ہینڈ بلینڈر",
-  "hi": "हाथ ब्लेंडर"
+  "hi": "हैंड ब्लेंडर"
  },
  "مروحة عمودية": {
   "en": "tower fan",
@@ -121,16 +121,16 @@
  "مكبس بخار": {
   "en": "garment steamer",
   "es": "vaporizador de ropa",
-  "tr": "giysi vapuru",
+  "tr": "giysi buharlayıcı",
   "ur": "لباس سٹیمر",
-  "hi": "परिधान स्टीमर"
+  "hi": "गारमेंट स्टीमर"
  },
  "مرطّب هواء": {
   "en": "humidifier",
   "es": "humidificador",
   "tr": "nemlendirici",
-  "ur": "humidifier",
-  "hi": "नमी"
+  "ur": "ہیومیڈیفائر",
+  "hi": "ह्यूमिडिफायर"
  },
  "ماكينة خياطة": {
   "en": "sewing machine",
@@ -150,19 +150,19 @@
   "en": "sandwich maker",
   "es": "sandwichera",
   "tr": "sandviç makinesi",
-  "ur": "سینڈوچ بنانے والا",
-  "hi": "सैंडविच बनाने वाला"
+  "ur": "سینڈوچ میکر",
+  "hi": "सैंडविच मेकर"
  },
  "مكنسة روبوت": {
   "en": "robot vacuum",
   "es": "robot aspirador",
-  "tr": "robotlu vakum",
+  "tr": "robot süpürge",
   "ur": "روبوٹ ویکیوم",
   "hi": "रोबोट वैक्यूम"
  },
  "شواية كهربائية": {
   "en": "electric grill",
-  "es": "parrilla electrica",
+  "es": "parrilla eléctrica",
   "tr": "elektrikli ızgara",
   "ur": "الیکٹرک گرل",
   "hi": "इलेक्ट्रिक ग्रिल"
@@ -176,7 +176,7 @@
  },
  "ميكروويف": {
   "en": "microwave",
-  "es": "microonda",
+  "es": "microondas",
   "tr": "mikrodalga",
   "ur": "مائکروویو",
   "hi": "माइक्रोवेव"
@@ -185,22 +185,22 @@
   "en": "built-in oven",
   "es": "horno empotrado",
   "tr": "ankastre fırın",
-  "ur": "بلٹ میں تندور",
-  "hi": "अंतर्निर्मित ओवन"
+  "ur": "بلٹ اِن اوون",
+  "hi": "बिल्ट-इन ओवन"
  },
  "شفاط مطبخ": {
   "en": "cooker hood",
   "es": "campana extractora",
   "tr": "davlumbaz",
-  "ur": "ککر ہڈ",
-  "hi": "कुकर हुड"
+  "ur": "کچن ہڈ",
+  "hi": "किचन हुड"
  },
  "سخان مياه كهربائي": {
   "en": "electric water heater",
-  "es": "calentador de agua electrico",
-  "tr": "elektrikli su ısıtıcısı",
+  "es": "termo eléctrico",
+  "tr": "elektrikli termosifon",
   "ur": "الیکٹرک واٹر ہیٹر",
-  "hi": "विद्युत जल तापक"
+  "hi": "इलेक्ट्रिक वॉटर हीटर"
  },
  "ماكينة حلاقة ذقن": {
   "en": "shaver",
@@ -219,30 +219,30 @@
  "سخان مياه غاز": {
   "en": "gas water heater",
   "es": "calentador de agua a gas",
-  "tr": "gazlı su ısıtıcısı",
-  "ur": "گیس پانی کے ہیٹر",
+  "tr": "gazlı termosifon",
+  "ur": "گیس واٹر ہیٹر",
   "hi": "गैस वॉटर हीटर"
  },
  "موزّع مياه": {
   "en": "water dispenser",
   "es": "dispensador de agua",
   "tr": "su sebili",
-  "ur": "پانی ڈسپنسر",
-  "hi": "पानी निकालने की मशीन"
+  "ur": "واٹر ڈسپنسر",
+  "hi": "वॉटर डिस्पेंसर"
  },
  "مشاية كهربائية": {
   "en": "treadmill",
-  "es": "rueda de andar",
+  "es": "cinta de correr",
   "tr": "koşu bandı",
   "ur": "ٹریڈمل",
-  "hi": "TREADMILL"
+  "hi": "ट्रेडमिल"
  },
  "مجفّف هواء": {
   "en": "dehumidifier",
   "es": "deshumidificador",
   "tr": "nem giderici",
-  "ur": "dehumidifier",
-  "hi": "dehumidifier"
+  "ur": "ڈی ہیومیڈیفائر",
+  "hi": "डीह्यूमिडिफायर"
  },
  "مروحة سقف": {
   "en": "ceiling fan",
@@ -255,7 +255,7 @@
   "en": "hand mixer",
   "es": "batidora de mano",
   "tr": "el mikseri",
-  "ur": "ہاتھ مکسر",
+  "ur": "ہینڈ مکسر",
   "hi": "हैंड मिक्सर"
  },
  "سطح بلت إن": {
@@ -267,17 +267,17 @@
  },
  "دفاية كهربائية": {
   "en": "electric heater",
-  "es": "calentador electrico",
+  "es": "calentador eléctrico",
   "tr": "elektrikli ısıtıcı",
   "ur": "الیکٹرک ہیٹر",
-  "hi": "बिजली से चलने वाला हीटर"
+  "hi": "इलेक्ट्रिक हीटर"
  },
  "مكواة عادية": {
   "en": "dry iron",
   "es": "plancha seca",
-  "tr": "kuru demir",
-  "ur": "خشک لوہے",
-  "hi": "सूखा लोहा"
+  "tr": "kuru ütü",
+  "ur": "ڈرائی آئرن",
+  "hi": "ड्राई आयरन"
  },
  "ريسيفر أندرويد": {
   "en": "android tv box",
@@ -339,15 +339,15 @@
   "en": "water filter",
   "es": "filtro de agua",
   "tr": "su filtresi",
-  "ur": "پانی کا فلٹر",
-  "hi": "पानी साफ़ करने की मशीन"
+  "ur": "واٹر فلٹر",
+  "hi": "वॉटर फ़िल्टर"
  },
  "ديب فريزر": {
   "en": "chest freezer",
   "es": "congelador horizontal",
-  "tr": "göğüs dondurucu",
-  "ur": "سینے فریزر",
-  "hi": "संदूक वाला फ़्रीज़र"
+  "tr": "sandık tipi dondurucu",
+  "ur": "چیسٹ فریزر",
+  "hi": "चेस्ट फ़्रीज़र"
  },
  "فرن": {
   "en": "oven",
@@ -358,37 +358,37 @@
  },
  "تكييف سبليت": {
   "en": "split air conditioner",
-  "es": "aire acondicionado dividido",
-  "tr": "bölünmüş klima",
-  "ur": "تقسیم ایئر کنڈیشنر",
+  "es": "aire acondicionado split",
+  "tr": "split klima",
+  "ur": "سپلٹ ایئر کنڈیشنر",
   "hi": "स्प्लिट एयर कंडीशनर"
  },
  "غسالة ملابس": {
-  "en": "غسالة ملابس",
-  "es": "غسالة ملابس",
-  "tr": "غسالة ملابس",
-  "ur": "غسالة ملابس",
-  "hi": "غسالة ملابس"
+  "en": "washing machine",
+  "es": "lavadora",
+  "tr": "çamaşır makinesi",
+  "ur": "واشنگ مشین",
+  "hi": "वॉशिंग मशीन"
  },
  "سخان مياه": {
-  "en": "سخان مياه",
-  "es": "سخان مياه",
-  "tr": "سخان مياه",
-  "ur": "سخان میاه",
-  "hi": "ठीक है"
+  "en": "water heater",
+  "es": "calentador de agua",
+  "tr": "termosifon",
+  "ur": "واٹر ہیٹر",
+  "hi": "वॉटर हीटर"
  },
  "سطح طبخ": {
-  "en": "سطح طبخ",
-  "es": "سطح طبخ",
-  "tr": "سطح طبخ",
-  "ur": "سطح طبخ",
-  "hi": "धन्यवाद"
+  "en": "cooktop",
+  "es": "encimera",
+  "tr": "ocak",
+  "ur": "کک ٹاپ",
+  "hi": "कुकटॉप"
  },
  "غسالة ومجفف مدمجة": {
-  "en": "غسالة ومجفف مدمجة",
-  "es": "غسالة ومجفف مدمجة",
-  "tr": "غسالة ve مدمجة",
-  "ur": "غسالة ومجفف مدجة",
-  "hi": "غسالة ومجفف مدمجة"
+  "en": "washer dryer",
+  "es": "lavadora secadora",
+  "tr": "çamaşır yıkama kurutma makinesi",
+  "ur": "واشنگ ڈرائر",
+  "hi": "वॉशर ड्रायर"
  }
 }
