@@ -25461,6 +25461,73 @@
    "url": "https://visualizador.serviplus.com.mx/datos_pt/lava/manuales/ManualServicio_Centauro.pdf",
    "level": "1 - الشركة المصنعة",
    "id": "f360f30dba"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Hyundai",
+   "sym": "كود E01: باب الغسالة مش مقفول صح",
+   "cause": "الغسالة شايفة إن الباب مش مقفول كويس.",
+   "steps": [
+    "اقفل الباب لحد ما تسمع صوت الكليك.",
+    "لو الكود فضل ظاهر، اقفل الغسالة وافصل القابس وكلّم مركز خدمة معتمد."
+   ],
+   "src": "Hyundai — دليل المستخدم الرسمي، جدول الإنذارات (Automatic Fault Warnings)",
+   "url": "https://hyundaihome.gr/pdfs/manual_23953.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "b713379437"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Hyundai",
+   "sym": "كود E02: ضغط المية أو مستوى المية واطي",
+   "cause": "المية مش واصلة بضغط كافي أو مستوى المية جوه الغسالة واطي.",
+   "steps": [
+    "اتأكد إن الصنبور مفتوح للآخر.",
+    "اتأكد إن مفيش قطع مية في المنطقة.",
+    "لو الكود فضل ظاهر، افصل القابس واقفل الصنبور وكلّم مركز خدمة معتمد."
+   ],
+   "src": "Hyundai — دليل المستخدم الرسمي، جدول الإنذارات (Automatic Fault Warnings)",
+   "url": "https://hyundaihome.gr/pdfs/manual_23953.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "1d1e7a9a24"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Hyundai",
+   "sym": "كود E03: مضخة الصرف أو فلترها",
+   "cause": "مضخة الصرف فيها عطل أو الفلتر مسدود أو توصيلها الكهربائي مش سليم.",
+   "steps": [
+    "اقفل الكهربا والمية.",
+    "نضّف فلتر المضخة.",
+    "لو الكود رجع، مركز خدمة معتمد."
+   ],
+   "src": "Hyundai — دليل المستخدم الرسمي، جدول الإنذارات (Automatic Fault Warnings)",
+   "url": "https://hyundaihome.gr/pdfs/manual_23953.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "810a663061"
+  },
+  {
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Hyundai",
+   "sym": "كود E04: مية زيادة في الغسالة",
+   "cause": "الغسالة فيها كمية مية أكبر من المسموح.",
+   "steps": [
+    "سيب الغسالة تصرّف المية لوحدها.",
+    "لما المية تنزل، اقفل الغسالة وافصل القابس.",
+    "اقفل الصنبور وكلّم مركز خدمة معتمد."
+   ],
+   "src": "Hyundai — دليل المستخدم الرسمي، جدول الإنذارات (Automatic Fault Warnings)",
+   "url": "https://hyundaihome.gr/pdfs/manual_23953.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "b454e5bd01"
   }
  ]
 }
