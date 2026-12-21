@@ -1698,9 +1698,12 @@ fetch('data/meta.json').then(r=>r.json()).catch(()=>({rows:0,brands:[],appliance
    try{ applyLang(); }catch(e){}
    setTimeout(afterPaint,60);
  });
+/* مفيش أوفلاين: بنشيل أي service worker قديم بدل ما نسجّل واحد جديد */
 if('serviceWorker' in navigator) window.addEventListener('load',()=>{
-  const reg=()=>{ try{ navigator.serviceWorker.register('sw.js').catch(()=>{}); }catch(e){} };
-  if(window.requestIdleCallback) window.requestIdleCallback(reg,{timeout:3000}); else setTimeout(reg,1200);
+  try{
+    navigator.serviceWorker.getRegistrations().then(rs=>rs.forEach(r=>r.unregister())).catch(()=>{});
+    if(window.caches&&caches.keys) caches.keys().then(ks=>ks.forEach(k=>caches.delete(k))).catch(()=>{});
+  }catch(e){}
 });
 window.addEventListener('hashchange',route);
 /* a visitor arriving from the blog search box lands on ?q= and should see the search run,
