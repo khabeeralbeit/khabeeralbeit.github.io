@@ -14238,5 +14238,68 @@
    "Giriş hortumu ve tahliye hortumunun donmadığından emin olun; eğer donmuşsa, sıcak havalarda çıkarılmasını sağlayın.",
    "Hava soğuk değilken kod görüntülenirse LG bakımını arayın."
   ]
+ },
+ "8f7ee9e85e": {
+  "sym": "LG çamaşır makinesindeki UE kodu: Yük dengeli değil",
+  "cause": "UE (veya dengesiz), çamaşırlar tamburun bir kısmında biriktiğinde ve bir dengesizlik meydana geldiğinde veya çamaşır miktarı çok büyük veya çok küçük kaldığında veya çamaşır makinesinin kendisi düz olmadığında belirir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çamaşır makinesinde yıkanmaması gereken her şeyi (yastıklar ve yastıklar) tamburdan çıkarın: dolguyu çıkarın ve yalnızca kılıfı yıkayın. Halılar, kilimler ve elektrikli battaniyeler makinede yıkanamaz.",
+   "Battaniyeler: Yorgan programında orta sıkma hızında yıkayın. Astarlı ceketler: Spor giyim ve orta hız.",
+   "Çamaşır miktarını ayarlayın: Çamaşır makinesi, tamburun yaklaşık üçte ikisi dolu olduğunda en iyi şekilde çalışır.",
+   "Çamaşır makinesinin zeminde düz durduğundan emin olun; ayağın eğilmesi dengesizlik yaratır.",
+   "Çamaşırlar bir alanda toplanıyorsa, bunları tamburun içine eşit şekilde dağıtın ve tekrar sıkmaya başlayın."
+  ]
+ },
+ "1cf6e8cf6c": {
+  "sym": "LG çamaşır makinesinde PF kodu: Yıkama sırasında elektrik kesintisi",
+  "cause": "PF, çamaşır makinesi çalışırken elektriğinin kesildiği anlamına gelir (elektrik kesintisi).",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çamaşır makinesinin fişini çekin veya ona güç veren devre kesiciyi kapatın.",
+   "Elektrik bağlantısı kesildiğinde Başlat/Duraklat düğmesine basın ve **5 saniye** basılı tutun.",
+   "Gücü geri yükleyin ve başka bir döngü çalıştırın.",
+   "PF görünmeye devam ederse çamaşır makinesinin bakıma ihtiyacı vardır."
+  ]
+ },
+ "892e9520fa": {
+  "sym": "LG çamaşır makinesindeki tE ve dHE kodları: Isınma sorunu",
+  "cause": "tE, ısınma sorunu anlamına gelir ve büyük olasılıkla nedeni aşırı ısınmış termistördür. dHE kurutma fonksiyonunun geçici arızası anlamına gelir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çamaşır makinesinin fişini **10 saniye** prizden çekin ve tekrar takın.",
+   "Güç düğmesine basın, ardından “Sıkma Yok”u seçene kadar Sıkma Hızı düğmesine basın.",
+   "Suyun boşalmasını bekleyin, ardından yıkama programını yeniden başlatın.",
+   "tE görünmeye devam ederse: Su musluğunu kapatın, çamaşır makinesinin fişini çekin ve bakımı arayın."
+  ]
+ },
+ "6d2053bba4": {
+  "sym": "LG çamaşır makinesindeki vS, u5 ve US kodları: Titreşim sensörü",
+  "cause": "Bu kodlar, titreşim sensöründe olası bir sorun olduğu anlamına gelir - ya bir bağlantı sorunu ya da sensörün kendisi bozuk. VS, u5 veya uS olarak yazılmış görünebilir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Başlat/Duraklat'a tıklayın ve kodun geçerli olup olmadığına bakın.",
+   "Tekrar gelirse çamaşır makinesini kapatıp tekrar açın.",
+   "Sorun devam ederse sensörün kontrol edilmesi gerekir - LG bakımını arayın."
+  ]
+ },
+ "883d6bd647": {
+  "sym": "LG çamaşır makinesinde E80, nE ve nF kodları: kartların veya Wi-Fi bağlantısı",
+  "cause": "E80, ekran kartı ile ana kart arasındaki iletişim hatası anlamına gelir. nE, ekran paneli ile Wi-Fi modülü arasındaki bağlantı sorunu anlamına gelir. nF, Wi-Fi modülünün kendisinde bir sorun olduğu anlamına gelir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çamaşır makinesinin fişini çekin, bir dakika bekleyin, tekrar takın ve kodu görün.",
+   "Kod bozuksa LG bakımını arayın; bu sorunlar kartlarda veya Wi-Fi modülündedir ve dışarıdan çözülemez."
+  ]
+ },
+ "f6499b0442": {
+  "sym": "LG çamaşır makinesindeki PS kodu: elektrik beslemesinde sorun",
+  "cause": "PS, elektrik beslemesinde sorun olduğu anlamına gelir - çamaşır makinesi programı tamamlayamadığı için duruyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Elektriğin prize bağlı olduğundan ve devre kesicinin kapalı olmadığından emin olun.",
+   "Aynı prizde başka bir cihaz deneyin: O da çalışmıyorsa sorun elektrik bağlantısındadır ve bu bir elektrik işidir.",
+   "Çamaşır makinesinin fişini bir dakikalığına prizden çekin ve geri koyun. Kod uygun elektrikle geçerliyse LG bakımını arayın."
+  ]
  }
 }

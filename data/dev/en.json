@@ -14238,5 +14238,68 @@
    "Make sure that the inlet hose and drain hose are not frozen — if they are frozen, let them be removed in warm weather.",
    "If the code appears while the weather is not cold, call LG maintenance."
   ]
+ },
+ "8f7ee9e85e": {
+  "sym": "The UE code in the LG washing machine: The load is not balanced",
+  "cause": "UE (or unbalanced) appears when clothes pile up in one part of the drum and an imbalance occurs, or when the amount of laundry remains too large or too small, or the washing machine itself is not level.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Remove from the drum anything that is not supposed to be washed in the washing machine - pillows and pillows: remove the filling and wash the cover only. Carpets, rugs, and electric blankets are not machine washable.",
+   "Blankets: Wash them on the Duvet program at medium spin speed. Lined jackets: Sportswear and medium speed.",
+   "Adjust the amount of laundry: The washing machine works best when the drum is about two-thirds full.",
+   "Make sure that the washing machine is level on the floor - a tilted leg creates unbalance.",
+   "If the clothes are coming together in one area, spread them evenly in the drum and start spinning again."
+  ]
+ },
+ "1cf6e8cf6c": {
+  "sym": "PF code in the LG washing machine: Power outage during washing",
+  "cause": "PF means that the electricity was cut off from the washing machine while it was running (power outage).",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the washing machine, or turn off the circuit breaker that powers it.",
+   "With the power disconnected, press the Start/Pause button and hold down **5 seconds**.",
+   "Restore the power and run another cycle.",
+   "If PF continues to appear, the washing machine needs maintenance."
+  ]
+ },
+ "892e9520fa": {
+  "sym": "tE and dHE codes in the LG washing machine: Heating problem",
+  "cause": "tE means a heating problem, and most likely the cause is an overheated thermistor. dHE means temporary malfunction of the drying function.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the washing machine for **10 seconds**, then put it back in.",
+   "Press the Power button, then press the Spin Speed ​​button until you choose “No Spin”.",
+   "Wait for the water to drain, then start the washing cycle again.",
+   "If tE continues to appear: Turn off the water tap, unplug the washing machine, and call maintenance."
+  ]
+ },
+ "6d2053bba4": {
+  "sym": "vS, u5, and uS codes in the LG washing machine: Vibration sensor",
+  "cause": "These codes mean a possible problem with the vibration sensor - either a connection problem, or the sensor itself is broken. It may appear written as vS, u5, or uS.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Click Start/Pause and see if the code is valid or not.",
+   "If it comes back again, turn off the washing machine and turn it on again.",
+   "If the problem persists, the sensor needs to be checked - call LG maintenance."
+  ]
+ },
+ "883d6bd647": {
+  "sym": "E80, nE, and nF codes in the LG washing machine: connection of the boards or Wi-Fi",
+  "cause": "E80 means a communication failure between the display board and the main board. nE means a connection problem between the display panel and the Wi-Fi module. nF means a problem with the Wi-Fi module itself.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the washing machine, wait a minute, put it back in and see the code.",
+   "If the code is broken, call LG maintenance - these problems are in the boards or the Wi-Fi module and cannot be solved from the outside."
+  ]
+ },
+ "f6499b0442": {
+  "sym": "PS code in LG washing machine: problem with the electrical supply",
+  "cause": "PS means a problem with the electrical supply - the washing machine stops because it is unable to complete the program.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Make sure that the electricity is connected to the socket and that the circuit breaker is not closed.",
+   "Try another device in the same socket: If it does not work either, the problem is in the electrical connection and this is an electrical work.",
+   "Unplug the washing machine for a minute and return it. If the code is valid with proper electricity, call LG maintenance."
+  ]
  }
 }

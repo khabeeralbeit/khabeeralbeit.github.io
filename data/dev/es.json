@@ -14236,5 +14236,68 @@
    "Asegúrese de que la manguera de entrada y la manguera de drenaje no estén congeladas; si están congeladas, déjelas retirar en un clima cálido.",
    "Si el código aparece cuando el clima no es frío, llame al mantenimiento de LG."
   ]
+ },
+ "8f7ee9e85e": {
+  "sym": "El código UE en la lavadora LG: La carga no está equilibrada",
+  "cause": "UE (o desequilibrada) aparece cuando la ropa se acumula en una parte del tambor y se produce un desequilibrio, o cuando la cantidad de ropa sigue siendo demasiado grande o demasiado pequeña, o la propia lavadora no está nivelada.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Retire del tambor todo lo que no deba lavarse en la lavadora: almohadas y almohadones: retire el relleno y lave únicamente la funda. Las alfombras, tapetes y mantas eléctricas no se pueden lavar a máquina.",
+   "Mantas: Lávalas en el programa Edredón a velocidad de centrifugado media. Chaquetas forradas: Ropa deportiva y de media velocidad.",
+   "Ajuste la cantidad de ropa: la lavadora funciona mejor cuando el tambor está lleno aproximadamente dos tercios.",
+   "Asegúrese de que la lavadora esté nivelada con el suelo: una pata inclinada crea desequilibrio.",
+   "Si la ropa se junta en un área, extiéndala uniformemente en el tambor y comience a girar nuevamente."
+  ]
+ },
+ "1cf6e8cf6c": {
+  "sym": "Código PF en la lavadora LG: Corte de energía durante el lavado",
+  "cause": "PF significa que se cortó la electricidad de la lavadora mientras estaba funcionando (corte de energía).",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe la lavadora o apague el disyuntor que la alimenta.",
+   "Con la alimentación desconectada, presione el botón Inicio/Pausa y manténgalo presionado **5 segundos**.",
+   "Restaure la energía y ejecute otro ciclo.",
+   "Si continúa apareciendo PF, la lavadora necesita mantenimiento."
+  ]
+ },
+ "892e9520fa": {
+  "sym": "Códigos tE y dHE en la lavadora LG: Problema de calentamiento",
+  "cause": "tE significa un problema de calentamiento y lo más probable es que la causa sea un termistor sobrecalentado. dHE significa mal funcionamiento temporal de la función de secado.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe la lavadora durante **10 segundos**, luego vuelva a colocarla.",
+   "Presione el botón de Encendido, luego presione el botón de Velocidad de centrifugado hasta que elija “Sin centrifugado”.",
+   "Espere a que se escurra el agua y luego inicie nuevamente el ciclo de lavado.",
+   "Si tE continúa apareciendo: cierre el grifo del agua, desenchufe la lavadora y llame a mantenimiento."
+  ]
+ },
+ "6d2053bba4": {
+  "sym": "Códigos vS, u5 y uS en la lavadora LG: Sensor de vibración",
+  "cause": "Estos códigos significan un posible problema con el sensor de vibración, ya sea un problema de conexión o el sensor en sí está roto. Puede aparecer escrito como vS, u5 o uS.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Haga clic en Inicio/Pausa y vea si el código es válido o no.",
+   "Si vuelve a aparecer, apaga la lavadora y vuelve a encenderla.",
+   "Si el problema persiste, es necesario revisar el sensor; llame al mantenimiento de LG."
+  ]
+ },
+ "883d6bd647": {
+  "sym": "Códigos E80, nE y nF en la lavadora LG: conexión de las placas o Wi-Fi",
+  "cause": "E80 significa un fallo de comunicación entre la placa del display y la placa principal. nE significa un problema de conexión entre el panel de visualización y el módulo Wi-Fi. nF significa un problema con el propio módulo Wi-Fi.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe la lavadora, espere un minuto, vuelva a enchufarla y vea el código.",
+   "Si el código no funciona, llame al mantenimiento de LG; estos problemas están en las placas o en el módulo Wi-Fi y no se pueden solucionar desde el exterior."
+  ]
+ },
+ "f6499b0442": {
+  "sym": "Código PS en lavadora LG: problema con el suministro eléctrico",
+  "cause": "PS significa un problema con el suministro eléctrico: la lavadora se detiene porque no puede completar el programa.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Asegúrese de que la electricidad esté conectada a la toma de corriente y que el disyuntor no esté cerrado.",
+   "Prueba con otro dispositivo en el mismo enchufe: Si tampoco funciona, el problema está en la conexión eléctrica y esto es una obra eléctrica.",
+   "Desenchufe la lavadora por un minuto y regrésela. Si el código es válido con la electricidad adecuada, llame al mantenimiento de LG."
+  ]
  }
 }
