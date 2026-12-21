@@ -23059,6 +23059,332 @@
    "url": "https://tds.electrolux.com/others/599/830/447EN.PDF",
    "level": "1 - الشركة المصنعة",
    "id": "54ef94fbf4"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Midea",
+   "sym": "كود E0: عطل في إعدادات EEPROM للوحدة الداخلية",
+   "cause": "البوردة الداخلية مش قادرة تقرا أو تكتب إعداداتها المحفوظة (EEPROM).",
+   "steps": [
+    "اقفل التكييف من القاطع دقيقة ورجّعه، وشوف الكود رجع ولا لأ.",
+    "لو رجع على طول، البوردة الداخلية محتاجة تغيير — فني معتمد."
+   ],
+   "src": "Midea — New Error Code System، إدارة الدعم الفني (ديسمبر 2019)، جدول الأكواد الحالية",
+   "url": "https://files.uk-siteglide.com/instances/453/assets/documentation/MURAL-XSA-09/Codes%20d%E2%80%99erreur%20et%20cas%20de%20d%C3%A9pannage%20courants%20MIDEA.PDF",
+   "level": "1 - الشركة المصنعة",
+   "id": "c2a3c0da08"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Midea",
+   "sym": "كود E1: خطأ تواصل بين الوحدة الداخلية والخارجية",
+   "cause": "الوحدة الداخلية مش واصلة منها إشارة رد من الخارجية لمدة 110 ثانية، وحصل ده 4 مرات متتالية. الأسباب الشائعة: توصيل غلط، بوردة داخلية أو خارجية بايظة، EEV، أو ريأكتور.",
+   "steps": [
+    "اقفل القاطع دقيقة ورجّعه.",
+    "اتأكد إن الكابل بين الوحدتين سليم ومش مقضوض أو مقطوع.",
+    "لو الكود رجع، كابل التواصل أو البوردتين — فني معتمد."
+   ],
+   "src": "Midea — New Error Code System، إدارة الدعم الفني (ديسمبر 2019)، جدول الأكواد الحالية",
+   "url": "https://files.uk-siteglide.com/instances/453/assets/documentation/MURAL-XSA-09/Codes%20d%E2%80%99erreur%20et%20cas%20de%20d%C3%A9pannage%20courants%20MIDEA.PDF",
+   "level": "1 - الشركة المصنعة",
+   "id": "4db1794431"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Midea",
+   "sym": "كود E2: خطأ في كشف إشارة عبور الصفر (Zero-crossing)",
+   "cause": "البوردة مش شايفة إشارة عبور الصفر من الكهربا، وده بيأثر على توقيت تشغيل الأجزاء.",
+   "steps": [
+    "اقفل القاطع دقيقة ورجّعه.",
+    "لو الكود رجع، البوردة الداخلية — فني معتمد."
+   ],
+   "src": "Midea — New Error Code System، إدارة الدعم الفني (ديسمبر 2019)، جدول الأكواد الحالية",
+   "url": "https://files.uk-siteglide.com/instances/453/assets/documentation/MURAL-XSA-09/Codes%20d%E2%80%99erreur%20et%20cas%20de%20d%C3%A9pannage%20courants%20MIDEA.PDF",
+   "level": "1 - الشركة المصنعة",
+   "id": "2f79899d7e"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Midea",
+   "sym": "كود E3: سرعة مروحة الوحدة الداخلية خرجت عن التحكم",
+   "cause": "مروحة الوحدة الداخلية مش بتلف بالسرعة اللي البوردة طلبتها.",
+   "steps": [
+    "اقفل التكييف وافصل الكهربا، ونضّف الفلاتر.",
+    "اتأكد إن مفيش حاجة سادة مسار الهوا أو واقفة في وش الريشة.",
+    "لو الكود رجع، موتور المروحة أو البوردة — فني معتمد."
+   ],
+   "src": "Midea — New Error Code System، إدارة الدعم الفني (ديسمبر 2019)، جدول الأكواد الحالية",
+   "url": "https://files.uk-siteglide.com/instances/453/assets/documentation/MURAL-XSA-09/Codes%20d%E2%80%99erreur%20et%20cas%20de%20d%C3%A9pannage%20courants%20MIDEA.PDF",
+   "level": "1 - الشركة المصنعة",
+   "id": "6373f377cd"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Midea",
+   "sym": "كود E4: حساس حرارة الغرفة T1 مفتوح أو مقفول",
+   "cause": "حساس حرارة هوا الغرفة (T1) قرايته مقطوعة أو مقفولة، فالتكييف مش قادر يقيس حرارة المكان.",
+   "steps": [
+    "اقفل القاطع دقيقة ورجّعه.",
+    "لو الكود رجع، الحساس أو فيشته محتاجين فحص وتغيير — فني معتمد."
+   ],
+   "src": "Midea — New Error Code System، إدارة الدعم الفني (ديسمبر 2019)، جدول الأكواد الحالية",
+   "url": "https://files.uk-siteglide.com/instances/453/assets/documentation/MURAL-XSA-09/Codes%20d%E2%80%99erreur%20et%20cas%20de%20d%C3%A9pannage%20courants%20MIDEA.PDF",
+   "level": "1 - الشركة المصنعة",
+   "id": "ef477dc9ff"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Midea",
+   "sym": "كود E5: حساس حرارة كويل التبريد T2 مفتوح أو مقفول",
+   "cause": "حساس حرارة كويل الوحدة الداخلية (T2) قرايته مقطوعة أو مقفولة.",
+   "steps": [
+    "اقفل القاطع دقيقة ورجّعه.",
+    "لو الكود رجع، الحساس محتاج تغيير — فني معتمد."
+   ],
+   "src": "Midea — New Error Code System، إدارة الدعم الفني (ديسمبر 2019)، جدول الأكواد الحالية",
+   "url": "https://files.uk-siteglide.com/instances/453/assets/documentation/MURAL-XSA-09/Codes%20d%E2%80%99erreur%20et%20cas%20de%20d%C3%A9pannage%20courants%20MIDEA.PDF",
+   "level": "1 - الشركة المصنعة",
+   "id": "394665f165"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Midea",
+   "sym": "كود EC: كشف تسريب فريون",
+   "cause": "البوردة لقت مؤشرات على نقص الفريون في الدايرة.",
+   "steps": [
+    "اقفل التكييف.",
+    "متحاولش تزوّد فريون بنفسك ولا تفتح أي وصلة في الدايرة.",
+    "الفريون واللحام شغل فني تبريد معتمد، وهو اللي بيكشف مكان التسريب."
+   ],
+   "src": "Midea — New Error Code System، إدارة الدعم الفني (ديسمبر 2019)، جدول الأكواد الحالية",
+   "url": "https://files.uk-siteglide.com/instances/453/assets/documentation/MURAL-XSA-09/Codes%20d%E2%80%99erreur%20et%20cas%20de%20d%C3%A9pannage%20courants%20MIDEA.PDF",
+   "level": "1 - الشركة المصنعة",
+   "id": "37b2b65db7"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Midea",
+   "sym": "كود E6 أو Eb: خطأ تواصل بين بوردة الوحدة الداخلية وبوردة الشاشة",
+   "cause": "التواصل بين البوردة الرئيسية في الوحدة الداخلية وبوردة العرض/الشاشة مقطوع.",
+   "steps": [
+    "اقفل القاطع دقيقة ورجّعه.",
+    "لو الكود رجع، كابل الشاشة أو البوردة — فني معتمد."
+   ],
+   "src": "Midea — New Error Code System، إدارة الدعم الفني (ديسمبر 2019)، جدول الأكواد الحالية",
+   "url": "https://files.uk-siteglide.com/instances/453/assets/documentation/MURAL-XSA-09/Codes%20d%E2%80%99erreur%20et%20cas%20de%20d%C3%A9pannage%20courants%20MIDEA.PDF",
+   "level": "1 - الشركة المصنعة",
+   "id": "d3cc971969"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Midea",
+   "sym": "كود F0: حماية من زيادة التيار",
+   "cause": "البوردة فصلت بسبب تيار أعلى من المسموح في دايرة الوحدة الخارجية.",
+   "steps": [
+    "اقفل القاطع دقيقة ورجّعه.",
+    "لو الكود رجع، فني معتمد يفحص الكومبروسر والبوردة الخارجية."
+   ],
+   "src": "Midea — New Error Code System، إدارة الدعم الفني (ديسمبر 2019)، جدول الأكواد الحالية",
+   "url": "https://files.uk-siteglide.com/instances/453/assets/documentation/MURAL-XSA-09/Codes%20d%E2%80%99erreur%20et%20cas%20de%20d%C3%A9pannage%20courants%20MIDEA.PDF",
+   "level": "1 - الشركة المصنعة",
+   "id": "1c72798988"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Midea",
+   "sym": "كود F1: حساس حرارة الجو الخارجي T4 مفتوح أو مقفول",
+   "cause": "حساس حرارة الهوا الخارجي (T4) قرايته مقطوعة أو مقفولة.",
+   "steps": [
+    "اقفل القاطع دقيقة ورجّعه.",
+    "لو الكود رجع، الحساس محتاج تغيير — فني معتمد."
+   ],
+   "src": "Midea — New Error Code System، إدارة الدعم الفني (ديسمبر 2019)، جدول الأكواد الحالية",
+   "url": "https://files.uk-siteglide.com/instances/453/assets/documentation/MURAL-XSA-09/Codes%20d%E2%80%99erreur%20et%20cas%20de%20d%C3%A9pannage%20courants%20MIDEA.PDF",
+   "level": "1 - الشركة المصنعة",
+   "id": "39f7a75493"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Midea",
+   "sym": "كود F2: حساس حرارة كويل التكثيف T3 مفتوح أو مقفول",
+   "cause": "حساس حرارة كويل الوحدة الخارجية (T3) قرايته مقطوعة أو مقفولة.",
+   "steps": [
+    "اقفل القاطع دقيقة ورجّعه.",
+    "لو الكود رجع، الحساس محتاج تغيير — فني معتمد."
+   ],
+   "src": "Midea — New Error Code System، إدارة الدعم الفني (ديسمبر 2019)، جدول الأكواد الحالية",
+   "url": "https://files.uk-siteglide.com/instances/453/assets/documentation/MURAL-XSA-09/Codes%20d%E2%80%99erreur%20et%20cas%20de%20d%C3%A9pannage%20courants%20MIDEA.PDF",
+   "level": "1 - الشركة المصنعة",
+   "id": "9f7b8b9584"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Midea",
+   "sym": "كود F3: حساس حرارة طرد الكومبروسر T5 مفتوح أو مقفول",
+   "cause": "حساس حرارة ماسورة الطرد (T5) قرايته مقطوعة أو مقفولة.",
+   "steps": [
+    "اقفل القاطع دقيقة ورجّعه.",
+    "لو الكود رجع، الحساس محتاج تغيير — فني معتمد."
+   ],
+   "src": "Midea — New Error Code System، إدارة الدعم الفني (ديسمبر 2019)، جدول الأكواد الحالية",
+   "url": "https://files.uk-siteglide.com/instances/453/assets/documentation/MURAL-XSA-09/Codes%20d%E2%80%99erreur%20et%20cas%20de%20d%C3%A9pannage%20courants%20MIDEA.PDF",
+   "level": "1 - الشركة المصنعة",
+   "id": "a3b940cdf8"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Midea",
+   "sym": "كود F4: عطل في إعدادات EEPROM للوحدة الخارجية",
+   "cause": "البوردة الخارجية مش قادرة تقرا أو تكتب إعداداتها المحفوظة.",
+   "steps": [
+    "اقفل القاطع دقيقة ورجّعه.",
+    "لو الكود رجع، البوردة الخارجية — فني معتمد."
+   ],
+   "src": "Midea — New Error Code System، إدارة الدعم الفني (ديسمبر 2019)، جدول الأكواد الحالية",
+   "url": "https://files.uk-siteglide.com/instances/453/assets/documentation/MURAL-XSA-09/Codes%20d%E2%80%99erreur%20et%20cas%20de%20d%C3%A9pannage%20courants%20MIDEA.PDF",
+   "level": "1 - الشركة المصنعة",
+   "id": "0f38555417"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Midea",
+   "sym": "كود F5: سرعة مروحة الوحدة الخارجية خرجت عن التحكم",
+   "cause": "مروحة الوحدة الخارجية (DC) مش بتلف بالسرعة المطلوبة.",
+   "steps": [
+    "اقفل التكييف، وشوف الوحدة الخارجية مش متغطية بحاجة وسحب الهوا مفتوح.",
+    "لو الكود رجع، المروحة أو البوردة — فني معتمد."
+   ],
+   "src": "Midea — New Error Code System، إدارة الدعم الفني (ديسمبر 2019)، جدول الأكواد الحالية",
+   "url": "https://files.uk-siteglide.com/instances/453/assets/documentation/MURAL-XSA-09/Codes%20d%E2%80%99erreur%20et%20cas%20de%20d%C3%A9pannage%20courants%20MIDEA.PDF",
+   "level": "1 - الشركة المصنعة",
+   "id": "7789ab2f8b"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Midea",
+   "sym": "كود P0: عطل موديول IPM أو حماية زيادة تيار IGBT",
+   "cause": "موديول القدرة (IPM) في الوحدة الخارجية فصل بسبب تيار عالي.",
+   "steps": [
+    "اقفل القاطع دقيقة ورجّعه.",
+    "لو الكود رجع، موديول IPM أو البوردة الخارجية — فني معتمد."
+   ],
+   "src": "Midea — New Error Code System، إدارة الدعم الفني (ديسمبر 2019)، جدول الأكواد الحالية",
+   "url": "https://files.uk-siteglide.com/instances/453/assets/documentation/MURAL-XSA-09/Codes%20d%E2%80%99erreur%20et%20cas%20de%20d%C3%A9pannage%20courants%20MIDEA.PDF",
+   "level": "1 - الشركة المصنعة",
+   "id": "bdaf6c733a"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Midea",
+   "sym": "كود P1: جهد الدي سي بين P وN بره المدى",
+   "cause": "البوردة قاست جهد DC خارج المدى المسموح (كهربا عالية أو واطية).",
+   "steps": [
+    "اتأكد إن كهربا البيت مستقرة وإن القاطع مش بيفصل.",
+    "اقفل القاطع دقيقة ورجّعه.",
+    "لو الكود رجع مع كهربا سليمة، البوردة الخارجية — فني معتمد."
+   ],
+   "src": "Midea — New Error Code System، إدارة الدعم الفني (ديسمبر 2019)، جدول الأكواد الحالية",
+   "url": "https://files.uk-siteglide.com/instances/453/assets/documentation/MURAL-XSA-09/Codes%20d%E2%80%99erreur%20et%20cas%20de%20d%C3%A9pannage%20courants%20MIDEA.PDF",
+   "level": "1 - الشركة المصنعة",
+   "id": "b69eaf4675"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Midea",
+   "sym": "كود P2: حماية من ارتفاع حرارة رأس الكومبروسر أو IPM",
+   "cause": "حرارة الكومبروسر أو موديول القدرة عدّت الحد، فالحماية فصلت.",
+   "steps": [
+    "نضّف كويل الوحدة الخارجية واتأكد إن الهوا حوالينها مفتوح.",
+    "سيب التكييف يبرد 20 دقيقة وجرّب تاني.",
+    "لو الكود بيتكرر، فني معتمد يفحص الشحنة والتهوية."
+   ],
+   "src": "Midea — New Error Code System، إدارة الدعم الفني (ديسمبر 2019)، جدول الأكواد الحالية",
+   "url": "https://files.uk-siteglide.com/instances/453/assets/documentation/MURAL-XSA-09/Codes%20d%E2%80%99erreur%20et%20cas%20de%20d%C3%A9pannage%20courants%20MIDEA.PDF",
+   "level": "1 - الشركة المصنعة",
+   "id": "a1ab0d297b"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Midea",
+   "sym": "كود P4: عطل في درايف الكومبروسر الإنفرتر",
+   "cause": "دايرة درايف الكومبروسر لقت عطل (توصيل، IPM، مروحة خارجية، كومبروسر، أو بوردة).",
+   "steps": [
+    "اقفل القاطع دقيقة ورجّعه.",
+    "لو الكود رجع، فني معتمد يفحص الدرايف والكومبروسر."
+   ],
+   "src": "Midea — New Error Code System، إدارة الدعم الفني (ديسمبر 2019)، جدول الأكواد الحالية",
+   "url": "https://files.uk-siteglide.com/instances/453/assets/documentation/MURAL-XSA-09/Codes%20d%E2%80%99erreur%20et%20cas%20de%20d%C3%A9pannage%20courants%20MIDEA.PDF",
+   "level": "1 - الشركة المصنعة",
+   "id": "4994bc5701"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Unionaire",
+   "sym": "كود P1: حماية من الجهد العالي أو الواطي",
+   "cause": "التكييف فصل بسبب جهد كهربا عالي أو واطي عن المدى المسموح.",
+   "steps": [
+    "اتأكد إن كهربا البيت مش بتقطع وقت التشغيل.",
+    "لو المشكلة متكررة، فني كهرباء معتمد يقيس الجهد عند نقطة التكييف."
+   ],
+   "src": "acerrorcode.com — Unionaire AC Error Codes (مصدر غير رسمي)",
+   "url": "https://acerrorcode.com/articles/unionaire-ac-error-codes.html",
+   "level": "2 - الفنيين",
+   "id": "11d3749e4c"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Unionaire",
+   "sym": "كود P2: حماية من ارتفاع حرارة رأس الكومبروسر",
+   "cause": "حرارة رأس الكومبروسر عدّت الحد، فالحماية فصلت.",
+   "steps": [
+    "نضّف كويل الوحدة الخارجية واتأكد إن سحب الهوا مفتوح.",
+    "سيب التكييف يبرد وجرّب تاني.",
+    "لو الكود بيتكرر، فني معتمد يفحص الشحنة والتهوية."
+   ],
+   "src": "acerrorcode.com — Unionaire AC Error Codes (مصدر غير رسمي)",
+   "url": "https://acerrorcode.com/articles/unionaire-ac-error-codes.html",
+   "level": "2 - الفنيين",
+   "id": "e64164eb4c"
   }
  ]
 }
