@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.ahmedalihr.homeexpert",
+      "sha256_cert_fingerprints": [
+        "90:EA:88:53:BD:9F:A9:0A:72:D0:AC:7F:47:57:70:D9:87:22:B5:22:16:55:CB:C0:C3:B8:06:E8:C4:7B:C4:5D"
+      ]
+    }
+  }
+]

@@ -1,0 +1,1415 @@
+{
+ "year": 2027,
+ "generated": "2026-12-21",
+ "market": {
+  "code": "eg",
+  "label": "مصر",
+  "currency": "EGP",
+  "symbol": "ج.م"
+ },
+ "note": "أسعار مرصودة من صفحات المتاجر وقت البناء، والسعر والمصدر وتاريخ الفحص مطبوعين مع كل صف. الترتيب بسعر اليوم لنفس السعة، وليس حكمًا على الجودة.",
+ "categories": [
+  {
+   "id": "washing-machines",
+   "ar": "غسالات ملابس",
+   "en": "Washing machines",
+   "src": "B.TECH (btech.com)",
+   "src_url": "https://btech.com/ar/c/large-home-appliances/washing-machines-dryers",
+   "items": [
+    {
+     "brand": "فريش",
+     "title": "غسالة نصف اتوماتيك فريش ، سعة 4 كجم ، ابيض - FWS400ND",
+     "cap": 4,
+     "price": 2590,
+     "model": "FWS400ND",
+     "url": "https://btech.com/ar/c/large-home-appliances/washing-machines-dryers",
+     "checked": "2026-12-21",
+     "price_page": 2590,
+     "price_card": 2590
+    },
+    {
+     "brand": "تورنيدو",
+     "title": "غسالة نصف اتوماتيك تورنيدو ، سعة 7 كجم ، اسود - TMH-HS07C-WK",
+     "cap": 7,
+     "price": 8225,
+     "model": "TMH-HS07C-WK",
+     "url": "https://btech.com/ar/c/large-home-appliances/washing-machines-dryers",
+     "checked": "2026-12-21",
+     "price_page": 8225,
+     "price_card": 8225
+    },
+    {
+     "brand": "زانوسي",
+     "title": "غسالة فول اتوماتيك زانوسي بيرلا ماكس ، سعة 7 كجم ، فضي - ZWF7240SS6",
+     "cap": 7,
+     "price": 16999,
+     "model": "ZWF7240SS6",
+     "url": "https://btech.com/ar/c/large-home-appliances/washing-machines-dryers",
+     "checked": "2026-12-21",
+     "price_page": 16999,
+     "price_card": 16999
+    },
+    {
+     "brand": "فريش",
+     "title": "غسالة فوق اتوماتيك فريش ، سعة 8 كجم ، اسود - FTM8B",
+     "cap": 8,
+     "price": 9899,
+     "model": "FTM8B",
+     "url": "https://btech.com/ar/c/large-home-appliances/washing-machines-dryers",
+     "checked": "2026-12-21",
+     "price_page": 9899,
+     "price_card": 9899
+    },
+    {
+     "brand": "فريش",
+     "title": "غسالة فول اتوماتيك فريش ، سعة 8 كجم ، اسود - W8BLDC1255PCBL",
+     "cap": 8,
+     "price": 16439,
+     "model": "W8BLDC1255PCBL",
+     "url": "https://btech.com/ar/c/large-home-appliances/washing-machines-dryers",
+     "checked": "2026-12-21",
+     "price_page": 16439,
+     "price_card": 16439
+    },
+    {
+     "brand": "زانوسي",
+     "title": "غسالة فول اتوماتيك انفرتر زانوسي بيرلاماكس ، سعة 8 كجم ، رمادي غامق - ZWF8240DS5",
+     "cap": 8,
+     "price": 18489,
+     "model": "ZWF8240DS5",
+     "url": "https://btech.com/ar/c/large-home-appliances/washing-machines-dryers",
+     "checked": "2026-12-21",
+     "price_page": 18489,
+     "price_card": 18489
+    },
+    {
+     "brand": "زانوسي",
+     "title": "غسالة فول اتوماتيك زانوسي بيرلا ماكس ، سعة 8 كجم ، فضي - ZWF8240SS6",
+     "cap": 8,
+     "price": 19389,
+     "model": "ZWF8240SS6",
+     "url": "https://btech.com/ar/c/large-home-appliances/washing-machines-dryers",
+     "checked": "2026-12-21",
+     "price_page": 19389,
+     "price_card": 19389
+    },
+    {
+     "brand": "هاير",
+     "title": "غسالة فول اتوماتيك انفرتر هاير ، سعة 8 كجم ، فضي - HW80-BP14929AS6",
+     "cap": 8,
+     "price": 19899,
+     "model": "HW80-BP14929AS6",
+     "url": "https://btech.com/ar/c/large-home-appliances/washing-machines-dryers",
+     "checked": "2026-12-21",
+     "price_page": 19899,
+     "price_card": 19899
+    },
+    {
+     "brand": "ال جي",
+     "title": "غسالة فول اتوماتيك انفرتر ال جي ، سعة 8 كجم ، فضي بلاتنيوم - F4Y2TYG6P",
+     "cap": 8,
+     "price": 23459,
+     "model": "F4Y2TYG6P",
+     "url": "https://btech.com/ar/c/large-home-appliances/washing-machines-dryers",
+     "checked": "2026-12-21",
+     "price_page": 23459,
+     "price_card": 23459
+    },
+    {
+     "brand": "ال جي",
+     "title": "غسالة فول اتوماتيك انفرتر ال جي ، سعة 8 كجم ، اسود اونيكس - F4Y2TYG6X",
+     "cap": 8,
+     "price": 23459,
+     "model": "F4Y2TYG6X",
+     "url": "https://btech.com/ar/c/large-home-appliances/washing-machines-dryers",
+     "checked": "2026-12-21",
+     "price_page": 23459,
+     "price_card": 23459
+    },
+    {
+     "brand": "وايت بوينت",
+     "title": "غسالة فوق اتوماتيك وايت بوينت ، سعة 9 كجم ، رمادي غامق - WPTL9DBTEA",
+     "cap": 9,
+     "price": 10309,
+     "model": "WPTL9DBTEA",
+     "url": "https://btech.com/ar/c/large-home-appliances/washing-machines-dryers",
+     "checked": "2026-12-21",
+     "price_page": 10309,
+     "price_card": 10309
+    },
+    {
+     "brand": "فريش",
+     "title": "غسالة نصف اتوماتيك فريش جامبو ايليجانت ، سعة 10 كجم ، ابيض - FWS1000NA - 500002004",
+     "cap": 10,
+     "price": 4409,
+     "model": "500002004",
+     "url": "https://btech.com/ar/c/large-home-appliances/washing-machines-dryers",
+     "checked": "2026-12-21",
+     "price_page": 4409,
+     "price_card": 4409
+    },
+    {
+     "brand": "توشيبا",
+     "title": "غسالة فوق اتوماتيك توشيبا ، سعة 11 كجم ، فضي - AWUK1100HUPEG",
+     "cap": 11,
+     "price": 18399,
+     "model": "AWUK1100HUPEG",
+     "url": "https://btech.com/ar/c/large-home-appliances/washing-machines-dryers",
+     "checked": "2026-12-21",
+     "price_page": 18399,
+     "price_card": 18399
+    },
+    {
+     "brand": "تورنيدو",
+     "title": "غسالة نصف أتوماتيك بـ 2 حوض تورنيدو ، سعة 12 كجم ، ابيض وازرق - TMH-HS12C(WB)",
+     "cap": 12,
+     "price": 11050,
+     "model": "",
+     "url": "https://btech.com/ar/c/large-home-appliances/washing-machines-dryers",
+     "checked": "2026-12-21",
+     "price_page": 11050,
+     "price_card": 11050
+    },
+    {
+     "brand": "ال جي",
+     "title": "غسالة فوق اتوماتيك انفرتر ال جي ، سعة 13 كجم ، اسود - T1388NEHGB.ABMPEEC",
+     "cap": 13,
+     "price": 21209,
+     "model": "",
+     "url": "https://btech.com/ar/c/large-home-appliances/washing-machines-dryers",
+     "checked": "2026-12-21",
+     "price_page": 21209,
+     "price_card": 21209
+    },
+    {
+     "brand": "توشيبا",
+     "title": "غسالة فوق اتوماتيك انفرتر توشيبا ، سعة 13 كجم ، فضي - AW-DK1300KUPEG",
+     "cap": 13,
+     "price": 22499,
+     "model": "AW-DK1300KUPEG",
+     "url": "https://btech.com/ar/c/large-home-appliances/washing-machines-dryers",
+     "checked": "2026-12-21",
+     "price_page": 22499,
+     "price_card": 22499
+    },
+    {
+     "brand": "توشيبا",
+     "title": "غسالة فوق اتوماتيك توشيبا T06 سيريس ، سعة 15 كجم ، فضي غامق - AW-DUHN1600LUPEGMK",
+     "cap": 15,
+     "price": 24469,
+     "model": "AW-DUHN1600LUPEGMK",
+     "url": "https://btech.com/ar/c/large-home-appliances/washing-machines-dryers",
+     "checked": "2026-12-21",
+     "price_page": 24469,
+     "price_card": 24469
+    },
+    {
+     "brand": "ال جي",
+     "title": "غسالة فوق اتوماتيك انفرتر ال جي ، سعة 15 كجم ، اسود ميدل - T15V1NDHG2A",
+     "cap": 15,
+     "price": 24709,
+     "model": "T15V1NDHG2A",
+     "url": "https://btech.com/ar/c/large-home-appliances/washing-machines-dryers",
+     "checked": "2026-12-21",
+     "price_page": 24709,
+     "price_card": 24709
+    }
+   ]
+  },
+  {
+   "id": "refrigerators",
+   "ar": "ثلاجات",
+   "en": "Refrigerators",
+   "capname": "لتر",
+   "src": "B.TECH (btech.com)",
+   "src_url": "https://btech.com/ar/c/large-home-appliances/refrigerators",
+   "items": [
+    {
+     "brand": "تورنيدو",
+     "title": "ميني بار تورنيدو MBR-AR100-W ، سعة 100 لتر ، ابيض",
+     "cap": "100",
+     "price": 11650,
+     "url": "https://btech.com/ar/c/large-home-appliances/refrigerators",
+     "checked": "2026-12-21",
+     "price_page": 11650,
+     "price_card": 11650
+    },
+    {
+     "brand": "باساب",
+     "title": "ميني بار باساب ، سعة 170 لتر ، فضي - FG200",
+     "cap": "170",
+     "price": 10199,
+     "url": "https://btech.com/ar/c/large-home-appliances/refrigerators",
+     "checked": "2026-12-21",
+     "price_page": 10199,
+     "price_card": 10199
+    },
+    {
+     "brand": "يونيون اير",
+     "title": "ثلاجة بفريزر علوي يونيون اير ، سعة 310 لتر ، ديفروست ، فضي - RD320VVADAH",
+     "cap": "310",
+     "price": 15339,
+     "url": "https://btech.com/ar/c/large-home-appliances/refrigerators",
+     "checked": "2026-12-21",
+     "price_page": 15339,
+     "price_card": 15339
+    },
+    {
+     "brand": "ميديا",
+     "title": "ثلاجة بفريزر سفلي ميديا ، سعة 310 لتر ، نوفروست ، فضي - MDRB424FGN46",
+     "cap": "310",
+     "price": 22149,
+     "url": "https://btech.com/ar/c/large-home-appliances/refrigerators",
+     "checked": "2026-12-21",
+     "price_page": 22149,
+     "price_card": 22149
+    },
+    {
+     "brand": "ميديا",
+     "title": "ثلاجة بفريزر سفلي ميديا ، سعة 330 لتر ، نوفروست ، فضي - MDRB489FGN46",
+     "cap": "330",
+     "price": 24449,
+     "url": "https://btech.com/ar/c/large-home-appliances/refrigerators",
+     "checked": "2026-12-21",
+     "price_page": 24449,
+     "price_card": 24449
+    },
+    {
+     "brand": "توشيبا",
+     "title": "ثلاجة بفريزر علوي توشيبا ، سعة 338 لتر ، نوفروست ، انفرتر ، رمادي - GRRT468WEPMN49PRO",
+     "cap": "338",
+     "price": 21250,
+     "url": "https://btech.com/ar/c/large-home-appliances/refrigerators",
+     "checked": "2026-12-21",
+     "price_page": 21250,
+     "price_card": 21250
+    },
+    {
+     "brand": "بيكو",
+     "title": "ثلاجة بفريزر علوي بيكو ، سعة 350 لتر ، نوفروست ، فضي - RDN350M20SXEG",
+     "cap": "350",
+     "price": 17995,
+     "url": "https://btech.com/ar/c/large-home-appliances/refrigerators",
+     "checked": "2026-12-21",
+     "price_page": 17995,
+     "price_card": 17995
+    },
+    {
+     "brand": "بيكو",
+     "title": "ثلاجة بفريزر علوي بيكو ، سعة 400 لتر ، نوفروست ، فضي - RDNE400K02DXIEG",
+     "cap": "400",
+     "price": 16669,
+     "url": "https://btech.com/ar/c/large-home-appliances/refrigerators",
+     "checked": "2026-12-21",
+     "price_card": 16669,
+     "price_page": 16669
+    },
+    {
+     "brand": "الاسكا",
+     "title": "ثلاجة بفريزر علوي الاسكا ، سعة 411 لتر ، نوفروست ، فضي - KG46NF",
+     "cap": "411",
+     "price": 19699,
+     "url": "https://btech.com/ar/c/large-home-appliances/refrigerators",
+     "checked": "2026-12-21",
+     "price_page": 19699,
+     "price_card": 19699
+    },
+    {
+     "brand": "توشيبا",
+     "title": "ثلاجة بفريزر علوي توشيبا ، سعة 411 لتر ، نوفروست ، انفرتر ، فضي - GR-RT558WE-PMN(57)",
+     "cap": "411",
+     "price": 28999,
+     "url": "https://btech.com/ar/c/large-home-appliances/refrigerators",
+     "checked": "2026-12-21",
+     "price_page": 28999,
+     "price_card": 28999
+    },
+    {
+     "brand": "اريستون",
+     "title": "ثلاجة بفريزر علوي اريستون ، سعة 438 لتر ، ديفروست ، ستانلس ستيل تيتانيوم - ART70S1465XDZ",
+     "cap": "438",
+     "price": 18999,
+     "url": "https://btech.com/ar/c/large-home-appliances/refrigerators",
+     "checked": "2026-12-21",
+     "price_page": 18999,
+     "price_card": 18999
+    },
+    {
+     "brand": "دينكس",
+     "title": "ثلاجة ميني بار ديفروست دينكس ، سعة 48 لتر ، اسود - DX4502",
+     "cap": "48",
+     "price": 9348,
+     "url": "https://btech.com/ar/c/large-home-appliances/refrigerators",
+     "checked": "2026-12-21",
+     "price_page": 9348,
+     "price_card": 9348
+    },
+    {
+     "brand": "ميديا",
+     "title": "ثلاجة بفريزر علوي ميديا ، سعة 535 لتر ، نوفروست ، انفرتر ، ستانلس ستيل - RT723MTN46D",
+     "cap": "535",
+     "price": 35359,
+     "url": "https://btech.com/ar/c/large-home-appliances/refrigerators",
+     "checked": "2026-12-21",
+     "price_page": 35359,
+     "price_card": 35359
+    },
+    {
+     "brand": "توشيبا",
+     "title": "ثلاجة بفريزر علوي توشيبا ، سعة 535 لتر ، نوفروست ، انفرتر ، رمادي - GR-RT702WE-PMN(06)",
+     "cap": "535",
+     "price": 43639,
+     "url": "https://btech.com/ar/c/large-home-appliances/refrigerators",
+     "checked": "2026-12-21",
+     "price_page": 43639,
+     "price_card": 43639
+    },
+    {
+     "brand": "فريش",
+     "title": "ثلاجة ميني بار فريش ، سعة 91 لتر ، اسود - FMB140",
+     "cap": "91",
+     "price": 8590,
+     "url": "https://btech.com/ar/c/large-home-appliances/refrigerators",
+     "checked": "2026-12-21",
+     "price_page": 8590,
+     "price_card": 8590
+    }
+   ]
+  },
+  {
+   "id": "air-conditioners",
+   "ar": "تكييفات",
+   "en": "Air conditioners",
+   "capname": "حصان",
+   "src": "B.TECH (btech.com)",
+   "src_url": "https://btech.com/ar/c/air-conditioners",
+   "items": [
+    {
+     "brand": "فريش",
+     "title": "تكييف سبليت فريش ، قدرة 1.25 حصان ،بارد فقط ،ابيض - FUFW09C/IW AG-R32",
+     "cap": "1.25",
+     "price": 15049,
+     "url": "https://btech.com/ar/c/air-conditioners",
+     "checked": "2026-12-21",
+     "price_page": 15049,
+     "price_card": 15049
+    },
+    {
+     "brand": "يونيون اير",
+     "title": "تكييف سبليت انفرتر يونيون اير ارتيفاي ، قدرة 1.5 حصان ،بارد فقط ،ابيض - INV-ARTO012",
+     "cap": "1.5",
+     "price": 16398,
+     "url": "https://btech.com/ar/c/air-conditioners",
+     "checked": "2026-12-21",
+     "price_page": 16398,
+     "price_card": 16398
+    },
+    {
+     "brand": "هايسنس",
+     "title": "تكييف سبليت ديجيتال هايسنس ايسي سمارت اي ، قدرة 1.5 حصان ،بارد فقط ،ابيض - AS-12CW4SWUHA00",
+     "cap": "1.5",
+     "price": 17179,
+     "url": "https://btech.com/ar/c/air-conditioners",
+     "checked": "2026-12-21",
+     "price_page": 17179,
+     "price_card": 17179
+    },
+    {
+     "brand": "فريش",
+     "title": "تكييف سبليت فريش ، قدرة 1.5 حصان ،بارد فقط ،ابيض - FUF12CO32",
+     "cap": "1.5",
+     "price": 21219,
+     "url": "https://btech.com/ar/c/air-conditioners",
+     "checked": "2026-12-21",
+     "price_page": 21219,
+     "price_card": 21219
+    },
+    {
+     "brand": "هاير",
+     "title": "تكييف سبليت هاير ، قدرة 1.5 حصان ،بارد فقط ،ابيض - HSU-12KCROCC",
+     "cap": "1.5",
+     "price": 18799,
+     "url": "https://btech.com/ar/c/air-conditioners",
+     "checked": "2026-12-21",
+     "price_page": 18799,
+     "price_card": 18799
+    },
+    {
+     "brand": "هاير",
+     "title": "تكييف سبليت هاير، قدرة 1.5 حصان، موتور انفرتر، بارد فقط، ابيض - HSU-12KCRIC",
+     "cap": "1.5",
+     "price": 20694,
+     "url": "https://btech.com/ar/c/air-conditioners",
+     "checked": "2026-12-21",
+     "price_page": 20694,
+     "price_card": 20694
+    },
+    {
+     "brand": "بيكو",
+     "title": "تكييف سبليت انفرتر بيكو ، قدرة 1.5 حصان ،بارد وسخن ،ابيض - BIE 121",
+     "cap": "1.5",
+     "price": 20398,
+     "url": "https://btech.com/ar/c/air-conditioners",
+     "checked": "2026-12-21",
+     "price_page": 20398,
+     "price_card": 20398
+    },
+    {
+     "brand": "ميديا",
+     "title": "تكييف سبليت ميديا ميشن برو ، قدرة 1.5 حصان ،بارد فقط ،ابيض",
+     "cap": "1.5",
+     "price": 21409,
+     "url": "https://btech.com/ar/c/air-conditioners",
+     "checked": "2026-12-21",
+     "price_page": 21409,
+     "price_card": 21409
+    },
+    {
+     "brand": "ميديا",
+     "title": "تكييف سبليت ميديا اكستريم برو ، قدرة 1.5 حصان ،بارد فقط ،ابيض - M1SEFT-12CRN8F-Q8",
+     "cap": "1.5",
+     "price": 21990,
+     "url": "https://btech.com/ar/c/air-conditioners",
+     "checked": "2026-12-21",
+     "price_page": 21990,
+     "price_card": 21990
+    },
+    {
+     "brand": "ال جي",
+     "title": "تكييف سبليت ديجيتال ال جي هيرو ، قدرة 1.5 حصان ،بارد فقط ،ابيض - S4-C12RZACA",
+     "cap": "1.5",
+     "price": 22729,
+     "url": "https://btech.com/ar/c/air-conditioners",
+     "checked": "2026-12-21",
+     "price_page": 22729,
+     "price_card": 22729
+    },
+    {
+     "brand": "ال جي",
+     "title": "تكييف سبليت ال جي ، قدرة 1.5 حصان ،بارد وسخن ،ابيض - S4-H12RZAAA",
+     "cap": "1.5",
+     "price": 24749,
+     "url": "https://btech.com/ar/c/air-conditioners",
+     "checked": "2026-12-21",
+     "price_page": 24749,
+     "price_card": 24749
+    },
+    {
+     "brand": "كاريير",
+     "title": "تكييف سبليت كاريير اكس كول ، قدرة 1.5 حصان ،بارد فقط ،ابيض - KHEFT12N",
+     "cap": "1.5",
+     "price": 25999,
+     "url": "https://btech.com/ar/c/air-conditioners",
+     "checked": "2026-12-21",
+     "price_page": 25999,
+     "price_card": 25999
+    },
+    {
+     "brand": "ال جي",
+     "title": "تكييف سبليت ال جي دوال كول ، قدرة 1.5 حصان ،بارد فقط ،ابيض - S4-Q12JA3AE",
+     "cap": "1.5",
+     "price": 31288,
+     "url": "https://btech.com/ar/c/air-conditioners",
+     "checked": "2026-12-21",
+     "price_card": 31288,
+     "price_page": 31288
+    },
+    {
+     "brand": "كاريير",
+     "title": "تكييف سبليت كاريير اكس كول ، قدرة 1.5 حصان ،بارد فقط ،ابيض - KHEFT12DN",
+     "cap": "1.5",
+     "price": 25999,
+     "url": "https://btech.com/ar/c/air-conditioners",
+     "checked": "2026-12-21",
+     "price_page": 25999,
+     "price_card": 25999
+    },
+    {
+     "brand": "هاير",
+     "title": "تكييف سبليت انفرتر هاير سمارت ايكو ، قدرة 2.25 حصان ،بارد فقط ،ابيض - HSU-18KCRIC",
+     "cap": "2.25",
+     "price": 31999,
+     "url": "https://btech.com/ar/c/air-conditioners",
+     "checked": "2026-12-21",
+     "price_page": 31999,
+     "price_card": 31999
+    },
+    {
+     "brand": "ميديا",
+     "title": "تكييف سبليت ميديا اكستريم برو ، قدرة 2.25 حصان ،بارد فقط ،ابيض - M1SEFT-18CRN8F-Q8",
+     "cap": "2.25",
+     "price": 32599,
+     "url": "https://btech.com/ar/c/air-conditioners",
+     "checked": "2026-12-21",
+     "price_page": 32599,
+     "price_card": 32599
+    },
+    {
+     "brand": "كاريير",
+     "title": "تكييف سبليت كاريير اكس كول ، قدرة 2.25 حصان ،بارد وسخن ،ابيض - 53QHEFT18N8",
+     "cap": "2.25",
+     "price": 37935,
+     "url": "https://btech.com/ar/c/air-conditioners",
+     "checked": "2026-12-21",
+     "price_page": 37935,
+     "price_card": 37935
+    },
+    {
+     "brand": "ال جي",
+     "title": "تكييف سبليت ال جي هيرو ، قدرة 3 حصان ،بارد فقط ،ابيض - S4-C24RZACA",
+     "cap": "3",
+     "price": 39339,
+     "url": "https://btech.com/ar/c/air-conditioners",
+     "checked": "2026-12-21",
+     "price_page": 39339,
+     "price_card": 39339
+    }
+   ]
+  },
+  {
+   "id": "dishwashers",
+   "ar": "غسالات أطباق",
+   "en": "Dishwashers",
+   "capname": "فرد",
+   "src": "B.TECH (btech.com)",
+   "src_url": "https://btech.com/ar/c/large-home-appliances/dishwashers",
+   "items": [
+    {
+     "brand": "بيكو",
+     "title": "غسالة اطباق بيكو ، سعة 10فرد ، فضي - DVS05020S",
+     "cap": "10",
+     "price": 16199,
+     "url": "https://btech.com/ar/c/large-home-appliances/dishwashers",
+     "checked": "2026-12-21",
+     "price_page": 16199,
+     "price_card": 16199
+    },
+    {
+     "brand": "ليفون",
+     "title": "غسالة اطباق فري ستاندينج ليفون ، سعة 13فرد ، لا ، فضي - LV-DWED3RC-S13",
+     "cap": "13",
+     "price": 13999,
+     "url": "https://btech.com/ar/c/large-home-appliances/dishwashers",
+     "checked": "2026-12-21",
+     "price_page": 13999,
+     "price_card": 13999
+    },
+    {
+     "brand": "بيكو",
+     "title": "غسالة اطباق ديجيتال بيكو ، سعة 13فرد ، فضي - DVN05322ST",
+     "cap": "13",
+     "price": 16489,
+     "url": "https://btech.com/ar/c/large-home-appliances/dishwashers",
+     "checked": "2026-12-21",
+     "price_page": 16489,
+     "price_card": 16489
+    },
+    {
+     "brand": "ميديا",
+     "title": "غسالة اطباق بواي فاي سمارت ميديا ، سعة 13فرد ، فضي - MDWPF1333C(S)-W-EG",
+     "cap": "13",
+     "price": 17179,
+     "url": "https://btech.com/ar/c/large-home-appliances/dishwashers",
+     "checked": "2026-12-21",
+     "price_page": 17179,
+     "price_card": 17179
+    },
+    {
+     "brand": "ليفون",
+     "title": "غسالة اطباق فري ستاندينج ليفون ، سعة 13فرد ، فضي - LV-DWED3RC-SS13",
+     "cap": "13",
+     "price": 13999,
+     "url": "https://btech.com/ar/c/large-home-appliances/dishwashers",
+     "checked": "2026-12-21",
+     "price_page": 13999,
+     "price_card": 13999
+    },
+    {
+     "brand": "توشيبا",
+     "title": "غسالة اطباق توشيبا ، سعة 13فرد ، فضي - DW-13F8AF(SS)",
+     "cap": "13",
+     "price": 21429,
+     "url": "https://btech.com/ar/c/large-home-appliances/dishwashers",
+     "checked": "2026-12-21",
+     "price_page": 21429,
+     "price_card": 21429
+    },
+    {
+     "brand": "بوش",
+     "title": "غسالة اطباق فري ستاندينج بوش سيريس 2 ، سعة 13فرد ، ستيل مصقول - SMS26AI00V",
+     "cap": "13",
+     "price": 30309,
+     "url": "https://btech.com/ar/c/large-home-appliances/dishwashers",
+     "checked": "2026-12-21",
+     "price_page": 30309,
+     "price_card": 30309
+    },
+    {
+     "brand": "بوش",
+     "title": "غسالة اطباق بوش سيريز 4 ، سعة 13فرد ، ستانلس ستيل - SMS4EMI60V",
+     "cap": "13",
+     "price": 42429,
+     "url": "https://btech.com/ar/c/large-home-appliances/dishwashers",
+     "checked": "2026-12-21",
+     "price_page": 42429,
+     "price_card": 42429
+    },
+    {
+     "brand": "ليفون",
+     "title": "غسالة اطباق فري ستاندينج ليفون ، سعة 14فرد ، ستانلس ستيل غامق - LV-DWED2RC-DI14",
+     "cap": "14",
+     "price": 19500,
+     "url": "https://btech.com/ar/c/large-home-appliances/dishwashers",
+     "checked": "2026-12-21",
+     "price_page": 19500,
+     "price_card": 19500
+    },
+    {
+     "brand": "بيكو",
+     "title": "غسالة اطباق بيكو ، سعة 14فرد ، فضي - BDFN15420S",
+     "cap": "14",
+     "price": 19999,
+     "url": "https://btech.com/ar/c/large-home-appliances/dishwashers",
+     "checked": "2026-12-21",
+     "price_page": 19999,
+     "price_card": 19999
+    },
+    {
+     "brand": "وايت بوينت",
+     "title": "غسالة اطباق وايت بوينت ، سعة 14فرد ، فضي - WPD148HDX",
+     "cap": "14",
+     "price": 22229,
+     "url": "https://btech.com/ar/c/large-home-appliances/dishwashers",
+     "checked": "2026-12-21",
+     "price_page": 22229,
+     "price_card": 22229
+    },
+    {
+     "brand": "بيكو",
+     "title": "غسالة اطباق بيكو ، سعة 14فرد ، اسود - BDFN15420B",
+     "cap": "14",
+     "price": 19999,
+     "url": "https://btech.com/ar/c/large-home-appliances/dishwashers",
+     "checked": "2026-12-21",
+     "price_page": 19999,
+     "price_card": 19999
+    },
+    {
+     "brand": "ميديا",
+     "title": "غسالة اطباق فري ستاندينج ميديا ، سعة 14فرد ، فضي - MDWPF1433C(S)-W-EG",
+     "cap": "14",
+     "price": 21999,
+     "url": "https://btech.com/ar/c/large-home-appliances/dishwashers",
+     "checked": "2026-12-21",
+     "price_page": 21999,
+     "price_card": 21999
+    },
+    {
+     "brand": "بوش",
+     "title": "غسالة اطباق فري ستاندينج بوش سيريس 4 ، سعة 14فرد ، اسود - SMS46NB20V",
+     "cap": "14",
+     "price": 38389,
+     "url": "https://btech.com/ar/c/large-home-appliances/dishwashers",
+     "checked": "2026-12-21",
+     "price_page": 38389,
+     "price_card": 38389
+    },
+    {
+     "brand": "وايت بوينت",
+     "title": "غسالة اطباق انفرتر وايت بوينت ، سعة 15فرد ، انفرتر ، ستانلس ستيل غامق - WPD157HDVDX",
+     "cap": "15",
+     "price": 27279,
+     "url": "https://btech.com/ar/c/large-home-appliances/dishwashers",
+     "checked": "2026-12-21",
+     "price_page": 27279,
+     "price_card": 27279
+    },
+    {
+     "brand": "اوشن",
+     "title": "غسالة اطباق اوشن ، سعة 15فرد ، ستانلس ستيل فاتح - ODP 815 V XB",
+     "cap": "15",
+     "price": 27390,
+     "url": "https://btech.com/ar/c/large-home-appliances/dishwashers",
+     "checked": "2026-12-21",
+     "price_page": 27390,
+     "price_card": 27390
+    },
+    {
+     "brand": "بيكو",
+     "title": "غسالة اطباق بيكو ، سعة 15فرد ، فضي - BDFN26520XQ",
+     "cap": "15",
+     "price": 26769,
+     "url": "https://btech.com/ar/c/large-home-appliances/dishwashers",
+     "checked": "2026-12-21",
+     "price_page": 26769,
+     "price_card": 26769
+    },
+    {
+     "brand": "اريستون",
+     "title": "غسالة اطباق اريستون ، سعة 15فرد ، انفرتر ، فضي - DFN856XQ",
+     "cap": "15",
+     "price": 31999,
+     "url": "https://btech.com/ar/c/large-home-appliances/dishwashers",
+     "checked": "2026-12-21",
+     "price_page": 31999,
+     "price_card": 31999
+    },
+    {
+     "brand": "بيكو",
+     "title": "غسالة اطباق بيكو ، سعة 15فرد ، اسود - BDFN36531GB",
+     "cap": "15",
+     "price": 26769,
+     "url": "https://btech.com/ar/c/large-home-appliances/dishwashers",
+     "checked": "2026-12-21",
+     "price_page": 26769,
+     "price_card": 26769
+    },
+    {
+     "brand": "انديست",
+     "title": "غسالة اطباق انديست ، سعة 9فرد ، فضي - DFS 1A50 S",
+     "cap": "9",
+     "price": 15999,
+     "url": "https://btech.com/ar/c/large-home-appliances/dishwashers",
+     "checked": "2026-12-21",
+     "price_page": 15999,
+     "price_card": 15999
+    }
+   ]
+  },
+  {
+   "id": "microwaves",
+   "ar": "ميكروويف",
+   "en": "Microwaves",
+   "capname": "لتر",
+   "src": "B.TECH (btech.com)",
+   "src_url": "https://btech.com/ar/c/small-home-appliances/microwaves",
+   "items": [
+    {
+     "brand": "جاك",
+     "title": "ميكرويف بدون شواية جاك ، سعة 20 لتر ، 1200 وات ، اسود - MW20-JA11A",
+     "cap": "20",
+     "price": 4169,
+     "url": "https://btech.com/ar/c/small-home-appliances/microwaves",
+     "checked": "2026-12-21",
+     "price_page": 4169,
+     "price_card": 4169
+    },
+    {
+     "brand": "فريش",
+     "title": "ميكرويف بدون شواية فريش ، سعة 20 لتر ، 700 وات ، اسود - FMW-20MC-BM - 500015993",
+     "cap": "20",
+     "price": 4489,
+     "url": "https://btech.com/ar/c/small-home-appliances/microwaves",
+     "checked": "2026-12-21",
+     "price_page": 4489,
+     "price_card": 4489
+    },
+    {
+     "brand": "ال جي",
+     "title": "ميكرويف ديجيتال بدون شواية ال جي ، سعة 20 لتر ، 700 وات ، اسود - MS2042DB",
+     "cap": "20",
+     "price": 6380,
+     "url": "https://btech.com/ar/c/small-home-appliances/microwaves",
+     "checked": "2026-12-21",
+     "price_page": 6380,
+     "price_card": 6380
+    },
+    {
+     "brand": "ميديا",
+     "title": "ميكرويف بدون شواية ميديا ، سعة 25 لتر ، 900 وات ، اسود - MM8P022VV",
+     "cap": "25",
+     "price": 5269,
+     "url": "https://btech.com/ar/c/small-home-appliances/microwaves",
+     "checked": "2026-12-21",
+     "price_page": 5269,
+     "price_card": 5269
+    },
+    {
+     "brand": "جاك",
+     "title": "ميكرويف بدون شواية جاك ، سعة 25 لتر ، 1400 وات ، اسود - MW25-JA12A",
+     "cap": "25",
+     "price": 5159,
+     "url": "https://btech.com/ar/c/small-home-appliances/microwaves",
+     "checked": "2026-12-21",
+     "price_page": 5159,
+     "price_card": 5159
+    },
+    {
+     "brand": "فريش",
+     "title": "ميكرويف فرن بدون شواية فريش ، سعة 25 لتر ، 850 وات ، اسود - FMW-25KC-BW",
+     "cap": "25",
+     "price": 5832,
+     "url": "https://btech.com/ar/c/small-home-appliances/microwaves",
+     "checked": "2026-12-21",
+     "price_page": 5832,
+     "price_card": 5832
+    },
+    {
+     "brand": "فريش",
+     "title": "ميكرويف ديجيتال بشواية فريش ، سعة 25 لتر ، 900 وات ، اسود - FMW-25KCG",
+     "cap": "25",
+     "price": 6798,
+     "url": "https://btech.com/ar/c/small-home-appliances/microwaves",
+     "checked": "2026-12-21",
+     "price_page": 6798,
+     "price_card": 6798
+    },
+    {
+     "brand": "توشيبا",
+     "title": "ميكرويف بدون شواية توشيبا ، سعة 25 لتر ، 900 وات ، اسود ميرور - MW3-EM25PEI(BK)",
+     "cap": "25",
+     "price": 6900,
+     "url": "https://btech.com/ar/c/small-home-appliances/microwaves",
+     "checked": "2026-12-21",
+     "price_page": 6900,
+     "price_card": 6900
+    },
+    {
+     "brand": "توشيبا",
+     "title": "ميكرويف بشواية توشيبا ، سعة 25 لتر ، 1000 وات ، اسود - MW3-EG25PEI(BK)",
+     "cap": "25",
+     "price": 8179,
+     "url": "https://btech.com/ar/c/small-home-appliances/microwaves",
+     "checked": "2026-12-21",
+     "price_page": 8179,
+     "price_card": 8179
+    },
+    {
+     "brand": "شارب",
+     "title": "ميكرويف بشواية شارب ، سعة 25 لتر ، فضي - R-250MGR-SL2",
+     "cap": "25",
+     "price": 8995,
+     "url": "https://btech.com/ar/c/small-home-appliances/microwaves",
+     "checked": "2026-12-21",
+     "price_page": 8995,
+     "price_card": 8995
+    },
+    {
+     "brand": "شارب",
+     "title": "ميكرويف بشواية شارب ، سعة 25 لتر ، اسود - R-250MGR-BK2",
+     "cap": "25",
+     "price": 8995,
+     "url": "https://btech.com/ar/c/small-home-appliances/microwaves",
+     "checked": "2026-12-21",
+     "price_page": 8995,
+     "price_card": 8995
+    },
+    {
+     "brand": "فريش",
+     "title": "ميكرويف بدون شواية فريش ، سعة 28 لتر ، 900 وات ، الومنيوم - FMW-28ECB",
+     "cap": "28",
+     "price": 6929,
+     "url": "https://btech.com/ar/c/small-home-appliances/microwaves",
+     "checked": "2026-12-21",
+     "price_page": 6929,
+     "price_card": 6929
+    },
+    {
+     "brand": "ميديا",
+     "title": "ميكرويف ديجيتال ميديا ، سعة 32 لتر ، 1000 وات ، فضي - EM0P042MX-S",
+     "cap": "32",
+     "price": 8099,
+     "url": "https://btech.com/ar/c/small-home-appliances/microwaves",
+     "checked": "2026-12-21",
+     "price_page": 8099,
+     "price_card": 8099
+    },
+    {
+     "brand": "توشيبا",
+     "title": "ميكرويف بدون شواية توشيبا ، سعة 36 لتر ، 1200 وات ، فضي - ML3-EM36PFI(MB)",
+     "cap": "36",
+     "price": 9488,
+     "url": "https://btech.com/ar/c/small-home-appliances/microwaves",
+     "checked": "2026-12-21",
+     "price_page": 9488,
+     "price_card": 9488
+    },
+    {
+     "brand": "سامسونج",
+     "title": "ميكرويف بشواية سامسونج ، سعة 40 لتر ، 1500 وات ، اسود وفضي - MG40DG5524ATSG",
+     "cap": "40",
+     "price": 11120,
+     "url": "https://btech.com/ar/c/small-home-appliances/microwaves",
+     "checked": "2026-12-21",
+     "price_page": 11120,
+     "price_card": 11120
+    },
+    {
+     "brand": "سامسونج",
+     "title": "ميكرويف بشواية سامسونج ، سعة 40 لتر ، 1500 وات ، اسود - MG40DG5525AGSG",
+     "cap": "40",
+     "price": 11120,
+     "url": "https://btech.com/ar/c/small-home-appliances/microwaves",
+     "checked": "2026-12-21",
+     "price_page": 11120,
+     "price_card": 11120
+    },
+    {
+     "brand": "ال جي",
+     "title": "ميكرويف سمارت انفرتر بشواية ال جي ، سعة 42 لتر ، 1200 وات ، فضي - MH8295CIS",
+     "cap": "42",
+     "price": 13397,
+     "url": "https://btech.com/ar/c/small-home-appliances/microwaves",
+     "checked": "2026-12-21",
+     "price_page": 13397,
+     "price_card": 13397
+    },
+    {
+     "brand": "ال جي",
+     "title": "ميكرويف بشواية ال جي نيو شيف ، سعة 42 لتر ، 1200 وات ، فضي - MH8265CIS",
+     "cap": "42",
+     "price": 13699,
+     "url": "https://btech.com/ar/c/small-home-appliances/microwaves",
+     "checked": "2026-12-21",
+     "price_page": 13699,
+     "price_card": 13699
+    },
+    {
+     "brand": "ال جي",
+     "title": "ميكرويف بشواية ال جي نيو شيف ، سعة 42 لتر ، 1350 وات ، اسود - MH8265DIS",
+     "cap": "42",
+     "price": 13747,
+     "url": "https://btech.com/ar/c/small-home-appliances/microwaves",
+     "checked": "2026-12-21",
+     "price_page": 13747,
+     "price_card": 13747
+    },
+    {
+     "brand": "توشيبا",
+     "title": "ميكرويف بدون شواية توشيبا ، سعة 45 لتر ، 1200 وات ، اسود - ML3-EM45PFI(MB)",
+     "cap": "45",
+     "price": 10899,
+     "url": "https://btech.com/ar/c/small-home-appliances/microwaves",
+     "checked": "2026-12-21",
+     "price_page": 10899,
+     "price_card": 10899
+    }
+   ]
+  },
+  {
+   "id": "vacuum-cleaners",
+   "ar": "مكانس كهربائية",
+   "en": "Vacuum cleaners",
+   "capname": "قدرة",
+   "src": "B.TECH (btech.com)",
+   "src_url": "https://btech.com/ar/c/small-home-appliances/vacuum-cleaners",
+   "items": [
+    {
+     "brand": "تورنيدو",
+     "title": "مكنسة كهربائية تورنيدو ، اسود - TVC-160SP",
+     "cap": "—",
+     "price": 4847,
+     "url": "https://btech.com/ar/c/small-home-appliances/vacuum-cleaners",
+     "checked": "2026-12-21",
+     "price_page": 4847,
+     "price_card": 4847
+    },
+    {
+     "brand": "اورا",
+     "title": "مكنسة كهربائية اورا ستيل فاك ، ببدون كيس ، اصفر - Stillvac-114IW",
+     "cap": "—",
+     "price": 6150,
+     "url": "https://btech.com/ar/c/small-home-appliances/vacuum-cleaners",
+     "checked": "2026-12-21",
+     "price_page": 6150,
+     "price_card": 6150
+    },
+    {
+     "brand": "سوكاني",
+     "title": "جهاز تنظيف بالبخار سوكاني ، قدرة 3500 وات ، ابيض واسود - SK-13082",
+     "cap": "3500",
+     "price": 3497,
+     "url": "https://btech.com/ar/c/small-home-appliances/vacuum-cleaners",
+     "checked": "2026-12-21",
+     "price_page": 3497,
+     "price_card": 3497
+    },
+    {
+     "brand": "ارشيا",
+     "title": "مكنسة عصا بسلك ارشيا ، قدرة 1000 وات ، اسود - VC810",
+     "cap": "1000",
+     "price": 3714,
+     "url": "https://btech.com/ar/c/small-home-appliances/vacuum-cleaners",
+     "checked": "2026-12-21",
+     "price_page": 3714,
+     "price_card": 3714
+    },
+    {
+     "brand": "دينكس",
+     "title": "جهاز تنظيف بالبخار محمول دينكس ، قدرة 1200 وات ، اسود واصفر - DX2911",
+     "cap": "1200",
+     "price": 1994,
+     "url": "https://btech.com/ar/c/small-home-appliances/vacuum-cleaners",
+     "checked": "2026-12-21",
+     "price_page": 1994,
+     "price_card": 1994
+    },
+    {
+     "brand": "بوش",
+     "title": "مكنسة كهربائية بوش سيريس 6 ، ازرق واسود - BGS412000",
+     "cap": "—",
+     "price": 8099,
+     "url": "https://btech.com/ar/c/small-home-appliances/vacuum-cleaners",
+     "checked": "2026-12-21",
+     "price_page": 8099,
+     "price_card": 8099
+    },
+    {
+     "brand": "دينكس",
+     "title": "جهاز تنظيف بالبخار دينكس ، قدرة 1500 وات ، اسود واصفر - DX2914",
+     "cap": "1500",
+     "price": 4280,
+     "url": "https://btech.com/ar/c/small-home-appliances/vacuum-cleaners",
+     "checked": "2026-12-21",
+     "price_page": 4280,
+     "price_card": 4280
+    },
+    {
+     "brand": "بوش",
+     "title": "مكنسة كهربائية بوش سيريس 4 ، ابيض - BGS21WHYG",
+     "cap": "—",
+     "price": 10719,
+     "url": "https://btech.com/ar/c/small-home-appliances/vacuum-cleaners",
+     "checked": "2026-12-21",
+     "price_page": 10719,
+     "price_card": 10719
+    },
+    {
+     "brand": "فريش",
+     "title": "مكنسة كهربائية فريش فاستر ، ببكيس ، اسود وذهبي",
+     "cap": "—",
+     "price": 3199,
+     "url": "https://btech.com/ar/c/small-home-appliances/vacuum-cleaners",
+     "checked": "2026-12-21",
+     "price_page": 3199,
+     "price_card": 3199
+    },
+    {
+     "brand": "ال جي",
+     "title": "مكنسة كهربائية ال جي ، ببدون كيس ، احمر - VC5420NNTR",
+     "cap": "—",
+     "price": 6243,
+     "url": "https://btech.com/ar/c/small-home-appliances/vacuum-cleaners",
+     "checked": "2026-12-21",
+     "price_page": 6243,
+     "price_card": 6243
+    },
+    {
+     "brand": "باناسونيك",
+     "title": "مكنسة كهربائية باناسونيك ، اسود واحمر - MC-CG711R349",
+     "cap": "—",
+     "price": 9999,
+     "url": "https://btech.com/ar/c/small-home-appliances/vacuum-cleaners",
+     "checked": "2026-12-21",
+     "price_page": 9999,
+     "price_card": 9999
+    },
+    {
+     "brand": "بوش",
+     "title": "مكنسة كهربائية بوش Series 4 ، تركواز - BWD420HYG",
+     "cap": "—",
+     "price": 14289,
+     "url": "https://btech.com/ar/c/small-home-appliances/vacuum-cleaners",
+     "checked": "2026-12-21",
+     "price_page": 14289,
+     "price_card": 14289
+    },
+    {
+     "brand": "كينوود",
+     "title": "مكنسة كهربائية كينوود ، ببدون كيس ، اسود واحمر - VBP80RG",
+     "cap": "—",
+     "price": 6142,
+     "url": "https://btech.com/ar/c/small-home-appliances/vacuum-cleaners",
+     "checked": "2026-12-21",
+     "price_page": 6142,
+     "price_card": 6142
+    },
+    {
+     "brand": "ارشيا",
+     "title": "جهاز تنظيف بالبخار محمول ارشيا ، قدرة 1100 وات ، اسود - SC050-3949",
+     "cap": "1100",
+     "price": 2395,
+     "url": "https://btech.com/ar/c/small-home-appliances/vacuum-cleaners",
+     "checked": "2026-12-21",
+     "price_page": 2395,
+     "price_card": 2395
+    },
+    {
+     "brand": "ارشيا",
+     "title": "مكنسة عصا بسلك ارشيا ، قدرة 1000 وات ، ازرق واسود - VC810",
+     "cap": "1000",
+     "price": 3714,
+     "url": "https://btech.com/ar/c/small-home-appliances/vacuum-cleaners",
+     "checked": "2026-12-21",
+     "price_page": 3714,
+     "price_card": 3714
+    },
+    {
+     "brand": "بوش",
+     "title": "مكنسة كهربائية بوش سيريس 4 برو هايجينيك ، ابيض - BGL38WHYG",
+     "cap": "—",
+     "price": 7798,
+     "url": "https://btech.com/ar/c/small-home-appliances/vacuum-cleaners",
+     "checked": "2026-12-21",
+     "price_page": 7798,
+     "price_card": 7798
+    },
+    {
+     "brand": "سوكاني",
+     "title": "مكنسة كهربائية محمولة سوكاني ، رمادي - SK-3389",
+     "cap": "—",
+     "price": 2150,
+     "url": "https://btech.com/ar/c/small-home-appliances/vacuum-cleaners",
+     "checked": "2026-12-21",
+     "price_page": 2150,
+     "price_card": 2150
+    },
+    {
+     "brand": "ال جي",
+     "title": "مكنسة كهربائية ال جي ، ببدون كيس ، اسود ورمادي - VC5420NNTS",
+     "cap": "—",
+     "price": 6243,
+     "url": "https://btech.com/ar/c/small-home-appliances/vacuum-cleaners",
+     "checked": "2026-12-21",
+     "price_page": 6243,
+     "price_card": 6243
+    },
+    {
+     "brand": "باناسونيك",
+     "title": "مكنسة كهربائية باناسونيك ، ببدون كيس ، اسود - MC-CL605",
+     "cap": "—",
+     "price": 8999,
+     "url": "https://btech.com/ar/c/small-home-appliances/vacuum-cleaners",
+     "checked": "2026-12-21",
+     "price_page": 8999,
+     "price_card": 8999
+    }
+   ]
+  },
+  {
+   "id": "straighteners",
+   "ar": "مكواة شعر",
+   "en": "Straighteners",
+   "capname": "",
+   "src": "B.TECH (btech.com)",
+   "src_url": "https://btech.com/ar/c/personal-care/hair-care",
+   "items": [
+    {
+     "brand": "تورنيدو جولد",
+     "title": "مكواة فرد الشعر تورنيدو جولد ، 980 فهرنهايت ، اسود",
+     "cap": "—",
+     "price": 1139,
+     "url": "https://btech.com/ar/c/personal-care/hair-care",
+     "checked": "2026-12-21",
+     "price_page": 1139,
+     "price_card": 1139
+    },
+    {
+     "brand": "بيبي ليس",
+     "title": "مكواة فرد الشعر بيبي ليس اي برو 230 ستيم ، 230 سلزيوس ، الوان متعددة - ST395",
+     "cap": "—",
+     "price": 3149,
+     "url": "https://btech.com/ar/c/personal-care/hair-care",
+     "checked": "2026-12-21",
+     "price_page": 3149,
+     "price_card": 3149
+    },
+    {
+     "brand": "راش براش",
+     "title": "مكواة فرد الشعر راش براش ، 230 سلزيوس ، روز جولد - X1 Pro",
+     "cap": "—",
+     "price": 1999,
+     "url": "https://btech.com/ar/c/personal-care/hair-care",
+     "checked": "2026-12-21",
+     "price_page": 1999,
+     "price_card": 1999
+    },
+    {
+     "brand": "راش براش",
+     "title": "مكواة فرد الشعر راش براش ، 230 سلزيوس ، اسود - X1 Lite",
+     "cap": "—",
+     "price": 1999,
+     "url": "https://btech.com/ar/c/personal-care/hair-care",
+     "checked": "2026-12-21",
+     "price_page": 1999,
+     "price_card": 1999
+    },
+    {
+     "brand": "فيليبس",
+     "title": "مكواة فرد الشعر فيليبس ثيرمو بروتيكت ، 230 سلزيوس ، اسود - BHS378",
+     "cap": "—",
+     "price": 3199,
+     "url": "https://btech.com/ar/c/personal-care/hair-care",
+     "checked": "2026-12-21",
+     "price_page": 3199,
+     "price_card": 3199
+    },
+    {
+     "brand": "سوكاني",
+     "title": "مكواة فرد الشعر سوكاني ، 750 فهرنهايت ، اسود - SK-1910",
+     "cap": "—",
+     "price": 450,
+     "url": "https://btech.com/ar/c/personal-care/hair-care",
+     "checked": "2026-12-21",
+     "price_page": 450,
+     "price_card": 450
+    }
+   ]
+  },
+  {
+   "id": "hair-dryers",
+   "ar": "مجففات شعر (سشوار)",
+   "en": "Hair dryers",
+   "capname": "",
+   "src": "B.TECH (btech.com)",
+   "src_url": "https://btech.com/ar/c/personal-care/hair-care",
+   "items": [
+    {
+     "brand": "سوكاني",
+     "title": "سشوار سوكاني ، قدرة 3000 وات ، اسود - SK-2223",
+     "cap": "—",
+     "price": 650,
+     "url": "https://btech.com/ar/c/personal-care/hair-care",
+     "checked": "2026-12-21",
+     "price_page": 650,
+     "price_card": 650
+    },
+    {
+     "brand": "تشي اند بي",
+     "title": "سشوار بالملحقات تشي اند بي فاست دراير ، قدرة 2400 وات ، اخضر - CB-H10",
+     "cap": "—",
+     "price": 3829,
+     "url": "https://btech.com/ar/c/personal-care/hair-care",
+     "checked": "2026-12-21",
+     "price_page": 3829,
+     "price_card": 3829
+    },
+    {
+     "brand": "سوكاني",
+     "title": "سشوار بالأيونات سوكاني ، قدرة 3000 وات ، ازرق - SK-2227",
+     "cap": "—",
+     "price": 749,
+     "url": "https://btech.com/ar/c/personal-care/hair-care",
+     "checked": "2026-12-21",
+     "price_page": 749,
+     "price_card": 749
+    },
+    {
+     "brand": "بيبي ليس",
+     "title": "سشوار بيبي ليس باور برو 2000 ، قدرة 2000 وات ، اسود وذهبي - 6704E",
+     "cap": "—",
+     "price": 2670,
+     "url": "https://btech.com/ar/c/personal-care/hair-care",
+     "checked": "2026-12-21",
+     "price_page": 2670,
+     "price_card": 2670
+    },
+    {
+     "brand": "سوكاني",
+     "title": "سشوار سوكاني ، قدرة 2200 وات ، فضي - SK-8807",
+     "cap": "—",
+     "price": 799,
+     "url": "https://btech.com/ar/c/personal-care/hair-care",
+     "checked": "2026-12-21",
+     "price_page": 799,
+     "price_card": 799
+    },
+    {
+     "brand": "في جي ار",
+     "title": "سشوار في جي ار 4 في 1 ، قدرة 1000 وات ، اخضر - V-493",
+     "cap": "—",
+     "price": 1095,
+     "url": "https://btech.com/ar/c/personal-care/hair-care",
+     "checked": "2026-12-21",
+     "price_page": 1095,
+     "price_card": 1095
+    },
+    {
+     "brand": "سولاك",
+     "title": "سشوار بالملحقات سولاك بلاست 1600 فينتوس ، قدرة 1600 وات ، بيج - SB7952",
+     "cap": "—",
+     "price": 3999,
+     "url": "https://btech.com/ar/c/personal-care/hair-care",
+     "checked": "2026-12-21",
+     "price_page": 3999,
+     "price_card": 3999
+    }
+   ]
+  },
+  {
+   "id": "hair-stylers",
+   "ar": "فرش ومصففات شعر",
+   "en": "Hair stylers and brushes",
+   "capname": "",
+   "src": "B.TECH (btech.com)",
+   "src_url": "https://btech.com/ar/c/personal-care/hair-care",
+   "items": [
+    {
+     "brand": "سوكاني",
+     "title": "فرشاة تصفيف الشعر سوكاني ، اسود - SK-1914",
+     "cap": "—",
+     "price": 849,
+     "url": "https://btech.com/ar/c/personal-care/hair-care",
+     "checked": "2026-12-21",
+     "price_page": 849,
+     "price_card": 849
+    },
+    {
+     "brand": "راش براش",
+     "title": "مصفف شعر راش براش V2 لايت ، قدرة 1200 وات ، اسود",
+     "cap": "—",
+     "price": 2699,
+     "url": "https://btech.com/ar/c/personal-care/hair-care",
+     "checked": "2026-12-21",
+     "price_page": 2699,
+     "price_card": 2699
+    },
+    {
+     "brand": "سوكاني",
+     "title": "فرشاة تصفيف الشعر 5 في 1 سوكاني ، اسود - SK-15034N",
+     "cap": "—",
+     "price": 1538,
+     "url": "https://btech.com/ar/c/personal-care/hair-care",
+     "checked": "2026-12-21",
+     "price_page": 1538,
+     "price_card": 1538
+    },
+    {
+     "brand": "سوكاني",
+     "title": "فرشاة تصفيف الشعر سوكاني ، 450 فهرنهايت ، اسود - SK-15044",
+     "cap": "—",
+     "price": 1258,
+     "url": "https://btech.com/ar/c/personal-care/hair-care",
+     "checked": "2026-12-21",
+     "price_page": 1258,
+     "price_card": 1258
+    },
+    {
+     "brand": "راش براش",
+     "title": "مصفف شعر بالملحقات راش براش بلس 6 ، قدرة 1300 وات ، اسود",
+     "cap": "—",
+     "price": 5149,
+     "url": "https://btech.com/ar/c/personal-care/hair-care",
+     "checked": "2026-12-21",
+     "price_page": 5149,
+     "price_card": 5149
+    },
+    {
+     "brand": "فيليبس",
+     "title": "فرشاة تصفيف الشعر فيليبس ستايل كير ايسينشال ، 200 سلزيوس ، اسود - BHH880",
+     "cap": "—",
+     "price": 3921,
+     "url": "https://btech.com/ar/c/personal-care/hair-care",
+     "checked": "2026-12-21",
+     "price_page": 3921,
+     "price_card": 3921
+    }
+   ]
+  }
+ ],
+ "checked_counts": {
+  "2026-12-21": 129,
+  "2026-12-20": 10
+ },
+ "price_note": "السعر المعروض هو سعر صفحة المنتج على المتجر، مقروء بتاريخ الفحص المكتوب في الصف. لو سعر قايمة القسم مختلف، بيتعرض جنبه."
+}

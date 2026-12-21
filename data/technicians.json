@@ -1,0 +1,16 @@
+{
+ "updated": "2026-12-20",
+ "note": "Public directory. Phone numbers are deliberately NOT stored here: the site is public, so any number in this file would be readable by anyone. Numbers stay with the operator and are shared only on request.",
+ "schema": {
+  "id": "string",
+  "name": "string",
+  "specialty": [
+   "list"
+  ],
+  "gov": "string",
+  "area": "string",
+  "note": "string",
+  "verified": "YYYY-MM-DD"
+ },
+ "items": []
+}
