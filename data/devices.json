@@ -96,7 +96,7 @@
     "لو المفتاح بايظ أو مكسور من الضربة، غيّره بمفتاح أصلي."
    ],
    "src": "KEYANG Electric Machinery — self diagnosis table",
-   "url": "https://www.keyang.com/eng/support/self_diagnosis5.do",
+   "url": "http://www.keyang.com/eng/support/self_diagnosis5.do",
    "level": "1 - الشركة المصنعة",
    "id": "b50fcabb73"
   },
@@ -114,7 +114,7 @@
     "افحص سوكت الكابل في المفتاح، ولو مكسور غيّره."
    ],
    "src": "KEYANG Electric Machinery — self diagnosis table",
-   "url": "https://www.keyang.com/eng/support/self_diagnosis5.do",
+   "url": "http://www.keyang.com/eng/support/self_diagnosis5.do",
    "level": "1 - الشركة المصنعة",
    "id": "85b9d3398e"
   },
@@ -132,7 +132,7 @@
     "بعد أي فك وتركيب، جرّب الجهاز وهو مش محمّل قبل الشغل الحقيقي."
    ],
    "src": "KEYANG Electric Machinery — self diagnosis table",
-   "url": "https://www.keyang.com/eng/support/self_diagnosis5.do",
+   "url": "http://www.keyang.com/eng/support/self_diagnosis5.do",
    "level": "1 - الشركة المصنعة",
    "id": "be3c8d1403"
   },
@@ -219,7 +219,7 @@
     "لو الشرارة مستمرة بعد تغيير الفرشة، افحص العضو الدوار (الأرماتور) — التلف بيحتاج تغيير."
    ],
    "src": "KEYANG Electric Machinery — self diagnosis table",
-   "url": "https://www.keyang.com/eng/support/self_diagnosis5.do",
+   "url": "http://www.keyang.com/eng/support/self_diagnosis5.do",
    "level": "1 - الشركة المصنعة",
    "id": "d2d6b47ae3"
   },
@@ -237,7 +237,7 @@
     "اتأكد إن كمية الشحم كافية في صندوق التروس، وزوّد لو ناقصة."
    ],
    "src": "KEYANG Electric Machinery — self diagnosis table",
-   "url": "https://www.keyang.com/eng/support/self_diagnosis5.do",
+   "url": "http://www.keyang.com/eng/support/self_diagnosis5.do",
    "level": "1 - الشركة المصنعة",
    "id": "1217703669"
   },
@@ -255,7 +255,7 @@
     "لو الموتور سليم، شغّل على فترات أقصر وخفّف الحمل."
    ],
    "src": "KEYANG Electric Machinery — self diagnosis table",
-   "url": "https://www.keyang.com/eng/support/self_diagnosis5.do",
+   "url": "http://www.keyang.com/eng/support/self_diagnosis5.do",
    "level": "1 - الشركة المصنعة",
    "id": "32cf56374c"
   },
@@ -273,7 +273,7 @@
     "اتأكد إن القطع المركّبة أصلية، لأن القطع غير الأصلية هي سبب متكرر في التلف."
    ],
    "src": "KEYANG Electric Machinery — self diagnosis table",
-   "url": "https://www.keyang.com/eng/support/self_diagnosis5.do",
+   "url": "http://www.keyang.com/eng/support/self_diagnosis5.do",
    "level": "1 - الشركة المصنعة",
    "id": "9fff756a8f"
   },
@@ -8452,8 +8452,8 @@
     "اتأكد إن الحمولة مش زيادة عن اللازم.",
     "في الغسالات اللي بتتحمّل من فوق: اتأكد إن الجهاز متسوّى على الأرض حسب دليل التركيب."
    ],
-   "src": "Panasonic FAQ — Troubleshooting U12 (door is open) on washing machines",
-   "url": "https://eng-au.faq.panasonic.com/app/answers/detail/a_id/22951/~/troubleshooting---u12-%28door-is-open%29-is-displayed-on-my-washing-machine%3F",
+   "src": "Panasonic (نيوزيلندا) — صفحة دعم رسمية: U12 الباب مفتوح",
+   "url": "https://panasonicnz.my.site.com/support/s/article/What-do-I-do-if-my-top-load-washing-machine-has-a-U12-Error-Door-is-Open",
    "level": "1 - الشركة المصنعة",
    "id": "7ba1d6e106"
   },
