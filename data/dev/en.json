@@ -5363,6 +5363,7 @@
   "sym": "Code E1: The room temperature sensor is locked or open.",
   "cause": "The sensor or its plug. · Model range: Voltas split air conditioner — “Conventional series” table (SAC 123 Vectra Elegant / SAC 125V DZX)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The technician measures the sensor and changes it."
   ]
  },
@@ -5370,6 +5371,7 @@
   "sym": "Code E2: The indoor unit coil temperature sensor is locked or open.",
   "cause": "The sensor or its braid. · Model range: Voltas split air conditioner — “Conventional series” table (SAC 123 Vectra Elegant / SAC 125V DZX)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The technician measures the sensor and changes it."
   ]
  },
@@ -5377,6 +5379,7 @@
   "sym": "Code E5: fan motor malfunction.",
   "cause": "Fan motor, condenser or panel. · Model range: Voltas split air conditioner — “Conventional Series” table (SAC 123 Vectra Elegant / SAC 125V DZX)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Technical work: fan inspection.",
    "There is no home solution."
   ]
@@ -5385,6 +5388,7 @@
   "sym": "Code E6: Zero crossing malfunction.",
   "cause": "Detection circuit on the internal unit panel. · Model range: Voltas split air conditioner — “Conventional series” table (SAC 123 Vectra Elegant / SAC 125V DZX)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Technical work: Panel inspection."
   ]
  },
@@ -5392,6 +5396,7 @@
   "sym": "EC Code: Freon leak detection (in supported models).",
   "cause": "Gas leak in the circuit. · Model range: Voltas split air conditioner — “Conventional Series” table (SAC 123 Vectra Elegant / SAC 125V DZX)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "User turns off the air conditioner and calls for service — leak detection, repair and charging."
   ]
  },
@@ -5399,6 +5404,7 @@
   "sym": "dF code: freeze protection in cooling or drying mode.",
   "cause": "Weak air, clogged filters, or lack of gas. · Model range: Voltas split air conditioner — “Conventional Series” table (SAC 123 Vectra Elegant / SAC 125V DZX)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The user cleans the filters and removes the clog.",
    "If the code comes back, it will be a technician."
   ]
@@ -5407,6 +5413,7 @@
   "sym": "HF code: External coil/condenser defrost protection in heating mode.",
   "cause": "It is cold and the outdoor unit is defrosting. · Model range: Voltas split air conditioner — “Conventional Series” table (SAC 123 Vectra Elegant / SAC 125V DZX)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The user waits for the cycle to finish.",
    "If the code is fixed, a technician will check the sensors."
   ]
@@ -5415,6 +5422,7 @@
   "sym": "Lb code: The remote battery is empty (Type 6 remote).",
   "cause": "Remote battery. · Model range: User",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "User changes two batteries with the same type."
   ]
  },
@@ -5562,6 +5570,7 @@
   "sym": "Code E0: Surge protection in the indoor unit.",
   "cause": "Overload on the fan or panel or unstable voltage. · Model range: Orient (BlueEast) Pakistan — Inverter air conditioners",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Overload on the fan or panel or unstable voltage."
   ]
  },
@@ -5569,6 +5578,7 @@
   "sym": "Code E1: The room temperature sensor in the indoor unit is off.",
   "cause": "The sensor or its braid. · Model range: Orient (BlueEast) Pakistan — Inverter air conditioners",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The sensor or its harness."
   ]
  },
@@ -5576,6 +5586,7 @@
   "sym": "Code E2: The external unit coil sensor (condenser) is dead.",
   "cause": "The sensor, the braid, or dust accumulated on the coil. · Model range: Orient (BlueEast) Pakistan — Inverter air conditioners",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Sensor, braid, or dust accumulated on the coil."
   ]
  },
@@ -5583,6 +5594,7 @@
   "sym": "Code E3: The internal unit coil sensor (evaporator) is dead.",
   "cause": "The sensor or its braid. · Model range: Orient (BlueEast) Pakistan — Inverter air conditioners",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The sensor or its harness."
   ]
  },
@@ -5590,6 +5602,7 @@
   "sym": "Code E4: AC or DC motor malfunction.",
   "cause": "The fan motor or its drive. · Model range: Orient (BlueEast) Pakistan — Inverter air conditioners",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The fan motor or its drive."
   ]
  },
@@ -5597,6 +5610,7 @@
   "sym": "Code E5: Communication failure between the indoor and outdoor unit.",
   "cause": "Communication wire, pigtail or panel. · Model Range: Orient (BlueEast) Pakistan — Inverter Air Conditioners",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Connection wire, pigtail, or panel."
   ]
  },
@@ -5604,6 +5618,7 @@
   "sym": "Code E8: Communication failure between the display panel and the control panel.",
   "cause": "The braid or one of the two panels. · Model range: Orient (BlueEast) Pakistan — Inverter air conditioners",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "the braid or one of the two panels."
   ]
  },
@@ -5611,6 +5626,7 @@
   "sym": "Eb code: Malfunction in the indoor unit board.",
   "cause": "The board itself or the feed is unstable. · Model range: Orient (BlueEast) Pakistan — Inverter air conditioners",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The panel itself or unstable feed."
   ]
  },
@@ -5618,6 +5634,7 @@
   "sym": "F0 code: Outdoor unit fan motor malfunction.",
   "cause": "Motor, capacitor, or plate. · Model range: Orient (BlueEast) Pakistan — Inverter air conditioners",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Motor, condenser, or panel."
   ]
  },
@@ -5625,6 +5642,7 @@
   "sym": "F1 code: protect the outdoor unit module.",
   "cause": "Increase in temperature or current in the module. · Model range: Orient (BlueEast) Pakistan — Inverter air conditioners",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Increase in temperature or current in the module."
   ]
  },
@@ -5632,6 +5650,7 @@
   "sym": "F2 code: PFC protection in the outdoor unit.",
   "cause": "Power factor correction circuit in the panel. · Model range: Orient (BlueEast) Pakistan — Inverter air conditioners",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Power factor correction circuit in the panel."
   ]
  },
@@ -5639,6 +5658,7 @@
   "sym": "Code F3: The compressor does not rotate or is out of sync.",
   "cause": "Compressor, module, or gas. · Model range: Orient (BlueEast) Pakistan — Inverter air conditioners",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Compressor, module, or gas."
   ]
  },
@@ -5646,6 +5666,7 @@
   "sym": "Code F4: The exhaust temperature sensor in the outdoor unit is dead.",
   "cause": "Sensitive or plexus. · Model range: Orient (BlueEast) Pakistan — Inverter air conditioners",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Sensor or pigtail."
   ]
  },
@@ -5653,6 +5674,7 @@
   "sym": "Code F6: The room temperature sensor in the outdoor unit is dead.",
   "cause": "Sensitive or plexus. · Model range: Orient (BlueEast) Pakistan — Inverter air conditioners",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Sensor or pigtail."
   ]
  },
@@ -5660,6 +5682,7 @@
   "sym": "Code F8: Communication failure between the external unit board and the module board.",
   "cause": "The braid or one of the two panels. · Model range: Orient (BlueEast) Pakistan — Inverter air conditioners",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "the braid or one of the two panels."
   ]
  },
@@ -5667,6 +5690,7 @@
   "sym": "Code F9: Malfunction in the outdoor unit board.",
   "cause": "The motherboard or feed is unstable. · Model range: Orient (BlueEast) Pakistan — Inverter air conditioners",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Panel or unstable feed."
   ]
  },
@@ -5690,6 +5714,7 @@
   "sym": "Code E0: Surge protection in the indoor unit.",
   "cause": "Overload on the indoor unit fan or panel or unstable voltage. · Model range: PEL Pakistan — Inverter air conditioners (codes vary depending on the series, and code E5 sometimes appears as 5E)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Overload on the indoor unit fan or panel or unstable voltage."
   ]
  },
@@ -5697,6 +5722,7 @@
   "sym": "Code E1: The room temperature sensor in the indoor unit is off.",
   "cause": "The sensor, its braid, or its wire is separated. · Model range: PEL Pakistan — inverter air conditioners (codes vary depending on the series, and code E5 sometimes appears as 5E)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The sensor, its braid, or its separator wire."
   ]
  },
@@ -5704,6 +5730,7 @@
   "sym": "Code E2: The external unit coil sensor is broken.",
   "cause": "The sensor, the braid, or dust accumulated on the coil. · Model range: PEL Pakistan — inverter air conditioners (codes vary in series, and code E5 sometimes appears as 5E)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Sensor, braid, or dust accumulated on the coil."
   ]
  },
@@ -5711,6 +5738,7 @@
   "sym": "Code E3: The internal unit coil sensor is broken.",
   "cause": "Sensitive or plexus. · Model range: PEL Pakistan — Inverter air conditioners (codes vary by series, and code E5 sometimes appears as 5E)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Sensor or pigtail."
   ]
  },
@@ -5718,6 +5746,7 @@
   "sym": "Code E4: Malfunction in the indoor unit fan.",
   "cause": "Fan motor, condenser or panel. · Model range: PEL Pakistan — Inverter air conditioners (codes vary in series, and code E5 sometimes appears as 5E)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Fan motor, condenser, or panel."
   ]
  },
@@ -5725,6 +5754,7 @@
   "sym": "Code E5: Communication failure between the indoor and outdoor unit (5E also appears).",
   "cause": "Communication wire, pigtail or panel. · Model range: PEL Pakistan — Inverter air conditioners (codes vary in series, code E5 sometimes appears as 5E)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Connection wire, pigtail, or panel."
   ]
  },
@@ -5732,6 +5762,7 @@
   "sym": "Code E8: Communication failure between the display panel and the main control panel.",
   "cause": "The braid or one of the two panels. · Model range: PEL Pakistan — Inverter air conditioners (codes vary in series, and code E5 sometimes appears as 5E)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "the braid or one of the two panels."
   ]
  },
@@ -5739,6 +5770,7 @@
   "sym": "F0 code: Outdoor unit fan malfunction.",
   "cause": "Motor, capacitor, or plate. · Model range: PEL Pakistan — Inverter air conditioners (codes vary in series, and code E5 sometimes appears as 5E)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Motor, condenser, or panel."
   ]
  },
@@ -5746,6 +5778,7 @@
   "sym": "F1 code: Module protection in the outdoor unit.",
   "cause": "Increased temperature or current in the module. · Model range: PEL Pakistan — Inverter air conditioners (codes vary depending on the series, and code E5 sometimes appears as 5E)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Increase in temperature or current in the module."
   ]
  },
@@ -5753,6 +5786,7 @@
   "sym": "F2 code: Power factor correction (PFC) board malfunction.",
   "cause": "The board or its components. · Model range: PEL Pakistan — inverter air conditioners (codes vary in series, and code E5 sometimes appears as 5E)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The panel or its components."
   ]
  },
@@ -5760,6 +5794,7 @@
   "sym": "Code F3: The compressor does not rotate or is out of sync.",
   "cause": "Compressor, module, or gas. · Model range: PEL Pakistan — Inverter air conditioners (codes vary in series, and code E5 sometimes appears as 5E)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Compressor, module, or gas."
   ]
  },
@@ -5767,6 +5802,7 @@
   "sym": "Code F4: The package temperature sensor is dead.",
   "cause": "The sensor or its braid. · Model range: PEL Pakistan — inverter air conditioners (codes vary in series, and code E5 sometimes appears as 5E)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The sensor or its harness."
   ]
  },
@@ -5774,6 +5810,7 @@
   "sym": "Code F5: The compressor head sensor is dead.",
   "cause": "The sensor or its braid. · Model range: PEL Pakistan — inverter air conditioners (codes vary in series, and code E5 sometimes appears as 5E)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The sensor or its harness."
   ]
  },
@@ -5781,6 +5818,7 @@
   "sym": "Code F6: The outdoor unit temperature sensor is dead.",
   "cause": "Sensitive or plexus. · Model range: PEL Pakistan — Inverter air conditioners (codes vary by series, and code E5 sometimes appears as 5E)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Sensor or pigtail."
   ]
  },
@@ -5788,6 +5826,7 @@
   "sym": "F7 code: High or low voltage protection.",
   "cause": "The network voltage is unstable or there is a problem with the supply. · Model range: PEL Pakistan — Inverter air conditioners (codes vary in order, and code E5 sometimes appears as 5E)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The network voltage is unstable or there is a problem with the supply."
   ]
  },
@@ -5795,6 +5834,7 @@
   "sym": "Code F8: Communication failure between the external unit control board and the module board.",
   "cause": "The braid or one of the two panels. · Model range: PEL Pakistan — Inverter air conditioners (codes vary in series, and code E5 sometimes appears as 5E)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "the braid or one of the two panels."
   ]
  },
@@ -5802,6 +5842,7 @@
   "sym": "F9 code: Outdoor unit EEPROM malfunction.",
   "cause": "The panel needs programming or changing. · Model range: PEL Pakistan — inverter air conditioners (codes vary depending on the series, and code E5 sometimes appears as 5E)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The panel needs programming or changing."
   ]
  },
@@ -5809,6 +5850,7 @@
   "sym": "FA code: The return air sensor is dead.",
   "cause": "Sensitivity, braid, or dirt accumulated on its area. · Model range: PEL Pakistan — Inverter air conditioners (codes vary in series, and code E5 sometimes appears as 5E)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Sensor, braid, or dirt accumulated on its area."
   ]
  },
@@ -5816,6 +5858,7 @@
   "sym": "Code P2: Overvoltage protection.",
   "cause": "The network voltage is high. · Model range: PEL Pakistan — Inverter air conditioners (codes vary in series, and code E5 sometimes appears as 5E)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "High network voltage."
   ]
  },
@@ -5823,6 +5866,7 @@
   "sym": "Code P3: Freon deficiency.",
   "cause": "Leakage or lack of charge. · Model range: PEL Pakistan — Inverter air conditioners (codes vary in order, and code E5 sometimes appears as 5E)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Leakage or lack of charge."
   ]
  },
@@ -5830,6 +5874,7 @@
   "sym": "Code P4: High pressure or overload in the circuit.",
   "cause": "High Freon pressure or the coil is clogged. · Model range: PEL Pakistan — Inverter air conditioners (codes vary in series, and code E5 sometimes appears as 5E)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "High Freon pressure or clogged coil."
   ]
  },
@@ -5837,6 +5882,7 @@
   "sym": "P5 code: Package overheat protection.",
   "cause": "Compressor or sensors. · Model range: PEL Pakistan — Inverter air conditioners (codes vary in series, and code E5 sometimes appears as 5E)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Compressor or sensors."
   ]
  },
@@ -5844,6 +5890,7 @@
   "sym": "Code P6: Protection against overheating of the internal unit.",
   "cause": "Indoor unit fan or air duct blockage. · Model range: PEL Pakistan — Inverter air conditioners (codes vary depending on the series, and code E5 sometimes appears as 5E)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Indoor unit fan or blockage of the air path."
   ]
  },
@@ -5851,6 +5898,7 @@
   "sym": "Code P7: Anti-freeze protection.",
   "cause": "Temperature sensors or poor air flow. · Model range: PEL Pakistan — Inverter air conditioners (codes vary in order, and code E5 sometimes appears as 5E)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Temperature sensors or poor air flow."
   ]
  },
@@ -5858,6 +5906,7 @@
   "sym": "Code P8: System surge protection.",
   "cause": "The compressor draws high current. · Model range: PEL Pakistan — Inverter air conditioners (codes vary in series, and code E5 sometimes appears as 5E)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The compressor draws high current."
   ]
  },
@@ -5865,6 +5914,7 @@
   "sym": "EE code: Internal unit memory (EE) malfunction.",
   "cause": "The internal unit board needs to be programmed or changed. · Model range: Onida inverter air conditioner (MAGNUS, GRANDE 2.0 series, etc.)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The indoor unit board needs programming or changing."
   ]
  },
@@ -5872,6 +5922,7 @@
   "sym": "Code E1: Malfunction in the indoor unit fan.",
   "cause": "Fan motor, drive, or panel. · Model range: Onida inverter air conditioner (MAGNUS, GRANDE 2.0 series, etc.)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Fan motor, drive or panel."
   ]
  },
@@ -5879,6 +5930,7 @@
   "sym": "Code E2: The zero crossing signal of the indoor unit fan is abnormal.",
   "cause": "Detection circuit on the board or motor. · Model range: Onida inverter air conditioner (MAGNUS, GRANDE 2.0 series, etc.)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Detection circuit on the panel or motor."
   ]
  },
@@ -5886,6 +5938,7 @@
   "sym": "Code E3: The internal unit coil sensor is broken.",
   "cause": "The sensor or its braid. · Model range: Onida inverter air conditioner (MAGNUS, GRANDE 2.0 series, etc.)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The sensor or its harness."
   ]
  },
@@ -5893,6 +5946,7 @@
   "sym": "Code E4: The room temperature sensor in the indoor unit is dead.",
   "cause": "The sensor or its braid. · Model range: Onida inverter air conditioner (MAGNUS, GRANDE 2.0 series, etc.)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The sensor or its harness."
   ]
  },
@@ -5900,6 +5954,7 @@
   "sym": "Code E6: Communication failure between the indoor and outdoor unit.",
   "cause": "Communication wire, pigtail or panel. · Model range: Onida inverter air conditioner (MAGNUS, GRANDE 2.0 series, etc.)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Connection wire, pigtail, or panel."
   ]
  },
@@ -5907,6 +5962,7 @@
   "sym": "Code E0: Memory fault (EE) in the outdoor unit.",
   "cause": "The external unit board needs to be programmed or changed. · Model range: Onida inverter air conditioner (MAGNUS, GRANDE 2.0 series, etc.)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The outdoor unit board needs programming or changing."
   ]
  },
@@ -5914,6 +5970,7 @@
   "sym": "EB code: Communication failure in the outdoor unit.",
   "cause": "Pigtail or outdoor unit board. · Model range: Onida inverter air conditioner (MAGNUS, GRANDE 2.0 series, etc.)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Pigtail or outdoor unit panel."
   ]
  },
@@ -5921,6 +5978,7 @@
   "sym": "F1 code: The start of the compressor is abnormal (it lost speed or reversed direction).",
   "cause": "Compressor, connections, or module. · Model range: Onida inverter air conditioner (MAGNUS, GRANDE 2.0 series, etc.)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Compressor, connections or module."
   ]
  },
@@ -5928,6 +5986,7 @@
   "sym": "F2 code: The compressor is out of sync.",
   "cause": "Compressor or module. · Model range: Onida inverter air conditioner (MAGNUS, GRANDE 2.0 series, etc.)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Compressor or module."
   ]
  },
@@ -5935,6 +5994,7 @@
   "sym": "F3 code: IPM module malfunction.",
   "cause": "Power module in the outdoor unit. · Model range: Onida inverter air conditioner (MAGNUS, GRANDE 2.0 series, etc.)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Power module in the outdoor unit."
   ]
  },
@@ -5942,6 +6002,7 @@
   "sym": "F4 code: Compressor body temperature protection.",
   "cause": "The compressor overheats (insufficient gas or poor ventilation). · Model range: Onida inverter air conditioner (MAGNUS, GRANDE 2.0 series, etc.)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The compressor overheats (insufficient gas or poor ventilation)."
   ]
  },
@@ -5949,6 +6010,7 @@
   "sym": "Code F5: The package temperature sensor is dead.",
   "cause": "The sensor or its braid. · Model range: Onida inverter air conditioner (MAGNUS, GRANDE 2.0 series, etc.)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The sensor or its harness."
   ]
  },
@@ -5956,6 +6018,7 @@
   "sym": "Code F6: The intake temperature sensor is dead.",
   "cause": "The sensor or its braid. · Model range: Onida inverter air conditioner (MAGNUS, GRANDE 2.0 series, etc.)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The sensor or its harness."
   ]
  },
@@ -5963,6 +6026,7 @@
   "sym": "Code F7: The external unit coil sensor is broken.",
   "cause": "Sensitive or plexus. · Model range: Onida inverter air conditioner (MAGNUS, GRANDE 2.0 series, etc.)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Sensor or pigtail."
   ]
  },
@@ -5970,6 +6034,7 @@
   "sym": "Code F8: The outside air temperature sensor is dead.",
   "cause": "Sensitive or plexus. · Model range: Onida inverter air conditioner (MAGNUS, GRANDE 2.0 series, etc.)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Sensor or pigtail."
   ]
  },
@@ -5977,6 +6042,7 @@
   "sym": "Code F9: DC outdoor unit fan malfunction.",
   "cause": "Motor or module. · Model range: Onida inverter air conditioner (MAGNUS, GRANDE 2.0 series, etc.)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "motor or module."
   ]
  },
@@ -5984,6 +6050,7 @@
   "sym": "Code P7: Protection against freezing of the indoor unit coil in cooling mode.",
   "cause": "Weak air, clogged filters, or lack of gas. · Model range: Onida Fix Speed ​​air conditioners (separate table in the same manual)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Weak air, clogged filters or gas shortage."
   ]
  },
@@ -6013,6 +6080,7 @@
   "sym": "Code C101: Communication failure in the indoor unit.",
   "cause": "Communication wire between the two units or the board. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); Codes in the form Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Communication wire between the two units or panel."
   ]
  },
@@ -6020,6 +6088,7 @@
   "sym": "Code C102: Communication failure in the indoor unit.",
   "cause": "Communication wire between the two units or the board. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); Codes in the form Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Communication wire between the two units or panel."
   ]
  },
@@ -6027,6 +6096,7 @@
   "sym": "Code C108: Error in the device address (Set address).",
   "cause": "Setting the address on the board or connection. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); Codes in the form Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Setting the address on the board or connection."
   ]
  },
@@ -6034,6 +6104,7 @@
   "sym": "Code C121: The room temperature sensor is dead.",
   "cause": "The sensor or its braid. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); The codes are in the form of Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The sensor or its harness."
   ]
  },
@@ -6041,6 +6112,7 @@
   "sym": "Code C122: The internal evaporator temperature sensor is dead.",
   "cause": "The sensor or its braid. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); The codes are in the form of Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The sensor or its harness."
   ]
  },
@@ -6048,6 +6120,7 @@
   "sym": "Code C123: The internal evaporator temperature sensor is dead.",
   "cause": "The sensor or its braid. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); The codes are in the form of Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The sensor or its harness."
   ]
  },
@@ -6055,6 +6128,7 @@
   "sym": "Code C140: The dirt sensor is broken.",
   "cause": "The sensor or its lens. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); The codes are in the form Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "the sensor or its lens."
   ]
  },
@@ -6062,6 +6136,7 @@
   "sym": "Code C142: Humidity sensor malfunction.",
   "cause": "Sensitive or plexus. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); Codes are in the form of Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Sensor or pigtail."
   ]
  },
@@ -6069,6 +6144,7 @@
   "sym": "Code C143: Motion sensor malfunction.",
   "cause": "Sensitive or plexus. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); Codes are in the form of Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Sensor or pigtail."
   ]
  },
@@ -6076,6 +6152,7 @@
   "sym": "Code C154: Indoor unit fan malfunction.",
   "cause": "Fan motor or panel. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); Codes in the form Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Fan motor or panel."
   ]
  },
@@ -6083,6 +6160,7 @@
   "sym": "Code C161: Mixed operation error (modules on one system).",
   "cause": "System or connection settings. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); Codes in the form Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "System or connection settings."
   ]
  },
@@ -6090,6 +6168,7 @@
   "sym": "Code C163: Error setting options.",
   "cause": "Panel settings. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); Codes in the form Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Panel settings."
   ]
  },
@@ -6097,6 +6176,7 @@
   "sym": "Code C187: K1 filter feed failure.",
   "cause": "Filter intake motor or sensor. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); Codes in the form Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Filter intake motor or sensor."
   ]
  },
@@ -6104,6 +6184,7 @@
   "sym": "Code C665: Drain pump malfunction.",
   "cause": "The pump or hose is clogged. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); Codes in the form Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Pump or hose blockage."
   ]
  },
@@ -6111,6 +6192,7 @@
   "sym": "Code C464: Increased current in the IPM module.",
   "cause": "Module or compressor. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); Codes are in the form of Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "module or compressor."
   ]
  },
@@ -6118,6 +6200,7 @@
   "sym": "Code C461: The compressor failed to start.",
   "cause": "Compressor or module. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); Codes are in the form of Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Compressor or module."
   ]
  },
@@ -6125,6 +6208,7 @@
   "sym": "Code C470: EEPROM data error (no data).",
   "cause": "The panel needs programming. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); The codes are in the form of Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The board needs programming."
   ]
  },
@@ -6132,6 +6216,7 @@
   "sym": "Code C466: DC-Link voltage is low or high.",
   "cause": "The supply circuit in the external unit. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); Codes in the form Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Power supply circuit in the outdoor unit."
   ]
  },
@@ -6139,6 +6224,7 @@
   "sym": "Code C484: PFC overload.",
   "cause": "PFC panel. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); Codes in the form Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "PFC board."
   ]
  },
@@ -6146,6 +6232,7 @@
   "sym": "Code C483: Overvoltage protection.",
   "cause": "Network voltage or protection circuit. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); Codes in the form Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Mains voltage or protection circuit."
   ]
  },
@@ -6153,6 +6240,7 @@
   "sym": "Code C221: The outside air temperature sensor is dead.",
   "cause": "The sensor or its braid. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); The codes are in the form of Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The sensor or its harness."
   ]
  },
@@ -6160,6 +6248,7 @@
   "sym": "Code C416: High exhaust temperature.",
   "cause": "Gas deficiency, blockage, or sensitivity. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); Codes in the form Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Gas shortage, blockage, or sensor."
   ]
  },
@@ -6167,6 +6256,7 @@
   "sym": "Code C251: The package temperature sensor is broken.",
   "cause": "The sensor or its braid. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); The codes are in the form of Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The sensor or its harness."
   ]
  },
@@ -6174,6 +6264,7 @@
   "sym": "Code C468: The current sensor is dead.",
   "cause": "The sensor or circuit. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); Codes are in the form of Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Sensor or circuit."
   ]
  },
@@ -6181,6 +6272,7 @@
   "sym": "Code C474: The heat sync temperature sensor is dead.",
   "cause": "Sensitive or plexus. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); Codes are in the form of Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Sensor or pigtail."
   ]
  },
@@ -6188,6 +6280,7 @@
   "sym": "Code C485: The inlet current sensor is dead.",
   "cause": "The sensor or circuit. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); Codes are in the form of Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Sensor or circuit."
   ]
  },
@@ -6195,6 +6288,7 @@
   "sym": "Code C465: The compressor has reached the voltage or current limit.",
   "cause": "Compressor or module. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); Codes are in the form of Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Compressor or module."
   ]
  },
@@ -6202,6 +6296,7 @@
   "sym": "Code C500: High temperature of the heat sync.",
   "cause": "Ventilation of the outdoor unit or module. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); Codes in the form Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Ventilation of the outdoor unit or module."
   ]
  },
@@ -6209,6 +6304,7 @@
   "sym": "Code C231: The condenser temperature sensor is dead.",
   "cause": "The sensor or its braid. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); The codes are in the form of Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The sensor or its harness."
   ]
  },
@@ -6216,6 +6312,7 @@
   "sym": "Code C203: Compressor response delay (internal/main mecom).",
   "cause": "Outdoor unit panel. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); Codes are in the form Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Outdoor unit panel."
   ]
  },
@@ -6223,6 +6320,7 @@
   "sym": "Code C458: Outdoor unit fan malfunction.",
   "cause": "Motor or module. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); Codes are in the form of Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "motor or module."
   ]
  },
@@ -6230,6 +6328,7 @@
   "sym": "Code C471: EEPROM data error (main mecom/inverter).",
   "cause": "The panel needs programming. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); The codes are in the form of Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The board needs programming."
   ]
  },
@@ -6237,6 +6336,7 @@
   "sym": "Code C467: The compressor wire is missing or not connected.",
   "cause": "Compressor connections. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); Codes in the form Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Compressor connections."
   ]
  },
@@ -6244,6 +6344,7 @@
   "sym": "Code C440: Prohibited heating operation condition.",
   "cause": "Operating conditions or sensors. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); Codes in the form Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Operating conditions or sensors."
   ]
  },
@@ -6251,6 +6352,7 @@
   "sym": "Code C441: Refrigeration prohibited operating condition.",
   "cause": "Operating conditions or sensors. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); Codes in the form Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Operating conditions or sensors."
   ]
  },
@@ -6258,6 +6360,7 @@
   "sym": "Code C469: DC-Link voltage sensor is dead.",
   "cause": "The sensor or circuit. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); Codes are in the form of Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Sensor or circuit."
   ]
  },
@@ -6265,6 +6368,7 @@
   "sym": "Code C488: Excessive AC input voltage sensor.",
   "cause": "The sensor or circuit. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); Codes are in the form of Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Sensor or circuit."
   ]
  },
@@ -6272,6 +6376,7 @@
   "sym": "Code C462: AC inlet current protection disconnected.",
   "cause": "Entry circuit or module. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); Codes in the form of Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "input circuit or module."
   ]
  },
@@ -6279,6 +6384,7 @@
   "sym": "Code C554: Gas leak.",
   "cause": "Leak detection, repair and shipping. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); Codes in the form Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "leak detection, repair and shipping."
   ]
  },
@@ -6286,6 +6392,7 @@
   "sym": "Code C574: Gas shortage.",
   "cause": "Charging gas after detecting the leak. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); Codes in the form Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Gas charging after leak detection."
   ]
  },
@@ -6293,6 +6400,7 @@
   "sym": "Code C422: Expansion valve (EEV) malfunction or closure.",
   "cause": "The valve or its coil. · Model range: Samsung split air conditioning — devices on the Wind-Free platform (AR24TXEAAWK and similar); Codes are in the form Cxxx",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Valve or its coil."
   ]
  },
@@ -6300,6 +6408,7 @@
   "sym": "Code E1: Sensor or component failure — Samsung requires contacting service.",
   "cause": "Sensors or one of the panels. · Model range: Samsung Air conditioning — codes that appear on the indoor unit screen (different from the Cxxx family)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Sensors or one of the panels."
   ]
  },
@@ -6307,6 +6416,7 @@
   "sym": "Code E5: Check the indoor unit heat exchanger sensor.",
   "cause": "The sensor or its braid. · Model range: Samsung Air conditioner — codes that appear on the indoor unit screen (different from Cxxx family)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The sensor or its harness."
   ]
  },
@@ -6314,6 +6424,7 @@
   "sym": "Code E6: Check outdoor unit heat exchanger sensor.",
   "cause": "The sensor or its braid. · Model range: Samsung Air conditioner — codes that appear on the indoor unit screen (different from Cxxx family)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The sensor or its harness."
   ]
  },
@@ -6321,6 +6432,7 @@
   "sym": "Code E7: Check the heater temperature sensor.",
   "cause": "Sensor or heater. · Model range: Samsung Air conditioner — codes that appear on the indoor unit screen (different from Cxxx family)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Sensor or heater."
   ]
  },
@@ -6328,6 +6440,7 @@
   "sym": "CF code: The filter needs cleaning.",
   "cause": "The indoor unit filter is clogged. · Model range: Samsung Air conditioner — codes that appear on the indoor unit screen (different from Cxxx family)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The indoor unit filter is clogged."
   ]
  },
@@ -6335,6 +6448,7 @@
   "sym": "CL code: Auto clean indicator — not a malfunction.",
   "cause": "Turn on self-cleaning. · Model range: Samsung Air conditioner — codes that appear on the indoor unit screen (different from Cxxx family)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn on self-cleaning."
   ]
  },
@@ -6342,6 +6456,7 @@
   "sym": "dF code: Defrost mode — wait for the cycle to finish.",
   "cause": "Natural dissolution in heating. · Model range: Samsung Air conditioner — codes that appear on the indoor unit screen (different from Cxxx family)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Natural dissolution in heating."
   ]
  },
@@ -6349,6 +6464,7 @@
   "sym": "Code E1: Protection against high pressure in the system.",
   "cause": "Clogged circuit, dirty coil, or weak external fan. · Model range: Gree split air conditioning — U-Match platform and similar platforms; Some codes differ on small models",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Clogged circuit, dirty coil, or weak external fan."
   ]
  },
@@ -6356,6 +6472,7 @@
   "sym": "Code E2: Freeze protection of the indoor unit.",
   "cause": "Weak air, clogged filter, or lack of gas. · Model range: Gree split air conditioning — U-Match platform and similar platforms; Some codes differ on small models",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Weak air, clogged filter, or lack of gas."
   ]
  },
@@ -6363,6 +6480,7 @@
   "sym": "Code E3: Protection against low pressure or Freon deficiency.",
   "cause": "Leakage or lack of charge. · Model range: Gree split air conditioning — U-Match platform and similar platforms; Some codes differ on small models",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Leakage or lack of charge."
   ]
  },
@@ -6370,6 +6488,7 @@
   "sym": "Code E4: Protection against high temperature in the compressor.",
   "cause": "Gas deficiency, obstruction, or poor ventilation. · Model range: Gree split air conditioning — U-Match platform and similar platforms; Some codes differ on small models",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Gas deficiency, obstruction, or poor ventilation."
   ]
  },
@@ -6377,6 +6496,7 @@
   "sym": "Code E5: surge protection (for capacities above 12,000 BTU).",
   "cause": "Increased load, unstable voltage, or compressor. · Model range: Gree split air conditioning — U-Match platform and similar platforms; Some codes differ in small models",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Overload, unstable voltage, or compressor."
   ]
  },
@@ -6384,6 +6504,7 @@
   "sym": "Code E6: Communication failure between the indoor and outdoor unit.",
   "cause": "Communication wire, pigtail or panel. · Model range: Gree split air conditioning — U-Match platform and similar platforms; Some codes are different for small models",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Connection wire, pigtail, or panel."
   ]
  },
@@ -6391,6 +6512,7 @@
   "sym": "Code E8: Malfunction of the indoor unit fan (some models are called load protection).",
   "cause": "Fan motor or panel. · Model range: Gree split air conditioning — U-Match platform and similar platforms; Some codes differ on small models",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Fan motor or panel."
   ]
  },
@@ -6398,6 +6520,7 @@
   "sym": "Code E9: Water surge protection (in duct units).",
   "cause": "Drain pump or drain hose clogged. · Model range: Gree split air conditioning — U-Match platform and similar platforms; Some codes differ on small models",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Drain pump or drain hose clogged."
   ]
  },
@@ -6405,6 +6528,7 @@
   "sym": "F1 code: The evaporator temperature sensor is dead.",
   "cause": "The sensor or its braid. · Model range: Gree split air conditioning — U-Match platform and similar platforms; Some codes differ in small models.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The sensor or its harness."
   ]
  },
@@ -6412,6 +6536,7 @@
   "sym": "Code F2: The condenser temperature sensor is dead.",
   "cause": "The sensor or its braid. · Model range: Gree split air conditioning — U-Match platform and similar platforms; Some codes differ in small models.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The sensor or its harness."
   ]
  },
@@ -6419,6 +6544,7 @@
   "sym": "Code F3: The outside air temperature sensor is dead.",
   "cause": "The sensor or its braid. · Model range: Gree split air conditioning — U-Match platform and similar platforms; Some codes differ in small models.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The sensor or its harness."
   ]
  },
@@ -6426,6 +6552,7 @@
   "sym": "Code F4: The package temperature sensor is dead.",
   "cause": "The sensor or its braid. · Model range: Gree split air conditioning — U-Match platform and similar platforms; Some codes differ in small models.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The sensor or its harness."
   ]
  },
@@ -6433,6 +6560,7 @@
   "sym": "F5 code: The wired control panel temperature sensor is dead.",
   "cause": "Sensitive or plexus. · Model range: Gree split air conditioning — U-Match platform and similar platforms; Some codes differ in small models",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Sensor or pigtail."
   ]
  },
@@ -6440,6 +6568,7 @@
   "sym": "Code C5: Malfunction in the jumper cap of the indoor unit.",
   "cause": "The jumper is not installed or wrong. · Model range: Gree split air conditioning — U-Match platform and similar platforms; Some codes differ in small models.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The jumper is not installed or incorrect."
   ]
  },
@@ -6447,6 +6576,7 @@
   "sym": "Code EE: Memory chip malfunction in the internal or external unit.",
   "cause": "The board needs to be programmed or changed. · Model range: Gree split air conditioning — U-Match platform and similar platforms; Some codes differ in small models.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The panel needs programming or changing."
   ]
  },
@@ -6454,6 +6584,7 @@
   "sym": "PF code: Malfunction in the electrical box sensor.",
   "cause": "Sensitive or plexus. · Model range: Gree split air conditioning — U-Match platform and similar platforms; Some codes differ in small models",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Sensor or pigtail."
   ]
  },
@@ -6461,6 +6592,7 @@
   "sym": "Code H3: Compressor load protection.",
   "cause": "Compressor, gas, or ventilation. · Model range: Gree split air conditioning — U-Match platform and similar platforms; Some codes differ for small models",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Compressor, gas or ventilation."
   ]
  },
@@ -6468,6 +6600,7 @@
   "sym": "H4 code: General load protection in the system.",
   "cause": "Overload or unstable voltage. · Model range: Gree split air conditioning — U-Match platform and similar platforms; Some codes differ in small models",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Overload or unstable voltage."
   ]
  },
@@ -6475,6 +6608,7 @@
   "sym": "H5 code: IPM module protection.",
   "cause": "Module or compressor. · Model range: Gree split air conditioning — U-Match platform and similar platforms; Some codes differ for small models",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "module or compressor."
   ]
  },
@@ -6482,6 +6616,7 @@
   "sym": "Code H6: DC fan malfunction.",
   "cause": "Motor or module. · Model range: Gree split air conditioning — U-Match platform and similar platforms; Some codes differ in small models",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "motor or module."
   ]
  },
@@ -6489,6 +6624,7 @@
   "sym": "Code H7: Drive out of synchronization protection.",
   "cause": "Drive or compressor. · Model range: Gree split air conditioning — U-Match platform and similar platforms; Some codes differ in small models",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Drive or compressor."
   ]
  },
@@ -6496,6 +6632,7 @@
   "sym": "Code U7: Malfunction in the four-way valve switch.",
   "cause": "The valve or its coil. · Model range: Gree split air conditioning — U-Match platform and similar platforms; Some codes differ on small models",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Valve or its coil."
   ]
  },
@@ -6503,6 +6640,7 @@
   "sym": "P0 code: drive restart protection.",
   "cause": "Drive or feed. · Model range: Gree split air conditioning — U-Match platform and similar platforms; Some codes differ in small models",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Drive or feed."
   ]
  },
@@ -6510,6 +6648,7 @@
   "sym": "Code P6: Communication failure between the main board and the drive.",
   "cause": "The braid or one of the two panels. · Model range: Gree split air conditioning — U-Match platform and similar platforms; Some codes differ for small models",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "the braid or one of the two panels."
   ]
  },
@@ -6517,6 +6656,7 @@
   "sym": "Code P7: The drive module sensor is dead.",
   "cause": "Sensor or module. · Model range: Gree split air conditioning — U-Match platform and similar platforms; Some codes differ in small models",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "sensor or module."
   ]
  },
@@ -6524,6 +6664,7 @@
   "sym": "Pc code: drive current malfunction.",
   "cause": "Drive or compressor. · Model range: Gree split air conditioning — U-Match platform and similar platforms; Some codes differ in small models",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Drive or compressor."
   ]
  },
@@ -6531,6 +6672,7 @@
   "sym": "Code C4: Malfunction in the external unit jumper cap.",
   "cause": "The jumper is not installed or wrong. · Model range: Gree split air conditioning — U-Match platform and similar platforms; Some codes differ in small models.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The jumper is not installed or incorrect."
   ]
  },
@@ -6538,6 +6680,7 @@
   "sym": "EL code: Emergency stop (fire alarm).",
   "cause": "Fire alarm circuit or connection. · Model range: Gree split air conditioning — U-Match platform and similar platforms; Some codes differ in small models",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Fire alarm circuit or connection."
   ]
  },
@@ -6545,6 +6688,7 @@
   "sym": "Code CH01: Sensor malfunction (temperature or pressure).",
   "cause": "The sensor, its connection, or the board. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "the sensor, its connection, or the board."
   ]
  },
@@ -6552,6 +6696,7 @@
   "sym": "Code CH02: Sensor malfunction (temperature or pressure).",
   "cause": "The sensor, its connection, or the board. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "the sensor, its connection, or the board."
   ]
  },
@@ -6559,6 +6704,7 @@
   "sym": "Code CH04: Condensed water does not drain (FL also appears).",
   "cause": "Drain pump or hose clogged. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Drain pump or hose blockage."
   ]
  },
@@ -6566,6 +6712,7 @@
   "sym": "Code CH05: Communication failure between the indoor and outdoor unit (E0 or CH53 also appears).",
   "cause": "Communication wire, pigtail or panel. · Model range: LG Air conditioning — codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Connection wire, pigtail, or panel."
   ]
  },
@@ -6573,6 +6720,7 @@
   "sym": "Code CH06: Sensor malfunction.",
   "cause": "The sensor or its connection. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "sensor or connected."
   ]
  },
@@ -6580,6 +6728,7 @@
   "sym": "Code CH07: Conflicting operation: Two units in two different modes (cooling/heating).",
   "cause": "Setting styles on units. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Setting patterns on the units."
   ]
  },
@@ -6587,6 +6736,7 @@
   "sym": "Code CH10: Malfunction of the indoor unit fan (E6 also appears).",
   "cause": "Fan motor or panel. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Fan motor or panel."
   ]
  },
@@ -6594,6 +6744,7 @@
   "sym": "Code CH12: Sensor malfunction.",
   "cause": "The sensor or its connection. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "sensor or connected."
   ]
  },
@@ -6601,6 +6752,7 @@
   "sym": "Code CH21: Malfunction in the compressor or control circuit in the external unit.",
   "cause": "Compressor, drive, or protection board. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Compressor, drive, or protection board."
   ]
  },
@@ -6608,6 +6760,7 @@
   "sym": "Code CH23: Malfunction in the compressor or control circuit in the external unit.",
   "cause": "Compressor, drive, or protection board. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Compressor, drive, or protection board."
   ]
  },
@@ -6615,6 +6768,7 @@
   "sym": "Code CH26: Malfunction in the compressor or control circuit in the external unit.",
   "cause": "Compressor, drive, or protection board. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Compressor, drive, or protection board."
   ]
  },
@@ -6622,6 +6776,7 @@
   "sym": "Code CH29: Malfunction in the compressor or control circuit in the external unit.",
   "cause": "Compressor, drive, or protection board. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Compressor, drive, or protection board."
   ]
  },
@@ -6629,6 +6784,7 @@
   "sym": "Code CH32: Freon deficiency.",
   "cause": "Leakage or lack of charge. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Leakage or lack of charge."
   ]
  },
@@ -6636,6 +6792,7 @@
   "sym": "Code CH33: Freon deficiency.",
   "cause": "Leakage or lack of charge. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Leakage or lack of charge."
   ]
  },
@@ -6643,6 +6800,7 @@
   "sym": "Code CH36: Freon deficiency.",
   "cause": "Leakage or lack of charge. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Leakage or lack of charge."
   ]
  },
@@ -6650,6 +6808,7 @@
   "sym": "Code CH38: Freon deficiency (F4 also appears).",
   "cause": "Leakage or lack of charge. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Leakage or lack of charge."
   ]
  },
@@ -6657,6 +6816,7 @@
   "sym": "Code CH41: Sensor malfunction.",
   "cause": "The sensor or its connection. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "sensor or connected."
   ]
  },
@@ -6664,6 +6824,7 @@
   "sym": "Code CH42: Sensor malfunction.",
   "cause": "The sensor or its connection. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "sensor or connected."
   ]
  },
@@ -6671,6 +6832,7 @@
   "sym": "Code CH43: Sensor malfunction.",
   "cause": "The sensor or its connection. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "sensor or connected."
   ]
  },
@@ -6678,6 +6840,7 @@
   "sym": "Code CH44: Sensor malfunction.",
   "cause": "The sensor or its connection. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "sensor or connected."
   ]
  },
@@ -6685,6 +6848,7 @@
   "sym": "Code CH45: Sensor malfunction.",
   "cause": "The sensor or its connection. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "sensor or connected."
   ]
  },
@@ -6692,6 +6856,7 @@
   "sym": "Code CH46: Sensor malfunction.",
   "cause": "The sensor or its connection. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "sensor or connected."
   ]
  },
@@ -6699,6 +6864,7 @@
   "sym": "Code CH47: Sensor malfunction.",
   "cause": "The sensor or its connection. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "sensor or connected."
   ]
  },
@@ -6706,6 +6872,7 @@
   "sym": "Code CH48: Sensor malfunction.",
   "cause": "The sensor or its connection. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "sensor or connected."
   ]
  },
@@ -6713,6 +6880,7 @@
   "sym": "Code CH53: Communication failure between the two units (same as CH05).",
   "cause": "Communication wire or board. · Model range: LG Air conditioning — codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Communication wire or panel."
   ]
  },
@@ -6720,6 +6888,7 @@
   "sym": "Code CH54: Reversing the sequence of phases after electrical work.",
   "cause": "Connecting electricity. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Connecting electricity."
   ]
  },
@@ -6727,6 +6896,7 @@
   "sym": "Code CH61: Overheating: The outdoor unit is in cooling or the indoor unit is in heating (it also shows P4/P6/P7/P8 or CH34).",
   "cause": "Ventilation unit or filter clogged. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Ventilation of the unit or clogged filter."
   ]
  },
@@ -6734,6 +6904,7 @@
   "sym": "Code CH66: A problem with the connection or cooling pipes between the two units.",
   "cause": "Installation connections. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Installation connections."
   ]
  },
@@ -6741,6 +6912,7 @@
   "sym": "Code CH67: Malfunction of the outdoor unit fan (and EF also appears).",
   "cause": "Motor or board. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Motor or panel."
   ]
  },
@@ -6748,6 +6920,7 @@
   "sym": "Code CH90: Error during test operation after installation.",
   "cause": "Restart test. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Test reboot."
   ]
  },
@@ -6755,6 +6928,7 @@
   "sym": "Code CH91: Error in test operation after installation.",
   "cause": "Restart test. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Test reboot."
   ]
  },
@@ -6762,6 +6936,7 @@
   "sym": "Code CH93: Communication failure between the two units (or the external unit is not electrically connected in models after 2021).",
   "cause": "Electricity or communication cord. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Electricity or communication cord."
   ]
  },
@@ -6769,6 +6944,7 @@
   "sym": "Code CH237: Communication failure due to the external unit not being electrically connected.",
   "cause": "Electrical cable. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Electrical cable."
   ]
  },
@@ -6776,6 +6952,7 @@
   "sym": "Code CH247: Communication failure due to the external unit not being electrically connected.",
   "cause": "Electrical cable. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Electrical cable."
   ]
  },
@@ -6783,6 +6960,7 @@
   "sym": "Code E1: Sensor malfunction.",
   "cause": "The sensor or its connection. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "sensor or connected."
   ]
  },
@@ -6790,6 +6968,7 @@
   "sym": "Code E2: Sensor malfunction.",
   "cause": "The sensor or its connection. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "sensor or connected."
   ]
  },
@@ -6797,6 +6976,7 @@
   "sym": "Code E3: Sensor malfunction.",
   "cause": "The sensor or its connection. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "sensor or connected."
   ]
  },
@@ -6804,6 +6984,7 @@
   "sym": "Code E6: Indoor unit fan malfunction (same as CH10).",
   "cause": "Fan motor or panel. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Fan motor or panel."
   ]
  },
@@ -6811,6 +6992,7 @@
   "sym": "Code E7: Sensor malfunction.",
   "cause": "The sensor or its connection. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "sensor or connected."
   ]
  },
@@ -6818,6 +7000,7 @@
   "sym": "Code E8: Sensor malfunction.",
   "cause": "The sensor or its connection. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "sensor or connected."
   ]
  },
@@ -6825,6 +7008,7 @@
   "sym": "Code E9: Malfunction in the compressor or control circuit.",
   "cause": "Compressor or drive. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Compressor or drive."
   ]
  },
@@ -6832,6 +7016,7 @@
   "sym": "F2 code: sensor malfunction.",
   "cause": "The sensor or its connection. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "sensor or connected."
   ]
  },
@@ -6839,6 +7024,7 @@
   "sym": "F3 code: sensor malfunction.",
   "cause": "The sensor or its connection. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "sensor or connected."
   ]
  },
@@ -6846,6 +7032,7 @@
   "sym": "Code F4: Freon deficiency (same as CH38).",
   "cause": "Leakage or lack of charge. · Model range: LG Air conditioning - codes start with CH, and some models display the same fault with a different code (written in the explanation)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Leakage or lack of charge."
   ]
  },
@@ -6853,6 +7040,7 @@
   "sym": "Code A1: Malfunction in the indoor unit board.",
   "cause": "The board or its components. · Model range: Daikin split air conditioner — FTXP/RXP series (the code appears in the format A1-00 and the part after the dash is a subcode)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The panel or its components."
   ]
  },
@@ -6860,6 +7048,7 @@
   "sym": "Code A5: Freeze protection or peak heating cut-off.",
   "cause": "Clogged filter, lack of gas, or sensor. · Model range: Daikin split air conditioner — FTXP/RXP series (the code appears in the format A1-00 and the part after the dash is a subcode)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Clogged filter, lack of gas or sensor."
   ]
  },
@@ -6867,6 +7056,7 @@
   "sym": "Code A6: Indoor unit fan motor malfunction.",
   "cause": "Motor or board. · Model range: Daikin split air conditioner — FTXP/RXP series (the code appears in the format A1-00 and the part after the dash is a subcode)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Motor or panel."
   ]
  },
@@ -6874,6 +7064,7 @@
   "sym": "Code C4: The indoor unit exchanger temperature sensor is dead.",
   "cause": "The sensor or its braid. · Model range: Daikin split air conditioner — FTXP/RXP series (the code appears in the format A1-00 and the part after the dash is a subcode)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The sensor or its harness."
   ]
  },
@@ -6881,6 +7072,7 @@
   "sym": "Code C9: The room temperature sensor is dead.",
   "cause": "The sensor or its braid. · Model range: Daikin split air conditioner — FTXP/RXP series (the code appears in the format A1-00 and the part after the dash is a subcode)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The sensor or its harness."
   ]
  },
@@ -6888,6 +7080,7 @@
   "sym": "E1 code: Module board (PCB) malfunction.",
   "cause": "Plate or feeder. · Model range: Daikin split air conditioner — FTXP/RXP series (the code appears in the format A1-00 and the part after the dash is a subcode)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Panel or feeder."
   ]
  },
@@ -6895,6 +7088,7 @@
   "sym": "Code E3: High pressure switch malfunction.",
   "cause": "The key or pressure in the circuit. · Model range: Daikin split air conditioner — FTXP/RXP series (the code appears in the format A1-00 and the part after the dash is a subcode)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The key or pressure in the circuit."
   ]
  },
@@ -6902,6 +7096,7 @@
   "sym": "Code E5: Overheating in the inverter compressor motor.",
   "cause": "Compressor, gas, or ventilation. · Model range: Daikin split air conditioner — FTXP/RXP series (the code appears in the format A1-00 and the part after the dash is a subcode)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Compressor, gas or ventilation."
   ]
  },
@@ -6909,6 +7104,7 @@
   "sym": "Code E6: The compressor failed to start.",
   "cause": "Compressor or module. · Model range: Daikin split air conditioner — FTXP/RXP series (the code appears in the format A1-00 and the part after the dash is a subcode)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Compressor or module."
   ]
  },
@@ -6916,6 +7112,7 @@
   "sym": "Code E7: Fan lock.",
   "cause": "The fan or its motor. · Model range: Daikin split air conditioner — FTXP/RXP series (the code appears in the format A1-00 and the part after the dash is a subcode)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The fan or its motor."
   ]
  },
@@ -6923,6 +7120,7 @@
   "sym": "Code E8: High input voltage.",
   "cause": "Network voltage or supply circuit. · Model range: Daikin split air conditioner — FTXP/RXP series (the code appears in the format A1-00 and the part after the dash is a subcode)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Mains voltage or supply circuit."
   ]
  },
@@ -6930,6 +7128,7 @@
   "sym": "Code F3: Stops due to the temperature of the exhaust pipe.",
   "cause": "Gas deficiency or blockage. · Model range: Daikin split air conditioner — FTXP/RXP series (the code appears in the format A1-00 and the part after the dash is a subcode)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Gas shortage or blockage."
   ]
  },
@@ -6937,6 +7136,7 @@
   "sym": "Code F6: Stopped due to high pressure in the refrigerant.",
   "cause": "Dirty coil or weak external fan. · Model range: Daikin split air conditioner — FTXP/RXP series (the code appears in the format A1-00 and the part after the dash is a subcode)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Dirty coil or weak external fan."
   ]
  },
@@ -6944,6 +7144,7 @@
   "sym": "F8 code: System shut down due to the compressor.",
   "cause": "Compressor or drive. · Model range: Daikin split air conditioner — FTXP/RXP series (the code appears in the format A1-00 and the part after the dash is a subcode)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Compressor or drive."
   ]
  },
@@ -6951,6 +7152,7 @@
   "sym": "H0 code: current sensor malfunction.",
   "cause": "The sensor or circuit. · Model range: Daikin split air conditioner — FTXP/RXP series (the code appears in the format A1-00 and the part after the dash is a subcode)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Sensor or circuit."
   ]
  },
@@ -6958,6 +7160,7 @@
   "sym": "Code H3: High pressure switch malfunction.",
   "cause": "The key itself. · Model range: Daikin split air conditioner — FTXP/RXP code (the code appears in A1-00 format and the part after the dash is a subcode)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The same key."
   ]
  },
@@ -6965,6 +7168,7 @@
   "sym": "Code H6: Position sensor malfunction.",
   "cause": "Sensitive or plexus. · Model range: Daikin split air conditioner — FTXP/RXP series (the code appears in the format A1-00 and the part after the dash is a subcode)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Sensor or pigtail."
   ]
  },
@@ -6972,6 +7176,7 @@
   "sym": "Code H8: Malfunction in the compressor input.",
   "cause": "Feeding the compressor or module. · Model range: Daikin split air conditioner — FTXP/RXP series (the code appears in the format A1-00 and the part after the dash is a subcode)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Compressor or module feed."
   ]
  },
@@ -6979,6 +7184,7 @@
   "sym": "Code H9: The outside air temperature sensor is dead.",
   "cause": "The sensor or its braid. · Model range: Daikin split air conditioner — FTXP/RXP series (the code appears in the format A1-00 and the part after the dash is a subcode)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The sensor or its harness."
   ]
  },
@@ -6986,6 +7192,7 @@
   "sym": "Code J3: Exhaust pipe: The temperature sensor is not in place.",
   "cause": "Installing the sensor. · Model range: Daikin split air conditioner — FTXP/RXP series (the code appears in the format A1-00 and the part after the dash is a subcode)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Installing the sensor."
   ]
  },
@@ -6993,6 +7200,7 @@
   "sym": "Code J6: The outdoor unit exchanger temperature sensor is dead.",
   "cause": "The sensor or its braid. · Model range: Daikin split air conditioner — FTXP/RXP series (the code appears in the format A1-00 and the part after the dash is a subcode)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The sensor or its harness."
   ]
  },
@@ -7000,6 +7208,7 @@
   "sym": "Code L3: Electrical components overheat.",
   "cause": "Ventilation of the electrical or load box. · Model range: Daikin split air conditioner — FTXP/RXP series (the code appears in the format A1-00 and the part after the dash is a subcode)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Ventilation of the electrical box or load."
   ]
  },
@@ -7007,6 +7216,7 @@
   "sym": "Code L4: Fin overheating.",
   "cause": "Outdoor unit ventilation. · Model range: Daikin split air conditioner — FTXP/RXP series (the code appears in the format A1-00 and the part after the dash is a subcode)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Ventilation of the outdoor unit."
   ]
  },
@@ -7014,6 +7224,7 @@
   "sym": "L5 code: Increase the output current.",
   "cause": "Compressor or module. · Model range: Daikin split air conditioner — FTXP/RXP series (the code appears in the format A1-00 and the part after the dash is a subcode)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Compressor or module."
   ]
  },
@@ -7021,6 +7232,7 @@
   "sym": "Code P4: The fin temperature sensor is dead.",
   "cause": "The sensor or its braid. · Model range: Daikin split air conditioner — FTXP/RXP series (the code appears in the format A1-00 and the part after the dash is a subcode)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The sensor or its harness."
   ]
  },
@@ -7028,6 +7240,7 @@
   "sym": "Code U0: lack of Freon charge.",
   "cause": "Leakage or lack of charge. · Model range: Daikin split air conditioner — FTXP/RXP series (the code appears in the format A1-00 and the part after the dash is a subcode)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Leakage or lack of charge."
   ]
  },
@@ -7035,6 +7248,7 @@
   "sym": "Code U2: Malfunction in the voltage of the main circuit.",
   "cause": "Nutrition circle. · Model range: Daikin split air conditioner — FTXP/RXP series (the code appears in the format A1-00 and the part after the dash is a subcode)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Power supply circuit."
   ]
  },
@@ -7042,6 +7256,7 @@
   "sym": "Code U4: Communication failure between the indoor and outdoor unit.",
   "cause": "Contact wire or pigtail. · Model range: Daikin split air conditioner — FTXP/RXP series (the code appears in the format A1-00 and the part after the dash is a subcode)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Communication wire or pigtail."
   ]
  },
@@ -7049,6 +7264,7 @@
   "sym": "Code E0: Malfunction in the EEPROM parameters of the indoor unit.",
   "cause": "Chip memory or board. · Model range: Carrier inverter split air conditioner — 11M series (the code appears by flashing the operation/timer light)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Memory or board chip."
   ]
  },
@@ -7056,6 +7272,7 @@
   "sym": "Code E1: Communication failure between the indoor and outdoor unit.",
   "cause": "Communication wire, pigtail or panel. · Model range: Carrier inverter split air conditioner — 11M chain (the code appears by flashing the operating/timer lamp)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Connection wire, pigtail, or panel."
   ]
  },
@@ -7063,6 +7280,7 @@
   "sym": "Code E3: The indoor unit fan speed is out of control.",
   "cause": "Fan motor or panel. · Model range: Carrier inverter split air conditioner — 11M chain (the code appears by flashing the operation/timer lamp)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Fan motor or panel."
   ]
  },
@@ -7070,6 +7288,7 @@
   "sym": "Code E4: Room temperature sensor T1 is open or closed (baked).",
   "cause": "The sensor or its braid. · Model range: Carrier inverter split air conditioner - 11M series (the code appears by flashing the operating/timer lamp)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The sensor or its harness."
   ]
  },
@@ -7077,6 +7296,7 @@
   "sym": "Code E5: The T2 evaporator coil temperature sensor is broken.",
   "cause": "The sensor or its braid. · Model range: Carrier inverter split air conditioner - 11M series (the code appears by flashing the operating/timer lamp)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The sensor or its harness."
   ]
  },
@@ -7084,6 +7304,7 @@
   "sym": "EC code: Freon leak detection.",
   "cause": "Leakage in the circuit. · Model range: Carrier inverter split air conditioner — 11M series (the code appears with the start/timer light flashing)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Leakage in the circuit."
   ]
  },
@@ -7091,6 +7312,7 @@
   "sym": "Code F1: The outside air temperature sensor T4 is dead.",
   "cause": "The sensor or its braid. · Model range: Carrier inverter split air conditioner - 11M series (the code appears by flashing the operating/timer lamp)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The sensor or its harness."
   ]
  },
@@ -7098,6 +7320,7 @@
   "sym": "Code F2: The T3 condenser coil temperature sensor is dead.",
   "cause": "The sensor or its braid. · Model range: Carrier inverter split air conditioner - 11M series (the code appears by flashing the operating/timer lamp)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The sensor or its harness."
   ]
  },
@@ -7105,6 +7328,7 @@
   "sym": "Code F3: The T5 compressor exhaust temperature sensor is dead.",
   "cause": "The sensor or its braid. · Model range: Carrier inverter split air conditioner - 11M series (the code appears by flashing the operating/timer lamp)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The sensor or its harness."
   ]
  },
@@ -7112,6 +7336,7 @@
   "sym": "F4 code: Malfunction in the EEPROM parameters of the outdoor unit.",
   "cause": "Outdoor unit panel. · Model range: Carrier inverter split air conditioner — 11M series (the code appears by flashing the operation/timer lamp)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Outdoor unit panel."
   ]
  },
@@ -7119,6 +7344,7 @@
   "sym": "F5 code: The outdoor unit fan speed is out of control.",
   "cause": "Fan motor or panel. · Model range: Carrier inverter split air conditioner — 11M chain (the code appears by flashing the operation/timer lamp)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Fan motor or panel."
   ]
  },
@@ -7126,6 +7352,7 @@
   "sym": "P0 code: Malfunction of IPM or IGBT surge protection.",
   "cause": "Module or compressor. · Model range: Carrier inverter split air conditioner — 11M series (the code appears by flashing the operating/timer light)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "module or compressor."
   ]
  },
@@ -7133,6 +7360,7 @@
   "sym": "P1 code: High or low voltage protection.",
   "cause": "Network voltage or protection circuit. · Model range: Carrier inverter split air conditioner — 11M chain (the code appears by flashing the operation lamp/timer)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Mains voltage or protection circuit."
   ]
  },
@@ -7140,6 +7368,7 @@
   "sym": "Code P2: Protection against overheating of the compressor head (9 and 12 A models).",
   "cause": "Compressor, ventilation, or gas. · Model range: Carrier inverter split air conditioner — 11M series (the code appears by flashing the operation lamp/timer)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Compressor, ventilation, or gas."
   ]
  },
@@ -7147,6 +7376,7 @@
   "sym": "Code P4: Inverter compressor drive malfunction.",
   "cause": "Drive or compressor. · Model range: Carrier inverter split air conditioner — 11M series (the code appears by flashing the operation/timer light)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Drive or compressor."
   ]
  },
@@ -7154,6 +7384,7 @@
   "sym": "O2 code: The indoor unit air sensor is open.",
   "cause": "The sensor or its braid. · Model range: Fujitsu Air conditioning — Inverter circuit (codes are in the form of two HEX numbers on the remote/wire panel)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The sensor or its harness."
   ]
  },
@@ -7161,6 +7392,7 @@
   "sym": "O3 code: The indoor unit’s air sensor is locked (short).",
   "cause": "Sensitive or plexus. · Model range: Fujitsu Air conditioning — Inverter circuit (codes are in the form of two HEX numbers on the remote/wire panel)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Sensor or pigtail."
   ]
  },
@@ -7168,6 +7400,7 @@
   "sym": "O4 code: The indoor unit pipe sensor is open.",
   "cause": "Sensitive or plexus. · Model range: Fujitsu Air conditioning — Inverter circuit (codes are in the form of two HEX numbers on the remote/wire panel)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Sensor or pigtail."
   ]
  },
@@ -7175,6 +7408,7 @@
   "sym": "Code O5: The indoor unit pipe sensor is closed (short).",
   "cause": "Sensitive or plexus. · Model range: Fujitsu Air conditioning — Inverter circuit (codes are in the form of two HEX numbers on the remote/wire panel)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Sensor or pigtail."
   ]
  },
@@ -7182,6 +7416,7 @@
   "sym": "Code O6: Malfunction of the outdoor unit pipe sensor.",
   "cause": "Sensitive or plexus. · Model range: Fujitsu Air conditioning — Inverter circuit (codes are in the form of two HEX numbers on the remote/wire panel)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Sensor or pigtail."
   ]
  },
@@ -7189,6 +7424,7 @@
   "sym": "OA code: Outdoor unit air sensor malfunction.",
   "cause": "Sensitive or plexus. · Model range: Fujitsu Air conditioning — Inverter circuit (codes are in the form of two HEX numbers on the remote/wire panel)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Sensor or pigtail."
   ]
  },
@@ -7196,6 +7432,7 @@
   "sym": "OC code: Discharge sensor malfunction.",
   "cause": "Sensitive or plexus. · Model range: Fujitsu Air conditioning — Inverter circuit (codes are in the form of two HEX numbers on the remote/wire panel)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Sensor or pigtail."
   ]
  },
@@ -7203,6 +7440,7 @@
   "sym": "OE Code: High pressure or malfunction of the heat sync sensor in the outdoor unit.",
   "cause": "Pressure, sensitivity or ventilation. · Model range: Fujitsu Air conditioning — Inverter chain (codes are in the form of two HEX numbers on the remote/wire panel)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Pressure, sensor or ventilation."
   ]
  },
@@ -7210,6 +7448,7 @@
   "sym": "Code 13: The indoor unit signal is abnormal.",
   "cause": "Signal wire or panel. · Model range: Fujitsu Air conditioning — Inverter chain (codes are in the form of two HEX numbers on the remote/wire panel)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Signal wire or panel."
   ]
  },
@@ -7217,6 +7456,7 @@
   "sym": "Code 16: Malfunction of the pressure switch.",
   "cause": "Pressure or circuit switch. · Model range: Fujitsu Air conditioning — Inverter circuit (codes are in the form of two HEX numbers on the remote/wire panel)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Pressure switch or circuit."
   ]
  },
@@ -7224,6 +7464,7 @@
   "sym": "Code 17: Malfunction in the IPM module.",
   "cause": "Module or compressor. · Model range: Fujitsu air conditioning — inverter chain (codes in the form of two HEX numbers on the remote/wire panel)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "module or compressor."
   ]
  },
@@ -7231,6 +7472,7 @@
   "sym": "Code 18: Malfunction in the current sensor (CT).",
   "cause": "The sensor or circuit. · Model range: Fujitsu Air conditioning — Inverter circuit (codes in the form of two HEX numbers on the remote/wire panel)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Sensor or circuit."
   ]
  },
@@ -7238,6 +7480,7 @@
   "sym": "Code 19: Malfunction in the active filter module (AFM).",
   "cause": "Module or board. · Model range: Fujitsu Air conditioning — Inverter chain (codes in the form of two HEX numbers on the remote/wireless panel)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Module or panel."
   ]
  },
@@ -7245,6 +7488,7 @@
   "sym": "Code 1D: Two-way valve sensor malfunction.",
   "cause": "Sensor or LED. · Model range: Fujitsu Air conditioning — Inverter circuit (codes are in the form of two HEX numbers on the remote/wire panel)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Sensor or valve."
   ]
  },
@@ -7252,6 +7496,7 @@
   "sym": "Code 1E: Expansion valve (EEV) malfunction.",
   "cause": "The valve or its coil. · Model range: Fujitsu Air conditioning — Inverter circuit (codes are in the form of two HEX numbers on the remote/wire panel)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Valve or its coil."
   ]
  },
@@ -7259,6 +7504,7 @@
   "sym": "Code 1F: Error connecting indoor units.",
   "cause": "Set up addresses or delivery. · Model range: Fujitsu Air conditioning — Inverter circuit (codes in the form of two HEX digits on the remote/wire panel)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Address or connection setting."
   ]
  },
@@ -7266,6 +7512,7 @@
   "sym": "Code 25: Malfunction in the PFC circuit.",
   "cause": "Board or components. · Model range: Fujitsu Air conditioning — Inverter circuit (codes are in the form of two HEX numbers on the remote/wire panel)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Board or components."
   ]
  },
@@ -7273,6 +7520,7 @@
   "sym": "Code 26: Error in the indoor unit signal.",
   "cause": "Signal wire or panel. · Model range: Fujitsu Air conditioning — Inverter chain (codes are in the form of two HEX numbers on the remote/wire panel)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Signal wire or panel."
   ]
  },
@@ -7280,6 +7528,7 @@
   "sym": "Code 27: Error in the indoor unit signal.",
   "cause": "Signal wire or panel. · Model range: Fujitsu Air conditioning — Inverter chain (codes are in the form of two HEX numbers on the remote/wire panel)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Signal wire or panel."
   ]
  },
@@ -7287,6 +7536,7 @@
   "sym": "Code 28: Malfunction in the internal unit temperature exchanger.",
   "cause": "The sensor or circuit. · Model range: Fujitsu Air conditioning — Inverter circuit (codes in the form of two HEX numbers on the remote/wire panel)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Sensor or circuit."
   ]
  },
@@ -7294,6 +7544,7 @@
   "sym": "Code 29: Malfunction in the temperature exchanger of the external unit (centre).",
   "cause": "The sensor or circuit. · Model range: Fujitsu Air conditioning — Inverter circuit (codes in the form of two HEX numbers on the remote/wire panel)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Sensor or circuit."
   ]
  },
@@ -7301,6 +7552,7 @@
   "sym": "Code 2A: Failed to detect the frequency of the electrical source.",
   "cause": "Nutrition circle. · Model range: Fujitsu Air conditioning — Inverter circuit (codes are in the form of two HEX numbers on the remote/wire panel)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Power supply circuit."
   ]
  },
@@ -7308,6 +7560,7 @@
   "sym": "Code 2B: High temperature of the compressor.",
   "cause": "Gas, ventilation, or compressor. · Model range: Fujitsu Air conditioning — Inverter chain (codes are in the form of two HEX numbers on the remote/wire panel)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Gas, ventilation or compressor."
   ]
  },
@@ -7315,6 +7568,7 @@
   "sym": "Code E1: Malfunction in the room temperature sensor (return air).",
   "cause": "The sensor or its connection. · Model range: Unionaire (Unionaire) split air conditioner — the code appears with the power/sleep/cooling lights flashing on the indoor unit",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "sensor or connected."
   ]
  },
@@ -7322,6 +7576,7 @@
   "sym": "Code E2: Malfunction in the evaporator sensor (indoor unit coil).",
   "cause": "The sensor or its connection. · Model range: Unionaire (Unionaire) split air conditioner — the code appears with the power/sleep/cooling lights flashing on the indoor unit",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "sensor or connected."
   ]
  },
@@ -7329,6 +7584,7 @@
   "sym": "Code E3: Malfunction in the outdoor unit sensor.",
   "cause": "The sensor or its connection. · Model range: Unionaire (Unionaire) split air conditioner — the code appears with the power/sleep/cooling lights flashing on the indoor unit",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "sensor or connected."
   ]
  },
@@ -7336,6 +7592,7 @@
   "sym": "Code E4: A malfunction that led to the compressor disconnecting.",
   "cause": "Protection of the compressor, gas or electricity. · Model range: Unionaire (Unionaire) split air conditioner - the code appears by flashing the power/sleep/cooling lights on the indoor unit",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Protection of the compressor, gas or electricity."
   ]
  },
@@ -7343,6 +7600,7 @@
   "sym": "Code E5: The evaporator does not cool at the required level.",
   "cause": "A lack of Freon, a clogged filter, a blockage in the air duct or evaporator sensor, or unstable electricity. · Model range: Unionaire (Unionaire) split air conditioner - the code appears with the power/sleep/cooling lights flashing on the indoor unit",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Freon deficiency, clogged filter, blockage in the air path, evaporator sensor, or unstable electricity."
   ]
  },
@@ -7350,6 +7608,7 @@
   "sym": "Code E1: The room sensor (return air sensor) is broken or not connected.",
   "cause": "The sensor or its connection. · Model range: Tornado (Tornado) split air conditioning - regular and inverter",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "sensor or connected."
   ]
  },
@@ -7484,6 +7743,7 @@
   "sym": "Code E1: Malfunction in the indoor unit fan (the outdoor unit lamp flashes 26 times).",
   "cause": "Motor, speed sensor, or board. · Model range: Voltas Air Conditioning — Inverter and Wi-Fi Table (SAC 183V WZJ Split / WAC 183V ADI Window)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Technical work: Inspecting the fan and panel."
   ]
  },
@@ -7491,6 +7751,7 @@
   "sym": "Code E2: The zero crossing in the indoor unit fan is abnormal (27 flashes).",
   "cause": "Detection circuit on the board or motor. · Model range: Voltas air conditioning — inverter and Wi-Fi table (SAC 183V WZJ split / WAC 183V ADI window)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Technical work: checking the motor and panel."
   ]
  },
@@ -7498,6 +7759,7 @@
   "sym": "Code E6: Communication failure: between the internal and external unit (split) or between the main board and the drive board (window).",
   "cause": "Communication wire, pigtail or panel. · Model range: Voltas air conditioning - inverter and Wi-Fi table (SAC 183V WZJ split / WAC 183V ADI window)",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The user disconnects the circuit breaker for 5 minutes and tries.",
    "If the code comes back, it will be a technician."
   ]
@@ -7506,6 +7768,7 @@
   "sym": "ee code: A malfunction in the drive’s memory chip.",
   "cause": "The drive board needs programming or changing. · Model range: Gree split air conditioning — U-Match platform and similar platforms; Some codes differ in small models.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "The drive board needs programming or changing."
   ]
  },
@@ -11856,6 +12119,7 @@
   "sym": "Code E0: A malfunction in the EEPROM settings of the internal unit",
   "cause": "The internal board is unable to read or write its saved settings (EEPROM).",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn off the air conditioner at the breaker for a minute and turn it back on, and see if the code is returned or not.",
    "If it comes back soon, the internal board needs to be replaced - certified technician."
   ]
@@ -11864,6 +12128,7 @@
   "sym": "Code E1: Communication error between the indoor and outdoor unit",
   "cause": "The indoor unit did not receive a response signal from the outdoor unit for 110 seconds, and this happened 4 times in a row. Common causes: Wrong connection, dead internal or external connector, EEV, or reactor.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "Make sure that the cable between the two units is intact and not crushed or cut.",
    "If the code comes back, use the communication cable or the two boards - a certified technician."
@@ -11873,6 +12138,7 @@
   "sym": "Code E2: Error in detecting the zero-crossing signal",
   "cause": "The board does not see the zero-crossing signal from the electricity, and this affects the timing of the parts’ operation.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, the internal board — certified technician."
   ]
@@ -11881,6 +12147,7 @@
   "sym": "Code E3: The indoor unit fan speed is out of control",
   "cause": "The indoor unit fan is not rotating at the speed the board requested.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn off the air conditioning, disconnect the electricity, and clean the filters.",
    "Make sure that nothing is blocking the path of the air or standing in the head of the shuttlecock.",
    "If the code comes back, use the fan motor or board - a certified technician."
@@ -11890,6 +12157,7 @@
   "sym": "Code E4: The room temperature sensor T1 is open or closed",
   "cause": "The room air temperature sensor (T1) has a broken or closed reading, as the air conditioner is not able to measure the temperature of the place.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, the sensor or its connector will need to be checked and changed - a certified technician."
   ]
@@ -11898,6 +12166,7 @@
   "sym": "Code E5: Cooling coil temperature sensor T2 is open or closed",
   "cause": "Indoor unit coil temperature sensor (T2) has a broken or closed reading.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, the sensor needs to be replaced - certified technician."
   ]
@@ -11906,6 +12175,7 @@
   "sym": "EC code: Freon leak detection",
   "cause": "The board found indications of a lack of Freon in the circuit.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn off the air conditioner.",
    "Do not try to supply Freon yourself and do not open any connection in the circuit.",
    "Freon and welding are the work of a certified refrigeration technician, and he is the one who detects the location of the leak."
@@ -11915,6 +12185,7 @@
   "sym": "Code E6 or Eb: Communication error between the indoor unit board and the display board",
   "cause": "Communication between the main board in the indoor unit and the display/screen board is broken.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, use the display cable or motherboard - a certified technician."
   ]
@@ -11923,6 +12194,7 @@
   "sym": "Code F0: Over-current protection",
   "cause": "The board was disconnected due to a higher than permissible current in the external unit circuit.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, a certified technician will check the compressor and external board."
   ]
@@ -11931,6 +12203,7 @@
   "sym": "Code F1: The outside air temperature sensor T4 is open or closed.",
   "cause": "The outside air temperature sensor (T4) has a broken or closed reading.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, the sensor needs to be replaced - certified technician."
   ]
@@ -11939,6 +12212,7 @@
   "sym": "Code F2: Condensing coil temperature sensor T3 is open or closed",
   "cause": "Outdoor unit coil temperature sensor (T3) has a broken or closed reading.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, the sensor needs to be replaced - certified technician."
   ]
@@ -11947,6 +12221,7 @@
   "sym": "Code F3: Compressor exhaust temperature sensor T5 is open or closed",
   "cause": "The exhaust pipe temperature sensor (T5) has a broken or closed reading.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, the sensor needs to be replaced - certified technician."
   ]
@@ -11955,6 +12230,7 @@
   "sym": "Code F4: Malfunction in the EEPROM settings of the external unit",
   "cause": "The external board is unable to read or write its saved settings.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, the external board - certified technician."
   ]
@@ -11963,6 +12239,7 @@
   "sym": "Code F5: The outdoor unit fan speed is out of control",
   "cause": "The outdoor unit fan (DC) is not rotating at the required speed.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn off the air conditioner, and see that the outdoor unit is not covered and the air conditioner is open.",
    "If the code comes back, the fan or the board - a certified technician."
   ]
@@ -11971,6 +12248,7 @@
   "sym": "Code P0: Malfunction of IPM module or IGBT surge protection",
   "cause": "The power module (IPM) in the outdoor unit disconnected due to high current.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, use the IPM module or the external board - a certified technician."
   ]
@@ -11979,6 +12257,7 @@
   "sym": "Code P1: DC voltage between P and N outside the range",
   "cause": "The board measured a DC voltage outside the permissible range (high or low voltage).",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Make sure that the house’s electricity is stable and that the breaker is not disconnected.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back with proper electricity, the external power supply is certified by a technician."
@@ -11988,6 +12267,7 @@
   "sym": "Code P2: Protection against overheating of the compressor head or IPM",
   "cause": "The temperature of the compressor or power module has exceeded the limit, so the protection is disconnected.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Clean the coil of the outdoor unit and make sure that the air around it is open.",
    "Leave the air conditioner to cool for 20 minutes and try again.",
    "If the code is repeated, a certified technician will check the charge and ventilation."
@@ -11997,6 +12277,7 @@
   "sym": "Code P4: Malfunction in the inverter compressor drive",
   "cause": "The compressor drive circuit has malfunctioned (connection, IPM, external fan, compressor, or power supply).",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, a certified technician will check the drive and compressor."
   ]
@@ -12005,6 +12286,7 @@
   "sym": "Code P1: Protection from high or low voltage",
   "cause": "The air conditioner was disconnected due to high or low voltage beyond the permissible range.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Make sure that the house’s electricity does not interrupt operation time.",
    "If the problem is recurring, a certified electrician will measure the voltage at the air conditioning point."
   ]
@@ -12013,6 +12295,7 @@
   "sym": "Code P2: Protection against overheating of the compressor head",
   "cause": "The temperature of the compressor head has exceeded the limit, so the protection is disconnected.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Clean the outdoor unit’s coil and make sure the air intake is open.",
    "Leave the air conditioner cool and try again.",
    "If the code is repeated, a certified technician will check the charge and ventilation."
@@ -12022,6 +12305,7 @@
   "sym": "Code 1-0: Short in the internal coil thermistor",
   "cause": "The internal coil temperature sensor (thermistor) reads closed (short).",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn off the air conditioner at the breaker for a minute and then turn it back on.",
    "If the code comes back, the thermistor or its connection needs to be checked and changed - a certified technician."
   ]
@@ -12030,6 +12314,7 @@
   "sym": "Code 1-1: A short in the outside air temperature thermistor",
   "cause": "The outside air temperature sensor reads closed (short).",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, the sensor needs to be replaced - certified technician."
   ]
@@ -12038,6 +12323,7 @@
   "sym": "Code 2-0: The compressor temperature is high.",
   "cause": "The compressor got too hot, and the protection disconnected it.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn off the air conditioner and let it cool for 20 minutes.",
    "Clean the outdoor unit’s coil and make sure the air intake is open.",
    "If the code is repeated, a certified technician will check the charge and ventilation."
@@ -12047,6 +12333,7 @@
   "sym": "Code 2-2: The temperature of the external unit coil is high.",
   "cause": "The external unit coil has become hotter than the permissible limit.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Clean the outer coil from dirt and paper.",
    "Make sure that there is nothing blocking the air around the unit.",
    "If the code comes back, a certified technician."
@@ -12056,6 +12343,7 @@
   "sym": "Code 2-3: The indoor unit coil temperature is high",
   "cause": "The indoor unit coil is overheated (mostly clogged filters or weak air intake).",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Clean the filters of the indoor unit.",
    "Make sure that there is nothing blocking the entrance or exit of the air.",
    "If the code comes back, a certified technician."
@@ -12065,6 +12353,7 @@
   "sym": "Code 2-4: IPM module temperature is high",
   "cause": "The power module in the outdoor unit overheated, so the protection was disconnected.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn off the air conditioner and let it cool down.",
    "Make sure that the outdoor unit is not covered and the air around it is open.",
    "If the code comes back, a certified technician will check the module and ventilation."
@@ -12074,6 +12363,7 @@
   "sym": "Code 5-0: An open circuit in the internal coil thermistor",
   "cause": "The internal coil temperature sensor has a broken reading (open circuit).",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, the thermistor needs to be replaced - certified technician."
   ]
@@ -12082,6 +12372,7 @@
   "sym": "Code 5-1: An open circuit in the outdoor air thermistor",
   "cause": "The outdoor air temperature sensor has a broken reading.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, the sensor needs to be replaced - certified technician."
   ]
@@ -12090,6 +12381,7 @@
   "sym": "Code 6-0: Increased DC current",
   "cause": "The board measured a DC current higher than what is allowed in the inverter circuit.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, use the external board or compressor - a certified technician."
   ]
@@ -12098,6 +12390,7 @@
   "sym": "Code 7-0: Increased alternating current (AC)",
   "cause": "The board measured an AC current higher than permissible.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, a certified technician will check the compressor and the cooler."
   ]
@@ -12106,6 +12399,7 @@
   "sym": "Code 9-4: Four-way valve malfunction or gas leak",
   "cause": "The code indicates a malfunction in the four-way valve or a leak in the cooling circuit.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn off the air conditioner and do not try to open any connection in the Freon circuit.",
    "A certified refrigeration technician is the one who detects the leak and repairs it."
   ]
@@ -12114,6 +12408,7 @@
   "sym": "Code 10-0: A malfunction in the EEPROM data of the external unit",
   "cause": "The external drive is unable to read its saved data.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, the external board needs to be replaced - certified technician."
   ]
@@ -12122,6 +12417,7 @@
   "sym": "Code 11-0: Outdoor unit fan rotation malfunction",
   "cause": "The outdoor unit fan is not damaged as requested.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn off the air conditioner and disconnect the electricity, and see that there is nothing standing in the head of the shuttlecock.",
    "If the code comes back, the fan or driver - a certified technician."
   ]
@@ -12130,6 +12426,7 @@
   "sym": "Code 11-2: The outdoor unit fan is locked",
   "cause": "The outdoor fan blade is locked or the motor is locked.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Disconnect the electricity and see that nothing is trapped in the vane.",
    "If the code comes back, the motor needs to be replaced - certified technician."
   ]
@@ -12138,6 +12435,7 @@
   "sym": "Code 13-0: The compressor does not turn on when running.",
   "cause": "The board tried to turn on the compressor but it did not spin.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, use the compressor or board - a certified technician."
   ]
@@ -12146,6 +12444,7 @@
   "sym": "Code 14-0: Overvoltage protection (PAM)",
   "cause": "The PAM circuit was disconnected due to a higher than permissible voltage.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Make sure that the house’s electricity is stable and that the breaker is not disconnected.",
    "If the code comes back with proper electricity, the board is a certified technician."
   ]
@@ -12154,6 +12453,7 @@
   "sym": "Code 17-0: An open communication circuit between the two units",
   "cause": "The serial communication line between the internal and external units is broken.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "Make sure that the cable between the two units is intact and not broken.",
    "If the code comes back, use the communication cable or the two boards - a certified technician."
@@ -12163,6 +12463,7 @@
   "sym": "Code 18-1: Incorrect connection in the communication line",
   "cause": "The communication wires between the two units are connected incorrectly, so the signal does not communicate correctly.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Do not do any reconnection yourself - the electricity in this line is not simple.",
    "A certified technician reviews the wiring arrangement on both ends."
   ]
@@ -12171,6 +12472,7 @@
   "sym": "Code 19-0: Malfunction in the indoor unit fan",
   "cause": "The indoor unit fan has a malfunction (speed or rotation).",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn off the air conditioning, disconnect the electricity, and clean the filters.",
    "If the code comes back, use the fan motor or board - a certified technician."
   ]
@@ -12179,6 +12481,7 @@
   "sym": "Code 20-0: A malfunction in the EEPROM data of the internal unit",
   "cause": "The internal board is unable to read its saved data.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, the internal board needs to be replaced - certified technician."
   ]
@@ -12187,6 +12490,7 @@
   "sym": "Code 26-1: Malfunction in the room temperature thermistor",
   "cause": "The room temperature sensor in the indoor unit reads incorrectly.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, the sensor needs to be replaced - certified technician."
   ]
@@ -12195,6 +12499,7 @@
   "sym": "Code 28-2: The front panel or filter is not closed correctly.",
   "cause": "The front panel or filter mesh is not in place correctly.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn off the air conditioner and disconnect the electricity.",
    "Install the filter and front panel in place and press them until they lock.",
    "If the code is returned, the technician will review the panel hinges."
@@ -12204,6 +12509,7 @@
   "sym": "Code EH 00 or EH 0A: Internal board memory (EEPROM) malfunction",
   "cause": "The memory chip on the internal unit board is dead.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, the internal unit board needs to be replaced - certified technician."
   ]
@@ -12212,6 +12518,7 @@
   "sym": "Code EL 01: Communication error between the indoor and outdoor unit",
   "cause": "The signal between the two units is not received.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "Make sure that the cable between the two units is intact and not broken.",
    "If the code comes back, use the cable or one of the two boards - a certified technician."
@@ -12221,6 +12528,7 @@
   "sym": "EH Code 02: Error in communication with the indoor unit’s port",
   "cause": "There is a problem with the internal communication in the indoor unit’s port.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, the internal board needs to be checked and changed - a certified technician."
   ]
@@ -12229,6 +12537,7 @@
   "sym": "EC Code 51: External board memory (EEPROM) malfunction",
   "cause": "The memory chip on the external unit board is dead.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, the external unit board needs to be replaced - certified technician."
   ]
@@ -12237,6 +12546,7 @@
   "sym": "EC Code 52: Malfunction in the outdoor unit’s piping sensor",
   "cause": "The piping temperature sensor in the outdoor unit reads incorrectly.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, the sensor or pipe installation needs to be checked by a certified technician."
   ]
@@ -12245,6 +12555,7 @@
   "sym": "EC Code 53: Malfunction in the sensor behind the condenser",
   "cause": "The temperature sensor behind the condenser reads incorrectly, and the condenser is often dirty.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Clean the external condenser from dirt and paper.",
    "If the code comes back after cleaning, the sensor needs to be replaced - certified technician."
   ]
@@ -12253,6 +12564,7 @@
   "sym": "Code EH 60: Malfunction in the room temperature sensor",
   "cause": "The room temperature sensor in the indoor unit reads incorrectly or is not in place.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, the sensor needs to be installed or changed - a certified technician."
   ]
@@ -12261,6 +12573,7 @@
   "sym": "Code EH 61: Malfunction in the internal evaporator sensor",
   "cause": "The evaporator temperature sensor in the indoor unit reads incorrectly, and for hours the cause may be a lack of Freon charge.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, a certified technician will check the sensor and the Freon charge."
   ]
@@ -12269,6 +12582,7 @@
   "sym": "Code EH 03: The indoor unit fan is not working normally.",
   "cause": "The indoor unit fan is not damaged as required.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn off the air conditioning, disconnect the electricity, and clean the filters.",
    "Make sure that nothing is blocking the path of the air.",
    "If the code comes back, either the condenser or the motor - a certified technician."
@@ -12278,6 +12592,7 @@
   "sym": "EC Code 07: The outdoor unit fan is not working normally",
   "cause": "The outdoor unit fan is not damaged as required.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn off the air conditioner, and see that there is nothing standing in the head of the shuttlecock.",
    "If the code comes back, use the motor condenser or motor - a certified technician."
   ]
@@ -12286,6 +12601,7 @@
   "sym": "Code EH 30 or EH 31: Protection from low or high voltage on the fan",
   "cause": "The board disconnected the fan because the electrical voltage went out or went out of range.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Make sure that the house’s electricity is stable.",
    "If the problem recurs, install a voltage stabilizer for the unit - a certified electrician."
   ]
@@ -12294,6 +12610,7 @@
   "sym": "Code PC 10 or PC 11: Protection against low or high electrical voltage",
   "cause": "The air conditioner is disconnected to protect itself from unstable electrical voltage.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Make sure that the house’s electricity is stable.",
    "If the problem is recurring, install a voltage stabilizer for the unit - a certified electrician."
   ]
@@ -12302,6 +12619,7 @@
   "sym": "EL code 0C: Freon leak.",
   "cause": "The refrigerator showed signs of a lack of Freon charge.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn off the air conditioner and do not try to open any connection in the cooling circuit.",
    "A certified refrigeration technician is the one who detects the location of the leak and adjusts the charge."
   ]
@@ -12310,6 +12628,7 @@
   "sym": "PC Code 02: High temperature protection for the compressor",
   "cause": "The compressor overheated, so the protection disconnected it.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Clean the external condenser and make sure the air intake is open.",
    "Leave the air conditioner to cool for 20 minutes and try again.",
    "If the code is repeated, a certified technician will examine the shipment."
@@ -12319,6 +12638,7 @@
   "sym": "PC Code 03: Overpressure Protection",
   "cause": "High refrigeration circuit pressure, most likely clogged or very dirty condenser.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Clean the external condenser from the dirt.",
    "Make sure that there is nothing blocking the air around the unit.",
    "If the code comes back, a certified refrigeration technician."
@@ -12328,6 +12648,7 @@
   "sym": "PC Code 42: Compressor rectification error (start-up)",
   "cause": "The compressor does not start rotating correctly, and the reason is most likely in the start-up circuit.",
   "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, operate the capacitor or compressor - a certified technician."
   ]
