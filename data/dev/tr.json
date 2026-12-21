@@ -13913,5 +13913,52 @@
    "Çamaşır makinesi normal çalışıyorsa, hepsi bu. Başka bir kod görünürse kodlar sayfasında anlamını arayın.",
    "Bu kodlar sürekli olarak geri geliyorsa, çamaşır makinesini kullanmayın ve bakım çağırın; tekrarlanması gerçek bir elektronik arıza anlamına gelir."
   ]
+ },
+ "4c436b5d17": {
+  "sym": "Zanussi bulaşık makinesindeki i40, i43 ve i44 kodları: Su seviye sensörü",
+  "cause": "Bu kodlar, çamaşır makinesinin içindeki basınç sensöründe ve su seviyesi kontrolünde olası bir arızayı gösterir. Bazen alerjenin kendisinden değil, lavabodaki aşırı köpükten veya yemek artıklarından kaynaklanır.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çamaşır makinesinin fişini çekin, yaklaşık 5 dakika bekleyin, ardından tekrar takın veya şalterden gücü kapatın.",
+   "Filtreleri ve lavabo alanını kontrol edin: köpük, yemek artıkları veya tortular.",
+   "Tüm filtreleri iyice temizleyin ve tanktaki köpüğü giderin.",
+   "Elektriği geri yükleyin, uygun bir program seçin ve bir döngü başlatın.",
+   "Adet dönemi normal ilerlerse sorun çözülmüştür. Kod geri gelirse bakımı arayın; sensörün veya su seviyesi devresinin bir teknisyene ihtiyacı var."
+  ]
+ },
+ "076169060f": {
+  "sym": "Zanussi bulaşık makinesinde i50, i5A, i5B, i5C ve i5D kodları: Yıkama motoru",
+  "cause": "i50 ailesinin tamamı, yıkama motorunda veya pompasında bir kusur anlamına gelir - çamaşır makinesi yıkama yapmaz. Pompa yolunu tıkayan köpük veya kalıntı da olabilir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çamaşır makinesinin gücünü kaynağından kapatın, yaklaşık bir dakika bekleyin ve ardından tekrar açın.",
+   "Filtreleri ve tankı kontrol edin: köpük veya yemek artıkları.",
+   "Tüm filtreleri temizleyin ve tanktaki köpüğü giderin.",
+   "Uygun bir program çalıştırın. Eğer normal çalışıyorsa, bu kadar.",
+   "Kod geri gelirse, çamaşır makinesini kullanmayın ve bakım çağırın; motor veya pompanın bir teknisyene ihtiyacı vardır."
+  ]
+ },
+ "0812f2294e": {
+  "sym": "Zanussi bulaşık makinesinde i60, i61, i69 ve i6C kodları: suyun sıcaklığında sorun",
+  "cause": "i60 ailesi, çamaşır makinesinin içindeki suyun sıcaklığında sorun olduğu anlamına gelir: giriş suyu çok sıcak veya sıcaklık sensörü aşırı ısınmış veya ısıtmada sorun var.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Bağlantı noktasında giriş suyunun 60 dereceden daha sıcak olmamasına dikkat edin — çok fazla ısı tozun enzimlerine zarar verir ve yıkama zayıflar.",
+   "Çamaşır makinesinin fişini çekin ve filtreleri ve küveti kontrol edin: köpük veya yemek artıkları.",
+   "Filtreleri temizleyin, köpüğü çıkarın, gücü tekrar sağlayın ve bir program çalıştırın.",
+   "Kod tekrar gelirse bakımı arayın; sıcaklık sensörünün veya ısıtıcının bir teknisyene ihtiyacı var."
+  ]
+ },
+ "7ae1cfcd43": {
+  "sym": "Zanussi bulaşık makinesinde iF0, iFo ve iF1 kodları: su seviyesinde bir sorun",
+  "cause": "iF0 veya iF1, bulaşık makinesinin içindeki su seviyesinde bir sorun olduğu anlamına gelir - yeterli su yok ve düzgün şekilde tahliye edilmiyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çamaşır makinesinin elektrik fişini çekin.",
+   "Filtreleri ve tankı kontrol edin: köpük veya yemek artıkları tıkalı.",
+   "Tüm filtreleri temizleyin ve tanktaki köpüğü giderin.",
+   "Gücü geri yükleyin ve bir programı çalıştırın. Normal yürürse sorun çözülür.",
+   "Sorunun devam etmesi durumunda yetkili servis teknisyenine başvurmalısınız."
+  ]
  }
 }

@@ -13911,5 +13911,52 @@
    "Si la lavadora funciona normalmente, eso es todo. Si aparece otro código, busque su significado en la página de códigos.",
    "Si estos códigos aparecen constantemente, no utilice la lavadora y llame al mantenimiento; la repetición significa un mal funcionamiento electrónico real."
   ]
+ },
+ "4c436b5d17": {
+  "sym": "Códigos i40, i43 e i44 en el lavavajillas Zanussi: Sensor de nivel de agua",
+  "cause": "Estos códigos indican un posible mal funcionamiento en el sensor de presión y el control de nivel de agua dentro de la lavadora. A veces proviene del exceso de espuma o de restos de comida en el fregadero, no del alérgeno en sí.",
+  "steps": [
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe el enchufe de la lavadora, espere unos 5 minutos y luego vuelva a enchufarlo o apague el interruptor.",
+   "Revisar los filtros y la zona del fregadero: espuma, restos de comida o depósitos.",
+   "Limpie todos los filtros a fondo y elimine la espuma del tanque.",
+   "Restablecer la electricidad, elegir un programa adecuado e iniciar un ciclo.",
+   "Si el período transcurre normalmente, el problema está resuelto. Si el código vuelve, llame a mantenimiento: el sensor o el circuito de nivel de agua necesita un técnico."
+  ]
+ },
+ "076169060f": {
+  "sym": "Códigos i50, i5A, i5B, i5C e i5D en el lavavajillas Zanussi: Motor de lavado",
+  "cause": "Toda la familia i50 significa un defecto en el motor de lavado o en su bomba: la lavadora no lava. También puede haber espuma o residuos bloqueando el recorrido de la bomba.",
+  "steps": [
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague la lavadora en la fuente, espere aproximadamente un minuto y luego vuelva a encenderla.",
+   "Revisar filtros y depósito: espuma o restos de comida.",
+   "Limpie todos los filtros y retire la espuma del tanque.",
+   "Ejecute un programa adecuado. Si funciona normalmente, eso es todo.",
+   "Si vuelve a aparecer el código, no utilice la lavadora y llame a mantenimiento: el motor o la bomba necesitan un técnico."
+  ]
+ },
+ "0812f2294e": {
+  "sym": "Códigos i60, i61, i69 e i6C en el lavavajillas Zanussi: un problema con la temperatura del agua",
+  "cause": "La familia i60 significa un problema con la temperatura del agua dentro de la lavadora: el agua de entrada está demasiado caliente, o el sensor de temperatura está sobrecalentado, o un problema con la calefacción.",
+  "steps": [
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Asegúrese de que el agua de entrada no esté a más de 60 grados en el punto de conexión; demasiado calor daña las enzimas del polvo y el lavado se debilita.",
+   "Desenchufe la lavadora y revise los filtros y la tina: espuma o restos de comida.",
+   "Limpie los filtros, retire la espuma, restablezca la energía y ejecute un programa.",
+   "Si vuelve a aparecer el código, llame a mantenimiento: el sensor de temperatura o el calentador necesita un técnico."
+  ]
+ },
+ "7ae1cfcd43": {
+  "sym": "Códigos iF0, iFo e iF1 en el lavavajillas Zanussi: un problema con el nivel del agua",
+  "cause": "iF0 o iF1 significa un problema con el nivel del agua dentro del lavavajillas: no hay suficiente agua y no drena correctamente.",
+  "steps": [
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desconecte el enchufe eléctrico de la lavadora.",
+   "Revisar los filtros y el depósito: espuma o restos de comida obstruidos.",
+   "Limpie todos los filtros y retire la espuma del tanque.",
+   "Restaure la energía y ejecute un programa. Si camina con normalidad el problema está solucionado.",
+   "Si el problema persiste deberá visitar a un técnico de un servicio autorizado."
+  ]
  }
 }

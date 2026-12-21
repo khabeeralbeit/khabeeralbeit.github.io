@@ -13913,5 +13913,52 @@
    "If the washing machine operates normally, that's it. If another code appears, look for its meaning on the codes page.",
    "If these codes come back constantly, do not use the washing machine and call maintenance — repetition means a real electronic malfunction."
   ]
+ },
+ "4c436b5d17": {
+  "sym": "Codes i40, i43, and i44 in the Zanussi dishwasher: Water level sensor",
+  "cause": "These codes indicate a possible malfunction in the pressure sensor and water level control inside the washing machine. Sometimes it comes from excess foam or leftover food in the sink, not from the allergen itself.",
+  "steps": [
+   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the washing machine plug, wait about 5 minutes, then put it back in - or turn off the power at the breaker.",
+   "Check the filters and the sink area: foam, food residue, or deposits.",
+   "Clean all filters thoroughly, and remove any foam from the tank.",
+   "Restore the electricity, choose a suitable program and start a cycle.",
+   "If the period proceeds normally, the problem is solved. If the code comes back, call maintenance - the sensor or water level circuit needs a technician."
+  ]
+ },
+ "076169060f": {
+  "sym": "i50, i5A, i5B, i5C and i5D codes in the Zanussi dishwasher: Washing motor",
+  "cause": "The entire i50 family means a defect in the washing motor or its pump - the washing machine does not wash. There may also be foam or residue blocking the pump path.",
+  "steps": [
+   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn off the power of the washing machine at the source, wait about a minute, and then turn it back on.",
+   "Check the filters and tank: foam or food residue.",
+   "Clean all filters, and remove foam from the tank.",
+   "Run a suitable program. If it works normally, that's it.",
+   "If the code comes back, do not use the washing machine and call maintenance - the motor or pump needs a technician."
+  ]
+ },
+ "0812f2294e": {
+  "sym": "i60, i61, i69, and i6C codes in the Zanussi dishwasher: a problem with the temperature of the water",
+  "cause": "The i60 family means a problem with the temperature of the water inside the washing machine: the inlet water is too hot, or the temperature sensor is overheated, or a problem with heating.",
+  "steps": [
+   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Make sure that the inlet water is not hotter than 60 degrees at the connection point — too much heat harms the powder’s enzymes and the wash becomes weak.",
+   "Unplug the washing machine, and check the filters and tub: foam or food residue.",
+   "Clean the filters, remove the foam, restore the power, and run a program.",
+   "If the code comes back, call maintenance - the temperature sensor or heater needs a technician."
+  ]
+ },
+ "7ae1cfcd43": {
+  "sym": "iF0, iFo and iF1 codes in the Zanussi dishwasher: a problem with the water level",
+  "cause": "iF0 or iF1 means a problem with the water level inside the dishwasher - not enough water and not draining properly.",
+  "steps": [
+   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Disconnect the washing machine’s electrical plug.",
+   "Check the filters and tank: foam or food residues clogged.",
+   "Clean all filters and remove foam from the tank.",
+   "Restore the power and run a program. If he walks normally, the problem is solved.",
+   "If the problem persists, you must visit a technician from an authorized service."
+  ]
  }
 }
