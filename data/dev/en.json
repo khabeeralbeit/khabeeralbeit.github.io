@@ -7442,7 +7442,7 @@
  },
  "d0e9bf2cc5": {
   "sym": "Code E8: The washing machine does not draw water.",
-  "cause": "Stopcock, inlet valve, inlet filter, or plate. · Model range: Grundig washing machines - from the Arçelik/Beko group, the codes are expected to match them (E27 and E84 I found them in the Turkish source, but I did not add them)",
+  "cause": "Stop valve, inlet valve, inlet filter, or plate. · Model range: Grundig washing machines - from the Arçelik/Beko group, the codes are expected to match them (E27 and E84 I found them in the Turkish source, but I did not add them)",
   "steps": [
    "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Control valve, inlet valve, inlet filter, or plate."
@@ -7963,7 +7963,7 @@
   "sym": "IE code: problem entering water.",
   "cause": "The inlet hose is clogged, dead or frozen, or the water is cut off. · Model range: 665 models (Kenmore/Elite)",
   "steps": [
-   "Make sure that the inlet hose is not clogged, stiff or frozen, and that the water is running and the stopcock is open."
+   "Make sure that the inlet hose is not clogged, stiff or frozen, and that the water is running and the stop valve is open."
   ]
  },
  "dab2d1dff9": {
@@ -8187,7 +8187,7 @@
   "sym": "Code E4: Water is not entering or entering slowly.",
   "cause": "The inlet hose is stiff or clogged, the valve strainer is calcified, the valve is blocked/the water is cut off, or the water pressure is low. · Model range: Haier dishwashers",
   "steps": [
-   "Adjust the inlet hose, unscrew the hose from the stopcock and clean the strainer with a brush. Open the stopcock counterclockwise, making sure there is water and sufficient pressure (500ml in approximately 7 seconds)."
+   "Adjust the inlet hose, unscrew the hose from the stop valve and clean the strainer with a brush. Open the stop valve counterclockwise, making sure there is water and sufficient pressure (500ml in approximately 7 seconds)."
   ]
  },
  "168ca96324": {
@@ -8297,7 +8297,7 @@
   "sym": "Code E14: The water protection system has operated: a malfunction in the filling system or in the water source.",
   "cause": "A malfunction in the filling system or the water is not entering correctly. · Model range: Siemens dishwashers with numbers E",
   "steps": [
-   "Make sure that water enters, that the corner stopcock is open enough, and that the hose is not dead.",
+   "Make sure that water enters, that the corner stop valve is open enough, and that the hose is not dead.",
    "If repeated, maintenance."
   ]
  },
