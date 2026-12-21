@@ -120,6 +120,7 @@
   "sym": "Fritöz hiç açılmıyor",
   "cause": "Fiş prize tam oturmamış, ya da aynı prizde çok fazla cihaz var, ya da çekmece tam kapanmamış. Bazı modellerde ısıtıcıyı ve fanı kesen bir çekmece sensörü var.",
   "steps": [
+   "Temizlemeden önce airfryer'ın fişini çekin, sepeti çıkarmadan veya sıcak bir parçaya dokunmadan önce tamamen soğumasını bekleyin, sıcak yağa asla su dökmeyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Fişin prize tam oturduğunu kontrol edin.",
    "Aynı prizdeki diğer cihazları çıkarın ya da başka bir priz deneyin.",
    "Çekmeceyi tam kapatın. Çekmece sensörlü modellerde açık çekmece ısıyı ve fanı keser.",
@@ -131,6 +132,7 @@
   "sym": "Fritöz yanıyor ama ısıtmıyor",
   "cause": "Sıcaklık 40 °C veya altına ayarlı, ya da tava veya çekmece yerine oturmamış ve tava sensörü ısıtıcıyı kapalı tutuyor, ya da ısıtıcının kendisi arızalı.",
   "steps": [
+   "Temizlemeden önce airfryer'ın fişini çekin, sepeti çıkarmadan veya sıcak bir parçaya dokunmadan önce tamamen soğumasını bekleyin, sıcak yağa asla su dökmeyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Sıcaklığı 40 °C'nin üzerine çıkarın.",
    "Tavayı çıkarıp tam kapanana kadar yeniden yerleştirin.",
    "Tavanın plastik kenarlarına bakın: çatlak ya da kırık varsa tava sensörü çalışmaz.",
@@ -142,6 +144,7 @@
   "sym": "Ütü buhar vermiyor",
   "cause": "Su haznesi boş, ya da ütü sıcaklığa ulaşmamış, ya da termostat düşük bir kademede (tek nokta veya SYNTH) ve buhar kapalı.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce ütünün fişini çekin, sıcakken içine su koymayın, fişe takılıyken ütüyü kıyafetlerin üzerinde veya tabanı üzerinde bırakmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Su haznesini doldurun.",
    "Sıcaklık ışığı sönene kadar bekleyin; o zaman ütü buhar vermeye hazırdır. OptimalTemp modellerde hazır olduğunda ışık yanık kalır.",
    "Termostatı iki veya üç noktaya ya da LINEN'e alın ve sapın üstündeki buhar anahtarını açın.",
@@ -152,6 +155,7 @@
   "sym": "Ütü ısınmıyor",
   "cause": "Ütü otomatik kapanmaya geçmiş, ya da sıcaklık ayarlı değil, ya da kablo veya prizde sorun var, ya da voltaj anahtarı şebeke voltajından farklı bir konumda.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce ütünün fişini çekin, sıcakken içine su koymayın, fişe takılıyken ütüyü kıyafetlerin üzerinde veya tabanı üzerinde bırakmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Ütüyü hareket ettirin veya açma/kapama tuşuna basın. Ütü 30 saniyeden uzun süre yatık bırakılırsa ya da 8 dakikadan uzun süre topuğu üzerinde durursa kendiliğinden kapanır.",
    "Termostatı kumaşın derecesine alın ve iki üç dakika bekleyin.",
    "Kabloyu, fişi ve prizi kontrol edin.",
@@ -195,6 +199,7 @@
   "sym": "Su ısıtıcısı açılmıyor, ışığı da yanmıyor",
   "cause": "Fiş ya da priz, susuz çalışma koruması devreye girmiş, ya da tabanda kireç var.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce su ısıtıcısının fişini çekin, fişe takılıyken kapağını açmayın ve su doldurmayın, kaynar su taşmasın diye maksimum çizgisini geçmeyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Fişin tam takılı ve prizin çalıştığını kontrol edin.",
    "Isıtıcıyı tabandan kaldırın, soğuk suyla doldurup geri koyun. Susuz çalışma koruması kaldırıp doldurunca kendiliğinden sıfırlanır; su azalınca ya da bitince devreye girer.",
    "Kireç çözün: yumuşak suda üç ayda bir, sert suda ayda bir. Etiketine uyarak herhangi bir kireç çözücü ya da seyreltilmiş beyaz sirke kullanın.",
@@ -205,6 +210,7 @@
   "sym": "Blender hiç çalışmıyor",
   "cause": "Hazne yerine kilitlenmemiş ve emniyet kilidi açık, ya da fiş takılı değil, ya da kapak kapanmamış, ya da düğme OFF'ta değil.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce blenderin fişini çekin, fişe takılıyken elinizi veya bir aleti haznenin içine sokmayın — bıçak keskindir ve hızlı döner; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Hazneyi (veya doğrayıcıyı ya da öğütücüyü) bir klik sesi duyana kadar sonuna kadar saat yönünde çevirin. Emniyet kilidi kilitli değilse blender çalışmaz.",
    "Kapağın iki yanındaki klipslerin kilitli olduğunu kontrol edin (HR2037/50 ve HR2038/20 modellerinde).",
    "Düğmeyi önce OFF'a alın, sonra istediğiniz programa çevirin.",
@@ -215,6 +221,7 @@
   "sym": "Blender çalışırken kendiliğinden duruyor",
   "cause": "Karışım ağır olduğu veya süre uzun olduğu için aşırı ısınma koruması devreye girdi.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce blenderin fişini çekin, fişe takılıyken elinizi veya bir aleti haznenin içine sokmayın — bıçak keskindir ve hızlı döner; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Blenderin fişini çekin ve oda sıcaklığında soğumaya bırakın.",
    "Yeniden takıp çalıştırın.",
    "Durduğunda koku varsa bu korumanın normal etkisidir; cihaz sağlamdır.",
@@ -244,6 +251,7 @@
   "sym": "Ekranda çizgiler (---) var ve fritöz çalışmıyor",
   "cause": "Fritöz yazılım güncellemesi yapıyor. Birkaç dakika sürer ve bu sırada cihaz kullanılamaz.",
   "steps": [
+   "Temizlemeden önce airfryer'ın fişini çekin, sepeti çıkarmadan veya sıcak bir parçaya dokunmadan önce tamamen soğumasını bekleyin, sıcak yağa asla su dökmeyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Güncellemenin bitmesini bekleyin ve fişi çekmeyin.",
    "Çizgiler uzun süre kalırsa fişi çekip yeniden takarak sıfırlayın.",
    "Güncelleme hiç bitmiyorsa servis gerekir."
@@ -253,6 +261,7 @@
   "sym": "Hata E10: iç sıcaklık çok yüksek",
   "cause": "Havalandırma delikleri tıkalı ya da fritöz duvara çok yakın, bu yüzden iç sıcaklık sınırı aştı.",
   "steps": [
+   "Temizlemeden önce airfryer'ın fişini çekin, sepeti çıkarmadan veya sıcak bir parçaya dokunmadan önce tamamen soğumasını bekleyin, sıcak yağa asla su dökmeyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kapatın ve soğumasını bekleyin.",
    "Havalandırma deliklerini kontrol edip tıkayan ne varsa temizleyin.",
    "Deliklerin çevresinde en az 15 cm boşluk bırakın, deliklerle duvar arasına bir şey koymayın.",
@@ -263,6 +272,7 @@
   "sym": "Hata E1 veya E2: cihaz çok soğuk",
   "cause": "Fritöz soğuk bir yerde saklanmış, kendi sıcaklığı çok düşük.",
   "steps": [
+   "Temizlemeden önce airfryer'ın fişini çekin, sepeti çıkarmadan veya sıcak bir parçaya dokunmadan önce tamamen soğumasını bekleyin, sıcak yağa asla su dökmeyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Fişi çekin ve 30 dakika bekleyin.",
    "Soğuk bir yerde durduysa fişe takmadan önce en az 15 dakika oda sıcaklığına gelmesini bekleyin.",
    "Buna rağmen kod duruyorsa servis gerekir."
@@ -272,6 +282,7 @@
   "sym": "Hata E11: şebeke voltajı yanlış",
   "cause": "Cihaz nominal voltajından farklı bir voltajda çalışıyor ya da aynı prizde çok fazla cihaz var.",
   "steps": [
+   "Temizlemeden önce airfryer'ın fişini çekin, sepeti çıkarmadan veya sıcak bir parçaya dokunmadan önce tamamen soğumasını bekleyin, sıcak yağa asla su dökmeyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Fişi çekip yeniden takın.",
    "Başka bir priz deneyin.",
    "Aynı prizdeki diğer cihazları çıkarın."
@@ -281,6 +292,7 @@
   "sym": "Ütü kırışıklığı almıyor",
   "cause": "Sıcaklık kumaş için düşük, ya da buhar kullanılmıyor, ya da ütü kumaşa bastırılmadan tutuluyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce ütünün fişini çekin, sıcakken içine su koymayın, fişe takılıyken ütüyü kıyafetlerin üzerinde veya tabanı üzerinde bırakmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Sıcaklığı kumaşa göre ayarlayın. İpek, yün, pamuk ve keten daha fazla buhar ister.",
    "Ütülerken sapın altındaki buhar tuşuna basılı tutun, durduğunuzda bırakın.",
    "Dikey ütülemede tabanı kumaşa bastırın ve diğer elinizle kumaşı gerdirin."
@@ -341,6 +353,7 @@
   "sym": "Su ısıtıcısının tabanında su ya da yoğuşma",
   "cause": "Tabanda birkaç damla normaldir ve silinir. Yoğuşma artıp tabanda birikiyorsa ısıtıcı sızdırıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce su ısıtıcısının fişini çekin, fişe takılıyken kapağını açmayın ve su doldurmayın, kaynar su taşmasın diye maksimum çizgisini geçmeyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Damları yumuşak bir bezle ya da kâğıtla silin.",
    "Su tekrar geliyorsa ve birkaç damladan fazlaysa ısıtıcı sızdırıyor. Bu evde yapılacak bir onarım değil: servise başvurun.",
    "Isıtıcıyı ıslak taban üzerine koymayın ve tabanı suya batırmayın."
@@ -350,6 +363,7 @@
   "sym": "Hazne alttan sızdırıyor",
   "cause": "Sızdırmazlık halkası bıçak ünitesine doğru takılmamış, ya da çatlamış, ya da bulaşık makinesinde sertleşmiş.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce blenderin fişini çekin, fişe takılıyken elinizi veya bir aleti haznenin içine sokmayın — bıçak keskindir ve hızlı döner; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Blenderi kapatın ve hazneyi boşaltın.",
    "Bıçak ünitesini çıkarın.",
    "Sızdırmazlık halkasını bıçak ünitesine takın.",
@@ -425,6 +439,7 @@
   "sym": "Su ısıtıcısı kaynamak için uzun sürüyor",
   "cause": "İçindeki rezistans kireçle kaplanmış.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce su ısıtıcısının fişini çekin, fişe takılıyken kapağını açmayın ve su doldurmayın, kaynar su taşmasın diye maksimum çizgisini geçmeyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Maksimum seviyenin dörtte üçüne kadar doldurup kaynatın.",
    "Kapanınca beyaz sirkeyi (%8 asetik asit) maksimum seviyeye kadar ekleyin.",
    "Bir gece bekletin.",
@@ -437,6 +452,7 @@
   "sym": "Ütü kumaşa su veya kahverengi leke bırakıyor",
   "cause": "Ütünün içinde kireç var; kahverengi su ve leke olarak çıkıyor ve buharı azaltıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce ütünün fişini çekin, sıcakken içine su koymayın, fişe takılıyken ütüyü kıyafetlerin üzerinde veya tabanı üzerinde bırakmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Su haznesini doldurup ütüyü açın (ayarlı modellerde: en yüksek sıcaklık ve buhar kapalı).",
    "Sıcaklık ışığı sönünce fişi çekin ve ütüyü lavabonun üzerinde yatay tutun.",
    "Calc-Clean'i düğme veya seçiciyle çalıştırın (modele göre değişir; gerekirse basılı tutun).",
@@ -448,6 +464,7 @@
   "sym": "Ütü tabandan damlatıyor",
   "cause": "Kireç çözme gerekiyor (Calc-Clean ışığı yanıyor veya yanıp sönüyor), ya da buhar jeneratörlü ütülerde hortumda buhar yoğuşmuş, ya da hazneye parfümlü su konmuş.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce ütünün fişini çekin, sıcakken içine su koymayın, fişe takılıyken ütüyü kıyafetlerin üzerinde veya tabanı üzerinde bırakmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Calc-Clean ışığı yanıyor veya yanıp sönüyorsa kireç çözme döngüsünü yapın.",
    "Buhar jeneratörlü ütülerde, bir süre kullanılmadıysa ütüyü kumaştan uzak tutup su yerine buhar gelene kadar buhar tuşuna basın.",
    "Normal musluk suyu kullanın. Parfümlü veya kokulu su kireç yapar ve buharı tıkar.",
@@ -623,6 +640,7 @@
   "sym": "Su ısıtıcısının içinde küçük lekeler",
   "cause": "Minerali yüksek sudan rezistansa kireç. Zararsızdır ama ısıtıcının performansını düşürür.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce su ısıtıcısının fişini çekin, fişe takılıyken kapağını açmayın ve su doldurmayın, kaynar su taşmasın diye maksimum çizgisini geçmeyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Etiketine uyarak herhangi bir kireç çözücü (sıvı, toz veya tablet) kullanın.",
    "Ya da sirkeyle: dörtte üçe kadar doldurup kaynatın, kapanınca maksimum seviyeye kadar beyaz sirke (%8) ekleyin, bir gece bekletin, durulayın, temiz su kaynatıp yeniden durulayın.",
    "Sirke kokusunu sevmiyorsanız sitrik asit kullanın.",
@@ -633,6 +651,7 @@
   "sym": "Kireç filtresi tıkalı",
   "cause": "Filtrede birikmiş kireç ve tuzlar, özellikle suyun sert olduğu yerlerde.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce su ısıtıcısının fişini çekin, fişe takılıyken kapağını açmayın ve su doldurmayın, kaynar su taşmasın diye maksimum çizgisini geçmeyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Filtreyi çıkarıp musluk altında yumuşak naylon fırçayla yıkayın.",
    "Kireç çözme döngüsünü çalıştırırken ısıtıcının içinde bırakabilirsiniz.",
    "Kireci tutan tel örgü de musluk altında yıkanır.",
@@ -643,6 +662,7 @@
   "sym": "Blenderden garip koku veya biraz duman",
   "cause": "Yeni cihaz ilk kullanımlarda koku verir, ya da sert malzemelerle uzun çalışma motoru aşırı ısıtmıştır.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce blenderin fişini çekin, fişe takılıyken elinizi veya bir aleti haznenin içine sokmayın — bıçak keskindir ve hızlı döner; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Yeni cihazda koku normaldir ve birkaç kullanımdan sonra geçer.",
    "Koku veya duman çalışırken ortaya çıktıysa blenderi hemen kapatın ve 60 dakika soğutun.",
    "Daha küçük miktarlar ve daha kısa çalışmalar kullanın, çok sert malzemelerden uzak durun.",
@@ -690,6 +710,7 @@
   "sym": "Fritözden beyaz duman çıkıyor",
   "cause": "Çok yağlı yiyecek ve tavanın tabanında biriken yağ. Beyaz duman cihaza da yemeğe de zarar vermez.",
   "steps": [
+   "Temizlemeden önce airfryer'ın fişini çekin, sepeti çıkarmadan veya sıcak bir parçaya dokunmadan önce tamamen soğumasını bekleyin, sıcak yağa asla su dökmeyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Pişirmeyi durdurun ve fazla yağı kâğıt havluyla alın ya da dökün.",
    "Pişirmeye devam edin.",
    "Yağlı yemekleri sık pişiriyorsanız modele göre sıçrama kapağı, atıştırmalık kapağı ya da çok katlı sepet kullanın.",
@@ -700,6 +721,7 @@
   "sym": "Tava ve sepetin temizlenmesi",
   "cause": "Tavaya ve sepete yapışmış yemek artığı ve yağ. Temizlenmezse her kullanımda duman ve koku yapar.",
   "steps": [
+   "Temizlemeden önce airfryer'ın fişini çekin, sepeti çıkarmadan veya sıcak bir parçaya dokunmadan önce tamamen soğumasını bekleyin, sıcak yağa asla su dökmeyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Temizlemeden önce fritözü yaklaşık 30 dakika soğutun.",
    "Tavayı ve sepeti sıcak su, bulaşık deterjanı ve yumuşak süngerle yıkayın. Yapışmaz kaplama metal gereç ve aşındırıcı temizleyici kullanmayı dışlar.",
    "Yemek yapışmışsa tavayı sıcak sabunlu suyla doldurup 5-10 dakika bekletin, sonra yıkayın.",
@@ -711,6 +733,7 @@
   "sym": "Yemek çıtır değil, yumuşak çıkıyor",
   "cause": "Bir seferde çok fazla yemek ya da üst üste katmanlar, ya da patatesler doğru hazırlanmamış.",
   "steps": [
+   "Temizlemeden önce airfryer'ın fişini çekin, sepeti çıkarmadan veya sıcak bir parçaya dokunmadan önce tamamen soğumasını bekleyin, sıcak yağa asla su dökmeyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Sepette tek katman kullanın ve daha az pişirin; üst üste katmanlar eşit pişmez.",
    "Pişirmenin ortasında sepeti sallayın.",
    "Ev yapımı patates için: soyun, çubuk doğrayın, en az 30 dakika suda bekletin ve kâğıt havluyla kurulayın.",
@@ -721,6 +744,7 @@
   "sym": "Fritözden plastik kokusu geliyor",
   "cause": "Gövde ve iç çekmece plastik, tava ve sepet PTFE kaplı. Bu parçalar ilk kullanımlarda koku verir çünkü fritöz 200 °C'ye çıkar.",
   "steps": [
+   "Temizlemeden önce airfryer'ın fişini çekin, sepeti çıkarmadan veya sıcak bir parçaya dokunmadan önce tamamen soğumasını bekleyin, sıcak yağa asla su dökmeyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "İlk kullanımdan önce boş fritözü iyi havalanan bir yerde birkaç dakika en yüksek ısıda çalıştırın.",
    "Her kullanımdan sonra tava ve sepeti yıkayın ve tamamen kurutun.",
    "Koku birkaç kullanımdan sonra da varsa servis gerekir."
@@ -730,6 +754,7 @@
   "sym": "Su ısıtıcısı kaynıyor ve kendiliğinden kapanıyor",
   "cause": "Bu normaldir. Isıtıcı su kaynadığında otomatik kapanacak şekilde tasarlanmıştır.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce su ısıtıcısının fişini çekin, fişe takılıyken kapağını açmayın ve su doldurmayın, kaynar su taşmasın diye maksimum çizgisini geçmeyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Arıza yok: kaynadıktan sonra kapanır.",
    "Su kaynamadan kapanıyorsa rezistanstaki kireci kontrol edip kireç çözme döngüsü yapın.",
    "Kireç çözdükten sonra da erken kapanıyorsa servis gerekir."
@@ -739,6 +764,7 @@
   "sym": "Susuz çalıştırıldı: ne olur",
   "cause": "Isıtıcıda susuz çalışma koruması var ve boş ya da çok az suyla çalışırsa otomatik kapanır.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce su ısıtıcısının fişini çekin, fişe takılıyken kapağını açmayın ve su doldurmayın, kaynar su taşmasın diye maksimum çizgisini geçmeyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Isıtıcıyı tabandan kaldırın.",
    "Soğuk suyla doldurup tabana geri koyun; koruma kendiliğinden sıfırlanır.",
    "Her zamanki gibi açın."
@@ -806,6 +832,7 @@
   "sym": "Ütünün lambası yanıp sönüyor ve sabitlenmiyor",
   "cause": "Yanıp sönme ütünün hâlâ ısındığını, ya da hareketsiz kalınca otomatik kapanmaya girdiğini ve ısınmak yerine soğuduğunu gösterir.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce ütünün fişini çekin, sıcakken içine su koymayın, fişe takılıyken ütüyü kıyafetlerin üzerinde veya tabanı üzerinde bırakmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Yanıp sönme azalıp lamba sabitlenene kadar bekleyin: o zaman ütü hazırdır.",
    "Ütü hareketsizken yanıp sönme geri gelirse biraz oynatın, tekrar ısınır.",
    "Otomatik kapanma taban üzerinde yaklaşık 30 saniye, topuk üzerinde 8 dakika hareketsiz kalınca devreye girer: bu özelliği olan modellerde normaldir.",
@@ -816,6 +843,7 @@
   "sym": "Ütü ilk çalıştığında duman çıkıyor",
   "cause": "İç parçalardaki üretim yağı, ya da taban içinde kalan su ısınınca buharlaşıyor: ikisi de normaldir ve bir süre sonra geçer.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce ütünün fişini çekin, sıcakken içine su koymayın, fişe takılıyken ütüyü kıyafetlerin üzerinde veya tabanı üzerinde bırakmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Havalandırılan bir yerde biraz ısınmasını bekleyin.",
    "Duman ilk birkaç kullanımda azalıp kesilmelidir.",
    "Duman devam ederse veya yanık kokusuyla geliyorsa: ütüyü fişten çekin ve servisi arayın."
@@ -905,6 +933,7 @@
   "sym": "Blender karıştırırken duruyor ve sıkışıyor",
   "cause": "Fazla malzeme veya ağır parçalar bıçağı sıkıştırdığı için motor veya bıçak ünitesi duruyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce blenderin fişini çekin, fişe takılıyken elinizi veya bir aleti haznenin içine sokmayın — bıçak keskindir ve hızlı döner; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Blenderi hemen kapatın.",
    "Modelde koruyucu kapak varsa çıkarın.",
    "Bıçağı sıkıştıran malzemeyi kaşık/spatula ile ayırın.",
@@ -936,6 +965,7 @@
   "sym": "Ütü masası ıslak ve yere su damlıyor",
   "cause": "Köpük/keçe masa örtüsü aşınmış ve yoğuşma ve damlama oluşturmaya devam ediyor veya ütünün güçlü buharından kaynaklanan normal buhar yoğuşması.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce ütünün fişini çekin, sıcakken içine su koymayın, fişe takılıyken ütüyü kıyafetlerin üzerinde veya tabanı üzerinde bırakmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Ütü masasının süngeri veya keçesi yıpranmışsa kılıfını değiştirin.",
    "Yoğuşmayı azaltmak için kapağın altına fazladan bir bez tabakası yerleştirin.",
    "Ütünün altındaki zemine su damlarsa, damlamayı önlemek için özel kapaklı bir masa kullanmayı deneyin.",
@@ -946,6 +976,7 @@
   "sym": "Ütü tabanının üzerinde dururken çıtırtı yapıyor",
   "cause": "Tabanın içindeki buhar odasının duvarlarına su değdiği için çıkan ses: normal bir ses.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce ütünün fişini çekin, sıcakken içine su koymayın, fişe takılıyken ütüyü kıyafetlerin üzerinde veya tabanı üzerinde bırakmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Endişelenmeyin, bu ses normaldir ve ütünün performansını etkilemez.",
    "Ses sürekli damlamayla birlikte geliyorsa veya ütü artık ısınmıyorsa servis gerekir."
   ]
@@ -984,6 +1015,7 @@
   "sym": "Su kaynadıktan sonra su ısıtıcısı kapanmıyor",
   "cause": "Su ısıtıcısının kapağı iyi kapanmamış veya filtre yerinde değil, bu yüzden ısıtıcı kaynama noktasına geldiğini doğru algılamıyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce su ısıtıcısının fişini çekin, fişe takılıyken kapağını açmayın ve su doldurmayın, kaynar su taşmasın diye maksimum çizgisini geçmeyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Su kaynadığı hâlde kapanmıyorsa ısıtıcıyı hemen fişten çekin.",
    "Kapağın sonuna kadar kapandığından emin olun.",
    "Filtrenin yerine doğru takıldığından emin olun.",
@@ -994,6 +1026,7 @@
   "sym": "Su ısıtıcısı kireç filtresi olmadan kullanılabilir mi",
   "cause": "Filtre küçük kireç parçalarının içeceğe düşmesini engeller: filtresiz kireç bardaklara gelir; kireç sağlığa zararlı değildir ama içeceğin tadını değiştirebilir.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce su ısıtıcısının fişini çekin, fişe takılıyken kapağını açmayın ve su doldurmayın, kaynar su taşmasın diye maksimum çizgisini geçmeyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Isıtıcıyı filtresiz çalıştırabilirsiniz, ama içecekte tuhaf bir tat fark edebilirsiniz.",
    "Filtreyi düzenli olarak temizleyin veya tıkandıysa değiştirin.",
    "Tadın düzgün kalması için ısıtıcının kirecini belirli aralıklarla çözün."
@@ -1032,6 +1065,7 @@
   "sym": "Güçlü buhar (steam boost) düğmesi çalışmıyor",
   "cause": "Düğmeye doğru basılıp bırakılmıyor, ya da ütü 3'ün altında bir sıcaklıkta ve güçlü buhar kapalı, ya da buhar bir seferde tamamen tüketildi.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce ütünün fişini çekin, sıcakken içine su koymayın, fişe takılıyken ütüyü kıyafetlerin üzerinde veya tabanı üzerinde bırakmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Güçlü buhar düğmesine basın ve hemen bırakın: basılı tutmak değil, basıp bırakmak gerekir.",
    "Sıcaklığı 3 veya üstüne çıkarın; 1 ve 2'de güçlü buhar yoktur.",
    "OptimalTemp modellerde sıcaklık ayarlamak gerekmez.",
@@ -1087,6 +1121,7 @@
   "sym": "Blender başlamıyor veya çalışırken kapanıyor",
   "cause": "Cihaz aşırı yüklendi (alet yemekle sıkıştı) ve elektronik kesici devreye girdi, ya da hazne yerinden çıktı.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce blenderin fişini çekin, fişe takılıyken elinizi veya bir aleti haznenin içine sokmayın — bıçak keskindir ve hızlı döner; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Hız düğmesini 0 (kapalı) konumuna alın.",
    "Herhangi bir işlemden önce blenderi fişten çekin.",
    "Aşırı yükün nedenini kaldırın: aleti sıkıştıran yemeği ayırın ve miktarı azaltın.",
@@ -1098,6 +1133,7 @@
   "sym": "Hız düğmesinin çevresindeki ışık halkası hızlı yanıp sönüyor",
   "cause": "Hazne veya doğrayıcı kabı doğru takılmamış, ya da çalışırken çıkmış, ya da motor aşırı yükten durmuş.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce blenderin fişini çekin, fişe takılıyken elinizi veya bir aleti haznenin içine sokmayın — bıçak keskindir ve hızlı döner; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Blenderi kapatın ve düğmeyi 0'a alın.",
    "Cihazı fişten çekin.",
    "Hazneyi veya kabı doğru takın ve sonuna kadar kilitleyin.",
@@ -1108,6 +1144,7 @@
   "sym": "Havuç veya kırmızı lahanadan sonra blenderin plastik parçaları kızardı",
   "cause": "Havuç ve kırmızı lahana suyu plastikte renk tabakası bırakır: arıza değil, ama belirli bir şekilde temizlik gerektirir.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce blenderin fişini çekin, fişe takılıyken elinizi veya bir aleti haznenin içine sokmayın — bıçak keskindir ve hızlı döner; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Artıklar kurumadan parçaları kullanımdan hemen sonra temizleyin.",
    "Bir beze birkaç damla yemek yağı koyup kırmızı tabakayı silin.",
    "Sonra normal su ve sabunla yıkayın."
@@ -1240,6 +1277,7 @@
   "sym": "Elektrikli ankastre fırın hiç çalışmıyor",
   "cause": "Elektrik sigortası atmış veya bozuk, ya da fiş topraklı prize takılı değil, ya da tuş kilidi (keylock) açık, ya da fırın fanı bozuk.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektrik panosuna bakın: sigorta atmışsa kaldırın, bozuksa değiştirin.",
    "Fişin topraklı prize iyice takıldığından emin olun.",
    "Düğmeler veya tuşlar tepki vermiyorsa kılavuzdaki tuş kilidine bakın: kilitli olabilir (bazı modellerde).",
@@ -1260,6 +1298,7 @@
   "sym": "Fırın ısınmıyor, ocak çalışıyor",
   "cause": "Saat ayarlı değil: yeni fırınların çoğu saat ayarlanmadan çalışmaz; ya da sigorta atmış, ya da fiş topraklı değil, ya da tuş kilidi açık.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Fırın saatini kılavuzda yazdığı gibi ayarlayın: fırınların çoğu bundan önce çalışmaz.",
    "Saat ayarlı ve hâlâ ısınmıyorsa: panodaki sigortalara bakın, atanı kaldırın, bozuğu değiştirin.",
    "Fişin topraklı prize iyice takıldığından emin olun.",
@@ -1694,6 +1733,7 @@
   "sym": "Fırın fanı çalışmıyor",
   "cause": "Elektrik sigortası atmış veya bozuk, ya da fiş topraklı prize takılı değil, ya da evde elektrik yok, ya da fırın doğru işlev ve sıcaklığa ayarlı değil, ya da dakika zamanlayıcısı elle kullanım konumunda değil.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektrik panosuna bakın: sigorta atmışsa kaldırın, bozuksa değiştirin.",
    "Fişin topraklı prize iyice takıldığından emin olun.",
    "Evde elektrik olduğundan emin olun.",
@@ -1876,6 +1916,7 @@
   "sym": "Fırın hiç çalışmıyor (elektrik yok)",
   "cause": "Enerji tasarrufu modu fırını beklemeye aldı, ya da sigorta/şalter attı, ya da fırın pişirmeden hemen sonra kapatıldığı için güvenlik cihazı elektriği kesti.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Sol düğmeyi çevirmeyi veya herhangi bir düğmeye basmayı deneyin: fırın böylece bekleme modundan çıkar.",
    "Evin sigortasına ve şalterine bakın: atmışsa kaldırın, bozuksa değiştirin.",
    "Pişirmeden hemen sonra fırını kapatmayın: soğutma fanı fırın soğuyana kadar çalışır ve soğurken kapatırsanız güvenlik cihazı elektriği kesebilir.",
@@ -1886,6 +1927,7 @@
   "sym": "Fırın sıcaklığı doğru değil (fazla veya az ısınıyor)",
   "cause": "Konveksiyon modu sıcaklığı otomatik olarak 25 Fahrenheit derece düşürür, ya da raf veya tepsi uygun değil, ya da hava iyi dolaşmıyor, ya da kapak çok açılıyor, ya da elektrik düzenli değil.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Otomatik konveksiyon dönüşümünün girdiğiniz sıcaklığı 25 Fahrenheit derece düşürdüğünü unutmayın: tarif konveksiyon değilse sıcaklığı kendiniz ayarlayın.",
    "Kılavuzun önerdiği raf ve tepsileri kullanın: koyu renkli tepsiler daha çok ısı tutar ve kenarları yakar.",
    "Yemeğin çevresinde hava dolaştığından ve önünü kapatan bir şey olmadığından emin olun.",
@@ -2720,6 +2762,7 @@
   "sym": "Fırın sıcaklığı doğru değil",
   "cause": "Sıcak hava modunda otomatik ayar sıcaklığı yaklaşık 15 derece düşürür; yeni fırın eskisinden farklı davranır, ya da hava tepsinin çevresinde dönmüyor.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Sıcak hava kullanıyorsanız otomatik ayarlara bakın: daha iyi sonuç için ayarlanan sıcaklığı yaklaşık 15 derece düşürür.",
    "Fırın yeniyse kılavuzdaki süre, sıcaklık ve tepsi yerine uyun: eski fırından farklı olması normaldir.",
    "Havanın dönmesi için tepsinin kenarlarında yaklaşık 2 inç boşluk bırakın.",
@@ -2731,6 +2774,7 @@
   "sym": "Fırın hiç ısınmıyor",
   "cause": "Fırına elektrik gelmiyor, ya da sıcaklık hiç ayarlanmamış, ya da teknik bir arıza var.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Panodaki şalteri veya sigortayı kontrol edin, fırına elektrik geldiğinden emin olun.",
    "Deneme sırasında gerçekten bir sıcaklık seçtiğinizden emin olun.",
    "Fırın ısınmıyorsa veya eşit ısınmıyorsa bu teknik arızadır: Bosch servisini arayın.",
@@ -3076,6 +3120,7 @@
   "sym": "Fırının ısıtıcısı bozuk görünüyor",
   "cause": "Isıtıcı yanmış veya kopmuş: fırın yüksek gerilimle çalışır ve bu evde yapılacak iş değildir.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Fırını sökmeyin ve ısıtıcıyı kendiniz tamir etmeye çalışmayın: Bosch onarımın teknisyen işi olduğunu açıkça söylüyor.",
    "Şalterden fırının elektriğini kesin ve Bosch servisini arayın.",
    "Tamir edilene kadar fırını kullanmayın."
@@ -3184,6 +3229,7 @@
   "sym": "Su ısıtıcısının kireci nasıl temizlenir",
   "cause": "Zamanla ısıtıcının içinde kireç birikir, ısınmayı yavaşlatır ve suyun tadını değiştirir.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce su ısıtıcısının fişini çekin, fişe takılıyken kapağını açmayın ve su doldurmayın, kaynar su taşmasın diye maksimum çizgisini geçmeyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Isıtıcıyı MAX çizgisine kadar suyla doldurun ve kaynayana kadar çalıştırın.",
    "Kapandıktan sonra fişten çekin ve kaynar suya iki bardak beyaz sirke veya bir yemek kaşığı limon tuzu ekleyin.",
    "Karışımı ısıtıcının içinde birkaç saat bırakın.",
@@ -3196,6 +3242,7 @@
   "sym": "Kireç önleyici filtre nasıl temizlenir",
   "cause": "Filtre kireci ve yabancı maddeleri tutar; tıkanırsa su akışı azalır ve tat etkilenir.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce su ısıtıcısının fişini çekin, fişe takılıyken kapağını açmayın ve su doldurmayın, kaynar su taşmasın diye maksimum çizgisini geçmeyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Filtreyi ısıtıcıdan çıkarın.",
    "Musluğun altında yıkayın ve yumuşak naylon fırçayla hafifçe fırçalayın.",
    "Kireç çözme sırasında filtreyi ısıtıcının içinde bırakabilirsiniz.",
@@ -3208,6 +3255,7 @@
   "sym": "Su ısıtıcısındaki suda tuhaf tat veya koku",
   "cause": "İçme suyu dışında sıvılar, ya da ısıtıcının içinde kireç birikmesi.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce su ısıtıcısının fişini çekin, fişe takılıyken kapağını açmayın ve su doldurmayın, kaynar su taşmasın diye maksimum çizgisini geçmeyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Sadece içme suyu veya damıtılmış su kullanın: ısıtıcı yalnızca içilebilir su sıvıları için tasarlanmıştır.",
    "Isıtıcının içinde kireç birikmiş mi bakın.",
    "Kireç varsa kirecini çözün (beyaz sirke veya limon tuzu ile kaynar su, birkaç saat bekletin, sonra durulayın, temiz su kaynatın ve tekrar durulayın).",
@@ -3218,6 +3266,7 @@
   "sym": "Ütünün kireci nasıl çözülür",
   "cause": "Kireç zamanla birikir: bölgenizdeki su ne kadar sertse o kadar hızlı birikir. Düzenli kireç çözme olmadan kahverengi lekeler, kahverengi su ve sızıntı olur, buhar zayıflar.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce ütünün fişini çekin, sıcakken içine su koymayın, fişe takılıyken ütüyü kıyafetlerin üzerinde veya tabanı üzerinde bırakmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Su haznesini doldurun ve ütüyü çalıştırın (ayar varsa: MAX sıcaklık ve NO STEAM).",
    "Lamba sönünce fişten çekin ve taban yatay olacak şekilde lavabonun üzerinde tutun.",
    "CALC CLEAN özelliğini düğmeden veya anahtardan çalıştırın (modelden modele değişir, bazen uzun basmak gerekir).",
@@ -3230,6 +3279,7 @@
   "sym": "Ütünün tabanındaki lekeler veya yapışmış kumaş nasıl temizlenir",
   "cause": "Taban üzerindeki kumaş artıkları veya birikintiler ütünün çamaşıra takılmasına ve iz bırakmasına yol açar.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce ütünün fişini çekin, sıcakken içine su koymayın, fişe takılıyken ütüyü kıyafetlerin üzerinde veya tabanı üzerinde bırakmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Ütünün fişten çekildiğinden emin olun.",
    "Tamamen soğumasını bekleyin.",
    "Tabanı nemli bir bezle silin, kabukları ve birikintileri alın.",
@@ -3254,6 +3304,7 @@
   "sym": "Fritöz nasıl temizlenir",
   "cause": "Yapışmaz yüzeydeki yağ ve artıklar her kullanımda yanar ve yemeğin yapışmasına yol açar.",
   "steps": [
+   "Temizlemeden önce airfryer'ın fişini çekin, sepeti çıkarmadan veya sıcak bir parçaya dokunmadan önce tamamen soğumasını bekleyin, sıcak yağa asla su dökmeyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Cihazı yumuşak, nemli bir sünger ve normal bulaşık deterjanıyla temizleyin.",
    "Güçlü deterjan, aşındırıcı sünger veya kazıyıcı alet kullanmak yasaktır.",
    "Metaller için özel temizleyiciler kullanmak yasaktır.",
@@ -3265,6 +3316,7 @@
   "sym": "İç hazne çizildi",
   "cause": "Yemek pişerken tuzlamak yüzeyde çizik yapar, metal aletler de öyle.",
   "steps": [
+   "Temizlemeden önce airfryer'ın fişini çekin, sepeti çıkarmadan veya sıcak bir parçaya dokunmadan önce tamamen soğumasını bekleyin, sıcak yağa asla su dökmeyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Yemeği ancak pişirmenin sonunda tuzlayın.",
    "Metal değil, ahşap veya silikon alet kullanın.",
    "Çekmece veya tepsi varsa, daha uzun dayanması için onlarla metal alet kullanmayın."
@@ -3274,6 +3326,7 @@
   "sym": "Blenderin hangi parçaları bulaşık makinesinde yıkanır",
   "cause": "Motor tabanında elektrik vardır, bu yüzden yıkanmaz; diğer parçaların hepsi güvenlidir.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce blenderin fişini çekin, fişe takılıyken elinizi veya bir aleti haznenin içine sokmayın — bıçak keskindir ve hızlı döner; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Motor tabanı hariç blenderin bütün parçaları bulaşık makinesinde güvenlidir.",
    "Motor tabanı yalnızca nemli bezle temizlenir.",
    "Yıkamadan önce parçaları kılavuza göre sökün ve geri takın."
@@ -3304,6 +3357,7 @@
   "sym": "Fırın nasıl temizlenir",
   "cause": "Yağ ve artıklar ısıyı engeller, fırın daha az verimli olur ve koku yapar.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Fırında kendi kendini temizleme özelliği varsa kılavuza göre çalıştırın: çalıştırmadan önce rafları ve bütün aksesuarları çıkarın.",
    "Fırın içinde nokta temizlik için fırın temizleyicisi kullanın.",
    "Paslanmaz yüzeyler: su, hafif sabun ve yumuşak bez, sonra paslanmaz parlatıcı (logolara, düğme etiketlerine veya siyah paslanmaza sürmeyin).",
@@ -3316,6 +3370,7 @@
   "sym": "Fırın rafları nasıl temizlenir",
   "cause": "Raflarda yanmış yağ birikir ve kendi kendini temizleme onlara çözüm değildir: önce çıkarılmaları gerekir.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kendi kendini temizleme programı sırasında rafları fırında bırakmak yasaktır.",
    "Rafı iki yandan sonuna kadar çekin, sonra yukarı eğip çıkarın.",
    "Gerekirse rafı iki parçaya ayırın: düz bir yüzeye koyun ve bir yanını, engeli geçene kadar yukarı çevirin, sonra çekin.",

@@ -120,6 +120,7 @@
   "sym": "The air fryer will not switch on at all",
   "cause": "The plug is not pushed fully into the socket, or too many appliances share that socket, or the drawer is not fully closed. Some models have a drawer sensor that cuts the heater and the fan.",
   "steps": [
+   "Unplug the air fryer before cleaning, let it cool completely before removing the basket or touching any hot part, never put water into hot oil, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Check that the plug is pushed fully into the socket.",
    "Unplug the other appliances on that socket, or try another socket.",
    "Close the drawer fully. On models with a drawer sensor, an open drawer cuts the heat and the fan.",
@@ -131,6 +132,7 @@
   "sym": "The air fryer lights up but does not heat",
   "cause": "The temperature is set to 40°C or below, or the pan or drawer is not seated so the pan sensor keeps the heater off, or the heater itself has failed.",
   "steps": [
+   "Unplug the air fryer before cleaning, let it cool completely before removing the basket or touching any hot part, never put water into hot oil, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Raise the temperature above 40°C.",
    "Take the pan out and seat it again until it closes fully.",
    "Look at the plastic edges of the pan: if they are cracked or broken, the pan sensor will not work.",
@@ -142,6 +144,7 @@
   "sym": "The iron produces no steam",
   "cause": "The water tank is empty, or the iron has not reached temperature yet, or the thermostat is on a low setting (one dot or SYNTH) with the steam switch off.",
   "steps": [
+   "Unplug the iron before doing anything, never fill it with water while it is hot, never leave it face-down on clothes or on its soleplate while plugged in, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Fill the water tank.",
    "Wait for the temperature light to go out; the iron is ready to steam then. On OptimalTemp models the light stays on once it is ready.",
    "Set the thermostat to two or three dots, or LINEN, and open the steam switch on top of the handle.",
@@ -152,6 +155,7 @@
   "sym": "The iron does not heat up",
   "cause": "The iron has gone into auto shut-off, or the temperature is not set, or there is a problem with the cord or socket, or the voltage switch is set to the wrong mains voltage.",
   "steps": [
+   "Unplug the iron before doing anything, never fill it with water while it is hot, never leave it face-down on clothes or on its soleplate while plugged in, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Move the iron or press the on/off button. The iron shuts itself off if it is left flat for more than 30 seconds, or standing on its heel for more than 8 minutes.",
    "Set the thermostat to the fabric and wait two to three minutes.",
    "Check the cord, the plug and the socket.",
@@ -195,6 +199,7 @@
   "sym": "The kettle will not switch on, and no light comes on",
   "cause": "The plug or the socket, the boil-dry protection has tripped, or limescale on the base.",
   "steps": [
+   "Unplug the kettle before doing anything, never open or fill it while it is plugged in, don't fill past the maximum mark so boiling water can't spill out, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Check that the plug is fully in and that the socket works.",
    "Lift the kettle off the base, fill it with cold water and put it back. The boil-dry cut-out resets when you lift and refill it; it trips when the water runs low or out.",
    "Descale: every three months with soft water, once a month with hard water. Use any descaler and follow its label, or a diluted white vinegar soak.",
@@ -205,6 +210,7 @@
   "sym": "The blender will not start at all",
   "cause": "The jug is not locked in place so the safety lock is open, or the plug is not in, or the lid is not closed, or the control knob is not at OFF.",
   "steps": [
+   "Unplug the blender before doing anything, never put your hand or a tool inside the jug while it is plugged in — the blade is sharp and spins fast — and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the jug (or the chopper or mill) clockwise as far as it goes until you hear a click. The safety lock keeps the blender from starting when it is not locked.",
    "Make sure the lid clips are locked on both sides (on the HR2037/50 and HR2038/20).",
    "Turn the knob back to OFF first, then to the programme you want.",
@@ -215,6 +221,7 @@
   "sym": "The blender cuts out on its own while running",
   "cause": "The overheat protection tripped because the mix was heavy or the run was long.",
   "steps": [
+   "Unplug the blender before doing anything, never put your hand or a tool inside the jug while it is plugged in — the blade is sharp and spins fast — and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Unplug the blender and let it cool at room temperature.",
    "Plug it back in and start it again.",
    "If there was a smell when it cut out, that is normal from the protection; the appliance is fine.",
@@ -244,6 +251,7 @@
   "sym": "The display shows dashes (---) and the fryer will not start",
   "cause": "The fryer is updating its firmware. That takes a few minutes, and the appliance cannot be used during it.",
   "steps": [
+   "Unplug the air fryer before cleaning, let it cool completely before removing the basket or touching any hot part, never put water into hot oil, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Wait for the update to finish, and do not unplug it.",
    "If the dashes stay for a long time, unplug the fryer and plug it back in to reset it.",
    "If the update never completes, it needs service."
@@ -253,6 +261,7 @@
   "sym": "Error E10: internal temperature too high",
   "cause": "The air vents are blocked or the fryer is too close to the wall, so the internal temperature went past its limit.",
   "steps": [
+   "Unplug the air fryer before cleaning, let it cool completely before removing the basket or touching any hot part, never put water into hot oil, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Switch it off and let it cool.",
    "Check the air vents and clear anything blocking them.",
    "Leave at least 15 cm of space around the vents, with nothing between them and the wall.",
@@ -263,6 +272,7 @@
   "sym": "Error E1 or E2: the appliance is too cold",
   "cause": "The fryer was stored somewhere cold, so its own temperature is too low.",
   "steps": [
+   "Unplug the air fryer before cleaning, let it cool completely before removing the basket or touching any hot part, never put water into hot oil, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Unplug it and leave it for 30 minutes.",
    "If it was stored somewhere cold, let it reach room temperature for at least 15 minutes before plugging it in.",
    "If the code is still there after that, it needs service."
@@ -272,6 +282,7 @@
   "sym": "Error E11: wrong mains voltage",
   "cause": "The appliance is running on a different voltage from the one it is rated for, or too many appliances share the socket.",
   "steps": [
+   "Unplug the air fryer before cleaning, let it cool completely before removing the basket or touching any hot part, never put water into hot oil, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Unplug it and plug it back in.",
    "Try another socket.",
    "Unplug the other appliances on the same socket."
@@ -281,6 +292,7 @@
   "sym": "The iron does not remove creases",
   "cause": "The temperature is too low for the fabric, or no steam is being used, or the iron is being held off the garment.",
   "steps": [
+   "Unplug the iron before doing anything, never fill it with water while it is hot, never leave it face-down on clothes or on its soleplate while plugged in, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Set the temperature for the fabric. Silk, wool, cotton and linen need more steam.",
    "Hold the steam button under the handle while you iron, and release it when you stop.",
    "For vertical ironing, press the soleplate against the garment and pull the fabric taut with your other hand."
@@ -341,6 +353,7 @@
   "sym": "Water or condensation on the kettle base",
   "cause": "A few drops on the base are normal and wipe off. If the condensation keeps building up and collects on the base, the kettle is leaking.",
   "steps": [
+   "Unplug the kettle before doing anything, never open or fill it while it is plugged in, don't fill past the maximum mark so boiling water can't spill out, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Wipe the drops with a soft cloth or a piece of paper.",
    "If the water keeps coming back and it is more than a few drops, the kettle is leaking. That is not a home repair: contact service.",
    "Never stand the kettle on a wet base, and never immerse the base in water."
@@ -350,6 +363,7 @@
   "sym": "The jug leaks from the bottom",
   "cause": "The sealing ring is not fitted correctly on the blade unit, or it is cracked, or it has been through the dishwasher and gone hard.",
   "steps": [
+   "Unplug the blender before doing anything, never put your hand or a tool inside the jug while it is plugged in — the blade is sharp and spins fast — and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Switch the blender off and empty the jug.",
    "Take the blade unit off.",
    "Fit the sealing ring onto the blade unit.",
@@ -425,6 +439,7 @@
   "sym": "The kettle takes a long time to boil",
   "cause": "The element inside is coated in limescale.",
   "steps": [
+   "Unplug the kettle before doing anything, never open or fill it while it is plugged in, don't fill past the maximum mark so boiling water can't spill out, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Fill to three-quarters of the maximum level and boil.",
    "Once it switches off, top up with white vinegar (8% acetic acid) to the maximum level.",
    "Leave it overnight.",
@@ -437,6 +452,7 @@
   "sym": "The iron spits water or brown spots onto the fabric",
   "cause": "Limescale inside the iron, which comes out as brown water and stains and reduces the steam.",
   "steps": [
+   "Unplug the iron before doing anything, never fill it with water while it is hot, never leave it face-down on clothes or on its soleplate while plugged in, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Fill the water tank and switch the iron on (with adjustable models: maximum temperature and no steam).",
    "When the temperature light goes out, unplug it and hold it level over the sink.",
    "Turn on Calc-Clean with the button or selector (it varies by model; press and hold if needed).",
@@ -448,6 +464,7 @@
   "sym": "The iron drips from the soleplate",
   "cause": "It needs descaling (the Calc-Clean light is on or flashing), or steam has condensed in the hose on steam-generator irons, or perfumed water has been used in the tank.",
   "steps": [
+   "Unplug the iron before doing anything, never fill it with water while it is hot, never leave it face-down on clothes or on its soleplate while plugged in, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "If the Calc-Clean light is on or flashing, run the descaling cycle.",
    "On steam-generator irons, after a period without use, hold the iron away from the garment and press the steam button until steam comes out instead of water.",
    "Use ordinary tap water. Perfumed or scented water creates scale and blocks the steam.",
@@ -623,6 +640,7 @@
   "sym": "Small spots inside the kettle",
   "cause": "Limescale on the element from water with a high mineral content. It is harmless, but it reduces how well the kettle works.",
   "steps": [
+   "Unplug the kettle before doing anything, never open or fill it while it is plugged in, don't fill past the maximum mark so boiling water can't spill out, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Use any descaler (liquid, powder or tablets) and follow its label.",
    "Or with vinegar: fill to three-quarters and boil, then once it switches off add white vinegar (8%) to the maximum level, leave overnight, rinse, boil clean water and rinse again.",
    "If you dislike the smell of vinegar, use citric acid.",
@@ -633,6 +651,7 @@
   "sym": "The anti-calc filter is clogged",
   "cause": "Scale and salts have collected on the filter, especially where the water is hard.",
   "steps": [
+   "Unplug the kettle before doing anything, never open or fill it while it is plugged in, don't fill past the maximum mark so boiling water can't spill out, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Take the filter out and rinse it under the tap with a soft nylon brush.",
    "You can also leave it in the kettle while you run the descaling cycle.",
    "The mesh that catches the scale rinses under the tap too.",
@@ -643,6 +662,7 @@
   "sym": "An odd smell or a little smoke from the blender",
   "cause": "A new appliance gives off a smell for the first few uses, or a long run with hard ingredients overheated the motor.",
   "steps": [
+   "Unplug the blender before doing anything, never put your hand or a tool inside the jug while it is plugged in — the blade is sharp and spins fast — and if you smell burning or see sparks, cut the power from the main breaker first.",
    "On a new appliance the smell is normal and fades after a few uses.",
    "If the smell or smoke appears while running, switch the blender off at once and let it cool for 60 minutes.",
    "Use smaller amounts and shorter runs, and keep away from very hard ingredients.",
@@ -690,6 +710,7 @@
   "sym": "White smoke coming from the air fryer",
   "cause": "Very fatty food, with oil pooling in the bottom of the pan. White smoke does not harm the appliance or the food.",
   "steps": [
+   "Unplug the air fryer before cleaning, let it cool completely before removing the basket or touching any hot part, never put water into hot oil, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Stop cooking and soak up the excess oil with kitchen paper, or pour it off.",
    "Carry on cooking.",
    "If you cook fatty food often, use a splatter lid, a snack cover or a multi-level basket, depending on the model.",
@@ -700,6 +721,7 @@
   "sym": "Cleaning the pan and basket",
   "cause": "Leftover food and fat stuck to the pan and basket. If it is not removed, it smokes and smells every time you cook.",
   "steps": [
+   "Unplug the air fryer before cleaning, let it cool completely before removing the basket or touching any hot part, never put water into hot oil, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Let the fryer cool for about 30 minutes before cleaning.",
    "Wash the pan and basket with hot water, washing-up liquid and a soft sponge. The non-stick coating rules out metal utensils and abrasive cleaners.",
    "If food is stuck, fill the pan with hot soapy water, leave it 5 to 10 minutes, then wash.",
@@ -711,6 +733,7 @@
   "sym": "The food comes out soft, not crispy",
   "cause": "Too much food at once or stacked layers, or the potatoes were not prepared properly.",
   "steps": [
+   "Unplug the air fryer before cleaning, let it cool completely before removing the basket or touching any hot part, never put water into hot oil, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Keep to a single layer in the basket and cook less at a time; stacked layers do not cook evenly.",
    "Shake the basket halfway through.",
    "For homemade fries: peel, cut into sticks, soak in water for at least 30 minutes, then dry them with kitchen paper.",
@@ -721,6 +744,7 @@
   "sym": "Plastic smell from the air fryer",
   "cause": "The housing and the inner drawer are plastic, and the pan and basket are PTFE coated. Those parts give off a smell during the first few uses because the fryer reaches 200°C.",
   "steps": [
+   "Unplug the air fryer before cleaning, let it cool completely before removing the basket or touching any hot part, never put water into hot oil, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Run the empty fryer at full heat for a few minutes in a well-ventilated room before the first use.",
    "Wash the pan and basket after every use and let them dry fully.",
    "If the smell is still there after several uses, it needs service."
@@ -730,6 +754,7 @@
   "sym": "The kettle boils and then switches itself off",
   "cause": "This is normal. The kettle is designed to switch off automatically once the water boils.",
   "steps": [
+   "Unplug the kettle before doing anything, never open or fill it while it is plugged in, don't fill past the maximum mark so boiling water can't spill out, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Nothing is wrong: it switches off after boiling.",
    "If it switches off before the water boils, check the element for scale and run a descaling cycle.",
    "If it still cuts out early after descaling, it needs service."
@@ -739,6 +764,7 @@
   "sym": "Switched on with no water: what happens",
   "cause": "The kettle has boil-dry protection and cuts out automatically if it runs empty or with too little water.",
   "steps": [
+   "Unplug the kettle before doing anything, never open or fill it while it is plugged in, don't fill past the maximum mark so boiling water can't spill out, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Lift the kettle off the base.",
    "Fill it with cold water and put it back on the base; the protection resets by itself.",
    "Switch it on as usual."
@@ -806,6 +832,7 @@
   "sym": "The iron's ready light keeps blinking",
   "cause": "Blinking means the iron is still heating up, or it has entered auto shut-off while standing still and is cooling down instead of heating.",
   "steps": [
+   "Unplug the iron before doing anything, never fill it with water while it is hot, never leave it face-down on clothes or on its soleplate while plugged in, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Wait until the blinking settles and the light stays steady; the iron is then ready.",
    "If it starts blinking again while the iron stands still, move it to start heating again.",
    "Auto shut-off kicks in after about 30 seconds flat on its soleplate, or 8 minutes standing on its heel, on models that have it. This is normal.",
@@ -816,6 +843,7 @@
   "sym": "The iron gives off smoke when it first heats up",
   "cause": "Production grease on internal parts, or leftover water inside the soleplate evaporating as it heats. Both are normal and stop after a short while.",
   "steps": [
+   "Unplug the iron before doing anything, never fill it with water while it is hot, never leave it face-down on clothes or on its soleplate while plugged in, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Let it heat for a little while in a ventilated spot.",
    "The smoke should fade and stop within the first few uses.",
    "If the smoke keeps coming or smells of burning, unplug the iron and contact service."
@@ -905,6 +933,7 @@
   "sym": "The blender stalls and jams while blending",
   "cause": "Too much at once, or hard pieces trapping the blade, so the motor or blade unit stops.",
   "steps": [
+   "Unplug the blender before doing anything, never put your hand or a tool inside the jug while it is plugged in — the blade is sharp and spins fast — and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Switch the blender off straight away.",
    "Remove the protective cover if the model has one.",
    "Use a spatula to free whatever is trapping the blade.",
@@ -936,6 +965,7 @@
   "sym": "The ironing board is wet and water drips on the floor",
   "cause": "The foam or felt in the board cover has worn out and is causing condensation drips, or it is ordinary condensation from a high steam output.",
   "steps": [
+   "Unplug the iron before doing anything, never fill it with water while it is hot, never leave it face-down on clothes or on its soleplate while plugged in, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Replace the ironing board cover if its foam or felt is worn.",
    "Add an extra layer of material under the cover to cut down condensation.",
    "If water collects on the floor under the iron, use a board with a cover made to prevent dripping.",
@@ -946,6 +976,7 @@
   "sym": "The iron crackles when it is set down on its base",
   "cause": "The sound of water touching the walls of the steam chamber in the soleplate; it is normal.",
   "steps": [
+   "Unplug the iron before doing anything, never fill it with water while it is hot, never leave it face-down on clothes or on its soleplate while plugged in, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Nothing to worry about; the noise does not affect how the iron performs.",
    "If the crackling comes with constant dripping, or the iron stops heating, it needs service."
   ]
@@ -984,6 +1015,7 @@
   "sym": "The kettle does not switch off after the water boils",
   "cause": "The lid is not shut properly or the filter is not fitted in place, so the kettle does not read that it has boiled correctly.",
   "steps": [
+   "Unplug the kettle before doing anything, never open or fill it while it is plugged in, don't fill past the maximum mark so boiling water can't spill out, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Unplug the kettle straight away if the water is boiling and it will not switch off.",
    "Make sure the lid is closed all the way.",
    "Make sure the filter is fitted correctly.",
@@ -994,6 +1026,7 @@
   "sym": "Can I use the kettle without the limescale filter?",
   "cause": "The filter keeps small limescale particles out of the drink; without it, scale reaches the cup. Limescale is not harmful, but it can change the taste.",
   "steps": [
+   "Unplug the kettle before doing anything, never open or fill it while it is plugged in, don't fill past the maximum mark so boiling water can't spill out, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "You can run the kettle without the filter, but the drink may taste odd.",
    "Clean the filter regularly, or replace it if it clogs.",
    "Descale the kettle now and then so the taste stays right."
@@ -1032,6 +1065,7 @@
   "sym": "The steam boost button does not work",
   "cause": "The button was not pressed and released, or the iron is set below temperature 3 where steam boost is disabled, or the boost was used up in one go.",
   "steps": [
+   "Unplug the iron before doing anything, never fill it with water while it is hot, never leave it face-down on clothes or on its soleplate while plugged in, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Press the steam boost button and release it straight away; press and release, do not hold.",
    "Set the temperature to 3 or higher; steam boost is not available at 1 and 2.",
    "On OptimalTemp models there is no temperature setting to change.",
@@ -1087,6 +1121,7 @@
   "sym": "The blender will not start, or stops while running",
   "cause": "The appliance was overloaded (the tool jammed on food) and the electronic fuse tripped, or the jug came loose.",
   "steps": [
+   "Unplug the blender before doing anything, never put your hand or a tool inside the jug while it is plugged in — the blade is sharp and spins fast — and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Set the rotary switch to 0/off.",
    "Unplug the appliance before anything else.",
    "Clear the cause of the overload: free whatever jammed the tool and use a smaller amount.",
@@ -1098,6 +1133,7 @@
   "sym": "The ring around the speed dial flashes rapidly",
   "cause": "The jug or cutter jug is not attached properly, or came loose during use, or the motor stopped from an overload.",
   "steps": [
+   "Unplug the blender before doing anything, never put your hand or a tool inside the jug while it is plugged in — the blade is sharp and spins fast — and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Switch off and set the dial to 0.",
    "Unplug the appliance.",
    "Attach the jug or cutter jug correctly and screw it on all the way.",
@@ -1108,6 +1144,7 @@
   "sym": "The plastic parts turn red after blending carrots or red cabbage",
   "cause": "Carrot and red cabbage juice leaves a coloured film on the plastic; it is not a fault, but it needs the right cleaning.",
   "steps": [
+   "Unplug the blender before doing anything, never put your hand or a tool inside the jug while it is plugged in — the blade is sharp and spins fast — and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Clean the parts straight after use, before residue dries.",
    "Put a few drops of cooking oil on a cloth and wipe the red film off.",
    "Then wash as usual with water and washing-up liquid."
@@ -1240,6 +1277,7 @@
   "sym": "The electric oven does not work at all",
   "cause": "The mains fuse is blown or has tripped, the plug is not in a grounded socket, the key lock is on, or the oven fan has failed.",
   "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Check the fuse box: reset a tripped fuse, replace a blown one.",
    "Make sure the plug is in a grounded socket and seated properly.",
    "If the buttons or knobs do not respond, check the key lock in the manual; only some models have it.",
@@ -1260,6 +1298,7 @@
   "sym": "The oven does not heat up although the hobs work",
   "cause": "The clock is not set; most new ovens will not work until it is. Otherwise a tripped fuse, a plug not in a grounded socket, or the key lock being on.",
   "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Set the oven clock as the manual describes; most ovens will not run before that.",
    "If the clock is set and it still does not heat, check the fuses in the fuse box and reset or replace them.",
    "Make sure the plug is in a grounded socket and seated properly.",
@@ -1694,6 +1733,7 @@
   "sym": "The oven fan is not working",
   "cause": "The mains fuse is blown or tripped, the plug is not in a grounded socket, the power is out, the oven is not set to the right function and temperature, or the minute minder is not on manual.",
   "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Check the fuse box: reset a tripped fuse, replace a blown one.",
    "Make sure the plug is in a grounded socket and seated properly.",
    "Check the house has power at all.",
@@ -1876,6 +1916,7 @@
   "sym": "The oven does not come on at all (no power)",
   "cause": "Energy saving mode put it in standby, a fuse or breaker has tripped, or the oven was switched off right after cooking and the safety device cut the power.",
   "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the left knob or press any button; that brings it out of standby.",
    "Check the house fuse and breaker: reset a tripped one, replace a blown fuse.",
    "Do not switch the oven off straight after cooking; the cooling fan runs until it has cooled, and switching it off while cooling can make the safety device cut the power.",
@@ -1886,6 +1927,7 @@
   "sym": "The oven temperature is wrong (too hot or not hot enough)",
   "cause": "Convection auto conversion lowers the set temperature by 25 F, the rack or pan is not suited, airflow is blocked, the door is opened too often, or the supply voltage is off.",
   "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Remember auto conversion reduces the entered temperature by 25 F in convection mode; for a conventional recipe, set the temperature yourself.",
    "Use the rack position and cookware the manual recommends; dark pans hold more heat and burn edges.",
    "Make sure air can flow around the food and nothing blocks it.",
@@ -2720,6 +2762,7 @@
   "sym": "The oven temperature is not accurate",
   "cause": "In convection mode the automatic setting lowers the set temperature by about 15 degrees, a new oven behaves differently from an old one, or air cannot circulate around the shelf.",
   "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "On convection, check the automatic settings; they lower the set temperature by about 15 degrees for better convection results.",
    "With a new oven, follow the times, temperatures and rack positions in the manual; differences from an old oven are normal.",
    "Leave about 2 inches around the sides of the shelf for heat to circulate.",
@@ -2731,6 +2774,7 @@
   "sym": "The oven does not heat at all",
   "cause": "No power reaching the oven, no temperature actually selected, or a technical fault.",
   "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Check the circuit breaker or fuse box and make sure the oven has power.",
    "Make sure you actually selected a temperature when testing.",
    "If it does not heat, or heats unevenly, that is a technical fault; contact Bosch service.",
@@ -3076,6 +3120,7 @@
   "sym": "The oven heating element looks broken",
   "cause": "A burnt or broken element; the oven runs on high-voltage electricity, so this is not home repair work.",
   "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Do not take the oven apart or try to repair the element yourself; Bosch states repairs are for technicians.",
    "Switch the oven off at the breaker and contact Bosch service.",
    "Do not use the oven until it is repaired."
@@ -3184,6 +3229,7 @@
   "sym": "How do I descale the kettle?",
   "cause": "Limescale builds up inside over time, slows the boil and changes the taste of the water.",
   "steps": [
+   "Unplug the kettle before doing anything, never open or fill it while it is plugged in, don't fill past the maximum mark so boiling water can't spill out, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Fill the kettle to the MAX mark and boil it.",
    "Once it switches off, unplug it, then add two cups of white vinegar or one tablespoon of lemon salt to the boiled water.",
    "Leave the solution in the kettle for a few hours.",
@@ -3196,6 +3242,7 @@
   "sym": "How do I clean the anti-calc filter?",
   "cause": "The filter catches scale and particles; once blocked it cuts the water flow and affects taste.",
   "steps": [
+   "Unplug the kettle before doing anything, never open or fill it while it is plugged in, don't fill past the maximum mark so boiling water can't spill out, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Take the filter out of the kettle.",
    "Rinse it under the tap and rub it gently with a soft nylon brush.",
    "You can also leave it in the kettle while descaling.",
@@ -3208,6 +3255,7 @@
   "sym": "The kettle water tastes or smells odd",
   "cause": "Liquids other than drinking water, or limescale built up inside the kettle.",
   "steps": [
+   "Unplug the kettle before doing anything, never open or fill it while it is plugged in, don't fill past the maximum mark so boiling water can't spill out, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Use drinking or distilled water only; the kettle is designed for drinking water and nothing else.",
    "Check for limescale inside the kettle.",
    "If there is scale, descale it (white vinegar or lemon salt in boiled water, leave a few hours, then rinse, boil clean water and rinse again).",
@@ -3218,6 +3266,7 @@
   "sym": "How do I descale the steam iron?",
   "cause": "Scale builds up over time, faster the harder your water is. Without regular descaling it causes brown stains, brown water and leaking, and the steam gets weaker.",
   "steps": [
+   "Unplug the iron before doing anything, never fill it with water while it is hot, never leave it face-down on clothes or on its soleplate while plugged in, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Fill the water tank and switch the iron on (with adjustable settings: MAX temperature and NO STEAM).",
    "When the light goes out, unplug it and hold it over the sink with the soleplate horizontal.",
    "Activate CALC CLEAN with the button or selector; this varies by model and may need holding it down.",
@@ -3230,6 +3279,7 @@
   "sym": "How do I clean the soleplate of stains or stuck fabric?",
   "cause": "Fabric residue or deposits on the soleplate make the iron drag and leave marks.",
   "steps": [
+   "Unplug the iron before doing anything, never fill it with water while it is hot, never leave it face-down on clothes or on its soleplate while plugged in, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Make sure the iron is unplugged.",
    "Wait until it has cooled completely.",
    "Wipe the soleplate with a damp cloth and remove flakes and deposits.",
@@ -3254,6 +3304,7 @@
   "sym": "How do I clean the air fryer?",
   "cause": "Grease and food residue on the non-stick surface burn on with every use and make food stick.",
   "steps": [
+   "Unplug the air fryer before cleaning, let it cool completely before removing the basket or touching any hot part, never put water into hot oil, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Clean the appliance with a damp, non-abrasive sponge and ordinary washing-up liquid.",
    "No aggressive cleaners, scouring sponges or abrasive pads.",
    "No special metal cleaning agents.",
@@ -3265,6 +3316,7 @@
   "sym": "The inner bowl is scratched",
   "cause": "Salting food while it cooks scratches the surface, and so do metal utensils.",
   "steps": [
+   "Unplug the air fryer before cleaning, let it cool completely before removing the basket or touching any hot part, never put water into hot oil, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Do not salt food until the end of cooking.",
    "Use wooden or silicone utensils, not metal.",
    "On models with a tray, do not use metal utensils in it so it stays good longer."
@@ -3274,6 +3326,7 @@
   "sym": "Which blender parts are dishwasher safe?",
   "cause": "The motor base holds the electrics and cannot be washed, but every other part is safe.",
   "steps": [
+   "Unplug the blender before doing anything, never put your hand or a tool inside the jug while it is plugged in — the blade is sharp and spins fast — and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Every part except the motor base is dishwasher safe.",
    "Clean the motor base with a damp cloth only.",
    "Take the parts apart and reassemble them as the manual shows before washing."
@@ -3304,6 +3357,7 @@
   "sym": "How do I clean the oven?",
   "cause": "Grease and debris absorb heat, make the oven less efficient and give off smells.",
   "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "If the oven has a self-clean feature, run it as the manual says, and take the racks and all accessories out first.",
    "For spot cleaning inside, use an oven cleaner.",
    "Stainless steel surfaces: mild soapy water and a soft cloth, then a stainless conditioner (not on logos, control labels or black steel).",
@@ -3316,6 +3370,7 @@
   "sym": "How do I clean the oven racks?",
   "cause": "Racks collect baked-on grease, and self-cleaning does not fix them; they have to come out first.",
   "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Never leave the racks in the oven during the self-clean programme.",
    "Pull the rack towards you on both sides until it stops, then tilt it up and pull it out.",
    "If needed, take the rack apart: lay it flat, rotate one side of the top rack up past the stop, and lift it out.",

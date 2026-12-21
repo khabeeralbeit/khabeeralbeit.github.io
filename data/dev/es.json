@@ -120,6 +120,7 @@
   "sym": "La freidora no se enciende en absoluto",
   "cause": "El enchufe no está metido a fondo, o hay demasiados aparatos en la misma toma, o el cajón no está cerrado del todo. Algunos modelos llevan un sensor de cajón que corta la resistencia y el ventilador.",
   "steps": [
+   "Desenchufe la freidora de aire antes de limpiarla, deje que se enfríe del todo antes de sacar la cesta o tocar cualquier parte caliente, nunca eche agua en aceite caliente y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Compruebe que el enchufe está metido a fondo en la toma.",
    "Desenchufe los otros aparatos de esa toma o pruebe otra.",
    "Cierre el cajón del todo. En los modelos con sensor de cajón, un cajón abierto corta el calor y el ventilador.",
@@ -131,6 +132,7 @@
   "sym": "La freidora se enciende pero no calienta",
   "cause": "La temperatura está en 40 °C o menos, o la cubeta o el cajón no están bien asentados y el sensor de cubeta mantiene la resistencia apagada, o la resistencia está averiada.",
   "steps": [
+   "Desenchufe la freidora de aire antes de limpiarla, deje que se enfríe del todo antes de sacar la cesta o tocar cualquier parte caliente, nunca eche agua en aceite caliente y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Suba la temperatura por encima de 40 °C.",
    "Saque la cubeta y vuelva a colocarla hasta que cierre del todo.",
    "Mire los bordes de plástico de la cubeta: si están agrietados o rotos, el sensor de cubeta no funcionará.",
@@ -142,6 +144,7 @@
   "sym": "La plancha no produce vapor",
   "cause": "El depósito está vacío, o la plancha no ha alcanzado la temperatura, o el termostato está en una posición baja (un punto o SYNTH) con el vapor cerrado.",
   "steps": [
+   "Desenchufe la plancha antes de hacer cualquier cosa, no le añada agua mientras esté caliente, no la deje boca abajo sobre la ropa ni sobre la suela mientras esté enchufada y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Llene el depósito de agua.",
    "Espere a que se apague la luz de temperatura; entonces la plancha está lista para dar vapor. En los modelos OptimalTemp la luz queda encendida cuando está lista.",
    "Ponga el termostato en dos o tres puntos, o en LINEN, y abra el interruptor de vapor en la parte superior del asa.",
@@ -152,6 +155,7 @@
   "sym": "La plancha no calienta",
   "cause": "La plancha ha entrado en apagado automático, o la temperatura no está puesta, o hay un problema con el cable o la toma, o el selector de tensión está en la tensión equivocada.",
   "steps": [
+   "Desenchufe la plancha antes de hacer cualquier cosa, no le añada agua mientras esté caliente, no la deje boca abajo sobre la ropa ni sobre la suela mientras esté enchufada y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Mueva la plancha o pulse el botón de encendido. La plancha se apaga sola si se deja plana más de 30 segundos, o de pie sobre el talón más de 8 minutos.",
    "Ponga el termostato en la posición del tejido y espere dos o tres minutos.",
    "Revise el cable, el enchufe y la toma.",
@@ -195,6 +199,7 @@
   "sym": "La hervidora no se enciende y no se ilumina",
   "cause": "El enchufe o la toma, ha saltado la protección de ebullición en seco, o hay cal en la base.",
   "steps": [
+   "Desenchufe el hervidor antes de hacer cualquier cosa, no lo abra ni lo llene mientras esté enchufado, no supere la marca de máximo para que el agua hirviendo no se derrame y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Compruebe que el enchufe está bien metido y que la toma funciona.",
    "Levante la hervidora de la base, llénela de agua fría y vuelva a ponerla. La protección de ebullición en seco se rearma al levantarla y llenarla; salta cuando el agua baja o se acaba.",
    "Descalcifique: cada tres meses con agua blanda y una vez al mes con agua dura. Use cualquier descalcificador siguiendo su etiqueta, o un remojo de vinagre blanco diluido.",
@@ -205,6 +210,7 @@
   "sym": "La batidora no arranca nada",
   "cause": "La jarra no está bien encajada y el bloqueo de seguridad está activo, o el enchufe no está metido, o la tapa no está cerrada, o el botón no está en OFF.",
   "steps": [
+   "Desenchufe la batidora antes de hacer cualquier cosa, nunca meta la mano ni un utensilio dentro del vaso mientras esté enchufada: la cuchilla es afilada y gira rápido; y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Gire la jarra (o el vaso de picar o el molinillo) en el sentido de las agujas del reloj hasta el final hasta oír un clic: el bloqueo de seguridad impide arrancar si no está encajada.",
    "Compruebe que los clips de la tapa están cerrados por los dos lados (en los modelos HR2037/50 y HR2038/20).",
    "Devuelva el botón a OFF primero y luego gírelo al programa que quiera.",
@@ -215,6 +221,7 @@
   "sym": "La batidora se apaga sola mientras funciona",
   "cause": "Se ha activado la protección contra sobrecalentamiento porque la mezcla era espesa o el tiempo largo.",
   "steps": [
+   "Desenchufe la batidora antes de hacer cualquier cosa, nunca meta la mano ni un utensilio dentro del vaso mientras esté enchufada: la cuchilla es afilada y gira rápido; y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe la batidora y déjela enfriar a temperatura ambiente.",
    "Vuelva a enchufarla y encenderla.",
    "Si hay olor después de apagarse, es el olor normal de la protección: el aparato está bien.",
@@ -244,6 +251,7 @@
   "sym": "La pantalla muestra guiones (---) y la freidora no arranca",
   "cause": "La freidora está actualizando su firmware. Tarda unos minutos y durante ese tiempo no se puede usar.",
   "steps": [
+   "Desenchufe la freidora de aire antes de limpiarla, deje que se enfríe del todo antes de sacar la cesta o tocar cualquier parte caliente, nunca eche agua en aceite caliente y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Espere a que termine la actualización y no la desenchufe.",
    "Si los guiones siguen mucho tiempo, desenchufe la freidora y vuelva a enchufarla para reiniciarla.",
    "Si la actualización nunca termina, necesita servicio técnico."
@@ -253,6 +261,7 @@
   "sym": "Error E10: temperatura interna demasiado alta",
   "cause": "Las rejillas de ventilación están tapadas o la freidora está demasiado cerca de la pared, así que la temperatura interna superó su límite.",
   "steps": [
+   "Desenchufe la freidora de aire antes de limpiarla, deje que se enfríe del todo antes de sacar la cesta o tocar cualquier parte caliente, nunca eche agua en aceite caliente y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apáguela y deje que se enfríe.",
    "Revise las rejillas y retire lo que las tape.",
    "Deje al menos 15 cm de espacio alrededor de las rejillas, sin nada entre ellas y la pared.",
@@ -263,6 +272,7 @@
   "sym": "Error E1 o E2: el aparato está demasiado frío",
   "cause": "La freidora se guardó en un sitio frío, así que su temperatura es demasiado baja.",
   "steps": [
+   "Desenchufe la freidora de aire antes de limpiarla, deje que se enfríe del todo antes de sacar la cesta o tocar cualquier parte caliente, nunca eche agua en aceite caliente y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchúfela y déjela 30 minutos.",
    "Si estuvo en un sitio frío, deje que alcance la temperatura ambiente al menos 15 minutos antes de enchufarla.",
    "Si el código sigue ahí después de eso, necesita servicio técnico."
@@ -272,6 +282,7 @@
   "sym": "Error E11: tensión de red incorrecta",
   "cause": "El aparato funciona con una tensión distinta de la que tiene asignada, o hay demasiados aparatos en la misma toma.",
   "steps": [
+   "Desenchufe la freidora de aire antes de limpiarla, deje que se enfríe del todo antes de sacar la cesta o tocar cualquier parte caliente, nunca eche agua en aceite caliente y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchúfela y vuelva a enchufarla.",
    "Pruebe otra toma.",
    "Desenchufe los otros aparatos de la misma toma."
@@ -281,6 +292,7 @@
   "sym": "La plancha no quita las arrugas",
   "cause": "La temperatura es demasiado baja para el tejido, o no se está usando vapor, o la plancha se mantiene separada de la prenda.",
   "steps": [
+   "Desenchufe la plancha antes de hacer cualquier cosa, no le añada agua mientras esté caliente, no la deje boca abajo sobre la ropa ni sobre la suela mientras esté enchufada y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Ponga la temperatura del tejido. Seda, lana, algodón y lino necesitan más vapor.",
    "Mantenga pulsado el botón de vapor bajo el asa mientras plancha, y suéltelo cuando pare.",
    "En el planchado vertical, apoye la suela contra la prenda y tense la tela con la otra mano."
@@ -341,6 +353,7 @@
   "sym": "Agua o condensación en la base de la hervidora",
   "cause": "Unas gotas en la base son normales y se secan. Si la condensación va a más y se acumula en la base, la hervidora tiene una fuga.",
   "steps": [
+   "Desenchufe el hervidor antes de hacer cualquier cosa, no lo abra ni lo llene mientras esté enchufado, no supere la marca de máximo para que el agua hirviendo no se derrame y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Seque las gotas con un paño suave o un trozo de papel.",
    "Si el agua vuelve y es más que unas gotas, la hervidora tiene una fuga. Eso no es una reparación casera: contacte con el servicio técnico.",
    "Nunca ponga la hervidora sobre una base mojada ni sumerja la base en agua."
@@ -350,6 +363,7 @@
   "sym": "La jarra se sale por abajo",
   "cause": "La junta tórica no está bien puesta en la unidad de cuchillas, o está agrietada, o se ha lavado en el lavavajillas y se ha endurecido.",
   "steps": [
+   "Desenchufe la batidora antes de hacer cualquier cosa, nunca meta la mano ni un utensilio dentro del vaso mientras esté enchufada: la cuchilla es afilada y gira rápido; y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague la batidora y vacíe la jarra.",
    "Desmonte la unidad de cuchillas.",
    "Ponga la junta en la unidad de cuchillas.",
@@ -425,6 +439,7 @@
   "sym": "La hervidora tarda mucho en hervir",
   "cause": "La resistencia interior está cubierta de cal.",
   "steps": [
+   "Desenchufe el hervidor antes de hacer cualquier cosa, no lo abra ni lo llene mientras esté enchufado, no supere la marca de máximo para que el agua hirviendo no se derrame y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Llene hasta tres cuartos del nivel máximo y hierva.",
    "Cuando se apague, añada vinagre blanco (8% de ácido acético) hasta el nivel máximo.",
    "Déjelo toda la noche.",
@@ -437,6 +452,7 @@
   "sym": "La plancha escupe agua o manchas marrones en la tela",
   "cause": "Cal dentro de la plancha, que sale como agua marrón y manchas y reduce el vapor.",
   "steps": [
+   "Desenchufe la plancha antes de hacer cualquier cosa, no le añada agua mientras esté caliente, no la deje boca abajo sobre la ropa ni sobre la suela mientras esté enchufada y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Llene el depósito y encienda la plancha (en los modelos ajustables: temperatura máxima y sin vapor).",
    "Cuando se apague la luz de temperatura, desenchúfela y sujétela en horizontal sobre el fregadero.",
    "Active Calc-Clean con el botón o el selector (varía según el modelo; mantenga pulsado si hace falta).",
@@ -448,6 +464,7 @@
   "sym": "La plancha gotea por la suela",
   "cause": "Necesita descalcificación (la luz Calc-Clean encendida o parpadeando), o se ha condensado vapor en el tubo en las planchas con generador, o se ha usado agua perfumada en el depósito.",
   "steps": [
+   "Desenchufe la plancha antes de hacer cualquier cosa, no le añada agua mientras esté caliente, no la deje boca abajo sobre la ropa ni sobre la suela mientras esté enchufada y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Si la luz Calc-Clean está encendida o parpadeando, haga el ciclo de descalcificación.",
    "En planchas con generador de vapor, tras un tiempo sin usarla, aleje la plancha de la prenda y pulse el botón de vapor hasta que salga vapor en lugar de agua.",
    "Use agua del grifo normal. El agua perfumada o aromatizada crea cal y bloquea el vapor.",
@@ -623,6 +640,7 @@
   "sym": "Manchas pequeñas dentro de la hervidora",
   "cause": "Cal en la resistencia por agua con muchos minerales. No es dañina, pero reduce el rendimiento de la hervidora.",
   "steps": [
+   "Desenchufe el hervidor antes de hacer cualquier cosa, no lo abra ni lo llene mientras esté enchufado, no supere la marca de máximo para que el agua hirviendo no se derrame y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Use cualquier descalcificador (líquido, en polvo o pastillas) siguiendo su etiqueta.",
    "O con vinagre: llene hasta tres cuartos y hierva, y al apagarse añada vinagre blanco (8%) hasta el nivel máximo, déjelo toda la noche, aclare, hierva agua limpia y vuelva a aclarar.",
    "Si no le gusta el olor a vinagre, use ácido cítrico.",
@@ -633,6 +651,7 @@
   "sym": "El filtro antical está atascado",
   "cause": "Cal y sales acumuladas en el filtro, sobre todo donde el agua es dura.",
   "steps": [
+   "Desenchufe el hervidor antes de hacer cualquier cosa, no lo abra ni lo llene mientras esté enchufado, no supere la marca de máximo para que el agua hirviendo no se derrame y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Saque el filtro y aclárelo bajo el grifo con un cepillo de nailon suave.",
    "También puede dejarlo en la hervidora mientras hace el ciclo de descalcificación.",
    "La malla que retiene la cal se aclara también bajo el grifo.",
@@ -643,6 +662,7 @@
   "sym": "Olor raro o algo de humo de la batidora",
   "cause": "Un aparato nuevo huele en los primeros usos, o un uso largo con ingredientes secos ha calentado el motor.",
   "steps": [
+   "Desenchufe la batidora antes de hacer cualquier cosa, nunca meta la mano ni un utensilio dentro del vaso mientras esté enchufada: la cuchilla es afilada y gira rápido; y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Si el aparato es nuevo, el olor es normal y desaparece en unos usos.",
    "Si el olor o el humo han salido mientras trabajaba: apague la batidora de inmediato y déjela enfriar 60 minutos.",
    "Reduzca la cantidad y el tiempo, y evite los ingredientes muy secos.",
@@ -690,6 +710,7 @@
   "sym": "Sale humo blanco de la freidora",
   "cause": "Comida muy grasa, con aceite acumulado en el fondo de la cubeta. El humo blanco no daña el aparato ni la comida.",
   "steps": [
+   "Desenchufe la freidora de aire antes de limpiarla, deje que se enfríe del todo antes de sacar la cesta o tocar cualquier parte caliente, nunca eche agua en aceite caliente y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Pare de cocinar y absorba el exceso de aceite con papel de cocina, o viértalo.",
    "Siga cocinando.",
    "Si cocina comida grasa a menudo, use una tapa antigoteo, una tapa para aperitivos o una cesta de varios niveles, según el modelo.",
@@ -700,6 +721,7 @@
   "sym": "Limpiar la cubeta y la cesta",
   "cause": "Restos de comida y grasa pegados a la cubeta y a la cesta. Si no se quitan, humean y huelen en cada uso.",
   "steps": [
+   "Desenchufe la freidora de aire antes de limpiarla, deje que se enfríe del todo antes de sacar la cesta o tocar cualquier parte caliente, nunca eche agua en aceite caliente y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Deje que la freidora se enfríe unos 30 minutos antes de limpiarla.",
    "Lave la cubeta y la cesta con agua caliente, lavavajillas líquido y una esponja suave. El recubrimiento antiadherente descarta utensilios metálicos y limpiadores abrasivos.",
    "Si hay comida pegada, llene la cubeta con agua caliente jabonosa, déjela de 5 a 10 minutos y luego lávela.",
@@ -711,6 +733,7 @@
   "sym": "La comida sale blanda, no crujiente",
   "cause": "Demasiada comida de una vez o capas apiladas, o las patatas no se prepararon bien.",
   "steps": [
+   "Desenchufe la freidora de aire antes de limpiarla, deje que se enfríe del todo antes de sacar la cesta o tocar cualquier parte caliente, nunca eche agua en aceite caliente y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Use una sola capa en la cesta y cocine menos cantidad; las capas apiladas no se cocinan por igual.",
    "Agite la cesta a mitad de cocción.",
    "Para patatas caseras: pélelas, córtelas en bastones, déjelas en agua al menos 30 minutos y séquelas con papel de cocina.",
@@ -721,6 +744,7 @@
   "sym": "Olor a plástico en la freidora",
   "cause": "La carcasa y el cajón interior son de plástico, y la cubeta y la cesta tienen recubrimiento de PTFE. Esas piezas sueltan olor en los primeros usos porque la freidora llega a 200 °C.",
   "steps": [
+   "Desenchufe la freidora de aire antes de limpiarla, deje que se enfríe del todo antes de sacar la cesta o tocar cualquier parte caliente, nunca eche agua en aceite caliente y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Antes del primer uso, haga funcionar la freidora vacía a máxima temperatura unos minutos en una habitación ventilada.",
    "Lave la cubeta y la cesta después de cada uso y déjelas secar del todo.",
    "Si el olor sigue tras varios usos, necesita servicio técnico."
@@ -730,6 +754,7 @@
   "sym": "La hervidora hierve y se apaga sola",
   "cause": "Es normal. La hervidora está diseñada para apagarse automáticamente cuando el agua hierve.",
   "steps": [
+   "Desenchufe el hervidor antes de hacer cualquier cosa, no lo abra ni lo llene mientras esté enchufado, no supere la marca de máximo para que el agua hirviendo no se derrame y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "No hay avería: se apaga después de hervir.",
    "Si se apaga antes de hervir, revise la cal de la resistencia y haga un ciclo de descalcificación.",
    "Si sigue cortando antes de tiempo después de descalcificar, necesita servicio técnico."
@@ -739,6 +764,7 @@
   "sym": "Se encendió sin agua: qué ocurre",
   "cause": "La hervidora tiene protección de ebullición en seco y se apaga sola si funciona vacía o con muy poca agua.",
   "steps": [
+   "Desenchufe el hervidor antes de hacer cualquier cosa, no lo abra ni lo llene mientras esté enchufado, no supere la marca de máximo para que el agua hirviendo no se derrame y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Levante la hervidora de la base.",
    "Llene de agua fría y vuelva a ponerla en la base; la protección se rearma sola.",
    "Enciéndala como siempre."
@@ -806,6 +832,7 @@
   "sym": "La luz de la plancha parpadea y no se queda fija",
   "cause": "El parpadeo significa que la plancha aún está calentando, o que ha entrado en el apagado automático por estar quieta y se está enfriando en lugar de calentar.",
   "steps": [
+   "Desenchufe la plancha antes de hacer cualquier cosa, no le añada agua mientras esté caliente, no la deje boca abajo sobre la ropa ni sobre la suela mientras esté enchufada y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Espere a que el parpadeo baje y la luz se quede fija: entonces la plancha está lista.",
    "Si el parpadeo vuelve con la plancha quieta, muévala un poco para que vuelva a calentar.",
    "El apagado automático actúa tras unos 30 segundos de pie sobre la suela o 8 minutos de pie sobre el talón: es normal en los modelos que tienen esta función.",
@@ -816,6 +843,7 @@
   "sym": "Sale humo de la plancha al encenderla",
   "cause": "Grasa del proceso de fabricación en las piezas internas, o agua sobrante dentro de la base que se evapora con el calor: las dos cosas son normales y desaparecen en un rato.",
   "steps": [
+   "Desenchufe la plancha antes de hacer cualquier cosa, no le añada agua mientras esté caliente, no la deje boca abajo sobre la ropa ni sobre la suela mientras esté enchufada y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Déjela calentar un poco en un sitio ventilado.",
    "El humo debería bajar y desaparecer en los primeros usos.",
    "Si el humo sigue o va con olor a quemado: desenchufe la plancha y llame al servicio técnico."
@@ -905,6 +933,7 @@
   "sym": "La batidora se para y se atasca al mezclar",
   "cause": "Demasiados ingredientes o trozos pesados rodean la cuchilla, y el motor o la unidad de cuchillas se para.",
   "steps": [
+   "Desenchufe la batidora antes de hacer cualquier cosa, nunca meta la mano ni un utensilio dentro del vaso mientras esté enchufada: la cuchilla es afilada y gira rápido; y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague la batidora de inmediato.",
    "Quite la tapa de protección si el modelo la lleva.",
    "Use una cuchara o una espátula para soltar los ingredientes que rodean la cuchilla.",
@@ -936,6 +965,7 @@
   "sym": "La mesa de planchar se moja y cae agua al suelo",
   "cause": "La funda de la mesa tiene la espuma o la manta gastadas y hace condensación y gotea, o es condensación normal del vapor fuerte de la plancha.",
   "steps": [
+   "Desenchufe la plancha antes de hacer cualquier cosa, no le añada agua mientras esté caliente, no la deje boca abajo sobre la ropa ni sobre la suela mientras esté enchufada y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Cambie la funda de la mesa de planchar si la espuma o la manta están estropeadas.",
    "Ponga una capa de tela más bajo la funda para reducir la condensación.",
    "Si el agua cae al suelo justo debajo de la plancha, pruebe una mesa con funda diseñada para evitar el goteo.",
@@ -946,6 +976,7 @@
   "sym": "La plancha hace un chasquido cuando está de pie en su base",
   "cause": "Es el sonido del agua que toca las paredes de la cámara de vapor dentro de la base: un ruido normal.",
   "steps": [
+   "Desenchufe la plancha antes de hacer cualquier cosa, no le añada agua mientras esté caliente, no la deje boca abajo sobre la ropa ni sobre la suela mientras esté enchufada y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "No se preocupe, ese ruido es normal y no afecta al rendimiento de la plancha.",
    "Si el ruido va con goteo continuo o la plancha ha dejado de calentar, entonces sí necesita servicio técnico."
   ]
@@ -984,6 +1015,7 @@
   "sym": "El hervidor no se apaga cuando el agua hierve",
   "cause": "La tapa del hervidor no está bien cerrada o el filtro no está en su sitio, y el hervidor no detecta bien que ha llegado a la ebullición.",
   "steps": [
+   "Desenchufe el hervidor antes de hacer cualquier cosa, no lo abra ni lo llene mientras esté enchufado, no supere la marca de máximo para que el agua hirviendo no se derrame y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe el hervidor de inmediato si el agua hierve y no se apaga.",
    "Compruebe que la tapa está cerrada hasta el final.",
    "Compruebe que el filtro está bien montado en su sitio.",
@@ -994,6 +1026,7 @@
   "sym": "Se puede usar el hervidor sin el filtro antical",
   "cause": "El filtro evita que las láminas pequeñas de cal caigan en la bebida: sin él la cal llega a las tazas, y la cal no es mala para la salud pero puede cambiar el sabor de la bebida.",
   "steps": [
+   "Desenchufe el hervidor antes de hacer cualquier cosa, no lo abra ni lo llene mientras esté enchufado, no supere la marca de máximo para que el agua hirviendo no se derrame y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Puede encender el hervidor sin el filtro, pero puede notar un sabor raro en la bebida.",
    "Limpie el filtro con regularidad o cámbielo si está tapado.",
    "Descalcifique el hervidor cada cierto tiempo para que el sabor siga bien."
@@ -1032,6 +1065,7 @@
   "sym": "El botón de vapor fuerte (steam boost) no funciona",
   "cause": "El botón no se pulsa y se suelta bien, o la plancha está a una temperatura por debajo de 3 y el vapor fuerte está bloqueado, o el vapor se ha gastado todo de una vez.",
   "steps": [
+   "Desenchufe la plancha antes de hacer cualquier cosa, no le añada agua mientras esté caliente, no la deje boca abajo sobre la ropa ni sobre la suela mientras esté enchufada y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Pulse el botón de vapor fuerte y suéltelo rápido: hay que pulsar y soltar, no dejarlo pulsado.",
    "Suba la temperatura a 3 o más: el vapor fuerte no está disponible en 1 y 2.",
    "En los modelos OptimalTemp no hace falta ajustar la temperatura.",
@@ -1087,6 +1121,7 @@
   "sym": "La batidora no arranca o se para mientras funciona",
   "cause": "El aparato se ha sobrecargado (la comida ha atascado el útil) y ha saltado el corte electrónico, o la jarra se ha soltado de su sitio.",
   "steps": [
+   "Desenchufe la batidora antes de hacer cualquier cosa, nunca meta la mano ni un utensilio dentro del vaso mientras esté enchufada: la cuchilla es afilada y gira rápido; y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Ponga el selector de velocidad en 0 (apagado).",
    "Desenchufe la batidora antes de nada.",
    "Quite la causa de la sobrecarga: saque la comida que atasca el útil y reduzca la cantidad.",
@@ -1098,6 +1133,7 @@
   "sym": "El anillo de luz alrededor del selector de velocidad parpadea rápido",
   "cause": "La jarra o el vaso de picar no están bien montados, o se han soltado durante el funcionamiento, o el motor se ha parado por sobrecarga.",
   "steps": [
+   "Desenchufe la batidora antes de hacer cualquier cosa, nunca meta la mano ni un utensilio dentro del vaso mientras esté enchufada: la cuchilla es afilada y gira rápido; y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague la batidora y ponga el selector en 0.",
    "Desenchufe el aparato.",
    "Monte bien la jarra o el vaso y ciérrelo hasta el final.",
@@ -1108,6 +1144,7 @@
   "sym": "Las piezas de plástico de la batidora se han teñido después de zanahoria o lombarda",
   "cause": "El zumo de zanahoria y lombarda deja una capa de color en el plástico: no es un defecto, pero necesita una limpieza concreta.",
   "steps": [
+   "Desenchufe la batidora antes de hacer cualquier cosa, nunca meta la mano ni un utensilio dentro del vaso mientras esté enchufada: la cuchilla es afilada y gira rápido; y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Limpie las piezas en cuanto termina, antes de que los restos se sequen.",
    "Ponga unas gotas de aceite de cocina en un paño y limpie la capa roja.",
    "Después lave con normalidad con agua y jabón."
@@ -1240,6 +1277,7 @@
   "sym": "El horno eléctrico no funciona nada",
   "cause": "El fusible está fundido o ha saltado, o el enchufe no está en una toma con tierra, o el bloqueo de botones está activado, o el ventilador del horno está estropeado.",
   "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Mire el cuadro eléctrico: si el fusible ha saltado, vuelva a subirlo, y si está fundido, cámbielo.",
    "Compruebe que el enchufe está en una toma con tierra y bien metido.",
    "Si los botones o mandos no responden, mire el bloqueo de botones en el manual: puede estar activado (solo en algunos modelos).",
@@ -1260,6 +1298,7 @@
   "sym": "El horno no calienta y los fuegos sí funcionan",
   "cause": "El reloj no está puesto: la mayoría de los hornos nuevos no funcionan hasta que se ajusta el reloj, o hay un fusible fundido, o el enchufe no tiene tierra, o el bloqueo de botones está activado.",
   "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Ajuste el reloj del horno como dice el manual: la mayoría de los hornos no funcionan antes de eso.",
    "Si el reloj está puesto y sigue sin calentar: mire los fusibles del cuadro eléctrico y vuelva a subirlos o cámbielos si están fundidos.",
    "Compruebe que el enchufe está en una toma con tierra y bien metido.",
@@ -1694,6 +1733,7 @@
   "sym": "El ventilador del horno no funciona",
   "cause": "El fusible está fundido o ha saltado, o el enchufe no está en una toma con tierra, o no hay corriente en la casa, o el horno no está en la función y la temperatura correctas, o el temporizador de minutos no está en modo manual.",
   "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Mire el cuadro eléctrico: si el fusible ha saltado, vuelva a subirlo, y si está fundido, cámbielo.",
    "Compruebe que el enchufe está en una toma con tierra y bien metido.",
    "Compruebe que hay corriente en la casa.",
@@ -1876,6 +1916,7 @@
   "sym": "El horno no funciona nada (no hay corriente)",
   "cause": "El modo de ahorro de energía ha dejado el horno en espera, o un fusible o un automático ha saltado, o el horno se apagó justo después de cocinar y el dispositivo de seguridad cortó la corriente.",
   "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Gire el mando izquierdo o pulse cualquier botón: así el horno sale de espera.",
    "Mire el fusible y el automático de la casa: si han saltado, vuelva a subirlos, y si están fundidos, cámbielos.",
    "No apague el horno justo después de cocinar: el ventilador de refrigeración funciona hasta que el horno se enfría, y si lo apaga mientras se enfría el dispositivo de seguridad puede cortar la corriente.",
@@ -1886,6 +1927,7 @@
   "sym": "La temperatura del horno no es la correcta (demasiado calor o poco)",
   "cause": "El modo convección baja la temperatura automáticamente 25 grados Fahrenheit, o la bandeja o el estante no son los adecuados, o el aire no pasa bien, o se abre la puerta muchas veces, o la corriente no es estable.",
   "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Tenga en cuenta que el ajuste automático de convección baja 25 grados Fahrenheit la temperatura que ha puesto: si la receta no es de convección, ajuste la temperatura usted.",
    "Use el estante y la bandeja que recomienda el manual: las bandejas oscuras retienen más calor y queman por los bordes.",
    "Compruebe que el aire pasa alrededor de la comida y que nada lo corta.",
@@ -2720,6 +2762,7 @@
   "sym": "La temperatura del horno no es la correcta",
   "cause": "En el modo de aire caliente el ajuste automático baja la temperatura unos 15 grados, y el horno nuevo cocina distinto del viejo, o el aire no gira alrededor de la bandeja.",
   "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Si usa aire caliente, revise el ajuste automático: baja unos 15 grados la temperatura puesta para un resultado mejor.",
    "Si el horno es nuevo, siga el tiempo, la temperatura y la posición de bandeja de la guía: la diferencia con un horno viejo es normal.",
    "Deje unos 2 centímetros libres alrededor de los lados de la bandeja para que el aire gire.",
@@ -2731,6 +2774,7 @@
   "sym": "El horno no calienta nada",
   "cause": "No llega corriente al horno, o no se ha ajustado la temperatura, o hay una avería técnica.",
   "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Revise el automático o el fusible del cuadro eléctrico y compruebe que llega corriente al horno.",
    "Compruebe que eligió de verdad una temperatura al hacer la prueba.",
    "Si el horno no calienta o calienta de forma desigual, es una avería técnica: llame al servicio de Bosch.",
@@ -3076,6 +3120,7 @@
   "sym": "La resistencia del horno parece estropeada",
   "cause": "Resistencia quemada o cortada, y el horno trabaja con corriente de alta tensión: esto no es trabajo para hacer en casa.",
   "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "No desmonte el horno ni intente arreglar la resistencia: Bosch dice claramente que la reparación es para técnicos.",
    "Corte la corriente del horno desde el automático y llame al servicio de Bosch.",
    "No use el horno hasta que esté reparado."
@@ -3184,6 +3229,7 @@
   "sym": "Cómo limpiar la cal del hervidor",
   "cause": "Con el tiempo la cal se acumula dentro del hervidor y hace más lento el calentamiento y cambia el sabor del agua.",
   "steps": [
+   "Desenchufe el hervidor antes de hacer cualquier cosa, no lo abra ni lo llene mientras esté enchufado, no supere la marca de máximo para que el agua hirviendo no se derrame y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Llene el hervidor hasta la marca MAX y enciéndalo hasta que hierva.",
    "Cuando se apague, desenchúfelo y eche en el agua hirviendo dos vasos de vinagre blanco o una cucharada grande de sal de limón.",
    "Deje la mezcla en el hervidor unas horas.",
@@ -3196,6 +3242,7 @@
   "sym": "Cómo limpiar el filtro antical",
   "cause": "El filtro retiene la cal y las impurezas, y si se tapa reduce el paso del agua y afecta al sabor.",
   "steps": [
+   "Desenchufe el hervidor antes de hacer cualquier cosa, no lo abra ni lo llene mientras esté enchufado, no supere la marca de máximo para que el agua hirviendo no se derrame y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Saque el filtro del hervidor.",
    "Lávelo bajo el grifo y frótelo con suavidad con un cepillo de nailon suave.",
    "También puede dejarlo en el hervidor mientras descalcifica.",
@@ -3208,6 +3255,7 @@
   "sym": "Sabor u olor raro en el agua del hervidor",
   "cause": "Líquidos que no son agua potable, o acumulación de cal dentro del hervidor.",
   "steps": [
+   "Desenchufe el hervidor antes de hacer cualquier cosa, no lo abra ni lo llene mientras esté enchufado, no supere la marca de máximo para que el agua hirviendo no se derrame y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Use solo agua potable o agua destilada: el hervidor está diseñado solo para líquidos de agua potable.",
    "Mire si hay cal acumulada dentro del hervidor.",
    "Si hay cal, descalcifique (vinagre blanco o sal de limón con el agua hirviendo, déjelo unas horas, y luego aclare, hierva agua limpia y aclare otra vez).",
@@ -3218,6 +3266,7 @@
   "sym": "Cómo descalcificar la plancha",
   "cause": "La cal se acumula con el tiempo, y cuanto más dura es el agua de su zona, más rápido se acumula. Sin descalcificar con regularidad salen manchas marrones, agua marrón y fugas, y el vapor pierde fuerza.",
   "steps": [
+   "Desenchufe la plancha antes de hacer cualquier cosa, no le añada agua mientras esté caliente, no la deje boca abajo sobre la ropa ni sobre la suela mientras esté enchufada y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Llene el depósito y encienda la plancha (si tiene ajustes: MAX de temperatura y NO STEAM).",
    "Cuando la luz se apague, desenchúfela y sujétela sobre el fregadero con la base en horizontal.",
    "Active la función CALC CLEAN con el botón o el interruptor (cambia de un modelo a otro, a veces con una pulsación larga).",
@@ -3230,6 +3279,7 @@
   "sym": "Cómo limpiar la base de la plancha de manchas o de tela pegada",
   "cause": "Restos de tela o depósitos en la base hacen que la plancha tire de la ropa y deje marcas.",
   "steps": [
+   "Desenchufe la plancha antes de hacer cualquier cosa, no le añada agua mientras esté caliente, no la deje boca abajo sobre la ropa ni sobre la suela mientras esté enchufada y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Compruebe que la plancha está desenchufada.",
    "Espere a que se enfríe del todo.",
    "Pase un paño húmedo por la base y quite las costras y los depósitos.",
@@ -3254,6 +3304,7 @@
   "sym": "Cómo limpiar la freidora de aire",
   "cause": "La grasa y los restos en la superficie antiadherente se queman con cada uso y hacen que la comida se pegue.",
   "steps": [
+   "Desenchufe la freidora de aire antes de limpiarla, deje que se enfríe del todo antes de sacar la cesta o tocar cualquier parte caliente, nunca eche agua en aceite caliente y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Limpie el aparato con una esponja suave húmeda y lavavajillas normal.",
    "Prohibido usar limpiadores fuertes, estropajo áspero o utensilios que rascan.",
    "Prohibido usar limpiadores especiales para metales.",
@@ -3265,6 +3316,7 @@
   "sym": "La cubeta interior se ha rayado",
   "cause": "Salar la comida mientras se cocina hace arañazos en la superficie, y los utensilios metálicos también.",
   "steps": [
+   "Desenchufe la freidora de aire antes de limpiarla, deje que se enfríe del todo antes de sacar la cesta o tocar cualquier parte caliente, nunca eche agua en aceite caliente y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "No sale la comida hasta el final de la cocción.",
    "Use utensilios de madera o de silicona, no metálicos.",
    "Si hay un cajón o una bandeja, no use utensilios metálicos con ellos para que duren más."
@@ -3274,6 +3326,7 @@
   "sym": "Qué piezas de la batidora se pueden lavar en el lavavajillas",
   "cause": "La base del motor lleva la corriente y no se puede lavar, pero el resto de piezas sí son seguras.",
   "steps": [
+   "Desenchufe la batidora antes de hacer cualquier cosa, nunca meta la mano ni un utensilio dentro del vaso mientras esté enchufada: la cuchilla es afilada y gira rápido; y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Todas las piezas de la batidora menos la base del motor se pueden lavar en el lavavajillas.",
    "La base del motor se limpia solo con un paño húmedo.",
    "Desmonte y monte las piezas como indica la guía antes de lavarlas."
@@ -3304,6 +3357,7 @@
   "sym": "Cómo limpiar el horno",
   "cause": "La grasa y los restos quitan calor, hacen que el horno sea menos eficiente y producen olor.",
   "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Si el horno tiene limpieza automática, póngala según la guía, y saque los estantes y todos los accesorios antes de ponerla.",
    "Para limpiar zonas concretas dentro del horno use limpiador de hornos.",
    "Superficies de acero inoxidable: agua y jabón suave con un paño suave, y después abrillantador de acero inoxidable (no lo ponga en los logotipos, en las etiquetas de los botones ni en el acero inoxidable negro).",
@@ -3316,6 +3370,7 @@
   "sym": "Cómo limpiar los estantes del horno",
   "cause": "En los estantes se acumula grasa endurecida, y la limpieza automática no sirve para ellos: hay que sacarlos primero.",
   "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Está prohibido dejar los estantes dentro del horno durante el programa de limpieza automática.",
    "Saque el estante tirando de los dos lados hasta el final y luego inclínelo hacia arriba para sacarlo.",
    "Si hace falta, desmonte el estante en dos partes: póngalo sobre una superficie plana y gire un lado hacia arriba hasta que pase el tope, y luego tire.",
