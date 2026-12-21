@@ -1184,6 +1184,7 @@
   "sym": "Mikrodalga çalışıyor ama ısıtmıyor",
   "cause": "Çoğunlukla basit bir ayar veya montaj sorunu: demo modu açık, ya da mutfak zamanlayıcısı yanlışlıkla devreye girmiş, ya da kapak iyi kapanmıyor, ya da cihazın çevresinde havalandırma boşluğu yok.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Mikrodalganın demo modunda olmadığından emin olun: modelinizin kılavuzuna bakın.",
    "Mutfak zamanlayıcısının çalışmadığından emin olun: ısıtmadan kendi kendine sayar.",
    "Kapağı açıp tekrar kapatın, kapak ile iç bölme arasında bir şey olmadığından emin olun.",
@@ -1195,6 +1196,7 @@
   "sym": "Yemek mikrodalgada ısınmıyor",
   "cause": "Elektrik voltajı normalden düşük, ya da kapak iyi kapanmamış, ya da uzun süre aralıksız kullanılmış, ya da tabak yerine oturmamış, ya da cihazın çevresinde havalandırma yok.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriğin normal voltajda geldiğinden emin olun (230 volt): düşük voltaj cihazın düzgün çalışmasını engeller.",
    "Kapağı açıp tekrar kapatın, kapak ile iç bölme arasında bir şey sıkışmış mı bakın.",
    "Cihaz uzun süre çalıştıysa bir süre bırakın, sonra tekrar çalıştırın.",
@@ -1206,6 +1208,7 @@
   "sym": "Mikrodalganın içinde su yoğunlaşması",
   "cause": "Yüksek nem veya çok su içeren yemeklerin sık sık ısıtılması: genelde tehlikeli değildir.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Her kullanımdan sonra mikrodalganın iyi havalandığından emin olun.",
    "Pişirmeden sonra buharın çıkması için kapağı bir süre aralık bırakın.",
    "Her kullanımdan sonra iç bölmeyi kuru bir bezle silin."
@@ -1533,6 +1536,7 @@
   "sym": "Mikrodalganın kapağının çevresinden buhar veya hava çıkıyor",
   "cause": "Kapak contası yerinde değil veya bozuk, ya da contada yemek artığı var.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kapak contasına bakın, yemek artığı veya tanecik varsa silin.",
    "Contanın kesik veya yıpranmış olup olmadığını kontrol edin.",
    "Kapağın boşluk kalmadan iyi kapandığından emin olun.",
@@ -1543,6 +1547,7 @@
   "sym": "START'a basınca mikrodalga başlamıyor",
   "cause": "Kapak tam kapanmamış ve yerine oturmamış, ya da fiş takılı değil veya elektrik yok, ya da kontrol paneli donmuş.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kapağın sonuna kadar kapandığından emin olun.",
    "Fişin takılı olduğundan ve elektrik olduğundan emin olun.",
    "Kontrol panelinin donukluğunu çözmek için CANCEL'a basın.",
@@ -1553,6 +1558,7 @@
   "sym": "Mikrodalganın içinde kıvılcım veya arklar",
   "cause": "İç bölmede metal bir şey var: tabaklarda metal kenar, ya da kaşık ve çatal, ya da duvara yakın alüminyum folyo.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kıvılcım varsa mikrodalgayı hemen kapatın.",
    "Metal kenarlı veya metal boyalı kapları çıkarın.",
    "İçeride kaşık, çatal veya metal alet bırakmayın.",
@@ -1564,6 +1570,7 @@
   "sym": "İlk kullanımda kötü koku veya duman",
   "cause": "Yeni parçalar ilk birkaç kullanımda ısınır: bu normaldir.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Koku gitsin diye mikrodalgayı 10 dakika boş çalıştırın.",
    "İçine limon dilimleri veya limon suyu koyup bir dakika çalıştırın, süreç hızlanır.",
    "Bundan sonra koku veya duman devam ederse: servis."
@@ -1573,6 +1580,7 @@
   "sym": "Mikrodalganın lambası yanmıyor",
   "cause": "Ampul bozuk.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Güvenlik için kendiniz değiştirmeyin.",
    "Teknisyen için Samsung servisini arayın.",
    "Ya da en yakın servis merkezine gidin."
@@ -1582,6 +1590,7 @@
   "sym": "Mikrodalga radyoya veya televizyona parazit yapıyor",
   "cause": "Mikrodalganın normal elektromanyetik yayılımı yakındaki cihazları etkiler.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Mikrodalgayı radyodan, televizyondan ve antenlerden uzaklaştırın.",
    "Parazit yüzünden ekran kesiliyorsa: mikrodalgayı fişten çekin, 10 saniye bekleyin ve geri takın."
   ]
@@ -3274,6 +3283,7 @@
   "sym": "Mikrodalgadan koku nasıl giderilir",
   "cause": "Buhar ve yağ iç duvarlara yapışır ve eski yemek kokusunu tutar.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Yarım bardak su ve bir yemek kaşığı beyaz sirke koyduğunuz bir tabak hazırlayın.",
    "Mikrodalgayı 4-5 dakika çalıştırın.",
    "10-15 dakika kapağı kapalı bırakın: buhar, duvarlardaki kokuyu tutan kiri çözer.",
@@ -11825,6 +11835,7 @@
   "sym": "Kod F148: İnverter sıcaklığı yüksek (1)",
   "cause": "Mikrodalga fırın uzun süre yüksek sıcaklıkta çalıştı ve dahili koruma gücü 300 watt'a düşürdü.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Mikrodalga fırının soğumasını bekleyin.",
    "Havalandırma deliklerini ve fanı temizleyin.",
    "Ağda veya cihazda hiçbir şeyin engellenmediğinden emin olun.",
@@ -11835,6 +11846,7 @@
   "sym": "Kod F149: İnvertör sıcaklığı yüksek (2)",
   "cause": "F148 ile aynı neden: Yüksek sıcaklıkta uzun süre çalıştıktan sonra zayıf soğutma.",
   "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Cihazın soğumasını bekleyin.",
    "Fanı ve havalandırma deliklerini temizleyin.",
    "Mikrodalga fırını uzun süre aralıksız çalıştırmayın.",

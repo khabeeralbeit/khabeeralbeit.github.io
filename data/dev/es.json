@@ -1184,6 +1184,7 @@
   "sym": "El microondas funciona pero no calienta",
   "cause": "Casi siempre es un ajuste o el montaje: el modo demostración (Demo) está activo, o el temporizador de cocina se ha activado por error, o la puerta no cierra bien, o no hay espacio de ventilación alrededor del aparato.",
   "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Compruebe que el microondas no está en modo demostración (Demo): mire el manual de su modelo.",
    "Compruebe que el temporizador de cocina no está activo: cuenta solo, sin calentar.",
    "Abra la puerta y ciérrela otra vez, y compruebe que no hay nada entre la puerta y la cavidad.",
@@ -1195,6 +1196,7 @@
   "sym": "La comida no se calienta en el microondas",
   "cause": "El voltaje de la corriente es más bajo de lo normal, o la puerta no está bien cerrada, o se ha usado mucho tiempo seguido, o el plato no está bien puesto, o no hay ventilación alrededor del aparato.",
   "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Compruebe que la corriente llega con el voltaje normal (230 voltios): un voltaje bajo hace que el aparato no funcione bien.",
    "Abra la puerta y ciérrela otra vez y mire si hay algo atascado entre la puerta y la cavidad.",
    "Si el aparato lleva mucho tiempo funcionando, déjelo un rato y luego vuelva a usarlo.",
@@ -1206,6 +1208,7 @@
   "sym": "Se forma condensación dentro del microondas",
   "cause": "Humedad alta o uso repetido con comida que lleva mucha agua: normalmente no es peligroso.",
   "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Compruebe que el microondas se ventila bien después de cada uso.",
    "Deje la puerta un poco abierta después de cocinar para que salga el vapor.",
    "Pase un paño seco por dentro de la cavidad después de cada uso."
@@ -1533,6 +1536,7 @@
   "sym": "Sale vapor o aire por alrededor de la puerta del microondas",
   "cause": "La junta de la puerta no está bien ajustada o está estropeada, o hay restos de comida en la junta.",
   "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Mire la junta de la puerta por si hay restos de comida o granos, y límpielos.",
    "Revise la junta por si está cortada o desgastada.",
    "Compruebe que la puerta cierra bien, sin ningún hueco.",
@@ -1543,6 +1547,7 @@
   "sym": "El microondas no arranca al pulsar START",
   "cause": "La puerta no está bien cerrada y encajada, o el enchufe no está metido o no hay corriente, o el panel de control se ha colgado.",
   "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Compruebe que la puerta está cerrada hasta el final.",
    "Compruebe que el enchufe está metido y que hay corriente.",
    "Pulse CANCEL para descolgar el panel de control.",
@@ -1553,6 +1558,7 @@
   "sym": "Chispas o arcos dentro del microondas",
   "cause": "Hay algo metálico dentro de la cavidad: bordes metálicos en los platos, o cucharas y tenedores, o papel de aluminio cerca de la pared.",
   "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague el microondas de inmediato si hay chispas.",
    "Quite cualquier recipiente con bordes metálicos o pintura metálica.",
    "No deje cucharas, tenedores ni utensilios metálicos dentro.",
@@ -1564,6 +1570,7 @@
   "sym": "Olor feo o humo en el primer uso",
   "cause": "Los componentes nuevos se calientan las primeras veces: es normal.",
   "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Encienda el microondas vacío 10 minutos para que se vaya el olor.",
    "Ponga rodajas de limón o zumo de limón dentro y enciéndalo un minuto para acelerar el proceso.",
    "Si el olor o el humo siguen después de eso: servicio técnico."
@@ -1573,6 +1580,7 @@
   "sym": "La luz del microondas no se enciende",
   "cause": "La bombilla está estropeada.",
   "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "No la cambie usted, por seguridad.",
    "Llame al servicio de Samsung para pedir un técnico.",
    "O vaya al centro de servicio más cercano."
@@ -1582,6 +1590,7 @@
   "sym": "El microondas hace interferencias en la radio o el televisor",
   "cause": "Las emisiones electromagnéticas normales del microondas afectan a los aparatos cercanos.",
   "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Aleje el microondas de la radio, el televisor y las antenas.",
    "Si la pantalla se corta por la interferencia: desenchufe el microondas, espere 10 segundos y vuelva a enchufarlo."
   ]
@@ -3274,6 +3283,7 @@
   "sym": "Cómo quitar el olor del microondas",
   "cause": "El vapor y la grasa se pegan a las paredes interiores y guardan el olor de comida vieja.",
   "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Ponga un plato con medio vaso de agua y una cucharada grande de vinagre blanco.",
    "Encienda el microondas 4-5 minutos.",
    "Déjelo cerrado 10-15 minutos: el vapor suelta la suciedad que guarda el olor en las paredes.",
@@ -11823,6 +11833,7 @@
   "sym": "Código F148: La temperatura del inversor es alta (1)",
   "cause": "El microondas funcionó durante mucho tiempo a temperatura alta y la protección interna redujo la potencia a 300 vatios.",
   "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Deje que el microondas se enfríe.",
    "Limpie los orificios de ventilación y el ventilador.",
    "Asegúrese de que no haya nada bloqueado en la red o en el dispositivo.",
@@ -11833,6 +11844,7 @@
   "sym": "Código F149: La temperatura del inversor es alta (2)",
   "cause": "El mismo motivo que F148: Enfriamiento deficiente después de un funcionamiento prolongado a alta temperatura.",
   "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Deje que el dispositivo se enfríe.",
    "Limpie el ventilador y los orificios de ventilación.",
    "No opere el microondas durante períodos prolongados y continuos.",

@@ -1184,6 +1184,7 @@
   "sym": "The microwave runs but does not heat",
   "cause": "Usually a setting or installation issue: demo mode is on, the kitchen timer was started by mistake, the door is not closing properly, or there is no clearance for ventilation.",
   "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Check the microwave is not in demo mode; see your model's manual.",
    "Check the kitchen timer is not running; it counts down without heating.",
    "Open and close the door and make sure nothing is caught between door and cavity.",
@@ -1195,6 +1196,7 @@
   "sym": "The food does not get hot in the microwave",
   "cause": "Supply voltage below normal, a door not properly closed, very long continuous use, the turntable not seated, or no ventilation around the appliance.",
   "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Check the supply is at normal voltage (230V); low voltage stops the oven working properly.",
    "Open and close the door and check nothing is caught between door and cavity.",
    "If it has been running a long time, give it a break and use it again later.",
@@ -1206,6 +1208,7 @@
   "sym": "Condensation inside the microwave",
   "cause": "High humidity or frequent use with water-heavy food; usually harmless.",
   "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Make sure the microwave is well ventilated after each use.",
    "Leave the door slightly open after cooking so steam escapes.",
    "Wipe the interior with a dry cloth after every use."
@@ -1533,6 +1536,7 @@
   "sym": "Steam or air escapes around the microwave door",
   "cause": "The door seal is misaligned or worn, or there is food debris on the gasket.",
   "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Check the door gasket for food debris or particles and wipe them off.",
    "Inspect the seal for damage or wear.",
    "Make sure the door closes securely with no gaps.",
@@ -1543,6 +1547,7 @@
   "sym": "The microwave does not start when START is pressed",
   "cause": "The door is not fully closed and latched, the plug is not in or there is no power, or the control panel has frozen.",
   "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Make sure the door is fully closed.",
    "Make sure the plug is in and there is power.",
    "Press CANCEL to unfreeze the control panel.",
@@ -1553,6 +1558,7 @@
   "sym": "Sparking or arcing inside the microwave",
   "cause": "Metal inside the cavity: metal trimmings on dishes, cutlery left in, or foil placed too close to the walls.",
   "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Stop the microwave straight away if it sparks.",
    "Take out any dishes with metal rims or metallic decoration.",
    "Do not leave spoons, forks or other metal utensils inside.",
@@ -1564,6 +1570,7 @@
   "sym": "Bad smell or smoke during first use",
   "cause": "New components heating up for the first few uses; this is normal.",
   "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Run the microwave empty for 10 minutes to clear the smell.",
    "Put lemon slices or lemon juice inside and run it for 1 minute to speed that up.",
    "If the smell or smoke continues after that, it needs service."
@@ -1573,6 +1580,7 @@
   "sym": "The microwave light is not working",
   "cause": "The bulb has failed.",
   "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Do not replace it yourself, for safety.",
    "Contact Samsung support to book a technician.",
    "Or take it to your nearest service centre."
@@ -1582,6 +1590,7 @@
   "sym": "The microwave interferes with the radio or TV",
   "cause": "Normal electromagnetic emission from the microwave affecting nearby electronics.",
   "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Move the microwave away from radios, TVs and antennas.",
    "If the display resets because of the interference, unplug it, wait 10 seconds and plug it back in."
   ]
@@ -3274,6 +3283,7 @@
   "sym": "How do I get rid of smells in the microwave?",
   "cause": "Steam and grease stick to the inner walls and hold on to old food smells.",
   "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Put a bowl with half a cup of water and one tablespoon of white vinegar in the microwave.",
    "Run it for 4 to 5 minutes.",
    "Leave it with the door shut for 10 to 15 minutes; the steam loosens the smell-carrying debris on the walls.",
@@ -11825,6 +11835,7 @@
   "sym": "Code F148: Inverter temperature is high (1)",
   "cause": "The microwave ran for a long time at high heat, and the internal protection reduced the power to 300 watts.",
   "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Let the microwave cool down.",
    "Clean the ventilation holes and the fan.",
    "Make sure that there is nothing blocked on the network or on the device.",
@@ -11835,6 +11846,7 @@
   "sym": "Code F149: Inverter temperature is high (2)",
   "cause": "Same reason as F148: Poor cooling after prolonged operation at high temperature.",
   "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Let the device cool down.",
    "Clean the fan and ventilation holes.",
    "Do not operate the microwave for long continuous periods.",
