@@ -16233,5 +16233,221 @@
    "Make sure that the network is working and the router is in range, and repeat the connection steps in the application.",
    "If not, call Ariston authorized service."
   ]
+ },
+ "3ea701a28e": {
+  "sym": "Carrier Air Conditioning Code E1: Reversed phase sequence or phase loss.",
+  "cause": "Incorrect three-phase electricity connection. Model range: ClassiCool 12K–72K (38KDHT72N-518T).",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check the connection of the phases at the source; Electrical work.",
+   "This job requires a certified air conditioning technician — do not try to fix it yourself."
+  ]
+ },
+ "a7d7fb0ee3": {
+  "sym": "Code E4 in Carrier air conditioning: electrical malfunction.",
+  "cause": "Problem with the power source. Model range: ClassiCool 12K–72K (38KDHT72N-518T).",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check the electricity source.",
+   "This job requires a certified air conditioning technician — do not try to fix it yourself."
+  ]
+ },
+ "09a33d1967": {
+  "sym": "Code E5 in Carrier air conditioning: The external unit coil temperature sensor is open or closed.",
+  "cause": "sensor or connect it. Model range: ClassiCool 12K–72K (38KDHT72N-518T).",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check the sensor and connection.",
+   "This job requires a certified air conditioning technician — do not try to fix it yourself."
+  ]
+ },
+ "a7ba6708e3": {
+  "sym": "P0 code in Carrier air conditioning: high pressure protection.",
+  "cause": "High pressure: poor ventilation or dirty condenser. Model range: ClassiCool 12K–72K (38KDHT72N-518T).",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Clean the condenser and ensure ventilation.",
+   "This job requires a certified air conditioning technician — do not try to fix it yourself."
+  ]
+ },
+ "e89a9350f7": {
+  "sym": "Code P1 in Carrier air conditioning: high pressure protection.",
+  "cause": "Low pressure: lack of charge or blockage. Model range: ClassiCool 12K–72K (38KDHT72N-518T).",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check charging and leaks.",
+   "This job requires a certified air conditioning technician — do not try to fix it yourself."
+  ]
+ },
+ "d120c7551e": {
+  "sym": "P4 code in Carrier air conditioning: surge protection.",
+  "cause": "Overload or electrical malfunction. Model range: ClassiCool 12K–72K (38KDHT72N-518T).",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Maintenance.",
+   "This job requires a certified air conditioning technician — do not try to fix it yourself."
+  ]
+ },
+ "db68262608": {
+  "sym": "Code P6 in Carrier air conditioning: Malfunction in the outdoor unit coil temperature sensor.",
+  "cause": "Excessive sensitivity. Model range: ClassiCool 12K–72K (38KDHT72N-518T).",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Change the sensor.",
+   "This job requires a certified air conditioning technician — do not try to fix it yourself."
+  ]
+ },
+ "55b384cc4d": {
+  "sym": "ON code in Carrier air conditioner: Normal operation in cooling mode (not a malfunction).",
+  "cause": "Status display. Model range: ClassiCool 12K–72K (38KDHT72N-518T).",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "No action.",
+   "If the code comes back after these steps, contact a certified air conditioning technician."
+  ]
+ },
+ "f303d0792b": {
+  "sym": "Code E0 in Carrier air conditioning: error in the EEPROM parameters of the indoor unit.",
+  "cause": "Internal unit board. Model range: Aurora series.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Contact service.",
+   "This job requires a certified air conditioning technician — do not try to fix it yourself."
+  ]
+ },
+ "a13ef5e42f": {
+  "sym": "Code E1 in Carrier air conditioning: Communication malfunction between the indoor and outdoor unit.",
+  "cause": "Communication wires. Model range: Aurora series.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check the communication wires.",
+   "This job requires a certified air conditioning technician — do not try to fix it yourself."
+  ]
+ },
+ "31e9965780": {
+  "sym": "E3 code in Carrier air conditioning: The indoor unit fan speed is outside the normal range.",
+  "cause": "Motor, blade, or board. Model range: Aurora series.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check the motor and blade.",
+   "This job requires a certified air conditioning technician — do not try to fix it yourself."
+  ]
+ },
+ "2f01f85f2b": {
+  "sym": "Code E4 in Carrier air conditioning: Room temperature sensor (T1) is open or closed.",
+  "cause": "The sensor or its connection. Model range: Aurora series.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check the sensor.",
+   "This job requires a certified air conditioning technician — do not try to fix it yourself."
+  ]
+ },
+ "1c726f1ce6": {
+  "sym": "Code E5 in Carrier air conditioning: The evaporator coil temperature sensor (T2) is open or closed.",
+  "cause": "The sensor or its connection. Model range: Aurora series.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check the sensor.",
+   "This job requires a certified air conditioning technician — do not try to fix it yourself."
+  ]
+ },
+ "d319e33722": {
+  "sym": "EC code in Carrier air conditioning: Freon leak detection.",
+  "cause": "Lack of charge or leakage. Model range: Aurora series.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check the charge and leakage.",
+   "This job requires a certified air conditioning technician — do not try to fix it yourself."
+  ]
+ },
+ "573a39ad05": {
+  "sym": "F0 code in Carrier air conditioning: overload protection (current).",
+  "cause": "Overload or electricity. Model range: Aurora series.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check the load and current.",
+   "This job requires a certified air conditioning technician — do not try to fix it yourself."
+  ]
+ },
+ "53d7f424fe": {
+  "sym": "F1 code in Carrier air conditioning: The outside air temperature sensor (T4) is open or closed.",
+  "cause": "The sensor or its connection. Model range: Aurora series.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check the sensor.",
+   "This job requires a certified air conditioning technician — do not try to fix it yourself."
+  ]
+ },
+ "79ae28fbdb": {
+  "sym": "Code F2 in Carrier air conditioning: The condenser coil temperature sensor (T3) is open or closed.",
+  "cause": "The sensor or its connection. Model range: Aurora series.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check the sensor.",
+   "This job requires a certified air conditioning technician — do not try to fix it yourself."
+  ]
+ },
+ "cd72bad764": {
+  "sym": "Code F3 in Carrier air conditioning: The piston displacement temperature (TP) sensor is open or closed.",
+  "cause": "The sensor or its connection. Model range: Aurora series.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check the sensor.",
+   "This job requires a certified air conditioning technician — do not try to fix it yourself."
+  ]
+ },
+ "0b20734bd3": {
+  "sym": "F4 code in Carrier air conditioning: Error in outdoor unit EEPROM parameters.",
+  "cause": "With the external unit board. Model range: Aurora series.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Contact service.",
+   "This job requires a certified air conditioning technician — do not try to fix it yourself."
+  ]
+ },
+ "bb7500e126": {
+  "sym": "F5 code in Carrier air conditioning: The outdoor unit fan speed is outside the normal range.",
+  "cause": "Motor, blade, or board. Model range: Aurora series.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check the motor and blade.",
+   "This job requires a certified air conditioning technician — do not try to fix it yourself."
+  ]
+ },
+ "6410dd3699": {
+  "sym": "P0 code in Carrier air conditioning: Power module (IPM) malfunction or IGBT surge protection.",
+  "cause": "Power module. Model range: Aurora series.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Contact service.",
+   "This job requires a certified air conditioning technician — do not try to fix it yourself."
+  ]
+ },
+ "db60fd7a3e": {
+  "sym": "P1 code in Carrier air conditioning: Protection against over or under voltage.",
+  "cause": "Unstable electricity. Model range: Aurora series.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check the electrical source.",
+   "This job requires a certified air conditioning technician — do not try to fix it yourself."
+  ]
+ },
+ "874052e59b": {
+  "sym": "P2 code in Carrier air conditioning: IPM module overheat protection.",
+  "cause": "The module’s cooling is weak. Model range: Aurora series.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check the module’s cooling.",
+   "This job requires a certified air conditioning technician — do not try to fix it yourself."
+  ]
+ },
+ "6b1bfbd352": {
+  "sym": "Code P4 in Carrier air conditioning: Inverter piston drive malfunction.",
+  "cause": "The drive or the piston. Model range: Aurora series.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Contact service.",
+   "This job requires a certified air conditioning technician — do not try to fix it yourself."
+  ]
  }
 }

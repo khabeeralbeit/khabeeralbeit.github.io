@@ -16233,5 +16233,221 @@
    "Ağın çalıştığından ve yönlendiricinin kapsama alanında olduğundan emin olun ve uygulamadaki bağlantı adımlarını tekrarlayın.",
    "Aksi takdirde Ariston yetkili servisini arayınız."
   ]
+ },
+ "3ea701a28e": {
+  "sym": "Carrier Klima Kodu E1: Ters faz sırası veya faz kaybı.",
+  "cause": "Yanlış üç fazlı elektrik bağlantısı. Model aralığı: ClassiCool 12K–72K (38KDHT72N-518T).",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kaynaktaki fazların bağlantısını kontrol edin; Elektrik işleri.",
+   "Bu iş, sertifikalı bir klima teknisyeni gerektirir; sorunu kendiniz tamir etmeye çalışmayın."
+  ]
+ },
+ "a7d7fb0ee3": {
+  "sym": "Carrier klimasında E4 Kodu: elektrik arızası.",
+  "cause": "Güç kaynağında sorun var. Model aralığı: ClassiCool 12K–72K (38KDHT72N-518T).",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Elektrik kaynağını kontrol edin.",
+   "Bu iş, sertifikalı bir klima teknisyeni gerektirir; sorunu kendiniz tamir etmeye çalışmayın."
+  ]
+ },
+ "09a33d1967": {
+  "sym": "Carrier klimasında E5 Kodu: Dış ünite bobin sıcaklık sensörü açık veya kapalı.",
+  "cause": "sensörü veya bağlayın. Model aralığı: ClassiCool 12K–72K (38KDHT72N-518T).",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Sensörü ve bağlantıyı kontrol edin.",
+   "Bu iş, sertifikalı bir klima teknisyeni gerektirir; sorunu kendiniz tamir etmeye çalışmayın."
+  ]
+ },
+ "a7ba6708e3": {
+  "sym": "Carrier klimasında P0 kodu: yüksek basınç koruması.",
+  "cause": "Yüksek basınç: yetersiz havalandırma veya kirli kondenser. Model aralığı: ClassiCool 12K–72K (38KDHT72N-518T).",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Yoğuşturucuyu temizleyin ve havalandırmayı sağlayın.",
+   "Bu iş, sertifikalı bir klima teknisyeni gerektirir; sorunu kendiniz tamir etmeye çalışmayın."
+  ]
+ },
+ "e89a9350f7": {
+  "sym": "Carrier klimasında P1 Kodu: yüksek basınç koruması.",
+  "cause": "Düşük basınç: şarj eksikliği veya tıkanıklık. Model aralığı: ClassiCool 12K–72K (38KDHT72N-518T).",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Şarjı ve sızıntıları kontrol edin.",
+   "Bu iş, sertifikalı bir klima teknisyeni gerektirir; sorunu kendiniz tamir etmeye çalışmayın."
+  ]
+ },
+ "d120c7551e": {
+  "sym": "Carrier klimasında P4 kodu: aşırı gerilim koruması.",
+  "cause": "Aşırı yük veya elektrik arızası. Model aralığı: ClassiCool 12K–72K (38KDHT72N-518T).",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Bakım.",
+   "Bu iş, sertifikalı bir klima teknisyeni gerektirir; sorunu kendiniz tamir etmeye çalışmayın."
+  ]
+ },
+ "db68262608": {
+  "sym": "Carrier klimasındaki P6 Kodu: Dış ünite bobin sıcaklık sensöründe arıza.",
+  "cause": "Aşırı hassasiyet. Model aralığı: ClassiCool 12K–72K (38KDHT72N-518T).",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Sensörü değiştirin.",
+   "Bu iş, sertifikalı bir klima teknisyeni gerektirir; sorunu kendiniz tamir etmeye çalışmayın."
+  ]
+ },
+ "55b384cc4d": {
+  "sym": "Carrier klimasında AÇIK kodu: Soğutma modunda normal çalışma (arıza değil).",
+  "cause": "Durum ekranı. Model aralığı: ClassiCool 12K–72K (38KDHT72N-518T).",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Eylem yok.",
+   "Bu adımlardan sonra kod tekrar gelirse, sertifikalı bir klima teknisyenine başvurun."
+  ]
+ },
+ "f303d0792b": {
+  "sym": "Carrier klimasında E0 Kodu: iç ünitenin EEPROM parametrelerinde hata.",
+  "cause": "İç ünite kartı. Model aralığı: Aurora serisi.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Servisle iletişime geçin.",
+   "Bu iş, sertifikalı bir klima teknisyeni gerektirir; sorunu kendiniz tamir etmeye çalışmayın."
+  ]
+ },
+ "a13ef5e42f": {
+  "sym": "Carrier klimasında E1 Kodu: İç ve dış ünite arasındaki iletişim arızası.",
+  "cause": "İletişim kabloları. Model aralığı: Aurora serisi.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "İletişim kablolarını kontrol edin.",
+   "Bu iş, sertifikalı bir klima teknisyeni gerektirir; sorunu kendiniz tamir etmeye çalışmayın."
+  ]
+ },
+ "31e9965780": {
+  "sym": "Carrier klimasında E3 kodu: İç ünite fan hızı normal aralığın dışında.",
+  "cause": "Motor, bıçak veya kart. Model aralığı: Aurora serisi.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Motoru ve bıçağı kontrol edin.",
+   "Bu iş, sertifikalı bir klima teknisyeni gerektirir; sorunu kendiniz tamir etmeye çalışmayın."
+  ]
+ },
+ "2f01f85f2b": {
+  "sym": "Carrier klimasında E4 Kodu: Oda sıcaklığı sensörü (T1) açık veya kapalı.",
+  "cause": "Sensör veya bağlantısı. Model aralığı: Aurora serisi.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Sensörü kontrol edin.",
+   "Bu iş, sertifikalı bir klima teknisyeni gerektirir; sorunu kendiniz tamir etmeye çalışmayın."
+  ]
+ },
+ "1c726f1ce6": {
+  "sym": "Carrier klimasında E5 Kodu: Evaporatör bobini sıcaklık sensörü (T2) açık veya kapalı.",
+  "cause": "Sensör veya bağlantısı. Model aralığı: Aurora serisi.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Sensörü kontrol edin.",
+   "Bu iş, sertifikalı bir klima teknisyeni gerektirir; sorunu kendiniz tamir etmeye çalışmayın."
+  ]
+ },
+ "d319e33722": {
+  "sym": "Carrier klimasında EC kodu: Freon sızıntısı tespiti.",
+  "cause": "Şarj eksikliği veya sızıntı. Model aralığı: Aurora serisi.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Şarjı ve sızıntıyı kontrol edin.",
+   "Bu iş, sertifikalı bir klima teknisyeni gerektirir; sorunu kendiniz tamir etmeye çalışmayın."
+  ]
+ },
+ "573a39ad05": {
+  "sym": "Carrier klimasında F0 kodu: aşırı yük koruması (akım).",
+  "cause": "Aşırı yük veya elektrik. Model aralığı: Aurora serisi.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Yükü ve akımı kontrol edin.",
+   "Bu iş, sertifikalı bir klima teknisyeni gerektirir; sorunu kendiniz tamir etmeye çalışmayın."
+  ]
+ },
+ "53d7f424fe": {
+  "sym": "Carrier klimasında F1 kodu: Dış hava sıcaklık sensörü (T4) açık veya kapalı.",
+  "cause": "Sensör veya bağlantısı. Model aralığı: Aurora serisi.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Sensörü kontrol edin.",
+   "Bu iş, sertifikalı bir klima teknisyeni gerektirir; sorunu kendiniz tamir etmeye çalışmayın."
+  ]
+ },
+ "79ae28fbdb": {
+  "sym": "Carrier klimasında F2 Kodu: Kondenser bobini sıcaklık sensörü (T3) açık veya kapalı.",
+  "cause": "Sensör veya bağlantısı. Model aralığı: Aurora serisi.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Sensörü kontrol edin.",
+   "Bu iş, sertifikalı bir klima teknisyeni gerektirir; sorunu kendiniz tamir etmeye çalışmayın."
+  ]
+ },
+ "cd72bad764": {
+  "sym": "Carrier klimasında F3 Kodu: Piston deplasman sıcaklığı (TP) sensörü açık veya kapalı.",
+  "cause": "Sensör veya bağlantısı. Model aralığı: Aurora serisi.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Sensörü kontrol edin.",
+   "Bu iş, sertifikalı bir klima teknisyeni gerektirir; sorunu kendiniz tamir etmeye çalışmayın."
+  ]
+ },
+ "0b20734bd3": {
+  "sym": "Carrier klimasında F4 kodu: Dış ünite EEPROM parametrelerinde hata.",
+  "cause": "Dış ünite kartıyla. Model aralığı: Aurora serisi.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Servisle iletişime geçin.",
+   "Bu iş, sertifikalı bir klima teknisyeni gerektirir; sorunu kendiniz tamir etmeye çalışmayın."
+  ]
+ },
+ "bb7500e126": {
+  "sym": "Carrier klimasında F5 kodu: Dış ünite fan hızı normal aralığın dışında.",
+  "cause": "Motor, bıçak veya kart. Model aralığı: Aurora serisi.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Motoru ve bıçağı kontrol edin.",
+   "Bu iş, sertifikalı bir klima teknisyeni gerektirir; sorunu kendiniz tamir etmeye çalışmayın."
+  ]
+ },
+ "6410dd3699": {
+  "sym": "Carrier klimasında P0 kodu: Güç modülü (IPM) arızası veya IGBT aşırı gerilim koruması.",
+  "cause": "Güç modülü. Model aralığı: Aurora serisi.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Servisle iletişime geçin.",
+   "Bu iş, sertifikalı bir klima teknisyeni gerektirir; sorunu kendiniz tamir etmeye çalışmayın."
+  ]
+ },
+ "db60fd7a3e": {
+  "sym": "Carrier klimasında P1 kodu: Aşırı veya düşük voltaja karşı koruma.",
+  "cause": "Kararsız elektrik. Model aralığı: Aurora serisi.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Elektrik kaynağını kontrol edin.",
+   "Bu iş, sertifikalı bir klima teknisyeni gerektirir; sorunu kendiniz tamir etmeye çalışmayın."
+  ]
+ },
+ "874052e59b": {
+  "sym": "Carrier klimasındaki P2 kodu: IPM modülü aşırı ısınma koruması.",
+  "cause": "Modülün soğutması zayıf. Model aralığı: Aurora serisi.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Modülün soğutmasını kontrol edin.",
+   "Bu iş, sertifikalı bir klima teknisyeni gerektirir; sorunu kendiniz tamir etmeye çalışmayın."
+  ]
+ },
+ "6b1bfbd352": {
+  "sym": "Carrier klimasında P4 Kodu: İnvertör piston tahriki arızası.",
+  "cause": "Tahrik veya piston. Model aralığı: Aurora serisi.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Servisle iletişime geçin.",
+   "Bu iş, sertifikalı bir klima teknisyeni gerektirir; sorunu kendiniz tamir etmeye çalışmayın."
+  ]
  }
 }

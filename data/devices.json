@@ -30113,6 +30113,414 @@
    "url": "https://www.ariston.com/content/dam/ariston/pl/products/water-heaters/electric-heaters/velis-pro-1/velispro-pro-wifi-instrukcja.pdf",
    "level": "1 - الشركة المصنعة",
    "id": "8dd2819aba"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف",
+   "dev_en": "air conditioner",
+   "brand": "Carrier",
+   "sym": "كود E1 في تكييف Carrier: تعاقب أطوار معكوس أو فقد طور.",
+   "cause": "توصيل كهرباء ثلاثي الأطوار غلط. نطاق الموديل: ClassiCool 12K–72K (38KDHT72N-518T).",
+   "steps": [
+    "افصل التكييف من الكهربا واقفل القاطع بتاعه قبل أي حاجة، ومتفتحش اللوحة بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "افحص توصيل الأطوار من المصدر؛ شغل كهربائي.",
+    "الشغل ده محتاج فني تكييف معتمد — متحاولش تصلّحه بنفسك."
+   ],
+   "src": "Carrier ClassiCool 12K-72K R410A IOM — جدول Error code status of PCB of Top Discharge Outdoor Unit، موديل 38KDHT72N-518T",
+   "url": "https://www.carrier.com/commercial/en/ae/media/ClassiCool%2012K%20to%2072K_R410A_IOM_tcm478-51424.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "3ea701a28e"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف",
+   "dev_en": "air conditioner",
+   "brand": "Carrier",
+   "sym": "كود E4 في تكييف Carrier: عطل في الكهرباء.",
+   "cause": "مشكلة في مصدر التغذية. نطاق الموديل: ClassiCool 12K–72K (38KDHT72N-518T).",
+   "steps": [
+    "افصل التكييف من الكهربا واقفل القاطع بتاعه قبل أي حاجة، ومتفتحش اللوحة بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "افحص مصدر الكهرباء.",
+    "الشغل ده محتاج فني تكييف معتمد — متحاولش تصلّحه بنفسك."
+   ],
+   "src": "Carrier ClassiCool 12K-72K R410A IOM — جدول Error code status of PCB of Top Discharge Outdoor Unit، موديل 38KDHT72N-518T",
+   "url": "https://www.carrier.com/commercial/en/ae/media/ClassiCool%2012K%20to%2072K_R410A_IOM_tcm478-51424.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "a7d7fb0ee3"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف",
+   "dev_en": "air conditioner",
+   "brand": "Carrier",
+   "sym": "كود E5 في تكييف Carrier: حساس حرارة كويل الوحدة الخارجية مفتوح أو مقفول.",
+   "cause": "حساس أو توصيله. نطاق الموديل: ClassiCool 12K–72K (38KDHT72N-518T).",
+   "steps": [
+    "افصل التكييف من الكهربا واقفل القاطع بتاعه قبل أي حاجة، ومتفتحش اللوحة بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "افحص الحساس والتوصيل.",
+    "الشغل ده محتاج فني تكييف معتمد — متحاولش تصلّحه بنفسك."
+   ],
+   "src": "Carrier ClassiCool 12K-72K R410A IOM — جدول Error code status of PCB of Top Discharge Outdoor Unit، موديل 38KDHT72N-518T",
+   "url": "https://www.carrier.com/commercial/en/ae/media/ClassiCool%2012K%20to%2072K_R410A_IOM_tcm478-51424.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "09a33d1967"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف",
+   "dev_en": "air conditioner",
+   "brand": "Carrier",
+   "sym": "كود P0 في تكييف Carrier: حماية ضغط عالي.",
+   "cause": "ضغط عالي: تهوية سيئة أو كوندنسر متسخ. نطاق الموديل: ClassiCool 12K–72K (38KDHT72N-518T).",
+   "steps": [
+    "افصل التكييف من الكهربا واقفل القاطع بتاعه قبل أي حاجة، ومتفتحش اللوحة بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "نضّف الكوندنسر واتأكد من التهوية.",
+    "الشغل ده محتاج فني تكييف معتمد — متحاولش تصلّحه بنفسك."
+   ],
+   "src": "Carrier ClassiCool 12K-72K R410A IOM — جدول Error code status of PCB of Top Discharge Outdoor Unit، موديل 38KDHT72N-518T",
+   "url": "https://www.carrier.com/commercial/en/ae/media/ClassiCool%2012K%20to%2072K_R410A_IOM_tcm478-51424.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "a7ba6708e3"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف",
+   "dev_en": "air conditioner",
+   "brand": "Carrier",
+   "sym": "كود P1 في تكييف Carrier: حماية ضغط واطي.",
+   "cause": "ضغط واطي: نقص شحن أو سدد. نطاق الموديل: ClassiCool 12K–72K (38KDHT72N-518T).",
+   "steps": [
+    "افصل التكييف من الكهربا واقفل القاطع بتاعه قبل أي حاجة، ومتفتحش اللوحة بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "افحص الشحن والتسريبات.",
+    "الشغل ده محتاج فني تكييف معتمد — متحاولش تصلّحه بنفسك."
+   ],
+   "src": "Carrier ClassiCool 12K-72K R410A IOM — جدول Error code status of PCB of Top Discharge Outdoor Unit، موديل 38KDHT72N-518T",
+   "url": "https://www.carrier.com/commercial/en/ae/media/ClassiCool%2012K%20to%2072K_R410A_IOM_tcm478-51424.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "e89a9350f7"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف",
+   "dev_en": "air conditioner",
+   "brand": "Carrier",
+   "sym": "كود P4 في تكييف Carrier: حماية تيار.",
+   "cause": "حمل زيادة أو عطل كهربائي. نطاق الموديل: ClassiCool 12K–72K (38KDHT72N-518T).",
+   "steps": [
+    "افصل التكييف من الكهربا واقفل القاطع بتاعه قبل أي حاجة، ومتفتحش اللوحة بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "صيانة.",
+    "الشغل ده محتاج فني تكييف معتمد — متحاولش تصلّحه بنفسك."
+   ],
+   "src": "Carrier ClassiCool 12K-72K R410A IOM — جدول Error code status of PCB of Top Discharge Outdoor Unit، موديل 38KDHT72N-518T",
+   "url": "https://www.carrier.com/commercial/en/ae/media/ClassiCool%2012K%20to%2072K_R410A_IOM_tcm478-51424.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "d120c7551e"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف",
+   "dev_en": "air conditioner",
+   "brand": "Carrier",
+   "sym": "كود P6 في تكييف Carrier: عطل في حساس حرارة كويل الوحدة الخارجية.",
+   "cause": "حساس بايظ. نطاق الموديل: ClassiCool 12K–72K (38KDHT72N-518T).",
+   "steps": [
+    "افصل التكييف من الكهربا واقفل القاطع بتاعه قبل أي حاجة، ومتفتحش اللوحة بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "غيّر الحساس.",
+    "الشغل ده محتاج فني تكييف معتمد — متحاولش تصلّحه بنفسك."
+   ],
+   "src": "Carrier ClassiCool 12K-72K R410A IOM — جدول Error code status of PCB of Top Discharge Outdoor Unit، موديل 38KDHT72N-518T",
+   "url": "https://www.carrier.com/commercial/en/ae/media/ClassiCool%2012K%20to%2072K_R410A_IOM_tcm478-51424.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "db68262608"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف",
+   "dev_en": "air conditioner",
+   "brand": "Carrier",
+   "sym": "كود oN في تكييف Carrier: حالة تشغيل عادي في وضع التبريد (مش عطل).",
+   "cause": "حالة عرض. نطاق الموديل: ClassiCool 12K–72K (38KDHT72N-518T).",
+   "steps": [
+    "افصل التكييف من الكهربا واقفل القاطع بتاعه قبل أي حاجة، ومتفتحش اللوحة بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "مفيش إجراء.",
+    "لو الكود رجع بعد الخطوات دي، كلّم فني تكييف معتمد."
+   ],
+   "src": "Carrier ClassiCool 12K-72K R410A IOM — جدول Error code status of PCB of Top Discharge Outdoor Unit، موديل 38KDHT72N-518T",
+   "url": "https://www.carrier.com/commercial/en/ae/media/ClassiCool%2012K%20to%2072K_R410A_IOM_tcm478-51424.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "55b384cc4d"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف",
+   "dev_en": "air conditioner",
+   "brand": "Carrier",
+   "sym": "كود E0 في تكييف Carrier: خطأ في بارامترات EEPROM الوحدة الداخلية.",
+   "cause": "بوردة الوحدة الداخلية. نطاق الموديل: Aurora series.",
+   "steps": [
+    "افصل التكييف من الكهربا واقفل القاطع بتاعه قبل أي حاجة، ومتفتحش اللوحة بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اتصل بالخدمة.",
+    "الشغل ده محتاج فني تكييف معتمد — متحاولش تصلّحه بنفسك."
+   ],
+   "src": "Carrier Service Manual Serie Aurora، صفحة 69 (Error Display)",
+   "url": "https://www.beijerref.it/AirConditioning-Carrier/wp-content/uploads/2018/03/Service-manual_Serie-Aurora.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "f303d0792b"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف",
+   "dev_en": "air conditioner",
+   "brand": "Carrier",
+   "sym": "كود E1 في تكييف Carrier: عطل اتصال بين الوحدة الداخلية والخارجية.",
+   "cause": "أسلاك الاتصال. نطاق الموديل: Aurora series.",
+   "steps": [
+    "افصل التكييف من الكهربا واقفل القاطع بتاعه قبل أي حاجة، ومتفتحش اللوحة بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "افحص أسلاك الاتصال.",
+    "الشغل ده محتاج فني تكييف معتمد — متحاولش تصلّحه بنفسك."
+   ],
+   "src": "Carrier Service Manual Serie Aurora، صفحة 69 (Error Display)",
+   "url": "https://www.beijerref.it/AirConditioning-Carrier/wp-content/uploads/2018/03/Service-manual_Serie-Aurora.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "a13ef5e42f"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف",
+   "dev_en": "air conditioner",
+   "brand": "Carrier",
+   "sym": "كود E3 في تكييف Carrier: سرعة مروحة الوحدة الداخلية خارج المدى الطبيعي.",
+   "cause": "الموتور أو الريشة أو البوردة. نطاق الموديل: Aurora series.",
+   "steps": [
+    "افصل التكييف من الكهربا واقفل القاطع بتاعه قبل أي حاجة، ومتفتحش اللوحة بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "افحص الموتور والريشة.",
+    "الشغل ده محتاج فني تكييف معتمد — متحاولش تصلّحه بنفسك."
+   ],
+   "src": "Carrier Service Manual Serie Aurora، صفحة 69 (Error Display)",
+   "url": "https://www.beijerref.it/AirConditioning-Carrier/wp-content/uploads/2018/03/Service-manual_Serie-Aurora.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "31e9965780"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف",
+   "dev_en": "air conditioner",
+   "brand": "Carrier",
+   "sym": "كود E4 في تكييف Carrier: حساس حرارة الغرفة (T1) مفتوح أو مقفول.",
+   "cause": "الحساس أو توصيله. نطاق الموديل: Aurora series.",
+   "steps": [
+    "افصل التكييف من الكهربا واقفل القاطع بتاعه قبل أي حاجة، ومتفتحش اللوحة بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "افحص الحساس.",
+    "الشغل ده محتاج فني تكييف معتمد — متحاولش تصلّحه بنفسك."
+   ],
+   "src": "Carrier Service Manual Serie Aurora، صفحة 69 (Error Display)",
+   "url": "https://www.beijerref.it/AirConditioning-Carrier/wp-content/uploads/2018/03/Service-manual_Serie-Aurora.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "2f01f85f2b"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف",
+   "dev_en": "air conditioner",
+   "brand": "Carrier",
+   "sym": "كود E5 في تكييف Carrier: حساس حرارة كويل المبخر (T2) مفتوح أو مقفول.",
+   "cause": "الحساس أو توصيله. نطاق الموديل: Aurora series.",
+   "steps": [
+    "افصل التكييف من الكهربا واقفل القاطع بتاعه قبل أي حاجة، ومتفتحش اللوحة بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "افحص الحساس.",
+    "الشغل ده محتاج فني تكييف معتمد — متحاولش تصلّحه بنفسك."
+   ],
+   "src": "Carrier Service Manual Serie Aurora، صفحة 69 (Error Display)",
+   "url": "https://www.beijerref.it/AirConditioning-Carrier/wp-content/uploads/2018/03/Service-manual_Serie-Aurora.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "1c726f1ce6"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف",
+   "dev_en": "air conditioner",
+   "brand": "Carrier",
+   "sym": "كود EC في تكييف Carrier: كشف تسريب فريون.",
+   "cause": "نقص شحنة أو تسريب. نطاق الموديل: Aurora series.",
+   "steps": [
+    "افصل التكييف من الكهربا واقفل القاطع بتاعه قبل أي حاجة، ومتفتحش اللوحة بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "افحص الشحنة والتسريب.",
+    "الشغل ده محتاج فني تكييف معتمد — متحاولش تصلّحه بنفسك."
+   ],
+   "src": "Carrier Service Manual Serie Aurora، صفحة 69 (Error Display)",
+   "url": "https://www.beijerref.it/AirConditioning-Carrier/wp-content/uploads/2018/03/Service-manual_Serie-Aurora.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "d319e33722"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف",
+   "dev_en": "air conditioner",
+   "brand": "Carrier",
+   "sym": "كود F0 في تكييف Carrier: حماية من زيادة التحميل (التيار).",
+   "cause": "حمل زيادة أو كهربا. نطاق الموديل: Aurora series.",
+   "steps": [
+    "افصل التكييف من الكهربا واقفل القاطع بتاعه قبل أي حاجة، ومتفتحش اللوحة بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "افحص الحمل والتيار.",
+    "الشغل ده محتاج فني تكييف معتمد — متحاولش تصلّحه بنفسك."
+   ],
+   "src": "Carrier Service Manual Serie Aurora، صفحة 69 (Error Display)",
+   "url": "https://www.beijerref.it/AirConditioning-Carrier/wp-content/uploads/2018/03/Service-manual_Serie-Aurora.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "573a39ad05"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف",
+   "dev_en": "air conditioner",
+   "brand": "Carrier",
+   "sym": "كود F1 في تكييف Carrier: حساس حرارة الجو الخارجي (T4) مفتوح أو مقفول.",
+   "cause": "الحساس أو توصيله. نطاق الموديل: Aurora series.",
+   "steps": [
+    "افصل التكييف من الكهربا واقفل القاطع بتاعه قبل أي حاجة، ومتفتحش اللوحة بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "افحص الحساس.",
+    "الشغل ده محتاج فني تكييف معتمد — متحاولش تصلّحه بنفسك."
+   ],
+   "src": "Carrier Service Manual Serie Aurora، صفحة 69 (Error Display)",
+   "url": "https://www.beijerref.it/AirConditioning-Carrier/wp-content/uploads/2018/03/Service-manual_Serie-Aurora.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "53d7f424fe"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف",
+   "dev_en": "air conditioner",
+   "brand": "Carrier",
+   "sym": "كود F2 في تكييف Carrier: حساس حرارة كويل المكثف (T3) مفتوح أو مقفول.",
+   "cause": "الحساس أو توصيله. نطاق الموديل: Aurora series.",
+   "steps": [
+    "افصل التكييف من الكهربا واقفل القاطع بتاعه قبل أي حاجة، ومتفتحش اللوحة بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "افحص الحساس.",
+    "الشغل ده محتاج فني تكييف معتمد — متحاولش تصلّحه بنفسك."
+   ],
+   "src": "Carrier Service Manual Serie Aurora، صفحة 69 (Error Display)",
+   "url": "https://www.beijerref.it/AirConditioning-Carrier/wp-content/uploads/2018/03/Service-manual_Serie-Aurora.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "79ae28fbdb"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف",
+   "dev_en": "air conditioner",
+   "brand": "Carrier",
+   "sym": "كود F3 في تكييف Carrier: حساس حرارة طرد الكباس (TP) مفتوح أو مقفول.",
+   "cause": "الحساس أو توصيله. نطاق الموديل: Aurora series.",
+   "steps": [
+    "افصل التكييف من الكهربا واقفل القاطع بتاعه قبل أي حاجة، ومتفتحش اللوحة بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "افحص الحساس.",
+    "الشغل ده محتاج فني تكييف معتمد — متحاولش تصلّحه بنفسك."
+   ],
+   "src": "Carrier Service Manual Serie Aurora، صفحة 69 (Error Display)",
+   "url": "https://www.beijerref.it/AirConditioning-Carrier/wp-content/uploads/2018/03/Service-manual_Serie-Aurora.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "cd72bad764"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف",
+   "dev_en": "air conditioner",
+   "brand": "Carrier",
+   "sym": "كود F4 في تكييف Carrier: خطأ في بارامترات EEPROM الوحدة الخارجية.",
+   "cause": "بوردة الوحدة الخارجية. نطاق الموديل: Aurora series.",
+   "steps": [
+    "افصل التكييف من الكهربا واقفل القاطع بتاعه قبل أي حاجة، ومتفتحش اللوحة بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اتصل بالخدمة.",
+    "الشغل ده محتاج فني تكييف معتمد — متحاولش تصلّحه بنفسك."
+   ],
+   "src": "Carrier Service Manual Serie Aurora، صفحة 69 (Error Display)",
+   "url": "https://www.beijerref.it/AirConditioning-Carrier/wp-content/uploads/2018/03/Service-manual_Serie-Aurora.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "0b20734bd3"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف",
+   "dev_en": "air conditioner",
+   "brand": "Carrier",
+   "sym": "كود F5 في تكييف Carrier: سرعة مروحة الوحدة الخارجية خارج المدى الطبيعي.",
+   "cause": "الموتور أو الريشة أو البوردة. نطاق الموديل: Aurora series.",
+   "steps": [
+    "افصل التكييف من الكهربا واقفل القاطع بتاعه قبل أي حاجة، ومتفتحش اللوحة بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "افحص الموتور والريشة.",
+    "الشغل ده محتاج فني تكييف معتمد — متحاولش تصلّحه بنفسك."
+   ],
+   "src": "Carrier Service Manual Serie Aurora، صفحة 69 (Error Display)",
+   "url": "https://www.beijerref.it/AirConditioning-Carrier/wp-content/uploads/2018/03/Service-manual_Serie-Aurora.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "bb7500e126"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف",
+   "dev_en": "air conditioner",
+   "brand": "Carrier",
+   "sym": "كود P0 في تكييف Carrier: عطل موديول القدرة (IPM) أو حماية من زيادة تيار IGBT.",
+   "cause": "موديول القدرة. نطاق الموديل: Aurora series.",
+   "steps": [
+    "افصل التكييف من الكهربا واقفل القاطع بتاعه قبل أي حاجة، ومتفتحش اللوحة بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اتصل بالخدمة.",
+    "الشغل ده محتاج فني تكييف معتمد — متحاولش تصلّحه بنفسك."
+   ],
+   "src": "Carrier Service Manual Serie Aurora، صفحة 69 (Error Display)",
+   "url": "https://www.beijerref.it/AirConditioning-Carrier/wp-content/uploads/2018/03/Service-manual_Serie-Aurora.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "6410dd3699"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف",
+   "dev_en": "air conditioner",
+   "brand": "Carrier",
+   "sym": "كود P1 في تكييف Carrier: حماية من زيادة أو نقصان الفولت.",
+   "cause": "كهربا غير مستقرة. نطاق الموديل: Aurora series.",
+   "steps": [
+    "افصل التكييف من الكهربا واقفل القاطع بتاعه قبل أي حاجة، ومتفتحش اللوحة بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "افحص مصدر الكهربا.",
+    "الشغل ده محتاج فني تكييف معتمد — متحاولش تصلّحه بنفسك."
+   ],
+   "src": "Carrier Service Manual Serie Aurora، صفحة 69 (Error Display)",
+   "url": "https://www.beijerref.it/AirConditioning-Carrier/wp-content/uploads/2018/03/Service-manual_Serie-Aurora.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "db60fd7a3e"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف",
+   "dev_en": "air conditioner",
+   "brand": "Carrier",
+   "sym": "كود P2 في تكييف Carrier: حماية من ارتفاع حرارة موديول IPM.",
+   "cause": "تبريد الموديول ضعيف. نطاق الموديل: Aurora series.",
+   "steps": [
+    "افصل التكييف من الكهربا واقفل القاطع بتاعه قبل أي حاجة، ومتفتحش اللوحة بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "افحص تبريد الموديول.",
+    "الشغل ده محتاج فني تكييف معتمد — متحاولش تصلّحه بنفسك."
+   ],
+   "src": "Carrier Service Manual Serie Aurora، صفحة 69 (Error Display)",
+   "url": "https://www.beijerref.it/AirConditioning-Carrier/wp-content/uploads/2018/03/Service-manual_Serie-Aurora.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "874052e59b"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف",
+   "dev_en": "air conditioner",
+   "brand": "Carrier",
+   "sym": "كود P4 في تكييف Carrier: عطل درايف كباس الإنفرتر.",
+   "cause": "الدرايف أو الكباس. نطاق الموديل: Aurora series.",
+   "steps": [
+    "افصل التكييف من الكهربا واقفل القاطع بتاعه قبل أي حاجة، ومتفتحش اللوحة بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اتصل بالخدمة.",
+    "الشغل ده محتاج فني تكييف معتمد — متحاولش تصلّحه بنفسك."
+   ],
+   "src": "Carrier Service Manual Serie Aurora، صفحة 69 (Error Display)",
+   "url": "https://www.beijerref.it/AirConditioning-Carrier/wp-content/uploads/2018/03/Service-manual_Serie-Aurora.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "6b1bfbd352"
   }
  ]
 }
