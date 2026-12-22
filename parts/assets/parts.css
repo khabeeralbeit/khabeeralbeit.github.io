@@ -36,5 +36,4 @@ footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:13px;m
 .pn{display:inline-block;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;color:#334;background:#eef1f5;border-radius:5px;padding:0 6px;margin-inline-start:4px;direction:ltr}
 .pn-big{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:17px;direction:ltr;font-weight:600}
 .pnsearch{width:100%;max-width:420px;padding:10px 12px;border:1px solid var(--line);border-radius:9px;font:inherit;margin:6px 0 14px}
-
-.sitenav{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:14px;padding:8px 0}.sitenav .brand{font-weight:700;font-size:16px}.sitenav a{color:#0d3b66;text-decoration:none}.sitenav a.on{font-weight:700;border-bottom:2px solid #0d3b66}.sitenav .langsw{color:#5b6b7b;font-size:13px;margin-inline-start:auto}.sitenav .langsw a{color:#5b6b7b}
+.chip.offer{background:#fdecec;color:#a32020}
