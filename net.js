@@ -37,3 +37,30 @@
     };
   }
 })();
+
+/* عدّاد لكل صفحة ولكل مصدر — من غير كوكيز ولا حساب.
+   بيبدأ يجمع من دلوقتي، فمفيش تاريخ قديم: الأرقام دي بتبدأ من الصفر. */
+(function () {
+  'use strict';
+  try {
+    var ua = navigator.userAgent || '';
+    if (/bot|crawl|spider|slurp|bingpreview|headless|lighthouse|python|curl|wget|facebookexternalhit|embedly|preview|monitor/i.test(ua)) return;
+    var base = 'https://abacus.jasoncameron.dev/hit/khabeeralbeit.com/';
+    var day = new Date().toISOString().slice(0, 10);
+    var p = function (k) { try { var i = new Image(); i.src = base + encodeURIComponent(k) + '?t=' + Date.now(); } catch (e) {} };
+    // الصفحة: أول ٣ أجزاء من المسار كفاية (ماركة/جهاز/كود)
+    var parts = location.pathname.split('/').filter(function (x) { return x; }).slice(0, 3);
+    var page = parts.length ? parts.join('-').slice(0, 90) : 'home';
+    p('p-' + day + '-' + page);
+    p('p-' + page);
+    // المصدر: جوجل، بينج، سوشيال، مباشر، غيرها
+    var r = document.referrer || '';
+    var src = 'direct';
+    if (/google\./i.test(r)) src = 'google';
+    else if (/bing\.|msn\./i.test(r)) src = 'bing';
+    else if (/facebook|instagram|twitter|x\.com|tiktok|whatsapp|telegram|youtube|linkedin|pinterest/i.test(r)) src = 'social';
+    else if (r) src = 'other';
+    p('r-' + day + '-' + src);
+    p('r-' + src);
+  } catch (e) {}
+})();
