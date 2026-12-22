@@ -18035,5 +18035,122 @@
    "Yönlendiriciyi ve mikrodalgayı yeniden başlatmayı deneyin.",
    "Hala bağlanmıyorsa, bu Wi-Fi modülünde bir arızadır ve bir teknisyene ihtiyacınız vardır - mikrodalgayı açmayın."
   ]
+ },
+ "a219bb8af8": {
+  "sym": "LG kurutucudaki tE1 ila tE6 kodları: Kurutucu termistörü",
+  "cause": "Kurutucu, termistöründe (sıcaklık sensörü) bir sorun tespit etti.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kurutma makinesinin fişini bir dakikalığına prizden çekin, ardından tekrar takın ve açın.",
+   "Yeniden başlatmanın ardından kod geri dönerse, kurutma makinesinin bakıma ihtiyacı vardır."
+  ]
+ },
+ "824dac5d4b": {
+  "sym": "LG kurutucuda Drn kodu ve OE: Su deposu dolu veya tahliye tıkalı",
+  "cause": "Su haznesi dolu, tahliye hortumu bükülmüş veya ezilmiş ya da tahliye pompasında hava var.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Su haznesini çıkarıp boşaltın ve bir klik sesi duyana kadar yerine itin.",
+   "Tahliye hortumunu düzeltin: bükülmüş veya ezilmiş olmamalı, ucu yerden bir metreden yüksek olmamalı ve su içinde kalmamalı.",
+   "Su kaldıysa, Havada Kurutma programını 2-3 dakika çalıştırın veya hortumu bir tabağa boşaltın.",
+   "10-20 dakika çalıştıktan sonra kod tekrar gelirse bakım talebinde bulunun."
+  ]
+ },
+ "e53b4b6462": {
+  "sym": "LG kurutucuda LE1 kodu: Tambur hasar görmemiş",
+  "cause": "Tambur, tambur motorundaki bir sorun nedeniyle dönmüyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Yük ağırsa giysilerin bir kısmını çıkarın ve tekrar deneyin.",
+   "Kod devam ederse servis isteyin."
+  ]
+ },
+ "dc0875150a": {
+  "sym": "LG kurutucudaki LE2, AE ve CE1 kodları: Kompresör",
+  "cause": "Kurutma için ısı üreten kompresörde sorun var.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Bir dakikalığına gücü kesin, tekrar takın ve kurutucuyu açın.",
+   "Sorun devam ederse bakım talebinde bulunun."
+  ]
+ },
+ "66010ab276": {
+  "sym": "LG kurutucudaki LE3 Kodu: Hava motoru",
+  "cause": "Kurutucunun içindeki havayı hareket ettiren motorda bir sorun.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Bir dakikalığına gücü kesin, tekrar takın ve kurutucuyu açın.",
+   "Kod bozuksa bakım isteyin - bu kod basit adımlarla çözülemez."
+  ]
+ },
+ "18dd7eaef0": {
+  "sym": "LG kurutma makinesinde E1 ve E4 kodları: Buhar jeneratörü",
+  "cause": "Bu kodlar yalnızca buhar bulunan modellerde olup, kurutucunun içindeki buhar üretme kısmında sorun olduğu anlamına gelir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kurutucunun fişini bir dakikalığına çekin, tekrar takın ve bir döngü başlatın.",
+   "Kod bozuksa bakım isteyin."
+  ]
+ },
+ "afec454ef1": {
+  "sym": "LG kurutucudaki d80, d90 ve d95 kodları: Hava kanalı tıkalı",
+  "cause": "Hava iyi çıkmıyor — kurutucu ile evin dışındaki hava çıkışı arasında tıkanıklık var (filtrede kıllar var, hava kapıları açılmıyor veya duvardaki hava kanalı tıkalı).",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Filament filtresini her döngüden sonra temizleyin.",
+   "Havayla Kurutma programını çalıştırın ve kanatların sonuna kadar açık olup olmadığına bakın; Açılmıyorsa onu tıkayan tüyleri temizleyin.",
+   "Hava çıkışının çevresinde görünen tüyleri temizleyin.",
+   "Kod geçerliyse, tüm hava kanalını temizlemeniz gerekir; insanlar kurutma kanallarını temizleme konusunda uzmanlaşmıştır."
+  ]
+ },
+ "645b862004": {
+  "sym": "LG kurutma makinesindeki nP kodu: Isıtıcıda akım yok",
+  "cause": "Kurutma makinesi ısıtıcıda herhangi bir akım hissetmiyor - genellikle evin elektriğinde sorun var.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Fişin, cihazın etiketinde yazılı olduğu gibi, 240 voltta topraklanmış bir konnektöre düzgün şekilde takıldığından emin olun.",
+   "Kurutucunun devre kesicisini en az 10 saniye kapatın ve tekrar açın.",
+   "Kod tercih edilirse barayzanın kendisinin incelemesi için lisanslı bir elektrikçiye ihtiyacı vardır.",
+   "Kurutma makinesi hala ısınmıyorsa bakım çağırın."
+  ]
+ },
+ "5ff879c3a0": {
+  "sym": "LG kurutucudaki PS kodu: Elektrik fişinde yanlış voltaj",
+  "cause": "Yanlış elektrik fişi voltajı — Büyük olasılıkla beyaz ve kırmızı kablolar kurutucu terminalinde (terminal bloğu) ters çevrilmiştir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Bağlantılara kendiniz dokunmayın; elektrik 240 volttur.",
+   "Lisanslı bir elektrikçiye terminal bağlantısını incelemesini ve kablo düzenini düzeltmesini sağlayın."
+  ]
+ },
+ "f487cecdf0": {
+  "sym": "LG kurutma makinesindeki dE ve dE4 kodları: Kapak kapalı değil",
+  "cause": "Kurutucunun kapısı tam kapanmamış veya kapı doğru değil veya içine çamaşır sıkışmış.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kapağı açın ve filtrenin uca takıldığından ve kapakta kıyafet olmadığından emin olun.",
+   "Kapıyı sıkıca kilitleyin, bir program seçin ve Başlat'a basın.",
+   "Kod geri gelirse, 5 saniyeliğine gücü kesin ve tekrar bağlayıp deneyin.",
+   "Hala geri geliyorsa bakım talebinde bulunun."
+  ]
+ },
+ "8d5b2973ac": {
+  "sym": "LG Kurutma Makinesi Kod E13: Su tahliyesi tıkalı veya donmuş",
+  "cause": "Tahliye hortumu sert, sıkışmış veya tıkalı ya da lavabodaki su donmuş. Bu kod yalnızca kondenserli hibrit kurutucular içindir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Tahliye hortumunun bükülmediğinden, bükülmediğinden veya tıkanmadığından ve ucunun suya batmadığından emin olun.",
+   "Hava soğuksa ve su donmuşsa, kurutma makinesini sökülene kadar oda sıcaklığında bırakın.",
+   "Kod geri gelmişse bakım talebinde bulunun."
+  ]
+ },
+ "fa02316ce3": {
+  "sym": "Bir LG kurutucuda FO kodu veya FİLTRE EKLE ışığı: Filament filtre takılı değil",
+  "cause": "Filament filtre doğru şekilde takılmamış, sensör kurutucuyu durduruyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Filtreyi çıkarıp sonuna kadar tekrar yerine takın.",
+   "Mesaj devam ederse bakım talep edin."
+  ]
  }
 }

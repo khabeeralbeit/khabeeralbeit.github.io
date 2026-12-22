@@ -18035,5 +18035,122 @@
    "Try restarting the router and microwave.",
    "If it still does not connect, this is a malfunction in the Wi-Fi module and you need a technician - do not open the microwave."
   ]
+ },
+ "a219bb8af8": {
+  "sym": "tE1 to tE6 codes in the LG dryer: Dryer thermistor",
+  "cause": "The dryer has detected a problem with its thermistor (temperature sensor).",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the dryer for a minute, then plug it back in and turn it on.",
+   "If the code returns after restarting, the dryer needs maintenance."
+  ]
+ },
+ "824dac5d4b": {
+  "sym": "Drn code and OE in LG dryer: The water tank is full or the drain is clogged",
+  "cause": "The water tank is full, the drain hose is kinked or crushed, or the drain pump has air in it.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Pull out the water tank, empty it, and push it back in until you hear a click.",
+   "Straighten the drain hose: it must not be kinked or crushed, its end must not be more than one metre above the floor, and it must not sit in water.",
+   "If there is water remaining, run the Air Dry cycle for 2-3 minutes, or empty the hose in a dish.",
+   "If the code returns again after 10-20 minutes of operation, request maintenance."
+  ]
+ },
+ "e53b4b6462": {
+  "sym": "Code LE1 in LG dryer: The drum is not damaged",
+  "cause": "The drum is not turning because of a problem with the drum motor.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "If the load is heavy, remove some clothes and try again.",
+   "If the code stays, request service."
+  ]
+ },
+ "dc0875150a": {
+  "sym": "LE2, AE, and CE1 codes in the LG dryer: Compressor",
+  "cause": "A problem with the compressor — the part that generates heat for drying.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the power for a minute, plug it back in and turn on the dryer.",
+   "If the problem persists, request maintenance."
+  ]
+ },
+ "66010ab276": {
+  "sym": "Code LE3 in the LG dryer: Air motor",
+  "cause": "A problem with the motor that moves the air inside the dryer.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the power for a minute, plug it back in and turn on the dryer.",
+   "If the code is broken, request maintenance - this code cannot be solved with simple steps."
+  ]
+ },
+ "18dd7eaef0": {
+  "sym": "Codes E1 and E4 in the LG dryer: Steam generator",
+  "cause": "These codes are in models that only have steam, and they mean a problem with the steam generation part inside the dryer.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the dryer for a minute, plug it back in and start a cycle.",
+   "If the code is broken, request maintenance."
+  ]
+ },
+ "afec454ef1": {
+  "sym": "Codes d80, d90, and d95 in the LG dryer: The air duct is blocked",
+  "cause": "The air is not coming out well — there is a blockage between the dryer and the air outlet outside the house (hairs in the filter, the air doors do not open, or the air duct in the wall is blocked).",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Clean the filament filter after each cycle.",
+   "Run the Air Dry cycle and see whether the flaps open to the end or not; If it does not open, clean the hairs that are blocking it.",
+   "Remove any visible hairs around the air outlet.",
+   "If the code is valid, you need to clean the entire air duct - people specialize in cleaning dryer ducts."
+  ]
+ },
+ "645b862004": {
+  "sym": "nP code on the LG dryer: There is no current on the heater",
+  "cause": "The dryer does not feel any current on the heater - usually a problem with the home’s electricity.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Make sure that the plug is properly inserted into a grounded connector at 240 volts, as written on the device’s nameplate.",
+   "Turn off the dryer’s circuit breaker for at least 10 seconds, then put it back on.",
+   "If the code is preferred, the barayza itself needs a licensed electrician to review it.",
+   "If the dryer is still not heating, call for maintenance."
+  ]
+ },
+ "5ff879c3a0": {
+  "sym": "PS code on the LG dryer: Wrong voltage on the electrical plug",
+  "cause": "Wrong electrical plug voltage — Most likely the white and red wires are reversed at the dryer terminal (terminal block).",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Do not touch the connections yourself - electricity is 240 volts.",
+   "Have a licensed electrician review the terminal connection and correct the wiring arrangement."
+  ]
+ },
+ "f487cecdf0": {
+  "sym": "dE and dE4 codes in the LG dryer: The door is not closed",
+  "cause": "The dryer door is not closed all the way, or the door is not right, or there are clothes stuck in it.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Open the door and make sure that the filter is inserted into the end and that there are no clothes on the door.",
+   "Lock the door tightly, select a cycle and press Start.",
+   "If the code comes back, disconnect the power for 5 seconds and connect it again and try.",
+   "If it still comes back, request maintenance."
+  ]
+ },
+ "8d5b2973ac": {
+  "sym": "LG Dryer Code E13: Water drain clogged or frozen",
+  "cause": "The drain hose is stiff, pinched, or clogged, or the water in the sink is frozen. This code is for condenser hybrid dryers only.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Make sure that the drain hose is not bent, kinked, or clogged, and that its end is not soaked in water.",
+   "If the weather is cold and the water is frozen, leave the dryer at room temperature until it disassembles.",
+   "If the code is back, request maintenance."
+  ]
+ },
+ "fa02316ce3": {
+  "sym": "FO code or INSERT FILTER light in an LG dryer: The filament filter is not installed",
+  "cause": "The filament filter is not inserted correctly, the sensor stops the dryer.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Remove the filter and install it again in its place until the end.",
+   "If the message remains, request maintenance."
+  ]
  }
 }
