@@ -2634,16 +2634,6 @@
    "Si todo está bien y sigue sin girar, llame al servicio de Horizon."
   ]
  },
- "ddcddf4a5b": {
-  "sym": "La cinta está floja o no va centrada",
-  "cause": "La cinta necesita tensión y centrado; no hacen falta piezas.",
-  "steps": [
-   "Ponga la cinta a 1 milla por hora como máximo, y mantenga manos, pelo y ropa lejos de la cinta.",
-   "Si la cinta se va a la derecha: gire el tornillo de ajuste izquierdo un cuarto de vuelta al contrario, espere a que la cinta se centre y repita hasta que se quede en el centro.",
-   "Si la cinta se va a la izquierda: gire el mismo tornillo un cuarto de vuelta en el sentido de las agujas del reloj, espere y repita.",
-   "Tome la marca de la tapa del motor como referencia para el centrado."
-  ]
- },
  "2e8ee6afb0": {
   "sym": "La plancha no alisa el pelo",
   "cause": "Coge demasiado pelo de una vez, o el pelo está mojado, o no aprieta lo suficiente, o mueve la plancha demasiado rápido.",
@@ -8535,47 +8525,6 @@
    "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Cierre inmediatamente la válvula, desconecte la alimentación y solicite mantenimiento.",
    "No vuelva a encender el dispositivo antes de escanear."
-  ]
- },
- "f3cf8dcaa1": {
-  "sym": "Código E01: Mal funcionamiento en la electrónica de la lavadora: un error técnico o el programa interrumpió el texto.",
-  "cause": "Mal funcionamiento en el panel de control o en el programa. · Gama de modelos: Lavavajillas Siemens con números E",
-  "steps": [
-   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "Apague el dispositivo con el botón de encendido, espere unos minutos y vuelva a encenderlo.",
-   "Si el código es válido: cerrar la válvula, desconectar la electricidad y llamar al mantenimiento de Siemens."
-  ]
- },
- "4084e3eb61": {
-  "sym": "Código E02: Mal funcionamiento en la electrónica de la lavadora: un error técnico o el programa interrumpió el texto.",
-  "cause": "Mal funcionamiento en el panel de control o en el programa. · Gama de modelos: lavavajillas Siemens con número E",
-  "steps": [
-   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "Apague el aparato, espere unos minutos y vuelva a encenderlo; Si el código regresa, cierre la válvula, desconecte la electricidad y llame a mantenimiento."
-  ]
- },
- "9001e846a8": {
-  "sym": "Código E03: Mal funcionamiento en la electrónica de la lavadora: un error técnico o el programa interrumpió el texto.",
-  "cause": "Mal funcionamiento en el panel de control o en el programa. · Gama de modelos: lavavajillas Siemens con números E",
-  "steps": [
-   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "Mismo paso: reinicio, luego mantenimiento si el código regresa."
-  ]
- },
- "7fc2a8b309": {
-  "sym": "Código E04: Mal funcionamiento en la electrónica de la lavadora: un error técnico o el programa interrumpió el texto.",
-  "cause": "Mal funcionamiento en el panel de control o en el programa. · Gama de modelos: lavavajillas Siemens con números E",
-  "steps": [
-   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "Mismo paso: reinicio, luego mantenimiento si el código regresa."
-  ]
- },
- "3e7b3f9fb6": {
-  "sym": "Código E05: Mal funcionamiento en la electrónica de la lavadora: un error técnico o el programa interrumpió el texto.",
-  "cause": "Mal funcionamiento en el panel de control o en el programa. · Gama de modelos: lavavajillas Siemens con números E",
-  "steps": [
-   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "Mismo paso: reinicio, luego mantenimiento si el código regresa."
   ]
  },
  "14fc6d1ea3": {
@@ -16956,25 +16905,6 @@
    "Si el código aparece en un enchufe limpio, el problema está en el tomacorriente original, no en la lavadora."
   ]
  },
- "e3986dbee1": {
-  "sym": "Código 9C2 en el lavavajillas Samsung: La lavadora no arranca ni se detiene en el texto (eléctrico)",
-  "cause": "El código aparece después de problemas eléctricos como una caída de voltaje, desconectar el disyuntor o conectarse a una conexión.",
-  "steps": [
-   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "Desenchufe la lavadora durante 5 minutos y vuelva a encenderla, incluso si el código se repite después de 5 minutos.",
-   "Pruébelo en un enchufe dedicado sin conectores ni juntas.",
-   "Si el código está en la toma correcta, el fallo está en la fuente de alimentación eléctrica, no en la lavadora."
-  ]
- },
- "77ff052a65": {
-  "sym": "Código AC en el lavavajillas Samsung: está encendido pero no inicia el ciclo",
-  "cause": "La lavadora está encendida pero no arranca, o se detiene en el medio y no responde, generalmente después de abrir la puerta durante el ciclo o después del transporte e instalación.",
-  "steps": [
-   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "Apágalo de la pared o circuito, espera un minuto, enciéndelo y vuelve a intentarlo.",
-   "Si el código desapareciera, sería una suspensión temporal."
-  ]
- },
  "e593051f1a": {
   "sym": "Código AC6 en el lavavajillas Samsung: Cerradura electrónica",
   "cause": "La lavadora está encendida, pero el botón de inicio no hace nada: el panel está bloqueado electrónicamente.",
@@ -17022,15 +16952,6 @@
    "Asegúrese de que el orificio de ventilación no esté bloqueado.",
    "Ejecute un ciclo de secado y escuche el ventilador en el respiradero.",
    "Apague la electricidad durante al menos 5 minutos, cargue los platos y vuelva a intentarlo."
-  ]
- },
- "2a41612e9f": {
-  "sym": "Código HC1 en el lavavajillas Samsung: El agua de entrada está demasiado caliente",
-  "cause": "La lavadora se detiene o no termina el ciclo porque el agua de entrada está demasiado caliente.",
-  "steps": [
-   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "Asegúrese de que la lavadora no esté siendo alimentada con agua excesivamente caliente.",
-   "Limpiar los filtros para que escurra bien el agua."
   ]
  },
  "bb8660c015": {
@@ -17516,6 +17437,85 @@
    "Apague la electricidad del horno desde el disyuntor.",
    "Espere 45 segundos y vuelva a encender la cortadora.",
    "Ingrese al menú de configuración del horno y apague el modo de visualización."
+  ]
+ },
+ "ddcddf4a5b": {
+  "sym": "La correa de la caminadora está floja o no en medio del ciclo",
+  "cause": "La correa necesita tensión y centrado; No necesitas repuestos.",
+  "steps": [
+   "Ejecute la máquina para correr a una velocidad de aproximadamente 1 mph y mantenga las manos, el cabello y la ropa alejados de la máquina para correr.",
+   "Si la correa va hacia la derecha: gire el tornillo de ajuste izquierdo en sentido antihorario un cuarto de vuelta, espere a que la correa se ajuste sola y repita hasta que sea preferible a la mitad del ciclo.",
+   "Si vas hacia el norte: gira el mismo tornillo en el sentido de las agujas del reloj un cuarto de vuelta, espera y repite.",
+   "Utilice la marca de la cubierta del motor como referencia para el centrado."
+  ]
+ },
+ "f3cf8dcaa1": {
+  "sym": "Código E01: Mal funcionamiento en la electrónica de la lavadora: error técnico o programa interrumpido a mitad del ciclo.",
+  "cause": "Mal funcionamiento en el panel de control o en el programa. · Gama de modelos: lavavajillas Siemens con números E",
+  "steps": [
+   "Desconecte el enchufe del lavavajillas de la electricidad y cierre la válvula de agua antes de hacer cualquier cosa, y no abra usted mismo el panel inferior. Si hueles olor a diablo o ves chispas, corta la electricidad desde el primer interruptor.",
+   "Apague el dispositivo usando el botón de encendido, espere unos minutos y vuelva a encenderlo.",
+   "Si el código es válido: cerrar la válvula, desconectar la electricidad y llamar a mantenimiento de Siemens."
+  ]
+ },
+ "4084e3eb61": {
+  "sym": "Código E02: Un mal funcionamiento en la electrónica de la lavadora: un error técnico o el programa interrumpido a mitad del ciclo.",
+  "cause": "Mal funcionamiento en el panel de control o en el programa. · Gama de modelos: lavavajillas Siemens con números E",
+  "steps": [
+   "Desconecte el enchufe del lavavajillas de la electricidad y cierre la válvula de agua antes de hacer cualquier cosa, y no abra usted mismo el panel inferior. Si hueles olor a diablo o ves chispas, corta la electricidad desde el primer interruptor.",
+   "Apague el dispositivo, espere unos minutos y vuelva a encenderlo; Si el código regresa, cierre la válvula, desconecte la electricidad y llame a mantenimiento."
+  ]
+ },
+ "9001e846a8": {
+  "sym": "Código E03: Mal funcionamiento en la electrónica de la lavadora: error técnico o programa interrumpido a mitad del ciclo.",
+  "cause": "Mal funcionamiento en el panel de control o en el programa. · Gama de modelos: lavavajillas Siemens con números E",
+  "steps": [
+   "Desconecte el enchufe del lavavajillas de la electricidad y cierre la válvula de agua antes de hacer cualquier cosa, y no abra usted mismo el panel inferior. Si hueles olor a diablo o ves chispas, corta la electricidad desde el primer interruptor.",
+   "Mismo paso: reiniciar, luego realizar mantenimiento si el código regresa."
+  ]
+ },
+ "7fc2a8b309": {
+  "sym": "Código E04: Mal funcionamiento en la electrónica de la lavadora: error técnico o programa interrumpido a mitad del ciclo.",
+  "cause": "Mal funcionamiento en el panel de control o en el programa. · Gama de modelos: lavavajillas Siemens con números E",
+  "steps": [
+   "Desconecte el enchufe del lavavajillas de la electricidad y cierre la válvula de agua antes de hacer cualquier cosa, y no abra usted mismo el panel inferior. Si hueles olor a diablo o ves chispas, corta la electricidad desde el primer interruptor.",
+   "Mismo paso: reiniciar, luego realizar mantenimiento si el código regresa."
+  ]
+ },
+ "3e7b3f9fb6": {
+  "sym": "Código E05: Mal funcionamiento en la electrónica de la lavadora: error técnico o programa interrumpido a mitad del ciclo.",
+  "cause": "Mal funcionamiento en el panel de control o en el programa. · Gama de modelos: lavavajillas Siemens con números E",
+  "steps": [
+   "Desconecte el enchufe del lavavajillas de la electricidad y cierre la válvula de agua antes de hacer cualquier cosa, y no abra usted mismo el panel inferior. Si hueles olor a diablo o ves chispas, corta la electricidad desde el primer interruptor.",
+   "Mismo paso: reiniciar, luego realizar mantenimiento si el código regresa."
+  ]
+ },
+ "e3986dbee1": {
+  "sym": "Código 9C2 en el lavavajillas Samsung: La lavadora no arranca o se detiene a mitad del ciclo (eléctrico)",
+  "cause": "El código aparece después de problemas eléctricos como una caída de voltaje, desconectar el disyuntor o conectarse a una conexión.",
+  "steps": [
+   "Desconecte el enchufe del lavavajillas de la electricidad y cierre la válvula de agua antes de hacer cualquier cosa. No abra el panel inferior usted mismo. Si hueles el olor de los demonios o ves chispas, corta la electricidad desde el primer interruptor.",
+   "Desenchufe la lavadora durante 5 minutos y vuelva a encenderla, incluso si el código se repite después de 5 minutos.",
+   "Pruébelo en un enchufe dedicado sin conectores ni juntas.",
+   "Si el código está en la toma correcta, el fallo está en la fuente de alimentación eléctrica, no en la lavadora."
+  ]
+ },
+ "77ff052a65": {
+  "sym": "Código AC en el lavavajillas Samsung: está encendido pero no inicia el ciclo",
+  "cause": "La lavadora está encendida pero no arranca, o se detiene en medio del ciclo y no responde, generalmente después de abrir la puerta durante el ciclo o después del transporte e instalación.",
+  "steps": [
+   "Desconecte el enchufe del lavavajillas de la electricidad y cierre la válvula de agua antes de hacer cualquier cosa. No abra el panel inferior usted mismo. Si hueles el olor de los demonios o ves chispas, corta la electricidad desde el primer interruptor.",
+   "Apágalo de la pared o circuito, espera un minuto, enciéndelo y vuelve a intentarlo.",
+   "Si el código desapareciera, sería una suspensión temporal."
+  ]
+ },
+ "2a41612e9f": {
+  "sym": "Código HC1 en el lavavajillas Samsung: El agua de entrada está demasiado caliente",
+  "cause": "La lavadora se detiene a mitad del ciclo o no finaliza el ciclo porque el agua de entrada está demasiado caliente.",
+  "steps": [
+   "Desconecte el enchufe del lavavajillas de la electricidad y cierre la válvula de agua antes de hacer cualquier cosa. No abra el panel inferior usted mismo. Si hueles el olor de los demonios o ves chispas, corta la electricidad desde el primer interruptor.",
+   "Asegúrese de que la lavadora no esté siendo alimentada con agua excesivamente caliente.",
+   "Limpiar los filtros para que escurra bien el agua."
   ]
  }
 }

@@ -2634,16 +2634,6 @@
    "If everything checks out and it still will not run, contact Horizon support."
   ]
  },
- "ddcddf4a5b": {
-  "sym": "The running belt is loose or off centre",
-  "cause": "The belt needs tensioning and centring; no parts are needed.",
-  "steps": [
-   "Run the treadmill at no more than 1 mph and keep fingers, hair and clothing away from the belt.",
-   "If the belt is too far right: turn the left adjustment bolt a quarter turn counter-clockwise, wait for the belt to settle, and repeat until it stays centred.",
-   "If the belt is too far left: turn the same bolt a quarter turn clockwise, wait, and repeat.",
-   "Use the motor cover marking or part line as your reference."
-  ]
- },
  "2e8ee6afb0": {
   "sym": "The straightener does not make hair straight",
   "cause": "Too much hair per pass, damp hair, not enough pressure, or moving the straightener too fast.",
@@ -8569,47 +8559,6 @@
    "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Immediately close the valve, disconnect the power, and call for maintenance.",
    "Do not turn on the device again before it scans."
-  ]
- },
- "f3cf8dcaa1": {
-  "sym": "Code E01: Malfunction in the washing machine’s electronics: a technical error or the program interrupted the text.",
-  "cause": "Malfunction in the control panel or the program. · Model range: Siemens dishwashers with E numbers",
-  "steps": [
-   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
-   "Turn the device off with the power button, wait a few minutes, and turn it on again.",
-   "If the code is valid: close the valve, disconnect the electricity, and call Siemens maintenance."
-  ]
- },
- "4084e3eb61": {
-  "sym": "Code E02: Malfunction in the washing machine’s electronics: a technical error or the program interrupted the text.",
-  "cause": "Malfunction in the control panel or the program. · Model range: Siemens dishwashers with E numbers",
-  "steps": [
-   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
-   "Turn off the device, wait a few minutes, and turn it on again; If the code returns, close the valve, disconnect the electricity, and call for maintenance."
-  ]
- },
- "9001e846a8": {
-  "sym": "Code E03: Malfunction in the washing machine’s electronics: a technical error or the program interrupted the text.",
-  "cause": "Malfunction in the control panel or the program. · Model range: Siemens dishwashers with numbers E",
-  "steps": [
-   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
-   "Same step: reboot, then maintenance if the code returns."
-  ]
- },
- "7fc2a8b309": {
-  "sym": "Code E04: Malfunction in the washing machine’s electronics: a technical error or the program interrupted the text.",
-  "cause": "Malfunction in the control panel or the program. · Model range: Siemens dishwashers with numbers E",
-  "steps": [
-   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
-   "Same step: reboot, then maintenance if the code returns."
-  ]
- },
- "3e7b3f9fb6": {
-  "sym": "Code E05: Malfunction in the washing machine’s electronics: a technical error or the program interrupted the text.",
-  "cause": "Malfunction in the control panel or the program. · Model range: Siemens dishwashers with numbers E",
-  "steps": [
-   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
-   "Same step: reboot, then maintenance if the code returns."
   ]
  },
  "14fc6d1ea3": {
@@ -16958,25 +16907,6 @@
    "If the code appears on a clean socket, the problem is in the original electrical outlet, not in the washing machine."
   ]
  },
- "e3986dbee1": {
-  "sym": "Code 9C2 in the Samsung dishwasher: The washing machine does not start or stops in the text (electrical)",
-  "cause": "The code appears after electrical problems such as a drop in voltage, disconnecting the breaker, or connecting to a connection.",
-  "steps": [
-   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
-   "Unplug the washing machine for 5 minutes and turn it on again, even if the code is repeated after 5 minutes.",
-   "Try it on a dedicated socket without connectors or joints.",
-   "If the code is on the correct socket, the fault is in the electrical power supply, not in the washing machine."
-  ]
- },
- "77ff052a65": {
-  "sym": "AC code in the Samsung dishwasher: It is on but does not start the cycle",
-  "cause": "The washing machine is on but does not start, or it stops in the middle and does not respond - usually after opening the door during the cycle or after transportation and installation.",
-  "steps": [
-   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
-   "Turn it off from the wall or circuit, wait a minute, turn it on and try again.",
-   "If the code was gone, it would be a temporary suspension."
-  ]
- },
  "e593051f1a": {
   "sym": "Code AC6 in the Samsung dishwasher: Electronic lock",
   "cause": "The washing machine is on, but the start button does not do anything - the panel is electronically locked.",
@@ -17024,15 +16954,6 @@
    "Make sure that the ventilation hole is not blocked.",
    "Run a drying cycle and hear the fan at the vent.",
    "Turn off the electricity for at least 5 minutes, load the dishes and try again."
-  ]
- },
- "2a41612e9f": {
-  "sym": "Code HC1 in the Samsung dishwasher: The inlet water is too hot",
-  "cause": "The washing machine stops or does not finish the cycle because the inlet water is too hot.",
-  "steps": [
-   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
-   "Make sure that the washing machine is not being fed with excessively hot water.",
-   "Clean the filters so that the water drains well."
   ]
  },
  "bb8660c015": {
@@ -17518,6 +17439,85 @@
    "Turn off the oven’s electricity from the circuit breaker.",
    "Wait 45 seconds and turn on the cutter again.",
    "Enter the oven settings menu and turn off the display mode."
+  ]
+ },
+ "ddcddf4a5b": {
+  "sym": "The treadmill belt is loose or not in the middle of the cycle",
+  "cause": "The belt needs tension and centering; You don't need spare parts.",
+  "steps": [
+   "Run the treadmill at a speed of approximately 1 mph, and keep your hands, hair, and clothing away from the treadmill.",
+   "If the belt is going to the right: turn the left adjustment screw counterclockwise a quarter of a turn, wait for the belt to adjust itself, and repeat until it is preferable in the middle of the cycle.",
+   "If you are going north: turn the same screw clockwise a quarter of a turn, wait, and repeat.",
+   "Use the motor cover mark as a reference for centering."
+  ]
+ },
+ "f3cf8dcaa1": {
+  "sym": "Code E01: Malfunction in the washing machine’s electronics: a technical error or the program interrupted in the middle of the cycle.",
+  "cause": "Malfunction in the control panel or the program. · Model range: Siemens dishwashers with numbers E",
+  "steps": [
+   "Disconnect the dishwasher plug from the electricity and close the water valve before doing anything, and do not open the bottom panel yourself. If you smell the smell of devil or see sparks, turn off the electricity from the first switch.",
+   "Turn off the device using the power button, wait a few minutes, and turn it on again.",
+   "If the code is valid: close the valve, disconnect the electricity, and call Siemens maintenance."
+  ]
+ },
+ "4084e3eb61": {
+  "sym": "Code E02: A malfunction in the washing machine’s electronics: a technical error or the program interrupted in the middle of the cycle.",
+  "cause": "Malfunction in the control panel or the program. · Model range: Siemens dishwashers with numbers E",
+  "steps": [
+   "Disconnect the dishwasher plug from the electricity and close the water valve before doing anything, and do not open the bottom panel yourself. If you smell the smell of devil or see sparks, turn off the electricity from the first switch.",
+   "Turn off the device, wait a few minutes, and turn it on again; If the code returns, close the valve, disconnect the electricity, and call for maintenance."
+  ]
+ },
+ "9001e846a8": {
+  "sym": "Code E03: Malfunction in the washing machine’s electronics: a technical error or the program interrupted in the middle of the cycle.",
+  "cause": "Malfunction in the control panel or the program. · Model range: Siemens dishwashers with numbers E",
+  "steps": [
+   "Disconnect the dishwasher plug from the electricity and close the water valve before doing anything, and do not open the bottom panel yourself. If you smell the smell of devil or see sparks, turn off the electricity from the first switch.",
+   "Same step: reboot, then maintenance if the code returns."
+  ]
+ },
+ "7fc2a8b309": {
+  "sym": "Code E04: Malfunction in the washing machine’s electronics: a technical error or the program interrupted in the middle of the cycle.",
+  "cause": "Malfunction in the control panel or the program. · Model range: Siemens dishwashers with numbers E",
+  "steps": [
+   "Disconnect the dishwasher plug from the electricity and close the water valve before doing anything, and do not open the bottom panel yourself. If you smell the smell of devil or see sparks, turn off the electricity from the first switch.",
+   "Same step: reboot, then maintenance if the code returns."
+  ]
+ },
+ "3e7b3f9fb6": {
+  "sym": "Code E05: Malfunction in the washing machine’s electronics: a technical error or the program interrupted in the middle of the cycle.",
+  "cause": "Malfunction in the control panel or the program. · Model range: Siemens dishwashers with numbers E",
+  "steps": [
+   "Disconnect the dishwasher plug from the electricity and close the water valve before doing anything, and do not open the bottom panel yourself. If you smell the smell of devil or see sparks, turn off the electricity from the first switch.",
+   "Same step: reboot, then maintenance if the code returns."
+  ]
+ },
+ "e3986dbee1": {
+  "sym": "Code 9C2 in the Samsung dishwasher: The washing machine does not start or stops in the middle of the cycle (electrical)",
+  "cause": "The code appears after electrical problems such as a drop in voltage, disconnecting the breaker, or connecting to a connection.",
+  "steps": [
+   "Disconnect the dishwasher plug from the electricity and close the water valve before doing anything. Do not open the bottom panel yourself. If you smell the scent of demons or see sparks, turn off the electricity from the first switch.",
+   "Unplug the washing machine for 5 minutes and turn it on again, even if the code is repeated after 5 minutes.",
+   "Try it on a dedicated socket without connectors or joints.",
+   "If the code is on the correct socket, the fault is in the electrical power supply, not in the washing machine."
+  ]
+ },
+ "77ff052a65": {
+  "sym": "AC code in the Samsung dishwasher: It is on but does not start the cycle",
+  "cause": "The washing machine is on but does not start, or it stops in the middle of the cycle and does not respond - usually after opening the door during the cycle or after transportation and installation.",
+  "steps": [
+   "Disconnect the dishwasher plug from the electricity and close the water valve before doing anything. Do not open the bottom panel yourself. If you smell the scent of demons or see sparks, turn off the electricity from the first switch.",
+   "Turn it off from the wall or circuit, wait a minute, turn it on and try again.",
+   "If the code was gone, it would be a temporary suspension."
+  ]
+ },
+ "2a41612e9f": {
+  "sym": "Code HC1 in the Samsung dishwasher: The inlet water is too hot",
+  "cause": "The washing machine stops in the middle of the cycle or does not end the cycle because the inlet water is too hot.",
+  "steps": [
+   "Disconnect the dishwasher plug from the electricity and close the water valve before doing anything. Do not open the bottom panel yourself. If you smell the scent of demons or see sparks, turn off the electricity from the first switch.",
+   "Make sure that the washing machine is not being fed with excessively hot water.",
+   "Clean the filters so that the water drains well."
   ]
  }
 }

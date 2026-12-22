@@ -2634,16 +2634,6 @@
    "Her şey sağlamsa ve hâlâ dönmüyorsa Horizon desteğini arayın."
   ]
  },
- "ddcddf4a5b": {
-  "sym": "Koşu bandının kayışı gevşek veya ortada değil",
-  "cause": "Kayışın gerginlik ve ortalama ayarı gerekiyor; yedek parça gerekmez.",
-  "steps": [
-   "Koşu bandını en fazla 1 mil/saat hızda çalıştırın, ellerinizi, saçınızı ve giysinizi kayıştan uzak tutun.",
-   "Kayış sağa kayıyorsa: sol ayar vidasını saat yönünün tersine çeyrek tur çevirin, kayışın kendini ayarlamasını bekleyin ve ortada kalana kadar tekrarlayın.",
-   "Kayış sola kayıyorsa: aynı vidayı saat yönünde çeyrek tur çevirin, bekleyin ve tekrarlayın.",
-   "Ortalama için motor kapağındaki işareti referans alın."
-  ]
- },
  "2e8ee6afb0": {
   "sym": "Düzleştirici saçı düzleştirmiyor",
   "cause": "Bir seferde çok saç alınmış, ya da saç ıslak, ya da baskı yetersiz, ya da cihaz çok hızlı hareket ettiriliyor.",
@@ -8395,47 +8385,6 @@
    "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Derhal vanayı kapatın, gücü kesin ve bakım çağırın.",
    "Tarama yapılmadan cihazı tekrar açmayın."
-  ]
- },
- "f3cf8dcaa1": {
-  "sym": "Kod E01: Çamaşır makinesinin elektronik aksamında arıza: teknik bir hata veya program metni kesintiye uğrattı.",
-  "cause": "Kontrol panelinde veya programda arıza. · Model aralığı: E numaralı Siemens bulaşık makineleri",
-  "steps": [
-   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
-   "Cihazı güç düğmesinden kapatın, birkaç dakika bekleyin ve tekrar açın.",
-   "Kod geçerliyse: vanayı kapatın, elektriği kesin ve Siemens bakımını arayın."
-  ]
- },
- "4084e3eb61": {
-  "sym": "Kod E02: Çamaşır makinesinin elektronik aksamında arıza: teknik bir hata veya program metni kesintiye uğrattı.",
-  "cause": "Kontrol panelinde veya programda arıza. · Model aralığı: E numaralı Siemens bulaşık makineleri",
-  "steps": [
-   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
-   "Cihazı kapatın, birkaç dakika bekleyin ve tekrar açın; Kod geri gelirse vanayı kapatın, elektriği kesin ve bakım çağırın."
-  ]
- },
- "9001e846a8": {
-  "sym": "Kod E03: Çamaşır makinesinin elektronik aksamında arıza: teknik bir hata veya program metni kesintiye uğrattı.",
-  "cause": "Kontrol panelinde veya programda arıza. · Model aralığı: E rakamlı Siemens bulaşık makineleri",
-  "steps": [
-   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
-   "Aynı adım: yeniden başlatın, ardından kod geri dönerse bakım yapın."
-  ]
- },
- "7fc2a8b309": {
-  "sym": "Kod E04: Çamaşır makinesinin elektronik aksamında arıza: teknik bir hata veya program metni kesintiye uğrattı.",
-  "cause": "Kontrol panelinde veya programda arıza. · Model aralığı: E rakamlı Siemens bulaşık makineleri",
-  "steps": [
-   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
-   "Aynı adım: yeniden başlatın, ardından kod geri dönerse bakım yapın."
-  ]
- },
- "3e7b3f9fb6": {
-  "sym": "Kod E05: Çamaşır makinesinin elektronik aksamında arıza: teknik bir hata veya program metni kesintiye uğrattı.",
-  "cause": "Kontrol panelinde veya programda arıza. · Model aralığı: E rakamlı Siemens bulaşık makineleri",
-  "steps": [
-   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
-   "Aynı adım: yeniden başlatın, ardından kod geri dönerse bakım yapın."
   ]
  },
  "14fc6d1ea3": {
@@ -16958,25 +16907,6 @@
    "Kod temiz bir prizde görünüyorsa sorun çamaşır makinesinde değil, orijinal elektrik prizindedir."
   ]
  },
- "e3986dbee1": {
-  "sym": "Samsung bulaşık makinesinde Kod 9C2: Çamaşır makinesi çalışmıyor veya metinde duruyor (elektrik)",
-  "cause": "Kod, voltaj düşmesi, kesicinin kapatılması veya bir bağlantıya bağlanması gibi elektrik sorunlarından sonra ortaya çıkıyor.",
-  "steps": [
-   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
-   "5 dakika sonra kod tekrarlansa bile çamaşır makinesinin fişini 5 dakika prizden çekin ve tekrar açın.",
-   "Konektör veya bağlantı noktası olmayan özel bir prizde deneyin.",
-   "Kod doğru prizdeyse arıza çamaşır makinesinde değil elektrik güç kaynağındadır."
-  ]
- },
- "77ff052a65": {
-  "sym": "Samsung bulaşık makinesindeki AC kodu: Açık ancak döngüyü başlatmıyor",
-  "cause": "Çamaşır makinesi açık ancak çalışmıyor veya ortasında duruyor ve yanıt vermiyor - genellikle döngü sırasında kapı açıldıktan sonra veya taşıma ve kurulum sonrasında.",
-  "steps": [
-   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
-   "Duvardan veya devreden kapatın, bir dakika bekleyin, açın ve tekrar deneyin.",
-   "Kod kaybolursa, bu geçici bir askıya alma anlamına gelir."
-  ]
- },
  "e593051f1a": {
   "sym": "Samsung bulaşık makinesinde AC6 kodu: Elektronik kilit",
   "cause": "Çamaşır makinesi açık ancak başlatma düğmesi hiçbir şey yapmıyor - panel elektronik olarak kilitlendi.",
@@ -17024,15 +16954,6 @@
    "Havalandırma deliğinin kapalı olmadığından emin olun.",
    "Bir kurutma programı çalıştırın ve havalandırma deliğinden fanın sesini duyun.",
    "Elektriği en az 5 dakika kapatın, bulaşıkları yükleyin ve tekrar deneyin."
-  ]
- },
- "2a41612e9f": {
-  "sym": "Samsung bulaşık makinesinde Kod HC1: Giriş suyu çok sıcak",
-  "cause": "Giriş suyu çok sıcak olduğu için çamaşır makinesi duruyor veya yıkama işlemini tamamlamıyor.",
-  "steps": [
-   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
-   "Çamaşır makinesine aşırı sıcak su beslenmediğinden emin olun.",
-   "Suyun iyice akması için filtreleri temizleyin."
   ]
  },
  "bb8660c015": {
@@ -17518,6 +17439,85 @@
    "Fırının elektriğini devre kesiciden kapatın.",
    "45 saniye bekleyin ve kesiciyi tekrar açın.",
    "Fırın ayarları menüsüne girin ve ekran modunu kapatın."
+  ]
+ },
+ "ddcddf4a5b": {
+  "sym": "Koşu bandı kayışı gevşek veya döngünün ortasında değil",
+  "cause": "Kayışın gerilmesi ve merkezlenmesi gerekiyor; Yedek parçaya ihtiyacınız yok.",
+  "steps": [
+   "Koşu bandını yaklaşık 1 mil/saat hızla çalıştırın ve ellerinizi, saçlarınızı ve giysilerinizi koşu bandından uzak tutun.",
+   "Kayış sağa doğru gidiyorsa: sol ayar vidasını saat yönünün tersine çeyrek tur çevirin, kayışın kendini ayarlamasını bekleyin ve döngünün ortasında tercih edilene kadar tekrarlayın.",
+   "Kuzeye gidiyorsanız: aynı vidayı saat yönünde çeyrek tur çevirin, bekleyin ve işlemi tekrarlayın.",
+   "Ortalamak için motor kapağı işaretini referans olarak kullanın."
+  ]
+ },
+ "f3cf8dcaa1": {
+  "sym": "Kod E01: Çamaşır makinesinin elektronik aksamında arıza: teknik bir hata veya programın ortasında programın kesintiye uğraması.",
+  "cause": "Kontrol panelinde veya programda arıza. · Model aralığı: E numaralı Siemens bulaşık makineleri",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini prizden çekin ve su vanasını kapatın, alt paneli kendiniz açmayın. Şeytan kokusu alırsanız veya kıvılcımlar görürseniz elektriği ilk şalterden kapatın.",
+   "Güç düğmesini kullanarak cihazı kapatın, birkaç dakika bekleyin ve tekrar açın.",
+   "Kod geçerliyse: vanayı kapatın, elektriği kesin ve Siemens bakımını arayın."
+  ]
+ },
+ "4084e3eb61": {
+  "sym": "Kod E02: Çamaşır makinesinin elektronik aksamında arıza: teknik bir hata veya programın ortasında programın kesintiye uğraması.",
+  "cause": "Kontrol panelinde veya programda arıza. · Model aralığı: E numaralı Siemens bulaşık makineleri",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini prizden çekin ve su vanasını kapatın, alt paneli kendiniz açmayın. Şeytan kokusu alırsanız veya kıvılcımlar görürseniz elektriği ilk şalterden kapatın.",
+   "Cihazı kapatın, birkaç dakika bekleyin ve tekrar açın; Kod geri gelirse vanayı kapatın, elektriği kesin ve bakım çağırın."
+  ]
+ },
+ "9001e846a8": {
+  "sym": "Kod E03: Çamaşır makinesinin elektronik aksamında arıza: teknik bir hata veya programın ortasında programın kesintiye uğraması.",
+  "cause": "Kontrol panelinde veya programda arıza. · Model aralığı: E numaralı Siemens bulaşık makineleri",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini prizden çekin ve su vanasını kapatın, alt paneli kendiniz açmayın. Şeytan kokusu alırsanız veya kıvılcımlar görürseniz elektriği ilk şalterden kapatın.",
+   "Aynı adım: Yeniden başlatın, ardından kod geri dönerse bakım yapın."
+  ]
+ },
+ "7fc2a8b309": {
+  "sym": "Kod E04: Çamaşır makinesinin elektronik aksamında arıza: teknik bir hata veya programın ortasında programın kesintiye uğraması.",
+  "cause": "Kontrol panelinde veya programda arıza. · Model aralığı: E numaralı Siemens bulaşık makineleri",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini prizden çekin ve su vanasını kapatın, alt paneli kendiniz açmayın. Şeytan kokusu alırsanız veya kıvılcımlar görürseniz elektriği ilk şalterden kapatın.",
+   "Aynı adım: Yeniden başlatın, ardından kod geri dönerse bakım yapın."
+  ]
+ },
+ "3e7b3f9fb6": {
+  "sym": "Kod E05: Çamaşır makinesinin elektronik aksamında arıza: teknik bir hata veya programın ortasında program kesintiye uğradı.",
+  "cause": "Kontrol panelinde veya programda arıza. · Model aralığı: E numaralı Siemens bulaşık makineleri",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini prizden çekin ve su vanasını kapatın, alt paneli kendiniz açmayın. Şeytan kokusu alırsanız veya kıvılcımlar görürseniz elektriği ilk şalterden kapatın.",
+   "Aynı adım: Yeniden başlatın, ardından kod geri dönerse bakım yapın."
+  ]
+ },
+ "e3986dbee1": {
+  "sym": "Samsung bulaşık makinesinde Kod 9C2: Çamaşır makinesi döngünün ortasında çalışmıyor veya durmuyor (elektrik)",
+  "cause": "Kod, voltaj düşüşü, kesicinin kapatılması veya bir bağlantıya bağlanması gibi elektrik sorunlarından sonra ortaya çıkıyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini elektrikten çekin ve su vanasını kapatın. Alt paneli kendiniz açmayın. Eğer şeytan kokusu duyarsanız veya kıvılcımlar görürseniz elektriği ilk şalterden kapatın.",
+   "5 dakika sonra kod tekrarlansa bile çamaşır makinesinin fişini 5 dakika prizden çekin ve tekrar açın.",
+   "Konektör veya bağlantı noktası olmayan özel bir prizde deneyin.",
+   "Kod doğru prizdeyse arıza çamaşır makinesinde değil elektrik güç kaynağındadır."
+  ]
+ },
+ "77ff052a65": {
+  "sym": "Samsung bulaşık makinesindeki AC kodu: Açık ancak döngüyü başlatmıyor",
+  "cause": "Çamaşır makinesi açık ancak çalışmıyor veya döngünün ortasında duruyor ve yanıt vermiyor - genellikle döngü sırasında kapı açıldıktan sonra veya nakliye ve kurulumdan sonra.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini elektrikten çekin ve su vanasını kapatın. Alt paneli kendiniz açmayın. Eğer şeytan kokusu duyarsanız veya kıvılcımlar görürseniz elektriği ilk şalterden kapatın.",
+   "Duvardan veya devreden kapatın, bir dakika bekleyin, açın ve tekrar deneyin.",
+   "Kod kaybolursa, bu geçici bir askıya alma anlamına gelir."
+  ]
+ },
+ "2a41612e9f": {
+  "sym": "Samsung bulaşık makinesinde HC1 Kodu: Giriş suyu çok sıcak",
+  "cause": "Giriş suyu çok sıcak olduğu için çamaşır makinesi programın ortasında duruyor veya programı sonlandırmıyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini elektrikten çekin ve su vanasını kapatın. Alt paneli kendiniz açmayın. Eğer şeytan kokusu duyarsanız veya kıvılcımlar görürseniz elektriği ilk şalterden kapatın.",
+   "Çamaşır makinesine aşırı sıcak su beslenmediğinden emin olun.",
+   "Suyun iyice akması için filtreleri temizleyin."
   ]
  }
 }
