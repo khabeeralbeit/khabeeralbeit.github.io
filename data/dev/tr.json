@@ -18089,7 +18089,7 @@
   "steps": [
    "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kurutucunun fişini bir dakikalığına çekin, tekrar takın ve bir döngü başlatın.",
-   "Kod bozuksa bakım isteyin."
+   "Kod devam ederse servis isteyin."
   ]
  },
  "afec454ef1": {
@@ -18097,10 +18097,10 @@
   "cause": "Hava iyi çıkmıyor — kurutucu ile evin dışındaki hava çıkışı arasında tıkanıklık var (filtrede kıllar var, hava kapıları açılmıyor veya duvardaki hava kanalı tıkalı).",
   "steps": [
    "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
-   "Filament filtresini her döngüden sonra temizleyin.",
-   "Havayla Kurutma programını çalıştırın ve kanatların sonuna kadar açık olup olmadığına bakın; Açılmıyorsa onu tıkayan tüyleri temizleyin.",
-   "Hava çıkışının çevresinde görünen tüyleri temizleyin.",
-   "Kod geçerliyse, tüm hava kanalını temizlemeniz gerekir; insanlar kurutma kanallarını temizleme konusunda uzmanlaşmıştır."
+   "Her programdan sonra tüy filtresini temizleyin.",
+   "Air Dry programını çalıştırın ve egzoz kapaklarının tam açıldığını kontrol edin; açılmıyorsa onları sıkıştıran tüyü temizleyin.",
+   "Egzoz çıkışı çevresindeki görünen tüyleri temizleyin.",
+   "Kod devam ederse tüm kanalın temizlenmesi gerekir; bunu kuru makinesi kanalı temizliği yapan uzmanlar yapar."
   ]
  },
  "645b862004": {
@@ -18136,21 +18136,21 @@
  },
  "8d5b2973ac": {
   "sym": "LG Kurutma Makinesi Kod E13: Su tahliyesi tıkalı veya donmuş",
-  "cause": "Tahliye hortumu sert, sıkışmış veya tıkalı ya da lavabodaki su donmuş. Bu kod yalnızca kondenserli hibrit kurutucular içindir.",
+  "cause": "Tahliye hortumu bükülmüş, ezilmiş veya tıkanmış ya da haznedeki su donmuş. Bu kod yalnızca hibrit yoğuşmalı kurutma makinelerinde görünür.",
   "steps": [
    "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Tahliye hortumunun bükülmediğinden, bükülmediğinden veya tıkanmadığından ve ucunun suya batmadığından emin olun.",
-   "Hava soğuksa ve su donmuşsa, kurutma makinesini sökülene kadar oda sıcaklığında bırakın.",
-   "Kod geri gelmişse bakım talebinde bulunun."
+   "Ortam soğuksa ve su donmuşsa, çözülene kadar kurutma makinesini sıcak bir odada bırakın.",
+   "Kod tekrar gelirse servis isteyin."
   ]
  },
  "fa02316ce3": {
   "sym": "Bir LG kurutucuda FO kodu veya FİLTRE EKLE ışığı: Filament filtre takılı değil",
-  "cause": "Filament filtre doğru şekilde takılmamış, sensör kurutucuyu durduruyor.",
+  "cause": "Tüy filtresi doğru takılmamış, bu yüzden sensör kurutma makinesini durduruyor.",
   "steps": [
    "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
-   "Filtreyi çıkarıp sonuna kadar tekrar yerine takın.",
-   "Mesaj devam ederse bakım talep edin."
+   "Filtreyi çıkarın ve yuvasına tam olarak yeniden takın.",
+   "Mesaj devam ederse servis isteyin."
   ]
  }
 }

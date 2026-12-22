@@ -18087,7 +18087,7 @@
   "steps": [
    "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe la secadora por un minuto, vuelva a enchufarla e inicie un ciclo.",
-   "Si el código está roto, solicite mantenimiento."
+   "Si el código sigue, pide servicio técnico."
   ]
  },
  "afec454ef1": {
@@ -18095,10 +18095,10 @@
   "cause": "El aire no sale bien: hay un bloqueo entre la secadora y la salida de aire fuera de la casa (pelos en el filtro, las puertas de aire no se abren o el conducto de aire en la pared está bloqueado).",
   "steps": [
    "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "Limpie el filtro de filamento después de cada ciclo.",
-   "Ejecute el ciclo Air Dry y vea si las aletas se abren hasta el final o no; Si no se abre, limpia los pelos que lo están bloqueando.",
-   "Elimine los pelos visibles alrededor de la salida de aire.",
-   "Si el código es válido, debe limpiar todo el conducto de aire; las personas se especializan en limpiar conductos de secadoras."
+   "Limpia el filtro de pelusa después de cada ciclo.",
+   "Ejecuta el ciclo Air Dry y comprueba que las trampillas de salida se abren del todo; si no, limpia la pelusa que las atasca.",
+   "Quita la pelusa visible alrededor de la salida de aire.",
+   "Si el código sigue, hay que limpiar todo el conducto; lo hacen empresas especializadas en limpieza de conductos de secadora."
   ]
  },
  "645b862004": {
@@ -18134,21 +18134,21 @@
  },
  "8d5b2973ac": {
   "sym": "Código de secadora LG E13: Drenaje de agua obstruido o congelado",
-  "cause": "La manguera de drenaje está rígida, apretada u obstruida, o el agua en el fregadero está congelada. Este código es sólo para secadoras híbridas de condensador.",
+  "cause": "El tubo de desagüe está doblado, aplastado o atascado, o el agua del depósito se ha congelado. Este código solo aparece en secadoras híbridas de condensación.",
   "steps": [
    "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Asegúrese de que la manguera de drenaje no esté doblada, retorcida ni obstruida y que su extremo no esté empapado en agua.",
-   "Si hace frío y el agua está congelada, deje la secadora a temperatura ambiente hasta que se desmonte.",
-   "Si el código regresa, solicite mantenimiento."
+   "Si hace frío y el agua se ha congelado, deja la secadora en una habitación cálida hasta que se descongele.",
+   "Si el código vuelve, pide servicio técnico."
   ]
  },
  "fa02316ce3": {
   "sym": "Código FO o luz INSERTAR FILTRO en una secadora LG: El filtro de filamento no está instalado",
-  "cause": "El filtro de filamento no está insertado correctamente, el sensor detiene la secadora.",
+  "cause": "El filtro de pelusa no está bien colocado, por eso el sensor detiene la secadora.",
   "steps": [
    "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "Retire el filtro y vuelva a instalarlo en su lugar hasta el final.",
-   "Si el mensaje persiste, solicite mantenimiento."
+   "Saca el filtro y vuelve a colocarlo del todo en su alojamiento.",
+   "Si el mensaje sigue, pide servicio técnico."
   ]
  }
 }

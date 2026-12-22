@@ -18089,7 +18089,7 @@
   "steps": [
    "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Unplug the dryer for a minute, plug it back in and start a cycle.",
-   "If the code is broken, request maintenance."
+   "If the code stays, request service."
   ]
  },
  "afec454ef1": {
@@ -18097,10 +18097,10 @@
   "cause": "The air is not coming out well — there is a blockage between the dryer and the air outlet outside the house (hairs in the filter, the air doors do not open, or the air duct in the wall is blocked).",
   "steps": [
    "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
-   "Clean the filament filter after each cycle.",
-   "Run the Air Dry cycle and see whether the flaps open to the end or not; If it does not open, clean the hairs that are blocking it.",
-   "Remove any visible hairs around the air outlet.",
-   "If the code is valid, you need to clean the entire air duct - people specialize in cleaning dryer ducts."
+   "Clean the lint filter after every cycle.",
+   "Run the Air Dry cycle and check that the exhaust flaps open fully; if they do not, clean the lint that is jamming them.",
+   "Remove any visible lint around the exhaust outlet.",
+   "If the code stays, the whole duct needs cleaning; specialist dryer-duct cleaners do this."
   ]
  },
  "645b862004": {
@@ -18136,21 +18136,21 @@
  },
  "8d5b2973ac": {
   "sym": "LG Dryer Code E13: Water drain clogged or frozen",
-  "cause": "The drain hose is stiff, pinched, or clogged, or the water in the sink is frozen. This code is for condenser hybrid dryers only.",
+  "cause": "The drain hose is kinked, crushed or clogged, or the water in the sump has frozen. This code appears on hybrid condensing dryers only.",
   "steps": [
    "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Make sure that the drain hose is not bent, kinked, or clogged, and that its end is not soaked in water.",
-   "If the weather is cold and the water is frozen, leave the dryer at room temperature until it disassembles.",
-   "If the code is back, request maintenance."
+   "If the room is cold and the water has frozen, leave the dryer in a warm room until it thaws.",
+   "If the code comes back, request service."
   ]
  },
  "fa02316ce3": {
   "sym": "FO code or INSERT FILTER light in an LG dryer: The filament filter is not installed",
-  "cause": "The filament filter is not inserted correctly, the sensor stops the dryer.",
+  "cause": "The lint filter is not fitted correctly, so the sensor stops the dryer.",
   "steps": [
    "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
-   "Remove the filter and install it again in its place until the end.",
-   "If the message remains, request maintenance."
+   "Take the filter out and refit it fully into its housing.",
+   "If the message stays, request service."
   ]
  }
 }
