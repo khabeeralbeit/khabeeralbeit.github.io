@@ -19383,5 +19383,95 @@
    "Do not turn the fan by hand or take the unit apart.",
    "Haier says this code is solved by after-sales service: call Haier's hotline and tell them the code on the display."
   ]
+ },
+ "9b78bc627a": {
+  "sym": "Haier split AC code F1: IPM protection",
+  "cause": "Haier's official table says F1 means: IPM (power module) protection has tripped.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Do not touch the wiring or take the unit apart yourself.",
+   "Haier says this code is solved by after-sales service: call the hotline and give them the code on the display."
+  ]
+ },
+ "3c1e585409": {
+  "sym": "Haier split AC code F2: compressor over-current",
+  "cause": "Haier's official table says F2 means: instantaneous over-current protection of the compressor.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Do not touch the wiring or take the unit apart yourself.",
+   "Haier says this code is solved by after-sales service: call the hotline and give them the code on the display."
+  ]
+ },
+ "941b78195e": {
+  "sym": "Haier split AC code F3: module to board communication",
+  "cause": "Haier's official table says F3 means: communication error between the power module and the main board.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Do not touch the wiring or take the unit apart yourself.",
+   "Haier says this code is solved by after-sales service: call the hotline and give them the code on the display."
+  ]
+ },
+ "ba84528f22": {
+  "sym": "Haier split AC code F4: compressor discharge temperature",
+  "cause": "Haier's official table says F4 means: compressor discharge temperature protection.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Do not touch the wiring or take the unit apart yourself.",
+   "Haier says this code is solved by after-sales service: call the hotline and give them the code on the display."
+  ]
+ },
+ "fc81850f43": {
+  "sym": "Haier split AC code F6: outdoor ambient sensor",
+  "cause": "Haier's official table says F6 means: outdoor ambient temperature sensor failure.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Do not touch the wiring or take the unit apart yourself.",
+   "Haier says this code is solved by after-sales service: call the hotline and give them the code on the display."
+  ]
+ },
+ "73c3ebc2e9": {
+  "sym": "Haier split AC code F7: suction sensor",
+  "cause": "Haier's official table says F7 means: suction temperature sensor failure.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Do not touch the wiring or take the unit apart yourself.",
+   "Haier says this code is solved by after-sales service: call the hotline and give them the code on the display."
+  ]
+ },
+ "e8d9c9fb43": {
+  "sym": "Haier split AC code F8: DC fan motor",
+  "cause": "Haier's official table says F8 means: DC fan motor malfunction.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Do not touch the wiring or take the unit apart yourself.",
+   "Haier says this code is solved by after-sales service: call the hotline and give them the code on the display."
+  ]
+ },
+ "11d79a3996": {
+  "sym": "Haier split AC code F9: module reset",
+  "cause": "Haier's official table says F9 means: the module has reset.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Do not touch the wiring or take the unit apart yourself.",
+   "Haier says this code is solved by after-sales service: call the hotline and give them the code on the display."
+  ]
+ },
+ "0622a56fc9": {
+  "sym": "Haier split AC code F13: low refrigerant",
+  "cause": "Haier's official table says F13 means: lack of refrigerant.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Do not touch the wiring or take the unit apart yourself.",
+   "Haier says this code is solved by after-sales service: call the hotline and give them the code on the display."
+  ]
+ },
+ "e86956b680": {
+  "sym": "Haier split AC code FE: refrigerant leak detection",
+  "cause": "Haier's official table says FE means: refrigerant leak detection malfunction on fixed-frequency models.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Do not touch the wiring or take the unit apart yourself.",
+   "Haier says this code is solved by after-sales service: call the hotline and give them the code on the display."
+  ]
  }
 }

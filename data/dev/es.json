@@ -19381,5 +19381,95 @@
    "No gires el ventilador con la mano ni desmontes la unidad.",
    "Haier indica que este código lo resuelve el servicio posventa: llama al teléfono de Haier y diles el código que aparece."
   ]
+ },
+ "9b78bc627a": {
+  "sym": "Código F1 en el aire acondicionado Haier: protección del IPM",
+  "cause": "La tabla oficial de Haier dice que F1 significa: protección del IPM (módulo de potencia) activada.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "No toques el cableado ni desmontes la unidad tú mismo.",
+   "Haier indica que este código lo resuelve el servicio posventa: llama y diles el código que aparece."
+  ]
+ },
+ "3c1e585409": {
+  "sym": "Código F2 en el aire acondicionado Haier: sobrecorriente del compresor",
+  "cause": "La tabla oficial de Haier dice que F2 significa: protección instantánea de sobrecorriente del compresor.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "No toques el cableado ni desmontes la unidad tú mismo.",
+   "Haier indica que este código lo resuelve el servicio posventa: llama y diles el código que aparece."
+  ]
+ },
+ "941b78195e": {
+  "sym": "Código F3 en el aire acondicionado Haier: comunicación módulo-placa",
+  "cause": "La tabla oficial de Haier dice que F3 significa: error de comunicación entre el módulo de potencia y la placa principal.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "No toques el cableado ni desmontes la unidad tú mismo.",
+   "Haier indica que este código lo resuelve el servicio posventa: llama y diles el código que aparece."
+  ]
+ },
+ "ba84528f22": {
+  "sym": "Código F4 en el aire acondicionado Haier: temperatura de descarga",
+  "cause": "La tabla oficial de Haier dice que F4 significa: protección por temperatura de descarga del compresor.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "No toques el cableado ni desmontes la unidad tú mismo.",
+   "Haier indica que este código lo resuelve el servicio posventa: llama y diles el código que aparece."
+  ]
+ },
+ "fc81850f43": {
+  "sym": "Código F6 en el aire acondicionado Haier: sensor ambiente exterior",
+  "cause": "La tabla oficial de Haier dice que F6 significa: fallo del sensor de temperatura ambiente exterior.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "No toques el cableado ni desmontes la unidad tú mismo.",
+   "Haier indica que este código lo resuelve el servicio posventa: llama y diles el código que aparece."
+  ]
+ },
+ "73c3ebc2e9": {
+  "sym": "Código F7 en el aire acondicionado Haier: sensor de aspiración",
+  "cause": "La tabla oficial de Haier dice que F7 significa: fallo del sensor de temperatura de aspiración.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "No toques el cableado ni desmontes la unidad tú mismo.",
+   "Haier indica que este código lo resuelve el servicio posventa: llama y diles el código que aparece."
+  ]
+ },
+ "e8d9c9fb43": {
+  "sym": "Código F8 en el aire acondicionado Haier: motor del ventilador DC",
+  "cause": "La tabla oficial de Haier dice que F8 significa: fallo del motor del ventilador DC.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "No toques el cableado ni desmontes la unidad tú mismo.",
+   "Haier indica que este código lo resuelve el servicio posventa: llama y diles el código que aparece."
+  ]
+ },
+ "11d79a3996": {
+  "sym": "Código F9 en el aire acondicionado Haier: reinicio del módulo",
+  "cause": "La tabla oficial de Haier dice que F9 significa: el módulo se ha reiniciado.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "No toques el cableado ni desmontes la unidad tú mismo.",
+   "Haier indica que este código lo resuelve el servicio posventa: llama y diles el código que aparece."
+  ]
+ },
+ "0622a56fc9": {
+  "sym": "Código F13 en el aire acondicionado Haier: falta de refrigerante",
+  "cause": "La tabla oficial de Haier dice que F13 significa: falta de refrigerante.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "No toques el cableado ni desmontes la unidad tú mismo.",
+   "Haier indica que este código lo resuelve el servicio posventa: llama y diles el código que aparece."
+  ]
+ },
+ "e86956b680": {
+  "sym": "Código FE en el aire acondicionado Haier: detección de fuga",
+  "cause": "La tabla oficial de Haier dice que FE significa: fallo en la detección de fuga de refrigerante en modelos de velocidad fija.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "No toques el cableado ni desmontes la unidad tú mismo.",
+   "Haier indica que este código lo resuelve el servicio posventa: llama y diles el código que aparece."
+  ]
  }
 }
