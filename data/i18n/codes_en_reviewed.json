@@ -1,130 +1,280 @@
 {
-  "note": "Hand-written English for the English code pages. Only rows in this file get an /c/en/ page: the machine translation in data/i18n/en.json is never published. Keyed brand|appliance|code.",
-  "rows": {
-    "LG|غسالة أطباق|E1": {
-      "m": "Water leak.",
-      "k": "Water sitting in the base pan, which means something inside is leaking.",
-      "f": "Needs a service visit."
-    },
-    "Bosch|سطح طبخ|E4": {
-      "m": "ASIC communication error - the main board (MB) is faulty.",
-      "k": "The service manual says this code means communication between the ASIC chip and the main board has failed, and it names a faulty MB as the cause.",
-      "f": "Cut the power, then switch the hob back on. If the code returns, the MB needs replacing, which is a job for a qualified technician."
-    },
-    "Siemens|سطح طبخ|E4": {
-      "m": "ASIC communication error - the main board (MB) is faulty.",
-      "k": "The service manual says this code means communication between the ASIC chip and the main board has failed, and it names a faulty MB as the cause.",
-      "f": "Cut the power, then switch the hob back on. If the code returns, the MB needs replacing, which is a job for a qualified technician."
-    },
-    "Arçelik|ثلاجة|E1": {
-      "m": "Defrost sensor fault.",
-      "k": "The sensor itself or its wiring.",
-      "f": "The defrost sensor needs testing."
-    },
-    "Bosch|سطح طبخ|E1": {
-      "m": "Incorrect voltage reading - the main board (MB) is faulty.",
-      "k": "The Bosch and Siemens induction service manual says this code appears when the board reads the wrong voltage, and it names a faulty MB as the cause.",
-      "f": "Switch the hob off at the breaker, then switch it back on. If the code comes back, the MB that reported it needs replacing, which is a technician's job and needs test equipment."
-    },
-    "Siemens|سطح طبخ|E1": {
-      "m": "Incorrect voltage reading - the main board (MB) is faulty.",
-      "k": "The Bosch and Siemens induction service manual says this code appears when the board reads the wrong voltage, and it names a faulty MB as the cause.",
-      "f": "Switch the hob off at the breaker, then switch it back on. If the code comes back, the MB that reported it needs replacing, which is a technician's job and needs test equipment."
-    },
-    "Toshiba|ثلاجة|E2": {
-      "m": "Freezer temperature sensor fault.",
-      "k": "The owner's manual says E2 is a freezer temperature sensor fault, so the sensor itself or its connection.",
-      "f": "The manual refers you to service. Unplug the fridge before any check, and do not try to take the sensor out yourself."
-    },
-    "Daikin|تكييف|E2": {
-      "m": "The earth leakage detection core is missing.",
-      "k": "The installation is incomplete.",
-      "f": "Have the installation checked."
-    },
-    "Elba|غسالة ملابس|E4": {
-      "m": "Unbalanced load.",
-      "k": "The clothes are not spread evenly in the drum, the load is too big, or something heavy is sitting on one side.",
-      "f": "Open the door, spread the clothes evenly, take some out if the load is too big, then run the rinse and spin programme again."
-    },
-    "Haier|ثلاجة|E1": {
-      "m": "Freezer fan motor fault, with no signal for more than 30 seconds.",
-      "k": "The motor, its wiring, or the board.",
-      "f": "The fan and its wiring need testing."
-    },
-    "Carrier|تكييف|E4": {
-      "m": "Power supply fault.",
-      "k": "A problem with the supply itself.",
-      "f": "The power supply needs checking."
-    },
-    "Toshiba|ثلاجة|E1": {
-      "m": "Fridge compartment temperature sensor fault.",
-      "k": "The owner's manual says E1 is a fault in the fridge compartment temperature sensor, and E2 in the freezer, so the sensor itself or its connection.",
-      "f": "The manual refers you to service. Unplug the fridge before any check, and do not try to take the sensor out yourself."
-    },
-    "Liebherr|ثلاجة|E2": {
-      "m": "Temperature sensor faulty.",
-      "k": "The sensor or its lead.",
-      "f": "A technician measures the sensor and replaces it."
-    },
-    "Bosch|سطح طبخ|E2": {
-      "m": "Mains voltage synchronisation error - the main board (MB) is faulty.",
-      "k": "The Bosch and Siemens induction service manual says this code means the board failed to synchronise with the mains voltage, and it names a faulty MB as the cause.",
-      "f": "Switch the hob off at the breaker, then switch it back on. If the code stays, the MB that reported it needs replacing, which is a technician's job."
-    },
-    "Siemens|سطح طبخ|E2": {
-      "m": "Mains voltage synchronisation error - the main board (MB) is faulty.",
-      "k": "The Bosch and Siemens induction service manual says this code means the board failed to synchronise with the mains voltage, and it names a faulty MB as the cause.",
-      "f": "Switch the hob off at the breaker, then switch it back on. If the code stays, the MB that reported it needs replacing, which is a technician's job."
-    },
-    "Arçelik|ثلاجة|E4": {
-      "m": "Defrost heater fault.",
-      "k": "The heater, its supply, or the sensor.",
-      "f": "The defrost heater needs testing."
-    },
-    "Midea|غسالة أطباق|E4": {
-      "m": "Overflow.",
-      "k": "The overflow microswitch or the inlet valve.",
-      "f": "The overflow microswitch needs testing."
-    },
-    "TCL|ثلاجة|E2": {
-      "m": "Condenser sensor fault.",
-      "k": "The sensor or its lead.",
-      "f": "A technician measures the sensor and replaces it."
-    },
-    "Electrolux|فرن|F15": {
-      "m": "Internal electronics fault.",
-      "k": "The input electronics.",
-      "f": "The input electronics need replacing."
-    },
-    "Fresh|تكييف|E4": {
-      "m": "Indoor unit sensor damaged.",
-      "k": "The indoor temperature sensor.",
-      "f": "The sensor needs measuring and replacing."
-    },
-    "York|تكييف|E4": {
-      "m": "Indoor unit memory (EEPROM) fault.",
-      "k": "The indoor unit board.",
-      "f": "A technician's job: the board needs replacing."
-    },
-    "York|تكييف|E1": {
-      "m": "Room temperature sensor fault.",
-      "k": "The sensor or its plug.",
-      "f": "A technician measures the sensor and replaces it."
-    },
-    "Sharp|ثلاجة|E2": {
-      "m": "Freezer temperature sensor fault.",
-      "k": "The sensor or its lead.",
-      "f": "A technician measures the sensor and replaces it."
-    },
-    "Amica|غسالة أطباق|E4": {
-      "m": "Water distribution valve fault.",
-      "k": "The valve, or its motor not running properly.",
-      "f": "Call Amica service."
-    },
-    "Blue Star|تكييف|E4": {
-      "m": "Low pressure for the third time.",
-      "k": "A refrigerant leak that keeps coming back.",
-      "f": "Urgent technician job: find and fix the leak, then recharge."
-    }
+ "note": "Hand-written English for the English code pages. Only rows in this file get an /c/en/ page: the machine translation in data/i18n/en.json is never published. Keyed brand|appliance|code.",
+ "rows": {
+  "LG|غسالة أطباق|E1": {
+   "m": "Water leak.",
+   "k": "Water sitting in the base pan, which means something inside is leaking.",
+   "f": "Needs a service visit."
+  },
+  "Bosch|سطح طبخ|E4": {
+   "m": "ASIC communication error - the main board (MB) is faulty.",
+   "k": "The service manual says this code means communication between the ASIC chip and the main board has failed, and it names a faulty MB as the cause.",
+   "f": "Cut the power, then switch the hob back on. If the code returns, the MB needs replacing, which is a job for a qualified technician."
+  },
+  "Siemens|سطح طبخ|E4": {
+   "m": "ASIC communication error - the main board (MB) is faulty.",
+   "k": "The service manual says this code means communication between the ASIC chip and the main board has failed, and it names a faulty MB as the cause.",
+   "f": "Cut the power, then switch the hob back on. If the code returns, the MB needs replacing, which is a job for a qualified technician."
+  },
+  "Arçelik|ثلاجة|E1": {
+   "m": "Defrost sensor fault.",
+   "k": "The sensor itself or its wiring.",
+   "f": "The defrost sensor needs testing."
+  },
+  "Bosch|سطح طبخ|E1": {
+   "m": "Incorrect voltage reading - the main board (MB) is faulty.",
+   "k": "The Bosch and Siemens induction service manual says this code appears when the board reads the wrong voltage, and it names a faulty MB as the cause.",
+   "f": "Switch the hob off at the breaker, then switch it back on. If the code comes back, the MB that reported it needs replacing, which is a technician's job and needs test equipment."
+  },
+  "Siemens|سطح طبخ|E1": {
+   "m": "Incorrect voltage reading - the main board (MB) is faulty.",
+   "k": "The Bosch and Siemens induction service manual says this code appears when the board reads the wrong voltage, and it names a faulty MB as the cause.",
+   "f": "Switch the hob off at the breaker, then switch it back on. If the code comes back, the MB that reported it needs replacing, which is a technician's job and needs test equipment."
+  },
+  "Toshiba|ثلاجة|E2": {
+   "m": "Freezer temperature sensor fault.",
+   "k": "The owner's manual says E2 is a freezer temperature sensor fault, so the sensor itself or its connection.",
+   "f": "The manual refers you to service. Unplug the fridge before any check, and do not try to take the sensor out yourself."
+  },
+  "Daikin|تكييف|E2": {
+   "m": "The earth leakage detection core is missing.",
+   "k": "The installation is incomplete.",
+   "f": "Have the installation checked."
+  },
+  "Elba|غسالة ملابس|E4": {
+   "m": "Unbalanced load.",
+   "k": "The clothes are not spread evenly in the drum, the load is too big, or something heavy is sitting on one side.",
+   "f": "Open the door, spread the clothes evenly, take some out if the load is too big, then run the rinse and spin programme again."
+  },
+  "Haier|ثلاجة|E1": {
+   "m": "Freezer fan motor fault, with no signal for more than 30 seconds.",
+   "k": "The motor, its wiring, or the board.",
+   "f": "The fan and its wiring need testing."
+  },
+  "Carrier|تكييف|E4": {
+   "m": "Power supply fault.",
+   "k": "A problem with the supply itself.",
+   "f": "The power supply needs checking."
+  },
+  "Toshiba|ثلاجة|E1": {
+   "m": "Fridge compartment temperature sensor fault.",
+   "k": "The owner's manual says E1 is a fault in the fridge compartment temperature sensor, and E2 in the freezer, so the sensor itself or its connection.",
+   "f": "The manual refers you to service. Unplug the fridge before any check, and do not try to take the sensor out yourself."
+  },
+  "Liebherr|ثلاجة|E2": {
+   "m": "Temperature sensor faulty.",
+   "k": "The sensor or its lead.",
+   "f": "A technician measures the sensor and replaces it."
+  },
+  "Bosch|سطح طبخ|E2": {
+   "m": "Mains voltage synchronisation error - the main board (MB) is faulty.",
+   "k": "The Bosch and Siemens induction service manual says this code means the board failed to synchronise with the mains voltage, and it names a faulty MB as the cause.",
+   "f": "Switch the hob off at the breaker, then switch it back on. If the code stays, the MB that reported it needs replacing, which is a technician's job."
+  },
+  "Siemens|سطح طبخ|E2": {
+   "m": "Mains voltage synchronisation error - the main board (MB) is faulty.",
+   "k": "The Bosch and Siemens induction service manual says this code means the board failed to synchronise with the mains voltage, and it names a faulty MB as the cause.",
+   "f": "Switch the hob off at the breaker, then switch it back on. If the code stays, the MB that reported it needs replacing, which is a technician's job."
+  },
+  "Arçelik|ثلاجة|E4": {
+   "m": "Defrost heater fault.",
+   "k": "The heater, its supply, or the sensor.",
+   "f": "The defrost heater needs testing."
+  },
+  "Midea|غسالة أطباق|E4": {
+   "m": "Overflow.",
+   "k": "The overflow microswitch or the inlet valve.",
+   "f": "The overflow microswitch needs testing."
+  },
+  "TCL|ثلاجة|E2": {
+   "m": "Condenser sensor fault.",
+   "k": "The sensor or its lead.",
+   "f": "A technician measures the sensor and replaces it."
+  },
+  "Electrolux|فرن|F15": {
+   "m": "Internal electronics fault.",
+   "k": "The input electronics.",
+   "f": "The input electronics need replacing."
+  },
+  "Fresh|تكييف|E4": {
+   "m": "Indoor unit sensor damaged.",
+   "k": "The indoor temperature sensor.",
+   "f": "The sensor needs measuring and replacing."
+  },
+  "York|تكييف|E4": {
+   "m": "Indoor unit memory (EEPROM) fault.",
+   "k": "The indoor unit board.",
+   "f": "A technician's job: the board needs replacing."
+  },
+  "York|تكييف|E1": {
+   "m": "Room temperature sensor fault.",
+   "k": "The sensor or its plug.",
+   "f": "A technician measures the sensor and replaces it."
+  },
+  "Sharp|ثلاجة|E2": {
+   "m": "Freezer temperature sensor fault.",
+   "k": "The sensor or its lead.",
+   "f": "A technician measures the sensor and replaces it."
+  },
+  "Amica|غسالة أطباق|E4": {
+   "m": "Water distribution valve fault.",
+   "k": "The valve, or its motor not running properly.",
+   "f": "Call Amica service."
+  },
+  "Blue Star|تكييف|E4": {
+   "m": "Low pressure for the third time.",
+   "k": "A refrigerant leak that keeps coming back.",
+   "f": "Urgent technician job: find and fix the leak, then recharge."
+  },
+  "Carrier|تكييف|E1": {
+   "m": "Phase sequence reversed, or a phase is missing.",
+   "k": "The three-phase supply is wired wrong.",
+   "f": "Have an electrician check the phase connections at the supply."
+  },
+  "Sharp|ثلاجة|E1": {
+   "m": "Fridge compartment temperature sensor fault.",
+   "k": "The sensor or its lead.",
+   "f": "A technician measures the sensor and replaces it."
+  },
+  "Sharp|غسالة ملابس|E2": {
+   "m": "The lid was open during the spin.",
+   "k": "The lid is open.",
+   "f": "Close the lid and clear the alarm."
+  },
+  "Daikin|تكييف|E1": {
+   "m": "The outdoor unit board is faulty.",
+   "k": "A fault on the outdoor board.",
+   "f": "Service job: the outdoor board needs testing."
+  },
+  "Videocon|غسالة ملابس|E2": {
+   "m": "Draining problem.",
+   "k": "The drain hose or the pump.",
+   "f": "Clean the hose and the filter, then check the pump."
+  },
+  "Voltas|تكييف|E1": {
+   "m": "The room temperature sensor is open or shorted.",
+   "k": "The sensor or its plug.",
+   "f": "A technician measures the sensor and replaces it."
+  },
+  "Beko|غسالة ملابس|E2": {
+   "m": "The lid was open during the spin.",
+   "k": "The lid was open during the spin.",
+   "f": "Close the lid and clear the alarm."
+  },
+  "Fujitsu|تكييف|E2": {
+   "m": "The return air temperature sensor is open.",
+   "k": "The sensor or its plug.",
+   "f": "Technician job: measure the sensor and replace it."
+  },
+  "Orient|تكييف|E1": {
+   "m": "The room temperature sensor in the indoor unit is faulty.",
+   "k": "The sensor or its lead.",
+   "f": "The sensor and its lead need checking."
+  },
+  "Toshiba|غسالة ملابس|E4": {
+   "m": "Unbalanced load during the spin.",
+   "k": "The clothes have gathered on one side.",
+   "f": "Spread the clothes out in the drum by hand."
+  },
+  "Whirlpool|مجفف ملابس|E1": {
+   "m": "The thermistor is open.",
+   "k": "The thermistor or its lead.",
+   "f": "Measure the thermistor (test 3C) and check the lead."
+  },
+  "Hisense|مجفف ملابس|E2": {
+   "m": "Communication fault.",
+   "k": "The lead between the boards.",
+   "f": "Call authorised service; the lead and the connections need checking."
+  },
+  "Midea|غسالة أطباق|E1": {
+   "m": "Filling took longer than it should.",
+   "k": "The tap, the inlet valve or the filter.",
+   "f": "The water inlet needs checking."
+  },
+  "Toshiba|تكييف|F15": {
+   "m": "A temperature sensor (TE or TS) is fitted in the wrong place.",
+   "k": "The sensor was installed in the wrong position.",
+   "f": "Check where the sensor is fitted."
+  },
+  "Hisense|ثلاجة|E2": {
+   "m": "Ambient temperature sensor fault.",
+   "k": "The sensor or its lead.",
+   "f": "A technician measures and replaces the sensor. Keep the fridge away from heat sources."
+  },
+  "Daikin|تكييف|E4": {
+   "m": "The low pressure switch (LPS) has tripped.",
+   "k": "Low pressure, from a shortage of refrigerant or a blockage.",
+   "f": "The refrigerant charge and the joints need checking for leaks."
+  },
+  "Haier|تكييف|E4": {
+   "m": "Indoor unit EEPROM fault.",
+   "k": "The indoor unit board.",
+   "f": "The indoor board needs replacing."
+  },
+  "Orient|تكييف|E4": {
+   "m": "AC or DC motor fault.",
+   "k": "The fan motor or its driver.",
+   "f": "The fan motor and its driver need checking."
+  },
+  "Fujitsu|تكييف|E4": {
+   "m": "The indoor coil temperature sensor is open.",
+   "k": "The sensor or its plug.",
+   "f": "Technician job: measure and replace the sensor."
+  },
+  "Videocon|غسالة ملابس|E4": {
+   "m": "Overflow.",
+   "k": "The inlet valve or the level sensor.",
+   "f": "Close the tap, unplug the machine, then check the valve and the sensor."
+  },
+  "Whirlpool|مجفف ملابس|E2": {
+   "m": "The thermistor is shorted.",
+   "k": "The thermistor or its lead.",
+   "f": "Measure the thermistor (test 3C) and check the lead."
+  },
+  "Haier|تكييف|E2": {
+   "m": "Indoor heat exchanger sensor fault.",
+   "k": "The sensor or its connection.",
+   "f": "Measure the sensor and replace it if it is out of range."
+  },
+  "Toshiba|غسالة ملابس|E1": {
+   "m": "Abnormal water fill alarm.",
+   "k": "The tap is closed or the water is off.",
+   "f": "Check that the tap is open and the water is running."
+  },
+  "Elba|غسالة ملابس|E2": {
+   "m": "The water will not drain.",
+   "k": "The drain pump, the hose or the filter.",
+   "f": "Check the drain filter, the hose and the pump."
+  },
+  "ASKO|مجفف ملابس|E2": {
+   "m": "Communication fault.",
+   "k": "The manual does not say which connection is at fault.",
+   "f": "Note the code and call the service centre."
+  },
+  "Bosch|غسالة ملابس|E2": {
+   "m": "The water outlet (drain) is blocked.",
+   "k": "The drain hose is blocked.",
+   "f": "Clean the drain hose and lay it along the floor drain."
+  },
+  "Frigidaire|ثلاجة|E2": {
+   "m": "Freezer temperature sensor fault.",
+   "k": "The NTC sensor, its plug or its lead.",
+   "f": "A technician measures the resistance and replaces the sensor."
+  },
+  "Hisense|ثلاجة|E1": {
+   "m": "The freezer sensor is reading wrong, so the freezer temperature is not right.",
+   "k": "The sensor or its lead.",
+   "f": "A technician measures and replaces the sensor."
+  },
+  "Tornado|غسالة ملابس|E2": {
+   "m": "The lid opened during the wash, rinse or spin.",
+   "k": "The lid is open.",
+   "f": "Close the lid and the machine will carry on by itself."
+  },
+  "Hisense|غسالة أطباق|E4": {
+   "m": "The temperature sensor is faulty.",
+   "k": "The sensor is not reading the water temperature correctly.",
+   "f": "Service job: check the temperature sensor and its connections."
   }
+ }
 }
