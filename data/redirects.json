@@ -593,6 +593,7 @@
  "c/x/water-heater/": "https://khabeeralbeit.com/dev/electrical/",
  "c/x/water-softener/": "https://khabeeralbeit.com/dev/plumbing/",
  "c/x/wiring/": "https://khabeeralbeit.com/dev/electrical/",
+ "dev/electrical/غلاية/غلاية-كود-f22-في-غلاية-vaillant/": "https://khabeeralbeit.com/dev/gas/غلاية/غلاية-كود-f22-في-غلاية-vaillant/",
  "dev/garden/نجيلة/نجيلة-المهاد-لحفظ-الرطوبة/": "https://khabeeralbeit.com/dev/garden/حديقة/حديقة-المهاد-لحفظ-الرطوبة/",
  "dev/garden/نجيلة/نجيلة-ري-الأشجار-الحديثة/": "https://khabeeralbeit.com/dev/garden/حديقة/حديقة-ري-الأشجار-الحديثة/",
  "dev/garden/نجيلة/نجيلة-ري-الأصص-والمعلقات/": "https://khabeeralbeit.com/dev/garden/حديقة/حديقة-ري-الأصص-والمعلقات/",
@@ -602,5 +603,15 @@
  "dev/garden/نجيلة/نجيلة-طريقة-ري-النباتات/": "https://khabeeralbeit.com/dev/garden/حديقة/حديقة-طريقة-ري-النباتات/",
  "dev/garden/نجيلة/نجيلة-عمل-كومبوست-من-مخلفات-الحديقة/": "https://khabeeralbeit.com/dev/garden/حديقة/حديقة-عمل-كومبوست-من-مخلفات-الحديقة/",
  "dev/garden/نجيلة/نجيلة-مقاس-صندوق-الكومبوست/": "https://khabeeralbeit.com/dev/garden/حديقة/حديقة-مقاس-صندوق-الكومبوست/",
- "dev/garden/نجيلة/نجيلة-مكان-صندوق-الكومبوست/": "https://khabeeralbeit.com/dev/garden/حديقة/حديقة-مكان-صندوق-الكومبوست/"
+ "dev/garden/نجيلة/نجيلة-مكان-صندوق-الكومبوست/": "https://khabeeralbeit.com/dev/garden/حديقة/حديقة-مكان-صندوق-الكومبوست/",
+ "dev/safety/أجهزة-احتراق/أجهزة-احتراق-أول-أكسيد-الكربون-من-أجهزة-الاحتراق/": "https://khabeeralbeit.com/dev/gas/أجهزة-احتراق/أجهزة-احتراق-أول-أكسيد-الكربون-من-أجهزة-الاحتراق/",
+ "dev/safety/أجهزة-احتراق/أجهزة-احتراق-مولد-كهرباء-في-مكان-مغلق/": "https://khabeeralbeit.com/dev/gas/أجهزة-احتراق/أجهزة-احتراق-مولد-كهرباء-في-مكان-مغلق/",
+ "dev/safety/سخان-غاز/سخان-غاز-أعراض-أول-أكسيد-الكربون/": "https://khabeeralbeit.com/dev/gas/سخان-غاز/سخان-غاز-أعراض-أول-أكسيد-الكربون/",
+ "dev/safety/سخان-غاز/سخان-غاز-تركيب-وصيانة-سخان-الغاز/": "https://khabeeralbeit.com/dev/gas/سخان-غاز/سخان-غاز-تركيب-وصيانة-سخان-الغاز/",
+ "dev/safety/سخان-غاز/سخان-غاز-خدمة-أجهزة-الوقود-بغير-علم/": "https://khabeeralbeit.com/dev/gas/سخان-غاز/سخان-غاز-خدمة-أجهزة-الوقود-بغير-علم/",
+ "dev/safety/سخان-غاز/سخان-غاز-ريحة-غاز-في-البيت/": "https://khabeeralbeit.com/dev/gas/سخان-غاز/سخان-غاز-ريحة-غاز-في-البيت/",
+ "dev/safety/سخان-غاز/سخان-غاز-سخان-الغاز-في-مكان-مغلق/": "https://khabeeralbeit.com/dev/gas/سخان-غاز/سخان-غاز-سخان-الغاز-في-مكان-مغلق/",
+ "dev/safety/سخان-غاز/سخان-غاز-فحص-المداخن-سنوي-ا/": "https://khabeeralbeit.com/dev/gas/سخان-غاز/سخان-غاز-فحص-المداخن-سنوي-ا/",
+ "dev/safety/سخان-غاز/سخان-غاز-مدخنة-سخان-الغاز/": "https://khabeeralbeit.com/dev/gas/سخان-غاز/سخان-غاز-مدخنة-سخان-الغاز/",
+ "dev/safety/سخان-غاز/سخان-غاز-مواد-قابلة-للاشتعال-جنب-سخان-الغاز/": "https://khabeeralbeit.com/dev/gas/سخان-غاز/سخان-غاز-مواد-قابلة-للاشتعال-جنب-سخان-الغاز/"
 }
