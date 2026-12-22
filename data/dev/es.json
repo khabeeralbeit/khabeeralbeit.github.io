@@ -19931,5 +19931,91 @@
    "Compruebe que la instalación es estable; una alargadera larga o una línea compartida con aparatos de gran consumo puede causarlo.",
    "El fabricante indica que este código lo resuelve el servicio técnico autorizado: llame al servicio técnico autorizado de Tornado."
   ]
+ },
+ "648ed30863": {
+  "sym": "símbolo de llave: el bloqueo infantil está activado",
+  "cause": "La página de Siemens indica que el símbolo de llave significa que el bloqueo infantil está activado, así que los botones no responden.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desactive el bloqueo infantil: mantenga pulsado el símbolo de llave (o la llave con inicio en algunos modelos) unos 3 segundos hasta que el símbolo desaparezca."
+  ]
+ },
+ "436e2695f1": {
+  "sym": "símbolo del grifo: presión de agua baja o tubo de entrada obstruido",
+  "cause": "La página de Siemens indica que el símbolo del grifo significa que la presión del agua es baja, o que el tubo de entrada está obstruido o doblado.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Compruebe la presión en el propio grifo: de un grifo totalmente abierto deben salir unos 10 litros por minuto.",
+   "Compruebe que el tubo de entrada no está doblado y limpie el filtro que lleva dentro.",
+   "Si la presión es baja, llame a su fontanero."
+  ]
+ },
+ "064978de26": {
+  "sym": "código E:00 o E:10: la máquina necesita reiniciarse",
+  "cause": "La página de Siemens indica apagar el aparato, esperar cinco segundos y volver a encenderlo; si el código vuelve, necesita servicio técnico.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague la máquina, espere cinco segundos y vuelva a encenderla.",
+   "Si el código vuelve después, llame al servicio de Siemens."
+  ]
+ },
+ "28fd9e5cbc": {
+  "sym": "código E25 / F25: sensor de turbidez averiado",
+  "cause": "La página de Siemens indica que el sensor de turbidez está averiado y no puede resolverse sin un técnico.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Llame al servicio de Siemens y pida una visita."
+  ]
+ },
+ "1ca1ff971a": {
+  "sym": "código E26 / F26: sensor de presión analógico averiado",
+  "cause": "La página de Siemens indica que el sensor de presión analógico está averiado y no puede resolverse sin un técnico.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Llame al servicio de Siemens y pida una visita."
+  ]
+ },
+ "b1ee14918f": {
+  "sym": "código E27 / F27: sensor de presión averiado",
+  "cause": "La página de Siemens indica que el sensor de presión está averiado y no puede resolverse sin un técnico.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Llame al servicio de Siemens y pida una visita."
+  ]
+ },
+ "2e6b107750": {
+  "sym": "código E29: problema en la entrada de agua",
+  "cause": "La página de Siemens indica un problema en la entrada de agua: presión baja o filtros obstruidos.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Compruebe la presión en el grifo: unos 10 litros por minuto con el grifo totalmente abierto.",
+   "Limpie el filtro del tubo de entrada y compruebe que un tubo AquaStop no esté obstruido."
+  ]
+ },
+ "d5840cacbf": {
+  "sym": "código E32: carga desequilibrada (no es una avería)",
+  "cause": "La página de Siemens indica que no es una avería: el sistema de carga desequilibrada detuvo el centrifugado porque la ropa está mal repartida.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Reparta las prendas grandes y pequeñas de forma uniforme en el tambor y vuelva a centrifugar."
+  ]
+ },
+ "f2826f5b3f": {
+  "sym": "código E33: demasiada espuma",
+  "cause": "La página de Siemens indica que se ha detectado exceso de espuma y pide reducir la dosis de detergente.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Reduzca el detergente, sobre todo con agua blanda o ropa poco sucia."
+  ]
+ },
+ "19f60003d4": {
+  "sym": "código E34: la puerta no está bien cerrada",
+  "cause": "La página de Siemens indica que la puerta no está bloqueada correctamente, o que una prenda está atrapada entre la puerta y el marco.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Cierre la puerta hasta oír el clic.",
+   "Retire lo que esté atrapado entre la puerta y el marco.",
+   "Reinicie el programa."
+  ]
  }
 }

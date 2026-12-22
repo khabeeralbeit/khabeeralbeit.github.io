@@ -37178,6 +37178,172 @@
    "src": "Tornado (Elaraby) — دليل المستخدم TDV-FN128CDX، جدول الأعطال التلقائية",
    "url": "https://tornadoapis.blob.core.windows.net/tornado/Media/Files/Products/12284/TORNADO%20Dishwasher%20TDV-FN128CDX%20Owner%20Manual%20In%20EN.pdf",
    "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "648ed30863",
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Siemens",
+   "sym": "رمز المفتاح: قفل الأطفال مفعّل",
+   "cause": "دليل Siemens بيقول إن ظهور رمز المفتاح معناه إن قفل الأطفال شغال، فالغسالة مش هتستجيب للأزرار.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "افتح قفل الأطفال: اضغط رمز المفتاح (أو المفتاح مع زرار التشغيل حسب الموديل) حوالي ٣ ثواني لحد ما الرمز يختفي."
+   ],
+   "src": "Siemens (BSH) — صفحة الأعطال الرسمية: أكواد ورموز غسالات Siemens",
+   "url": "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/washing-machines/error-codes-symbols",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "436e2695f1",
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Siemens",
+   "sym": "رمز الحنفية: ضغط المية واطي أو خرطوم الدخول مسدود",
+   "cause": "دليل Siemens بيقول إن رمز الحنفية معناه إن ضغط المية واطي، أو إن خرطوم دخول المية مسدود أو متلوي.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اتأكد من ضغط المية من الحنفية مباشرة: المفروض يطلع منها حوالي ١٠ لتر في الدقيقة وهي مفتوحة على الآخر.",
+    "اتأكد إن خرطوم الدخول مش متلوي ونضّف الفلتر اللي جواه.",
+    "لو الضغط نفسه واطي، اتصل بالفني المسؤول عن تمديد المية."
+   ],
+   "src": "Siemens (BSH) — صفحة الأعطال الرسمية: أكواد ورموز غسالات Siemens",
+   "url": "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/washing-machines/error-codes-symbols",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "064978de26",
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Siemens",
+   "sym": "كود E:00 أو E:10: الغسالة محتاجة إعادة تشغيل",
+   "cause": "دليل Siemens بيقول افصل الجهاز، استنى ٥ ثواني، وشغّله تاني؛ ولو الكود ظهر تاني يبقى محتاج خدمة.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اقفل الغسالة من الزرار واستنى ٥ ثواني، وشغّلها تاني.",
+    "لو الكود رجع بعد كده، اتصل بخدمة Siemens."
+   ],
+   "src": "Siemens (BSH) — صفحة الأعطال الرسمية: أكواد ورموز غسالات Siemens",
+   "url": "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/washing-machines/error-codes-symbols",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "28fd9e5cbc",
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Siemens",
+   "sym": "كود E25 / F25: حساس العكارة بايظ",
+   "cause": "دليل Siemens بيقول الكود ده معناه عطل في حساس عكارة المية، ومينفعش يتصلح من غير فني.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اتصل بخدمة Siemens واطلب معاد."
+   ],
+   "src": "Siemens (BSH) — صفحة الأعطال الرسمية: أكواد ورموز غسالات Siemens",
+   "url": "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/washing-machines/error-codes-symbols",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "1ca1ff971a",
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Siemens",
+   "sym": "كود E26 / F26: حساس الضغط التماثلي بايظ",
+   "cause": "دليل Siemens بيقول الكود ده معناه عطل في حساس الضغط التماثلي، ومينفعش يتصلح من غير فني.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اتصل بخدمة Siemens واطلب معاد."
+   ],
+   "src": "Siemens (BSH) — صفحة الأعطال الرسمية: أكواد ورموز غسالات Siemens",
+   "url": "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/washing-machines/error-codes-symbols",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "b1ee14918f",
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Siemens",
+   "sym": "كود E27 / F27: حساس الضغط بايظ",
+   "cause": "دليل Siemens بيقول الكود ده معناه عطل في حساس الضغط، ومينفعش يتصلح من غير فني.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اتصل بخدمة Siemens واطلب معاد."
+   ],
+   "src": "Siemens (BSH) — صفحة الأعطال الرسمية: أكواد ورموز غسالات Siemens",
+   "url": "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/washing-machines/error-codes-symbols",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "2e6b107750",
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Siemens",
+   "sym": "كود E29: مشكلة في دخول المية",
+   "cause": "دليل Siemens بيقول الكود ده معناه مشكلة في دخول المية: الضغط واطي أو الفلاتر مسدودة.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اتأكد من ضغط المية من الحنفية: حوالي ١٠ لتر في الدقيقة وهي مفتوحة على الآخر.",
+    "نضّف فلتر خرطوم الدخول، واتأكد إن خرطوم AquaStop مش مسدود."
+   ],
+   "src": "Siemens (BSH) — صفحة الأعطال الرسمية: أكواد ورموز غسالات Siemens",
+   "url": "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/washing-machines/error-codes-symbols",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "d5840cacbf",
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Siemens",
+   "sym": "كود E32: الحمل مش متوازن (مش عطل)",
+   "cause": "دليل Siemens بيقول الكود ده مش عطل: نظام اكتشاف عدم الاتزان وقف العصر لأن الغسيل متوزّع غلط.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "وزّع الغسيل الكبير والصغير على الحلة بالتساوي، واعصر تاني."
+   ],
+   "src": "Siemens (BSH) — صفحة الأعطال الرسمية: أكواد ورموز غسالات Siemens",
+   "url": "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/washing-machines/error-codes-symbols",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "f2826f5b3f",
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Siemens",
+   "sym": "كود E33: رغوة زيادة",
+   "cause": "دليل Siemens بيقول الكود ده معناه إن الجهاز حس برغوة زيادة، وبيطلب تقليل كمية المسحوق.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "قلّل كمية المسحوق، خصوصاً لو المية هادية أو الغسيل مش متّسخ قوي."
+   ],
+   "src": "Siemens (BSH) — صفحة الأعطال الرسمية: أكواد ورموز غسالات Siemens",
+   "url": "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/washing-machines/error-codes-symbols",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "19f60003d4",
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Siemens",
+   "sym": "كود E34: الباب مش مقفول صح",
+   "cause": "دليل Siemens بيقول الكود ده معناه إن الباب مش مقفول صح، أو إن حاجة من الغسيل محشورة بين الباب والجسم.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اقفل الباب لحد ما تسمع طقة.",
+    "شيل أي حاجة محشورة بين الباب والجسم.",
+    "ابدأ البرنامج تاني."
+   ],
+   "src": "Siemens (BSH) — صفحة الأعطال الرسمية: أكواد ورموز غسالات Siemens",
+   "url": "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/washing-machines/error-codes-symbols",
+   "level": "1 - الشركة المصنعة"
   }
  ]
 }

@@ -19931,5 +19931,91 @@
    "Check that the supply is steady; a long extension lead or a line shared with heavy appliances can cause it.",
    "The maker says this code is fixed by authorised service: contact Tornado authorised service."
   ]
+ },
+ "648ed30863": {
+  "sym": "key symbol: the child lock is on",
+  "cause": "Siemens' support page says the key symbol means the child lock is activated, so the buttons will not respond.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn the child lock off: hold the key symbol (or the key with start on some models) for about 3 seconds until the symbol goes out."
+  ]
+ },
+ "436e2695f1": {
+  "sym": "tap symbol: water pressure too low or the inlet hose is blocked",
+  "cause": "Siemens' support page says the tap symbol means the water pressure is too low, or the supply hose is blocked or kinked.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check the water pressure at the tap itself: about 10 litres a minute should flow from a fully open tap.",
+   "Make sure the inlet hose is not kinked and clean the filter inside it.",
+   "If the pressure itself is low, contact your plumber."
+  ]
+ },
+ "064978de26": {
+  "sym": "code E:00 or E:10: the machine needs a restart",
+  "cause": "Siemens' page says to switch the appliance off, wait five seconds and switch it on again; if the code comes back it needs service.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Switch the machine off, wait five seconds, then switch it on again.",
+   "If the code comes back after that, contact Siemens service."
+  ]
+ },
+ "28fd9e5cbc": {
+  "sym": "code E25 / F25: turbidity sensor faulty",
+  "cause": "Siemens' page says the code means the turbidity sensor is faulty, and it cannot be put right without a technician.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Contact Siemens service and book a visit."
+  ]
+ },
+ "1ca1ff971a": {
+  "sym": "code E26 / F26: analogue pressure sensor faulty",
+  "cause": "Siemens' page says the code means the analogue pressure sensor is faulty, and it cannot be put right without a technician.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Contact Siemens service and book a visit."
+  ]
+ },
+ "b1ee14918f": {
+  "sym": "code E27 / F27: pressure sensor faulty",
+  "cause": "Siemens' page says the code means the pressure sensor is faulty, and it cannot be put right without a technician.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Contact Siemens service and book a visit."
+  ]
+ },
+ "2e6b107750": {
+  "sym": "code E29: problem with the water inlet",
+  "cause": "Siemens' page says the code means a problem with the water inlet: low pressure or blocked filters.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check the pressure at the tap: about 10 litres a minute from a fully open tap.",
+   "Clean the filter in the inlet hose and check that an AquaStop hose is not blocked."
+  ]
+ },
+ "d5840cacbf": {
+  "sym": "code E32: unbalanced load (not a fault)",
+  "cause": "Siemens' page says this is not a fault: the unbalanced load system stopped the spin because the laundry is unevenly distributed.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Distribute large and small items evenly in the drum, then spin again."
+  ]
+ },
+ "f2826f5b3f": {
+  "sym": "code E33: too much foam",
+  "cause": "Siemens' page says the code means excess foam was detected, and asks you to reduce the detergent dose.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Reduce the detergent, especially in soft water or when the laundry is only lightly soiled."
+  ]
+ },
+ "19f60003d4": {
+  "sym": "code E34: the door is not closed properly",
+  "cause": "Siemens' page says the code means the door is not locked properly, or an item of laundry is caught between the door and the housing.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Close the door until it clicks.",
+   "Take out anything caught between the door and the housing.",
+   "Restart the programme."
+  ]
  }
 }

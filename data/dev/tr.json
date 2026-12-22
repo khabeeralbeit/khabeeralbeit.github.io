@@ -19933,5 +19933,91 @@
    "Tesisatın düzenli olduğunu kontrol edin; uzun uzatma kablosu veya ağır cihazlarla paylaşılan hat buna yol açabilir.",
    "Üretici bu kodun yetkili serviste çözüldüğünü söylüyor: Tornado yetkili servisini arayın."
   ]
+ },
+ "648ed30863": {
+  "sym": "anahtar simgesi: çocuk kilidi açık",
+  "cause": "Siemens'in destek sayfasına göre anahtar simgesi çocuk kilidinin açık olduğunu gösterir; düğmeler yanıt vermez.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çocuk kilidini kapatın: anahtar simgesine (bazı modellerde anahtar ve başlat) yaklaşık 3 saniye basılı tutun, simge kaybolana kadar."
+  ]
+ },
+ "436e2695f1": {
+  "sym": "musluk simgesi: su basıncı düşük ya da giriş hortumu tıkalı",
+  "cause": "Siemens'in destek sayfasına göre musluk simgesi su basıncının düşük olduğunu ya da giriş hortumunun tıkalı veya bükülmüş olduğunu gösterir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Basıncı doğrudan muslukta kontrol edin: tam açık musluktan dakikada yaklaşık 10 litre su akmalı.",
+   "Giriş hortumunun bükülmediğinden emin olun ve içindeki filtreyi temizleyin.",
+   "Basınç düşükse tesisatçınızı arayın."
+  ]
+ },
+ "064978de26": {
+  "sym": "E:00 veya E:10 kodu: makine yeniden başlatılmalı",
+  "cause": "Siemens'in sayfasına göre cihazı kapatın, beş saniye bekleyin ve tekrar açın; kod geri gelirse servis gerekir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Makineyi kapatın, beş saniye bekleyin ve tekrar açın.",
+   "Kod bundan sonra geri gelirse Siemens servisini arayın."
+  ]
+ },
+ "28fd9e5cbc": {
+  "sym": "E25 / F25 kodu: bulanıklık sensörü arızalı",
+  "cause": "Siemens'in sayfasına göre bulanıklık sensörü arızalı ve teknisyen olmadan düzeltilemez.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Siemens servisini arayıp randevu isteyin."
+  ]
+ },
+ "1ca1ff971a": {
+  "sym": "E26 / F26 kodu: analog basınç sensörü arızalı",
+  "cause": "Siemens'in sayfasına göre analog basınç sensörü arızalı ve teknisyen olmadan düzeltilemez.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Siemens servisini arayıp randevu isteyin."
+  ]
+ },
+ "b1ee14918f": {
+  "sym": "E27 / F27 kodu: basınç sensörü arızalı",
+  "cause": "Siemens'in sayfasına göre basınç sensörü arızalı ve teknisyen olmadan düzeltilemez.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Siemens servisini arayıp randevu isteyin."
+  ]
+ },
+ "2e6b107750": {
+  "sym": "E29 kodu: su girişinde sorun",
+  "cause": "Siemens'in sayfasına göre su girişinde sorun var: basınç düşük ya da filtreler tıkalı.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Musluktaki basıncı kontrol edin: tam açık musluktan dakikada yaklaşık 10 litre.",
+   "Giriş hortumunun filtresini temizleyin ve AquaStop hortumunun tıkalı olmadığını kontrol edin."
+  ]
+ },
+ "d5840cacbf": {
+  "sym": "E32 kodu: yük dengesiz (arıza değil)",
+  "cause": "Siemens'in sayfasına göre bu bir arıza değil: dengesiz yük sistemi, çamaşır eşit dağılmadığı için sıkma işlemini durdurdu.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Büyük ve küçük parçaları tambura eşit dağıtın ve tekrar sıkma yapın."
+  ]
+ },
+ "f2826f5b3f": {
+  "sym": "E33 kodu: aşırı köpük",
+  "cause": "Siemens'in sayfasına göre aşırı köpük tespit edildi ve deterjan miktarını azaltmanızı istiyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Deterjanı azaltın; özellikle yumuşak suda veya az kirlenen çamaşırda."
+  ]
+ },
+ "19f60003d4": {
+  "sym": "E34 kodu: kapak düzgün kapanmamış",
+  "cause": "Siemens'in sayfasına göre kapak düzgün kilitlenmemiş ya da kapakla gövde arasına çamaşır sıkışmış.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kapak tık sesi gelene kadar kapatın.",
+   "Kapakla gövde arasına sıkışan ne varsa çıkarın.",
+   "Programı yeniden başlatın."
+  ]
  }
 }
