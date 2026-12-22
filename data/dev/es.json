@@ -19778,5 +19778,28 @@
    "Si el código vuelve, llama al servicio de Whirlpool y da el código que aparece en pantalla."
   ],
   "src": "Whirlpool (EE. UU.) — páginas oficiales de ayuda para códigos de frigoríficos Whirlpool"
+ },
+ "e668904fbb": {
+  "sym": "¿Cómo limpio y cuido el taladro?",
+  "cause": "Worx indica que la herramienta no necesita lubricación ni mantenimiento adicional y que no tiene piezas reparables por el usuario. Límpiela solo con un paño seco; nunca con agua ni limpiadores químicos.",
+  "steps": [
+   "Quite la batería o desenchufe la herramienta antes de hacer cualquier cosa con ella; si va a trabajar en cables o conexiones eléctricas, corte primero el interruptor general, y asegúrese de que el disco o la broca se ha detenido antes de tocarla.",
+   "Quite la batería antes de cualquier limpieza o mantenimiento.",
+   "Limpie el cuerpo con un paño seco; nunca use agua ni limpiadores químicos.",
+   "Mantenga limpias las ranuras de ventilación del motor y los controles sin polvo.",
+   "Guarde la herramienta en un lugar seco."
+  ],
+  "src": "Worx (EE. UU.) — manual de usuario oficial WX178LM, sección de mantenimiento"
+ },
+ "191d91e71e": {
+  "sym": "Veo chispas por las ranuras de ventilación mientras taladro — ¿es una avería?",
+  "cause": "Worx indica que las chispas que se ven ocasionalmente por las ranuras de ventilación durante el uso son normales y no dañan la herramienta. Lo que no es normal: chispas o llama en las escobillas de carbón, u olor a quemado.",
+  "steps": [
+   "Quite la batería o desenchufe la herramienta antes de hacer cualquier cosa con ella; si va a trabajar en cables o conexiones eléctricas, corte primero el interruptor general, y asegúrese de que el disco o la broca se ha detenido antes de tocarla.",
+   "Si las chispas solo salen por las ranuras de ventilación y la herramienta funciona normal, es comportamiento esperado; siga trabajando.",
+   "Si aparecen chispas o llama en las escobillas, o huele a quemado, pare la herramienta de inmediato y no la use otra vez.",
+   "No hay piezas reparables por el usuario, así que la escobilla o el motor necesitan un técnico."
+  ],
+  "src": "Worx (EE. UU.) — manual de usuario oficial WX178LM, sección de mantenimiento"
  }
 }

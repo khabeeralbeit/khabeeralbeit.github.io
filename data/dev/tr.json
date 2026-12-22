@@ -19780,5 +19780,28 @@
    "Kod geri gelirse ekrandaki kodu söyleyerek Whirlpool servisini arayın."
   ],
   "src": "Whirlpool (ABD) — Whirlpool buzdolabı kodları için resmî ürün yardım sayfaları"
+ },
+ "e668904fbb": {
+  "sym": "Matkabı nasıl temizlerim ve korurum?",
+  "cause": "Worx, aletin ek yağlama veya bakım gerektirmediğini ve içinde kullanıcının onarabileceği parça olmadığını söylüyor. Yalnızca kuru bezle temizleyin; su veya kimyasal temizleyici kullanmayın.",
+  "steps": [
+   "Alet üzerinde herhangi bir işlem yapmadan önce bataryayı çıkarın veya fişini çekin; kablolar ya da elektrik bağlantıları üzerinde çalışacaksanız önce ana şalteri kapatın ve dokunmadan önce diskin ya da ucun durduğundan emin olun.",
+   "Herhangi bir temizlik veya bakımdan önce bataryayı çıkarın.",
+   "Gövdeyi kuru bir bezle silin; su veya kimyasal temizleyici kullanmayın.",
+   "Motorun havalandırma deliklerini temiz, çalıştırma kontrollerini tozdan uzak tutun.",
+   "Aleti kuru bir yerde saklayın."
+  ],
+  "src": "Worx (ABD) — resmî kullanım kılavuzu WX178LM, bakım bölümü"
+ },
+ "191d91e71e": {
+  "sym": "Delme yaparken havalandırma deliklerinden kıvılcım görüyorum — bu arıza mı?",
+  "cause": "Worx, kullanım sırasında havalandırma deliklerinden ara sıra görülen kıvılcımın normal olduğunu ve alete zarar vermediğini söylüyor. Normal olmayan: karbon fırçalarda kıvılcım veya alev, ya da yanık kokusu.",
+  "steps": [
+   "Alet üzerinde herhangi bir işlem yapmadan önce bataryayı çıkarın veya fişini çekin; kablolar ya da elektrik bağlantıları üzerinde çalışacaksanız önce ana şalteri kapatın ve dokunmadan önce diskin ya da ucun durduğundan emin olun.",
+   "Kıvılcım yalnızca havalandırma deliklerinden geliyorsa ve alet normal çalışıyorsa bu beklenen davranıştır; çalışmaya devam edin.",
+   "Karbon fırçalarda kıvılcım veya alev görürseniz ya da yanık kokusu alırsanız aleti hemen durdurun ve bir daha kullanmayın.",
+   "İçinde kullanıcının onarabileceği parça yok; fırça veya motor teknisyen gerektirir."
+  ],
+  "src": "Worx (ABD) — resmî kullanım kılavuzu WX178LM, bakım bölümü"
  }
 }

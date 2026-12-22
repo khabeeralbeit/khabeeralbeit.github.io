@@ -19780,5 +19780,28 @@
    "If the code returns, contact Whirlpool service and quote the code on the display."
   ],
   "src": "Whirlpool (USA) — official product-help pages for Whirlpool refrigerator codes"
+ },
+ "e668904fbb": {
+  "sym": "How do I clean and look after the drill?",
+  "cause": "Worx says the tool needs no extra lubrication or maintenance, and has no user-serviceable parts inside. Clean it with a dry cloth only; never water or chemical cleaners.",
+  "steps": [
+   "Remove the battery or unplug the tool before doing anything to it; if you are working on wiring or electrical connections, switch off the main breaker first, and make sure the disc or bit has stopped before you touch it.",
+   "Remove the battery before any cleaning or maintenance.",
+   "Wipe the body with a dry cloth; never use water or chemical cleaners.",
+   "Keep the motor ventilation slots clean and the working controls free of dust.",
+   "Store the tool in a dry place."
+  ],
+  "src": "Worx (USA) — official user manual WX178LM, maintenance section"
+ },
+ "191d91e71e": {
+  "sym": "I can see sparks through the ventilation slots while drilling — is that a fault?",
+  "cause": "Worx says sparks seen occasionally through the ventilation slots during use are normal and do not damage the tool. What is not normal: sparks or flame at the carbon brushes, or a burning smell.",
+  "steps": [
+   "Remove the battery or unplug the tool before doing anything to it; if you are working on wiring or electrical connections, switch off the main breaker first, and make sure the disc or bit has stopped before you touch it.",
+   "If the sparks are only through the ventilation slots and the tool runs normally, that is expected behaviour; keep working.",
+   "If sparks or flame appear at the carbon brushes, or you smell burning, stop the tool at once and do not use it again.",
+   "There are no user-serviceable parts inside, so the brush or motor needs a technician."
+  ],
+  "src": "Worx (USA) — official user manual WX178LM, maintenance section"
  }
 }
