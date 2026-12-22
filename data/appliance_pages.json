@@ -1,6 +1,14 @@
 [
  {
   "lang": "ar",
+  "dev": "شنيور",
+  "name": "شنيور",
+  "slug": "شنيور",
+  "rows": 10,
+  "brands": 2
+ },
+ {
+  "lang": "ar",
   "dev": "مكنسة كهربائية",
   "name": "مكنسة كهربائية",
   "slug": "مكنسة-كهربائية",
@@ -206,6 +214,14 @@
   "slug": "تكييف-سبليت",
   "rows": 374,
   "brands": 19
+ },
+ {
+  "lang": "en",
+  "dev": "شنيور",
+  "name": "drill",
+  "slug": "drill",
+  "rows": 10,
+  "brands": 2
  },
  {
   "lang": "en",
@@ -417,6 +433,14 @@
  },
  {
   "lang": "es",
+  "dev": "شنيور",
+  "name": "Taladro",
+  "slug": "drill",
+  "rows": 10,
+  "brands": 2
+ },
+ {
+  "lang": "es",
   "dev": "مكنسة كهربائية",
   "name": "Aspirador",
   "slug": "vacuum-cleaner",
@@ -622,6 +646,14 @@
   "slug": "split-air-conditioner",
   "rows": 374,
   "brands": 19
+ },
+ {
+  "lang": "tr",
+  "dev": "شنيور",
+  "name": "Matkap",
+  "slug": "drill",
+  "rows": 10,
+  "brands": 2
  },
  {
   "lang": "tr",
@@ -833,6 +865,14 @@
  },
  {
   "lang": "ur",
+  "dev": "شنيور",
+  "name": "ڈرل",
+  "slug": "drill",
+  "rows": 10,
+  "brands": 2
+ },
+ {
+  "lang": "ur",
   "dev": "مكنسة كهربائية",
   "name": "ویکیوم کلینر",
   "slug": "vacuum-cleaner",
@@ -1038,6 +1078,14 @@
   "slug": "split-air-conditioner",
   "rows": 374,
   "brands": 19
+ },
+ {
+  "lang": "hi",
+  "dev": "شنيور",
+  "name": "ड्रिल",
+  "slug": "drill",
+  "rows": 10,
+  "brands": 2
  },
  {
   "lang": "hi",
