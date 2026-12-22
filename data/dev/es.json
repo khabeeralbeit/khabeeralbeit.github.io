@@ -18777,5 +18777,76 @@
    "Observe el horno un minuto; si el código no vuelve, el horno funciona.",
    "Si el código vuelve, pida servicio técnico a Whirlpool."
   ]
+ },
+ "617a9e1cd1": {
+  "sym": "Códigos F2E3, F6E2, F6E3, F7E2 y F7E7 en la lavadora Whirlpool: la unidad de control o la interfaz",
+  "cause": "Whirlpool dice que el aviso indica que puede haber un problema en la unidad de control del aparato, en la interfaz de usuario o en el cableado.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe la lavadora de la corriente 5 minutos completos; Whirlpool dice que reiniciar el control suele resolverlo.",
+   "Vuelva a enchufarla y arranque un programa.",
+   "Si el código vuelve, pida servicio técnico a Whirlpool: la unidad de control o la interfaz necesita un técnico."
+  ]
+ },
+ "c29e17af14": {
+  "sym": "Códigos F2E4 y F2E5 en la lavadora Whirlpool: la interfaz de usuario",
+  "cause": "Whirlpool dice que el aviso indica que hay un problema en la interfaz de usuario o en el cableado.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe la lavadora de la corriente 5 minutos completos.",
+   "Vuelva a enchufarla y arranque un programa.",
+   "Si el código vuelve, pida servicio técnico a Whirlpool: la interfaz necesita un técnico."
+  ]
+ },
+ "159f3d2d89": {
+  "sym": "Código F3E1 en la lavadora Whirlpool: la lavadora no detecta el nivel de agua",
+  "cause": "Whirlpool dice que la lavadora no puede detectar el nivel de agua y que puede haber un problema en la unidad de control o en el cableado.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe la lavadora de la corriente 5 minutos completos.",
+   "Compruebe que el grifo esté abierto y que el tubo de entrada no esté doblado ni atascado.",
+   "Vuelva a enchufarla y arranque un programa.",
+   "Si el código vuelve, pida servicio técnico a Whirlpool: la detección de nivel o la unidad de control necesita un técnico."
+  ]
+ },
+ "cbda0136ad": {
+  "sym": "Código F3E2 en la lavadora Whirlpool: los tubos de entrada están cruzados",
+  "cause": "Whirlpool dice que este código aparece cuando los tubos de entrada de agua caliente y fría se han instalado mal, de modo que el tubo frío acaba en la entrada caliente.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Cierre primero los dos grifos.",
+   "Mire los tubos: el que viene del grifo caliente debe ir a la entrada caliente, y el frío al frío.",
+   "Cámbielos si están cruzados, abra los grifos y arranque un programa."
+  ]
+ },
+ "94c4201fb3": {
+  "sym": "Código F7E9 en la lavadora Whirlpool: el router principal o la interfaz",
+  "cause": "Whirlpool dice que el aviso indica que puede haber un problema en el router principal, en la interfaz de usuario o en el cableado.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Compruebe que el router funcione y que la lavadora esté dentro del alcance de la red.",
+   "Desenchufe la lavadora 5 minutos completos y vuelva a enchufarla.",
+   "Si el código vuelve, pida servicio técnico a Whirlpool."
+  ]
+ },
+ "e07e5322f1": {
+  "sym": "Código F8E6 en la lavadora Whirlpool: la tapa abierta durante el remojo o sin agua caliente",
+  "cause": "Whirlpool da dos explicaciones: la tapa está abierta durante el ciclo de remojo, o no se detectó agua caliente.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Si la tapa está abierta, ciérrela y el ciclo continúa.",
+   "Compruebe que el grifo de agua caliente esté abierto y su tubo no esté doblado.",
+   "Si el código sigue, pida servicio técnico a Whirlpool."
+  ]
+ },
+ "5e29c25ef2": {
+  "sym": "Códigos F0E0, F0E2, F0E3, F0E4, F0E5, F0E7, F0E8, F0E9, F2E2, F3E3, F3E5, F5E1, F5E3, F5E4, F6E1, F7E0, F7E4, F7E5, F7E6 y F8E3 en la lavadora Whirlpool: Whirlpool no dice qué significan",
+  "cause": "Whirlpool no indica a qué corresponden estos códigos. Su página solo dice que desenchufe la lavadora 5 minutos y lo intente otra vez, y que pida servicio si el código vuelve.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe la lavadora de la corriente 5 minutos completos.",
+   "Vuelva a enchufarla y arranque un programa.",
+   "Si el código vuelve, pida servicio técnico a Whirlpool y dele el código exacto que aparece."
+  ]
  }
 }

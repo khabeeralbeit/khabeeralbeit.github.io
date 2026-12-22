@@ -18779,5 +18779,76 @@
    "Watch the oven for one minute; if the code does not come back, the oven is working.",
    "If the code comes back, book service with Whirlpool."
   ]
+ },
+ "617a9e1cd1": {
+  "sym": "Whirlpool washer codes F2E3, F6E2, F6E3, F7E2 and F7E7: the appliance control unit or the user interface",
+  "cause": "Whirlpool says the alert indicates there may be an issue with the appliance control unit, the user interface, or the associated wiring.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the washer from the power for a full 5 minutes; Whirlpool says resetting the control often clears it.",
+   "Plug it back in and start a cycle.",
+   "If the code comes back, book service with Whirlpool: the control unit or the interface needs a technician."
+  ]
+ },
+ "c29e17af14": {
+  "sym": "Whirlpool washer codes F2E4 and F2E5: the user interface",
+  "cause": "Whirlpool says the alert indicates there is an issue with the user interface or the associated wiring.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the washer from the power for a full 5 minutes.",
+   "Plug it back in and start a cycle.",
+   "If the code comes back, book service with Whirlpool: the interface needs a technician."
+  ]
+ },
+ "159f3d2d89": {
+  "sym": "Whirlpool washer code F3E1: the washer cannot detect the water level",
+  "cause": "Whirlpool says the washer can't detect the water level, and there may be an issue with the appliance control unit or the associated wiring.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the washer from the power for a full 5 minutes.",
+   "Check the water tap is open and the inlet hose is not kinked or blocked.",
+   "Plug it back in and start a cycle.",
+   "If the code comes back, book service with Whirlpool: the level sensing or the control unit needs a technician."
+  ]
+ },
+ "cbda0136ad": {
+  "sym": "Whirlpool washer code F3E2: the hot and cold inlet hoses are swapped",
+  "cause": "Whirlpool says this code appears when the hot and cold inlet hoses have been installed incorrectly, so the cold hose ends up on the hot inlet and the fill is wrong.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn both water taps off first.",
+   "Look at the hoses: the one from the hot tap must go to the hot inlet, and cold to cold.",
+   "Swap them if they are crossed, turn the taps back on and start a cycle."
+  ]
+ },
+ "94c4201fb3": {
+  "sym": "Whirlpool washer code F7E9: the main router or the user interface",
+  "cause": "Whirlpool says the alert indicates there may be an issue with the main router, the user interface, or the associated wiring.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check the router is working and the washer is within range of the network.",
+   "Unplug the washer for a full 5 minutes and plug it back in.",
+   "If the code comes back, book service with Whirlpool."
+  ]
+ },
+ "e07e5322f1": {
+  "sym": "Whirlpool washer code F8E6: the lid was open during the soak, or no hot water",
+  "cause": "Whirlpool gives two explanations: the lid is open during the soak cycle, or no hot water was detected.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "If the lid is open, close it and the cycle resumes.",
+   "Check the hot water tap is open and its hose is not kinked.",
+   "If the code stays, book service with Whirlpool."
+  ]
+ },
+ "5e29c25ef2": {
+  "sym": "Whirlpool washer codes F0E0, F0E2, F0E3, F0E4, F0E5, F0E7, F0E8, F0E9, F2E2, F3E3, F3E5, F5E1, F5E3, F5E4, F6E1, F7E0, F7E4, F7E5, F7E6 and F8E3: Whirlpool does not say what they mean",
+  "cause": "Whirlpool does not state what these codes point to. Their page says only to unplug the washer for 5 minutes and try again, and to book service if the code returns.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the washer from the power for a full 5 minutes.",
+   "Plug it back in and start a cycle.",
+   "If the code comes back, book service with Whirlpool and give them the exact code shown."
+  ]
  }
 }

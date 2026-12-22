@@ -18779,5 +18779,76 @@
    "Fırını bir dakika izleyin; kod geri gelmezse fırın çalışıyor demektir.",
    "Kod geri gelirse Whirlpool servisini arayın."
   ]
+ },
+ "617a9e1cd1": {
+  "sym": "Whirlpool çamaşır makinesi F2E3, F6E2, F6E3, F7E2 ve F7E7 kodları: kontrol ünitesi veya kullanıcı arayüzü",
+  "cause": "Whirlpool, uyarının cihaz kontrol ünitesinde, kullanıcı arayüzünde veya kablolarda bir sorun olabileceğini gösterdiğini söylüyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çamaşır makinesini 5 dakika tam olarak fişten çekin; Whirlpool kontrolü sıfırlamanın sorunu çoğu zaman giderdiğini söylüyor.",
+   "Fişi tekrar takın ve bir program başlatın.",
+   "Kod geri gelirse Whirlpool servisini arayın: kontrol ünitesi veya arayüz teknisyen gerektirir."
+  ]
+ },
+ "c29e17af14": {
+  "sym": "Whirlpool çamaşır makinesi F2E4 ve F2E5 kodları: kullanıcı arayüzü",
+  "cause": "Whirlpool, uyarının kullanıcı arayüzünde veya kablolarda bir sorun olduğunu gösterdiğini söylüyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çamaşır makinesini 5 dakika tam olarak fişten çekin.",
+   "Fişi tekrar takın ve bir program başlatın.",
+   "Kod geri gelirse Whirlpool servisini arayın: arayüz teknisyen gerektirir."
+  ]
+ },
+ "159f3d2d89": {
+  "sym": "Whirlpool çamaşır makinesi F3E1 kodu: makine su seviyesini algılayamıyor",
+  "cause": "Whirlpool, makinenin su seviyesini algılayamadığını ve kontrol ünitesinde ya da kablolarda sorun olabileceğini söylüyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çamaşır makinesini 5 dakika tam olarak fişten çekin.",
+   "Su musluğunun açık, giriş hortumunun bükülmemiş ve tıkalı olmadığını kontrol edin.",
+   "Fişi tekrar takın ve bir program başlatın.",
+   "Kod geri gelirse Whirlpool servisini arayın: seviye algılama veya kontrol ünitesi teknisyen gerektirir."
+  ]
+ },
+ "cbda0136ad": {
+  "sym": "Whirlpool çamaşır makinesi F3E2 kodu: sıcak ve soğuk giriş hortumları yer değiştirmiş",
+  "cause": "Whirlpool, bu kodun sıcak ve soğuk giriş hortumları yanlış takıldığında, yani soğuk hortum sıcak girişe bağlandığında çıktığını söylüyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Önce iki su musluğunu da kapatın.",
+   "Hortumlara bakın: sıcak musluktan gelen sıcak girişe, soğuk da soğuk girişe gitmelidir.",
+   "Çaprazlarsa değiştirin, muslukları açın ve bir program başlatın."
+  ]
+ },
+ "94c4201fb3": {
+  "sym": "Whirlpool çamaşır makinesi F7E9 kodu: ana yönlendirici veya kullanıcı arayüzü",
+  "cause": "Whirlpool, uyarının ana yönlendiricide, kullanıcı arayüzünde veya kablolarda bir sorun olabileceğini gösterdiğini söylüyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Yönlendiricinin çalıştığını ve makinenin ağ menzilinde olduğunu kontrol edin.",
+   "Çamaşır makinesini 5 dakika tam olarak fişten çekip tekrar takın.",
+   "Kod geri gelirse Whirlpool servisini arayın."
+  ]
+ },
+ "e07e5322f1": {
+  "sym": "Whirlpool çamaşır makinesi F8E6 kodu: bekletme sırasında kapak açık ya da sıcak su yok",
+  "cause": "Whirlpool iki açıklama veriyor: bekletme programı sırasında kapak açık, ya da sıcak su algılanmadı.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kapak açıksa kapatın, program devam eder.",
+   "Sıcak su musluğunun açık ve hortumunun bükülmemiş olduğunu kontrol edin.",
+   "Kod devam ederse Whirlpool servisini arayın."
+  ]
+ },
+ "5e29c25ef2": {
+  "sym": "Whirlpool çamaşır makinesi F0E0, F0E2, F0E3, F0E4, F0E5, F0E7, F0E8, F0E9, F2E2, F3E3, F3E5, F5E1, F5E3, F5E4, F6E1, F7E0, F7E4, F7E5, F7E6 ve F8E3 kodları: Whirlpool anlamlarını söylemiyor",
+  "cause": "Whirlpool bu kodların neyi gösterdiğini belirtmiyor. Sayfası yalnızca makineyi 5 dakika fişten çekip tekrar denemeyi, kod tekrarlarsa servis çağırmayı söylüyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çamaşır makinesini 5 dakika tam olarak fişten çekin.",
+   "Fişi tekrar takın ve bir program başlatın.",
+   "Kod geri gelirse Whirlpool servisini arayın ve ekrandaki kodu aynen söyleyin."
+  ]
  }
 }
