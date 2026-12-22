@@ -5541,133 +5541,152 @@
   "sym": "Kod F8: Sensör ölü veya okuması aralık dışında.",
   "cause": "Sensörün direnci değişti veya örgü koptu. · Model aralığı: Haier Pakistan — buzdolapları ve dondurucular: Kod seriye göre değişir ve şirketin kendisi de teknisyen olmadan çözülebilecek bir kod olmadığını söylüyor",
   "steps": [
-   "Sensörün direnci değişti veya kablo demeti bozuldu."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve Haier servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "a89f287d26": {
   "sym": "Kod F9: Sensör ölü veya okuması aralık dışında.",
   "cause": "Sensörün direnci değişti veya örgü koptu. · Model aralığı: Haier Pakistan — buzdolapları ve dondurucular: Kod seriye göre değişir ve şirketin kendisi de teknisyen olmadan çözülebilecek bir kod olmadığını söylüyor",
   "steps": [
-   "Sensörün direnci değişti veya kablo demeti bozuldu."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve Haier servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "9cf456660c": {
   "sym": "Fr kodu: Ölü bir sensör veya okuması aralık dışında.",
   "cause": "Sensörün direnci değişti veya örgü koptu. · Model aralığı: Haier Pakistan — buzdolapları ve dondurucular: Kod seriye göre değişir ve şirketin kendisi de teknisyen olmadan çözülebilecek bir kod olmadığını söylüyor",
   "steps": [
-   "Sensörün direnci değişti veya kablo demeti bozuldu."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve Haier servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "73b9066995": {
   "sym": "Kod E6: Soğutma fanında veya dondurucu fanında arıza.",
   "cause": "Fan buza sıkışmış, motor durmuş veya örgü kırılmış. · Model aralığı: Haier Pakistan — buzdolapları ve dondurucular: Kod seriye göre değişir ve şirketin kendisi de teknisyen olmadan çözülebilecek hiçbir kod olmadığını söylüyor",
   "steps": [
-   "Fan buza sıkışmış, motor durmuş veya kablo demeti kırılmış."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve Haier servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "b8722bb23d": {
   "sym": "Kod E9: Soğutma fanı veya dondurucu fanı arızası.",
   "cause": "Fan buza sıkışmış, motor durmuş veya örgü kırılmış. · Model aralığı: Haier Pakistan — buzdolapları ve dondurucular: Kod seriye göre değişir ve şirketin kendisi de teknisyen olmadan çözülebilecek hiçbir kod olmadığını söylüyor",
   "steps": [
-   "Fan buza sıkışmış, motor durmuş veya kablo demeti kırılmış."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve Haier servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "5ad4d662e1": {
   "sym": "EC kodu: Buz çözme devresinde arıza.",
   "cause": "Isıtıcı, buz çözme sensörü veya termik sigorta atmış. · Model aralığı: Haier Pakistan — buzdolapları ve dondurucular: Kod seriye göre değişir ve şirketin kendisi bir teknisyen olmadan çözülebilecek hiçbir kod olmadığını söylüyor",
   "steps": [
-   "Isıtıcı, buz çözme sensörü veya termal sigorta atmış."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve Haier servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "f679986ae6": {
   "sym": "Fd kodu: Defrost devresinde arıza.",
   "cause": "Isıtıcı, buz çözme sensörü veya termik sigorta atmış. · Model aralığı: Haier Pakistan — buzdolapları ve dondurucular: Kod seriye göre değişir ve şirketin kendisi bir teknisyen olmadan çözülebilecek hiçbir kod olmadığını söylüyor",
   "steps": [
-   "Isıtıcı, buz çözme sensörü veya termal sigorta atmış."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve Haier servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "97b1cfdd4e": {
   "sym": "Rd kodu: Defrost devresinde arıza.",
   "cause": "Isıtıcı, buz çözme sensörü veya termik sigorta atmış. · Model aralığı: Haier Pakistan — buzdolapları ve dondurucular: Kod seriye göre değişir ve şirketin kendisi bir teknisyen olmadan çözülebilecek hiçbir kod olmadığını söylüyor",
   "steps": [
-   "Isıtıcı, buz çözme sensörü veya termal sigorta atmış."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve Haier servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "1e26d6e6eb": {
   "sym": "Hd kodu: Defrost devresinde arıza.",
   "cause": "Isıtıcı, buz çözme sensörü veya termik sigorta atmış. · Model aralığı: Haier Pakistan — buzdolapları ve dondurucular: Kod seriye göre değişir ve şirketin kendisi bir teknisyen olmadan çözülebilecek hiçbir kod olmadığını söylüyor",
   "steps": [
-   "Isıtıcı, buz çözme sensörü veya termal sigorta atmış."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve Haier servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "28d0dd90a2": {
   "sym": "Kod A1: Aralık dışı sıcaklık sensörü veya Win Cooler'da okunan değer.",
   "cause": "Sensör ölü veya okuması yanlış (aralığın üstünde veya altında). · Model aralığı: Haier Pakistan - Buzdolabı kodlarıyla aynı aileden Şarap Soğutucu (Nabit soğutucu)",
   "steps": [
-   "Sensör ölü veya okuması yanlış (aralığın üstünde veya altında)."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve Haier servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "76c66af1f1": {
   "sym": "Kod A2: Aralık dışı sıcaklık sensörü veya Win Cooler'da okunan değer.",
   "cause": "Sensör ölü veya okuması yanlış (aralığın üstünde veya altında). · Model aralığı: Haier Pakistan - Buzdolabı kodlarıyla aynı aileden Şarap Soğutucu (Nabit soğutucu)",
   "steps": [
-   "Sensör ölü veya okuması yanlış (aralığın üstünde veya altında)."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve Haier servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "97b4ca342c": {
   "sym": "Kod H1: Win Cooler'da sensör veya sıcaklık değeri aralık dışında.",
   "cause": "Sensör ölü veya okuması yanlış (aralığın üstünde veya altında). · Model aralığı: Haier Pakistan - Buzdolabı kodlarıyla aynı aileden Şarap Soğutucu (Nabit soğutucu)",
   "steps": [
-   "Sensör ölü veya okuması yanlış (aralığın üstünde veya altında)."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve Haier servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "e801d8abae": {
   "sym": "H2 kodu: Win Cooler'da sensör veya sıcaklık okuması aralık dışında.",
   "cause": "Sensör ölü veya okuması yanlış (aralığın üstünde veya altında). · Model aralığı: Haier Pakistan - Buzdolabı kodlarıyla aynı aileden Şarap Soğutucu (Nabit soğutucu)",
   "steps": [
-   "Sensör ölü veya okuması yanlış (aralığın üstünde veya altında)."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve Haier servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "c36fa85194": {
   "sym": "Kod L1: Win Cooler'da aralık dışında bir sensör veya sıcaklık okuması.",
   "cause": "Sensör ölü veya okuması yanlış (aralığın üstünde veya altında). · Model aralığı: Haier Pakistan - Buzdolabı kodlarıyla aynı aileden Şarap Soğutucu (Nabit soğutucu)",
   "steps": [
-   "Sensör ölü veya okuması yanlış (aralığın üstünde veya altında)."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve Haier servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "b1a3ded1e2": {
   "sym": "Kod L2: Win Cooler'da aralık dışında bir sensör veya sıcaklık okuması.",
   "cause": "Sensör ölü veya okuması yanlış (aralığın üstünde veya altında). · Model aralığı: Haier Pakistan - Buzdolabı kodlarıyla aynı aileden Şarap Soğutucu (Nabit soğutucu)",
   "steps": [
-   "Sensör ölü veya okuması yanlış (aralığın üstünde veya altında)."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve Haier servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "f76baeb125": {
   "sym": "Kod EE: Aralık dışı sıcaklık sensörü veya Win Cooler'da okuma.",
   "cause": "Sensör ölü veya okuması yanlış (aralığın üstünde veya altında). · Model aralığı: Haier Pakistan - Buzdolabı kodlarıyla aynı aileden Şarap Soğutucu (Nabit soğutucu)",
   "steps": [
-   "Sensör ölü veya okuması yanlış (aralığın üstünde veya altında)."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve Haier servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "1637253b0a": {
   "sym": "HH kodu: Aralık dışı sıcaklık sensörü veya Win Cooler'da okunan değer.",
   "cause": "Sensör ölü veya okuması yanlış (aralığın üstünde veya altında). · Model aralığı: Haier Pakistan - Buzdolabı kodlarıyla aynı aileden Şarap Soğutucu (Nabit soğutucu)",
   "steps": [
-   "Sensör ölü veya okuması yanlış (aralığın üstünde veya altında)."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve Haier servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "c2515b5fe0": {
   "sym": "Code LL: Aralık dışı sıcaklık sensörü veya Win Cooler'da okuma.",
   "cause": "Sensör ölü veya okuması yanlış (aralığın üstünde veya altında). · Model aralığı: Haier Pakistan - Buzdolabı kodlarıyla aynı aileden Şarap Soğutucu (Nabit soğutucu)",
   "steps": [
-   "Sensör ölü veya okuması yanlış (aralığın üstünde veya altında)."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve Haier servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "9790d43b94": {
   "sym": "H8 kodu: ekran paneli arızası.",
   "cause": "Ekran kartı veya ana karta bağlantısı. · Model aralığı: Haier Pakistan — Buzdolabı kodlarıyla aynı aileden Şarap Soğutucu (Nabit soğutucu)",
   "steps": [
-   "Gösterge paneli veya ana panele bağlantısı."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve Haier servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "28f7cc0b98": {
@@ -6180,7 +6199,8 @@
   "sym": "Kod E2: Buz çözme sisteminde arıza.",
   "cause": "Buz çözme ısıtıcısı, termostat veya buz çözme sensörü. · Model aralığı: Godrej dijital ekranlı no-frost buzdolapları — geri kalan kodlar (F0/F1/F2/F3). Kaynaklar anlamlarına göre farklılık gösterdiğinden,",
   "steps": [
-   "Buz çözme ısıtıcısı, termostat veya buz çözme sensörü içermezler."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve Godrej servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "cfb76f69d7": {
@@ -10503,14 +10523,16 @@
   "sym": "Er kodu: Buz makinesi arızası.",
   "cause": "Makine motoru, su vanası veya sensör. · Model aralığı: Haier Pakistan — buzdolapları ve derin dondurucular: Kod seriye göre değişir ve şirketin kendisi de teknisyen olmadan çözülebilecek hiçbir kod olmadığını söylüyor",
   "steps": [
-   "Makine motoru, su vanası veya sensör."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve Haier servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "edfddc9e11": {
   "sym": "Kod E1: Buzdolabı kabin sıcaklık sensörü yandı (geçersiz okuma).",
   "cause": "Termistör veya örgüsü. · Model aralığı: Dijital ekranlı Godrej No Frost buzdolapları — kodların geri kalanı (F0/F1/F2/F3) Kaynaklar anlamları açısından farklılık gösterdiğinden bunları eklemedim",
   "steps": [
-   "Termistör veya örgüsü."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve Godrej servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "27e9488d6c": {
@@ -16440,56 +16462,64 @@
   "sym": "LG buzdolabında IF kodu: Buz yapıcı fanı arızası",
   "cause": "Dondurucudan buz yapıcıya soğuk hava taşıyan fan tıkalı, dolayısıyla buz yapımı etkileniyor. Buzdolabında tıkanmaları tespit eden bir sensör bulunmaktadır.",
   "steps": [
-   "LG bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve LG servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "6c9d8b2847": {
   "sym": "LG buzdolabında IS kodu: Buz yapıcı sıcaklık sensörü arızası",
   "cause": "Buz yapıcı sıcaklık sensörü bozuk ve buz küpleri kovaya doğru hareket etmediği için buz yapıcı durabilir.",
   "steps": [
-   "LG bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve LG servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "5d68c7a674": {
   "sym": "LG buzdolabında şu kodu veriyor: Buz yapıcı motoru arızalı",
   "cause": "Buz yapıcı motoru arızalı, dolayısıyla buz yapımı duruyor.",
   "steps": [
-   "LG bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve LG servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "62e87b578c": {
   "sym": "LG buzdolabında rS kodu: Buzdolabının yan tarafındaki sıcaklık sensörü arızası (üst R1)",
   "cause": "Buzdolabının üst tarafındaki sıcaklık sensöründe kısa devre var veya bağlantı kopuk olduğundan buzdolabı bu bölümün sıcaklığını iyi okumuyor ve soğutması yavaş oluyor.",
   "steps": [
-   "LG bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve LG servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "88ade25483": {
   "sym": "LG buzdolabında dS kodu: Defrost sensörü arızası",
   "cause": "Defrost sıcaklık sensörü aşınmıştır ve o sırada evaporatör atmosferik nemden oluşan buzla tıkanabilir ve soğutma azalacaktır.",
   "steps": [
-   "LG bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve LG servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "551001f75a": {
   "sym": "LG buzdolabında rT kodu: Ortam sıcaklık sensörü arızası",
   "cause": "Buzdolabının etrafındaki oda sıcaklığını ölçen sensör kaybolur ve soğutma azalır.",
   "steps": [
-   "LG bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve LG servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "e8017fa784": {
   "sym": "LG buzdolabında SS kodu: Su deposu sensöründe sorun",
   "cause": "Su deposu sıcaklığını ölçen sensörde sorun var ve cihazın performansı düşüyor.",
   "steps": [
-   "LG bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve LG servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "bc10193d6c": {
   "sym": "LG buzdolabında R2 kodu: Buzdolabının yan tarafındaki sıcaklık sensörü arızası (alt R2)",
   "cause": "Buzdolabının alt kısmındaki sıcaklık sensörü arızalı ve soğutma yavaş.",
   "steps": [
-   "LG bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve LG servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "b54a287f4d": {
@@ -16522,14 +16552,16 @@
   "sym": "LG buzdolabında CH kodu: Yüksek basınç tarafında Freon sızıntısı",
   "cause": "Döngünün yüksek basınç tarafında Freon sızıntısı ve buna bir taşma valfı neden olmuş olabilir. Bu kod, sıcaklık sensörleri ve kompresör anormal değerler okuduğunda görünür.",
   "steps": [
-   "LG bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve LG servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "15f3a27a4a": {
   "sym": "LG buzdolabındaki CL kodu: Alçak basınç tarafında Freon sızıntısı",
   "cause": "Döngünün düşük basınç tarafında Freon sızıntısı ve buna bir taşma valfı neden olabilir.",
   "steps": [
-   "LG bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve LG servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "e4f08b7f51": {
@@ -16569,42 +16601,48 @@
   "sym": "Samsung buzdolabında Kod 5E: Buz çözme sensörü arızası",
   "cause": "Buzdolabının yan tarafındaki buz çözme sensörü arızalı ve evaporatörde buz birikebileceğinden buz çözme düzgün çalışmıyor.",
   "steps": [
-   "Samsung bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve Samsung servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "9fde3421b5": {
   "sym": "Samsung buzdolabında Kod 8E: Dondurucudaki buz yapıcı sensörü arızası",
   "cause": "Dondurucudaki buz yapıcı sensörü bozuk ve buz yapımı etkilenebilir veya durabilir.",
   "steps": [
-   "Samsung bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve Samsung servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "440d3110b6": {
   "sym": "Samsung buzdolabında Kod 14E: Buz yapıcı sensörü arızalı",
   "cause": "Buz yapıcı sensörü arızalı ve buz yapımı etkilenebilir.",
   "steps": [
-   "Samsung bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve Samsung servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "518d222ad5": {
   "sym": "Samsung buzdolabında Kod 33E: Buz borusu ısıtıcısının arızası",
   "cause": "Boru donup buzu durdurabileceğinden buz borusu ısıtıcısı (borunun donmasını önleyen) arızalıdır.",
   "steps": [
-   "Samsung bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve Samsung servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "ad55d0570e": {
   "sym": "Samsung buzdolabında Kod 39E veya 39C: buz yapıcının işlevinde bir arıza",
   "cause": "Buz yapıcının kendisinde tek bir sensörde değil, işlevinde bir arıza vardır.",
   "steps": [
-   "Samsung bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve Samsung servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "83da3af9af": {
   "sym": "Samsung buzdolabında 40E veya 40C kodu: Buz odası fanı arızalı",
   "cause": "Buz odası fanı arızalı, dolayısıyla soğuk hava buz yapıcıya iyi ulaşmıyor.",
   "steps": [
-   "Samsung bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Bu kod teknisyen gerektiren bir parçayı gösterir — kodu göründüğü gibi not edin ve Samsung servisinden randevu alın; buzdolabını kendiniz sökmeyin."
   ]
  },
  "9de5c37910": {

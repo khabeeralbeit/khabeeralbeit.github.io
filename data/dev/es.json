@@ -5549,140 +5549,160 @@
   "sym": "Código F8: El sensor está muerto o su lectura está fuera de rango.",
   "cause": "La resistencia del sensor ha cambiado o la trenza está rota. · Gama de modelos: Haier Pakistán — frigoríficos y congeladores: El código varía según la serie, y la propia empresa dice que no existe ningún código que pueda solucionarse sin un técnico",
   "steps": [
-   "La resistencia del sensor ha cambiado o el mazo de cables está roto."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con Haier; no desmonte la nevera usted mismo."
   ]
  },
  "a89f287d26": {
   "sym": "Código F9: El sensor está muerto o su lectura está fuera de rango.",
   "cause": "La resistencia del sensor ha cambiado o la trenza está rota. · Gama de modelos: Haier Pakistán — frigoríficos y congeladores: El código varía según la serie, y la propia empresa dice que no existe ningún código que pueda solucionarse sin un técnico",
   "steps": [
-   "La resistencia del sensor ha cambiado o el mazo de cables está roto."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con Haier; no desmonte la nevera usted mismo."
   ]
  },
  "9cf456660c": {
   "sym": "Código Fr: Un sensor muerto o su lectura está fuera de rango.",
   "cause": "La resistencia del sensor ha cambiado o la trenza está rota. · Gama de modelos: Haier Pakistán — frigoríficos y congeladores: El código varía según la serie, y la propia empresa dice que no existe ningún código que pueda solucionarse sin un técnico",
   "steps": [
-   "La resistencia del sensor ha cambiado o el mazo de cables está roto."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con Haier; no desmonte la nevera usted mismo."
   ]
  },
  "73b9066995": {
   "sym": "Código E6: Mal funcionamiento en el ventilador de refrigeración o en el ventilador del congelador.",
   "cause": "El ventilador está bloqueado por la nieve, el motor está parado o la trenza está rota. · Gama de modelos: Haier Pakistán — frigoríficos y congeladores: El código varía según la serie, y la propia empresa dice que no existe ningún código que pueda solucionarse sin un técnico",
   "steps": [
-   "El ventilador está bloqueado por la nieve, el motor está parado o el mazo de cables está roto."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con Haier; no desmonte la nevera usted mismo."
   ]
  },
  "b8722bb23d": {
   "sym": "Código E9: Mal funcionamiento del ventilador de refrigeración o del congelador.",
   "cause": "El ventilador está atascado en hielo, el motor se ha parado o la trenza está rota. · Gama de modelos: Haier Pakistán — frigoríficos y congeladores: El código varía según la serie y la propia empresa dice que no existe ningún código que pueda solucionarse sin un técnico",
   "steps": [
-   "El ventilador está atascado en el hielo, el motor se ha parado o el mazo de cables está roto."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con Haier; no desmonte la nevera usted mismo."
   ]
  },
  "59f0673766": {
   "sym": "Código Er: Mal funcionamiento de la máquina de hacer hielo.",
   "cause": "Motor de la máquina, válvula de agua o sensor. · Gama de modelos: Haier Pakistán - refrigeradores y congeladores: El código varía según la serie, y la propia empresa dice que no existe ningún código que pueda resolverse sin un técnico",
   "steps": [
-   "el motor de la máquina, la válvula de agua o el sensor."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con Haier; no desmonte la nevera usted mismo."
   ]
  },
  "5ad4d662e1": {
   "sym": "Código EC: Mal funcionamiento en el circuito de desescarche.",
   "cause": "El calentador, el sensor de descongelación o el fusible térmico están quemados. · Gama de modelos: Haier Pakistán - refrigeradores y congeladores: El código varía según la serie y la propia empresa dice que no existe ningún código que pueda solucionarse sin un técnico",
   "steps": [
-   "Se ha fundido el calentador, el sensor de descongelación o el fusible térmico."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con Haier; no desmonte la nevera usted mismo."
   ]
  },
  "f679986ae6": {
   "sym": "Código Fd: Mal funcionamiento en el circuito de descongelación.",
   "cause": "El calentador, el sensor de descongelación o el fusible térmico están quemados. · Gama de modelos: Haier Pakistán - refrigeradores y congeladores: El código varía según la serie y la propia empresa dice que no existe ningún código que pueda solucionarse sin un técnico",
   "steps": [
-   "Se ha fundido el calentador, el sensor de descongelación o el fusible térmico."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con Haier; no desmonte la nevera usted mismo."
   ]
  },
  "97b1cfdd4e": {
   "sym": "Código Rd: Mal funcionamiento en el circuito de descongelación.",
   "cause": "El calentador, el sensor de descongelación o el fusible térmico están quemados. · Gama de modelos: Haier Pakistán - refrigeradores y congeladores: El código varía según la serie y la propia empresa dice que no existe ningún código que pueda solucionarse sin un técnico",
   "steps": [
-   "Se ha fundido el calentador, el sensor de descongelación o el fusible térmico."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con Haier; no desmonte la nevera usted mismo."
   ]
  },
  "1e26d6e6eb": {
   "sym": "Código HD: Mal funcionamiento en el circuito de descongelación.",
   "cause": "El calentador, el sensor de descongelación o el fusible térmico están quemados. · Gama de modelos: Haier Pakistán - refrigeradores y congeladores: El código varía según la serie y la propia empresa dice que no existe ningún código que pueda solucionarse sin un técnico",
   "steps": [
-   "Se ha fundido el calentador, el sensor de descongelación o el fusible térmico."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con Haier; no desmonte la nevera usted mismo."
   ]
  },
  "28d0dd90a2": {
   "sym": "Código A1: Sensor o lectura de temperatura fuera de rango en el Win Cooler.",
   "cause": "El sensor está muerto o su lectura es incorrecta (superior o inferior al rango). · Gama de modelos: Haier Pakistán - Enfriador de vino (enfriador Nabit) en la misma familia que los códigos del refrigerador",
   "steps": [
-   "El sensor está muerto o su lectura es incorrecta (por encima o por debajo del rango)."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con Haier; no desmonte la nevera usted mismo."
   ]
  },
  "76c66af1f1": {
   "sym": "Código A2: Un sensor o lectura de temperatura fuera de rango en el Win Cooler.",
   "cause": "El sensor está muerto o su lectura es incorrecta (superior o inferior al rango). · Gama de modelos: Haier Pakistán - Enfriador de vino (enfriador Nabit) en la misma familia que los códigos del refrigerador",
   "steps": [
-   "El sensor está muerto o su lectura es incorrecta (por encima o por debajo del rango)."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con Haier; no desmonte la nevera usted mismo."
   ]
  },
  "97b4ca342c": {
   "sym": "Código H1: Sensor o lectura de temperatura fuera de rango en Win Cooler.",
   "cause": "El sensor está muerto o su lectura es incorrecta (superior o inferior al rango). · Gama de modelos: Haier Pakistán - Enfriador de vino (enfriador Nabit) en la misma familia que los códigos del refrigerador",
   "steps": [
-   "El sensor está muerto o su lectura es incorrecta (por encima o por debajo del rango)."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con Haier; no desmonte la nevera usted mismo."
   ]
  },
  "e801d8abae": {
   "sym": "Código H2: Sensor o lectura de temperatura fuera de rango en Win Cooler.",
   "cause": "El sensor está muerto o su lectura es incorrecta (superior o inferior al rango). · Gama de modelos: Haier Pakistán - Enfriador de vino (enfriador Nabit) en la misma familia que los códigos del refrigerador",
   "steps": [
-   "El sensor está muerto o su lectura es incorrecta (por encima o por debajo del rango)."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con Haier; no desmonte la nevera usted mismo."
   ]
  },
  "c36fa85194": {
   "sym": "Código L1: Un sensor o lectura de temperatura fuera de rango en el Win Cooler.",
   "cause": "El sensor está muerto o su lectura es incorrecta (superior o inferior al rango). · Gama de modelos: Haier Pakistán - Enfriador de vino (enfriador Nabit) en la misma familia que los códigos del refrigerador",
   "steps": [
-   "El sensor está muerto o su lectura es incorrecta (por encima o por debajo del rango)."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con Haier; no desmonte la nevera usted mismo."
   ]
  },
  "b1a3ded1e2": {
   "sym": "Código L2: Un sensor o lectura de temperatura fuera de rango en el Win Cooler.",
   "cause": "El sensor está muerto o su lectura es incorrecta (superior o inferior al rango). · Gama de modelos: Haier Pakistán - Enfriador de vino (enfriador Nabit) en la misma familia que los códigos del refrigerador",
   "steps": [
-   "El sensor está muerto o su lectura es incorrecta (por encima o por debajo del rango)."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con Haier; no desmonte la nevera usted mismo."
   ]
  },
  "f76baeb125": {
   "sym": "Código EE: Sensor o lectura de temperatura fuera de rango en el Win Cooler.",
   "cause": "El sensor está muerto o su lectura es incorrecta (superior o inferior al rango). · Gama de modelos: Haier Pakistán - Enfriador de vino (enfriador Nabit) en la misma familia que los códigos del refrigerador",
   "steps": [
-   "El sensor está muerto o su lectura es incorrecta (por encima o por debajo del rango)."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con Haier; no desmonte la nevera usted mismo."
   ]
  },
  "1637253b0a": {
   "sym": "Código HH: Sensor de temperatura fuera de rango o lectura en el Win Cooler.",
   "cause": "El sensor está muerto o su lectura es incorrecta (superior o inferior al rango). · Gama de modelos: Haier Pakistán - Enfriador de vino (enfriador Nabit) en la misma familia que los códigos del refrigerador",
   "steps": [
-   "El sensor está muerto o su lectura es incorrecta (por encima o por debajo del rango)."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con Haier; no desmonte la nevera usted mismo."
   ]
  },
  "c2515b5fe0": {
   "sym": "Código LL: Sensor de temperatura fuera de rango o lectura en Win Cooler.",
   "cause": "El sensor está muerto o su lectura es incorrecta (superior o inferior al rango). · Gama de modelos: Haier Pakistán - Enfriador de vino (enfriador Nabit) en la misma familia que los códigos del refrigerador",
   "steps": [
-   "El sensor está muerto o su lectura es incorrecta (por encima o por debajo del rango)."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con Haier; no desmonte la nevera usted mismo."
   ]
  },
  "9790d43b94": {
   "sym": "Código H8: mal funcionamiento del panel de la pantalla.",
   "cause": "Tablero de visualización o su conexión a la placa principal. · Gama de modelos: Haier Pakistán — Vinoteca (enfriador Nabit) de la misma familia que los códigos de frigorífico",
   "steps": [
-   "Panel de visualización o su conexión al panel principal."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con Haier; no desmonte la nevera usted mismo."
   ]
  },
  "28f7cc0b98": {
@@ -6185,14 +6205,16 @@
   "sym": "Código E1: El sensor de temperatura de la cabina del frigorífico se ha quemado (lectura no válida).",
   "cause": "Termistor o su trenza. · Gama de modelos: Frigoríficos Godrej No Frost con pantalla digital — resto de códigos (F0/F1/F2/F3) Las fuentes difieren en su significado, por lo que no incluyen",
   "steps": [
-   "el termistor ni su mazo de cables."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con Godrej; no desmonte la nevera usted mismo."
   ]
  },
  "a2646cd23c": {
   "sym": "Código E2: Mal funcionamiento en el sistema de descongelación.",
   "cause": "Calentador de descongelación, termostato o sensor de descongelación. · Gama de modelos: Frigoríficos Godrej no-frost con pantalla digital — resto de códigos (F0/F1/F2/F3). Las fuentes difieren en su significado, por lo que no incluyen",
   "steps": [
-   "Calentador de descongelación, termostato o sensor de descongelación."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con Godrej; no desmonte la nevera usted mismo."
   ]
  },
  "cfb76f69d7": {
@@ -16438,56 +16460,64 @@
   "sym": "Código IF en el refrigerador LG: Mal funcionamiento del ventilador de la fábrica de hielo",
   "cause": "El ventilador que transporta aire frío desde el congelador a la fábrica de hielo está bloqueado, por lo que la fabricación de hielo se ve afectada. El frigorífico tiene un sensor que detecta atascos.",
   "steps": [
-   "LG pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con LG; no desmonte la nevera usted mismo."
   ]
  },
  "6c9d8b2847": {
   "sym": "Código IS en el refrigerador LG: Mal funcionamiento del sensor de temperatura de la fábrica de hielo",
   "cause": "El sensor de temperatura de la fábrica de hielo está roto y la fábrica de hielo puede detenerse porque los cubitos de hielo no se mueven hacia el cubo.",
   "steps": [
-   "LG pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con LG; no desmonte la nevera usted mismo."
   ]
  },
  "5d68c7a674": {
   "sym": "Código en el refrigerador LG: El motor de la fábrica de hielo está defectuoso",
   "cause": "El motor de la fábrica de hielo está defectuoso, por lo que la fabricación de hielo se detiene.",
   "steps": [
-   "LG pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con LG; no desmonte la nevera usted mismo."
   ]
  },
  "62e87b578c": {
   "sym": "Código rS en el refrigerador LG: Mal funcionamiento del sensor de temperatura en el costado del refrigerador (R1 superior)",
   "cause": "El sensor de temperatura en el lado superior del refrigerador tiene un cortocircuito o la conexión está rota, por lo que el refrigerador no lee bien la temperatura de esta sección y el enfriamiento es lento.",
   "steps": [
-   "LG pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con LG; no desmonte la nevera usted mismo."
   ]
  },
  "88ade25483": {
   "sym": "Código dS en el refrigerador LG: Mal funcionamiento del sensor de descongelación",
   "cause": "El sensor de temperatura de descongelación está desgastado y, en ese momento, el evaporador puede obstruirse con hielo formado por la humedad atmosférica y el enfriamiento disminuirá.",
   "steps": [
-   "LG pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con LG; no desmonte la nevera usted mismo."
   ]
  },
  "551001f75a": {
   "sym": "Código rT en refrigerador LG: Mal funcionamiento del sensor de temperatura ambiente",
   "cause": "El sensor que mide la temperatura ambiente alrededor del refrigerador se pierde y se reduce el enfriamiento.",
   "steps": [
-   "LG pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con LG; no desmonte la nevera usted mismo."
   ]
  },
  "e8017fa784": {
   "sym": "Código SS en refrigerador LG: Problema con el sensor del tanque de agua",
   "cause": "El sensor que mide la temperatura del tanque de agua tiene un problema y el rendimiento del dispositivo se reduce.",
   "steps": [
-   "LG pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con LG; no desmonte la nevera usted mismo."
   ]
  },
  "bc10193d6c": {
   "sym": "Código R2 en el refrigerador LG: Mal funcionamiento del sensor de temperatura en el costado del refrigerador (R2 inferior)",
   "cause": "El sensor de temperatura en la parte inferior del refrigerador está defectuoso y el enfriamiento es lento.",
   "steps": [
-   "LG pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con LG; no desmonte la nevera usted mismo."
   ]
  },
  "b54a287f4d": {
@@ -16520,14 +16550,16 @@
   "sym": "Código CH en el refrigerador LG: fuga de freón en el lado de alta presión",
   "cause": "Fuga de freón en el lado de alta presión del ciclo, y puede ser causada por una válvula de desbordamiento. El código aparece cuando los sensores de temperatura y el compresor leen valores anormales.",
   "steps": [
-   "LG pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con LG; no desmonte la nevera usted mismo."
   ]
  },
  "15f3a27a4a": {
   "sym": "Código CL en el refrigerador LG: fuga de freón en el lado de baja presión",
   "cause": "Fuga de freón en el lado de baja presión del ciclo, y puede ser causada por una válvula de desbordamiento.",
   "steps": [
-   "LG pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con LG; no desmonte la nevera usted mismo."
   ]
  },
  "e4f08b7f51": {
@@ -16567,42 +16599,48 @@
   "sym": "Código 5E en el refrigerador Samsung: Mal funcionamiento del sensor de descongelación",
   "cause": "El sensor de descongelación en el costado del refrigerador no funciona correctamente y el descongelamiento no funciona correctamente, ya que se puede acumular hielo en el evaporador.",
   "steps": [
-   "Samsung pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con Samsung; no desmonte la nevera usted mismo."
   ]
  },
  "9fde3421b5": {
   "sym": "Código 8E en el refrigerador Samsung: Mal funcionamiento del sensor de la fábrica de hielo en el congelador",
   "cause": "El sensor de la fábrica de hielo en el congelador está roto y la producción de hielo puede verse afectada o detenerse.",
   "steps": [
-   "Samsung pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con Samsung; no desmonte la nevera usted mismo."
   ]
  },
  "440d3110b6": {
   "sym": "Código 14E en un refrigerador Samsung: el sensor de la fábrica de hielo está defectuoso",
   "cause": "El sensor de la fábrica de hielo está defectuoso y la fabricación de hielo puede verse afectada.",
   "steps": [
-   "Samsung pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con Samsung; no desmonte la nevera usted mismo."
   ]
  },
  "518d222ad5": {
   "sym": "Código 33E en el refrigerador Samsung: Mal funcionamiento del calentador del tubo de hielo",
   "cause": "El calentador del tubo de hielo (que evita que el tubo se congele) no funciona correctamente, ya que el tubo puede congelarse y detener el hielo.",
   "steps": [
-   "Samsung pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con Samsung; no desmonte la nevera usted mismo."
   ]
  },
  "ad55d0570e": {
   "sym": "Código 39E o 39C en un frigorífico Samsung: un mal funcionamiento en el funcionamiento de la máquina de hielo",
   "cause": "La propia máquina de hielo tiene un mal funcionamiento en su funcionamiento, ni un solo sensor.",
   "steps": [
-   "Samsung pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con Samsung; no desmonte la nevera usted mismo."
   ]
  },
  "83da3af9af": {
   "sym": "Código 40E o 40C en un frigorífico Samsung: El ventilador de la sala de hielo está defectuoso",
   "cause": "El ventilador de la sala de hielo está defectuoso, por lo que el aire frío no llega bien a la fábrica de hielo.",
   "steps": [
-   "Samsung pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Este código señala una pieza que necesita un técnico: anota el código tal como aparece y pide servicio con Samsung; no desmonte la nevera usted mismo."
   ]
  },
  "9de5c37910": {
