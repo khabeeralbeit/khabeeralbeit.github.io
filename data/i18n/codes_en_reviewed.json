@@ -575,6 +575,156 @@
    "m": "A drain-not-complete alarm.",
    "k": "The end of the drain hose is too high, or it is sitting in water and blocked.",
    "f": "Set the drain hose height correctly and keep its end out of the water."
+  },
+  "Hotpoint|غسالة أطباق|F15": {
+   "m": "Virtual sensor fault.",
+   "k": "The sensor readings do not agree, so the board cannot work out the state.",
+   "f": "Service job: the sensors and the board need checking."
+  },
+  "Indesit|غسالة أطباق|F15": {
+   "m": "Virtual sensor fault.",
+   "k": "The sensor readings do not agree, so the board cannot work out the state.",
+   "f": "Service job: the sensors and the board need checking."
+  },
+  "Zanussi|غسالة ملابس|E2": {
+   "m": "Abnormal water level signal, with more water than the limit allows.",
+   "k": "Too much water coming in, or the level is not set correctly.",
+   "f": "The machine adjusts the programme and corrects itself."
+  },
+  "Dawlance|غسالة ملابس|E4": {
+   "m": "The machine stops in the spin and the drum shakes hard.",
+   "k": "The load has gathered on one side, or the machine is not level.",
+   "f": "Spread the clothes, reduce the load and level the machine's feet."
+  },
+  "Orient|تكييف|E2": {
+   "m": "The outdoor coil (condenser) sensor is faulty.",
+   "k": "The sensor, its lead, or dust built up on the coil.",
+   "f": "The sensor, its lead and the coil need checking."
+  },
+  "KitchenAid|غسالة ملابس|F15": {
+   "m": "Repeated motor control unit fault.",
+   "k": "The MCU has logged a restart or several faults in the same cycle.",
+   "f": "Check the MCU lead, the motor and the main board."
+  },
+  "Blue Star|تكييف|E1": {
+   "m": "The high pressure switch has tripped.",
+   "k": "High pressure: a dirty coil, a weak fan, or too much refrigerant.",
+   "f": "A technician measures the pressure and cleans the coil. The user clears anything blocking the front of the unit."
+  },
+  "TCL|ثلاجة|E4": {
+   "m": "Low voltage protection.",
+   "k": "The mains voltage is low, or the line is weak.",
+   "f": "The user runs the fridge through a voltage regulator on a stable line. If the code returns, an electrician should check the line."
+  },
+  "White Whale|غسالة ملابس|E1": {
+   "m": "Water fill problem, or a water level sensor problem, shown as fault 1.",
+   "k": "The inlet valve or the level sensor.",
+   "f": "Check the water supply, the hose, the filter and the level sensor."
+  },
+  "Electrolux|غسالة أطباق|E1": {
+   "m": "Filling takes longer than normal.",
+   "k": "The tap is closed, the water flow is restricted, or the pressure is low.",
+   "f": "Open the tap, check the water pressure and clean the inlet hose filter."
+  },
+  "Gree|تكييف|E2": {
+   "m": "Indoor coil freeze protection in cooling.",
+   "k": "Weak airflow, a blocked filter, or low refrigerant.",
+   "f": "The user cleans the filters and tries again. If the code returns, a technician measures the refrigerant."
+  },
+  "Beko|غسالة ملابس|E1": {
+   "m": "Five minutes after draining, the machine has still not reached the minimum water level.",
+   "k": "A drain fault: the drain hose or the filter is blocked.",
+   "f": "Follow the draining steps in the machine's manual, page 8."
+  },
+  "Frigidaire|ثلاجة|E1": {
+   "m": "Fridge compartment temperature sensor fault.",
+   "k": "The NTC sensor, its plug or its lead.",
+   "f": "A technician measures the sensor resistance, which has to change with temperature, and replaces it if it is open or close to zero."
+  },
+  "Hisense|تكييف|E4": {
+   "m": "The indoor fan speed is below 200 rpm.",
+   "k": "The motor, the speed sensor, or the blades are jammed.",
+   "f": "The user cleans the filter and checks the blades. If the code returns, a technician is needed."
+  },
+  "ASKO|غسالة ملابس|E1": {
+   "m": "Wash temperature sensor error.",
+   "k": "The heater, the relay or the temperature sensor (NTC) is not working properly.",
+   "f": "A technician measures the heater, the sensor and the relay; do not use hot programmes before it is repaired."
+  },
+  "Fresh|تكييف|E1": {
+   "m": "Control board fault, or a fault in the wiring between the indoor and outdoor units.",
+   "k": "The cable between the two units, or the board.",
+   "f": "Check the cable and the connections between the units first, then the board."
+  },
+  "Hotpoint|غسالة ملابس|F15": {
+   "m": "Heater control fault: the machine does not heat the water or stops mid-wash, or does not dry or stops mid-dry.",
+   "k": "A fault in the heater control circuit.",
+   "f": "A technician is needed."
+  },
+  "Whirlpool|غسالة ملابس|E1": {
+   "m": "The machine's motor and its connections need checking.",
+   "k": "The motor, the tacho, the drive board, or an overload.",
+   "f": "Reduce the load and try again; if the code returns, the motor, the tacho and the drive need checking."
+  },
+  "Godrej|تكييف|E4": {
+   "m": "Ambient air temperature sensor fault in the indoor unit.",
+   "k": "The service manual gives the fault description only, with no specific cause.",
+   "f": "Check the room temperature sensor in the indoor unit."
+  },
+  "Smeg|غسالة أطباق|E1": {
+   "m": "Aquastop fault: the anti-flood system has triggered, on models that have it.",
+   "k": "A water leak set the protection off.",
+   "f": "Close the tap and call Smeg service. Do not run the machine before it is checked."
+  },
+  "Godrej|تكييف|E2": {
+   "m": "The indoor fan zero-cross reading is abnormal.",
+   "k": "The service manual gives the fault description only, with no specific cause.",
+   "f": "Check the fan lead and the indoor unit board."
+  },
+  "Gorenje|غسالة أطباق|E1": {
+   "m": "Aquastop fault: the anti-flood system has triggered, on models that have it.",
+   "k": "A water leak set the protection off.",
+   "f": "Close the tap and call Gorenje service. Do not run the machine before it is checked."
+  },
+  "Gorenje|غسالة أطباق|E2": {
+   "m": "Safety limit: the water level limiter inside the machine has triggered.",
+   "k": "Too much water, or a stuck float.",
+   "f": "Stop the programme and switch the machine off, then switch it on and start again. If the code returns, it needs service."
+  },
+  "Mitsubishi Electric|تكييف|E4": {
+   "m": "Indoor unit receive error: the signal from the remote is not arriving.",
+   "k": "The signal receiver, or the indoor unit board.",
+   "f": "A technician checks the signal receiver on the indoor board."
+  },
+  "Bosch|تكييف|E4": {
+   "m": "The return air temperature sensor (T1) is open or shorted.",
+   "k": "The sensor, its plug or its lead.",
+   "f": "A technician measures the sensor resistance, compares it with the resistance table in the manual, and replaces it if it is out of range."
+  },
+  "Dawlance|غسالة ملابس|E1": {
+   "m": "No water coming in and the programme does not start.",
+   "k": "The tap is closed or the pressure is low, the inlet filter is blocked, or the inlet valve has failed.",
+   "f": "Open the tap, clean the inlet filter and check the valve."
+  },
+  "White Whale|غسالة ملابس|E4": {
+   "m": "Overloading or an unbalanced drum.",
+   "k": "The clothes have gathered on one side, or the load is bigger than the machine's capacity.",
+   "f": "Reduce the load and spread the clothes, level the machine's feet, then try the spin."
+  },
+  "Zanussi|غسالة ملابس|E4": {
+   "m": "The machine is not balanced and shakes badly during the spin.",
+   "k": "The floor is not level, the machine's feet are not adjusted, or the clothes are not spread out.",
+   "f": "Level the machine on its feet and spread the clothes evenly."
+  },
+  "Ariston|مجفف ملابس|F15": {
+   "m": "The upper element is on when it should be off, because the dynamic heater relay has welded.",
+   "k": "A welded relay, or moisture on J4.",
+   "f": "Check J4 and any moisture, measure the elements and the wiring, and replace the board."
+  },
+  "Hotpoint|مجفف ملابس|F15": {
+   "m": "The upper element is on when it should be off, because the dynamic heater relay has welded.",
+   "k": "A welded relay, or moisture on J4.",
+   "f": "Check J4 and any moisture, measure the elements and the wiring, and replace the board."
   }
  }
 }
