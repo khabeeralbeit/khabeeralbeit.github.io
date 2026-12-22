@@ -275,6 +275,156 @@
    "m": "The temperature sensor is faulty.",
    "k": "The sensor is not reading the water temperature correctly.",
    "f": "Service job: check the temperature sensor and its connections."
+  },
+  "Hisense|مجفف ملابس|E1": {
+   "m": "Temperature sensor fault.",
+   "k": "The sensor or its connections.",
+   "f": "Call authorised service; the temperature sensor and its connections need checking."
+  },
+  "Midea|ثلاجة|E2": {
+   "m": "Freezer temperature sensor fault.",
+   "k": "The sensor or its connection.",
+   "f": "Check the connections and the sensor resistance, and replace the sensor if the reading is wrong."
+  },
+  "Voltas|تكييف|E2": {
+   "m": "The indoor coil temperature sensor is open or shorted.",
+   "k": "The sensor or its lead.",
+   "f": "A technician measures the sensor and replaces it."
+  },
+  "Voltas Beko|غسالة ملابس|E4": {
+   "m": "Water fill problem.",
+   "k": "The tap, the inlet filter or the valve.",
+   "f": "Open the tap, clean the filter and check the valve."
+  },
+  "Toshiba|ثلاجة|E4": {
+   "m": "Fault in the defrost detection circuit.",
+   "k": "The defrost sensor or heater, or the board.",
+   "f": "Service job: the defrost circuit needs testing."
+  },
+  "Onida|غسالة ملابس|E4": {
+   "m": "Overflow, or a water level that is too high.",
+   "k": "Too much detergent, or an inlet valve stuck open.",
+   "f": "Use less detergent, unplug the machine and check the valve."
+  },
+  "ASKO|مجفف ملابس|E1": {
+   "m": "Temperature sensor (thermistor) fault.",
+   "k": "A temperature sensor; the manual does not say which one.",
+   "f": "Note the code and call service."
+  },
+  "Hisense|تكييف|E1": {
+   "m": "On older fixed-speed models: the room temperature sensor.",
+   "k": "The sensor or its lead.",
+   "f": "A technician measures and replaces the sensor."
+  },
+  "Mitsubishi Electric|تكييف|E2": {
+   "m": "Wired remote control board fault (second version).",
+   "k": "The wired remote board.",
+   "f": "Same as E1: the remote and its lead need checking."
+  },
+  "Onida|غسالة ملابس|E2": {
+   "m": "The door or lid is not shut.",
+   "k": "The door is open, or something is caught in it.",
+   "f": "Close the door until you hear the click, and take out whatever is caught."
+  },
+  "Ballu|تكييف|E2": {
+   "m": "The condenser (outdoor coil) temperature sensor is open or shorted.",
+   "k": "The T3 sensor or its line.",
+   "f": "A technician measures and replaces the sensor."
+  },
+  "Fresh|تكييف|E2": {
+   "m": "The wiring is connected wrongly.",
+   "k": "The interconnecting wires are in the wrong order.",
+   "f": "Check the wire order at both units against the wiring diagram."
+  },
+  "Gree|تكييف|E4": {
+   "m": "Compressor high discharge temperature protection.",
+   "k": "The discharge temperature is too high.",
+   "f": "The charge, the cooling and the discharge pressure need checking, and a technician should be called."
+  },
+  "Midea|ثلاجة|E1": {
+   "m": "Fridge compartment temperature sensor fault.",
+   "k": "The sensor or its connection.",
+   "f": "Check the connections and the sensor resistance, and replace the sensor if the reading is wrong."
+  },
+  "Midea|ثلاجة|E4": {
+   "m": "Fridge compartment defrost sensor fault.",
+   "k": "The sensor or its connection.",
+   "f": "Check the connections and the sensor resistance, and replace the sensor if the reading is wrong."
+  },
+  "PEL|تكييف|E4": {
+   "m": "Indoor unit fan fault.",
+   "k": "The fan motor, the capacitor or the board.",
+   "f": "The fan motor, the capacitor and the board need checking."
+  },
+  "Sharp|ثلاجة|E4": {
+   "m": "Freezer evaporator fan motor fault.",
+   "k": "The motor, or the blades are jammed with ice.",
+   "f": "A technician clears the ice and replaces the fan."
+  },
+  "PEL|تكييف|E1": {
+   "m": "The room temperature sensor in the indoor unit is faulty.",
+   "k": "The sensor, its plug or a broken wire.",
+   "f": "The sensor, its plug and its wire need checking."
+  },
+  "Haier|غسالة ملابس|E2": {
+   "m": "The door lock has not engaged properly.",
+   "k": "The door is not shut all the way.",
+   "f": "Shut the door firmly until you hear the click; if the code comes back, the lock itself is the cause."
+  },
+  "Ballu|تكييف|E1": {
+   "m": "The indoor unit air temperature sensor is open or shorted.",
+   "k": "The sensor, its plug or its lead.",
+   "f": "A technician measures the sensor and replaces it."
+  },
+  "GE Appliances|مجفف ملابس|E4": {
+   "m": "The inlet air temperature sensor circuit is open.",
+   "k": "The inlet thermistor circuit.",
+   "f": "Check the inlet thermistor and replace it if the test confirms the fault."
+  },
+  "GE Appliances|مجفف ملابس|E2": {
+   "m": "A read or write error in the EEPROM on the power board.",
+   "k": "The memory on the power board.",
+   "f": "The manual directs you to replace the power board."
+  },
+  "Haier|ثلاجة|E2": {
+   "m": "Fridge fan motor fault, with no signal for more than 30 seconds.",
+   "k": "The motor, its wiring, or the board.",
+   "f": "The fan and its wiring need testing."
+  },
+  "Smeg|غسالة أطباق|E4": {
+   "m": "Water temperature monitoring fault.",
+   "k": "The temperature sensor is not reading correctly.",
+   "f": "Switch the machine off and on and start the programme again; if the code comes back, it needs service."
+  },
+  "Teka|غسالة أطباق|E4": {
+   "m": "Water temperature monitoring fault.",
+   "k": "The temperature sensor is not reading correctly.",
+   "f": "Switch the machine off and on and start the programme again; if the code comes back, it needs service."
+  },
+  "Onida|غسالة ملابس|E1": {
+   "m": "No water coming in.",
+   "k": "The tap is closed, the hose is kinked, or the inlet filter is blocked.",
+   "f": "Open the tap, straighten the hose and clean the filter."
+  },
+  "Sharp|غسالة أطباق|E4": {
+   "m": "Overflow.",
+   "k": "A leak somewhere in the machine.",
+   "f": "Close the water tap straight away, empty the water out of the base before running it again, and call service."
+  },
+  "GE Appliances|مجفف ملابس|E1": {
+   "m": "A read or write error in the EEPROM on the user interface board.",
+   "k": "The memory on the interface board.",
+   "f": "The manual directs you to replace the interface board."
+  },
+  "Voltas Beko|غسالة ملابس|E1": {
+   "m": "Temperature sensor (thermistor) fault.",
+   "k": "The sensor, its plug or its wire.",
+   "f": "Check the sensor and its plug before even considering the board."
+  },
+  "White Whale|غسالة ملابس|E2": {
+   "m": "The machine cannot drain after the cycle, shown as fault 2.",
+   "k": "The drain or the pump.",
+   "f": "Check the filter, the hose and the pump."
   }
  }
 }
