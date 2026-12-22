@@ -2660,6 +2660,156 @@
    "m": "Door lock, on the MCSTCW21.",
    "k": "The door or lid is not shut all the way or clothes are caught in it, or the lock or door switch has failed.",
    "f": "Shut the door firmly until you hear the click and take any clothes out of the seal; if the code returns with the door shut, the lock or the switch needs replacing."
+  },
+  "Daewoo|غسالة ملابس|E6": {
+   "m": "Overloading the machine.",
+   "k": "The clothes have gathered on one side, or the load is bigger than allowed.",
+   "f": "Spread the clothes, reduce the load, level the machine's feet, and try the spin again."
+  },
+  "Universal|غسالة ملابس|E6": {
+   "m": "There is too much foam in the machine.",
+   "k": "Too much detergent, or a detergent not meant for automatic machines.",
+   "f": "Use less detergent, use an automatic detergent and run a rinse cycle."
+  },
+  "Hisense|غسالة أطباق|E6": {
+   "m": "Water leak.",
+   "k": "A leak from the door seal, the hoses, or the sump.",
+   "f": "Close the tap and unplug the machine, and look for where it is leaking, at the seal and the hoses; it needs service if nothing is visible."
+  },
+  "Gorenje|غسالة أطباق|E6": {
+   "m": "Water draining fault.",
+   "k": "The drain hose is kinked or pinched, or the siphon or the filter is blocked.",
+   "f": "Set the hose right and clean the siphon and the filter. If the code stays, it needs service."
+  },
+  "Mitsubishi Electric|تكييف|E6": {
+   "m": "Communication error between the indoor and outdoor units, on the receiving side.",
+   "k": "The cable between the units, a loose terminal, or a board.",
+   "f": "A technician checks the connecting cable and the terminals, L, N and S, and replaces what has failed."
+  },
+  "Fujitsu|تكييف|E6": {
+   "m": "The outdoor coil temperature sensor is open.",
+   "k": "The sensor or its plug.",
+   "f": "Technician job: measure and replace the sensor."
+  },
+  "Ballu|تكييف|E6": {
+   "m": "Outdoor unit protection has triggered, on current, temperature or pressure depending on how it is programmed.",
+   "k": "The compressor, the refrigerant, the outdoor fan, or the board.",
+   "f": "The user cleans the outdoor unit, clears anything blocking it and lets it cool. If the code returns, a technician is needed."
+  },
+  "Hisense|ثلاجة|E6": {
+   "m": "Door switch or sensor fault.",
+   "k": "The door switch or its lead.",
+   "f": "A technician replaces the switch. The user checks that the door shuts properly."
+  },
+  "Hisense|تكييف|E6": {
+   "m": "On older models: a communication problem between the indoor and outdoor units.",
+   "k": "The connecting cable.",
+   "f": "The user switches the breaker off for five minutes. If the code returns, a technician is needed."
+  },
+  "TCL|ثلاجة|E6": {
+   "m": "Fridge compartment temperature sensor fault.",
+   "k": "The sensor or its lead.",
+   "f": "A technician measures and replaces the sensor."
+  },
+  "Teka|غسالة أطباق|E6": {
+   "m": "Water draining fault.",
+   "k": "The drain hose is kinked or pinched, or the siphon or the filter is blocked.",
+   "f": "Set the hose right and clean the siphon and the filter. If the code stays, it needs service."
+  },
+  "Amica|غسالة أطباق|E6": {
+   "m": "Abnormal heating.",
+   "k": "The heater or the heating circuit has failed.",
+   "f": "Unplug it and call service."
+  },
+  "Smeg|غسالة أطباق|E6": {
+   "m": "Water draining fault.",
+   "k": "The drain hose is kinked or pinched, or the siphon or the filter is blocked.",
+   "f": "Set the hose right and clean the siphon and the filter. If the code stays, it needs service."
+  },
+  "Blue Star|تكييف|E6": {
+   "m": "Compressor 2 discharge temperature is high.",
+   "k": "Low refrigerant, or a blockage.",
+   "f": "Technician job: measure the temperature and the pressure."
+  },
+  "Voltas|تكييف|E6": {
+   "m": "Zero crossing fault.",
+   "k": "The detection circuit on the indoor board.",
+   "f": "Technician job: the board needs checking."
+  },
+  "White Point|غسالة ملابس|E7": {
+   "m": "Electronic card (board) problem.",
+   "k": "A fault on the board.",
+   "f": "Call a technician to check the card."
+  },
+  "Elba|غسالة ملابس|E7": {
+   "m": "Motor problem, which conflicts with the programme.",
+   "k": "The motor or the board.",
+   "f": "Check the motor and the board."
+  },
+  "LG|غسالة ملابس|E7": {
+   "m": "The SideKick washer is not fitted properly under the LG front loader.",
+   "k": "The stacking switch is not engaged, or the machine is not set up on its base.",
+   "f": "Check that the front loader is set on the SideKick and that the part underneath, back left, is properly engaged on the stacking switch. The SideKick cannot run on its own, or under another washer, or under a dryer."
+  },
+  "Samsung|تكييف|E7": {
+   "m": "Heater temperature sensor fault.",
+   "k": "The heater sensor or its circuit.",
+   "f": "Technician job: check the sensor and the heater."
+  },
+  "Bosch|سطح طبخ|E7": {
+   "m": "NTC resistance error for the heat sink on the MB board.",
+   "k": "A failed MB board.",
+   "f": "The board that reported it needs replacing."
+  },
+  "Siemens|سطح طبخ|E7": {
+   "m": "NTC resistance error for the heat sink on the MB board.",
+   "k": "A failed MB board.",
+   "f": "The board that reported it needs replacing."
+  },
+  "Siemens|ثلاجة|E7": {
+   "m": "Communication problem between the display board and the control board, so the display may be blank or flickering.",
+   "k": "The display lead or the board.",
+   "f": "A technician checks the lead and replaces the failed board."
+  },
+  "Zanussi|غسالة ملابس|E7": {
+   "m": "Heater sensor.",
+   "k": "The heater, the relay or the temperature sensor (NTC) is not working properly.",
+   "f": "Measure the heater, the sensor and the relay; do not use hot programmes before it is repaired."
+  },
+  "Haier|تكييف|E7": {
+   "m": "Communication lost between the indoor and outdoor units.",
+   "k": "The connecting cable between the two units, or a board in either, with LED1 on the outdoor board flashing 15 times.",
+   "f": "Check the connecting cable and the terminal order, and measure the signal on terminal 3."
+  },
+  "Haier|ميكروويف|E7": {
+   "m": "Fault in the weight sensor used on models with automatic weight cooking.",
+   "k": "The weight sensor under the turntable base, or its connection.",
+   "f": "A technician measures the sensor and replaces it. The user uses the timed programmes instead of the weight ones until it is repaired."
+  },
+  "Midea|ثلاجة|E7": {
+   "m": "Ambient temperature sensor fault.",
+   "k": "The sensor or its connection.",
+   "f": "Check the connections and the sensor resistance."
+  },
+  "Midea|غسالة أطباق|E7": {
+   "m": "The thermistor is shorted.",
+   "k": "The thermistor or its wire.",
+   "f": "The thermistor needs checking."
+  },
+  "Toshiba|ثلاجة|E7": {
+   "m": "Ambient temperature sensor fault.",
+   "k": "The sensor or its connection.",
+   "f": "Call a technician."
+  },
+  "Toshiba|غسالة ملابس|E7": {
+   "m": "A fault in the door lock mechanism, or the drum motor is jammed.",
+   "k": "The door or lid is not shut all the way or clothes are caught in it, or the lock or door switch has failed.",
+   "f": "Shut the door firmly until you hear the click and take any clothes out of the seal; if the code returns with the door shut, the lock or the switch needs replacing."
+  },
+  "Sharp|غسالة ملابس|E7": {
+   "m": "Door lock mechanism error: the lock did not engage, or did not release.",
+   "k": "The door or lid is not shut all the way or clothes are caught in it, or the lock or door switch has failed.",
+   "f": "Shut the door firmly until you hear the click and take any clothes out of the seal; if the code returns with the door shut, the lock or the switch needs replacing."
   }
  }
 }
