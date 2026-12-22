@@ -18946,5 +18946,26 @@
    "Compruebe que su agua caliente esté al menos a 49 grados C (120 F), como indica el manual.",
    "Si se abrió la puerta o se interrumpió la corriente durante el ciclo, repita el ciclo sin abrir la puerta."
   ]
+ },
+ "c2211e2a43": {
+  "sym": "Código F03 en la lavadora Hisense: fallo de desagüe",
+  "cause": "Hisense dice que este código significa un fallo de desagüe.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Compruebe que el tubo de desagüe no esté pinzado y que el agua circule.",
+   "Limpie el filtro del tubo de desagüe si está atascado.",
+   "Si el tubo está congelado, deje que se descongele y vuelva a comprobarlo.",
+   "Si el código sigue, pida servicio técnico a Hisense."
+  ]
+ },
+ "c50dad56a0": {
+  "sym": "Códigos F04, F05, F06, F07 y F23 en la lavadora Hisense: fallo del módulo electrónico",
+  "cause": "Hisense dice que estos códigos significan un fallo del módulo electrónico.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague el aparato pulsando el botón POWER durante 3 segundos.",
+   "Pulse START/PAUSE otra vez y arranque un programa.",
+   "Si el código sigue, pida servicio técnico a Hisense: el módulo electrónico necesita un técnico."
+  ]
  }
 }

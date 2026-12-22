@@ -18948,5 +18948,26 @@
    "Kılavuzda yazdığı gibi sıcak suyun en az 49 derece C (120 F) olduğunu kontrol edin.",
    "Program sırasında kapı açıldıysa veya elektrik kesildiyse, kapıyı açmadan programı yeniden çalıştırın."
   ]
+ },
+ "c2211e2a43": {
+  "sym": "Hisense çamaşır makinesi F03 kodu: tahliye arızası",
+  "cause": "Hisense bu kodun tahliye arızası anlamına geldiğini söylüyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Tahliye hortumunun sıkışmadığını ve suyun geçtiğini kontrol edin.",
+   "Tahliye hortumundaki filtre tıkalıysa temizleyin.",
+   "Hortum donmuşsa çözülmesini bekleyip tekrar kontrol edin.",
+   "Kod devam ederse Hisense servisini arayın."
+  ]
+ },
+ "c50dad56a0": {
+  "sym": "Hisense çamaşır makinesi F04, F05, F06, F07 ve F23 kodları: elektronik modül arızası",
+  "cause": "Hisense bu kodların elektronik modül arızası anlamına geldiğini söylüyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Cihazı POWER düğmesine 3 saniye basarak kapatın.",
+   "START/PAUSE düğmesine tekrar basın ve bir program başlatın.",
+   "Kod devam ederse Hisense servisini arayın: elektronik modül teknisyen gerektirir."
+  ]
  }
 }

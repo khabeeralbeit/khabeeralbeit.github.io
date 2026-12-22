@@ -35453,6 +35453,43 @@
    "src": "Whirlpool (أمريكا) — مكتبة الدعم الرسمي: Sanitize Light Flashing - Dishwasher",
    "url": "https://producthelp.whirlpool.com/Dishwashers/Dishwasher/Error_Code_or_Flashing_Lights/Beeping%2F%2FFlashing/Sanitize_Light_Flashing_-_Dishwasher",
    "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "c2211e2a43",
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washer",
+   "brand": "Hisense",
+   "sym": "كود F03 في غسالة Hisense: عطل في التصريف",
+   "cause": "هيسنس بتقول الكود ده معناه عطل في تصريف المية.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اتأكد إن خرطوم التصريف مش متني وإن المية بتعدّي منه.",
+    "نضّف الفلتر اللي على خرطوم التصريف لو مسدود.",
+    "لو الخرطوم متجمّد، سيبه يفك واتأكد إنه مش متجمّد.",
+    "لو الكود فضل، اطلب صيانة من Hisense."
+   ],
+   "src": "Hisense — دليل استخدام غسالة HWFS1214PB، جدول Error codes and troubleshooting",
+   "url": "https://dtc-aus-api.hisense.com/medias/HWFS1214PB-UM.pdf",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "c50dad56a0",
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washer",
+   "brand": "Hisense",
+   "sym": "أكواد F04 و F05 و F06 و F07 و F23 في غسالة Hisense: عطل في الموديول الإلكتروني",
+   "cause": "هيسنس بتقول الأكواد دي معناه عطل في الموديول الإلكتروني.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اقفل الغسالة بالضغط على زرار POWER لمدة ٣ ثواني.",
+    "دوس START/PAUSE تاني وشغّل برنامج.",
+    "لو الكود فضل، اطلب صيانة من Hisense — الموديول الإلكتروني محتاج فني."
+   ],
+   "src": "Hisense — دليل استخدام غسالة HWFS1214PB، جدول Error codes and troubleshooting",
+   "url": "https://dtc-aus-api.hisense.com/medias/HWFS1214PB-UM.pdf",
+   "level": "1 - الشركة المصنعة"
   }
  ]
 }

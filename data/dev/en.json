@@ -18948,5 +18948,26 @@
    "Check that your hot water is at least 49 degrees C (120 F) as the owner's manual states.",
    "If the door was opened or the power was interrupted during the cycle, run the cycle again without opening the door."
   ]
+ },
+ "c2211e2a43": {
+  "sym": "Hisense washer code F03: drainage fault",
+  "cause": "Hisense says this code means a drainage fault.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check the drain hose is not pinched and that water flows through it.",
+   "Clean the filter on the drain hose if it is clogged.",
+   "If the hose is frozen, let it thaw and check it again.",
+   "If the code stays, book service with Hisense."
+  ]
+ },
+ "c50dad56a0": {
+  "sym": "Hisense washer codes F04, F05, F06, F07 and F23: electronic module fault",
+  "cause": "Hisense says these codes mean an electronic module fault.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Switch the appliance off by pressing the POWER button for 3 seconds.",
+   "Press START/PAUSE again and start a programme.",
+   "If the code stays, book service with Hisense: the electronic module needs a technician."
+  ]
  }
 }
