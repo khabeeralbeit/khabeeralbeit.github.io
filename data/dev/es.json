@@ -17574,5 +17574,45 @@
    "Desconecte el enchufe durante 30 segundos y vuelva a encenderlo, luego elija un programa.",
    "Si el código no es válido, llame a un centro de servicio autorizado."
   ]
+ },
+ "e95f378390": {
+  "sym": "Código AF o F4E3 en una secadora Whirlpool: El aire no circula",
+  "cause": "El filtro de pelusa o la ventilación están obstruidos, o la manguera está comprimida o rígida o tiene muchas vueltas. La secadora continúa funcionando normalmente y este código es una advertencia.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Limpie el filtro de pelusa.",
+   "Compruebe la manguera de ventilación: no está comprimida, no es flexible o tiene muchas vueltas y límpiela si está obstruida.",
+   "Presione cualquier botón hasta que el código desaparezca y la pantalla vuelva al tiempo restante.",
+   "Si se devuelve el código, llame al servicio técnico de Whirlpool."
+  ]
+ },
+ "da51f962fc": {
+  "sym": "Código L2 en secadora Whirlpool: Voltaje eléctrico bajo o nulo",
+  "cause": "Voltaje eléctrico bajo o nulo, por lo que el calentador de la secadora no funciona. La secadora sigue funcionando normalmente y el código suele aparecer en la primera instalación.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Busque un fusible fundido en el panel de la casa o un disyuntor. Las secadoras eléctricas utilizan dos fusibles o un disyuntor y devuélvalos.",
+   "Asegúrese de que el enchufe eléctrico esté instalado correctamente.",
+   "Seleccione el ciclo Timed Dry y vuelva a encender la secadora.",
+   "Si prefiere el código, comuníquese con un electricista calificado."
+  ]
+ },
+ "6357a29d3a": {
+  "sym": "Código PF en secadora Whirlpool: Se cortó la electricidad durante el ciclo",
+  "cause": "Se cortó la electricidad durante el secado, por lo que el ciclo se detuvo.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Presione INICIO y manténgalo presionado hasta que se complete el ciclo.",
+   "O presione ENCENDIDO para eliminar el mensaje de la pantalla."
+  ]
+ },
+ "08d9d2f5d4": {
+  "sym": "Cualquier código que comience con la letra F en una secadora Whirlpool (F#E#): Un mal funcionamiento que requiere mantenimiento",
+  "cause": "Cualquier código que comience con una F y se alterne con una E en la pantalla significa que el panel de control ha detectado un mal funcionamiento que requiere mantenimiento.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Llame al servicio técnico de Whirlpool y dígales el código textualmente.",
+   "No intente desmontar la secadora usted mismo."
+  ]
  }
 }

@@ -17576,5 +17576,45 @@
    "Fişi 30 saniyeliğine çıkarın ve tekrar açın, ardından bir program seçin.",
    "Kod geçersizse yetkili servis merkezini arayın."
   ]
+ },
+ "e95f378390": {
+  "sym": "Whirlpool kurutucuda AF veya F4E3 kodu: Hava dolaşmıyor",
+  "cause": "Tüy filtresi veya havalandırma tıkalı veya hortum sıkıştırılmış veya sert veya çok sayıda bobin var. Kurutma makinesi normal şekilde çalışmaya devam eder ve bu kod bir uyarıdır.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Tiftik filtresini temizleyin.",
+   "Havalandırma hortumunu kontrol edin: sıkıştırılmamış, esnek değil veya çok dönüşlü ve tıkanmışsa temizleyin.",
+   "Kod kaybolana ve ekran kalan süreye dönene kadar herhangi bir tuşa basın.",
+   "Kod geri gelirse Whirlpool servisini arayın."
+  ]
+ },
+ "da51f962fc": {
+  "sym": "Whirlpool kurutma makinesinde L2 kodu: Elektrik voltajı düşük veya yok",
+  "cause": "Elektrik voltajı düşük veya yok, bu nedenle kurutucu ısıtıcısı çalışmıyor. Kurutucu normal şekilde çalışmaya devam eder ve kod genellikle ilk kurulumda görünür.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Ev panelinde atmış bir sigorta veya bağlantı kesme şalteri olup olmadığına bakın - Elektrikli kurutucular iki sigorta veya şalter kullanır ve bunları iade edin.",
+   "Elektrik fişinin doğru takıldığından emin olun.",
+   "Zamanlı Kurutma programını seçin ve kurutucuyu tekrar açın.",
+   "Kod tercih ediliyorsa kalifiye bir elektrikçiye başvurun."
+  ]
+ },
+ "6357a29d3a": {
+  "sym": "Whirlpool kurutma makinesindeki PF kodu: Döngü sırasında elektrik kesildi",
+  "cause": "Kurutma sırasında elektrik kesildi, bu nedenle döngü durdu.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "BAŞLAT'a basın ve döngü tamamlanana kadar basılı tutun.",
+   "Veya mesajı ekrandan silmek için GÜÇ tuşuna basın."
+  ]
+ },
+ "08d9d2f5d4": {
+  "sym": "Whirlpool kurutma makinesinde F harfi ile başlayan herhangi bir kod (F#E#): Bakım gerektiren bir arıza",
+  "cause": "Ekranda F ile başlayan ve E ile değişen herhangi bir kod, kontrol panelinin bakım gerektiren bir arıza tespit ettiği anlamına gelir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Whirlpool servisini arayın ve onlara kodu aynen söyleyin.",
+   "Kurutucuyu kendiniz sökmeye çalışmayın."
+  ]
  }
 }

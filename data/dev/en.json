@@ -17576,5 +17576,45 @@
    "Disconnect the plug for 30 seconds and turn it on again, then choose a program.",
    "If the code is invalid, call an authorized service center."
   ]
+ },
+ "e95f378390": {
+  "sym": "Code AF or F4E3 in a Whirlpool dryer: The air is not circulating",
+  "cause": "The lint filter or vent is clogged, or the hose is compressed or stiff or has many coils. The dryer continues to operate normally and this code is a warning.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Clean the lint filter.",
+   "Check the ventilation hose: it is not compressed, not flexible, or has many turns, and clean it if it is clogged.",
+   "Press any button until the code disappears and the screen returns to the remaining time.",
+   "If the code is returned, call Whirlpool service."
+  ]
+ },
+ "da51f962fc": {
+  "sym": "L2 code in Whirlpool dryer: Low or no electrical voltage",
+  "cause": "Low or no electrical voltage, so the dryer heater does not work. The dryer continues to operate normally, and the code usually appears at the first installation.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Look for a blown fuse in the house panel or a disconnect breaker - Electric dryers use two fuses or breaker, and return them.",
+   "Make sure that the electrical plug is installed correctly.",
+   "Select the Timed Dry cycle and turn on the dryer again.",
+   "If the code is preferred, contact a qualified electrician."
+  ]
+ },
+ "6357a29d3a": {
+  "sym": "PF code in Whirlpool dryer: The electricity was cut off during the cycle",
+  "cause": "The electricity was cut off during drying, so the cycle stopped.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Press START and hold until the cycle completes.",
+   "Or press POWER to delete the message from the screen."
+  ]
+ },
+ "08d9d2f5d4": {
+  "sym": "Any code that begins with the letter F in a Whirlpool dryer (F#E#): A malfunction requiring maintenance",
+  "cause": "Any code that begins with an F and alternates with an E on the screen means that the control panel has detected a malfunction that requires maintenance.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Call Whirlpool service and tell them the code verbatim.",
+   "Do not try to disassemble the dryer yourself."
+  ]
  }
 }
