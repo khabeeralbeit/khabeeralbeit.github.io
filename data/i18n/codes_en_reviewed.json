@@ -2310,6 +2310,196 @@
    "m": "A short in the touch pad, so the machine does not accept commands properly.",
    "k": "The touch panel, its ribbon, or moisture on it.",
    "f": "A technician replaces the touch panel. The user cleans and dries the surface and tries it before the visit."
+  },
+  "Atlant|ثلاجة|F3": {
+   "m": "The freezer sensor is not working.",
+   "k": "The freezer sensor or its lead.",
+   "f": "Technician job: replace the sensor, because the food in the freezer is at risk if you wait."
+  },
+  "Hisense|ثلاجة|F3": {
+   "m": "The defrost sensor reading is out of range, so defrosting is not working properly.",
+   "k": "The defrost sensor or its circuit.",
+   "f": "Technician job: check the sensor and the defrost circuit."
+  },
+  "Hisense|تكييف|F3": {
+   "m": "The wired remote humidity sensor has failed.",
+   "k": "The remote.",
+   "f": "A technician replaces the remote."
+  },
+  "TCL|ثلاجة|F3": {
+   "m": "Overcurrent protection.",
+   "k": "A high load, the compressor, or the supply circuit.",
+   "f": "Technician job: measure the current and check the compressor."
+  },
+  "Daewoo|ثلاجة|F3": {
+   "m": "The defrost return is abnormal, so the appliance runs on time rather than on the sensor.",
+   "k": "The defrost sensor, the heater, or the board.",
+   "f": "Technician job: measure the heater and the sensor."
+  },
+  "Blue Star|تكييف|F3": {
+   "m": "Compressor 2 discharge temperature sensor fault.",
+   "k": "The sensor or its lead.",
+   "f": "A technician measures and replaces the sensor."
+  },
+  "York|تكييف|F3": {
+   "m": "Communication fault between the IPM module and the outdoor board.",
+   "k": "The lead or the board.",
+   "f": "Technician job: check the lead and the board."
+  },
+  "Orient|تكييف|F3": {
+   "m": "The compressor is not turning, or is out of step.",
+   "k": "The compressor, the module, or the refrigerant.",
+   "f": "The compressor, the module and the refrigerant need checking."
+  },
+  "PEL|تكييف|F3": {
+   "m": "The compressor is not turning, or is out of step.",
+   "k": "The compressor, the module, or the refrigerant.",
+   "f": "The compressor, the module and the refrigerant need checking."
+  },
+  "Tornado|غسالة أطباق|F5": {
+   "m": "Pressure system problem.",
+   "k": "The document does not give the cause.",
+   "f": "Call customer service."
+  },
+  "Tornado|مجفف ملابس|F5": {
+   "m": "The machine does not carry out some functions.",
+   "k": "A fault in the software variant.",
+   "f": "Restart the dryer."
+  },
+  "Fresh|تكييف|F5": {
+   "m": "The outdoor unit sensor is not connected.",
+   "k": "The sensor wire is disconnected, or the connection is loose.",
+   "f": "Connect the sensor wire and secure the connection."
+  },
+  "Bosch|تكييف|F5": {
+   "m": "The outdoor fan speed has gone out of range.",
+   "k": "The fan motor, the capacitor, jammed blades, or the board.",
+   "f": "A technician measures the fan and replaces what has failed. The user cleans the blades of dust and leaves."
+  },
+  "Whirlpool|ميكروويف|F5": {
+   "m": "Humidity sensor fault, which only affects the sensor-based cooking programmes.",
+   "k": "The sensor or its connection.",
+   "f": "A technician replaces the sensor. The user uses the timed programmes."
+  },
+  "Haier|ثلاجة|F5": {
+   "m": "S sensor fault: shorted or disconnected.",
+   "k": "The sensor or its wire.",
+   "f": "Check the sensor and the connection."
+  },
+  "Midea|ثلاجة|F5": {
+   "m": "Ice-flipping fault in the fridge compartment ice maker.",
+   "k": "The connections or the ice maker.",
+   "f": "Check the connections and the ice maker."
+  },
+  "Midea|غسالة ملابس|F5": {
+   "m": "Load sensing failed: call Midea service for diagnosis and repair.",
+   "k": "The clothes have gathered on one side, the load is too big, or the machine is not level.",
+   "f": "Spread the clothes, reduce the load, level the machine's feet with a spirit level, and try the spin again."
+  },
+  "Carrier|تكييف|F5": {
+   "m": "The outdoor fan speed is outside its normal range.",
+   "k": "The motor, the blade, or the board.",
+   "f": "The motor and the blade need checking."
+  },
+  "Gree|تكييف|F5": {
+   "m": "The wired controller temperature sensor has failed.",
+   "k": "The sensor or its connection.",
+   "f": "Check the sensor and the connections."
+  },
+  "Electrolux|غسالة أطباق|F5": {
+   "m": "Pressure system fault.",
+   "k": "A fault in the pressure sensor or system.",
+   "f": "Call service."
+  },
+  "Electrolux|فرن|F5": {
+   "m": "The heater relay contacts are welded in the power electronics.",
+   "k": "The power electronics.",
+   "f": "The power electronics need replacing."
+  },
+  "KitchenAid|ثلاجة|F5": {
+   "m": "Freezer defrost sensor fault.",
+   "k": "The sensor or its connection.",
+   "f": "Check the sensor and the connection."
+  },
+  "Miele|فرن|F5": {
+   "m": "The oven PTC temperature sensor is shorted.",
+   "k": "The sensor or its connections.",
+   "f": "The PTC sensor needs replacing."
+  },
+  "KitchenAid|فرن|F5": {
+   "m": "Lock system fault.",
+   "k": "The lock movement, its switch, or the clearance between the lock and the door.",
+   "f": "Check the lock movement, that the switch works, and the clearance between the lock and the door."
+  },
+  "Godrej|تكييف|F5": {
+   "m": "Discharge temperature sensor fault.",
+   "k": "The service manual gives the fault description only, with no specific cause.",
+   "f": "Check the discharge temperature sensor on the outdoor unit."
+  },
+  "Godrej|غسالة ملابس|F5": {
+   "m": "The load reading is not available.",
+   "k": "The load sensor or the board.",
+   "f": "The sensor and the board need checking."
+  },
+  "Lloyd|غسالة ملابس|F5": {
+   "m": "Water level sensor fault.",
+   "k": "The sensor or its wire.",
+   "f": "The sensor and its connection need checking."
+  },
+  "Daewoo|غسالة ملابس|F5": {
+   "m": "The machine needs a restart.",
+   "k": "The control board, its connections, or the programme settings.",
+   "f": "Unplug it for a minute and restart, and check the connections; if the code returns, the board needs programming or replacing by a technician."
+  },
+  "Universal|غسالة ملابس|F5": {
+   "m": "The water valve needs checking.",
+   "k": "The tap is not fully open, the pressure is low, the hose is kinked, the valve filter is blocked, or the valve has failed.",
+   "f": "Open the tap fully, straighten the hose, clean the mesh filter, and if water is arriving it is the valve or the level sensor."
+  },
+  "GE Appliances|ميكروويف|F5": {
+   "m": "The humidity sensor is shorted.",
+   "k": "The sensor or its lead.",
+   "f": "A technician replaces the sensor. The user uses timed cooking in the meantime."
+  },
+  "Atlant|ثلاجة|F5": {
+   "m": "The supply voltage is high, above 260 volts.",
+   "k": "A problem with the mains or the wiring.",
+   "f": "The user unplugs the fridge until the voltage settles and fits a voltage regulator. If the voltage is consistently high, an electrician is needed."
+  },
+  "TCL|ثلاجة|F5": {
+   "m": "Freezer temperature sensor fault.",
+   "k": "The sensor or its lead.",
+   "f": "A technician measures and replaces the sensor."
+  },
+  "Blue Star|تكييف|F5": {
+   "m": "Exchanger 1 liquid temperature sensor fault.",
+   "k": "The sensor or its lead.",
+   "f": "A technician measures and replaces the sensor."
+  },
+  "York|تكييف|F5": {
+   "m": "Outdoor fan speed fault, on the DC models.",
+   "k": "The motor, or jammed blades.",
+   "f": "The user cleans the blades. If the code returns, a technician is needed."
+  },
+  "PEL|تكييف|F5": {
+   "m": "The compressor head sensor has failed.",
+   "k": "The sensor or its lead.",
+   "f": "The sensor and its lead need checking."
+  },
+  "White Point|غسالة ملابس|E6": {
+   "m": "The water level is higher than normal.",
+   "k": "The inlet valve, the level switch, or the hose from the level switch is loose.",
+   "f": "Check the inlet valve, the level switch and the hose between it and the drum."
+  },
+  "Elba|غسالة ملابس|E6": {
+   "m": "Heating problem, which conflicts with the programme.",
+   "k": "The heater or the sensor.",
+   "f": "Check the heater and the sensor."
+  },
+  "Unionaire|غسالة ملابس|E6": {
+   "m": "Level sensor fault.",
+   "k": "The level hose is blocked or disconnected, or the sensor itself has failed.",
+   "f": "Check the level hose first and clean it; if it is clear, the sensor needs replacing."
   }
  }
 }
