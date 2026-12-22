@@ -725,6 +725,156 @@
    "m": "The upper element is on when it should be off, because the dynamic heater relay has welded.",
    "k": "A welded relay, or moisture on J4.",
    "f": "Check J4 and any moisture, measure the elements and the wiring, and replace the board."
+  },
+  "Electrolux|غسالة أطباق|E4": {
+   "m": "Flooding: something is leaking, or the water will not drain.",
+   "k": "A leak from a part inside the machine, or a blockage in the drain.",
+   "f": "Close the water tap straight away, take any water out of the base before running it again, and call service."
+  },
+  "Frigidaire|غسالة ملابس|E4": {
+   "m": "Unbalanced load, on a top-load model.",
+   "k": "The clothes have gathered on one side, the load is too big, or the machine is not level.",
+   "f": "Spread the clothes, reduce the load, level the machine's feet with a spirit level, and try the spin again."
+  },
+  "Tornado|غسالة ملابس|E1": {
+   "m": "Drain failure: the water level has not reached the reset level within 15 minutes.",
+   "k": "A blockage in the drain, a drain hose that is too high, or a weak pump.",
+   "f": "Check the drain hose, the filter and the pump."
+  },
+  "Godrej|غسالة ملابس|E2": {
+   "m": "The water has not drained 10 minutes after draining started.",
+   "k": "The drain hose is kinked, blocked, or fitted too high, or the pump has failed.",
+   "f": "Set the drain hose correctly and clean it; if it is clear, check the pump."
+  },
+  "Gree|تكييف|E1": {
+   "m": "High pressure protection.",
+   "k": "A dirty outdoor coil, blocked airflow, too much refrigerant, or a weak outdoor fan.",
+   "f": "The user cleans the coil and clears anything blocking the unit. If the code returns, a technician measures the pressure."
+  },
+  "Smeg|غسالة أطباق|E2": {
+   "m": "Safety limit: the water level limiter inside the machine has triggered.",
+   "k": "Too much water, or a stuck float or level sensor.",
+   "f": "Stop the programme and switch the machine off, switch it on and start again. If the code returns, it needs service."
+  },
+  "Teka|غسالة أطباق|E2": {
+   "m": "Safety limit: the water level limiter inside the machine has triggered.",
+   "k": "Too much water, or a stuck float or level sensor.",
+   "f": "Stop the programme and switch the machine off, switch it on and start again. If the code returns, it needs service."
+  },
+  "Godrej|غسالة ملابس|E1": {
+   "m": "No water reached the drum within 15 minutes.",
+   "k": "The tap is closed or the pressure is low, the inlet filter is blocked, or the inlet valve has failed.",
+   "f": "Open the tap, check that water is running, clean the inlet filter and check the valve."
+  },
+  "Siemens|ثلاجة|E2": {
+   "m": "The freezer has not reached the set temperature, because the freezer temperature sensor has failed.",
+   "k": "The freezer sensor or its wire, and sometimes ice on the evaporator.",
+   "f": "A technician measures and replaces the sensor, and clears the ice if there is any."
+  },
+  "Hisense|تكييف|E2": {
+   "m": "The evaporator pipe temperature is above 63C, which is an overload in heating.",
+   "k": "Weak airflow, blocked filters, or the wrong refrigerant.",
+   "f": "The user cleans the filters and tries again. If the code returns, a technician measures the refrigerant."
+  },
+  "Kelvinator|تكييف|E2": {
+   "m": "Freeze protection, shown as a status code.",
+   "k": "Blocked filters, low refrigerant, a blockage in the circuit, or a weak evaporator fan.",
+   "f": "The user cleans the filters and checks the fan. If the code returns, a technician measures the refrigerant."
+  },
+  "Danby|غسالة ملابس|E4": {
+   "m": "Unbalanced load in the portable machine.",
+   "k": "The clothes have gathered on one side, the load is too big, or the machine is not level.",
+   "f": "Spread the clothes, reduce the load, level the machine's feet with a spirit level, and try the spin again."
+  },
+  "Hisense|غسالة أطباق|E1": {
+   "m": "Door open: the machine stopped because the door was opened while it was running.",
+   "k": "The door was opened during the programme, or is not shut properly.",
+   "f": "Shut the door properly and press Start again; the programme carries on from where it stopped."
+  },
+  "Hisense|غسالة أطباق|E2": {
+   "m": "Water fill problem.",
+   "k": "The tap is closed, the inlet hose is kinked or blocked, the tap filter is blocked, or the pressure is low.",
+   "f": "Open the tap, straighten the hose, clean the tap filter and check that water is running."
+  },
+  "Godrej|غسالة ملابس|E4": {
+   "m": "Unbalanced load: the machine tried twice to spread the clothes and failed on the third attempt.",
+   "k": "The clothes have gathered on one side, the machine is not level, or the load is the wrong size.",
+   "f": "Spread the clothes and level the machine's feet, then run a spin on its own."
+  },
+  "Hisense|غسالة ملابس|E4": {
+   "m": "Unbalanced load error: the load is not even in the drum.",
+   "k": "The clothes have gathered on one side, the load is too big, or the machine is not level.",
+   "f": "Spread the clothes, reduce the load, level the machine's feet with a spirit level, and try the spin again."
+  },
+  "Amica|غسالة أطباق|E2": {
+   "m": "Water fill fault.",
+   "k": "The tap is closed, the inlet filter is blocked, or the pressure is low.",
+   "f": "Check the tap, the filter and the hose before calling service; the Amica manual says to try its troubleshooting steps first."
+  },
+  "Danby|غسالة ملابس|E2": {
+   "m": "Water level error in the portable machine.",
+   "k": "The level sensor hose is blocked or disconnected, or the sensor itself has failed.",
+   "f": "Check the sensor hose and clean it; if it is clear, the sensor needs calibrating or replacing by a technician."
+  },
+  "Kelvinator|تكييف|E4": {
+   "m": "Compressor discharge overheat protection.",
+   "k": "Blocked airflow over the outdoor coil, or a weak outdoor unit fan.",
+   "f": "The user clears anything blocking the outdoor unit and cleans the coil. If the code returns, a technician measures the pressure."
+  },
+  "Unionaire|غسالة ملابس|E4": {
+   "m": "Water fill fault.",
+   "k": "The tap is not fully open, the inlet filter is blocked, or the inlet valve has failed.",
+   "f": "Open the tap fully, take the hose off and clean the mesh filter, and if water is running and the code stays, it is the valve."
+  },
+  "Whirlpool|غسالة ملابس|F15": {
+   "m": "The machine's electrical connections need checking.",
+   "k": "The control board, its connections, or the programme settings.",
+   "f": "Unplug it for a minute and start again, and check the connections; if the code returns, the board needs programming or replacing by a technician."
+  },
+  "Hitachi|غسالة ملابس|E4": {
+   "m": "Unbalanced load error: an unbalanced load was detected during the spin.",
+   "k": "The clothes have gathered on one side, the load is too big, or the machine is not level.",
+   "f": "Spread the clothes, reduce the load, level the machine's feet with a spirit level, and try the spin again."
+  },
+  "Toshiba|غسالة أطباق|E1": {
+   "m": "Filling is taking a long time: the machine is not filling as fast as it should.",
+   "k": "The flow meter, the drain valve or the pump need checking.",
+   "f": "Open the tap and check that water is running and the hose is not kinked. If the code stays, it needs service."
+  },
+  "ASKO|مجفف ملابس|E4": {
+   "m": "A message asking for the filters to be cleaned, or for service to be called.",
+   "k": "The table lists a control unit fault and asks for the filters to be cleaned; the code alone does not prove the filter is blocked.",
+   "f": "Clean the filters as the manual says. If the code stays, call service."
+  },
+  "Beko|غسالة ملابس|E4": {
+   "m": "Twenty minutes after the water was taken in, the machine has still not reached the correct water level.",
+   "k": "No water or low pressure, a kinked inlet hose, or a failed inlet valve.",
+   "f": "Check that the tap is open, the hose is not kinked and the filter is clean; if it continues, call service."
+  },
+  "Liebherr|ثلاجة|E1": {
+   "m": "Temperature sensor faulty; on other models, the water inlet time for the ice maker is too short.",
+   "k": "The sensor or its lead, or the water inlet valve or filter for the ice maker.",
+   "f": "A technician measures the sensor first; if it is fine, the water valve and its filter need checking."
+  },
+  "Samsung|غسالة ملابس|E2": {
+   "m": "Stuck button fault: the button board thinks a button is pressed and held.",
+   "k": "A stuck or failed button, or water or dirt on the board.",
+   "f": "Unplug the machine, then press each button on its own and work it from every side. If a button has failed or the code returns, it needs service."
+  },
+  "Siemens|ثلاجة|E4": {
+   "m": "The fridge or freezer temperature swings and defrosting is irregular, because the evaporator temperature sensor has failed.",
+   "k": "The evaporator sensor, or ice built up on it.",
+   "f": "A technician measures and replaces the sensor, and does a full defrost if the evaporator is iced up."
+  },
+  "Sharp|غسالة ملابس|E1": {
+   "m": "After 15 minutes of draining, the water level has still not reached the required point.",
+   "k": "A blockage in the drain, or the drain hose is too high.",
+   "f": "Open the lid and go through the operating and common-fault sections of the manual, then close the lid and clear the alarm."
+  },
+  "Ballu|تكييف|E4": {
+   "m": "A fault in the indoor unit sensor circuit or in the drain, and which one depends on the serial number.",
+   "k": "The indoor sensor, the drain pan, or the lead.",
+   "f": "The user checks that no water is standing and no hose is blocked. If the code stays, a technician checks the sensor."
   }
  }
 }
