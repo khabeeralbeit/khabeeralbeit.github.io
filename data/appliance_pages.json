@@ -1,6 +1,14 @@
 [
  {
   "lang": "ar",
+  "dev": "صاروخ",
+  "name": "صاروخ",
+  "slug": "صاروخ",
+  "rows": 10,
+  "brands": 2
+ },
+ {
+  "lang": "ar",
   "dev": "شنيور",
   "name": "شنيور",
   "slug": "شنيور",
@@ -214,6 +222,14 @@
   "slug": "تكييف-سبليت",
   "rows": 374,
   "brands": 19
+ },
+ {
+  "lang": "en",
+  "dev": "صاروخ",
+  "name": "angle grinder",
+  "slug": "angle-grinder",
+  "rows": 10,
+  "brands": 2
  },
  {
   "lang": "en",
@@ -433,6 +449,14 @@
  },
  {
   "lang": "es",
+  "dev": "صاروخ",
+  "name": "Amoladora angular",
+  "slug": "angle-grinder",
+  "rows": 10,
+  "brands": 2
+ },
+ {
+  "lang": "es",
   "dev": "شنيور",
   "name": "Taladro",
   "slug": "drill",
@@ -646,6 +670,14 @@
   "slug": "split-air-conditioner",
   "rows": 374,
   "brands": 19
+ },
+ {
+  "lang": "tr",
+  "dev": "صاروخ",
+  "name": "Avuç taşlama",
+  "slug": "angle-grinder",
+  "rows": 10,
+  "brands": 2
  },
  {
   "lang": "tr",
@@ -865,6 +897,14 @@
  },
  {
   "lang": "ur",
+  "dev": "صاروخ",
+  "name": "اینڈل گرائنڈر",
+  "slug": "angle-grinder",
+  "rows": 10,
+  "brands": 2
+ },
+ {
+  "lang": "ur",
   "dev": "شنيور",
   "name": "ڈرل",
   "slug": "drill",
@@ -1078,6 +1118,14 @@
   "slug": "split-air-conditioner",
   "rows": 374,
   "brands": 19
+ },
+ {
+  "lang": "hi",
+  "dev": "صاروخ",
+  "name": "एंगल ग्राइंडर",
+  "slug": "angle-grinder",
+  "rows": 10,
+  "brands": 2
  },
  {
   "lang": "hi",
