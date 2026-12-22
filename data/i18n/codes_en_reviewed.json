@@ -1135,6 +1135,181 @@
    "m": "The machine takes more than 30 minutes to fill; the error clears by itself once filling finishes.",
    "k": "The tap is not fully open, the water pressure is low, the inlet hose is kinked, the valve filter is blocked, or the inlet valve has failed.",
    "f": "Open the tap fully, straighten the hose, clean the mesh filter at the valve inlet, and if water is arriving and the code stays, it is the valve or the level sensor."
+  },
+  "LG|ميكروويف|E2": {
+   "m": "The humidity sensor reading is abnormal, outside its range.",
+   "k": "The sensor is dirty or has failed, or the board is reading it wrong.",
+   "f": "Clean and check the sensor; if the reading is still wrong, it needs replacing."
+  },
+  "Haier|ميكروويف|E2": {
+   "m": "The temperature sensor inside the cavity has failed, so the machine heats wrongly or will not start.",
+   "k": "The sensor is reading out of range, its wire is broken, or its resistance has drifted with heat.",
+   "f": "A technician measures the sensor resistance at room temperature, compares it with the standard value, and replaces it if it is out of range."
+  },
+  "LG|ميكروويف|E4": {
+   "m": "The magnetron is overheating, or the thermal cutout has opened.",
+   "k": "Running it empty, a weak fan, or blocked vents.",
+   "f": "Unplug it and let it cool, then check the fan, the vents and the thermal cutout."
+  },
+  "Haier|ميكروويف|E4": {
+   "m": "The humidity or steam sensor used by the automatic cooking programmes has failed.",
+   "k": "The sensor is coated with steam and grease, or its connection has failed.",
+   "f": "A technician cleans or replaces the sensor. The user can use the normal timed programmes in the meantime instead of the automatic ones."
+  },
+  "Midea|ميكروويف|E4": {
+   "m": "Communication fault on the control board, or in its EEPROM.",
+   "k": "The control board or its memory, usually after a power surge.",
+   "f": "Unplug it for five minutes and restart; if the code returns, the board needs replacing."
+  },
+  "LG|ميكروويف|E1": {
+   "m": "The humidity sensor is open, or its circuit is broken.",
+   "k": "The sensor, or its wire to the control board.",
+   "f": "Check the sensor and its connection; if it is open, it needs replacing."
+  },
+  "Samsung|ميكروويف|E1": {
+   "m": "The internal supply frequency is not 50 Hz.",
+   "k": "The main board, or the supply frequency.",
+   "f": "Check that the supply frequency is 50 Hz; if it is, the board needs replacing."
+  },
+  "Haier|ميكروويف|E1": {
+   "m": "Door switch circuit fault, so the machine will not start, or stops as soon as it starts.",
+   "k": "One of the door switches, usually the monitor switch, is not closing, or its wire is disconnected.",
+   "f": "A technician measures all three switches for continuity and replaces the failed one. Do not try to run the machine with the door open or with a failed switch, because that is a radiation risk."
+  },
+  "Midea|ميكروويف|E1": {
+   "m": "Door switch or interlock fault.",
+   "k": "A door switch is not reporting that it is closed, or the door latch is broken.",
+   "f": "Check the switches, usually three, and the door latch; do not run the machine with a failed door switch."
+  },
+  "Daewoo|ميكروويف|E1": {
+   "m": "Door interlock switch fault.",
+   "k": "The door switch or its latch.",
+   "f": "Check the switches and the latch, and do not run the machine while it is faulty."
+  },
+  "Tornado|غسالة ملابس|E3": {
+   "m": "Vibration and balance sensor (MEMS) fault.",
+   "k": "The sensor has failed, or is not fitted properly in its place.",
+   "f": "Technician job: the sensor needs checking and refitting or replacing, and this code is not something to fix at home."
+  },
+  "White Point|غسالة ملابس|E3": {
+   "m": "Door fault.",
+   "k": "The door is not shut properly, the door lock has failed, or there is a problem with the lock wiring.",
+   "f": "Check that the door is shut properly; if it is shut and the code stays, the wiring or the lock needs checking."
+  },
+  "Fresh|غسالة ملابس|E3": {
+   "m": "The machine is not balanced, or the door safety switch is cutting out during the cycle.",
+   "k": "The load has gathered on one side, the machine is standing on a sloping floor, or the balance sensor or door switch has failed.",
+   "f": "Spread the clothes in the drum, level the machine's feet with a spirit level, and run a spin cycle on its own. If the code returns, the sensor or the switch needs replacing."
+  },
+  "Fresh|تكييف|E3": {
+   "m": "Compressor low pressure protection.",
+   "k": "The refrigerant pressure is low, or the pressure switch has cut the compressor.",
+   "f": "Check the refrigerant pressure and the protection circuit before restarting."
+  },
+  "Elba|غسالة ملابس|E3": {
+   "m": "The door is not shut, which conflicts with the programme.",
+   "k": "The door lock or the door seal.",
+   "f": "Check the door lock and the seal."
+  },
+  "Elba|غسالة أطباق|E3": {
+   "m": "The water is not reaching the required temperature.",
+   "k": "A fault in the heating element.",
+   "f": "Service job: the heater and its circuit need checking."
+  },
+  "Unionaire|غسالة ملابس|E3": {
+   "m": "The machine is unbalanced during the spin, or the door switch is reading wrong.",
+   "k": "The clothes have gathered on one side or the machine is not level, or the door or lid switch has failed.",
+   "f": "Spread the clothes, level the machine's feet and try the spin. If the code returns with a balanced load, the door switch needs checking."
+  },
+  "Beko|غسالة ملابس|E3": {
+   "m": "The spin is unbalanced.",
+   "k": "The clothes are not spread evenly in the drum.",
+   "f": "Open the lid, spread the clothes evenly, close it and clear the alarm."
+  },
+  "Beko|ثلاجة|E3": {
+   "m": "The fridge compartment air sensor is not working, so the fridge temperature is no longer controlled.",
+   "k": "The sensor, its connection, or the air duct it reads from is blocked.",
+   "f": "A technician measures the sensor and replaces it. The user checks that no food is blocking the air vents inside the fridge."
+  },
+  "LG|ميكروويف|E3": {
+   "m": "Cavity temperature sensor fault, from overheating or an open circuit.",
+   "k": "The sensor, or the cooling fan not running.",
+   "f": "Check the temperature sensor, the fan and the vents, and do not use it before it is repaired."
+  },
+  "Samsung|غسالة ملابس|E3": {
+   "m": "Motor fault.",
+   "k": "A fault in the motor or the motor driver.",
+   "f": "Switch it off for two to three minutes, switch it on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|ميكروويف|E3": {
+   "m": "Overheating inside the cavity, from running it empty or with a very small load, blocked ventilation, or a failed vent fan.",
+   "k": "Running it empty, blocked ventilation, or the vent fan.",
+   "f": "Clear anything blocking the ventilation and try again; if the code returns, the thermistor or the fan needs replacing."
+  },
+  "Bosch|غسالة ملابس|E3": {
+   "m": "The lid is open.",
+   "k": "The lid was open during the programme.",
+   "f": "Close the lid, press Start, and take out any clothes that are caught."
+  },
+  "Bosch|سطح طبخ|E3": {
+   "m": "Software safety error.",
+   "k": "It is not tied to a failed part.",
+   "f": "Reset the appliance from the power supply."
+  },
+  "Bosch|تكييف|E3": {
+   "m": "The indoor fan speed has gone outside its normal range, so the fan is not controlled.",
+   "k": "The fan motor, its run capacitor, the speed sensor (Hall) or the board.",
+   "f": "A technician measures the fan windings and the speed sensor and replaces what has failed."
+  },
+  "Siemens|سطح طبخ|E3": {
+   "m": "Software safety error.",
+   "k": "It is not tied to a failed part.",
+   "f": "Reset the appliance from the power supply."
+  },
+  "Siemens|ثلاجة|E3": {
+   "m": "The fridge runs constantly, or switches on and off strangely, and the temperature is not controlled, because the ambient temperature sensor has failed.",
+   "k": "The ambient sensor, usually underneath the appliance or in the board, or its connection.",
+   "f": "A technician replaces the sensor. The user keeps the appliance away from heat sources and 10 cm from the wall."
+  },
+  "Zanussi|غسالة ملابس|E3": {
+   "m": "The machine cannot spin.",
+   "k": "An unbalanced load or an open door, or the door lock or the control board.",
+   "f": "Check that the machine is level, the clothes are spread and the door is shut, then check the lock and the board."
+  },
+  "Whirlpool|مجفف ملابس|E3": {
+   "m": "The button board and the software do not match, and the code only appears in test mode.",
+   "k": "The button board or the main board.",
+   "f": "Check the part numbers of the board and the button board, and test the buttons."
+  },
+  "Haier|غسالة ملابس|E3": {
+   "m": "Spin fault on the US portable models, or unbalance on the Australian top-load models.",
+   "k": "The clothes have gathered on one side, the load is too big, or the machine is not level.",
+   "f": "Spread the clothes, reduce the load, level the machine's feet with a spirit level, and try the spin again."
+  },
+  "Haier|ميكروويف|E3": {
+   "m": "The magnetron is overheating or the protection thermostat has opened, so the machine stops mid-heat.",
+   "k": "The cooling fan is not running or the air path is blocked, or the thermal thermostat has opened.",
+   "f": "The user switches it off for 10 minutes and clears anything blocking the vents. If the code returns, a technician measures the fan and the thermostat."
+  },
+  "Haier|غسالة أطباق|E3": {
+   "m": "The water is not reaching the right level, because the end of the drain hose is too low and water is being siphoned out during the wash.",
+   "k": "The end of the drain hose is less than 40 cm from the floor, or is sitting in water.",
+   "f": "The user raises the end of the hose to between 40 and 100 cm above the floor and keeps it out of water. This is the most common cause of this code."
+  },
+  "Midea|ثلاجة|E3": {
+   "m": "Temperature sensor fault in the variable compartment.",
+   "k": "The sensor or its connection.",
+   "f": "Check the connections and the sensor resistance, and replace it if the reading is wrong."
+  },
+  "Midea|غسالة أطباق|E3": {
+   "m": "Heating took longer than it should.",
+   "k": "The heater or the thermistor.",
+   "f": "The heater needs checking."
+  },
+  "Midea|غسالة ملابس|E3": {
+   "m": "The lid is open, or the machine is not level.",
+   "k": "The door or lid is not shut all the way or clothes are caught in it, or the lock or door switch has failed.",
+   "f": "Shut the door firmly until you hear the click and take any clothes out of the seal; if the code returns with the door shut, the lock or the switch needs replacing."
   }
  }
 }
