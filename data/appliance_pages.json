@@ -164,8 +164,8 @@
   "dev": "مجفف ملابس",
   "name": "مجفف ملابس",
   "slug": "مجفف-ملابس",
-  "rows": 88,
-  "brands": 7
+  "rows": 93,
+  "brands": 8
  },
  {
   "lang": "ar",
@@ -372,8 +372,8 @@
   "dev": "مجفف ملابس",
   "name": "tumble dryer",
   "slug": "tumble-dryer",
-  "rows": 88,
-  "brands": 7
+  "rows": 93,
+  "brands": 8
  },
  {
   "lang": "en",
@@ -580,8 +580,8 @@
   "dev": "مجفف ملابس",
   "name": "Secadora",
   "slug": "tumble-dryer",
-  "rows": 88,
-  "brands": 7
+  "rows": 93,
+  "brands": 8
  },
  {
   "lang": "es",
@@ -788,8 +788,8 @@
   "dev": "مجفف ملابس",
   "name": "Kurutma makinesi",
   "slug": "tumble-dryer",
-  "rows": 88,
-  "brands": 7
+  "rows": 93,
+  "brands": 8
  },
  {
   "lang": "tr",
@@ -996,8 +996,8 @@
   "dev": "مجفف ملابس",
   "name": "ٹمبل ڈرائر",
   "slug": "tumble-dryer",
-  "rows": 88,
-  "brands": 7
+  "rows": 93,
+  "brands": 8
  },
  {
   "lang": "ur",
@@ -1204,8 +1204,8 @@
   "dev": "مجفف ملابس",
   "name": "टम्बल ड्रायर",
   "slug": "tumble-dryer",
-  "rows": 88,
-  "brands": 7
+  "rows": 93,
+  "brands": 8
  },
  {
   "lang": "hi",
