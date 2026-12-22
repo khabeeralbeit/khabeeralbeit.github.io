@@ -1,0 +1,12 @@
+{
+ "enabled": false,
+ "note": "لما تحط إعدادات مشروع Firebase الحقيقي هنا وتخلي enabled=true، قسم التعليقات هيظهر في صفحة كل كود. لحد ساعتها القسم مش بيظهر خالص.",
+ "firebase": {
+  "apiKey": "",
+  "authDomain": "",
+  "projectId": "",
+  "storageBucket": "",
+  "messagingSenderId": "",
+  "appId": ""
+ }
+}

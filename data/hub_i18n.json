@@ -1,0 +1,394 @@
+{
+ "ماكينة حلاقة": {
+  "en": "hair clipper",
+  "es": "cortapelos",
+  "tr": "saç kesme makinesi",
+  "ur": "ہیئر کلپر",
+  "hi": "हेयर क्लिपर"
+ },
+ "صاروخ": {
+  "en": "angle grinder",
+  "es": "amoladora angular",
+  "tr": "avuç taşlama",
+  "ur": "اینگل گرائنڈر",
+  "hi": "एंगल ग्राइंडर"
+ },
+ "شنيور": {
+  "en": "drill",
+  "es": "taladro",
+  "tr": "matkap",
+  "ur": "ڈرل",
+  "hi": "ड्रिल"
+ },
+ "مكواة الشعر": {
+  "en": "hair straightener",
+  "es": "plancha de pelo",
+  "tr": "saç düzleştirici",
+  "ur": "ہیئر سٹریٹنر",
+  "hi": "हेयर स्ट्रेटनर"
+ },
+ "مكنسة كهربائية": {
+  "en": "vacuum cleaner",
+  "es": "aspiradora",
+  "tr": "elektrik süpürgesi",
+  "ur": "ویکیوم کلینر",
+  "hi": "वैक्यूम क्लीनर"
+ },
+ "قلاية هوائية": {
+  "en": "air fryer",
+  "es": "freidora de aire",
+  "tr": "hava fritözü",
+  "ur": "ایئر فریئر",
+  "hi": "एयर फ़्रायर"
+ },
+ "مكواة بخار": {
+  "en": "steam iron",
+  "es": "plancha de vapor",
+  "tr": "buharlı ütü",
+  "ur": "سٹیم آئرن",
+  "hi": "स्टीम आयरन"
+ },
+ "منقّي هواء": {
+  "en": "air purifier",
+  "es": "purificador de aire",
+  "tr": "hava temizleyici",
+  "ur": "ایئر پیوریفائر",
+  "hi": "एयर प्यूरीफायर"
+ },
+ "تلفزيون": {
+  "en": "TV",
+  "es": "televisor",
+  "tr": "TV",
+  "ur": "ٹی وی",
+  "hi": "टीवी"
+ },
+ "غلاية مية": {
+  "en": "electric kettle",
+  "es": "hervidor eléctrico",
+  "tr": "elektrikli su ısıtıcısı",
+  "ur": "الیکٹرک کیتلی",
+  "hi": "बिजली की केतली"
+ },
+ "خلاط": {
+  "en": "blender",
+  "es": "licuadora",
+  "tr": "blender",
+  "ur": "بلینڈر",
+  "hi": "ब्लेंडर"
+ },
+ "هاند بلندر": {
+  "en": "hand blender",
+  "es": "batidora de mano",
+  "tr": "el blenderı",
+  "ur": "ہینڈ بلینڈر",
+  "hi": "हैंड ब्लेंडर"
+ },
+ "مروحة عمودية": {
+  "en": "tower fan",
+  "es": "ventilador de torre",
+  "tr": "kule fanı",
+  "ur": "ٹاور پرستار",
+  "hi": "टावर पंखा"
+ },
+ "ماكينة إسبريسو": {
+  "en": "espresso machine",
+  "es": "máquina de café expreso",
+  "tr": "espresso makinesi",
+  "ur": "یسپریسو مشین",
+  "hi": "एस्प्रेसो मशीन"
+ },
+ "توتستر": {
+  "en": "toaster",
+  "es": "tostadora",
+  "tr": "tost makinesi",
+  "ur": "ٹوسٹر",
+  "hi": "टोअस्टर"
+ },
+ "محضّر طعام": {
+  "en": "food processor",
+  "es": "procesador de alimentos",
+  "tr": "mutfak robotu",
+  "ur": "فوڈ پروسیسر",
+  "hi": "फूड प्रोसेसर"
+ },
+ "عصّارة": {
+  "en": "juicer",
+  "es": "exprimidor",
+  "tr": "meyve sıkacağı",
+  "ur": "جوسر",
+  "hi": "जूसर"
+ },
+ "مكبس بخار": {
+  "en": "garment steamer",
+  "es": "vaporizador de ropa",
+  "tr": "giysi buharlayıcı",
+  "ur": "لباس سٹیمر",
+  "hi": "गारमेंट स्टीमर"
+ },
+ "مرطّب هواء": {
+  "en": "humidifier",
+  "es": "humidificador",
+  "tr": "nemlendirici",
+  "ur": "ہیومیڈیفائر",
+  "hi": "ह्यूमिडिफायर"
+ },
+ "ماكينة خياطة": {
+  "en": "sewing machine",
+  "es": "máquina de coser",
+  "tr": "dikiş makinesi",
+  "ur": "سلائی مشین",
+  "hi": "सिलाई मशीन"
+ },
+ "رسيفر": {
+  "en": "satellite receiver",
+  "es": "receptor de satélite",
+  "tr": "uydu alıcısı",
+  "ur": "سیٹلائٹ وصول کنندہ",
+  "hi": "उपग्रह रिसीवर"
+ },
+ "صانعة ساندويتش": {
+  "en": "sandwich maker",
+  "es": "sandwichera",
+  "tr": "sandviç makinesi",
+  "ur": "سینڈوچ میکر",
+  "hi": "सैंडविच मेकर"
+ },
+ "مكنسة روبوت": {
+  "en": "robot vacuum",
+  "es": "robot aspirador",
+  "tr": "robot süpürge",
+  "ur": "روبوٹ ویکیوم",
+  "hi": "रोबोट वैक्यूम"
+ },
+ "شواية كهربائية": {
+  "en": "electric grill",
+  "es": "parrilla eléctrica",
+  "tr": "elektrikli ızgara",
+  "ur": "الیکٹرک گرل",
+  "hi": "इलेक्ट्रिक ग्रिल"
+ },
+ "سيشوار": {
+  "en": "hair dryer",
+  "es": "secador de pelo",
+  "tr": "saç kurutma makinesi",
+  "ur": "ہیئر ڈرائر",
+  "hi": "हेयर ड्रायर"
+ },
+ "ميكروويف": {
+  "en": "microwave",
+  "es": "microondas",
+  "tr": "mikrodalga",
+  "ur": "مائکروویو",
+  "hi": "माइक्रोवेव"
+ },
+ "فرن بلت إن": {
+  "en": "built-in oven",
+  "es": "horno empotrado",
+  "tr": "ankastre fırın",
+  "ur": "بلٹ اِن اوون",
+  "hi": "बिल्ट-इन ओवन"
+ },
+ "شفاط مطبخ": {
+  "en": "cooker hood",
+  "es": "campana extractora",
+  "tr": "davlumbaz",
+  "ur": "کچن ہڈ",
+  "hi": "किचन हुड"
+ },
+ "سخان مياه كهربائي": {
+  "en": "electric water heater",
+  "es": "termo eléctrico",
+  "tr": "elektrikli termosifon",
+  "ur": "الیکٹرک واٹر ہیٹر",
+  "hi": "इलेक्ट्रिक वॉटर हीटर"
+ },
+ "ماكينة حلاقة ذقن": {
+  "en": "shaver",
+  "es": "maquinilla de afeitar",
+  "tr": "tıraş makinesi",
+  "ur": "شیور",
+  "hi": "रेज़र"
+ },
+ "ماكينة إزالة الشعر": {
+  "en": "epilator",
+  "es": "depilador",
+  "tr": "epilatör",
+  "ur": "ایپلیٹر",
+  "hi": "एपिलेटर"
+ },
+ "سخان مياه غاز": {
+  "en": "gas water heater",
+  "es": "calentador de agua a gas",
+  "tr": "gazlı termosifon",
+  "ur": "گیس واٹر ہیٹر",
+  "hi": "गैस वॉटर हीटर"
+ },
+ "موزّع مياه": {
+  "en": "water dispenser",
+  "es": "dispensador de agua",
+  "tr": "su sebili",
+  "ur": "واٹر ڈسپنسر",
+  "hi": "वॉटर डिस्पेंसर"
+ },
+ "مشاية كهربائية": {
+  "en": "treadmill",
+  "es": "cinta de correr",
+  "tr": "koşu bandı",
+  "ur": "ٹریڈمل",
+  "hi": "ट्रेडमिल"
+ },
+ "مجفّف هواء": {
+  "en": "dehumidifier",
+  "es": "deshumidificador",
+  "tr": "nem giderici",
+  "ur": "ڈی ہیومیڈیفائر",
+  "hi": "डीह्यूमिडिफायर"
+ },
+ "مروحة سقف": {
+  "en": "ceiling fan",
+  "es": "ventilador de techo",
+  "tr": "tavan vantilatörü",
+  "ur": "چھت کا پنکھا",
+  "hi": "सीलिंग फैन"
+ },
+ "مضرب يدوي": {
+  "en": "hand mixer",
+  "es": "batidora de mano",
+  "tr": "el mikseri",
+  "ur": "ہینڈ مکسر",
+  "hi": "हैंड मिक्सर"
+ },
+ "سطح بلت إن": {
+  "en": "gas hob",
+  "es": "encimera de gas",
+  "tr": "gazlı ocak",
+  "ur": "گیس ہوب",
+  "hi": "गैस हॉब"
+ },
+ "دفاية كهربائية": {
+  "en": "electric heater",
+  "es": "calentador eléctrico",
+  "tr": "elektrikli ısıtıcı",
+  "ur": "الیکٹرک ہیٹر",
+  "hi": "इलेक्ट्रिक हीटर"
+ },
+ "مكواة عادية": {
+  "en": "dry iron",
+  "es": "plancha seca",
+  "tr": "kuru ütü",
+  "ur": "ڈرائی آئرن",
+  "hi": "ड्राई आयरन"
+ },
+ "ريسيفر أندرويد": {
+  "en": "android tv box",
+  "es": "caja de televisión android",
+  "tr": "android tv kutusu",
+  "ur": "اینڈرائیڈ ٹی وی باکس",
+  "hi": "एंड्रॉइड टीवी बॉक्स"
+ },
+ "غسالة": {
+  "en": "washing machine",
+  "es": "lavadora",
+  "tr": "çamaşır makinesi",
+  "ur": "واشنگ مشین",
+  "hi": "वॉशिंग मशीन"
+ },
+ "غسالة أطباق": {
+  "en": "dishwasher",
+  "es": "lavavajillas",
+  "tr": "bulaşık makinesi",
+  "ur": "ڈش واشر",
+  "hi": "डिशवॉशर"
+ },
+ "ثلاجة": {
+  "en": "refrigerator",
+  "es": "refrigerador",
+  "tr": "buzdolabı",
+  "ur": "ریفریجریٹر",
+  "hi": "रेफ़्रिजरेटर"
+ },
+ "مجفف ملابس": {
+  "en": "tumble dryer",
+  "es": "secadora",
+  "tr": "çamaşır kurutma makinesi",
+  "ur": "ٹمبل ڈرائر",
+  "hi": "टंबल ड्रायर"
+ },
+ "تكييف": {
+  "en": "air conditioner",
+  "es": "acondicionador de aire",
+  "tr": "klima",
+  "ur": "ایئر کنڈیشنر",
+  "hi": "एयर कंडीशनर"
+ },
+ "بوتاجاز": {
+  "en": "gas cooker",
+  "es": "cocina de gas",
+  "tr": "gazlı ocak",
+  "ur": "گیس ککر",
+  "hi": "गैस कुकर"
+ },
+ "مضخة مياه": {
+  "en": "water pump",
+  "es": "bomba de agua",
+  "tr": "su pompası",
+  "ur": "پانی کا پمپ",
+  "hi": "पानी का पम्प"
+ },
+ "فلتر مياه": {
+  "en": "water filter",
+  "es": "filtro de agua",
+  "tr": "su filtresi",
+  "ur": "واٹر فلٹر",
+  "hi": "वॉटर फ़िल्टर"
+ },
+ "ديب فريزر": {
+  "en": "chest freezer",
+  "es": "congelador horizontal",
+  "tr": "sandık tipi dondurucu",
+  "ur": "چیسٹ فریزر",
+  "hi": "चेस्ट फ़्रीज़र"
+ },
+ "فرن": {
+  "en": "oven",
+  "es": "horno",
+  "tr": "fırın",
+  "ur": "تندور",
+  "hi": "ओवन"
+ },
+ "تكييف سبليت": {
+  "en": "split air conditioner",
+  "es": "aire acondicionado split",
+  "tr": "split klima",
+  "ur": "سپلٹ ایئر کنڈیشنر",
+  "hi": "स्प्लिट एयर कंडीशनर"
+ },
+ "غسالة ملابس": {
+  "en": "washing machine",
+  "es": "lavadora",
+  "tr": "çamaşır makinesi",
+  "ur": "واشنگ مشین",
+  "hi": "वॉशिंग मशीन"
+ },
+ "سخان مياه": {
+  "en": "water heater",
+  "es": "calentador de agua",
+  "tr": "termosifon",
+  "ur": "واٹر ہیٹر",
+  "hi": "वॉटर हीटर"
+ },
+ "سطح طبخ": {
+  "en": "cooktop",
+  "es": "encimera",
+  "tr": "ocak",
+  "ur": "کک ٹاپ",
+  "hi": "कुकटॉप"
+ },
+ "غسالة ومجفف مدمجة": {
+  "en": "washer dryer",
+  "es": "lavadora secadora",
+  "tr": "çamaşır yıkama kurutma makinesi",
+  "ur": "واشنگ ڈرائر",
+  "hi": "वॉशर ड्रायर"
+ }
+}

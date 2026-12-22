@@ -1,0 +1,70 @@
+{
+ "note": "Domain map for the appliance index. A domain appears in the app only when it has rows; add an appliance name here and rows for it in the data to publish a new section.",
+ "domains": [
+  {
+   "id": "home",
+   "ar": "أجهزة منزلية",
+   "en": "Home appliances",
+   "apps": [
+    "غسالة ملابس",
+    "غسالة أطباق",
+    "مجفف ملابس",
+    "دراير",
+    "ثلاجة",
+    "فرن",
+    "ميكروويف",
+    "تكييف",
+    "تكييف سبليت",
+    "سطح طبخ",
+    "سخان مياه",
+    "سخان مية",
+    "غسالة ومجفف مدمجة"
+   ],
+   "rows": 2011
+  },
+  {
+   "id": "electronics",
+   "ar": "إلكترونيات",
+   "en": "Electronics",
+   "apps": [
+    "تلفزيون",
+    "رسيفر",
+    "جهاز صوت",
+    "ريسيفر"
+   ],
+   "rows": 0
+  },
+  {
+   "id": "mobile",
+   "ar": "موبايلات وتابلت",
+   "en": "Phones & tablets",
+   "apps": [
+    "موبايل",
+    "تابلت"
+   ],
+   "rows": 0
+  },
+  {
+   "id": "electric",
+   "ar": "كهرباء المنزل",
+   "en": "Home electrics",
+   "apps": [
+    "قاطع كهرباء",
+    "لوحة كهرباء",
+    "مفتاح",
+    "مأخذ"
+   ],
+   "rows": 0
+  },
+  {
+   "id": "computer",
+   "ar": "كمبيوتر ولابتوب",
+   "en": "Computers & laptops",
+   "apps": [
+    "لابتوب",
+    "كمبيوتر"
+   ],
+   "rows": 0
+  }
+ ]
+}
