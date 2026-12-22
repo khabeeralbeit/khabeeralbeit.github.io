@@ -19803,5 +19803,29 @@
    "There are no user-serviceable parts inside, so the brush or motor needs a technician."
   ],
   "src": "Worx (USA) — official user manual WX178LM, maintenance section"
+ },
+ "198452ac3e": {
+  "sym": "How do I fit the grinder's wheel and guard correctly?",
+  "cause": "Worx says the guard must be securely attached and positioned so the least amount of wheel is exposed towards the operator, and the wheel must be a type recommended for this tool.",
+  "steps": [
+   "Remove the battery or unplug the tool before doing anything to it; if you are working on wiring or electrical connections, switch off the main breaker first, and make sure the disc or bit has stopped before you touch it.",
+   "Remove the battery before fitting or changing the wheel.",
+   "Mount the guard securely and set it so the smallest possible area of the wheel faces you.",
+   "Press the spindle lock button, fit the wheel and flange, and tighten with the hex key.",
+   "Make sure the workpiece is firmly held or clamped before you start."
+  ],
+  "src": "Worx (USA) — official user manual WX741LM, wheel and guard fitting"
+ },
+ "9dc2c52786": {
+  "sym": "Can I grind with the side of a cutting disc, or use a cutting disc for roughing?",
+  "cause": "Worx forbids both: do not grind with the side of a cut-off wheel because side forces can shatter it, and never use a cutting disc for roughing. The flange must be undamaged and the right size and shape.",
+  "steps": [
+   "Remove the battery or unplug the tool before doing anything to it; if you are working on wiring or electrical connections, switch off the main breaker first, and make sure the disc or bit has stopped before you touch it.",
+   "Use a cut-off wheel for cutting only, and a grinding wheel for grinding.",
+   "Do not apply side pressure to a cut-off wheel; side forces can break it.",
+   "Check that the flange is undamaged and the correct size and shape for the wheel fitted.",
+   "If a wheel is cracked or damaged, throw it away and never use it again."
+  ],
+  "src": "Worx (USA) — official user manual WX741LM, wheel and guard fitting"
  }
 }

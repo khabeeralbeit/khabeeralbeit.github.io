@@ -19803,5 +19803,29 @@
    "İçinde kullanıcının onarabileceği parça yok; fırça veya motor teknisyen gerektirir."
   ],
   "src": "Worx (ABD) — resmî kullanım kılavuzu WX178LM, bakım bölümü"
+ },
+ "198452ac3e": {
+  "sym": "Taşlama makinesinin diskini ve muhafazasını doğru nasıl takarım?",
+  "cause": "Worx, muhafazanın sağlam takılması ve operatöre doğru diskin en az kısmı açıkta kalacak şekilde ayarlanması gerektiğini, diskin de bu alet için önerilen tipte olması gerektiğini söylüyor.",
+  "steps": [
+   "Alet üzerinde herhangi bir işlem yapmadan önce bataryayı çıkarın veya fişini çekin; kablolar ya da elektrik bağlantıları üzerinde çalışacaksanız önce ana şalteri kapatın ve dokunmadan önce diskin ya da ucun durduğundan emin olun.",
+   "Diski takmadan veya değiştirmeden önce bataryayı çıkarın.",
+   "Muhafazayı sağlam takın ve diskin mümkün olan en küçük bölümü size bakacak şekilde ayarlayın.",
+   "Mil kilitleme düğmesine basın, diski ve flanşı takın, alyan anahtarıyla sıkın.",
+   "Başlamadan önce iş parçasının sıkıca tutturulduğundan emin olun."
+  ],
+  "src": "Worx (ABD) — resmî kullanım kılavuzu WX741LM, disk ve muhafaza montajı"
+ },
+ "9dc2c52786": {
+  "sym": "Kesme diskinin yanıyla taşlama yapabilir miyim, ya da kesme diskini kaba taşlamada kullanabilir miyim?",
+  "cause": "Worx ikisini de yasaklıyor: kesme diskinin yanıyla taşlama yapmayın çünkü yan kuvvetler diski kırabilir, ve kesme diskini kaba taşlamada asla kullanmayın. Flanş hasarsız ve seçilen diske uygun boyut ve şekilde olmalı.",
+  "steps": [
+   "Alet üzerinde herhangi bir işlem yapmadan önce bataryayı çıkarın veya fişini çekin; kablolar ya da elektrik bağlantıları üzerinde çalışacaksanız önce ana şalteri kapatın ve dokunmadan önce diskin ya da ucun durduğundan emin olun.",
+   "Kesme diskini yalnızca kesmek için, taşlama diskini taşlamak için kullanın.",
+   "Kesme diskine yan baskı uygulamayın; yan kuvvetler diski kırabilir.",
+   "Flanşın hasarsız ve takılı diske uygun boyut ve şekilde olduğunu kontrol edin.",
+   "Disk çatlak veya hasarlıysa atın ve bir daha kullanmayın."
+  ],
+  "src": "Worx (ABD) — resmî kullanım kılavuzu WX741LM, disk ve muhafaza montajı"
  }
 }

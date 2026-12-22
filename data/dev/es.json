@@ -19801,5 +19801,29 @@
    "No hay piezas reparables por el usuario, así que la escobilla o el motor necesitan un técnico."
   ],
   "src": "Worx (EE. UU.) — manual de usuario oficial WX178LM, sección de mantenimiento"
+ },
+ "198452ac3e": {
+  "sym": "¿Cómo monto correctamente el disco y la protección de la amoladora?",
+  "cause": "Worx indica que la protección debe ir bien sujeta y colocada de modo que quede expuesta la menor parte posible del disco hacia el operador, y que el disco debe ser de un tipo recomendado para esta herramienta.",
+  "steps": [
+   "Quite la batería o desenchufe la herramienta antes de hacer cualquier cosa con ella; si va a trabajar en cables o conexiones eléctricas, corte primero el interruptor general, y asegúrese de que el disco o la broca se ha detenido antes de tocarla.",
+   "Quite la batería antes de montar o cambiar el disco.",
+   "Monte la protección firmemente y ajústela para que la menor superficie posible del disco quede hacia usted.",
+   "Pulse el botón de bloqueo del husillo, monte el disco y la brida, y apriete con la llave Allen.",
+   "Asegúrese de que la pieza esté bien sujeta o prensada antes de empezar."
+  ],
+  "src": "Worx (EE. UU.) — manual de usuario oficial WX741LM, montaje del disco y la protección"
+ },
+ "9dc2c52786": {
+  "sym": "¿Puedo amolar con el lado de un disco de corte, o usar un disco de corte para desbastar?",
+  "cause": "Worx prohíbe las dos cosas: no amuele con el lado de un disco de tronzado porque las fuerzas laterales pueden romperlo, y nunca use un disco de corte para desbastar. La brida debe estar en buen estado y ser del tamaño y forma correctos.",
+  "steps": [
+   "Quite la batería o desenchufe la herramienta antes de hacer cualquier cosa con ella; si va a trabajar en cables o conexiones eléctricas, corte primero el interruptor general, y asegúrese de que el disco o la broca se ha detenido antes de tocarla.",
+   "Use el disco de tronzado solo para cortar, y el disco de desbaste para amolar.",
+   "No ejerza presión lateral sobre un disco de tronzado; las fuerzas laterales pueden romperlo.",
+   "Compruebe que la brida esté en buen estado y sea del tamaño y forma correctos para el disco montado.",
+   "Si un disco está agrietado o dañado, tírelo y no lo use nunca más."
+  ],
+  "src": "Worx (EE. UU.) — manual de usuario oficial WX741LM, montaje del disco y la protección"
  }
 }
