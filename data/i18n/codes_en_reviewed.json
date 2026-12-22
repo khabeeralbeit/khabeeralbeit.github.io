@@ -1660,6 +1660,156 @@
    "m": "Fault in the defrost heater or the fuse connected to it.",
    "k": "The heater or the fuse.",
    "f": "Technician job: measure the heater and the fuse and replace what has failed."
+  },
+  "Carrier|تكييف|E5": {
+   "m": "The outdoor coil temperature sensor is open or shorted.",
+   "k": "The sensor or its connection.",
+   "f": "Check the sensor and the connection."
+  },
+  "Gree|تكييف|E5": {
+   "m": "Overcurrent protection.",
+   "k": "A high load, abnormal pressure, or low voltage.",
+   "f": "Technician job: measure the current and the voltage."
+  },
+  "Daikin|تكييف|E5": {
+   "m": "Overheating or a lock in the compressor motor or the inverter.",
+   "k": "An overload, or a motor fault.",
+   "f": "Needs service."
+  },
+  "GE Appliances|مجفف ملابس|E5": {
+   "m": "A short in the outlet air temperature sensor circuit.",
+   "k": "The outlet thermistor circuit.",
+   "f": "Check the outlet thermistor and replace it if the test confirms the fault."
+  },
+  "ASKO|مجفف ملابس|E5": {
+   "m": "The drying programme reached its maximum time.",
+   "k": "The manual does not name a specific cause for the programme reaching that limit.",
+   "f": "Note the code and call service."
+  },
+  "White Whale|غسالة ملابس|E5": {
+   "m": "Heater or water temperature problem.",
+   "k": "The heating element is open, or the temperature sensor has failed.",
+   "f": "Try a cold programme if the machine runs, and tell the technician to measure the heater and the sensor."
+  },
+  "Godrej|غسالة ملابس|E5": {
+   "m": "Motor connection failure.",
+   "k": "The motor wire or the board.",
+   "f": "Check the motor connections."
+  },
+  "Dawlance|غسالة ملابس|E5": {
+   "m": "The water level does not reach the right height, or rises a little and then stops.",
+   "k": "The level sensor (pressure switch) or its hose.",
+   "f": "Check the pressure switch hose and clean it; if it is clear, the sensor needs replacing."
+  },
+  "Voltas Beko|غسالة ملابس|E5": {
+   "m": "The machine is not draining the water.",
+   "k": "The pump filter is blocked or the pump has failed.",
+   "f": "Clean the pump filter and check the pump."
+  },
+  "Videocon|غسالة ملابس|E5": {
+   "m": "The water level sensor has failed.",
+   "k": "The pressure sensor or its hose.",
+   "f": "Check the sensor and the hose."
+  },
+  "Onida|غسالة ملابس|E5": {
+   "m": "Heating or temperature sensor fault.",
+   "k": "The heater or the sensor.",
+   "f": "Switch it off and on again; if the code returns, it needs a technician."
+  },
+  "Danby|غسالة ملابس|E5": {
+   "m": "Drain valve error on the portable machine.",
+   "k": "The pump filter is blocked, the drain hose is kinked or too high, or the pump is weak or has failed.",
+   "f": "Unplug the machine, open the pump filter and clean it, check the hose and its height, and if the pump runs without draining anything, it is the impeller or the pump."
+  },
+  "Frigidaire|غسالة ملابس|E5": {
+   "m": "The machine is not level, on a top-load model.",
+   "k": "The clothes have gathered on one side, the load is too big, or the machine is not level.",
+   "f": "Spread the clothes, reduce the load, level the machine's feet with a spirit level, and try the spin again."
+  },
+  "Hitachi|غسالة ملابس|E5": {
+   "m": "Motor or inverter error: a fault in the drive motor or the inverter unit.",
+   "k": "The motor, the drive board or the tacho, an overload, or something caught between the drum and the tub.",
+   "f": "Reduce the load and run a spin cycle on its own; if the code returns, the motor, the tacho and the drive need checking."
+  },
+  "Magic Chef|غسالة ملابس|E5": {
+   "m": "Overflow or level sensor fault, on a portable machine.",
+   "k": "The level sensor hose is blocked or disconnected, or the sensor itself has failed.",
+   "f": "Check the sensor hose and clean it; if it is clear, the sensor needs calibrating or replacing by a technician."
+  },
+  "Daewoo|غسالة ملابس|E5": {
+   "m": "There is too much load on the motor.",
+   "k": "The motor, the tacho, the drive board, or an overload.",
+   "f": "Reduce the load and try again; if the code returns, the motor, the tacho and the drive need checking."
+  },
+  "Universal|غسالة ملابس|E5": {
+   "m": "Inlet valve problem.",
+   "k": "The tap is not fully open, the pressure is low, the hose is kinked, the valve filter is blocked, or the valve has failed.",
+   "f": "Open the tap fully, straighten the hose, clean the mesh filter, and if water is arriving it is the valve or the level sensor."
+  },
+  "Arçelik|ثلاجة|E5": {
+   "m": "The ambient temperature or humidity sensor is not working, so the appliance cannot adjust itself to the room.",
+   "k": "The sensor, usually underneath or behind the appliance, or its connection.",
+   "f": "A technician replaces it. The user keeps the fridge out of the sun and away from heat sources, and 10 cm from the wall."
+  },
+  "Grundig|ثلاجة|E5": {
+   "m": "The ambient temperature or humidity sensor is not working, so the appliance cannot adjust itself to the room.",
+   "k": "The sensor, usually underneath or behind the appliance, or its connection.",
+   "f": "A technician replaces it. The user keeps the fridge out of the sun and away from heat sources, and 10 cm from the wall."
+  },
+  "Blomberg|ثلاجة|E5": {
+   "m": "The ambient temperature or humidity sensor is not working, so the appliance cannot adjust itself to the room.",
+   "k": "The sensor, usually underneath or behind the appliance, or its connection.",
+   "f": "A technician replaces it. The user keeps the fridge out of the sun and away from heat sources, and 10 cm from the wall."
+  },
+  "Altus|ثلاجة|E5": {
+   "m": "The ambient temperature or humidity sensor is not working, so the appliance cannot adjust itself to the room.",
+   "k": "The sensor, usually underneath or behind the appliance, or its connection.",
+   "f": "A technician replaces it. The user keeps the fridge out of the sun and away from heat sources, and 10 cm from the wall."
+  },
+  "Electrolux|ثلاجة|E5": {
+   "m": "The evaporator fan has stopped, so the cold air is not being distributed.",
+   "k": "Ice on the blades, a failed motor, or a broken lead.",
+   "f": "A technician defrosts it, measures the fan and replaces it if it has failed."
+  },
+  "Frigidaire|ثلاجة|E5": {
+   "m": "Fault in the defrost heater or the thermal fuse connected to it.",
+   "k": "The heater, the fuse or the lead.",
+   "f": "Technician job: measure the heater and the fuse for continuity and replace what has failed."
+  },
+  "Hisense|غسالة أطباق|E5": {
+   "m": "Flooding or a leak: the water went above the level.",
+   "k": "Too much water in the sump, or a leak from one of the components.",
+   "f": "Close the tap straight away, unplug the machine and take the water out of the sump; if there is a leak, do not run it before service."
+  },
+  "Gorenje|غسالة أطباق|E5": {
+   "m": "Water inlet fault: the machine is not taking water, or is taking it wrongly.",
+   "k": "The water connections are wrong, the tap is closed, or the filter is blocked.",
+   "f": "Check the connections, open the tap and clean the filter. If the code stays, it needs service."
+  },
+  "Mitsubishi Electric|تكييف|E5": {
+   "m": "Indoor unit transmission error.",
+   "k": "The indoor unit board.",
+   "f": "A technician checks the board and replaces it if it has failed."
+  },
+  "Fujitsu|تكييف|E5": {
+   "m": "The indoor coil temperature sensor is shorted.",
+   "k": "The sensor or its wire.",
+   "f": "Technician job: measure and replace the sensor."
+  },
+  "Ballu|تكييف|E5": {
+   "m": "On the BSC, BV and BR series: protection or a fault in the outdoor unit.",
+   "k": "The outdoor unit, or the connection to it.",
+   "f": "Technician job: check the outdoor unit and the connecting cable."
+  },
+  "Hisense|ثلاجة|E5": {
+   "m": "The ice maker sensor or system has failed.",
+   "k": "The ice maker sensor or the motor.",
+   "f": "Technician job: check the ice maker and replace what has failed."
+  },
+  "Hisense|تكييف|E5": {
+   "m": "On older models: the discharge temperature sensor.",
+   "k": "The sensor or its lead.",
+   "f": "A technician measures and replaces the sensor."
   }
  }
 }
