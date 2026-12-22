@@ -592,5 +592,15 @@
  "c/x/water-filter/": "https://khabeeralbeit.com/dev/plumbing/",
  "c/x/water-heater/": "https://khabeeralbeit.com/dev/electrical/",
  "c/x/water-softener/": "https://khabeeralbeit.com/dev/plumbing/",
- "c/x/wiring/": "https://khabeeralbeit.com/dev/electrical/"
+ "c/x/wiring/": "https://khabeeralbeit.com/dev/electrical/",
+ "dev/garden/نجيلة/نجيلة-المهاد-لحفظ-الرطوبة/": "https://khabeeralbeit.com/dev/garden/حديقة/حديقة-المهاد-لحفظ-الرطوبة/",
+ "dev/garden/نجيلة/نجيلة-ري-الأشجار-الحديثة/": "https://khabeeralbeit.com/dev/garden/حديقة/حديقة-ري-الأشجار-الحديثة/",
+ "dev/garden/نجيلة/نجيلة-ري-الأصص-والمعلقات/": "https://khabeeralbeit.com/dev/garden/حديقة/حديقة-ري-الأصص-والمعلقات/",
+ "dev/garden/نجيلة/نجيلة-ري-البذور-والشتلات/": "https://khabeeralbeit.com/dev/garden/حديقة/حديقة-ري-البذور-والشتلات/",
+ "dev/garden/نجيلة/نجيلة-ري-الخضروات/": "https://khabeeralbeit.com/dev/garden/حديقة/حديقة-ري-الخضروات/",
+ "dev/garden/نجيلة/نجيلة-شروط-صندوق-الكومبوست/": "https://khabeeralbeit.com/dev/garden/حديقة/حديقة-شروط-صندوق-الكومبوست/",
+ "dev/garden/نجيلة/نجيلة-طريقة-ري-النباتات/": "https://khabeeralbeit.com/dev/garden/حديقة/حديقة-طريقة-ري-النباتات/",
+ "dev/garden/نجيلة/نجيلة-عمل-كومبوست-من-مخلفات-الحديقة/": "https://khabeeralbeit.com/dev/garden/حديقة/حديقة-عمل-كومبوست-من-مخلفات-الحديقة/",
+ "dev/garden/نجيلة/نجيلة-مقاس-صندوق-الكومبوست/": "https://khabeeralbeit.com/dev/garden/حديقة/حديقة-مقاس-صندوق-الكومبوست/",
+ "dev/garden/نجيلة/نجيلة-مكان-صندوق-الكومبوست/": "https://khabeeralbeit.com/dev/garden/حديقة/حديقة-مكان-صندوق-الكومبوست/"
 }
