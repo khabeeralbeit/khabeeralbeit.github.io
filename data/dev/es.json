@@ -19471,5 +19471,95 @@
    "No toques el cableado ni desmontes la unidad tú mismo.",
    "Haier indica que este código lo resuelve el servicio posventa: llama y diles el código que aparece."
   ]
+ },
+ "5c5fc1eb5d": {
+  "sym": "Código F11 en el aire acondicionado Haier: pérdida de sincronismo",
+  "cause": "La tabla oficial de Haier dice que F11 significa: pérdida de sincronismo.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "No toques el cableado ni desmontes la unidad tú mismo.",
+   "Haier indica que este código lo resuelve el servicio posventa: llama y diles el código que aparece."
+  ]
+ },
+ "b28629df75": {
+  "sym": "Código F12 en el aire acondicionado Haier: fallo de EEPROM",
+  "cause": "La tabla oficial de Haier dice que F12 significa: fallo de la EEPROM.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "No toques el cableado ni desmontes la unidad tú mismo.",
+   "Haier indica que este código lo resuelve el servicio posventa: llama y diles el código que aparece."
+  ]
+ },
+ "68f00a2f07": {
+  "sym": "Código F14 en el aire acondicionado Haier: válvula de 4 vías",
+  "cause": "La tabla oficial de Haier dice que F14 significa: fallo de inversión de la válvula de 4 vías.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "No toques el cableado ni desmontes la unidad tú mismo.",
+   "Haier indica que este código lo resuelve el servicio posventa: llama y diles el código que aparece."
+  ]
+ },
+ "8725bb4995": {
+  "sym": "Código F19 en el aire acondicionado Haier: protección de tensión",
+  "cause": "La tabla oficial de Haier dice que F19 significa: protección por sobretensión o subtensión.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "No toques el cableado ni desmontes la unidad tú mismo.",
+   "Haier indica que este código lo resuelve el servicio posventa: llama y diles el código que aparece."
+  ]
+ },
+ "cf1cd97620": {
+  "sym": "Código F20 en el aire acondicionado Haier: protección de alta presión",
+  "cause": "La tabla oficial de Haier dice que F20 significa: protección por alta presión.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "No toques el cableado ni desmontes la unidad tú mismo.",
+   "Haier indica que este código lo resuelve el servicio posventa: llama y diles el código que aparece."
+  ]
+ },
+ "7e7c9e0280": {
+  "sym": "Código F21 en el aire acondicionado Haier: sensor de batería exterior",
+  "cause": "La tabla oficial de Haier dice que F21 significa: fallo del sensor de la batería exterior.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "No toques el cableado ni desmontes la unidad tú mismo.",
+   "Haier indica que este código lo resuelve el servicio posventa: llama y diles el código que aparece."
+  ]
+ },
+ "30ca2ae17d": {
+  "sym": "Código F22 en el aire acondicionado Haier: sobrecorriente exterior",
+  "cause": "La tabla oficial de Haier dice que F22 significa: protección de sobrecorriente de la unidad exterior.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "No toques el cableado ni desmontes la unidad tú mismo.",
+   "Haier indica que este código lo resuelve el servicio posventa: llama y diles el código que aparece."
+  ]
+ },
+ "bc9f66d448": {
+  "sym": "Código F25 en el aire acondicionado Haier: sensor de descarga anómalo",
+  "cause": "La tabla oficial de Haier dice que F25 significa: sensor de descarga del compresor anómalo.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "No toques el cableado ni desmontes la unidad tú mismo.",
+   "Haier indica que este código lo resuelve el servicio posventa: llama y diles el código que aparece."
+  ]
+ },
+ "013a755937": {
+  "sym": "Código F43 en el aire acondicionado Haier: modelo no coincide",
+  "cause": "La tabla oficial de Haier dice que F43 significa: anomalía de coincidencia de modelo.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "No toques el cableado ni desmontes la unidad tú mismo.",
+   "Haier indica que este código lo resuelve el servicio posventa: llama y diles el código que aparece."
+  ]
+ },
+ "a6d310b298": {
+  "sym": "Código F23/F24/F27/F28/F35 en el aire acondicionado Haier: accionamiento y corriente del compresor",
+  "cause": "La tabla oficial de Haier dice que F23/F24/F27/F28/F35 significa: los circuitos de corriente y accionamiento del compresor: sobrecorriente en fases U/V/W (F23), lectura anómala de corriente (F24), fallo del circuito de muestreo de corriente (F27), fallo del circuito de detección de posición (F28), fallo de la placa de accionamiento (F35)..",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "No toques el cableado ni desmontes la unidad tú mismo.",
+   "Haier indica que este código lo resuelve el servicio posventa: llama y diles el código que aparece."
+  ]
  }
 }

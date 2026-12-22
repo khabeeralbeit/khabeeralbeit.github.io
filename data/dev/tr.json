@@ -19473,5 +19473,95 @@
    "Kablolara dokunmayın, üniteyi kendiniz sökmeyin.",
    "Haier bu kodun satış sonrası serviste çözüleceğini söylüyor: hattı arayın ve ekrandaki kodu söyleyin."
   ]
+ },
+ "5c5fc1eb5d": {
+  "sym": "Haier split klima F11 kodu: senkron kaybı",
+  "cause": "Haier'nin resmî tablosuna göre F11: senkron kaybı.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kablolara dokunmayın, üniteyi kendiniz sökmeyin.",
+   "Haier bu kodun satış sonrası serviste çözüleceğini söylüyor: hattı arayın ve ekrandaki kodu söyleyin."
+  ]
+ },
+ "b28629df75": {
+  "sym": "Haier split klima F12 kodu: EEPROM arızası",
+  "cause": "Haier'nin resmî tablosuna göre F12: EEPROM arızası.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kablolara dokunmayın, üniteyi kendiniz sökmeyin.",
+   "Haier bu kodun satış sonrası serviste çözüleceğini söylüyor: hattı arayın ve ekrandaki kodu söyleyin."
+  ]
+ },
+ "68f00a2f07": {
+  "sym": "Haier split klima F14 kodu: 4 yollu vana",
+  "cause": "Haier'nin resmî tablosuna göre F14: 4 yollu vana çevirme arızası.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kablolara dokunmayın, üniteyi kendiniz sökmeyin.",
+   "Haier bu kodun satış sonrası serviste çözüleceğini söylüyor: hattı arayın ve ekrandaki kodu söyleyin."
+  ]
+ },
+ "8725bb4995": {
+  "sym": "Haier split klima F19 kodu: gerilim koruması",
+  "cause": "Haier'nin resmî tablosuna göre F19: aşırı/düşük gerilim koruması.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kablolara dokunmayın, üniteyi kendiniz sökmeyin.",
+   "Haier bu kodun satış sonrası serviste çözüleceğini söylüyor: hattı arayın ve ekrandaki kodu söyleyin."
+  ]
+ },
+ "cf1cd97620": {
+  "sym": "Haier split klima F20 kodu: yüksek basınç koruması",
+  "cause": "Haier'nin resmî tablosuna göre F20: yüksek basınç koruması.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kablolara dokunmayın, üniteyi kendiniz sökmeyin.",
+   "Haier bu kodun satış sonrası serviste çözüleceğini söylüyor: hattı arayın ve ekrandaki kodu söyleyin."
+  ]
+ },
+ "7e7c9e0280": {
+  "sym": "Haier split klima F21 kodu: dış serpantin sensörü",
+  "cause": "Haier'nin resmî tablosuna göre F21: dış serpantin sıcaklık sensörü arızası.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kablolara dokunmayın, üniteyi kendiniz sökmeyin.",
+   "Haier bu kodun satış sonrası serviste çözüleceğini söylüyor: hattı arayın ve ekrandaki kodu söyleyin."
+  ]
+ },
+ "30ca2ae17d": {
+  "sym": "Haier split klima F22 kodu: dış ünite aşırı akım",
+  "cause": "Haier'nin resmî tablosuna göre F22: dış ünite aşırı akım koruması.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kablolara dokunmayın, üniteyi kendiniz sökmeyin.",
+   "Haier bu kodun satış sonrası serviste çözüleceğini söylüyor: hattı arayın ve ekrandaki kodu söyleyin."
+  ]
+ },
+ "bc9f66d448": {
+  "sym": "Haier split klima F25 kodu: basma sensörü anormal",
+  "cause": "Haier'nin resmî tablosuna göre F25: kompresör basma sensörü anormal.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kablolara dokunmayın, üniteyi kendiniz sökmeyin.",
+   "Haier bu kodun satış sonrası serviste çözüleceğini söylüyor: hattı arayın ve ekrandaki kodu söyleyin."
+  ]
+ },
+ "013a755937": {
+  "sym": "Haier split klima F43 kodu: model uyuşmazlığı",
+  "cause": "Haier'nin resmî tablosuna göre F43: model uyuşmazlığı.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kablolara dokunmayın, üniteyi kendiniz sökmeyin.",
+   "Haier bu kodun satış sonrası serviste çözüleceğini söylüyor: hattı arayın ve ekrandaki kodu söyleyin."
+  ]
+ },
+ "a6d310b298": {
+  "sym": "Haier split klima F23/F24/F27/F28/F35 kodu: kompresör sürme ve akım",
+  "cause": "Haier'nin resmî tablosuna göre F23/F24/F27/F28/F35: kompresör sürme ve akım devreleri: U/V/W faz aşırı akımı (F23), anormal akım okuma (F24), kompresör akım örnekleme devresi arızası (F27), kompresör konum algılama devresi arızası (F28), kompresör sürücü kartı arızası (F35)..",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kablolara dokunmayın, üniteyi kendiniz sökmeyin.",
+   "Haier bu kodun satış sonrası serviste çözüleceğini söylüyor: hattı arayın ve ekrandaki kodu söyleyin."
+  ]
  }
 }
