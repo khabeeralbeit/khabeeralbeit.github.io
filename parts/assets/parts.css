@@ -37,3 +37,5 @@ footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:13px;m
 .pn-big{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:17px;direction:ltr;font-weight:600}
 .pnsearch{width:100%;max-width:420px;padding:10px 12px;border:1px solid var(--line);border-radius:9px;font:inherit;margin:6px 0 14px}
 .chip.offer{background:#fdecec;color:#a32020}
+
+.noprice { color: #8a5a00; background: #fff4d6; border-radius: 4px; padding: 1px 6px; font-weight: 600; white-space: nowrap; }
