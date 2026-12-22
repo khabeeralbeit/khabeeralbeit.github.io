@@ -17070,5 +17070,161 @@
    "Asegúrese de que el orificio de ventilación de la puerta no esté cubierto.",
    "No coloque plástico largo pegado en el respiradero desde el interior para que circule el aire."
   ]
+ },
+ "b142a07735": {
+  "sym": "Código dC o dE en una secadora Samsung: La puerta está abierta",
+  "cause": "La secadora está funcionando con la puerta abierta, o hay una abolladura en la puerta, o el seguro para niños está activado.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague la secadora, espere al menos 30 segundos y luego vuelva a encenderla; solo unas horas la secadora volverá a la normalidad.",
+   "Cierra bien la puerta y asegúrate de que no haya ropa pegada en ella.",
+   "Verifique si el Seguro para niños está activado; este mensaje aparece cuando abre la puerta.",
+   "Si el código sigue apareciendo, llame al servicio de Samsung."
+  ]
+ },
+ "03da80c74e": {
+  "sym": "Código NC en secadora Samsung: Filtro de pelusa",
+  "cause": "El filtro de pelusa no está instalado correctamente o está obstruido.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague la secadora, espere al menos 30 segundos y luego vuelva a encenderla; solo unas horas la secadora volverá a la normalidad.",
+   "Retire el filtro, límpielo e instálelo correctamente en su lugar.",
+   "Si el código sigue apareciendo, llame al servicio de Samsung."
+  ]
+ },
+ "c2a1cba345": {
+  "sym": "Código NC1 en secadora Samsung: Filtro de pelusa",
+  "cause": "El filtro de pelusa no está instalado correctamente o está obstruido.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague la secadora, espere al menos 30 segundos y luego vuelva a encenderla; solo unas horas la secadora volverá a la normalidad.",
+   "Retire el filtro, límpielo e instálelo correctamente en su lugar.",
+   "Si el código sigue apareciendo, llame al servicio de Samsung."
+  ]
+ },
+ "65dc124067": {
+  "sym": "Código NC2 en una secadora Samsung: La cubierta interior del intercambiador de calor",
+  "cause": "La cubierta interior del intercambiador de calor no está instalada correctamente.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague la secadora, espere al menos 30 segundos y luego vuelva a encenderla; solo unas horas la secadora volverá a la normalidad.",
+   "Retire la cubierta e instálela nuevamente en su lugar correcto.",
+   "Si el código sigue apareciendo, llame al servicio de Samsung."
+  ]
+ },
+ "85ad7872e3": {
+  "sym": "Código 5C o 5E en una secadora Samsung: Problema de drenaje",
+  "cause": "Un problema con el drenaje o la bomba de drenaje, o la manguera de drenaje está congelada o el tanque de agua está lleno.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague la secadora, espere al menos 30 segundos y luego vuelva a encenderla; solo unas horas la secadora volverá a la normalidad.",
+   "Asegúrese de que la manguera de drenaje no esté muerta ni dañada.",
+   "Si la manguera está congelada, envuélvala en una toalla empapada en agua tibia durante aproximadamente 10 minutos hasta que se desenchufe.",
+   "Vacíe el tanque de agua y vuelva a hacer funcionar la secadora.",
+   "Si el código sigue apareciendo, llame al servicio de Samsung."
+  ]
+ },
+ "592c37cee0": {
+  "sym": "Codifique tC o tE en una secadora Samsung: Sensor de temperatura del aire",
+  "cause": "El sensor de temperatura del aire tiene un problema y lo más probable es que el filtro o intercambiador esté obstruido o el sistema de ventilación esté obstruido.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague la secadora, espere al menos 30 segundos y luego vuelva a encenderla; solo unas horas la secadora volverá a la normalidad.",
+   "Limpie el filtro de pelusa y el intercambiador de calor.",
+   "Asegúrese de que no haya obstrucciones en el camino de ventilación.",
+   "Si el código sigue apareciendo, llame al servicio de Samsung."
+  ]
+ },
+ "c641edf5bb": {
+  "sym": "Código tC5 o tE5 en una secadora Samsung: Sensor de temperatura del compresor",
+  "cause": "El sensor de temperatura del compresor tiene un problema, o el filtro está obstruido o la ventilación está obstruida.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague la secadora, espere al menos 30 segundos y luego vuelva a encenderla; solo unas horas la secadora volverá a la normalidad.",
+   "Espere 2-3 minutos, luego encienda la electricidad y comience de nuevo.",
+   "Limpie el filtro de pelusa y asegúrese de que la ruta de ventilación no esté bloqueada.",
+   "Si el código sigue apareciendo, llame al servicio de Samsung."
+  ]
+ },
+ "960805fc3b": {
+  "sym": "Código FIL con tEr en la secadora Samsung: El intercambiador de calor necesita limpieza",
+  "cause": "El intercambiador de calor necesita limpieza y la alarma está sonando.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague la secadora, espere al menos 30 segundos y luego vuelva a encenderla; solo unas horas la secadora volverá a la normalidad.",
+   "Limpiar el intercambiador de calor.",
+   "Si el código permanece después de la limpieza, llame al servicio técnico de Samsung."
+  ]
+ },
+ "17e47360dc": {
+  "sym": "Código 3C o 3E en la secadora Samsung: El motor inversor",
+  "cause": "El motor o su circuito tiene un problema.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague la secadora, espere al menos 30 segundos y luego vuelva a encenderla; solo unas horas la secadora volverá a la normalidad.",
+   "Intente cerrar el ciclo y comenzarlo de nuevo.",
+   "Si el código es válido, llame al servicio técnico de Samsung; el motor no es un trabajo a domicilio."
+  ]
+ },
+ "f019eee11c": {
+  "sym": "Código AC o AE en la secadora Samsung: Mal funcionamiento en el tablero de control",
+  "cause": "El tablero de control electrónico tiene un mal funcionamiento en la comunicación.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague la secadora, espere al menos 30 segundos y luego vuelva a encenderla; solo unas horas la secadora volverá a la normalidad.",
+   "Llame al servicio de Samsung."
+  ]
+ },
+ "e52b4aaa70": {
+  "sym": "Código AC6 o AE6 en una secadora Samsung: Comunicación entre las dos placas",
+  "cause": "La comunicación entre la placa principal y la placa inversora no funciona.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague la secadora, espere al menos 30 segundos y luego vuelva a encenderla; solo unas horas la secadora volverá a la normalidad.",
+   "Intente cerrar el ciclo y comenzarlo de nuevo.",
+   "Si el código sigue apareciendo, llame al servicio de Samsung."
+  ]
+ },
+ "9fadc0d552": {
+  "sym": "Código HC o HE en la secadora Samsung: Compresor sobrecalentado",
+  "cause": "Compresor sobrecalentado o la temperatura de calentamiento es alta.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague la secadora, espere al menos 30 segundos y luego vuelva a encenderla; solo unas horas la secadora volverá a la normalidad.",
+   "Verifique los disyuntores eléctricos en el panel de la casa si están desconectados y devuélvalos si están desconectados.",
+   "Limpie el filtro de pelusa.",
+   "Cualquier trabajo en los cables del calentador de la secadora debe ser realizado por un electricista autorizado; no lo haga usted mismo.",
+   "Si el código sigue apareciendo, llame al servicio de Samsung."
+  ]
+ },
+ "63ec921519": {
+  "sym": "Código FC o FE en una secadora Samsung: La frecuencia eléctrica es anormal",
+  "cause": "La frecuencia eléctrica suministrada a la secadora es anormal.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague la secadora, espere al menos 30 segundos y luego vuelva a encenderla; solo unas horas la secadora volverá a la normalidad.",
+   "Intente cerrar el ciclo y comenzarlo de nuevo.",
+   "Si el código sigue apareciendo, llame al servicio de Samsung."
+  ]
+ },
+ "9908d45229": {
+  "sym": "Códigos 9C1, 9E1, 9C2 y 9E2 en una secadora Samsung: Es necesario revisar el tablero de control",
+  "cause": "Es necesario revisar el tablero electrónico y, a menudo, el suministro eléctrico no funciona correctamente.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague la secadora, espere al menos 30 segundos y luego vuelva a encenderla; solo unas horas la secadora volverá a la normalidad.",
+   "Asegúrese de que la electricidad esté bien conectada y el enchufe esté en la toma de corriente.",
+   "Si el código sigue apareciendo, llame al servicio de Samsung."
+  ]
+ },
+ "d19c2c4860": {
+  "sym": "Código dF en una secadora Samsung: Interruptor de puerta",
+  "cause": "El interruptor de la puerta no funciona correctamente; tal vez sea un cable suelto o dañado en el circuito de la puerta.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague la secadora, espere al menos 30 segundos y luego vuelva a encenderla; solo unas horas la secadora volverá a la normalidad.",
+   "Este trabajo es eléctrico: desenchufe la secadora y haga que un electricista revise los cables del interruptor de la puerta.",
+   "Si la llave está dañada, será reemplazada; llame al servicio técnico de Samsung."
+  ]
  }
 }

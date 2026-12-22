@@ -17072,5 +17072,161 @@
    "Make sure that the ventilation hole in the door is not covered.",
    "Do not put long plastic glued into the air vent from the inside so that the air circulates."
   ]
+ },
+ "b142a07735": {
+  "sym": "dC or dE code in a Samsung dryer: The door is open",
+  "cause": "The dryer is running with the door open, or there is a dent in the door, or the child lock is on.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn the dryer off, wait at least 30 seconds, then turn it back on — a few hours alone will return the dryer to normal.",
+   "Close the door well and make sure that there are no clothes stuck in it.",
+   "Check if the Child Lock is on - this message appears when you open the door.",
+   "If the code stays, call Samsung service."
+  ]
+ },
+ "03da80c74e": {
+  "sym": "NC code in Samsung dryer: Lint filter",
+  "cause": "The lint filter is not installed properly or is clogged.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn the dryer off, wait at least 30 seconds, then turn it back on — a few hours alone will return the dryer to normal.",
+   "Remove the filter, clean it, and install it correctly in its place.",
+   "If the code stays, call Samsung service."
+  ]
+ },
+ "c2a1cba345": {
+  "sym": "Code NC1 in Samsung dryer: Lint filter",
+  "cause": "The lint filter is not installed properly or is clogged.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn the dryer off, wait at least 30 seconds, then turn it back on — a few hours alone will return the dryer to normal.",
+   "Remove the filter, clean it, and install it correctly in its place.",
+   "If the code stays, call Samsung service."
+  ]
+ },
+ "65dc124067": {
+  "sym": "NC2 code in a Samsung dryer: The inner cover of the heat exchanger",
+  "cause": "The inner cover of the heat exchanger is not installed correctly.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn the dryer off, wait at least 30 seconds, then turn it back on — a few hours alone will return the dryer to normal.",
+   "Remove the cover and install it again in its correct place.",
+   "If the code stays, call Samsung service."
+  ]
+ },
+ "85ad7872e3": {
+  "sym": "Code 5C or 5E on a Samsung dryer: Drain problem",
+  "cause": "A problem with the drain or drain pump, or the drain hose is frozen, or the water tank is full.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn the dryer off, wait at least 30 seconds, then turn it back on — a few hours alone will return the dryer to normal.",
+   "Make sure that the drain hose is not dead or damaged.",
+   "If the hose is frozen, wrap it in a towel soaked in warm water for approximately 10 minutes until it is unplugged.",
+   "Empty the water tank, and run the dryer again.",
+   "If the code stays, call Samsung service."
+  ]
+ },
+ "592c37cee0": {
+  "sym": "Code tC or tE in a Samsung dryer: Air temperature sensor",
+  "cause": "The air temperature sensor has a problem, and most likely the filter or exchanger is clogged or the ventilation system is choked.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn the dryer off, wait at least 30 seconds, then turn it back on — a few hours alone will return the dryer to normal.",
+   "Clean the lint filter and heat exchanger.",
+   "Make sure that there are no obstructions in the ventilation path.",
+   "If the code stays, call Samsung service."
+  ]
+ },
+ "c641edf5bb": {
+  "sym": "Code tC5 or tE5 in a Samsung dryer: Compressor temperature sensor",
+  "cause": "The compressor temperature sensor has a problem, or the filter is clogged or the ventilation is choked.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn the dryer off, wait at least 30 seconds, then turn it back on — a few hours alone will return the dryer to normal.",
+   "Wait 2-3 minutes, then turn on the electricity and start again.",
+   "Clean the lint filter, and make sure that the ventilation path is not blocked.",
+   "If the code stays, call Samsung service."
+  ]
+ },
+ "960805fc3b": {
+  "sym": "FIL code with tEr in Samsung dryer: The heat exchanger needs cleaning",
+  "cause": "The heat exchanger needs cleaning, and the alarm is going off.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn the dryer off, wait at least 30 seconds, then turn it back on — a few hours alone will return the dryer to normal.",
+   "Clean the heat exchanger.",
+   "If the code remains after cleaning, call Samsung service."
+  ]
+ },
+ "17e47360dc": {
+  "sym": "Code 3C or 3E in the Samsung dryer: The inverter motor",
+  "cause": "The motor or its circuit has a problem.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn the dryer off, wait at least 30 seconds, then turn it back on — a few hours alone will return the dryer to normal.",
+   "Try closing the cycle and starting it again.",
+   "If the code is valid, call Samsung service - the motor is not a home job."
+  ]
+ },
+ "f019eee11c": {
+  "sym": "AC or AE code in the Samsung dryer: Malfunction in the control board",
+  "cause": "The electronic control board has a communication malfunction.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn the dryer off, wait at least 30 seconds, then turn it back on — a few hours alone will return the dryer to normal.",
+   "Call Samsung service."
+  ]
+ },
+ "e52b4aaa70": {
+  "sym": "Code AC6 or AE6 in a Samsung dryer: Communication between the two boards",
+  "cause": "The communication between the main board and the inverter board is not working.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn the dryer off, wait at least 30 seconds, then turn it back on — a few hours alone will return the dryer to normal.",
+   "Try closing the cycle and starting it again.",
+   "If the code stays, call Samsung service."
+  ]
+ },
+ "9fadc0d552": {
+  "sym": "HC or HE code in Samsung dryer: Compressor overheated",
+  "cause": "Compressor overheated or heating temperature is high.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn the dryer off, wait at least 30 seconds, then turn it back on — a few hours alone will return the dryer to normal.",
+   "Check the electrical breakers in the house panel if they are disconnected, and return them if they are disconnected.",
+   "Clean the lint filter.",
+   "Any work on the dryer heater wires must be done by a licensed electrician — don’t do it yourself.",
+   "If the code stays, call Samsung service."
+  ]
+ },
+ "63ec921519": {
+  "sym": "FC or FE code in a Samsung dryer: The electrical frequency is abnormal",
+  "cause": "The electrical frequency supplied to the dryer is abnormal.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn the dryer off, wait at least 30 seconds, then turn it back on — a few hours alone will return the dryer to normal.",
+   "Try closing the cycle and starting it again.",
+   "If the code stays, call Samsung service."
+  ]
+ },
+ "9908d45229": {
+  "sym": "Codes 9C1, 9E1, 9C2, and 9E2 in a Samsung dryer: The control board needs to be checked",
+  "cause": "The electronic board needs to be checked, and the electrical supply is often not working properly.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn the dryer off, wait at least 30 seconds, then turn it back on — a few hours alone will return the dryer to normal.",
+   "Make sure that the electricity is well connected and the plug is in the socket.",
+   "If the code stays, call Samsung service."
+  ]
+ },
+ "d19c2c4860": {
+  "sym": "dF code on a Samsung dryer: Door switch",
+  "cause": "The door switch is not working properly — perhaps a loose or damaged wire in the door circuit.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn the dryer off, wait at least 30 seconds, then turn it back on — a few hours alone will return the dryer to normal.",
+   "This job is electrical: Unplug the dryer and have an electrician check the door switch wires.",
+   "If the key is damaged, it will be replaced - call Samsung service."
+  ]
  }
 }

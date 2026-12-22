@@ -17072,5 +17072,161 @@
    "Kapıdaki havalandırma deliğinin kapalı olmadığından emin olun.",
    "Hava sirkülasyonu sağlamak için havalandırma deliğine içeriden yapıştırılmış uzun plastik koymayın."
   ]
+ },
+ "b142a07735": {
+  "sym": "Samsung kurutma makinesinde dC veya dE kodu: Kapak açık",
+  "cause": "Kurutucu, kapak açıkken çalışıyor veya kapıda bir göçük var veya çocuk kilidi açık.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kurutma makinesini kapatın, en az 30 saniye bekleyin ve ardından tekrar açın; yalnızca birkaç saat, kurutucuyu normale döndürecektir.",
+   "Kapağı iyice kapatın ve içine hiçbir giysi sıkışmadığından emin olun.",
+   "Çocuk Kilidinin açık olup olmadığını kontrol edin - bu mesaj kapıyı açtığınızda görünür.",
+   "Kod devam ederse Samsung servisini arayın."
+  ]
+ },
+ "03da80c74e": {
+  "sym": "Samsung kurutucudaki NC kodu: Tüy filtresi",
+  "cause": "Tüy filtresi düzgün takılmamış veya tıkanmış.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kurutma makinesini kapatın, en az 30 saniye bekleyin ve ardından tekrar açın; yalnızca birkaç saat, kurutucuyu normale döndürecektir.",
+   "Filtreyi çıkarın, temizleyin ve yerine doğru şekilde takın.",
+   "Kod devam ederse Samsung servisini arayın."
+  ]
+ },
+ "c2a1cba345": {
+  "sym": "Samsung kurutucudaki NC1 Kodu: Tüy filtresi",
+  "cause": "Tüy filtresi düzgün takılmamış veya tıkalı.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kurutma makinesini kapatın, en az 30 saniye bekleyin ve ardından tekrar açın; yalnızca birkaç saat, kurutucuyu normale döndürecektir.",
+   "Filtreyi çıkarın, temizleyin ve yerine doğru şekilde takın.",
+   "Kod devam ederse Samsung servisini arayın."
+  ]
+ },
+ "65dc124067": {
+  "sym": "Samsung kurutucudaki NC2 kodu: Isı eşanjörünün iç kapağı",
+  "cause": "Isı eşanjörünün iç kapağı doğru takılmamış.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kurutma makinesini kapatın, en az 30 saniye bekleyin ve ardından tekrar açın; yalnızca birkaç saat, kurutucuyu normale döndürecektir.",
+   "Kapağı çıkarın ve doğru yerine tekrar takın.",
+   "Kod devam ederse Samsung servisini arayın."
+  ]
+ },
+ "85ad7872e3": {
+  "sym": "Samsung kurutma makinesinde Kod 5C veya 5E: Tahliye sorunu",
+  "cause": "Tahliye veya tahliye pompasında sorun var veya tahliye hortumu donmuş veya su deposu dolu.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kurutma makinesini kapatın, en az 30 saniye bekleyin ve ardından tekrar açın; yalnızca birkaç saat, kurutucuyu normale döndürecektir.",
+   "Tahliye hortumunun ölü veya hasarlı olmadığından emin olun.",
+   "Hortum donmuşsa, fişi prizden çekilene kadar yaklaşık 10 dakika boyunca ılık suya batırılmış bir havluya sarın.",
+   "Su haznesini boşaltın ve kurutma makinesini tekrar çalıştırın.",
+   "Kod devam ederse Samsung servisini arayın."
+  ]
+ },
+ "592c37cee0": {
+  "sym": "Samsung kurutma makinesinde tC veya tE kodu: Hava sıcaklık sensörü",
+  "cause": "Hava sıcaklık sensöründe sorun var ve büyük olasılıkla filtre veya eşanjör tıkalı veya havalandırma sistemi tıkalı.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kurutma makinesini kapatın, en az 30 saniye bekleyin ve ardından tekrar açın; yalnızca birkaç saat, kurutucuyu normale döndürecektir.",
+   "Tiftik filtresini ve ısı eşanjörünü temizleyin.",
+   "Havalandırma yolunda hiçbir engel olmadığından emin olun.",
+   "Kod devam ederse Samsung servisini arayın."
+  ]
+ },
+ "c641edf5bb": {
+  "sym": "Samsung kurutma makinesinde tC5 veya tE5 kodu: Kompresör sıcaklık sensörü",
+  "cause": "Kompresör sıcaklık sensöründe sorun var veya filtre tıkalı veya havalandırma tıkalı.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kurutma makinesini kapatın, en az 30 saniye bekleyin ve ardından tekrar açın; yalnızca birkaç saat, kurutucuyu normale döndürecektir.",
+   "2-3 dakika bekledikten sonra elektriği açıp tekrar çalıştırın.",
+   "Tiftik filtresini temizleyin ve havalandırma yolunun tıkalı olmadığından emin olun.",
+   "Kod devam ederse Samsung servisini arayın."
+  ]
+ },
+ "960805fc3b": {
+  "sym": "Samsung kurutucuda tEr içeren FIL kodu: Isı eşanjörünün temizlenmesi gerekiyor",
+  "cause": "Isı eşanjörünün temizlenmesi gerekiyor ve alarm çalıyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kurutma makinesini kapatın, en az 30 saniye bekleyin ve ardından tekrar açın; yalnızca birkaç saat, kurutucuyu normale döndürecektir.",
+   "Isı eşanjörünü temizleyin.",
+   "Temizleme sonrasında kod kalırsa Samsung servisini arayın."
+  ]
+ },
+ "17e47360dc": {
+  "sym": "Samsung kurutma makinesinde Kod 3C veya 3E: İnvertör motoru",
+  "cause": "Motorda veya devresinde sorun var.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kurutma makinesini kapatın, en az 30 saniye bekleyin ve ardından tekrar açın; yalnızca birkaç saat, kurutucuyu normale döndürecektir.",
+   "Döngüyü kapatıp yeniden başlatmayı deneyin.",
+   "Kod geçerliyse Samsung servisini arayın; motor evde yapılacak bir iş değildir."
+  ]
+ },
+ "f019eee11c": {
+  "sym": "Samsung kurutma makinesinde AC veya AE kodu: Kontrol panosunda arıza",
+  "cause": "Elektronik kontrol panosunda iletişim arızası var.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kurutma makinesini kapatın, en az 30 saniye bekleyin ve ardından tekrar açın; yalnızca birkaç saat, kurutucuyu normale döndürecektir.",
+   "Samsung servisini arayın."
+  ]
+ },
+ "e52b4aaa70": {
+  "sym": "Samsung kurutucuda AC6 veya AE6 kodu: İki kart arasındaki iletişim",
+  "cause": "Ana kart ile çevirici kartı arasındaki iletişim çalışmıyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kurutma makinesini kapatın, en az 30 saniye bekleyin ve ardından tekrar açın; yalnızca birkaç saat, kurutucuyu normale döndürecektir.",
+   "Döngüyü kapatıp yeniden başlatmayı deneyin.",
+   "Kod devam ederse Samsung servisini arayın."
+  ]
+ },
+ "9fadc0d552": {
+  "sym": "Samsung kurutma makinesinde HC veya HE kodu: Kompresör aşırı ısındı",
+  "cause": "Kompresör aşırı ısındı veya ısıtma sıcaklığı yüksek.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kurutma makinesini kapatın, en az 30 saniye bekleyin ve ardından tekrar açın; yalnızca birkaç saat, kurutucuyu normale döndürecektir.",
+   "Evin panosundaki elektrik kesicilerin bağlantısı kesilmişse kontrol edin, bağlantısı kesilmişse iade edin.",
+   "Tiftik filtresini temizleyin.",
+   "Kurutucu ısıtıcı kabloları üzerinde yapılacak her türlü çalışma lisanslı bir elektrikçi tarafından yapılmalıdır; bunu kendiniz yapmayın.",
+   "Kod devam ederse Samsung servisini arayın."
+  ]
+ },
+ "63ec921519": {
+  "sym": "Samsung kurutucudaki FC veya FE kodu: Elektrik frekansı anormal",
+  "cause": "Kurutucuya sağlanan elektrik frekansı anormal.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kurutma makinesini kapatın, en az 30 saniye bekleyin ve ardından tekrar açın; yalnızca birkaç saat, kurutucuyu normale döndürecektir.",
+   "Döngüyü kapatıp yeniden başlatmayı deneyin.",
+   "Kod devam ederse Samsung servisini arayın."
+  ]
+ },
+ "9908d45229": {
+  "sym": "Samsung kurutucudaki 9C1, 9E1, 9C2 ve 9E2 kodları: Kontrol panosunun kontrol edilmesi gerekiyor",
+  "cause": "Elektronik kartın kontrol edilmesi gerekiyor ve elektrik kaynağı çoğu zaman düzgün çalışmıyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kurutma makinesini kapatın, en az 30 saniye bekleyin ve ardından tekrar açın; yalnızca birkaç saat, kurutucuyu normale döndürecektir.",
+   "Elektriğin iyi bağlandığından ve fişin prize takılı olduğundan emin olun.",
+   "Kod devam ederse Samsung servisini arayın."
+  ]
+ },
+ "d19c2c4860": {
+  "sym": "Samsung kurutucudaki dF kodu: Kapı anahtarı",
+  "cause": "Kapı anahtarı düzgün çalışmıyor; kapı devresinde gevşek veya hasarlı bir kablo olabilir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kurutma makinesini kapatın, en az 30 saniye bekleyin ve ardından tekrar açın; yalnızca birkaç saat, kurutucuyu normale döndürecektir.",
+   "Bu iş elektrikle ilgilidir: Kurutucunun fişini çekin ve bir elektrikçiye kapı anahtarı kablolarını kontrol ettirin.",
+   "Anahtar hasar görmüşse değiştirilecektir; Samsung servisini arayın."
+  ]
  }
 }
