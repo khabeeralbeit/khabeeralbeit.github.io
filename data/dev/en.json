@@ -18220,5 +18220,45 @@
    "Unplug the power for a minute and turn it on again.",
    "If the code returns, request maintenance from Samsung."
   ]
+ },
+ "86135cb3d3": {
+  "sym": "F-3 code in the LG electric stove: a locked button or a short in the braid",
+  "cause": "F-3 means a button is held in a continuous closed state — the short is in the wiring harness that runs to the button, and the button itself is not necessarily at fault: it can be the keypad or the harness.",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Press Clear/Off to stop the beep.",
+   "If the code stays, unplug the stove or turn off its circuit breaker for 3-5 minutes and then turn it back on.",
+   "If the code stays, have a certified technician identify the faulty part and replace it."
+  ]
+ },
+ "e888f92cfb": {
+  "sym": "Code F-9 in the LG electric stove: The oven does not heat up",
+  "cause": "F-9 means that the oven does not heat up to 150°F (about 65°C) within 5 minutes of preheating. Possible causes: a shorted heater, a dead relay board, a relay terminal, or an electrical fault in the circuit.",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Press Clear/Off to stop the beep.",
+   "Unplug the stove or turn off the circuit breaker for 3-5 minutes and then put it back on - this discharges static electricity from the power supply.",
+   "If the code comes back, the fix is a service repair; there is nothing to do at home."
+  ]
+ },
+ "f64f94b7ec": {
+  "sym": "Code F-9 in the LG gas stove: The oven does not heat",
+  "cause": "Same meaning: the oven is not heating (shorted heater, relay board, or relay connector). On a gas range LG also says to check the main gas valve or the oven gas valve.",
+  "steps": [
+   "Close the gas valve and open the windows before anything else; do not try to run the oven again if you smell gas, and call a licensed gas technician.",
+   "Make sure the main gas valve is open for the oven, and open the windows.",
+   "Remove the power from the stove for 5 minutes and then put it back on.",
+   "If the code comes back, call a technician — do not try to repair the gas circuit yourself."
+  ]
+ },
+ "1a5d41e819": {
+  "sym": "Any F code on the LG stove: Record the number and request maintenance",
+  "cause": "Any F code on the LG stove screen means that the control board has malfunctioned. The company says: Return the oven switch to Off to stop the beep, record the code number, and request maintenance.",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Return the oven mode switch to Off to stop the beep and the code disappears.",
+   "Record the exact code number before you restart the oven.",
+   "If the code comes back, call maintenance and tell them the number as it is."
+  ]
  }
 }

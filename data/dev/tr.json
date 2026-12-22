@@ -18220,5 +18220,45 @@
    "Bir dakikalığına gücü kesin ve tekrar açın.",
    "Kod geri dönerse Samsung'tan bakım talebinde bulunun."
   ]
+ },
+ "86135cb3d3": {
+  "sym": "LG elektrikli ocakta F-3 kodu: kilitli bir düğme veya örgüde kısa devre",
+  "cause": "F-3, bir düğmenin sürekli kapalı durumda kaldığını gösterir: kısa devre düğmeye giden kablo demetindedir ve düğmenin kendisi arızalı olmayabilir; tuş takımı ya da demet olabilir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Bip sesini durdurmak için Temizle/Kapalı tuşuna basın.",
+   "Kod devam ederse ocağın fişini çekin veya şalterini 3-5 dakika kapatıp tekrar açın.",
+   "Kod devam ederse yetkili bir teknisyen arızalı parçayı bulup değiştirsin."
+  ]
+ },
+ "e888f92cfb": {
+  "sym": "LG elektrikli ocakta Kod F-9: Fırın ısınmıyor",
+  "cause": "F-9, fırının ön ısıtmadan sonraki 5 dakika içinde 150°F'ye (yaklaşık 65°C) kadar ısınmadığı anlamına gelir. Olası nedenler: kısa devre yapmış bir ısıtıcı, ölü bir röle kartı, bir röle terminali veya devrede bir elektrik arızası.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Bip sesini durdurmak için Temizle/Kapalı tuşuna basın.",
+   "Sobanın fişini çekin veya devre kesiciyi 3-5 dakika süreyle kapatın ve ardından tekrar açın; bu, güç kaynağındaki statik elektriği boşaltır.",
+   "Kod tekrar gelirse çözüm servistir; evde yapılacak bir şey yoktur."
+  ]
+ },
+ "f64f94b7ec": {
+  "sym": "LG gazlı ocaktaki F-9 kodu: Fırın ısıtmıyor",
+  "cause": "Aynı anlam: fırın ısınmıyor (kısa devreli rezistans, röle kartı veya röle konektörü). Gazlı ocakta LG ayrıca ana gaz vanasını veya fırın gaz vanasını kontrol etmeyi söyler.",
+  "steps": [
+   "Her şeyden önce gaz vanasını kapatın ve pencereleri açın; gaz kokusu alıyorsanız fırını tekrar çalıştırmayın ve yetkili bir gaz teknisyeni çağırın.",
+   "Ana gaz vanasının fırın için açık olduğundan emin olun ve pencereleri açın.",
+   "5 dakika süreyle ocağın elektriğini kesin ve ardından tekrar açın.",
+   "Kod tekrar gelirse bir teknisyeni arayın; gaz devresini kendiniz onarmaya çalışmayın."
+  ]
+ },
+ "1a5d41e819": {
+  "sym": "LG ocakta herhangi bir F kodu varsa: Numarayı kaydedin ve bakım isteyin",
+  "cause": "LG ocak ekranında herhangi bir F kodu varsa, kontrol panosu arızalı demektir. Şirket şöyle diyor: Bip sesini durdurmak, kod numarasını kaydetmek ve bakım talep etmek için fırın anahtarını Kapalı konuma getirin.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Bip sesini durdurmak ve kodun kaybolmasını sağlamak için fırın modu anahtarını Kapalı konumuna getirin.",
+   "Fırını yeniden başlatmadan önce tam kod numarasını kaydedin.",
+   "Kod geri gelirse bakımı arayın ve numarayı olduğu gibi söyleyin."
+  ]
  }
 }

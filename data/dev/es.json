@@ -18218,5 +18218,45 @@
    "Desenchufe la alimentación por un minuto y enciéndala nuevamente.",
    "Si el código regresa, solicite mantenimiento a Samsung."
   ]
+ },
+ "86135cb3d3": {
+  "sym": "Código F-3 en la estufa eléctrica LG: un botón bloqueado o un cortocircuito en la trenza",
+  "cause": "F-3 significa que un botón queda en estado cerrado continuo: el cortocircuito está en el mazo de cables que va al botón, y no tiene por qué ser el botón: puede ser el teclado o el mazo.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Presione Borrar/Apagar para detener el pitido.",
+   "Si el código sigue, desenchufe la cocina o baje su disyuntor 3-5 minutos y vuelva a subirlo.",
+   "Si el código sigue, pide a un técnico autorizado que identifique la pieza averiada y la cambie."
+  ]
+ },
+ "e888f92cfb": {
+  "sym": "Código F-9 en la estufa eléctrica LG: El horno no calienta",
+  "cause": "F-9 significa que el horno no calienta hasta 150°F (aproximadamente 65°C) dentro de los 5 minutos posteriores al precalentamiento. Posibles causas: un calentador en cortocircuito, un tablero de relés muerto, un terminal de relé o una falla eléctrica en el circuito.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Presione Borrar/Apagar para detener el pitido.",
+   "Desenchufe la estufa o apague el disyuntor durante 3 a 5 minutos y luego vuelva a encenderla; esto descarga la electricidad estática de la fuente de alimentación.",
+   "Si el código vuelve, la solución es el servicio técnico: no hay nada que hacer en casa."
+  ]
+ },
+ "f64f94b7ec": {
+  "sym": "Código F-9 en la estufa de gas LG: El horno no calienta",
+  "cause": "El mismo significado: el horno no calienta (resistencia en corto, placa de relés o conector del relé). En una cocina de gas LG también dice revisar la llave general de gas o la del horno.",
+  "steps": [
+   "Cierre la llave del gas y abra las ventanas antes que nada; no intente encender el horno otra vez si huele a gas y llame a un técnico de gas autorizado.",
+   "Comprueba que la llave general de gas esté abierta para el horno y abre las ventanas.",
+   "Quite la energía de la estufa durante 5 minutos y luego vuelva a encenderla.",
+   "Si vuelve a aparecer el código, llame a un técnico; no intente reparar el circuito de gas usted mismo."
+  ]
+ },
+ "1a5d41e819": {
+  "sym": "Cualquier código F en la estufa LG: Registre el número y solicite mantenimiento",
+  "cause": "Cualquier código F en la pantalla de la estufa LG significa que el tablero de control no funciona correctamente. La compañía dice: Regrese el interruptor del horno a la posición Apagado para detener el pitido, registrar el número de código y solicitar mantenimiento.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Vuelva a colocar el interruptor de modo del horno en Apagado para detener el pitido y el código desaparecerá.",
+   "Registre el número de código exacto antes de reiniciar el horno.",
+   "Si vuelve el código, llame a mantenimiento y dígales el número tal como está."
+  ]
  }
 }
