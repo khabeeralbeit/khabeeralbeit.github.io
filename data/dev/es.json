@@ -18967,5 +18967,66 @@
    "Pulse START/PAUSE otra vez y arranque un programa.",
    "Si el código sigue, pida servicio técnico a Hisense: el módulo electrónico necesita un técnico."
   ]
+ },
+ "fcd3d263ff": {
+  "sym": "Código E1 en la lavadora Toshiba: el agua no entra",
+  "cause": "Toshiba dice que este código significa un llenado anormal: el suministro está cortado o la presión es muy baja, el tubo de entrada no está bien conectado, o el filtro de la válvula de entrada está atascado.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Compruebe que el grifo esté abierto y el tubo de entrada bien conectado.",
+   "Revise el filtro de la válvula de entrada y límpielo si está atascado.",
+   "Si no hay suministro de agua, espere a que vuelva y arranque un programa.",
+   "Si el código sigue, pida servicio técnico a Toshiba."
+  ]
+ },
+ "8f780531cc": {
+  "sym": "Código E2 en la lavadora Toshiba: el agua no terminó de desagüar",
+  "cause": "Toshiba dice que este código significa un desagüe anormal: el extremo del tubo de desagüe está muy alto, o está sumergido y bloqueado en un charco.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Compruebe que el extremo del tubo de desagüe no esté metido en agua.",
+   "Baje el tubo de desagüe si su extremo está demasiado alto.",
+   "Si el código sigue, revise la bomba de desagüe y pida servicio técnico a Toshiba."
+  ]
+ },
+ "228f1b6a39": {
+  "sym": "Código E3 en la lavadora Toshiba: la tapa no está cerrada",
+  "cause": "Toshiba dice que este código significa que la tapa no está cerrada antes del lavado o del centrifugado.",
+  "steps": [
+   "Cierre la tapa correctamente.",
+   "Arranque el programa otra vez.",
+   "Si el código sigue con la tapa cerrada, pida servicio técnico a Toshiba: hay que revisar el interruptor de la tapa."
+  ]
+ },
+ "577da26688": {
+  "sym": "Código E4 en la lavadora Toshiba: la carga no está equilibrada",
+  "cause": "Toshiba dice que este código significa una carga desequilibrada durante el centrifugado: la ropa está toda a un lado, hay demasiada ropa, o la lavadora no está nivelada.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Abra la tapa y reparta la ropa por el tambor con la mano.",
+   "Saque algo de ropa si la carga es demasiada.",
+   "Compruebe que la lavadora esté nivelada y no en pendiente.",
+   "Arranque el programa de centrifugado otra vez."
+  ]
+ },
+ "ce32387ece": {
+  "sym": "Códigos E7-1 a E7-5 en la lavadora Toshiba: avería peligrosa que necesita técnico",
+  "cause": "Toshiba dice que estos códigos significan un comportamiento anormal con una avería peligrosa (cables del freno, el freno o los sensores) y pide llamar al servicio técnico.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Si el código aparece justo tras pulsar el botón de encendido, pida servicio técnico a Toshiba y no siga usando la lavadora.",
+   "Si aparece durante un ciclo, apague y vuelva a encender la lavadora.",
+   "Si vuelve, pida servicio técnico a Toshiba y dele el código exacto."
+  ]
+ },
+ "2b32073e29": {
+  "sym": "Código FXX en la lavadora Toshiba: otra avería que no está en la lista",
+  "cause": "Toshiba usa FXX para cualquier otro código de alarma que no sea uno de los conocidos, y remite al servicio técnico.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Anote el código que aparece en la pantalla exactamente.",
+   "Apague y vuelva a encender la lavadora y pruebe un programa.",
+   "Si vuelve, pida servicio técnico a Toshiba y dele el código."
+  ]
  }
 }

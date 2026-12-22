@@ -18969,5 +18969,66 @@
    "START/PAUSE düğmesine tekrar basın ve bir program başlatın.",
    "Kod devam ederse Hisense servisini arayın: elektronik modül teknisyen gerektirir."
   ]
+ },
+ "fcd3d263ff": {
+  "sym": "Toshiba çamaşır makinesi E1 kodu: su dolmuyor",
+  "cause": "Toshiba bu kodun anormal su doldurma anlamına geldiğini söylüyor: su kesik ya da basınç çok düşük, giriş hortumu düzgün bağlı değil, ya da giriş valfinin filtresi tıkalı.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Su musluğunun açık ve giriş hortumunun düzgün bağlı olduğunu kontrol edin.",
+   "Giriş valfinin filtresini kontrol edin, tıkalıysa temizleyin.",
+   "Su kesikse gelmesini bekleyip bir program başlatın.",
+   "Kod devam ederse Toshiba servisini arayın."
+  ]
+ },
+ "8f780531cc": {
+  "sym": "Toshiba çamaşır makinesi E2 kodu: tahliye tamamlanmadı",
+  "cause": "Toshiba bu kodun anormal tahliye anlamına geldiğini söylüyor: tahliye hortumunun ucu çok yüksekte ya da su birikintisinin içinde kalıp tıkanmış.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Tahliye hortumunun ucu su içinde durmuyor mu kontrol edin.",
+   "Ucu çok yüksekteyse hortumu indirin.",
+   "Kod devam ederse tahliye pompasını kontrol ettirin ve Toshiba servisini arayın."
+  ]
+ },
+ "228f1b6a39": {
+  "sym": "Toshiba çamaşır makinesi E3 kodu: kapak kapalı değil",
+  "cause": "Toshiba bu kodun, yıkama veya sıkma öncesinde kapağın kapalı olmadığı anlamına geldiğini söylüyor.",
+  "steps": [
+   "Kapağı düzgün kapatın.",
+   "Programı yeniden başlatın.",
+   "Kapak kapalıyken kod devam ederse Toshiba servisini arayın: kapak anahtarı kontrol edilmeli."
+  ]
+ },
+ "577da26688": {
+  "sym": "Toshiba çamaşır makinesi E4 kodu: yük dengeli değil",
+  "cause": "Toshiba bu kodun sıkma sırasında dengesiz yük anlamına geldiğini söylüyor: çamaşırlar bir tarafa toplanmış, yük fazla, ya da makine düz durmuyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kapağı açın ve çamaşırları elle kazana yayın.",
+   "Yük fazlaysa bir kısmını çıkarın.",
+   "Makinenin düz ve eğimsiz durduğunu kontrol edin.",
+   "Sıkma programını yeniden başlatın."
+  ]
+ },
+ "ce32387ece": {
+  "sym": "Toshiba çamaşır makinesi E7-1 ile E7-5 kodları: teknisyen gerektiren tehlikeli arıza",
+  "cause": "Toshiba bu kodların tehlikeli bir arızayla birlikte anormal davranış anlamına geldiğini (fren kabloları, fren veya sensörler) ve servisi aramanızı söylüyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kod güç düğmesine bastıktan hemen sonra çıkıyorsa Toshiba servisini arayın ve makineyi çalıştırmayı sürdürmeyin.",
+   "Program sırasında çıkarsa makineyi kapatıp tekrar açın.",
+   "Geri gelirse Toshiba servisini arayın ve kodu aynen söyleyin."
+  ]
+ },
+ "2b32073e29": {
+  "sym": "Toshiba çamaşır makinesi FXX kodu: listede olmayan başka bir arıza",
+  "cause": "Toshiba, bilinen kodlardan olmayan her uyarı kodu için FXX yazıyor ve servise yönlendiriyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Ekranda görünen kodu aynen not edin.",
+   "Makineyi kapatıp tekrar açın ve bir program deneyin.",
+   "Geri gelirse Toshiba servisini arayın ve kodu söyleyin."
+  ]
  }
 }

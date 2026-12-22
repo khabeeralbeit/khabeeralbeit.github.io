@@ -35490,6 +35490,115 @@
    "src": "Hisense — دليل استخدام غسالة HWFS1214PB، جدول Error codes and troubleshooting",
    "url": "https://dtc-aus-api.hisense.com/medias/HWFS1214PB-UM.pdf",
    "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "fcd3d263ff",
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washer",
+   "brand": "Toshiba",
+   "sym": "كود E1 في غسالة Toshiba: المية مش داخلة",
+   "cause": "توشيبا بتقول الكود ده معناه إن التعبئة مش طبيعية: المية مقطوعة، أو الضغط واطي، أو الخرطوم مش متوصّل صح، أو فلتر صمام الدخول مسدود.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اتأكد إن صنبور المية مفتوح وإن الخرطوم متوصّل صح.",
+    "افحص فلتر صمام الدخول — لو مسدود نضّفه.",
+    "لو المية مقطوعة، استنى ترجع وشغّل برنامج.",
+    "لو الكود فضل بعد كده، اطلب صيانة من Toshiba."
+   ],
+   "src": "Toshiba — دليل مالك غسالة AW-K731APH (تحميل علوي)، جدول الأكواد",
+   "url": "https://www.toshiba-lifestyle.com/content/dam/toshiba-aem/hk/category-page/washing-machine/top-load-washing-machine/aw-k731aph-(ww)/download-en/AW-K731APH(WW)%20Owner%27s%20Manual%20English%20version.pdf",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "8f780531cc",
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washer",
+   "brand": "Toshiba",
+   "sym": "كود E2 في غسالة Toshiba: التصريف مش خلص",
+   "cause": "توشيبا بتقول الكود ده معناه إن التصريف مش تمام: نهاية خرطوم التصريف عالية أوي، أو غاطسة في مية مسدودة.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اتأكد إن نهاية خرطوم التصريف مش غاطسة في مية.",
+    "نزّل خرطوم التصريف لو نهايته عالية أوي.",
+    "لو الكود فضل، افحص مضخة التصريف واطلب صيانة من Toshiba."
+   ],
+   "src": "Toshiba — دليل مالك غسالة AW-K731APH (تحميل علوي)، جدول الأكواد",
+   "url": "https://www.toshiba-lifestyle.com/content/dam/toshiba-aem/hk/category-page/washing-machine/top-load-washing-machine/aw-k731aph-(ww)/download-en/AW-K731APH(WW)%20Owner%27s%20Manual%20English%20version.pdf",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "228f1b6a39",
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washer",
+   "brand": "Toshiba",
+   "sym": "كود E3 في غسالة Toshiba: الغطا مفتوح",
+   "cause": "توشيبا بتقول الكود ده معناه إن الغطا مش مقفول قبل الغسيل أو العصر.",
+   "steps": [
+    "اقفل الغطا كويس.",
+    "شغّل البرنامج تاني.",
+    "لو الكود فضل والغطا مقفول، اطلب صيانة من Toshiba — مفتاح الغطا محتاج فحص."
+   ],
+   "src": "Toshiba — دليل مالك غسالة AW-K731APH (تحميل علوي)، جدول الأكواد",
+   "url": "https://www.toshiba-lifestyle.com/content/dam/toshiba-aem/hk/category-page/washing-machine/top-load-washing-machine/aw-k731aph-(ww)/download-en/AW-K731APH(WW)%20Owner%27s%20Manual%20English%20version.pdf",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "577da26688",
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washer",
+   "brand": "Toshiba",
+   "sym": "كود E4 في غسالة Toshiba: الحمل مش متوازن",
+   "cause": "توشيبا بتقول الكود ده معناه إن الحمل مش متوازن وقت العصر: الهدوم كلها على ناحية، أو الحمل زيادة، أو الغسالة مش واقفة على أرض مستوية.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "افتح الغطا ووزّع الهدوم بإيدك على الحلة كلها.",
+    "شيل شوية هدوم لو الحمل زيادة.",
+    "اتأكد إن الغسالة واقفة على أرض مستوية ومش مايلة.",
+    "شغّل برنامج العصر تاني."
+   ],
+   "src": "Toshiba — دليل مالك غسالة AW-K731APH (تحميل علوي)، جدول الأكواد",
+   "url": "https://www.toshiba-lifestyle.com/content/dam/toshiba-aem/hk/category-page/washing-machine/top-load-washing-machine/aw-k731aph-(ww)/download-en/AW-K731APH(WW)%20Owner%27s%20Manual%20English%20version.pdf",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "ce32387ece",
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washer",
+   "brand": "Toshiba",
+   "sym": "أكواد E7-1 و E7-2 و E7-3 و E7-4 و E7-5 في غسالة Toshiba: عطل خطير — محتاج فني",
+   "cause": "توشيبا بتقول الأكواد دي معناها سلوك غير طبيعي مع عطل خطير (أسلاك الفرامل أو الفرامل نفسها أو الحساسات)، وبتطلب الاتصال بالصيانة.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "لو الكود ظهر بعد ما دوست زرار التشغيل على طول، اطلب صيانة من Toshiba — متحاولش تشغّل الغسالة تاني.",
+    "لو ظهر أثناء التشغيل، اقفلها من الزرار وشغّلها تاني.",
+    "لو رجع، اطلب صيانة من Toshiba وقول لهم الكود بالظبط."
+   ],
+   "src": "Toshiba — دليل مالك غسالة AW-K731APH (تحميل علوي)، جدول الأكواد",
+   "url": "https://www.toshiba-lifestyle.com/content/dam/toshiba-aem/hk/category-page/washing-machine/top-load-washing-machine/aw-k731aph-(ww)/download-en/AW-K731APH(WW)%20Owner%27s%20Manual%20English%20version.pdf",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "2b32073e29",
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washer",
+   "brand": "Toshiba",
+   "sym": "كود FXX في غسالة Toshiba: عطل تاني مش في القايمة",
+   "cause": "توشيبا بتقول FXX معناه أي كود تاني مش من الأكواد المعروفة، وبترجعك لمركز الصيانة.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اتأكد من الكود اللي على الشاشة واكتبه بالظبط.",
+    "اقفل الغسالة من الزرار وشغّلها تاني وجرّب برنامج.",
+    "لو رجع، اطلب صيانة من Toshiba وقول لهم الكود."
+   ],
+   "src": "Toshiba — دليل مالك غسالة AW-K731APH (تحميل علوي)، جدول الأكواد",
+   "url": "https://www.toshiba-lifestyle.com/content/dam/toshiba-aem/hk/category-page/washing-machine/top-load-washing-machine/aw-k731aph-(ww)/download-en/AW-K731APH(WW)%20Owner%27s%20Manual%20English%20version.pdf",
+   "level": "1 - الشركة المصنعة"
   }
  ]
 }

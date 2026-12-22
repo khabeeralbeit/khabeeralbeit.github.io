@@ -18969,5 +18969,66 @@
    "Press START/PAUSE again and start a programme.",
    "If the code stays, book service with Hisense: the electronic module needs a technician."
   ]
+ },
+ "fcd3d263ff": {
+  "sym": "Toshiba washer code E1: the water is not filling",
+  "cause": "Toshiba says this code means abnormal water filling: the supply is cut off or the pressure is too low, the inlet hose is not connected properly, or the filter screen of the inlet valve is blocked.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check the water tap is open and the inlet hose is connected properly.",
+   "Check the filter screen of the inlet valve and clean it if it is blocked.",
+   "If the water supply is off, wait for it to come back and start a programme.",
+   "If the code stays after that, book service with Toshiba."
+  ]
+ },
+ "8f780531cc": {
+  "sym": "Toshiba washer code E2: the water did not finish draining",
+  "cause": "Toshiba says this code means abnormal draining: the end of the drain hose is placed very high, or it is immersed in and blocked by a pool of water.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check the end of the drain hose is not sitting in water.",
+   "Lower the drain hose if its end is placed too high.",
+   "If the code stays, have the drain pump checked and book service with Toshiba."
+  ]
+ },
+ "228f1b6a39": {
+  "sym": "Toshiba washer code E3: the lid is not closed",
+  "cause": "Toshiba says this code means the lid is not closed before washing or spinning.",
+  "steps": [
+   "Close the lid properly.",
+   "Start the programme again.",
+   "If the code stays with the lid shut, book service with Toshiba: the lid switch needs checking."
+  ]
+ },
+ "577da26688": {
+  "sym": "Toshiba washer code E4: the load is not balanced",
+  "cause": "Toshiba says this code means an unbalanced wash load during spinning: the clothes are all on one side, too many clothes are loaded, or the washer is not standing level.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Open the lid and spread the clothes round the drum by hand.",
+   "Take some clothes out if the load is too big.",
+   "Check the washer stands level and is not on a slope.",
+   "Start the spin programme again."
+  ]
+ },
+ "ce32387ece": {
+  "sym": "Toshiba washer codes E7-1 to E7-5: a dangerous fault that needs a technician",
+  "cause": "Toshiba says these codes mean abnormal behaviour with a dangerous fault (brake wires, the brake, or sensors) and asks you to call for service.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "If the code appears straight after pressing the power button, book service with Toshiba and do not keep running the washer.",
+   "If it appears during a cycle, switch the washer off and on again.",
+   "If it comes back, book service with Toshiba and give them the exact code."
+  ]
+ },
+ "2b32073e29": {
+  "sym": "Toshiba washer code FXX: another fault that is not in the list",
+  "cause": "Toshiba lists FXX for any other alarm code that is not one of the known ones, and points you to the service centre.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Note the code shown on the display exactly.",
+   "Switch the washer off and on again and try a programme.",
+   "If it comes back, book service with Toshiba and give them the code."
+  ]
  }
 }
