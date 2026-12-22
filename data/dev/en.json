@@ -18850,5 +18850,75 @@
    "Plug it back in and start a cycle.",
    "If the code comes back, book service with Whirlpool and give them the exact code shown."
   ]
+ },
+ "836c439fd5": {
+  "sym": "Electrolux microwave codes F240 and F439: the touch fields on the display do not work",
+  "cause": "Electrolux says these codes mean the touch fields on the display are not working properly.",
+  "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Clean the surface of the display.",
+   "Make sure there is no dirt on the touch fields.",
+   "If the touch fields still do not work after cleaning, book service with Electrolux."
+  ]
+ },
+ "f85d2b2747": {
+  "sym": "Electrolux microwave code F601: a problem with the Wi-Fi signal",
+  "cause": "Electrolux says there is a problem with the Wi-Fi signal.",
+  "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check the router is working and the oven is within range of the network.",
+   "Check the wireless connection settings in the user manual, in the 'Before first use' chapter.",
+   "If the code stays, book service with Electrolux."
+  ]
+ },
+ "c604ffe719": {
+  "sym": "Electrolux microwave code F604: the first connection to Wi-Fi failed",
+  "cause": "Electrolux says the first connection to Wi-Fi failed.",
+  "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check the router is working and the password is right.",
+   "Check the wireless connection settings in the user manual and try connecting again.",
+   "If the code stays, book service with Electrolux."
+  ]
+ },
+ "41da3ccc9d": {
+  "sym": "Electrolux microwave code F908: the oven system cannot connect with the control panel",
+  "cause": "Electrolux says the oven system cannot connect with the control panel.",
+  "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn the oven off.",
+   "Turn it on again after a moment.",
+   "If the code stays, book service with Electrolux."
+  ]
+ },
+ "b2cf3eeff9": {
+  "sym": "Electrolux microwave code F131: the magnetron sensor is too hot",
+  "cause": "Electrolux says the temperature of the magnetron sensor is too high.",
+  "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn the oven off.",
+   "Wait until it has cooled down.",
+   "Turn it on again; if the code comes back, book service with Electrolux."
+  ]
+ },
+ "0df533f519": {
+  "sym": "Electrolux microwave codes F602 and F603: Wi-Fi is not available",
+  "cause": "Electrolux says Wi-Fi is not available.",
+  "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn the oven off.",
+   "Turn it on again.",
+   "If the code stays, check the network connection and book service with Electrolux."
+  ]
+ },
+ "94a09a0484": {
+  "sym": "Any other F code on an Electrolux microwave: an internal electronics fault",
+  "cause": "Electrolux says any error code beginning with F that is not in their list of codes you can handle yourself means an internal electronics fault.",
+  "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Disconnect the oven from the mains for one full minute.",
+   "Connect it again and switch it on.",
+   "If the code comes back, book a service visit with Electrolux."
+  ]
  }
 }

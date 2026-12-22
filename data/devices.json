@@ -35275,6 +35275,132 @@
    "src": "Whirlpool (أمريكا) — مكتبة الدعم الرسمي: Error Codes - Top Load Washer (أكواد F0E0 و F0E2 و F0E3 و F0E4 و F0E5 و F0E7 و F0E8 و F0E9 و F2E2 و F3E3 و F3E5 و F5E1 و F5E3 و F5E4 و F6E1 و F7E0 و F7E4 و F7E5 و F7E6 و F8E3)",
    "url": "https://producthelp.whirlpool.com/Laundry/Washers/Top_Load_Washer/Error_Codes_or_Flashing_Lights/%22F%22_Codes/F0E0_-_Error_Code",
    "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "836c439fd5",
+   "sec": "kitchen",
+   "dev": "ميكروويف",
+   "dev_en": "microwave",
+   "brand": "Electrolux",
+   "sym": "كودا F240 و F439 في ميكروويف إلكترولوكس: أزرار اللمس في الشاشة مش شغالة",
+   "cause": "إلكترولوكس بتقول الكودين دول معناهم إن حقول اللمس في الشاشة مش بتشتغل كويس.",
+   "steps": [
+    "افصل فيش الميكروويف من الكهربا قبل أي حاجة، ومتفتحش جسمه بنفسك — جواه مكثف بيحتفظ بكهربا عالية خطيرة حتى بعد الفصل، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "نضّف سطح الشاشة.",
+    "اتأكد إن مفيش أي وسخ على حقول اللمس.",
+    "لو الأزرار فضلت مش شغالة بعد التنضيف، اطلب صيانة من Electrolux."
+   ],
+   "src": "Electrolux (المملكة المتحدة) — مقال الدعم الرسمي: Microwave combi-oven displays error code (أكواد F240 و F439)",
+   "url": "https://support.electrolux.co.uk/support-articles/article/microwave-combi-oven-displays-error-code",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "f85d2b2747",
+   "sec": "kitchen",
+   "dev": "ميكروويف",
+   "dev_en": "microwave",
+   "brand": "Electrolux",
+   "sym": "كود F601 في ميكروويف إلكترولوكس: مشكلة في إشارة الواي فاي",
+   "cause": "إلكترولوكس بتقول فيه مشكلة في إشارة الواي فاي.",
+   "steps": [
+    "افصل فيش الميكروويف من الكهربا قبل أي حاجة، ومتفتحش جسمه بنفسك — جواه مكثف بيحتفظ بكهربا عالية خطيرة حتى بعد الفصل، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اتأكد إن الراوتر شغال وإن الميكروويف في مدى الشبكة.",
+    "راجع إعداد الاتصال اللاسلكي في دليل الاستخدام (فصل Wireless connection).",
+    "لو الكود فضل، اطلب صيانة من Electrolux."
+   ],
+   "src": "Electrolux (المملكة المتحدة) — مقال الدعم الرسمي: Microwave combi-oven displays error code (أكواد F601)",
+   "url": "https://support.electrolux.co.uk/support-articles/article/microwave-combi-oven-displays-error-code",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "c604ffe719",
+   "sec": "kitchen",
+   "dev": "ميكروويف",
+   "dev_en": "microwave",
+   "brand": "Electrolux",
+   "sym": "كود F604 في ميكروويف إلكترولوكس: أول اتصال بالواي فاي فشل",
+   "cause": "إلكترولوكس بتقول أول اتصال بالواي فاي فشل.",
+   "steps": [
+    "افصل فيش الميكروويف من الكهربا قبل أي حاجة، ومتفتحش جسمه بنفسك — جواه مكثف بيحتفظ بكهربا عالية خطيرة حتى بعد الفصل، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اتأكد إن الراوتر شغال وإن كلمة السر صح.",
+    "راجع إعداد الاتصال اللاسلكي في دليل الاستخدام (فصل Wireless connection) وجرّب الاتصال تاني.",
+    "لو الكود فضل، اطلب صيانة من Electrolux."
+   ],
+   "src": "Electrolux (المملكة المتحدة) — مقال الدعم الرسمي: Microwave combi-oven displays error code (أكواد F604)",
+   "url": "https://support.electrolux.co.uk/support-articles/article/microwave-combi-oven-displays-error-code",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "41da3ccc9d",
+   "sec": "kitchen",
+   "dev": "ميكروويف",
+   "dev_en": "microwave",
+   "brand": "Electrolux",
+   "sym": "كود F908 في ميكروويف إلكترولوكس: النظام مش قادر يتصل بلوحة التحكم",
+   "cause": "إلكترولوكس بتقول نظام الفرن مش قادر يتصل بلوحة التحكم.",
+   "steps": [
+    "افصل فيش الميكروويف من الكهربا قبل أي حاجة، ومتفتحش جسمه بنفسك — جواه مكثف بيحتفظ بكهربا عالية خطيرة حتى بعد الفصل، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اقفل الميكروويف من الزرار.",
+    "شغّله تاني بعد شوية.",
+    "لو الكود فضل، اطلب صيانة من Electrolux."
+   ],
+   "src": "Electrolux (المملكة المتحدة) — مقال الدعم الرسمي: Microwave combi-oven displays error code (أكواد F908)",
+   "url": "https://support.electrolux.co.uk/support-articles/article/microwave-combi-oven-displays-error-code",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "b2cf3eeff9",
+   "sec": "kitchen",
+   "dev": "ميكروويف",
+   "dev_en": "microwave",
+   "brand": "Electrolux",
+   "sym": "كود F131 في ميكروويف إلكترولوكس: حرارة حساس الماجنترون عالية",
+   "cause": "إلكترولوكس بتقول حرارة حساس الماجنترون (magnetron sensor) عالية.",
+   "steps": [
+    "افصل فيش الميكروويف من الكهربا قبل أي حاجة، ومتفتحش جسمه بنفسك — جواه مكثف بيحتفظ بكهربا عالية خطيرة حتى بعد الفصل، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اقفل الميكروويف.",
+    "سيبه يبرد خالص.",
+    "شغّله تاني — لو الكود رجع، اطلب صيانة من Electrolux."
+   ],
+   "src": "Electrolux (المملكة المتحدة) — مقال الدعم الرسمي: Microwave combi-oven displays error code (أكواد F131)",
+   "url": "https://support.electrolux.co.uk/support-articles/article/microwave-combi-oven-displays-error-code",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "0df533f519",
+   "sec": "kitchen",
+   "dev": "ميكروويف",
+   "dev_en": "microwave",
+   "brand": "Electrolux",
+   "sym": "كودا F602 و F603 في ميكروويف إلكترولوكس: الواي فاي مش متاح",
+   "cause": "إلكترولوكس بتقول الواي فاي مش متاح.",
+   "steps": [
+    "افصل فيش الميكروويف من الكهربا قبل أي حاجة، ومتفتحش جسمه بنفسك — جواه مكثف بيحتفظ بكهربا عالية خطيرة حتى بعد الفصل، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اقفل الميكروويف من الزرار.",
+    "شغّله تاني.",
+    "لو الكود فضل، راجع الاتصال بالشبكة واطلب صيانة من Electrolux."
+   ],
+   "src": "Electrolux (المملكة المتحدة) — مقال الدعم الرسمي: Microwave combi-oven displays error code (أكواد F602 و F603)",
+   "url": "https://support.electrolux.co.uk/support-articles/article/microwave-combi-oven-displays-error-code",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "94a09a0484",
+   "sec": "kitchen",
+   "dev": "ميكروويف",
+   "dev_en": "microwave",
+   "brand": "Electrolux",
+   "sym": "أي كود F تاني في ميكروويف إلكترولوكس: عطل داخلي في الإلكترونيات",
+   "cause": "إلكترولوكس بتقول أي كود بيبدأ بحرف F ومش مذكور في قايمة الأكواد اللي بتتحل في البيت معناه عطل داخلي في إلكترونيات الجهاز.",
+   "steps": [
+    "افصل فيش الميكروويف من الكهربا قبل أي حاجة، ومتفتحش جسمه بنفسك — جواه مكثف بيحتفظ بكهربا عالية خطيرة حتى بعد الفصل، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "افصل الميكروويف من الكهربا لمدة دقيقة كاملة.",
+    "وصّله تاني وشغّله.",
+    "لو الكود رجع، اطلب زيارة صيانة من Electrolux."
+   ],
+   "src": "Electrolux (المملكة المتحدة) — مقال الدعم الرسمي: Microwave combi-oven displays error code (أكواد أي كود F تاني)",
+   "url": "https://support.electrolux.co.uk/support-articles/article/microwave-combi-oven-displays-error-code",
+   "level": "1 - الشركة المصنعة"
   }
  ]
 }

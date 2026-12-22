@@ -18848,5 +18848,75 @@
    "Vuelva a enchufarla y arranque un programa.",
    "Si el código vuelve, pida servicio técnico a Whirlpool y dele el código exacto que aparece."
   ]
+ },
+ "836c439fd5": {
+  "sym": "Códigos F240 y F439 en el microondas Electrolux: los campos táctiles no funcionan",
+  "cause": "Electrolux dice que estos códigos significan que los campos táctiles de la pantalla no funcionan bien.",
+  "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Limpie la superficie de la pantalla.",
+   "Compruebe que no haya suciedad en los campos táctiles.",
+   "Si los campos táctiles siguen sin funcionar tras la limpieza, pida servicio técnico a Electrolux."
+  ]
+ },
+ "f85d2b2747": {
+  "sym": "Código F601 en el microondas Electrolux: problema con la señal Wi-Fi",
+  "cause": "Electrolux dice que hay un problema con la señal Wi-Fi.",
+  "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Compruebe que el router funcione y que el horno esté dentro del alcance de la red.",
+   "Revise los ajustes de conexión inalámbrica en el manual, en el capítulo 'Antes del primer uso'.",
+   "Si el código sigue, pida servicio técnico a Electrolux."
+  ]
+ },
+ "c604ffe719": {
+  "sym": "Código F604 en el microondas Electrolux: falló la primera conexión al Wi-Fi",
+  "cause": "Electrolux dice que la primera conexión al Wi-Fi ha fallado.",
+  "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Compruebe que el router funcione y que la contraseña sea correcta.",
+   "Revise los ajustes de conexión inalámbrica en el manual y vuelva a intentar la conexión.",
+   "Si el código sigue, pida servicio técnico a Electrolux."
+  ]
+ },
+ "41da3ccc9d": {
+  "sym": "Código F908 en el microondas Electrolux: el sistema no conecta con el panel de control",
+  "cause": "Electrolux dice que el sistema del horno no puede conectar con el panel de control.",
+  "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague el horno.",
+   "Vuelva a encenderlo tras un momento.",
+   "Si el código sigue, pida servicio técnico a Electrolux."
+  ]
+ },
+ "b2cf3eeff9": {
+  "sym": "Código F131 en el microondas Electrolux: el sensor del magnetrón está demasiado caliente",
+  "cause": "Electrolux dice que la temperatura del sensor del magnetrón es demasiado alta.",
+  "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague el horno.",
+   "Espere a que se enfríe.",
+   "Vuelva a encenderlo; si el código vuelve, pida servicio técnico a Electrolux."
+  ]
+ },
+ "0df533f519": {
+  "sym": "Códigos F602 y F603 en el microondas Electrolux: el Wi-Fi no está disponible",
+  "cause": "Electrolux dice que el Wi-Fi no está disponible.",
+  "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague el horno.",
+   "Vuelva a encenderlo.",
+   "Si el código sigue, revise la conexión de red y pida servicio técnico a Electrolux."
+  ]
+ },
+ "94a09a0484": {
+  "sym": "Cualquier otro código F en un microondas Electrolux: avería electrónica interna",
+  "cause": "Electrolux dice que cualquier código que empiece por F y no esté en su lista de códigos que puede resolver usted mismo indica una avería electrónica interna.",
+  "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desconecte el horno de la corriente un minuto completo.",
+   "Vuelva a conectarlo y enciéndalo.",
+   "Si el código vuelve, pida una visita de servicio técnico a Electrolux."
+  ]
  }
 }

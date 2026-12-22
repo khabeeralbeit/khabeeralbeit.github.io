@@ -18850,5 +18850,75 @@
    "Fişi tekrar takın ve bir program başlatın.",
    "Kod geri gelirse Whirlpool servisini arayın ve ekrandaki kodu aynen söyleyin."
   ]
+ },
+ "836c439fd5": {
+  "sym": "Electrolux mikrodalga F240 ve F439 kodları: ekrandaki dokunmatik alanlar çalışmıyor",
+  "cause": "Electrolux, bu kodların ekrandaki dokunmatik alanların düzgün çalışmadığı anlamına geldiğini söylüyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Ekranın yüzeyini temizleyin.",
+   "Dokunmatik alanlarda kir olmadığından emin olun.",
+   "Temizlikten sonra alanlar hâlâ çalışmıyorsa Electrolux servisini arayın."
+  ]
+ },
+ "f85d2b2747": {
+  "sym": "Electrolux mikrodalga F601 kodu: Wi-Fi sinyalinde sorun",
+  "cause": "Electrolux, Wi-Fi sinyalinde bir sorun olduğunu söylüyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Yönlendiricinin çalıştığını ve fırının ağ menzilinde olduğunu kontrol edin.",
+   "Kullanım kılavuzunun 'İlk kullanımdan önce' bölümünden kablosuz bağlantı ayarlarını kontrol edin.",
+   "Kod devam ederse Electrolux servisini arayın."
+  ]
+ },
+ "c604ffe719": {
+  "sym": "Electrolux mikrodalga F604 kodu: Wi-Fi'ye ilk bağlantı başarısız",
+  "cause": "Electrolux, Wi-Fi'ye ilk bağlantının başarısız olduğunu söylüyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Yönlendiricinin çalıştığını ve şifrenin doğru olduğunu kontrol edin.",
+   "Kullanım kılavuzundaki kablosuz bağlantı ayarlarını kontrol edin ve yeniden bağlanmayı deneyin.",
+   "Kod devam ederse Electrolux servisini arayın."
+  ]
+ },
+ "41da3ccc9d": {
+  "sym": "Electrolux mikrodalga F908 kodu: sistem kontrol paneline bağlanamıyor",
+  "cause": "Electrolux, fırın sisteminin kontrol paneline bağlanamadığını söylüyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Fırını kapatın.",
+   "Bir süre sonra tekrar açın.",
+   "Kod devam ederse Electrolux servisini arayın."
+  ]
+ },
+ "b2cf3eeff9": {
+  "sym": "Electrolux mikrodalga F131 kodu: magnetron sensörü çok sıcak",
+  "cause": "Electrolux, magnetron sensörünün sıcaklığının çok yüksek olduğunu söylüyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Fırını kapatın.",
+   "Soğuyana kadar bekleyin.",
+   "Tekrar açın; kod geri gelirse Electrolux servisini arayın."
+  ]
+ },
+ "0df533f519": {
+  "sym": "Electrolux mikrodalga F602 ve F603 kodları: Wi-Fi kullanılamıyor",
+  "cause": "Electrolux, Wi-Fi'nin kullanılamadığını söylüyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Fırını kapatın.",
+   "Tekrar açın.",
+   "Kod devam ederse ağ bağlantısını kontrol edin ve Electrolux servisini arayın."
+  ]
+ },
+ "94a09a0484": {
+  "sym": "Electrolux mikrodalgada başka herhangi bir F kodu: iç elektronik arızası",
+  "cause": "Electrolux, kendi çözebileceğiniz kodlar listesinde olmayan ve F ile başlayan her kodun iç elektronik arızası anlamına geldiğini söylüyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Fırını bir dakika tam olarak elektrikten kesin.",
+   "Tekrar bağlayın ve açın.",
+   "Kod geri gelirse Electrolux'ten servis randevusu isteyin."
+  ]
  }
 }
