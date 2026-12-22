@@ -17676,5 +17676,73 @@
    "Si solo hay una pieza grande, agregue otras 2 o 3 piezas para equilibrar.",
    "Asegúrese de que la lavadora esté sobre un suelo nivelado y estable."
   ]
+ },
+ "78e2a92ece": {
+  "sym": "Código CL en la lavadora LG: El bloqueo para niños está activado (no funciona mal)",
+  "cause": "CL no es un código de mal funcionamiento, es una declaración de que el bloqueo para niños está activado, el panel de botones está bloqueado y la configuración no se cambia.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Asegúrese de que la lavadora tenga electricidad.",
+   "Mantén pulsado el botón de bloqueo infantil durante 3 segundos hasta que se desbloquee.",
+   "En los modelos, el botón no es un solo botón: el bloqueo se desactiva presionando continuamente dos botones juntos; consulte el manual de su dispositivo."
+  ]
+ },
+ "f7289588be": {
+  "sym": "Código tCL en la lavadora LG: Debes ejecutar un ciclo de limpieza de tambor",
+  "cause": "La lavadora cuenta el número de lavados y te recuerda que es momento de realizar un ciclo de limpieza de tambor (Tub Clean) para evitar depósitos y olores.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Vacía el tambor y añade limpiador en polvo para lavadoras.",
+   "Encienda la lavadora y configure el programa en Tub Clean. Si no hay ninguna opción con este nombre, presione el botón Tub Clean y luego Start.",
+   "Si desea saltarse el curso, gire la tecla del programa a cualquier otro programa.",
+   "El mensaje también puede aparecer para cuántos lavados: Ejecute Tub Clean una vez al mes y listo."
+  ]
+ },
+ "5f38ed2718": {
+  "sym": "Código SUD de la lavadora LG: espuma excesiva",
+  "cause": "La lavadora detecta que hay exceso de jabón, por lo que ejecuta un ciclo de enjuague para romper la espuma; esto dura el lavado aproximadamente dos horas. Si por la tarde sale mucha espuma, la lavadora se para para que no gotee.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Reduce el detergente hasta que desaparezca la espuma.",
+   "Si usas detergente líquido, llena el vaso solo hasta la línea Max y no pongas detergente en polvo en el vaso del líquido.",
+   "Si usas cápsulas, pon una cápsula dentro del tambor con la ropa, no en el cajón del detergente."
+  ]
+ },
+ "c29aa1a121": {
+  "sym": "Código Cd en lavadora LG (lavadora con secadora): Ciclo de enfriamiento después del secado",
+  "cause": "Cd no es un mal funcionamiento, esto significa \"enfriamiento\"; el ciclo de enfriamiento comienza automáticamente una vez finalizado el secado.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Quitar la ropa inmediatamente después de terminar el secado; Si lo dejas, la lavadora le dará la vuelta de vez en cuando durante 4 horas para que no se arrugue.",
+   "El mensaje permanece en la pantalla hasta que retire el polvo o presione Inicio/Pausa."
+  ]
+ },
+ "8ff4663cb0": {
+  "sym": "Código OPn en la lavadora LG: El cajón del jabón no está cerrado",
+  "cause": "La lavadora funcionó con el cajón del detergente sin meter del todo, o el cajón se abrió mientras funcionaba.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Empuja el cajón del detergente hasta el fondo y ciérralo bien.",
+   "Si el código vuelve a aparecer, solicite mantenimiento a LG."
+  ]
+ },
+ "4386c2d1ca": {
+  "sym": "Códigos Ed1 a Ed5 en la lavadora LG: Problema al bombear jabón líquido (ezDispense)",
+  "cause": "La cantidad de jabón líquido en el tanque no es tan baja como se esperaba o la lavadora ha detectado un mal funcionamiento en la bomba de jabón.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Comprueba que el detergente sea líquido, no en polvo y no endurecido.",
+   "Limpie los residuos de jabón del cajón porque pueden bloquear el camino del jabón.",
+   "Si el código no funciona, solicite mantenimiento a LG."
+  ]
+ },
+ "79f3617b06": {
+  "sym": "Código dcL en la lavadora LG: ciclo de limpieza de boquillas de jabón líquido",
+  "cause": "dcL aparece cuando ha activado la función de limpieza de boquillas ezDispense, un programa de mantenimiento que limpia las boquillas y la manguera. Lo usas cuando cambias el tipo de jabón o si la función no funciona por un tiempo.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Vacíe el tanque de jabón y lávelo, luego llénelo con agua hasta la línea Max.",
+   "Active la función Limpieza de boquillas desde el menú (puede limpiar un tanque o ambos); consulte el manual de su dispositivo para conocer los pasos exactos."
+  ]
  }
 }

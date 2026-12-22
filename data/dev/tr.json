@@ -17678,5 +17678,73 @@
    "Tek büyük parça varsa 2-3 parça daha ekleyerek dengeleyin.",
    "Çamaşır makinesinin düz ve sağlam bir zemin üzerinde olduğundan emin olun."
   ]
+ },
+ "78e2a92ece": {
+  "sym": "LG çamaşır makinesindeki CL kodu: Çocuk kilidi açık (arızalı değil)",
+  "cause": "CL bir arıza kodu değildir, çocuk kilidinin devreye girdiğini, tuş panelinin kilitlendiğini ve ayarların değişmediğini ifade eder.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çamaşır makinesinin elektrikle çalıştığından emin olun.",
+   "Çocuk kilidi düğmesine 3 saniye basılı tutun, kilit açılana kadar.",
+   "Modellerde düğme tek düğme değildir — iki düğmeye sürekli basıldığında kilit devre dışı bırakılır, cihazınızın kullanım kılavuzuna bakın."
+  ]
+ },
+ "f7289588be": {
+  "sym": "LG çamaşır makinesinde tCL kodu: Bir tambur temizleme döngüsü çalıştırmalısınız",
+  "cause": "Çamaşır makinesi, yıkama sayısını sayar ve tortu ve kokuyu önlemek için tambur temizleme döngüsünün (Tub Clean) zamanının geldiğini size hatırlatır.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Tamburu boşaltın ve toz çamaşır makinesi temizleyicisi ekleyin.",
+   "Çamaşır makinesini açın ve programı Kazan Temizleme olarak ayarlayın. Bu isimde bir seçenek yoksa Küvet Temizleme düğmesine ve ardından Başlat'a basın.",
+   "Dersi atlamak istiyorsanız program tuşunu başka bir programa çevirin.",
+   "Kaç yıkama olduğuna ilişkin mesaj da görünebilir: Küvet Temizliğini ayda bir kez çalıştırın, hepsi bu."
+  ]
+ },
+ "5f38ed2718": {
+  "sym": "LG çamaşır makinesi SUD kodu: Aşırı köpük",
+  "cause": "Çamaşır makinesi fazla sabun olduğunu algılar ve köpüğü kırmak için bir durulama işlemi başlatır; bu, yıkamanın yaklaşık iki saat sürmesini sağlar. Öğleden sonra çok köpük oluşursa, çamaşır makinesi sızıntı yapmaması için durur.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Köpük kaybolana kadar deterjanı azaltın.",
+   "Sıvı deterjan kullanıyorsanız kabı yalnızca Max çizgisine kadar doldurun, sıvı kabına toz deterjan koymayın.",
+   "Kapsül kullanıyorsanız bir kapsülü deterjan çekmecesine değil, çamaşırla birlikte tambura koyun."
+  ]
+ },
+ "c29aa1a121": {
+  "sym": "LG çamaşır makinesindeki Cd kodu (kurutuculu çamaşır makinesi): Kurutma sonrası soğutma döngüsü",
+  "cause": "Cd bir arıza değildir, bu \"soğutma\" anlamına gelir — kurutma işlemi bittikten sonra soğutma döngüsü otomatik olarak başlar.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kurutma işlemi tamamlandıktan sonra giysileri hemen çıkarın; Bırakırsanız çamaşır makinesi kırışmaması için 4 saat boyunca ara sıra çevirecektir.",
+   "Siz tozu temizleyene veya Başlat/Duraklat tuşuna basana kadar mesaj ekranda kalır."
+  ]
+ },
+ "8ff4663cb0": {
+  "sym": "LG çamaşır makinesinde OPn kodu: Sabun çekmecesi kapatılmıyor",
+  "cause": "Çamaşır makinesi deterjan çekmecesi tam takılı değilken çalıştı ya da çalışırken çekmece açıldı.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Deterjan çekmecesini sonuna kadar itin ve iyice kapatın.",
+   "Kod tekrar gelirse LG'den bakım talebinde bulunun."
+  ]
+ },
+ "4386c2d1ca": {
+  "sym": "LG çamaşır makinesinde Ed1 ila Ed5 kodları: Sıvı sabun pompalama sorunu (ezDispense)",
+  "cause": "Tanktaki sıvı sabun miktarı beklendiği kadar düşük değil veya çamaşır makinesi sabun pompasında bir arıza tespit etti.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Deterjanın sıvı olduğunu, toz ya da katılaşmış olmadığını kontrol edin.",
+   "Sabun yolunu tıkayabileceği için çekmecedeki sabun kalıntısını temizleyin.",
+   "Kod bozuksa LG'den bakım talebinde bulunun."
+  ]
+ },
+ "79f3617b06": {
+  "sym": "LG çamaşır makinesindeki dcL kodu: Sıvı sabun püskürtme ucu temizleme döngüsü",
+  "cause": "dcL, püskürtme uçlarını ve hortumu temizleyen bir bakım programı olan püskürtme ucu temizleme işlevi ezDispense'i etkinleştirdiğinizde görünür. Sabunun cinsini değiştirdiğinizde veya fonksiyonu bir süre çalışmadığında kullanırsınız.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Sabun haznesini boşaltıp yıkayın, ardından Max çizgisine kadar suyla doldurun.",
+   "Menüden Nozul Temizleme fonksiyonunu etkinleştirin (bir tankı veya her ikisini birden temizleyebilirsiniz) — tam adımlar için cihazınızın kılavuzuna bakın."
+  ]
  }
 }

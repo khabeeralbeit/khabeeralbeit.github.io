@@ -17678,5 +17678,73 @@
    "If only one large piece, add 2-3 other pieces to balance.",
    "Make sure that the washing machine is on a level and stable floor."
   ]
+ },
+ "78e2a92ece": {
+  "sym": "CL code in the LG washing machine: The child lock is on (not malfunctioning)",
+  "cause": "CL is not a malfunction code, this is a statement that the child lock is activated, the button panel is locked and the settings are not changed.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Make sure that the washing machine is on electricity.",
+   "Press and hold the child lock button for 3 seconds until the lock releases.",
+   "In models, the button is not one button — the lock is disengaged by continuously pressing two buttons together, see the manual for your device."
+  ]
+ },
+ "f7289588be": {
+  "sym": "tCL code in the LG washing machine: You must run a drum cleaning cycle",
+  "cause": "The washing machine counts the number of washes and reminds you that it is time for a drum cleaning cycle (Tub Clean) to prevent deposits and odor.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Empty the drum and add powdered washing machine cleaner.",
+   "Turn on the washing machine and set the program to Tub Clean. If there is no option with this name, press the Tub Clean button and then Start.",
+   "If you want to skip the course, turn the program key to any other program.",
+   "The message can appear for how many washes as well: Run Tub Clean once a month and that’s it."
+  ]
+ },
+ "5f38ed2718": {
+  "sym": "LG washing machine SUD code: Excessive suds",
+  "cause": "The washing machine senses that there is excess soap, so it runs a rinse cycle to break up the foam - this lasts the wash for about two hours. If there is a lot of foam in the afternoon, the washing machine stops so that it does not leak.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Reduce the detergent until the suds disappear.",
+   "If you use liquid detergent, fill the cup only up to the Max line, and never put powder detergent in the liquid cup.",
+   "If you use pods, put one pod inside the drum with the laundry, not in the detergent drawer."
+  ]
+ },
+ "c29aa1a121": {
+  "sym": "Cd code in LG washing machine (washer with dryer): Cooling cycle after drying",
+  "cause": "Cd is not a malfunction, this means “cool down” — the cooling cycle starts automatically after drying is finished.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Remove clothes immediately after drying is finished; If you leave it, the washing machine will turn it over from time to time for 4 hours so that it does not wrinkle.",
+   "The message remains on the screen until you remove the dust or press Start/Pause."
+  ]
+ },
+ "8ff4663cb0": {
+  "sym": "OPn code in the LG washing machine: The soap drawer is not closed",
+  "cause": "The washer ran with the detergent drawer not fully inserted, or the drawer was opened while it was running.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Push the detergent drawer fully in and close it properly.",
+   "If the code comes back again, request maintenance from LG."
+  ]
+ },
+ "4386c2d1ca": {
+  "sym": "Codes Ed1 to Ed5 in the LG washing machine: Problem pumping liquid soap (ezDispense)",
+  "cause": "The amount of liquid soap in the tank is not as low as expected, or the washing machine has detected a malfunction in the soap pump.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check that the detergent is a liquid type, not powder and not hardened.",
+   "Clean the soap residue from the drawer because it can block the soap path.",
+   "If the code is broken, request maintenance from LG."
+  ]
+ },
+ "79f3617b06": {
+  "sym": "dcL code in the LG washing machine: Liquid soap nozzle cleaning cycle",
+  "cause": "dcL appears when you have activated the nozzle cleaning function ezDispense — a maintenance program that cleans the nozzles and hose. You use it when you change the type of soap or if the function has not worked for a while.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Empty the soap tank and wash it, then fill it with water up to the Max line.",
+   "Activate the Nozzle Clean function from the menu (you can clean one tank or both) — check your device’s manual for the exact steps."
+  ]
  }
 }
