@@ -1960,6 +1960,181 @@
    "m": "The machine's draining needs checking.",
    "k": "The pump filter is blocked, the drain hose is kinked or too high, or the pump or its connection has failed.",
    "f": "Unplug it, clean the pump filter, check the hose and its height, and measure the pump; if it runs without draining, it is the pump or its impeller."
+  },
+  "Liebherr|ثلاجة|F1": {
+   "m": "A general fault in the appliance.",
+   "k": "Any sensor, board or lead.",
+   "f": "A technician runs a full diagnosis."
+  },
+  "GE Appliances|ميكروويف|F1": {
+   "m": "The thermal sensor is open, so the cavity overheats without the sensor reading it.",
+   "k": "The thermal sensor, or its lead is broken or its plug is loose.",
+   "f": "A technician measures the sensor and replaces it. The user unplugs it for 30 seconds and restarts; if the code returns, do not use the convection or grill programmes and wait for the technician."
+  },
+  "Mitsubishi Electric|تكييف|F1": {
+   "m": "Wrong phase sequence detected, on a three-phase supply.",
+   "k": "The phase order is wrong.",
+   "f": "An electrician swaps two phases and checks the order."
+  },
+  "Atlant|ثلاجة|F1": {
+   "m": "Fridge air sensor fault.",
+   "k": "The sensor, its lead, or its connector.",
+   "f": "A technician checks the lead and the connectors and replaces the sensor if it has failed."
+  },
+  "Ballu|تكييف|F1": {
+   "m": "On some cassette and semi-industrial diagrams: a communication error between the units.",
+   "k": "The connecting cable, or electromagnetic interference.",
+   "f": "Technician job: check the connecting cable and the earthing."
+  },
+  "Hisense|ثلاجة|F1": {
+   "m": "The fridge compartment temperature reading is out of range, high or low without sense.",
+   "k": "The fridge sensor or its lead.",
+   "f": "A technician measures the sensor and replaces it."
+  },
+  "Hisense|تكييف|F1": {
+   "m": "The wired remote temperature sensor has failed.",
+   "k": "The remote sensor.",
+   "f": "A technician replaces the remote."
+  },
+  "TCL|ثلاجة|F1": {
+   "m": "Evaporator sensor fault.",
+   "k": "The sensor, how it is fitted, or its lead.",
+   "f": "A technician measures and replaces the sensor. The signs are ice on the evaporator and weak cooling."
+  },
+  "Daewoo|ثلاجة|F1": {
+   "m": "The freezer temperature sensor is open or shorted.",
+   "k": "The sensor or its lead.",
+   "f": "A technician measures and replaces the sensor. The appliance keeps cooling on a timed on and off cycle until it is changed."
+  },
+  "Blue Star|تكييف|F1": {
+   "m": "Ambient temperature sensor fault.",
+   "k": "The sensor or its lead.",
+   "f": "A technician measures and replaces the sensor."
+  },
+  "York|تكييف|F1": {
+   "m": "IPM module protection.",
+   "k": "The inverter module, or a high load.",
+   "f": "Technician job only, because of the high voltage."
+  },
+  "Orient|تكييف|F1": {
+   "m": "Outdoor unit module protection.",
+   "k": "Overheating or overcurrent in the module.",
+   "f": "The module's temperature and current need checking."
+  },
+  "Dawlance|غسالة ملابس|F1": {
+   "m": "The water level sensor has failed.",
+   "k": "The pressure or level sensor, or its hose.",
+   "f": "The pressure or level sensor and its hose need checking."
+  },
+  "PEL|تكييف|F1": {
+   "m": "Module protection in the outdoor unit.",
+   "k": "Overheating or overcurrent in the module.",
+   "f": "The module's temperature and current need checking."
+  },
+  "Tornado|غسالة أطباق|F2": {
+   "m": "The machine cannot drain the water.",
+   "k": "The drain hose and the filter may be blocked.",
+   "f": "Cancel the programme. If the error continues, call customer service."
+  },
+  "Tornado|مجفف ملابس|F2": {
+   "m": "The dryer is not heating.",
+   "k": "The compressor NTC sensor is disconnected or has failed, or the control board has failed.",
+   "f": "Check that the room the appliance stands in is between 10 and 35C. Check that the low voltage sensor wiring is sound and its terminals are connected to the board."
+  },
+  "Fresh|تكييف|F2": {
+   "m": "Evaporator sensor fault.",
+   "k": "The coil sensor is open, or reading wrongly.",
+   "f": "The sensor needs measuring and replacing."
+  },
+  "Bosch|تكييف|F2": {
+   "m": "The condenser coil temperature sensor (T3) is open or shorted.",
+   "k": "The sensor or its lead.",
+   "f": "A technician measures and replaces the sensor. The signs are a machine that does not cut out, or cuts out early."
+  },
+  "Zanussi|غسالة أطباق|F2": {
+   "m": "Draining problem, shown as an alternative code.",
+   "k": "The same causes as i20.",
+   "f": "The same steps as i20."
+  },
+  "Whirlpool|ميكروويف|F2": {
+   "m": "The cavity temperature sensor is shorted, the same sensor failing the other way.",
+   "k": "The sensor, or a short in the lead.",
+   "f": "Same as F1: a technician measures and replaces the sensor. Do not run the machine with this code."
+  },
+  "Haier|ثلاجة|F2": {
+   "m": "Fridge temperature sensor R2 fault.",
+   "k": "The sensor is open or shorted.",
+   "f": "Check the sensor and its connection."
+  },
+  "Haier|مجفف ملابس|F2": {
+   "m": "Pump or water level switch fault.",
+   "k": "The water tank is full, or the level switch has failed.",
+   "f": "Empty the water tank first, and if the code stays, call service."
+  },
+  "Haier|تكييف|F2": {
+   "m": "Compressor overcurrent.",
+   "k": "The compressor, or a high running pressure.",
+   "f": "Measure the compressor current and the pressures."
+  },
+  "Midea|غسالة ملابس|F2": {
+   "m": "EEPROM failure: call Midea service.",
+   "k": "The cable or connection between the control boards, or the board itself.",
+   "f": "Check the connections first; if they are sound, the board needs testing or programming by a technician."
+  },
+  "Carrier|تكييف|F2": {
+   "m": "The condenser coil temperature sensor (T3) is open or shorted.",
+   "k": "The sensor or its connection.",
+   "f": "The sensor needs checking."
+  },
+  "Gree|تكييف|F2": {
+   "m": "Condenser temperature sensor fault.",
+   "k": "The sensor or its connection.",
+   "f": "Check the sensor and the connections."
+  },
+  "Electrolux|غسالة أطباق|F2": {
+   "m": "The machine cannot drain the water.",
+   "k": "The drain hose or the filters are blocked.",
+   "f": "Cancel the programme, clean the drain hose and the filters, and call service if the problem continues."
+  },
+  "Electrolux|فرن|F2": {
+   "m": "The door will not open, because the lock is not releasing.",
+   "k": "The lock system, or the release thermostat.",
+   "f": "Check the lock system and the thermostat."
+  },
+  "KitchenAid|ثلاجة|F2": {
+   "m": "Fridge defrost sensor fault.",
+   "k": "The sensor or its connection.",
+   "f": "Check the sensor and the connection."
+  },
+  "Miele|مجفف ملابس|F2": {
+   "m": "Heater bank temperature sensor (2R30) fault.",
+   "k": "The sensor or its circuit.",
+   "f": "Check the heater bank temperature sensor and its circuit."
+  },
+  "KitchenAid|فرن|F2": {
+   "m": "Keypad system fault.",
+   "k": "The keypad or its connection.",
+   "f": "If the keypad is connected properly and the code shows, replace it."
+  },
+  "Candy|مجفف ملابس|F2": {
+   "m": "Drain pump or water level switch fault.",
+   "k": "The pump or the level switch.",
+   "f": "Check the pump, the level switch and their connections; the document says to call customer service."
+  },
+  "Vestel|سطح طبخ|F2": {
+   "m": "Strong pulsing light on the touch sensor.",
+   "k": "Flickering or flashing light on the control surface.",
+   "f": "Dim the light or move the light source away."
+  },
+  "Godrej|تكييف|F2": {
+   "m": "The compressor is out of step.",
+   "k": "The service manual gives the fault description only, with no specific cause.",
+   "f": "Check the power module and the compressor as the service manual sets out."
+  },
+  "Godrej|غسالة ملابس|F2": {
+   "m": "The heater has failed.",
+   "k": "The heating element is open.",
+   "f": "The heater needs measuring and replacing."
   }
  }
 }
