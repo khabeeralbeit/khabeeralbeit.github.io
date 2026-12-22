@@ -19320,5 +19320,68 @@
   ],
   "doc": "Candy — resmî hata kodu sayfası (candy-home.com, İspanya)",
   "note": "Candy bu kodların bazılarını iki şekilde yazar: bazı kılavuzlarda E1 ve E4, resmî destek sayfasında E01 ve E04. İkisi de burada, her biri kendi belgesiyle kayıtlı; ekran hangisini gösterirse göstersin satırını bulursun."
+ },
+ "25fc2bf9c9": {
+  "sym": "Haier split klima E1 kodu: iç ünite oda sıcaklık sensörü arızası",
+  "cause": "Haier'nin resmî tablosuna göre E1, iç ünitedeki oda sıcaklık sensörünün arızalı olduğunu gösterir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "İç üniteyi kendiniz açmayın.",
+   "Haier bu kodun ancak satış sonrası servis tarafından çözüleceğini söylüyor: Haier hattını arayın ve ekrandaki kodu söyleyin."
+  ]
+ },
+ "4842296b48": {
+  "sym": "Haier split klima E2 kodu: boru sıcaklık sensörü arızası",
+  "cause": "Haier'nin resmî tablosuna göre E2, boru sıcaklık sensörünün arızalı olduğunu gösterir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "İç üniteyi kendiniz açmayın.",
+   "Haier bu kodun ancak satış sonrası servis tarafından çözüleceğini söylüyor: Haier hattını arayın ve ekrandaki kodu söyleyin."
+  ]
+ },
+ "56f2e72902": {
+  "sym": "Haier split klima E4 kodu: iç EEPROM arızası",
+  "cause": "Haier'nin resmî tablosuna göre E4, iç karttaki EEPROM çipinin arızalı olduğunu gösterir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Bu bir kart arızasıdır, evde yapılacak iş değildir.",
+   "Haier bu kodun ancak satış sonrası servis tarafından çözüleceğini söylüyor: Haier hattını arayın ve ekrandaki kodu söyleyin."
+  ]
+ },
+ "386d748be1": {
+  "sym": "Haier split klima E5 kodu: iç ünite buzlanma koruması",
+  "cause": "Haier'nin resmî tablosuna göre E5, iç ünitenin buzlanma korumasına girdiğini gösterir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Cihazı bir süre kendi hâline bırakın; bu koruma buzunu kendi çözer.",
+   "Haier bu kodun ancak satış sonrası servis tarafından çözüleceğini söylüyor: Haier hattını arayın ve ekrandaki kodu söyleyin."
+  ]
+ },
+ "3481b2cf77": {
+  "sym": "Haier split klima E7 kodu: iç ve dış ünite arasında iletişim arızası",
+  "cause": "Haier'nin resmî tablosuna göre E7, iç ve dış ünite arasındaki iletişimin kesildiğini gösterir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Cihazın şalterinde elektrik olduğunu kontrol edin, kablolara kendiniz dokunmayın.",
+   "Haier bu kodun ancak satış sonrası servis tarafından çözüleceğini söylüyor: Haier hattını arayın ve ekrandaki kodu söyleyin."
+  ]
+ },
+ "89fa5dd108": {
+  "sym": "Haier split klima E9 kodu: ısıtmada iç ünite aşırı yük koruması",
+  "cause": "Haier'nin resmî tablosuna göre E9, ısıtma sırasında iç ünitenin aşırı yük korumasına girdiğini gösterir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "İç ünite filtresini temizleyin ve hava akışını engelleyen bir şey olmadığını kontrol edin.",
+   "Haier bu kodun ancak satış sonrası servis tarafından çözüleceğini söylüyor: Haier hattını arayın ve ekrandaki kodu söyleyin."
+  ]
+ },
+ "6d2fbcc646": {
+  "sym": "Haier split klima E14 kodu: iç fan motoru arızası",
+  "cause": "Haier'nin resmî tablosuna göre E14, iç ünite fan motorunun arızalı olduğunu gösterir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Fanı elle çevirmeyin, üniteyi sökmeyin.",
+   "Haier bu kodun ancak satış sonrası servis tarafından çözüleceğini söylüyor: Haier hattını arayın ve ekrandaki kodu söyleyin."
+  ]
  }
 }

@@ -19318,5 +19318,68 @@
   ],
   "doc": "Candy — página oficial de códigos de error (candy-home.com, España)",
   "note": "Candy escribe algunos de estos códigos de dos formas: E1 y E4 en algunos manuales, E01 y E04 en la página oficial de soporte. Ambas están aquí, cada una con su documento, para que encuentres tu fila con cualquiera de las dos."
+ },
+ "25fc2bf9c9": {
+  "sym": "Código E1 en el aire acondicionado Haier: fallo del sensor de temperatura ambiente interior",
+  "cause": "La tabla oficial de Haier dice que E1 significa que ha fallado el sensor de temperatura ambiente de la unidad interior.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "No abras la unidad interior tú mismo.",
+   "Haier indica que este código lo resuelve el servicio posventa: llama al teléfono de Haier y diles el código que aparece."
+  ]
+ },
+ "4842296b48": {
+  "sym": "Código E2 en el aire acondicionado Haier: fallo del sensor de temperatura de la tubería",
+  "cause": "La tabla oficial de Haier dice que E2 significa que ha fallado el sensor de temperatura de la tubería.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "No abras la unidad interior tú mismo.",
+   "Haier indica que este código lo resuelve el servicio posventa: llama al teléfono de Haier y diles el código que aparece."
+  ]
+ },
+ "56f2e72902": {
+  "sym": "Código E4 en el aire acondicionado Haier: fallo de la EEPROM interior",
+  "cause": "La tabla oficial de Haier dice que E4 significa que ha fallado el chip EEPROM de la placa interior.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Es una avería de placa, no se hace en casa.",
+   "Haier indica que este código lo resuelve el servicio posventa: llama al teléfono de Haier y diles el código que aparece."
+  ]
+ },
+ "386d748be1": {
+  "sym": "Código E5 en el aire acondicionado Haier: protección antihielo interior",
+  "cause": "La tabla oficial de Haier dice que E5 significa que la unidad interior ha entrado en protección antihielo.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Deja el equipo tranquilo un rato; esta protección quita el hielo sola.",
+   "Haier indica que este código lo resuelve el servicio posventa: llama al teléfono de Haier y diles el código que aparece."
+  ]
+ },
+ "3481b2cf77": {
+  "sym": "Código E7 en el aire acondicionado Haier: fallo de comunicación entre unidad interior y exterior",
+  "cause": "La tabla oficial de Haier dice que E7 significa que ha fallado la comunicación entre la unidad interior y la exterior.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Comprueba que el equipo tenga corriente en su diferencial y no toques el cableado tú mismo.",
+   "Haier indica que este código lo resuelve el servicio posventa: llama al teléfono de Haier y diles el código que aparece."
+  ]
+ },
+ "89fa5dd108": {
+  "sym": "Código E9 en el aire acondicionado Haier: sobrecarga de la unidad interior en calefacción",
+  "cause": "La tabla oficial de Haier dice que E9 significa que la unidad interior ha entrado en protección por sobrecarga mientras calienta.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Limpia el filtro interior y comprueba que nada bloquee el paso del aire.",
+   "Haier indica que este código lo resuelve el servicio posventa: llama al teléfono de Haier y diles el código que aparece."
+  ]
+ },
+ "6d2fbcc646": {
+  "sym": "Código E14 en el aire acondicionado Haier: fallo del motor del ventilador interior",
+  "cause": "La tabla oficial de Haier dice que E14 significa que ha fallado el motor del ventilador de la unidad interior.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "No gires el ventilador con la mano ni desmontes la unidad.",
+   "Haier indica que este código lo resuelve el servicio posventa: llama al teléfono de Haier y diles el código que aparece."
+  ]
  }
 }

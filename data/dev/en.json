@@ -19320,5 +19320,68 @@
   ],
   "doc": "Candy — official error code page (candy-home.com, Spain)",
   "note": "Candy prints some of these codes two ways: E1 and E4 in some instruction manuals, E01 and E04 on the official support page. Both are recorded here, each with its own document, so a display showing either form finds its row."
+ },
+ "25fc2bf9c9": {
+  "sym": "Haier split AC code E1: indoor room temperature sensor failure",
+  "cause": "Haier's official table says E1 means the indoor room temperature sensor has failed.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Do not open the indoor unit yourself.",
+   "Haier says this code is solved by after-sales service: call Haier's hotline and tell them the code on the display."
+  ]
+ },
+ "4842296b48": {
+  "sym": "Haier split AC code E2: pipe temperature sensor failure",
+  "cause": "Haier's official table says E2 means the pipe temperature sensor has failed.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Do not open the indoor unit yourself.",
+   "Haier says this code is solved by after-sales service: call Haier's hotline and tell them the code on the display."
+  ]
+ },
+ "56f2e72902": {
+  "sym": "Haier split AC code E4: indoor EEPROM failure",
+  "cause": "Haier's official table says E4 means the EEPROM chip on the indoor board has failed.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "This is a board fault, not home work.",
+   "Haier says this code is solved by after-sales service: call Haier's hotline and tell them the code on the display."
+  ]
+ },
+ "386d748be1": {
+  "sym": "Haier split AC code E5: indoor anti-frosting protection",
+  "cause": "Haier's official table says E5 means the indoor unit has entered anti-frosting protection.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Leave the unit alone for a while; this protection clears the frost by itself.",
+   "Haier says this code is solved by after-sales service: call Haier's hotline and tell them the code on the display."
+  ]
+ },
+ "3481b2cf77": {
+  "sym": "Haier split AC code E7: indoor to outdoor communication fault",
+  "cause": "Haier's official table says E7 means the communication between the indoor and outdoor units has failed.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check the unit has power at its breaker, and do not touch the wiring yourself.",
+   "Haier says this code is solved by after-sales service: call Haier's hotline and tell them the code on the display."
+  ]
+ },
+ "89fa5dd108": {
+  "sym": "Haier split AC code E9: indoor unit overload in heating mode",
+  "cause": "Haier's official table says E9 means the indoor unit has gone into overload protection while heating.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Clean the indoor filter and check nothing is blocking the airflow.",
+   "Haier says this code is solved by after-sales service: call Haier's hotline and tell them the code on the display."
+  ]
+ },
+ "6d2fbcc646": {
+  "sym": "Haier split AC code E14: indoor fan motor malfunction",
+  "cause": "Haier's official table says E14 means the indoor fan motor has failed.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Do not turn the fan by hand or take the unit apart.",
+   "Haier says this code is solved by after-sales service: call Haier's hotline and tell them the code on the display."
+  ]
  }
 }
