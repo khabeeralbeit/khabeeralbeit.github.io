@@ -9721,7 +9721,7 @@
   "cause": "Bağlantılarda veya hortumlarda sızıntı var veya sızdıran şamandıra bağlı değil. · Model aralığı: Maytag bulaşık makineleri (ABD modelleri)",
   "steps": [
    "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
-   "Sızıntı tepsisini gümüşleyin, sızıntı şamandırasının bağlı olduğundan emin olun ve su bağlantılarını ve hortumlarını kontrol edin.",
+   "Sızıntı tepsisini boşaltın, sızıntı şamandırasının bağlı olduğunu kontrol edin ve su bağlantılarını ve hortumları kontrol edin.",
    "Sızıntı devam ediyorsa bakım yapın."
   ]
  },
@@ -9764,7 +9764,7 @@
   "cause": "Bağlantılarda veya hortumlarda sızıntı var veya sızdıran şamandıra bağlı değil. · Model aralığı: KitchenAid bulaşık makineleri (ABD modelleri)",
   "steps": [
    "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
-   "Sızıntı tepsisini gümüşleyin, sızıntı şamandırasının bağlı olduğundan emin olun ve su bağlantılarını ve hortumlarını kontrol edin.",
+   "Sızıntı tepsisini boşaltın, sızıntı şamandırasının bağlı olduğunu kontrol edin ve su bağlantılarını ve hortumları kontrol edin.",
    "Sızıntı devam ediyorsa bakım yapın."
   ]
  },
@@ -11646,7 +11646,7 @@
    "Derhal su vanasını kapatın ve elektriği kesin.",
    "Zemine su ulaşırsa kurutun ve varsa fişi veya elektrik bağlantısını çıkarın.",
    "Bir teknisyeni arayın - Giriş valfinde, seviye sensöründe veya tahliyede arıza.",
-   "Çamaşır makinesini kendiniz sökün."
+   "Çamaşır makinesini kendiniz sökmeyin."
   ]
  },
  "8a349a5d9d": {
@@ -14484,7 +14484,7 @@
    "E01 / E02 / E03 / E06 / E07: Sensör alarmı – rehber hepsinin önüne “En kısa sürede servisi arayın” yazıyor.",
    "Bu durumda kendi başınıza hiçbir şey yapmayın: sensör bir ölçüm cihazı ve parça değişimi gerektirir ve bu evde yapabileceğiniz bir şey değildir.",
    "Kılavuzda bu arızaların dondurucu ve buzdolabının ekranında göründüğü ve sorun çözülene kadar mesajın görünür kaldığı belirtiliyor.",
-   "Bu adımlardan sonra mesaj hala devam ediyorsa Ocean satış sonrası servisini arayın ve buzdolabını kendiniz sökün.",
+   "Bu adımlardan sonra mesaj devam ederse Ocean satış sonrası servisini arayın ve buzdolabını kendiniz sökmeyin.",
    "Bu kodlar OC-780-TNF-D modelinin kılavuzundan alınmıştır ve diğer Ocean modellerinde biraz farklılık gösterebilir; model kılavuzunuzu kontrol edin."
   ]
  },
@@ -14497,7 +14497,7 @@
    "Voltaj regülatörünüz (stabilizatörünüz) varsa elektrikler normale dönene kadar kullanın.",
    "Elektrik normale döndükten sonra alarm görünür durumda kalırsa Ocean servisini arayın.",
    "Kılavuzda bu arızaların dondurucu ve buzdolabının ekranında göründüğü ve sorun çözülene kadar mesajın görünür kaldığı belirtiliyor.",
-   "Bu adımlardan sonra mesaj hala devam ediyorsa Ocean satış sonrası servisini arayın ve buzdolabını kendiniz sökün.",
+   "Bu adımlardan sonra mesaj devam ederse Ocean satış sonrası servisini arayın ve buzdolabını kendiniz sökmeyin.",
    "Bu kodlar OC-780-TNF-D modelinin kılavuzundan alınmıştır ve diğer Ocean modellerinde biraz farklılık gösterebilir; model kılavuzunuzu kontrol edin."
   ]
  },
@@ -14505,12 +14505,12 @@
   "sym": "Ocean buzdolabındaki E09, E10 ve E11 kodları: Yanlış sıcaklık",
   "cause": "Bu üçü parça hatası değil, sıcaklık alarmlarıdır. E09 Dondurucu yeterince sıcak değil, E10 Buzdolabı yeterince sıcak değil, E11 Buzdolabı çok sıcak. Kanıtlar, E09 ve E10'u uzun süreli elektrik kesintisine veya içeriye sıcak yiyecek konulmasına bağlamaktadır.",
   "steps": [
-   "E09 (Dondurucu açılmıyor): Dondurucunun sıcaklığını düşürün veya Süper Freeze'yi açın, sıcaklık geri gelene kadar kapıyı kapatın, kalan yiyecekleri çıkarın ve alarm çalmadan yeni yiyecek koymayın.",
-   "E10 (buzdolabı açık değil): Buzdolabının sıcaklığını düşürün veya Süper Soğutmayı açın, havalandırma deliklerinin önündeki alanı temizleyin ve yiyeceği sensörden uzaklaştırın.",
-   "E11 (buzdolabı çok sıcak): Super Cool'un açık olmadığından emin olun, buzdolabının sıcaklığını biraz yükseltin ve hava deliklerinin tıkalı olup olmadığına bakın.",
-   "Üçüncüsünde: Isının hızla geri dönmesi için kapıyı mümkün olduğunca kapalı bırakın.",
+   "E09 (dondurucu yeterince soğutmuyor): dondurucu sıcaklığını düşürün veya Super Freeze'i açın, sıcaklık dönene kadar kapağı kapalı tutun, çözülen yiyecekleri çıkarın ve yeni yiyecek koymayın.",
+   "E10 (buzdolabı yeterince soğutmuyor): buzdolabı sıcaklığını düşürün veya Super Cool'ı açın, hava deliklerinin önünü boşaltın ve yiyecekleri sensörden uzaklaştırın.",
+   "E11 (buzdolabı çok soğuk): Super Cool kapalı mı bakın, buzdolabı sıcaklığını biraz yükseltin ve hava deliklerinin tıkalı olmadığını kontrol edin.",
+   "Üçünde de: sıcaklık hızlı toparlansın diye kapağı mümkün olduğunca kapalı tutun.",
    "Kılavuzda bu arızaların dondurucu ve buzdolabının ekranında göründüğü ve sorun çözülene kadar mesajın görünür kaldığı belirtiliyor.",
-   "Bu adımlardan sonra mesaj hala devam ediyorsa Ocean satış sonrası servisini arayın ve buzdolabını kendiniz sökün.",
+   "Bu adımlardan sonra mesaj devam ederse Ocean satış sonrası servisini arayın ve buzdolabını kendiniz sökmeyin.",
    "Bu kodlar OC-780-TNF-D modelinin kılavuzundan alınmıştır ve diğer Ocean modellerinde biraz farklılık gösterebilir; model kılavuzunuzu kontrol edin."
   ]
  },

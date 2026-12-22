@@ -9861,7 +9861,7 @@
   "cause": "Fugas en conexiones o mangueras, o el flotador con fugas no está conectado. · Gama de modelos: lavavajillas Maytag (modelos de EE. UU.)",
   "steps": [
    "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "Platee la bandeja de fugas, asegúrese de que el flotador de fugas esté conectado y verifique las conexiones de agua y las mangueras.",
+   "Vacía la bandeja de fugas, comprueba que el flotador de fuga esté conectado y revisa las conexiones y los tubos de agua.",
    "Si la fuga continúa, mantenimiento."
   ]
  },
@@ -9904,7 +9904,7 @@
   "cause": "Fugas en conexiones o mangueras, o el flotador con fugas no está conectado. · Gama de modelos: lavavajillas KitchenAid (modelos de EE. UU.)",
   "steps": [
    "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "Platee la bandeja de fugas, asegúrese de que el flotador de fugas esté conectado y verifique las conexiones de agua y las mangueras.",
+   "Vacía la bandeja de fugas, comprueba que el flotador de fuga esté conectado y revisa las conexiones y los tubos de agua.",
    "Si la fuga continúa, mantenimiento."
   ]
  },
@@ -11644,7 +11644,7 @@
    "Cierre la válvula de agua y desconecte la electricidad inmediatamente.",
    "Si llega agua al suelo, séquelo y retire cualquier enchufe o conexión eléctrica.",
    "Llame a un técnico - Defecto en la válvula de entrada, sensor de nivel o drenaje.",
-   "Desmonte la lavadora usted mismo."
+   "No desmontes la lavadora tú mismo."
   ]
  },
  "8a349a5d9d": {
@@ -14482,7 +14482,7 @@
    "E01 / E02 / E03 / E06 / E07: Alarma del sensor: la guía escribe delante de todos ellos \"Llame al servicio lo antes posible\".",
    "En este caso no hagas nada tú mismo: el sensor requiere un dispositivo de medición y un cambio de piezas, y no es algo que puedas hacer en casa.",
    "El manual dice que estas averías aparecen en la pantalla del congelador y del frigorífico, y que el mensaje permanece visible hasta que se solucione el problema.",
-   "Si el mensaje persiste después de estos pasos, llame al servicio postventa de Ocean y desmonte el frigorífico usted mismo.",
+   "Si el mensaje sigue después de estos pasos, llama al servicio posventa de Ocean y no desmontes la nevera tú mismo.",
    "Estos códigos provienen del manual del modelo OC-780-TNF-D y pueden diferir ligeramente en otros modelos Ocean; consulte el manual de su modelo."
   ]
  },
@@ -14495,7 +14495,7 @@
    "Si tienes un regulador de voltaje (estabilizador), úsalo hasta que la electricidad vuelva a la normalidad.",
    "Si la alarma permanece visible después de que la electricidad vuelva a la normalidad, llame al servicio Ocean.",
    "El manual dice que estas averías aparecen en la pantalla del congelador y del frigorífico, y que el mensaje permanece visible hasta que se solucione el problema.",
-   "Si el mensaje persiste después de estos pasos, llame al servicio postventa de Ocean y desmonte el frigorífico usted mismo.",
+   "Si el mensaje sigue después de estos pasos, llama al servicio posventa de Ocean y no desmontes la nevera tú mismo.",
    "Estos códigos provienen del manual del modelo OC-780-TNF-D y pueden diferir ligeramente en otros modelos Ocean; consulte el manual de su modelo."
   ]
  },
@@ -14503,12 +14503,12 @@
   "sym": "Códigos E09, E10 y E11 en el refrigerador Ocean: temperatura incorrecta",
   "cause": "Estos tres no son fallas de piezas, son alarmas de temperatura. E09 El congelador no está lo suficientemente caliente, E10 El refrigerador no está lo suficientemente caliente, E11 El refrigerador está demasiado caliente. La evidencia vincula a E09 y E10 con un corte prolongado de energía o con la colocación de comida caliente en el interior.",
   "steps": [
-   "E09 (El congelador no enciende): Reduce la temperatura del congelador o enciende el Super Freeze, cierra la puerta hasta que vuelva la temperatura, retira los restos de comida y no pongas comida nueva antes de que suene la alarma.",
-   "E10 (el refrigerador no está encendido): Baje la temperatura del refrigerador o encienda Super Cool, despeje el lugar frente a las salidas de aire y aleje los alimentos del sensor.",
-   "E11 (el frigorífico está demasiado caliente): Asegúrate de que Super Cool no esté encendido, sube un poco la temperatura del frigorífico y mira las salidas de aire para ver si no están bloqueadas.",
-   "A la tercera: Dejar la puerta cerrada lo máximo posible para que el calor vuelva rápidamente.",
+   "E09 (el congelador no enfría lo suficiente): baja la temperatura del congelador o activa Super Freeze, mantén la puerta cerrada hasta que vuelva la temperatura, saca la comida descongelada y no metas comida nueva.",
+   "E10 (la nevera no enfría lo suficiente): baja la temperatura de la nevera o activa Super Cool, despeja el espacio delante de las rejillas de aire y aparta la comida del sensor.",
+   "E11 (la nevera enfría demasiado): comprueba que Super Cool esté apagado, sube un poco la temperatura de la nevera y mira que las rejillas de aire no estén tapadas.",
+   "En los tres casos: mantén la puerta cerrada todo lo posible para que la temperatura se recupere rápido.",
    "El manual dice que estas averías aparecen en la pantalla del congelador y del frigorífico, y que el mensaje permanece visible hasta que se solucione el problema.",
-   "Si el mensaje persiste después de estos pasos, llame al servicio postventa de Ocean y desmonte el frigorífico usted mismo.",
+   "Si el mensaje sigue después de estos pasos, llama al servicio posventa de Ocean y no desmontes la nevera tú mismo.",
    "Estos códigos provienen del manual del modelo OC-780-TNF-D y pueden diferir ligeramente en otros modelos Ocean; consulte el manual de su modelo."
   ]
  },

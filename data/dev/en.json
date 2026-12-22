@@ -9895,7 +9895,7 @@
   "cause": "Leaking from connections or hoses, or the leaking float is not connected. · Model range: Maytag dishwashers (US models)",
   "steps": [
    "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
-   "Silver the leakage tray, make sure the leakage float is connected, and check the water connections and hoses.",
+   "Empty the leakage tray, make sure the leak float is connected, and check the water connections and hoses.",
    "If the leak continues, maintenance."
   ]
  },
@@ -9938,7 +9938,7 @@
   "cause": "Leaking from connections or hoses, or the leaking float is not connected. · Model range: KitchenAid dishwashers (US models)",
   "steps": [
    "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
-   "Silver the leakage tray, make sure the leakage float is connected, and check the water connections and hoses.",
+   "Empty the leakage tray, make sure the leak float is connected, and check the water connections and hoses.",
    "If the leak continues, maintenance."
   ]
  },
@@ -11646,7 +11646,7 @@
    "Close the water valve and disconnect the electricity immediately.",
    "If water reaches the floor, dry it and remove any plug or electrical connection.",
    "Call a technician - Defect in the inlet valve, level sensor, or drain.",
-   "Disassemble the washing machine yourself."
+   "Do not take the washing machine apart yourself."
   ]
  },
  "8a349a5d9d": {
@@ -14484,7 +14484,7 @@
    "E01 / E02 / E03 / E06 / E07: Sensor alarm - the guide writes in front of them all “Call the service as soon as possible.”",
    "Do not do anything yourself in this case: the sensor requires a measuring device and a change of parts, and it is not something you can do at home.",
    "The manual says that these malfunctions appear on the screen of the freezer and refrigerator, and that the message remains visible until the problem is solved.",
-   "If the message remains after these steps, call Ocean’s after-sales service and disassemble the refrigerator yourself.",
+   "If the message stays after these steps, call Ocean's after-sales service and do not take the refrigerator apart yourself.",
    "These codes are from the manual for the OC-780-TNF-D model, and may differ slightly in other Ocean models — check your model manual."
   ]
  },
@@ -14497,7 +14497,7 @@
    "If you have a voltage regulator (stabilizer), use it until the electricity returns to normal.",
    "If the alarm remains visible after the electricity returns to normal, call the Ocean service.",
    "The manual says that these malfunctions appear on the screen of the freezer and refrigerator, and that the message remains visible until the problem is solved.",
-   "If the message remains after these steps, call Ocean’s after-sales service and disassemble the refrigerator yourself.",
+   "If the message stays after these steps, call Ocean's after-sales service and do not take the refrigerator apart yourself.",
    "These codes are from the manual for the OC-780-TNF-D model, and may differ slightly in other Ocean models — check your model manual."
   ]
  },
@@ -14505,12 +14505,12 @@
   "sym": "Codes E09, E10, and E11 in the Ocean refrigerator: Incorrect temperature",
   "cause": "These three are not parts faults — they are temperature alarms. E09 The freezer is not warm enough, E10 The refrigerator is not warm enough, E11 The refrigerator is too warm. The evidence links E09 and E10 to a prolonged power outage or hot food being placed inside.",
   "steps": [
-   "E09 (The freezer will not turn on): Reduce the freezer temperature or turn on the Super Freeze, close the door until the temperature returns, remove the leftover food and do not put new food before the alarm goes off.",
-   "E10 (the refrigerator is not on): Lower the temperature of the refrigerator or turn on Super Cool, clear the place in front of the air vents, and move the food away from the sensor.",
-   "E11 (the refrigerator is too hot): Make sure that Super Cool is not on, raise the temperature of the refrigerator a little, and look at the air vents to see if they are not blocked.",
-   "On the third: Leave the door closed as much as possible so that the heat returns quickly.",
+   "E09 (freezer not cold enough): lower the freezer temperature or switch on Super Freeze, keep the door closed until the temperature returns, take out food that has thawed, and do not put fresh food in.",
+   "E10 (fridge not cold enough): lower the fridge temperature or switch on Super Cool, clear the space in front of the air vents and move food away from the sensor.",
+   "E11 (fridge too cold): make sure Super Cool is off, raise the fridge temperature slightly, and check that the air vents are not blocked.",
+   "For all three: keep the door closed as much as possible so the temperature recovers quickly.",
    "The manual says that these malfunctions appear on the screen of the freezer and refrigerator, and that the message remains visible until the problem is solved.",
-   "If the message remains after these steps, call Ocean’s after-sales service and disassemble the refrigerator yourself.",
+   "If the message stays after these steps, call Ocean's after-sales service and do not take the refrigerator apart yourself.",
    "These codes are from the manual for the OC-780-TNF-D model, and may differ slightly in other Ocean models — check your model manual."
   ]
  },
