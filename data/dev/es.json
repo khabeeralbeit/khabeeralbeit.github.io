@@ -16663,5 +16663,240 @@
    "Registre el código y, si el frigorífico no enfría en absoluto, no intente encenderlo y apagarlo constantemente.",
    "Samsung pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
   ]
+ },
+ "564aa9e573": {
+  "sym": "Código 0 en la lavadora Samsung: un recordatorio para limpiar el tambor",
+  "cause": "Esto no es un mal funcionamiento. El código le recuerda que ejecute un ciclo de limpieza del tambor para mantener la limpieza.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Ejecute el ciclo Drum Clean sin ropa y sin jabón.",
+   "El código no impedirá el lavado normal."
+  ]
+ },
+ "4cce1cfd63": {
+  "sym": "Códigos 1C, 1E y E7 en la lavadora Samsung: Sensor de nivel de agua",
+  "cause": "El sensor de nivel de agua tiene un problema, ya que la lavadora no conoce bien el nivel del agua que hay en su interior.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague la lavadora, espere un minuto, vuelva a encenderla e inicie un nuevo programa.",
+   "Si se devuelve el código, llame al servicio de Samsung."
+  ]
+ },
+ "6b8c32341f": {
+  "sym": "Códigos 3C, 3E, EA y EB en la lavadora Samsung: Mal funcionamiento del motor",
+  "cause": "El motor o su circuito tiene un problema y el tambor no está dañado correctamente.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague la lavadora, espere un minuto, enciéndala e inicie un nuevo programa.",
+   "Si vuelve a aparecer el código, llame a un técnico; el motor no es una operación doméstica."
+  ]
+ },
+ "1acc3572e4": {
+  "sym": "Código 3CP en la lavadora Samsung: Mal funcionamiento en el tablero de control",
+  "cause": "El tablero de control electrónico tiene un problema.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Ejecute el programa nuevamente desde el principio.",
+   "Si se devuelve el código, llame al servicio de Samsung."
+  ]
+ },
+ "292f81fe51": {
+  "sym": "Códigos 4C2, 4E1, 4E2, 4Ed, E8, H1, HC y HE en la lavadora Samsung: Temperatura del agua incorrecta",
+  "cause": "El agua que ingresa a la lavadora tiene una temperatura incorrecta o está demasiado caliente; lo más probable es que la manguera esté conectada al grifo de agua caliente.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Asegúrese de que la manguera de agua esté conectada a agua fría (grifo azul) y no a agua caliente.",
+   "Asegúrese de que la manguera esté bien apretada y no tenga fugas.",
+   "Si el código vuelve después de eso, llame al servicio técnico de Samsung."
+  ]
+ },
+ "6df61b0c12": {
+  "sym": "Códigos 6E, E5, E6 y HE1 en la lavadora Samsung: El calentador de agua no funciona",
+  "cause": "El calentador de agua dentro de la lavadora está defectuoso y el agua no calienta.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Llame al servicio técnico de Samsung: el calentador está dentro de la lavadora y no es una tarea doméstica."
+  ]
+ },
+ "0e409e067d": {
+  "sym": "Código 8C en la lavadora Samsung: Mal funcionamiento del sensor MEMS",
+  "cause": "El sensor MEMS (que mide el movimiento del tambor) tiene un problema.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague la lavadora, vuelva a encenderla e inicie el programa desde el principio.",
+   "Si se devuelve el código, llame al servicio de Samsung."
+  ]
+ },
+ "4ad2819426": {
+  "sym": "Código 8E en la lavadora Samsung: Fallo de energía",
+  "cause": "La lavadora registró un problema con la fuente de alimentación que estaba conectada a ella.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague la lavadora, espere un minuto, enciéndala e inicie un nuevo programa.",
+   "Si vuelve a aparecer el código, haga que un electricista revise el enchufe y la conexión."
+  ]
+ },
+ "714e90bfd3": {
+  "sym": "Códigos 9C1, 9C2 y UC en la lavadora Samsung: Voltaje eléctrico bajo o fluctuante",
+  "cause": "El voltaje suministrado a la lavadora es bajo o fluctuante, por lo que se ha desconectado la protección.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Asegúrese de que el enchufe esté directamente en la pared y no en una junta o conexión.",
+   "Apague la lavadora por un minuto y vuelva a encenderla.",
+   "Si el problema persiste, haga comprobar la electricidad: un dispositivo estabilizador soluciona las fluctuaciones."
+  ]
+ },
+ "329d77f190": {
+  "sym": "Códigos 9E1, 9E2, 9H1 y Plo en la lavadora Samsung: Mal funcionamiento en el suministro eléctrico",
+  "cause": "La lavadora no está conectada correctamente a la electricidad, tal vez el enchufe, el enchufe o el fusible.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague la lavadora por un minuto y vuelva a encenderla.",
+   "Asegúrese de que el enchufe funcione con otro dispositivo.",
+   "Si todavía no hay electricidad, es posible que el fusible de la toma de corriente de la lavadora esté fundido; un electricista lo cambiará."
+  ]
+ },
+ "15b9ef684b": {
+  "sym": "Códigos 11E, E9, LC y LE en la lavadora Samsung: El nivel de agua es bajo",
+  "cause": "La lavadora detecta que el nivel de agua es bajo y lo más probable es que la manguera de drenaje esté en el piso o tenga una fuga.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Asegúrese de que la manguera de drenaje no pase por debajo de la base de la lavadora y que su extremo esté en el piso y no esté bloqueado.",
+   "Busque fugas de agua alrededor de la lavadora.",
+   "Si no hay fugas, corte la electricidad por un minuto y vuelva a encenderla."
+  ]
+ },
+ "a263d93366": {
+  "sym": "Códigos 12E, 14E, bE1, bE2 y bE3 en la lavadora Samsung: Botón atascado",
+  "cause": "Uno de los botones del panel está atascado o no responde.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe la lavadora y limpie los botones con un paño ligeramente húmedo.",
+   "Ejecútelo nuevamente y pruebe un nuevo programa."
+  ]
+ },
+ "1c414f3514": {
+  "sym": "Código 13E en la lavadora Samsung: un mal funcionamiento en la comunicación de la señal",
+  "cause": "La señal entre las partes de la lavadora no está bien conectada.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Espere unos minutos; la lavadora puede volver a la normalidad por sí sola.",
+   "Si no regresa, apáguelo, enciéndalo y comience un nuevo programa."
+  ]
+ },
+ "5889d44067": {
+  "sym": "Código AE6 en la lavadora Samsung: Mal funcionamiento de la comunicación del inversor",
+  "cause": "La placa del inversor o su mazo de cables tiene un problema.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague la lavadora, vuelva a encenderla y comience un nuevo programa; las horas volverán a la normalidad por sí solas.",
+   "Si se devuelve el código, llame al servicio de Samsung."
+  ]
+ },
+ "b9c0092e30": {
+  "sym": "Códigos Cb y CE en la lavadora Samsung: Modo de calibración (no es un mal funcionamiento)",
+  "cause": "La lavadora está en modo de calibración. No es una avería, pero hay que ajustarlo.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Asegúrese de que la manguera de agua esté fría y no caliente.",
+   "Haga clic en Inicio/Pausa, ejecute el ciclo de calibración y espere hasta que la pantalla llegue a 0."
+  ]
+ },
+ "6e76c88d58": {
+  "sym": "Código DC3 en la lavadora Samsung: Bloqueo de puerta adicional",
+  "cause": "La puerta adicional no está bloqueada correctamente o hay algo que lo impide.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Asegúrese de que nada impida el cierre de la puerta adicional.",
+   "Cierra bien la puerta, apaga la lavadora y vuelve a encenderla."
+  ]
+ },
+ "dfaf2ab09b": {
+  "sym": "Códigos DDC y ddC en la lavadora Samsung: La puerta adicional se abrió sin parar",
+  "cause": "La puerta adicional se abrió sin parar el primer ciclo.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Bloquear bien la puerta adicional.",
+   "Haga clic en Inicio/Pausa para completar el ciclo."
+  ]
+ },
+ "20a9b4d0ef": {
+  "sym": "Código dE2 en la lavadora Samsung: Mal funcionamiento del botón de encendido/apagado",
+  "cause": "El propio botón de encendido tiene un problema.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe la lavadora, espere 5 minutos y vuelva a intentarlo.",
+   "Si se devuelve el código, llame al servicio de Samsung."
+  ]
+ },
+ "fdc1b32fc5": {
+  "sym": "Códigos EC, tE, tE1 a tE3 y tC1 a tC3 en la lavadora Samsung: Mal funcionamiento del sensor de temperatura",
+  "cause": "El sensor de temperatura del agua indica una lectura incorrecta.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague la lavadora por un minuto, enciéndala e inicie un nuevo programa.",
+   "Si se devuelve el código, llame al servicio de Samsung."
+  ]
+ },
+ "9cb8f19b9e": {
+  "sym": "Código FE en la lavadora Samsung: mal funcionamiento del ventilador",
+  "cause": "El ventilador de la lavadora (en modelos que tienen secadora) no funciona correctamente.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Llame al servicio de Samsung."
+  ]
+ },
+ "149abb7d16": {
+  "sym": "Código HE2 en la lavadora Samsung: El calentador de la secadora se desconectó por motivos de protección",
+  "cause": "La sección de secado se detuvo por sí sola porque la temperatura subió demasiado.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Deje que la lavadora se enfríe y retire la ropa.",
+   "Limpie el filtro de pelusa y el conducto de aire antes de volver a encenderlo.",
+   "Si se devuelve el código, llame al servicio de Samsung."
+  ]
+ },
+ "ee22d7131f": {
+  "sym": "Código HE3 en la lavadora Samsung: La función de vapor no funciona correctamente",
+  "cause": "La función de vapor no funciona correctamente.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Llame al servicio de Samsung."
+  ]
+ },
+ "6af328aa31": {
+  "sym": "Código HOT en la lavadora Samsung: El dispositivo se ha sobrecalentado (no es un mal funcionamiento)",
+  "cause": "La lavadora se ha sobrecalentado y el ventilador está funcionando hasta que se enfríe. La puerta se abrirá sola cuando la temperatura baje (unos 55 grados).",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Deje que la lavadora se enfríe y no fuerce la puerta para abrirla.",
+   "Si el código se repite en cada ciclo, llame al servicio técnico de Samsung."
+  ]
+ },
+ "4699472e87": {
+  "sym": "Códigos PC, PC1, PE y PE1 en la lavadora Samsung: Mal funcionamiento al detectar la posición del embrague",
+  "cause": "La lavadora no puede determinar la posición del embrague (PC y PE), o la señal del sensor del embrague no funciona correctamente (PC1 y PE1).",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Llame al servicio técnico de Samsung: el embrague es una obra de arte."
+  ]
+ },
+ "d5c6f7bc7e": {
+  "sym": "Código Sud en la lavadora Samsung: Exceso de espuma",
+  "cause": "La lavadora detectó un exceso de espuma, generalmente exceso de jabón o jabón que no es adecuado para lavadoras automáticas.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Ejecute el ciclo Drum Clean o el ciclo 90% algodón sin jabón y sin ropa.",
+   "Si todavía hay espuma, limpie el filtro de drenaje y el filtro de la manguera y ejecute un ciclo de centrifugado.",
+   "Después de eso, use jabón de baja espuma en una cantidad menor."
+  ]
+ },
+ "c72a0afd49": {
+  "sym": "Códigos t1, t2 y tSt en la lavadora Samsung: Modo de prueba",
+  "cause": "La lavadora está ingresando al modo de prueba; esto no es un mal funcionamiento.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague la lavadora por un minuto, enciéndala e inicie un nuevo programa."
+  ]
  }
 }

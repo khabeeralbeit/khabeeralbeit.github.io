@@ -16665,5 +16665,240 @@
    "Kodu kaydedin ve buzdolabı hiç soğutmuyorsa sürekli açıp kapatmaya çalışmayın.",
    "Samsung bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
   ]
+ },
+ "564aa9e573": {
+  "sym": "Samsung çamaşır makinesindeki Kod 0: tamburun temizlenmesi için bir hatırlatma",
+  "cause": "Bu bir arıza değildir. Kod, temizliği korumak için tambur temizleme döngüsünü çalıştırmanızı hatırlatır.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Tambur Temizleme programını giysisiz ve sabunsuz çalıştırın.",
+   "Kod normal yıkamayı engellemez."
+  ]
+ },
+ "4cce1cfd63": {
+  "sym": "Samsung çamaşır makinesinde 1C, 1E ve E7 kodları: Su seviye sensörü",
+  "cause": "Çamaşır makinesi içindeki su seviyesini iyi bilmediğinden su seviye sensöründe sorun var.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çamaşır makinesini kapatın, bir dakika bekleyin, tekrar açın ve yeni bir program başlatın.",
+   "Kod döndürülürse Samsung servisini arayın."
+  ]
+ },
+ "6b8c32341f": {
+  "sym": "Samsung çamaşır makinesinde 3C, 3E, EA ve EB kodları: Motor arızası",
+  "cause": "Motorda veya devresinde sorun var ve tambur düzgün şekilde hasar görmemiş.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çamaşır makinesini kapatın, bir dakika bekleyin, açın ve yeni bir program başlatın.",
+   "Kod tekrar gelirse bir teknisyeni arayın; motor evde çalıştırılacak bir iş değildir."
+  ]
+ },
+ "1acc3572e4": {
+  "sym": "Samsung çamaşır makinesinde Kod 3CP: Kontrol panosunda arıza",
+  "cause": "Elektronik kontrol panosunda bir sorun var.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Programı baştan yeniden çalıştırın.",
+   "Kod döndürülürse Samsung servisini arayın."
+  ]
+ },
+ "292f81fe51": {
+  "sym": "Samsung çamaşır makinesindeki 4C2, 4E1, 4E2, 4Ed, E8, H1, HC ve HE kodları: Yanlış su sıcaklığı",
+  "cause": "Çamaşır makinesine giren su yanlış sıcaklıkta veya çok sıcak - büyük olasılıkla hortum sıcak musluğa bağlı.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Su hortumunun sıcak suya değil, soğuk suya (mavi musluk) bağlandığından emin olun.",
+   "Hortumun iyice sıkıldığından ve sızıntı yapmadığından emin olun.",
+   "Bundan sonra kod tekrar gelirse Samsung servisini arayın."
+  ]
+ },
+ "6df61b0c12": {
+  "sym": "Samsung çamaşır makinesinde 6E, E5, E6 ve HE1 kodları: Su ısıtıcısı çalışmıyor",
+  "cause": "Çamaşır makinesinin içindeki su ısıtıcısı arızalı ve su ısınmıyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Samsung servisini arayın - ısıtıcı çamaşır makinesinin içindedir ve bu bir ev işi değildir."
+  ]
+ },
+ "0e409e067d": {
+  "sym": "Samsung çamaşır makinesinde Kod 8C: MEMS sensörü arızası",
+  "cause": "MEMS sensöründe (tamburun hareketini ölçen) bir sorun var.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çamaşır makinesini kapatıp tekrar açın ve programı baştan başlatın.",
+   "Kod döndürülürse Samsung servisini arayın."
+  ]
+ },
+ "4ad2819426": {
+  "sym": "Samsung çamaşır makinesinde Kod 8E: Elektrik kesintisi",
+  "cause": "Çamaşır makinesi, kendisine bağlı olan güç kaynağında bir sorun kaydetti.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çamaşır makinesini kapatın, bir dakika bekleyin, açın ve yeni bir program başlatın.",
+   "Kod tekrar gelirse prizi ve bağlantıyı bir elektrikçiye kontrol ettirin."
+  ]
+ },
+ "714e90bfd3": {
+  "sym": "Samsung çamaşır makinesindeki 9C1, 9C2 ve UC kodları: Düşük veya dalgalı elektrik voltajı",
+  "cause": "Çamaşır makinesine sağlanan voltaj düşük veya dalgalı olduğundan koruma kesilmiştir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Fişin bir bağlantı veya bağlantı yerinde değil, doğrudan duvarda olduğundan emin olun.",
+   "Çamaşır makinesini bir dakikalığına kapatıp tekrar açın.",
+   "Sorun tekrarlanıyorsa elektriği kontrol ettirin; bir dengeleyici cihaz dalgalanmaları çözer."
+  ]
+ },
+ "329d77f190": {
+  "sym": "Samsung çamaşır makinesinde 9E1, 9E2, 9H1 ve Plo kodları: Elektrik beslemesinde arıza",
+  "cause": "Çamaşır makinesi elektriğe doğru şekilde bağlanmamış - muhtemelen priz, fiş veya sigorta.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çamaşır makinesini bir dakikalığına kapatıp tekrar açın.",
+   "Soketin başka bir cihazla çalıştığından emin olun.",
+   "Hala elektrik yoksa çamaşır makinesinin prizindeki sigorta atmış olabilir, elektrikçi değiştirecektir."
+  ]
+ },
+ "15b9ef684b": {
+  "sym": "Samsung çamaşır makinesindeki 11E, E9, LC ve LE kodları: Su seviyesi düşük",
+  "cause": "Çamaşır makinesi su seviyesinin düşük olduğunu algılıyor ve büyük olasılıkla tahliye hortumu yerde veya sızıntı var.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Tahliye hortumunun çamaşır makinesinin tabanının altından geçmediğinden, ucunun yerde olduğundan ve tıkalı olmadığından emin olun.",
+   "Çamaşır makinesi çevresinde herhangi bir su sızıntısı olup olmadığına bakın.",
+   "Sızıntı yoksa elektriği bir dakika kapatıp tekrar açın."
+  ]
+ },
+ "a263d93366": {
+  "sym": "Samsung çamaşır makinesinde 12E, 14E, bE1, bE2 ve bE3 kodları: Sıkışmış düğme",
+  "cause": "Panel düğmelerinden biri sıkışmış veya yanıt vermiyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çamaşır makinesinin fişini prizden çekin ve düğmeleri hafif nemli bir bezle temizleyin.",
+   "Tekrar çalıştırın ve yeni bir program deneyin."
+  ]
+ },
+ "1c414f3514": {
+  "sym": "Samsung çamaşır makinesinde Kod 13E: sinyal iletişiminde arıza",
+  "cause": "Çamaşır makinesinin parçaları arasındaki sinyal iyi bağlanmamış.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Birkaç dakika bekleyin - çamaşır makinesi kendi kendine normale dönebilir.",
+   "Geri dönmezse kapatıp açın ve yeni bir program başlatın."
+  ]
+ },
+ "5889d44067": {
+  "sym": "Samsung çamaşır makinesinde AE6 Kodu: İnverter iletişim arızası",
+  "cause": "İnverter kartında veya kablo demetinde bir sorun var.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çamaşır makinesini kapatın, tekrar açın ve yeni bir program başlatın; saatler kendiliğinden normale dönecektir.",
+   "Kod döndürülürse Samsung servisini arayın."
+  ]
+ },
+ "b9c0092e30": {
+  "sym": "Samsung çamaşır makinesindeki Cb ve CE kodları: Kalibrasyon modu (arıza değil)",
+  "cause": "Çamaşır makinesi kalibrasyon modunda. Bu bir arıza değil ama ayarlanması gerekiyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Su hortumunun sıcak değil soğuk olduğundan emin olun.",
+   "Başlat/Duraklat'a tıklayın ve kalibrasyon döngüsünü çalıştırın ve ekran 0'a ulaşana kadar bekleyin."
+  ]
+ },
+ "6e76c88d58": {
+  "sym": "Samsung çamaşır makinesinde DC3 Kodu: Ek kapak kilidi",
+  "cause": "Ekleme Kapağı düzgün kilitlenmemiş veya bunu engelleyen bir şey var.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Ek kapının kapanmasını hiçbir şeyin engellemediğinden emin olun.",
+   "Kapağı iyice kapatın, çamaşır makinesini kapatıp tekrar açın."
+  ]
+ },
+ "dfaf2ab09b": {
+  "sym": "Samsung çamaşır makinesindeki DDC ve ddC kodları: Ek kapı durmadan açıldı",
+  "cause": "Ek kapı ilk döngü durmadan açıldı.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Ek kapıyı iyice kilitleyin.",
+   "Döngüyü tamamlamak için Başlat/Duraklat'a tıklayın."
+  ]
+ },
+ "20a9b4d0ef": {
+  "sym": "Samsung çamaşır makinesinde dE2 kodu: Açma/kapama düğmesi arızası",
+  "cause": "Güç düğmesinin kendisinde sorun var.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çamaşır makinesinin fişini çekin, 5 dakika bekleyin ve tekrar deneyin.",
+   "Kod döndürülürse Samsung servisini arayın."
+  ]
+ },
+ "fdc1b32fc5": {
+  "sym": "Samsung çamaşır makinesinde EC, tE, tE1 ila tE3 ve tC1 ila tC3 kodları: Sıcaklık sensörü arızası",
+  "cause": "Su sıcaklık sensörü yanlış okuma söylüyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çamaşır makinesini bir dakikalığına kapatın, açın ve yeni bir program başlatın.",
+   "Kod döndürülürse Samsung servisini arayın."
+  ]
+ },
+ "9cb8f19b9e": {
+  "sym": "Samsung çamaşır makinesinde FE kodu: fan arızası",
+  "cause": "Çamaşır makinesi fanı (kurutma makinesi olan modellerde) arızalı.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Samsung servisini arayın."
+  ]
+ },
+ "149abb7d16": {
+  "sym": "Samsung çamaşır makinesinde HE2 kodu: Koruma amacıyla kurutma makinesi ısıtıcısının bağlantısı kesildi",
+  "cause": "Sıcaklık çok yükseldiği için kurutma bölümü kendi kendine durdu.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çamaşır makinesinin soğumasını bekleyin ve çamaşırları çıkarın.",
+   "Tekrar açmadan önce tüy filtresini ve hava kanalını temizleyin.",
+   "Kod döndürülürse Samsung servisini arayın."
+  ]
+ },
+ "ee22d7131f": {
+  "sym": "Samsung çamaşır makinesinde HE3 Kodu: Buhar fonksiyonu düzgün çalışmıyor",
+  "cause": "Buhar fonksiyonu arızalı.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Samsung servisini arayın."
+  ]
+ },
+ "6af328aa31": {
+  "sym": "Samsung çamaşır makinesinde SICAK kodu: Cihaz aşırı ısınmıştır (arıza değildir)",
+  "cause": "Çamaşır makinesi aşırı ısınmıştır ve soğuyana kadar fan çalışmaktadır. Sıcaklık düştüğünde (yaklaşık 55 derece) kapı kendiliğinden açılacaktır.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çamaşır makinesinin soğumasını bekleyin ve kapağını zorla açmayın.",
+   "Kod her döngüde tekrarlanıyorsa Samsung servisini arayın."
+  ]
+ },
+ "4699472e87": {
+  "sym": "Samsung çamaşır makinesindeki PC, PC1, PE ve PE1 kodları: Debriyaj konumunu algılamada arıza",
+  "cause": "Çamaşır makinesi debriyaj konumunu (PC ve PE) belirleyemiyor veya debriyaj sensör sinyali arızalı (PC1 ve PE1).",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Samsung servisini arayın - debriyaj bir sanat eseridir."
+  ]
+ },
+ "d5c6f7bc7e": {
+  "sym": "Samsung çamaşır makinesindeki köpük kodu: Aşırı köpük",
+  "cause": "Çamaşır makinesi çok fazla aşırı köpük tespit etti - genellikle fazla sabun veya otomatik çamaşır makineleri için uygun olmayan sabun.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Tambur Temizleme programını veya %90 pamuk programını sabunsuz ve kıyafetsiz çalıştırın.",
+   "Hala köpük varsa tahliye filtresini ve hortum filtresini temizleyin ve bir döndürme işlemi çalıştırın.",
+   "Bundan sonra az köpüren sabunu daha az miktarda kullanın."
+  ]
+ },
+ "c72a0afd49": {
+  "sym": "Samsung çamaşır makinesindeki t1, t2 ve tSt kodları: Test modu",
+  "cause": "Çamaşır makinesi test moduna giriyor - bu bir arıza değildir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çamaşır makinesini bir dakikalığına kapatın, açın ve yeni bir program başlatın."
+  ]
  }
 }

@@ -30959,6 +30959,449 @@
    "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007315/",
    "level": "1 - الشركة المصنعة",
    "id": "9de5c37910"
+  },
+  {
+   "sec": "garment",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Samsung",
+   "sym": "كود 0 في غسالة سامسونج: تذكير بتنضيف الحلة",
+   "cause": "ده مش عطل. الكود بيفكّرك تعمل دورة تنضيف الحلة (Drum Clean) للمحافظة على النضافة.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "شغّل دورة Drum Clean من غير هدوم ومن غير صابون.",
+    "الكود مش هيمنع الغسيل العادي."
+   ],
+   "src": "Samsung (المملكة المتحدة) — صفحة الدعم الرسمية: What do the codes on my washing machine mean؟ (تحديث ١٩ فبراير ٢٠٢٥)",
+   "url": "https://www.samsung.com/uk/support/home-appliances/what-do-the-codes-on-my-washing-machine-mean/",
+   "level": "1 - الشركة المصنعة",
+   "id": "564aa9e573"
+  },
+  {
+   "sec": "garment",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Samsung",
+   "sym": "أكواد 1C و 1E و E7 في غسالة سامسونج: حساس مستوى المية",
+   "cause": "حساس مستوى المية فيه مشكلة، فالغسالة مش عارفة مستوى المية جواها كويس.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اقفل الغسالة من الكهربا، استنى دقيقة، وشغّلها تاني وابدأ برنامج جديد.",
+    "لو الكود رجع، كلّم خدمة سامسونج."
+   ],
+   "src": "Samsung (المملكة المتحدة) — صفحة الدعم الرسمية: What do the codes on my washing machine mean؟ (تحديث ١٩ فبراير ٢٠٢٥)",
+   "url": "https://www.samsung.com/uk/support/home-appliances/what-do-the-codes-on-my-washing-machine-mean/",
+   "level": "1 - الشركة المصنعة",
+   "id": "4cce1cfd63"
+  },
+  {
+   "sec": "garment",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Samsung",
+   "sym": "أكواد 3C و 3E و EA و EB في غسالة سامسونج: عطل الموتور",
+   "cause": "الموتور أو دايرته فيهم مشكلة، والحلة مش بتلف صح.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اقفل الغسالة من الكهربا، استنى دقيقة، وشغّلها وابدأ برنامج جديد.",
+    "لو الكود رجع، اطلب فني — الموتور مش شغل بيت."
+   ],
+   "src": "Samsung (المملكة المتحدة) — صفحة الدعم الرسمية: What do the codes on my washing machine mean؟ (تحديث ١٩ فبراير ٢٠٢٥)",
+   "url": "https://www.samsung.com/uk/support/home-appliances/what-do-the-codes-on-my-washing-machine-mean/",
+   "level": "1 - الشركة المصنعة",
+   "id": "6b8c32341f"
+  },
+  {
+   "sec": "garment",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Samsung",
+   "sym": "كود 3CP في غسالة سامسونج: عطل في لوحة التحكم",
+   "cause": "لوحة التحكم الإلكترونية فيها مشكلة.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "شغّل البرنامج تاني من الأول.",
+    "لو الكود رجع، كلّم خدمة سامسونج."
+   ],
+   "src": "Samsung (المملكة المتحدة) — صفحة الدعم الرسمية: What do the codes on my washing machine mean؟ (تحديث ١٩ فبراير ٢٠٢٥)",
+   "url": "https://www.samsung.com/uk/support/home-appliances/what-do-the-codes-on-my-washing-machine-mean/",
+   "level": "1 - الشركة المصنعة",
+   "id": "1acc3572e4"
+  },
+  {
+   "sec": "garment",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Samsung",
+   "sym": "أكواد 4C2 و 4E1 و 4E2 و 4Ed و E8 و H1 و HC و HE في غسالة سامسونج: حرارة المية غلط",
+   "cause": "المية الداخلة للغسالة حرارتها غلط أو سخنة جدًا — غالبًا الخرطوم متوصّل على الحنفية السخنة.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اتأكد إن خرطوم المية متوصّل على المية الباردة (الحنفية الزرقاء) مش السخنة.",
+    "اتأكد إن الخرطوم مشدود كويس ومش بيسرّب.",
+    "لو الكود رجع بعد كده، كلّم خدمة سامسونج."
+   ],
+   "src": "Samsung (المملكة المتحدة) — صفحة الدعم الرسمية: What do the codes on my washing machine mean؟ (تحديث ١٩ فبراير ٢٠٢٥)",
+   "url": "https://www.samsung.com/uk/support/home-appliances/what-do-the-codes-on-my-washing-machine-mean/",
+   "level": "1 - الشركة المصنعة",
+   "id": "292f81fe51"
+  },
+  {
+   "sec": "garment",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Samsung",
+   "sym": "أكواد 6E و E5 و E6 و HE1 في غسالة سامسونج: سخّان المية مش شغال",
+   "cause": "سخّان المية جوه الغسالة فيه عطل، والمية مش بتتسخن.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "كلّم خدمة سامسونج — السخّان جوه الغسالة ومش شغل بيت."
+   ],
+   "src": "Samsung (المملكة المتحدة) — صفحة الدعم الرسمية: What do the codes on my washing machine mean؟ (تحديث ١٩ فبراير ٢٠٢٥)",
+   "url": "https://www.samsung.com/uk/support/home-appliances/what-do-the-codes-on-my-washing-machine-mean/",
+   "level": "1 - الشركة المصنعة",
+   "id": "6df61b0c12"
+  },
+  {
+   "sec": "garment",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Samsung",
+   "sym": "كود 8C في غسالة سامسونج: عطل حساس MEMS",
+   "cause": "حساس MEMS (اللي بيقيس حركة الحلة) فيه مشكلة.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اقفل الغسالة وشغّلها تاني وابدأ البرنامج من الأول.",
+    "لو الكود رجع، كلّم خدمة سامسونج."
+   ],
+   "src": "Samsung (المملكة المتحدة) — صفحة الدعم الرسمية: What do the codes on my washing machine mean؟ (تحديث ١٩ فبراير ٢٠٢٥)",
+   "url": "https://www.samsung.com/uk/support/home-appliances/what-do-the-codes-on-my-washing-machine-mean/",
+   "level": "1 - الشركة المصنعة",
+   "id": "0e409e067d"
+  },
+  {
+   "sec": "garment",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Samsung",
+   "sym": "كود 8E في غسالة سامسونج: عطل في التيار",
+   "cause": "الغسالة سجّلت مشكلة في التيار الكهربائي اللي واصلها.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اقفل الغسالة من الكهربا، استنى دقيقة، وشغّلها وابدأ برنامج جديد.",
+    "لو الكود رجع، اطلب فني كهربا يكشف على المقبس والتوصيل."
+   ],
+   "src": "Samsung (المملكة المتحدة) — صفحة الدعم الرسمية: What do the codes on my washing machine mean؟ (تحديث ١٩ فبراير ٢٠٢٥)",
+   "url": "https://www.samsung.com/uk/support/home-appliances/what-do-the-codes-on-my-washing-machine-mean/",
+   "level": "1 - الشركة المصنعة",
+   "id": "4ad2819426"
+  },
+  {
+   "sec": "garment",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Samsung",
+   "sym": "أكواد 9C1 و 9C2 و UC في غسالة سامسونج: جهد كهربا واطي أو متقلّب",
+   "cause": "الجهد الواصل للغسالة واطي أو بيتقلّب، فالحماية فصلت.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اتأكد إن الفيشة في الحيط مباشرة مش في مشترك أو وصلة.",
+    "اقفل الغسالة دقيقة وشغّلها تاني.",
+    "لو المشكلة متكررة، اكشف على الكهربا — جهاز استبلايزر بيحل التقلّب."
+   ],
+   "src": "Samsung (المملكة المتحدة) — صفحة الدعم الرسمية: What do the codes on my washing machine mean؟ (تحديث ١٩ فبراير ٢٠٢٥)",
+   "url": "https://www.samsung.com/uk/support/home-appliances/what-do-the-codes-on-my-washing-machine-mean/",
+   "level": "1 - الشركة المصنعة",
+   "id": "714e90bfd3"
+  },
+  {
+   "sec": "garment",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Samsung",
+   "sym": "أكواد 9E1 و 9E2 و 9H1 و Plo في غسالة سامسونج: عطل في التغذية الكهربائية",
+   "cause": "الغسالة مش واصلها كهربا صح — ممكن المقبس أو الفيشة أو الفيوز.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اقفل الغسالة من الكهربا دقيقة وشغّلها تاني.",
+    "اتأكد إن المقبس شغال بجهاز تاني.",
+    "لو لسه مفيش كهربا، الفيوز في فيشة الغسالة ممكن يكون محروق — كهربائي يغيّره."
+   ],
+   "src": "Samsung (المملكة المتحدة) — صفحة الدعم الرسمية: What do the codes on my washing machine mean؟ (تحديث ١٩ فبراير ٢٠٢٥)",
+   "url": "https://www.samsung.com/uk/support/home-appliances/what-do-the-codes-on-my-washing-machine-mean/",
+   "level": "1 - الشركة المصنعة",
+   "id": "329d77f190"
+  },
+  {
+   "sec": "garment",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Samsung",
+   "sym": "أكواد 11E و E9 و LC و LE في غسالة سامسونج: مستوى المية واطي",
+   "cause": "الغسالة حاسة إن مستوى المية واطي، وغالبًا خرطوم الصرف منزّل على الأرض أو فيه تسريب.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اتأكد إن خرطوم الصرف مش نازل تحت قاعدة الغسالة، وإن آخره على الأرض ومش مسدود.",
+    "بص على أي تسريب مية حوالين الغسالة.",
+    "لو مفيش تسريب، اقفل الكهربا دقيقة وشغّلها تاني."
+   ],
+   "src": "Samsung (المملكة المتحدة) — صفحة الدعم الرسمية: What do the codes on my washing machine mean؟ (تحديث ١٩ فبراير ٢٠٢٥)",
+   "url": "https://www.samsung.com/uk/support/home-appliances/what-do-the-codes-on-my-washing-machine-mean/",
+   "level": "1 - الشركة المصنعة",
+   "id": "15b9ef684b"
+  },
+  {
+   "sec": "garment",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Samsung",
+   "sym": "أكواد 12E و 14E و bE1 و bE2 و bE3 في غسالة سامسونج: زرار عالق",
+   "cause": "زرار من أزرار اللوحة عالق أو مش مستجيب.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "افصل الغسالة من الكهربا، ونضّف الأزرار بقماشة مبلولة شوية.",
+    "شغّلها تاني وجرّب برنامج جديد."
+   ],
+   "src": "Samsung (المملكة المتحدة) — صفحة الدعم الرسمية: What do the codes on my washing machine mean؟ (تحديث ١٩ فبراير ٢٠٢٥)",
+   "url": "https://www.samsung.com/uk/support/home-appliances/what-do-the-codes-on-my-washing-machine-mean/",
+   "level": "1 - الشركة المصنعة",
+   "id": "a263d93366"
+  },
+  {
+   "sec": "garment",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Samsung",
+   "sym": "كود 13E في غسالة سامسونج: عطل في تواصل الإشارة",
+   "cause": "الإشارة بين أجزاء الغسالة مش واصلة كويس.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "استنى كام دقيقة — الغسالة ممكن ترجع طبيعي لوحدها.",
+    "لو ما رجعتش، اقفلها وشغّلها وابدأ برنامج جديد."
+   ],
+   "src": "Samsung (المملكة المتحدة) — صفحة الدعم الرسمية: What do the codes on my washing machine mean؟ (تحديث ١٩ فبراير ٢٠٢٥)",
+   "url": "https://www.samsung.com/uk/support/home-appliances/what-do-the-codes-on-my-washing-machine-mean/",
+   "level": "1 - الشركة المصنعة",
+   "id": "1c414f3514"
+  },
+  {
+   "sec": "garment",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Samsung",
+   "sym": "كود AE6 في غسالة سامسونج: عطل تواصل الإنفرتر",
+   "cause": "لوحة الإنفرتر أو ضفيرة الأسلاك بتاعتها فيها مشكلة.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اقفل الغسالة وشغّلها تاني وابدأ برنامج جديد — ساعات بترجع طبيعي لوحدها.",
+    "لو الكود رجع، كلّم خدمة سامسونج."
+   ],
+   "src": "Samsung (المملكة المتحدة) — صفحة الدعم الرسمية: What do the codes on my washing machine mean؟ (تحديث ١٩ فبراير ٢٠٢٥)",
+   "url": "https://www.samsung.com/uk/support/home-appliances/what-do-the-codes-on-my-washing-machine-mean/",
+   "level": "1 - الشركة المصنعة",
+   "id": "5889d44067"
+  },
+  {
+   "sec": "garment",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Samsung",
+   "sym": "أكواد Cb و CE في غسالة سامسونج: وضع المعايرة (مش عطل)",
+   "cause": "الغسالة داخلة وضع المعايرة (Calibration). مش عطل، بس محتاجة تتظبط.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اتأكد إن خرطوم المية على البارد مش السخن.",
+    "دوس Start/Pause وشغّل دورة المعايرة، واستنى لحد ما الشاشة توصل لـ0."
+   ],
+   "src": "Samsung (المملكة المتحدة) — صفحة الدعم الرسمية: What do the codes on my washing machine mean؟ (تحديث ١٩ فبراير ٢٠٢٥)",
+   "url": "https://www.samsung.com/uk/support/home-appliances/what-do-the-codes-on-my-washing-machine-mean/",
+   "level": "1 - الشركة المصنعة",
+   "id": "b9c0092e30"
+  },
+  {
+   "sec": "garment",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Samsung",
+   "sym": "كود DC3 في غسالة سامسونج: قفل الباب الإضافي",
+   "cause": "الباب الإضافي (Add Door) مقفولش كويس أو فيه حاجة مانعاه.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اتأكد إن مفيش حاجة مانعة الباب الإضافي يقفل.",
+    "اقفل الباب كويس، واقفل الغسالة وشغّلها تاني."
+   ],
+   "src": "Samsung (المملكة المتحدة) — صفحة الدعم الرسمية: What do the codes on my washing machine mean؟ (تحديث ١٩ فبراير ٢٠٢٥)",
+   "url": "https://www.samsung.com/uk/support/home-appliances/what-do-the-codes-on-my-washing-machine-mean/",
+   "level": "1 - الشركة المصنعة",
+   "id": "6e76c88d58"
+  },
+  {
+   "sec": "garment",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Samsung",
+   "sym": "أكواد DDC و ddC في غسالة سامسونج: الباب الإضافي اتفتح من غير وقف",
+   "cause": "الباب الإضافي اتفتح من غير ما توقف الدورة الأول.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اقفل الباب الإضافي كويس.",
+    "دوس Start/Pause عشان تكمّل الدورة."
+   ],
+   "src": "Samsung (المملكة المتحدة) — صفحة الدعم الرسمية: What do the codes on my washing machine mean؟ (تحديث ١٩ فبراير ٢٠٢٥)",
+   "url": "https://www.samsung.com/uk/support/home-appliances/what-do-the-codes-on-my-washing-machine-mean/",
+   "level": "1 - الشركة المصنعة",
+   "id": "dfaf2ab09b"
+  },
+  {
+   "sec": "garment",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Samsung",
+   "sym": "كود dE2 في غسالة سامسونج: عطل زرار التشغيل/الإطفاء",
+   "cause": "زرار الباور نفسه فيه مشكلة.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "افصل الغسالة من الكهربا، استنى ٥ دقايق، وجرّب تاني.",
+    "لو الكود رجع، كلّم خدمة سامسونج."
+   ],
+   "src": "Samsung (المملكة المتحدة) — صفحة الدعم الرسمية: What do the codes on my washing machine mean؟ (تحديث ١٩ فبراير ٢٠٢٥)",
+   "url": "https://www.samsung.com/uk/support/home-appliances/what-do-the-codes-on-my-washing-machine-mean/",
+   "level": "1 - الشركة المصنعة",
+   "id": "20a9b4d0ef"
+  },
+  {
+   "sec": "garment",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Samsung",
+   "sym": "أكواد EC و tE و tE1 إلى tE3 و tC1 إلى tC3 في غسالة سامسونج: عطل حساس الحرارة",
+   "cause": "حساس حرارة المية بيقول قراية غلط.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اقفل الغسالة من الكهربا دقيقة، وشغّلها وابدأ برنامج جديد.",
+    "لو الكود رجع، كلّم خدمة سامسونج."
+   ],
+   "src": "Samsung (المملكة المتحدة) — صفحة الدعم الرسمية: What do the codes on my washing machine mean؟ (تحديث ١٩ فبراير ٢٠٢٥)",
+   "url": "https://www.samsung.com/uk/support/home-appliances/what-do-the-codes-on-my-washing-machine-mean/",
+   "level": "1 - الشركة المصنعة",
+   "id": "fdc1b32fc5"
+  },
+  {
+   "sec": "garment",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Samsung",
+   "sym": "كود FE في غسالة سامسونج: عطل المروحة",
+   "cause": "مروحة الغسالة (في الموديلات اللي فيها مجفف) فيها عطل.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "كلّم خدمة سامسونج."
+   ],
+   "src": "Samsung (المملكة المتحدة) — صفحة الدعم الرسمية: What do the codes on my washing machine mean؟ (تحديث ١٩ فبراير ٢٠٢٥)",
+   "url": "https://www.samsung.com/uk/support/home-appliances/what-do-the-codes-on-my-washing-machine-mean/",
+   "level": "1 - الشركة المصنعة",
+   "id": "9cb8f19b9e"
+  },
+  {
+   "sec": "garment",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Samsung",
+   "sym": "كود HE2 في غسالة سامسونج: سخّان المجفف فصل للحماية",
+   "cause": "قسم التجفيف وقف لوحده لأن الحرارة بقت عالية زيادة.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "سيب الغسالة تبرد، وشيل الهدوم.",
+    "نضّف فلتر الوبر ومسار الهوا قبل ما تشغّلها تاني.",
+    "لو الكود رجع، كلّم خدمة سامسونج."
+   ],
+   "src": "Samsung (المملكة المتحدة) — صفحة الدعم الرسمية: What do the codes on my washing machine mean؟ (تحديث ١٩ فبراير ٢٠٢٥)",
+   "url": "https://www.samsung.com/uk/support/home-appliances/what-do-the-codes-on-my-washing-machine-mean/",
+   "level": "1 - الشركة المصنعة",
+   "id": "149abb7d16"
+  },
+  {
+   "sec": "garment",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Samsung",
+   "sym": "كود HE3 في غسالة سامسونج: وظيفة البخار مش شغالة صح",
+   "cause": "وظيفة البخار فيها عطل.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "كلّم خدمة سامسونج."
+   ],
+   "src": "Samsung (المملكة المتحدة) — صفحة الدعم الرسمية: What do the codes on my washing machine mean؟ (تحديث ١٩ فبراير ٢٠٢٥)",
+   "url": "https://www.samsung.com/uk/support/home-appliances/what-do-the-codes-on-my-washing-machine-mean/",
+   "level": "1 - الشركة المصنعة",
+   "id": "ee22d7131f"
+  },
+  {
+   "sec": "garment",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Samsung",
+   "sym": "كود HOT في غسالة سامسونج: الجهاز سخن زيادة (مش عطل)",
+   "cause": "الغسالة سخنت زيادة، والمروحة شغالة لحد ما تبرد. الباب هيفتح لوحده لما الحرارة تنزل (حوالي ٥٥ درجة).",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "سيب الغسالة تبرد ومتفتحش الباب بالقوة.",
+    "لو الكود بيتكرر كل دورة، كلّم خدمة سامسونج."
+   ],
+   "src": "Samsung (المملكة المتحدة) — صفحة الدعم الرسمية: What do the codes on my washing machine mean؟ (تحديث ١٩ فبراير ٢٠٢٥)",
+   "url": "https://www.samsung.com/uk/support/home-appliances/what-do-the-codes-on-my-washing-machine-mean/",
+   "level": "1 - الشركة المصنعة",
+   "id": "6af328aa31"
+  },
+  {
+   "sec": "garment",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Samsung",
+   "sym": "أكواد PC و PC1 و PE و PE1 في غسالة سامسونج: عطل في كشف وضع الكلتش",
+   "cause": "الغسالة مش قادرة تحدد وضع الكلتش (PC و PE)، أو إشارة حساس الكلتش فيها عطل (PC1 و PE1).",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "كلّم خدمة سامسونج — الكلتش شغل فني."
+   ],
+   "src": "Samsung (المملكة المتحدة) — صفحة الدعم الرسمية: What do the codes on my washing machine mean؟ (تحديث ١٩ فبراير ٢٠٢٥)",
+   "url": "https://www.samsung.com/uk/support/home-appliances/what-do-the-codes-on-my-washing-machine-mean/",
+   "level": "1 - الشركة المصنعة",
+   "id": "4699472e87"
+  },
+  {
+   "sec": "garment",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Samsung",
+   "sym": "كود Sud في غسالة سامسونج: رغاوي زيادة",
+   "cause": "الغسالة كشفت رغاوي كتير زيادة — غالبًا صابون زيادة أو صابون مش مناسب للغسالات الأوتوماتيك.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "شغّل دورة Drum Clean أو دورة قطن ٩٠ من غير صابون ومن غير هدوم.",
+    "لو الرغاوي لسه، نضّف فلتر الصرف وفلتر الخرطوم وشغّل دورة عصر.",
+    "استخدم صابون قليل الرغاوي وبكمية أقل بعد كده."
+   ],
+   "src": "Samsung (المملكة المتحدة) — صفحة الدعم الرسمية: What do the codes on my washing machine mean؟ (تحديث ١٩ فبراير ٢٠٢٥)",
+   "url": "https://www.samsung.com/uk/support/home-appliances/what-do-the-codes-on-my-washing-machine-mean/",
+   "level": "1 - الشركة المصنعة",
+   "id": "d5c6f7bc7e"
+  },
+  {
+   "sec": "garment",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Samsung",
+   "sym": "أكواد t1 و t2 و tSt في غسالة سامسونج: وضع الاختبار",
+   "cause": "الغسالة داخلة وضع الاختبار (Test mode) — ده مش عطل.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اقفل الغسالة من الكهربا دقيقة، وشغّلها وابدأ برنامج جديد."
+   ],
+   "src": "Samsung (المملكة المتحدة) — صفحة الدعم الرسمية: What do the codes on my washing machine mean؟ (تحديث ١٩ فبراير ٢٠٢٥)",
+   "url": "https://www.samsung.com/uk/support/home-appliances/what-do-the-codes-on-my-washing-machine-mean/",
+   "level": "1 - الشركة المصنعة",
+   "id": "c72a0afd49"
   }
  ]
 }

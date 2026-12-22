@@ -5336,7 +5336,7 @@
   "steps": [
    "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Unplug the oven for two minutes, put it back in and try.",
-   "If the code is returned, do not use the oven.",
+   "If the code comes back, do not use the oven.",
    "The board needs to be checked - maintenance center."
   ]
  },
@@ -7870,7 +7870,7 @@
   "steps": [
    "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Cut the program and shut down the device, turn it on again and start the program.",
-   "If the code is returned, service."
+   "If the code comes back, service."
   ]
  },
  "3d18d7f5e6": {
@@ -7878,7 +7878,7 @@
   "cause": "The heater or heating circuit is faulty. · Model range: DWAFI6314 and the like (Smeg models with the same platform)",
   "steps": [
    "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
-   "Repeat the program; If the code is returned, Smeg service."
+   "Repeat the program; If the code comes back, Smeg service."
   ]
  },
  "9eee771bac": {
@@ -7910,7 +7910,7 @@
   "cause": "Turbine/flow meter stuck or overflowed. · Model range: DWAFI6314 and the like (Smeg models with the same platform)",
   "steps": [
    "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
-   "Cut the program, turn off the device and turn it on again; If the code is returned, service."
+   "Cut the program, turn off the device and turn it on again; If the code comes back, service."
   ]
  },
  "e003e1ccd8": {
@@ -8021,7 +8021,7 @@
   "cause": "The valve is not fully open, water is cut off, or the hose filter is clogged. · Model range: I-BMH-L406-W and the like",
   "steps": [
    "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
-   "Open the valve completely, make sure there is water, disconnect the hose, clean the portafilter, and start again; If the code is returned, service."
+   "Open the valve completely, make sure there is water, disconnect the hose, clean the portafilter, and start again; If the code comes back, service."
   ]
  },
  "4658efab0e": {
@@ -9593,7 +9593,7 @@
   "steps": [
    "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Run any other program.",
-   "If the code is returned, service."
+   "If the code comes back, service."
   ]
  },
  "8a8f11dd8f": {
@@ -9619,7 +9619,7 @@
   "steps": [
    "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Run another program.",
-   "If the code is returned, service (in certain models, service is immediate)."
+   "If the code comes back, service (in certain models, service is immediate)."
   ]
  },
  "d2fb20471c": {
@@ -9654,7 +9654,7 @@
   "steps": [
    "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Cut the program and shut down the device, turn it on again and start the program.",
-   "If the code is returned, service."
+   "If the code comes back, service."
   ]
  },
  "5693e8da02": {
@@ -9662,7 +9662,7 @@
   "cause": "The heater or heating circuit is faulty. · Model range: GV63320 and the like",
   "steps": [
    "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
-   "Repeat the program; If the code is returned, Gorenje service."
+   "Repeat the program; If the code comes back, Gorenje service."
   ]
  },
  "48142c3012": {
@@ -9671,7 +9671,7 @@
   "steps": [
    "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the device off, turn it on again and start the program.",
-   "If the code is returned, service."
+   "If the code comes back, service."
   ]
  },
  "2e8c5c9ef1": {
@@ -9698,7 +9698,7 @@
   "steps": [
    "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Cut the program, turn off the device, turn it on again and start again.",
-   "If the code is returned, service."
+   "If the code comes back, service."
   ]
  },
  "1ba86b9152": {
@@ -9707,7 +9707,7 @@
   "steps": [
    "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the device off, turn it on again and start the program.",
-   "If the code is returned, service."
+   "If the code comes back, service."
   ]
  },
  "544b730b03": {
@@ -9753,7 +9753,7 @@
   "steps": [
    "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the washing machine off and on again, make sure the PowerDisk tray is installed correctly, and turn on AutoDos again.",
-   "If the code is returned, you can continue by closing AutoDos and put the manual soap in the drawer, and call the service if you want to restore the automatic."
+   "If the code comes back, you can continue by closing AutoDos and put the manual soap in the drawer, and call the service if you want to restore the automatic."
   ]
  },
  "8ac785e6c3": {
@@ -10583,7 +10583,7 @@
   "steps": [
    "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Interrupt the program and shut down the device, turn it on again and start the program.",
-   "If the code is returned, service."
+   "If the code comes back, service."
   ]
  },
  "ec59431bfe": {
@@ -10623,7 +10623,7 @@
   "cause": "Turbine/flow meter stuck or overflowed. · Model range: DW9 55 S and the like",
   "steps": [
    "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
-   "Cut the program, turn off the device and turn it on again; If the code is returned, service."
+   "Cut the program, turn off the device and turn it on again; If the code comes back, service."
   ]
  },
  "67697005f0": {
@@ -10829,7 +10829,7 @@
   "steps": [
    "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Unplug the oven for two minutes, put it back on, and try turning it on.",
-   "If the code is returned, do not use the oven.",
+   "If the code comes back, do not use the oven.",
    "The board is changing - maintenance center."
   ]
  },
@@ -10879,7 +10879,7 @@
   "steps": [
    "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Unplug the power for two minutes and put it back on.",
-   "If the code is returned, do not use the oven.",
+   "If the code comes back, do not use the oven.",
    "The board is changing - maintenance center."
   ]
  },
@@ -11188,7 +11188,7 @@
   "steps": [
    "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Unplug the power for two minutes and put it back on.",
-   "If the code is returned, do not use the oven.",
+   "If the code comes back, do not use the oven.",
    "The board is changing - maintenance center."
   ]
  },
@@ -11356,7 +11356,7 @@
   "steps": [
    "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Unplug the power for two minutes and put it back on.",
-   "If the code is returned, do not use the oven.",
+   "If the code comes back, do not use the oven.",
    "The board is changing - maintenance center."
   ]
  },
@@ -11575,7 +11575,7 @@
    "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Disconnect the electricity.",
    "Make sure that the thermometer is installed correctly and that the module connection is intact.",
-   "If the code is returned, the model will be changed - Maintenance Center."
+   "If the code comes back, the model will be changed - Maintenance Center."
   ]
  },
  "d14081ea9a": {
@@ -11707,7 +11707,7 @@
    "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Lock the door until you hear the lock.",
    "Dos Start/Pause for the program to complete.",
-   "If the code is returned and the door is locked, the door key — maintenance center."
+   "If the code comes back and the door is locked, the door key — maintenance center."
   ]
  },
  "5b4f4e3ce3": {
@@ -12368,7 +12368,7 @@
    "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Disconnect the power for a minute and then put it back on.",
    "Make sure that nothing is blocking the door.",
-   "If the code is returned, Al-Fatih - certified technician."
+   "If the code comes back, Al-Fatih - certified technician."
   ]
  },
  "21323236ca": {
@@ -12571,7 +12571,7 @@
   "cause": "The internal board is unable to read or write its saved settings (EEPROM).",
   "steps": [
    "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
-   "Turn off the air conditioner at the breaker for a minute and turn it back on, and see if the code is returned or not.",
+   "Turn off the air conditioner at the breaker for a minute and turn it back on, and see if the code comes back or not.",
    "If it comes back soon, the internal board needs to be replaced - certified technician."
   ]
  },
@@ -12953,7 +12953,7 @@
    "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn off the air conditioner and disconnect the electricity.",
    "Install the filter and front panel in place and press them until they lock.",
-   "If the code is returned, the technician will review the panel hinges."
+   "If the code comes back, the technician will review the panel hinges."
   ]
  },
  "924028d268": {
@@ -13523,7 +13523,7 @@
    "Turn off the electricity and water.",
    "Disconnect the inlet hose and clean the mesh filter.",
    "Return the hose, turn on the water and electricity, and try.",
-   "If the code is returned, contact an authorized service center."
+   "If the code comes back, contact an authorized service center."
   ]
  },
  "b2addb0a04": {
@@ -13785,7 +13785,7 @@
    "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Push the buttons and let them return to their position.",
    "If the screen is touch, wipe it with a dry cloth to protect it from moisture.",
-   "If the code is returned, visit the Samsung maintenance center."
+   "If the code comes back, visit the Samsung maintenance center."
   ]
  },
  "dac18f8db4": {
@@ -13829,7 +13829,7 @@
    "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn off the device and turn it on again.",
    "Unplug the power from the plug for a few minutes and then put it back on.",
-   "If the code is returned, contact an authorized service center."
+   "If the code comes back, contact an authorized service center."
   ]
  },
  "73cb9bb255": {
@@ -13957,7 +13957,7 @@
    "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn off the electricity and water.",
    "Clean the pump filter.",
-   "If the code is returned, contact an authorized service center."
+   "If the code comes back, contact an authorized service center."
   ]
  },
  "b454e5bd01": {
@@ -14605,7 +14605,7 @@
    "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Unplug the washing machine from the electrical outlet or the circuit breaker.",
    "Wait about a full minute, then turn the power back on.",
-   "See if the code is returned or not. If he returns, do not start the washing machine again and contact an authorized maintenance center."
+   "See if the code comes back or not. If he returns, do not start the washing machine again and contact an authorized maintenance center."
   ]
  },
  "1a9be8ef4e": {
@@ -14614,7 +14614,7 @@
   "steps": [
    "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Unplug the washing machine from the socket or circuit breaker, wait about a minute, and turn the power back on.",
-   "See if the code is returned or not.",
+   "See if the code comes back or not.",
    "If it comes back, do not use the washing machine and call an authorized maintenance center - the problem with the heater or its circuit requires a technician."
   ]
  },
@@ -15611,7 +15611,7 @@
   "steps": [
    "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the washing machine off at the breaker for 30 seconds and turn it on again.",
-   "If the code is returned, call the Samsung service center."
+   "If the code comes back, call the Samsung service center."
   ]
  },
  "1c9e59a428": {
@@ -15639,7 +15639,7 @@
   "steps": [
    "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the washing machine off at the breaker or unplug it, turn it back on and try a cycle.",
-   "If the code is returned, call the Samsung service center."
+   "If the code comes back, call the Samsung service center."
   ]
  },
  "16c60d0711": {
@@ -15872,7 +15872,7 @@
    "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Clean the pump filter as written in the device’s manual (after disconnecting the electricity).",
    "Run the afternoon program and see if the problem is solved or not.",
-   "If the code is returned, call Beko authorized service."
+   "If the code comes back, call Beko authorized service."
   ]
  },
  "27b71996b9": {
@@ -16117,7 +16117,7 @@
   "steps": [
    "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the washing machine off at the breaker for a minute and turn it on again.",
-   "If the code is returned, call Beko authorized service."
+   "If the code comes back, call Beko authorized service."
   ]
  },
  "3e85eaecda": {
@@ -16135,7 +16135,7 @@
   "steps": [
    "Switch off the water heater at the breaker before doing anything, don't open its cover or touch any wire while it is connected, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Perform a reset using the ON/OFF button.",
-   "If the code is returned, call Ariston authorized service."
+   "If the code comes back, call Ariston authorized service."
   ]
  },
  "d293a16024": {
@@ -16153,7 +16153,7 @@
   "steps": [
    "Switch off the water heater at the breaker before doing anything, don't open its cover or touch any wire while it is connected, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Let the heater cool down, and make sure that the water pressure is correct and that nothing is blocking the exit.",
-   "If the code is returned, call Ariston authorized service."
+   "If the code comes back, call Ariston authorized service."
   ]
  },
  "2c9dec1f10": {
@@ -16161,7 +16161,7 @@
   "cause": "The cooler registered a general high temperature, and this indicates a malfunction in the coolant itself. Model range: VELIS PRO / VELIS Tech WiFi.",
   "steps": [
    "Switch off the water heater at the breaker before doing anything, don't open its cover or touch any wire while it is connected, and if you smell burning or see sparks, cut the power from the main breaker first.",
-   "Do a reset, and if the code is returned, do not use the heater and call Ariston authorized service."
+   "Do a reset, and if the code comes back, do not use the heater and call Ariston authorized service."
   ]
  },
  "7ec9e2b51a": {
@@ -16198,7 +16198,7 @@
   "steps": [
    "Switch off the water heater at the breaker before doing anything, don't open its cover or touch any wire while it is connected, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Let the heater cool down, and make sure that there is no hot water coming back from the network.",
-   "If the code is returned, call Ariston authorized service."
+   "If the code comes back, call Ariston authorized service."
   ]
  },
  "6b9a2b47a5": {
@@ -16664,6 +16664,241 @@
   "steps": [
    "Register the code, and if the refrigerator is not cooling at all, do not try to turn it on and off constantly.",
    "Samsung asks for service on this code — don't take the refrigerator apart yourself."
+  ]
+ },
+ "564aa9e573": {
+  "sym": "Code 0 in the Samsung washing machine: a reminder to clean the drum",
+  "cause": "This is not a malfunction. The code reminds you to run a drum cleaning cycle to maintain the cleanliness.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Run the Drum Clean cycle without clothes and without soap.",
+   "The code will not prevent normal washing."
+  ]
+ },
+ "4cce1cfd63": {
+  "sym": "Codes 1C, 1E, and E7 in the Samsung washing machine: Water level sensor",
+  "cause": "The water level sensor has a problem, as the washing machine does not know the water level inside it well.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn the washing machine off, wait a minute, turn it back on and start a new program.",
+   "If the code comes back, call Samsung service."
+  ]
+ },
+ "6b8c32341f": {
+  "sym": "Codes 3C, 3E, EA, and EB in the Samsung washing machine: Motor malfunction",
+  "cause": "The motor or its circuit has a problem, and the drum is not damaged properly.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn the washing machine off, wait a minute, turn it on and start a new program.",
+   "If the code comes back, call a technician - the motor is not a home operation."
+  ]
+ },
+ "1acc3572e4": {
+  "sym": "Code 3CP in the Samsung washing machine: Malfunction in the control board",
+  "cause": "The electronic control board has a problem.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Run the program again from the beginning.",
+   "If the code comes back, call Samsung service."
+  ]
+ },
+ "292f81fe51": {
+  "sym": "Codes 4C2, 4E1, 4E2, 4Ed, E8, H1, HC, and HE in the Samsung washing machine: Incorrect water temperature",
+  "cause": "The water entering the washing machine is at the wrong temperature or too hot - most likely the hose is connected to the hot tap.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Make sure that the water hose is connected to cold water (blue tap) and not hot water.",
+   "Make sure that the hose is well tightened and does not leak.",
+   "If the code comes back after that, call Samsung service."
+  ]
+ },
+ "6df61b0c12": {
+  "sym": "Codes 6E, E5, E6, and HE1 in the Samsung washing machine: The water heater does not work",
+  "cause": "The water heater inside the washing machine is faulty, and the water does not heat up.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Call Samsung service - the heater is inside the washing machine and it is not a household chore."
+  ]
+ },
+ "0e409e067d": {
+  "sym": "Code 8C in the Samsung washing machine: MEMS sensor malfunction",
+  "cause": "The MEMS sensor (which measures the movement of the drum) has a problem.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn off the washing machine, turn it on again, and start the program from the beginning.",
+   "If the code comes back, call Samsung service."
+  ]
+ },
+ "4ad2819426": {
+  "sym": "Code 8E in the Samsung washing machine: Power failure",
+  "cause": "The washing machine recorded a problem with the power supply that was connected to it.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn the washing machine off, wait a minute, turn it on and start a new program.",
+   "If the code comes back, have an electrician check the socket and connection."
+  ]
+ },
+ "714e90bfd3": {
+  "sym": "Codes 9C1, 9C2, and UC in the Samsung washing machine: Low or fluctuating electrical voltage",
+  "cause": "The voltage supplied to the washing machine is low or fluctuating, so the protection has been disconnected.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Make sure that the plug is directly in the wall and not in a joint or connection.",
+   "Turn off the washing machine for a minute and turn it on again.",
+   "If the problem is recurring, have the electricity checked - a stabilizer device solves the fluctuations."
+  ]
+ },
+ "329d77f190": {
+  "sym": "Codes 9E1, 9E2, 9H1, and Plo in the Samsung washing machine: Malfunction in the electrical supply",
+  "cause": "The washing machine is not connected to the electricity correctly - perhaps the socket, plug, or fuse.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn the washing machine off for a minute and turn it on again.",
+   "Make sure that the socket works with another device.",
+   "If there is still no electricity, the fuse in the washing machine’s socket may be blown - an electrician will change it."
+  ]
+ },
+ "15b9ef684b": {
+  "sym": "Codes 11E, E9, LC, and LE in the Samsung washing machine: The water level is low",
+  "cause": "The washing machine senses that the water level is low, and most likely the drain hose is on the floor or has a leak.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Make sure that the drain hose is not running under the base of the washing machine, and that its end is on the floor and is not blocked.",
+   "Look for any water leakage around the washing machine.",
+   "If there is no leak, turn off the electricity for a minute and turn it on again."
+  ]
+ },
+ "a263d93366": {
+  "sym": "Codes 12E, 14E, bE1, bE2, and bE3 in the Samsung washing machine: Stuck button",
+  "cause": "One of the panel buttons is stuck or unresponsive.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the washing machine, and clean the buttons with a slightly damp cloth.",
+   "Run it again and try a new program."
+  ]
+ },
+ "1c414f3514": {
+  "sym": "Code 13E in the Samsung washing machine: a malfunction in the signal communication",
+  "cause": "The signal between the parts of the washing machine is not connected well.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Wait a few minutes - the washing machine can return to normal on its own.",
+   "If it does not return, turn it off, turn it on, and start a new program."
+  ]
+ },
+ "5889d44067": {
+  "sym": "Code AE6 in the Samsung washing machine: Inverter communication malfunction",
+  "cause": "The inverter board or its wiring harness has a problem.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn off the washing machine, turn it on again, and start a new program — hours will return to normal on their own.",
+   "If the code comes back, call Samsung service."
+  ]
+ },
+ "b9c0092e30": {
+  "sym": "Cb and CE codes in the Samsung washing machine: Calibration mode (not a malfunction)",
+  "cause": "The washing machine is in calibration mode. It's not a malfunction, but it needs to be adjusted.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Make sure that the water hose is on cold and not hot.",
+   "Click Start/Pause and run the calibration cycle, and wait until the screen reaches 0."
+  ]
+ },
+ "6e76c88d58": {
+  "sym": "Code DC3 in the Samsung washing machine: Additional door lock",
+  "cause": "The Add Door is not locked properly or there is something preventing it.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Make sure that nothing prevents the additional door from closing.",
+   "Close the door well, turn off the washing machine, and turn it on again."
+  ]
+ },
+ "dfaf2ab09b": {
+  "sym": "DDC and ddC codes in the Samsung washing machine: The additional door opened without stopping",
+  "cause": "The additional door opened without stopping the first cycle.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Lock the additional door well.",
+   "Click Start/Pause to complete the cycle."
+  ]
+ },
+ "20a9b4d0ef": {
+  "sym": "dE2 code in the Samsung washing machine: Malfunction of the on/off button",
+  "cause": "The power button itself has a problem.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the washing machine, wait 5 minutes, and try again.",
+   "If the code comes back, call Samsung service."
+  ]
+ },
+ "fdc1b32fc5": {
+  "sym": "Codes EC, tE, tE1 to tE3, and tC1 to tC3 in the Samsung washing machine: Temperature sensor malfunction",
+  "cause": "The water temperature sensor says an incorrect reading.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn the washing machine off for a minute, turn it on and start a new program.",
+   "If the code comes back, call Samsung service."
+  ]
+ },
+ "9cb8f19b9e": {
+  "sym": "FE code in the Samsung washing machine: fan malfunction",
+  "cause": "The washing machine fan (in models that have a dryer) is malfunctioning.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Call Samsung service."
+  ]
+ },
+ "149abb7d16": {
+  "sym": "HE2 code in the Samsung washing machine: The dryer heater was disconnected for protection",
+  "cause": "The drying section stopped by itself because the temperature became too high.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Let the washing machine cool down, and remove the clothes.",
+   "Clean the lint filter and air duct before turning it on again.",
+   "If the code comes back, call Samsung service."
+  ]
+ },
+ "ee22d7131f": {
+  "sym": "Code HE3 in the Samsung washing machine: The steam function is not working correctly",
+  "cause": "The steam function is malfunctioning.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Call Samsung service."
+  ]
+ },
+ "6af328aa31": {
+  "sym": "HOT code in the Samsung washing machine: The device has overheated (it is not a malfunction)",
+  "cause": "The washing machine has overheated, and the fan is running until it cools down. The door will open on its own when the temperature drops (about 55 degrees).",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Let the washing machine cool down and do not force the door open.",
+   "If the code is repeated every cycle, call Samsung service."
+  ]
+ },
+ "4699472e87": {
+  "sym": "PC, PC1, PE, and PE1 codes in the Samsung washing machine: Malfunction in detecting the clutch position",
+  "cause": "The washing machine is unable to determine the clutch position (PC and PE), or the clutch sensor signal is malfunctioning (PC1 and PE1).",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Call Samsung service - the clutch is a work of art."
+  ]
+ },
+ "d5c6f7bc7e": {
+  "sym": "Sud code in Samsung washing machine: Excessive foam",
+  "cause": "The washing machine detected a lot of excessive foam - usually excess soap or soap that is not suitable for automatic washing machines.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Run the Drum Clean cycle or the 90% cotton cycle without soap and without clothes.",
+   "If foam is still present, clean the drain filter and hose filter and run a spin cycle.",
+   "Use low-foaming soap in a smaller quantity after that."
+  ]
+ },
+ "c72a0afd49": {
+  "sym": "Codes t1, t2, and tSt in the Samsung washing machine: Test mode",
+  "cause": "The washing machine is entering test mode - this is not a malfunction.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn the washing machine off for a minute, turn it on and start a new program."
   ]
  }
 }
