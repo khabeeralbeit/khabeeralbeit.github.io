@@ -4447,7 +4447,8 @@
   "water": "Su ve su ısıtma",
   "home": "Temizlik ve ev aletleri",
   "cooling": "Soğutma ve klima",
-  "cooking": "Ocaklar ve pişirme"
+  "cooking": "Ocaklar ve pişirme",
+  "steps": []
  },
  "_devices": {
   "بوتاجاز": "Gazlı ocak",
@@ -4501,7 +4502,8 @@
   "منقّي هواء": "Hava temizleyici",
   "موزّع مياه": "Su sebili",
   "ميكروويف": "Mikrodalga fırın",
-  "هاند بلندر": "El blenderı"
+  "هاند بلندر": "El blenderı",
+  "steps": []
  },
  "b395942892": {
   "sym": "Kompresör uzun süre çalışıyor ve uğulduyor",
@@ -16448,6 +16450,162 @@
    "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Servisle iletişime geçin.",
    "Bu iş, sertifikalı bir klima teknisyeni gerektirir; sorunu kendiniz tamir etmeye çalışmayın."
+  ]
+ },
+ "f75883202b": {
+  "sym": "LG buzdolabında CF kodu: Kondenser fanı arızası",
+  "cause": "Kondansatörü soğutan fan duruyor veya tıkalı. O sırada içerideki sıcaklık artıp soğutma azaldıkça kompresör sıcaklığı korumak için gereğinden fazla çalışır. Buzdolabında fanın tıkalı olduğunu algılayan bir sensör bulunmaktadır.",
+  "steps": [
+   "Buzdolabının arkasında havalandırma boşluğu bırakın ve kondenserin dışındaki tozu temizleyin.",
+   "LG bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+  ]
+ },
+ "b1a39c6cac": {
+  "sym": "LG buzdolabında CO kodu: Ana kart ile ekran arasında iletişim arızası",
+  "cause": "Ana kart ekrana sinyal göndermiyor. Bu bir soğutma arızası değil, dahili bir iletişim arızasıdır.",
+  "steps": [
+   "Buzdolabının fişini bir dakikalığına prizden çekin ve tekrar takın ve kodun tekrar görünüp görünmediğine bakın.",
+   "LG bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+  ]
+ },
+ "a9716b33e4": {
+  "sym": "LG buzdolabında FS kodu: Dondurucu sıcaklık sensörü arızası",
+  "cause": "Dondurucu sıcaklık sensörü bozuk veya kısa devre yapmış, bu nedenle buzdolabı dondurucu sıcaklığını okuyamıyor ve soğutma azalıyor.",
+  "steps": [
+   "Buzdolabının fişini bir dakikalığına prizden çekin ve tekrar takın ve kodun doğru olup olmadığına bakın.",
+   "LG bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+  ]
+ },
+ "28477b9424": {
+  "sym": "LG buzdolabında FU kodu: Döngü arızası - dondurucu ısınmıyor",
+  "cause": "10 dakikalık çalışmadan sonra dondurucu sıcaklığı hala 3,5 derecenin üzerinde veya çalışma sırasında 3,5 derecenin üzerine çıktı. Bu, soğutma döngüsünün kendisinde bir sorun olduğu anlamına gelir.",
+  "steps": [
+   "Buzdolabının fişini prizden çekin, 60 saniye bekleyin ve paylaşımlı veya çoklu bağlantı olmadan tekrar doğrudan prize takın.",
+   "Buzdolabının çalıştığından, kompresörün açık olduğundan ve dondurucu sıcaklığının -18 dereceye ayarlandığından emin olun.",
+   "Buzdolabının kapısına bakın: iyi kapanıyor mu? İçerideki hava deliklerini tıkayan yiyecek var mı? Kapı sık sık açılıyor mu?",
+   "Kapı lastiğini bir parça kağıtla test edin: kapı ile gövde arasına yerleştirin, kapatın ve sıkın; lastik lastik sağlamsa direnç göstermelidir.",
+   "Tüm bunlardan sonra kod bozulursa bakım talebinde bulunun."
+  ]
+ },
+ "fa7bcf3070": {
+  "sym": "LG buzdolabında IF kodu: Buz yapıcı fanı arızası",
+  "cause": "Dondurucudan buz yapıcıya soğuk hava taşıyan fan tıkalı, dolayısıyla buz yapımı etkileniyor. Buzdolabında tıkanmaları tespit eden bir sensör bulunmaktadır.",
+  "steps": [
+   "LG bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+  ]
+ },
+ "6c9d8b2847": {
+  "sym": "LG buzdolabında IS kodu: Buz yapıcı sıcaklık sensörü arızası",
+  "cause": "Buz yapıcı sıcaklık sensörü bozuk ve buz küpleri kovaya doğru hareket etmediği için buz yapıcı durabilir.",
+  "steps": [
+   "LG bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+  ]
+ },
+ "5d68c7a674": {
+  "sym": "LG buzdolabında şu kodu veriyor: Buz yapıcı motoru arızalı",
+  "cause": "Buz yapıcı motoru arızalı, dolayısıyla buz yapımı duruyor.",
+  "steps": [
+   "LG bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+  ]
+ },
+ "62e87b578c": {
+  "sym": "LG buzdolabında rS kodu: Buzdolabının yan tarafındaki sıcaklık sensörü arızası (üst R1)",
+  "cause": "Buzdolabının üst tarafındaki sıcaklık sensöründe kısa devre var veya bağlantı kopuk olduğundan buzdolabı bu bölümün sıcaklığını iyi okumuyor ve soğutması yavaş oluyor.",
+  "steps": [
+   "LG bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+  ]
+ },
+ "88ade25483": {
+  "sym": "LG buzdolabında dS kodu: Defrost sensörü arızası",
+  "cause": "Defrost sıcaklık sensörü aşınmıştır ve o sırada evaporatör atmosferik nemden oluşan buzla tıkanabilir ve soğutma azalacaktır.",
+  "steps": [
+   "LG bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+  ]
+ },
+ "551001f75a": {
+  "sym": "LG buzdolabında rT kodu: Ortam sıcaklık sensörü arızası",
+  "cause": "Buzdolabının etrafındaki oda sıcaklığını ölçen sensör kaybolur ve soğutma azalır.",
+  "steps": [
+   "LG bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+  ]
+ },
+ "e8017fa784": {
+  "sym": "LG buzdolabında SS kodu: Su deposu sensöründe sorun",
+  "cause": "Su deposu sıcaklığını ölçen sensörde sorun var ve cihazın performansı düşüyor.",
+  "steps": [
+   "LG bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+  ]
+ },
+ "bc10193d6c": {
+  "sym": "LG buzdolabında R2 kodu: Buzdolabının yan tarafındaki sıcaklık sensörü arızası (alt R2)",
+  "cause": "Buzdolabının alt kısmındaki sıcaklık sensörü arızalı ve soğutma yavaş.",
+  "steps": [
+   "LG bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+  ]
+ },
+ "b54a287f4d": {
+  "sym": "LG buzdolabında tt kodu: Su deposu arızası",
+  "cause": "Su deposu yok veya doğru takılmamış veya algılama sensörü bozuk.",
+  "steps": [
+   "Depoyu çıkarıp tekrar doğru yerine takınız ve uç kısımda olduğundan emin olunuz.",
+   "Kod bozuksa bakım isteyin."
+  ]
+ },
+ "de78600e29": {
+  "sym": "LG buzdolabındaki Kod C1: Sebil ile ekran arasında iletişim hatası",
+  "cause": "Sebil ekranla iletişim kurmuyor.",
+  "steps": [
+   "Buzdolabının fişini bir dakikalığına prizden çekin ve tekrar takın.",
+   "LG bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+  ]
+ },
+ "3180a74d46": {
+  "sym": "LG buzdolabındaki gF kodu: Su akış sensörü arızası",
+  "cause": "Su akış sensöründe bir sorun var ve nedeni büyük olasılıkla kapalı bir vana, sert bir hortum veya yanlış su basıncıdır.",
+  "steps": [
+   "Buzdolabının fişini çekin, 60 saniye bekleyin ve tekrar doğrudan, paylaşılmayan bir prize takın.",
+   "Buzdolabı tam olarak çalışmaya başlayana kadar bekleyin; bu 5 dakika kadar sürebilir.",
+   "Su vanasının sonuna kadar açık olduğundan, suyun aktığından ve hortumun ölü olmadığından emin olun.",
+   "Kod bozuksa bakım isteyin."
+  ]
+ },
+ "977bfec468": {
+  "sym": "LG buzdolabında CH kodu: Yüksek basınç tarafında Freon sızıntısı",
+  "cause": "Döngünün yüksek basınç tarafında Freon sızıntısı ve buna bir taşma valfı neden olmuş olabilir. Bu kod, sıcaklık sensörleri ve kompresör anormal değerler okuduğunda görünür.",
+  "steps": [
+   "LG bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+  ]
+ },
+ "15f3a27a4a": {
+  "sym": "LG buzdolabındaki CL kodu: Alçak basınç tarafında Freon sızıntısı",
+  "cause": "Döngünün düşük basınç tarafında Freon sızıntısı ve buna bir taşma valfı neden olabilir.",
+  "steps": [
+   "LG bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+  ]
+ },
+ "e4f08b7f51": {
+  "sym": "LG buzdolabında Lo kodu: Düşük hava sıcaklığı uyarısı",
+  "cause": "Buzdolabının etrafındaki oda sıcaklığı -10 derecenin altına düştü ve buzdolabı bu havalarda en iyi performansını göstermiyor. Bu bir arıza değil uyarıdır.",
+  "steps": [
+   "Buzdolabını daha sıcak bir yere taşıyın veya oda sıcaklığını yükseltin.",
+   "Sıcaklık normale dönerse ve kod bozulursa bakım isteyin."
+  ]
+ },
+ "54ec501561": {
+  "sym": "LG buzdolabında HI kodu: Yüksek hava sıcaklığı uyarısı",
+  "cause": "Buzdolabının etrafındaki oda sıcaklığı +50 derecenin üzerine çıktı ve bu havalarda buzdolabı en iyi şekilde çalışmıyor. Bu bir arıza değil uyarıdır.",
+  "steps": [
+   "Oda sıcaklığını düşürün veya buzdolabını daha serin bir yere taşıyın.",
+   "Sıcaklık normale dönerse ve kod bozulursa bakım isteyin."
+  ]
+ },
+ "ff2249e432": {
+  "sym": "LG buzdolabında Demo Modu veya Ekran Modu: Soğutma kasıtlı olarak kapatılır",
+  "cause": "Ekran Modu, cihaz bir mağazada sergilenirken elektrik tasarrufu sağlamak için buzdolabı ve dondurucudaki soğutmayı kapatır. Bu bir arıza değil ama yemek soğumuyor.",
+  "steps": [
+   "Buzdolabı tarafındaki kapıyı açın ve Express FRZ pedalını üç kez çevirirken BUZDOLABI düğmesini basılı tutun.",
+   "Diğer modellerde: BUZDOLABI ve Ekspres FRZ tuşlarına birlikte 3 saniye boyunca basın.",
+   "Modun kilitlendiğini belirten bir onay sesi duyacaksınız ve ardından soğutma devam edecek."
   ]
  }
 }

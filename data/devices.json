@@ -30521,6 +30521,322 @@
    "url": "https://www.beijerref.it/AirConditioning-Carrier/wp-content/uploads/2018/03/Service-manual_Serie-Aurora.pdf",
    "level": "1 - الشركة المصنعة",
    "id": "6b1bfbd352"
+  },
+  {
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "LG",
+   "sym": "كود CF في ثلاجة LG: عطل مروحة الكوندنسر",
+   "cause": "المروحة اللي بتبرّد الكوندنسر واقفة أو مسدودة. ساعتها الكومبريسور بيشتغل أكتر من اللازم عشان يحافظ على الحرارة، فالحرارة جوه بتعلى والتبريد بيقل. الثلاجة فيها حساس بيكشف إن المروحة اتسدّت.",
+   "steps": [
+    "اتأكد إن الثلاجة مش لازقة في الحيطة من ورا وفيه مسافة تهوية، ونضّف التراب عن الكوندنسر من بره.",
+    "LG بيقول للكود ده: اطلب صيانة — متحاولش تفك أجزاء الثلاجة بنفسك."
+   ],
+   "src": "LG USA Support — Help Library: [LG Refrigerator] Digital and Analog Error Codes (آخر تحديث 22 أكتوبر 2025)",
+   "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "level": "1 - الشركة المصنعة",
+   "id": "f75883202b"
+  },
+  {
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "LG",
+   "sym": "كود CO في ثلاجة LG: عطل تواصل بين البوردة الرئيسية والشاشة",
+   "cause": "البوردة الرئيسية مش بتوصل إشارة للشاشة. ده عطل تواصل داخلي مش عطل تبريد.",
+   "steps": [
+    "افصل الثلاجة من الكهربا دقيقة ورجّعها، وشوف الكود ظهر تاني ولا لأ.",
+    "LG بيقول للكود ده: اطلب صيانة — متحاولش تفك أجزاء الثلاجة بنفسك."
+   ],
+   "src": "LG USA Support — Help Library: [LG Refrigerator] Digital and Analog Error Codes (آخر تحديث 22 أكتوبر 2025)",
+   "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "level": "1 - الشركة المصنعة",
+   "id": "b1a39c6cac"
+  },
+  {
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "LG",
+   "sym": "كود FS في ثلاجة LG: عطل حساس حرارة الفريزر",
+   "cause": "حساس حرارة الفريزر مقطوع أو فيه شورت، فالثلاجة مش قادرة تقرا حرارة الفريزر، والتبريد بيقل.",
+   "steps": [
+    "افصل الثلاجة دقيقة ورجّعها وشوف الكود فضل ولا لأ.",
+    "LG بيقول للكود ده: اطلب صيانة — متحاولش تفك أجزاء الثلاجة بنفسك."
+   ],
+   "src": "LG USA Support — Help Library: [LG Refrigerator] Digital and Analog Error Codes (آخر تحديث 22 أكتوبر 2025)",
+   "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "level": "1 - الشركة المصنعة",
+   "id": "a9716b33e4"
+  },
+  {
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "LG",
+   "sym": "كود FU في ثلاجة LG: عطل دورة — الفريزر مش بينزل للحرارة",
+   "cause": "بعد ١٠ دقايق من التشغيل حرارة الفريزر لسه فوق ٣.٥ درجة، أو أثناء التشغيل طلعت فوق ٣.٥. يعني دورة التبريد نفسها فيها مشكلة.",
+   "steps": [
+    "افصل الثلاجة من الكهربا، استنى ٦٠ ثانية، ورجّعها على مقبس مباشر من غير مشترك أو وصلة متعددة.",
+    "اتأكد إن الثلاجة شغالة والكومبريسور بيلف، وإن حرارة الفريزر مضبوطة على -١٨ درجة.",
+    "بص على باب الثلاجة: بيتقفل كويس؟ فيه أكل سادد فتحات الهوا جوه؟ الباب بيتفتح كتير؟",
+    "اختبر كاوتش الباب بورقة: حطها بين الباب والجسم واقفل، وشدّها — لازم تقاوم لو الكاوتش سليم.",
+    "لو الكود فضل بعد كل ده، اطلب صيانة."
+   ],
+   "src": "LG USA Support — Help Library: [LG Refrigerator] Digital and Analog Error Codes (آخر تحديث 22 أكتوبر 2025)",
+   "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "level": "1 - الشركة المصنعة",
+   "id": "28477b9424"
+  },
+  {
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "LG",
+   "sym": "كود IF في ثلاجة LG: عطل مروحة صانع التلج",
+   "cause": "المروحة اللي بتنقل الهوا البارد من الفريزر لصانع التلج فيها سدد، فصناعة التلج بتتأثر. الثلاجة فيها حساس بيكشف السدد.",
+   "steps": [
+    "LG بيقول للكود ده: اطلب صيانة — متحاولش تفك أجزاء الثلاجة بنفسك."
+   ],
+   "src": "LG USA Support — Help Library: [LG Refrigerator] Digital and Analog Error Codes (آخر تحديث 22 أكتوبر 2025)",
+   "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "level": "1 - الشركة المصنعة",
+   "id": "fa7bcf3070"
+  },
+  {
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "LG",
+   "sym": "كود IS في ثلاجة LG: عطل حساس حرارة صانع التلج",
+   "cause": "حساس حرارة صانع التلج بايظ، وصانع التلج ممكن يقف لأن مكعبات التلج مش بتتنقل للسطل.",
+   "steps": [
+    "LG بيقول للكود ده: اطلب صيانة — متحاولش تفك أجزاء الثلاجة بنفسك."
+   ],
+   "src": "LG USA Support — Help Library: [LG Refrigerator] Digital and Analog Error Codes (آخر تحديث 22 أكتوبر 2025)",
+   "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "level": "1 - الشركة المصنعة",
+   "id": "6c9d8b2847"
+  },
+  {
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "LG",
+   "sym": "كود It في ثلاجة LG: عطل موتور صانع التلج",
+   "cause": "موتور صانع التلج فيه عطل، فصناعة التلج بتقف.",
+   "steps": [
+    "LG بيقول للكود ده: اطلب صيانة — متحاولش تفك أجزاء الثلاجة بنفسك."
+   ],
+   "src": "LG USA Support — Help Library: [LG Refrigerator] Digital and Analog Error Codes (آخر تحديث 22 أكتوبر 2025)",
+   "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "level": "1 - الشركة المصنعة",
+   "id": "5d68c7a674"
+  },
+  {
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "LG",
+   "sym": "كود rS في ثلاجة LG: عطل حساس حرارة ناحية الثلاجة (R1 العلوي)",
+   "cause": "حساس قياس الحرارة في الناحية العلوية من الثلاجة فيه شورت أو الوصلة مقطوعة، فالثلاجة مش بتقرا حرارة القسم ده كويس والتبريد بيقل.",
+   "steps": [
+    "LG بيقول للكود ده: اطلب صيانة — متحاولش تفك أجزاء الثلاجة بنفسك."
+   ],
+   "src": "LG USA Support — Help Library: [LG Refrigerator] Digital and Analog Error Codes (آخر تحديث 22 أكتوبر 2025)",
+   "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "level": "1 - الشركة المصنعة",
+   "id": "62e87b578c"
+  },
+  {
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "LG",
+   "sym": "كود dS في ثلاجة LG: عطل حساس الإذابة",
+   "cause": "حساس حرارة الإذابة بايظ، وساعتها المبخر ممكن يتسد بالتلج المتكوّن من رطوبة الجو، والتبريد بيقل.",
+   "steps": [
+    "LG بيقول للكود ده: اطلب صيانة — متحاولش تفك أجزاء الثلاجة بنفسك."
+   ],
+   "src": "LG USA Support — Help Library: [LG Refrigerator] Digital and Analog Error Codes (آخر تحديث 22 أكتوبر 2025)",
+   "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "level": "1 - الشركة المصنعة",
+   "id": "88ade25483"
+  },
+  {
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "LG",
+   "sym": "كود rT في ثلاجة LG: عطل حساس حرارة الجو المحيط",
+   "cause": "الحساس اللي بيقيس حرارة الغرفة حوالي الثلاجة بايظ، والتبريد بيقل.",
+   "steps": [
+    "LG بيقول للكود ده: اطلب صيانة — متحاولش تفك أجزاء الثلاجة بنفسك."
+   ],
+   "src": "LG USA Support — Help Library: [LG Refrigerator] Digital and Analog Error Codes (آخر تحديث 22 أكتوبر 2025)",
+   "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "level": "1 - الشركة المصنعة",
+   "id": "551001f75a"
+  },
+  {
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "LG",
+   "sym": "كود SS في ثلاجة LG: مشكلة في حساس تنك المية",
+   "cause": "الحساس اللي بيقيس حرارة تنك المية فيه مشكلة، وأداء الجهاز بيقل.",
+   "steps": [
+    "LG بيقول للكود ده: اطلب صيانة — متحاولش تفك أجزاء الثلاجة بنفسك."
+   ],
+   "src": "LG USA Support — Help Library: [LG Refrigerator] Digital and Analog Error Codes (آخر تحديث 22 أكتوبر 2025)",
+   "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "level": "1 - الشركة المصنعة",
+   "id": "e8017fa784"
+  },
+  {
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "LG",
+   "sym": "كود r2 في ثلاجة LG: عطل حساس حرارة ناحية الثلاجة (R2 السفلي)",
+   "cause": "حساس قياس الحرارة في الجزء السفلي من ناحية الثلاجة فيه خلل، والتبريد بيقل.",
+   "steps": [
+    "LG بيقول للكود ده: اطلب صيانة — متحاولش تفك أجزاء الثلاجة بنفسك."
+   ],
+   "src": "LG USA Support — Help Library: [LG Refrigerator] Digital and Analog Error Codes (آخر تحديث 22 أكتوبر 2025)",
+   "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "level": "1 - الشركة المصنعة",
+   "id": "bc10193d6c"
+  },
+  {
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "LG",
+   "sym": "كود tt في ثلاجة LG: عطل تنك المية",
+   "cause": "تنك المية مش موجود أو مش مركّب صح، أو حساس الكشف عنه بايظ.",
+   "steps": [
+    "فك التنك وركّبه تاني في مكانه صح، وتأكد إنه داخل لآخره.",
+    "لو الكود فضل، اطلب صيانة."
+   ],
+   "src": "LG USA Support — Help Library: [LG Refrigerator] Digital and Analog Error Codes (آخر تحديث 22 أكتوبر 2025)",
+   "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "level": "1 - الشركة المصنعة",
+   "id": "b54a287f4d"
+  },
+  {
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "LG",
+   "sym": "كود C1 في ثلاجة LG: عطل تواصل بين الموزّع والشاشة",
+   "cause": "الموزّع (الديسپنسر) مش بيتواصل مع الشاشة.",
+   "steps": [
+    "افصل الثلاجة من الكهربا دقيقة ورجّعها.",
+    "LG بيقول للكود ده: اطلب صيانة — متحاولش تفك أجزاء الثلاجة بنفسك."
+   ],
+   "src": "LG USA Support — Help Library: [LG Refrigerator] Digital and Analog Error Codes (آخر تحديث 22 أكتوبر 2025)",
+   "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "level": "1 - الشركة المصنعة",
+   "id": "de78600e29"
+  },
+  {
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "LG",
+   "sym": "كود gF في ثلاجة LG: عطل حساس تدفّق المية",
+   "cause": "حساس تدفّق المية فيه مشكلة، وغالبًا السبب محبس مقفول أو خرطوم متني أو ضغط مية غلط.",
+   "steps": [
+    "افصل الثلاجة من الكهربا، استنى ٦٠ ثانية، ورجّعها على مقبس مباشر من غير مشترك.",
+    "استنى لحد ما الثلاجة تخلص التشغيل الكامل — ممكن تاخد لحد ٥ دقايق.",
+    "اتأكد إن محبس المية مفتوح للآخر والمية واصلة، وإن الخرطوم مش متني.",
+    "لو الكود فضل، اطلب صيانة."
+   ],
+   "src": "LG USA Support — Help Library: [LG Refrigerator] Digital and Analog Error Codes (آخر تحديث 22 أكتوبر 2025)",
+   "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "level": "1 - الشركة المصنعة",
+   "id": "3180a74d46"
+  },
+  {
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "LG",
+   "sym": "كود CH في ثلاجة LG: تسريب فريون في الناحية العالية الضغط",
+   "cause": "تسريب فريون في ناحية الضغط العالي من الدورة، وممكن يكون سببه محبس بايظ. الكود بيظهر لما حساسات الحرارة والكومبريسور تقرا قيم غير طبيعية.",
+   "steps": [
+    "LG بيقول للكود ده: اطلب صيانة — متحاولش تفك أجزاء الثلاجة بنفسك."
+   ],
+   "src": "LG USA Support — Help Library: [LG Refrigerator] Digital and Analog Error Codes (آخر تحديث 22 أكتوبر 2025)",
+   "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "level": "1 - الشركة المصنعة",
+   "id": "977bfec468"
+  },
+  {
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "LG",
+   "sym": "كود CL في ثلاجة LG: تسريب فريون في الناحية الواطية",
+   "cause": "تسريب فريون في ناحية الضغط الواطي من الدورة، وممكن يكون سببه محبس بايظ.",
+   "steps": [
+    "LG بيقول للكود ده: اطلب صيانة — متحاولش تفك أجزاء الثلاجة بنفسك."
+   ],
+   "src": "LG USA Support — Help Library: [LG Refrigerator] Digital and Analog Error Codes (آخر تحديث 22 أكتوبر 2025)",
+   "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "level": "1 - الشركة المصنعة",
+   "id": "15f3a27a4a"
+  },
+  {
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "LG",
+   "sym": "كود Lo في ثلاجة LG: تحذير حرارة جو واطية",
+   "cause": "حرارة الغرفة حوالي الثلاجة نزلت تحت -١٠ درجات، والثلاجة مش بتشتغل بأفضل أداء في الجو ده. ده تحذير مش عطل.",
+   "steps": [
+    "انقل الثلاجة لمكان أدفأ أو ارفع حرارة الغرفة.",
+    "لو الحرارة رجعت طبيعية والكود فضل، اطلب صيانة."
+   ],
+   "src": "LG USA Support — Help Library: [LG Refrigerator] Digital and Analog Error Codes (آخر تحديث 22 أكتوبر 2025)",
+   "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "level": "1 - الشركة المصنعة",
+   "id": "e4f08b7f51"
+  },
+  {
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "LG",
+   "sym": "كود HI في ثلاجة LG: تحذير حرارة جو عالية",
+   "cause": "حرارة الغرفة حوالي الثلاجة طلعت فوق +٥٠ درجة، والثلاجة مش بتشتغل بأفضل أداء في الجو ده. ده تحذير مش عطل.",
+   "steps": [
+    "نزّل حرارة الغرفة أو انقل الثلاجة لمكان أبرد.",
+    "لو الحرارة رجعت طبيعية والكود فضل، اطلب صيانة."
+   ],
+   "src": "LG USA Support — Help Library: [LG Refrigerator] Digital and Analog Error Codes (آخر تحديث 22 أكتوبر 2025)",
+   "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "level": "1 - الشركة المصنعة",
+   "id": "54ec501561"
+  },
+  {
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "LG",
+   "sym": "وضع Demo Mode أو Display Mode في ثلاجة LG: التبريد مقفول عن قصد",
+   "cause": "وضع العرض بيقفل التبريد في الثلاجة والفريزر لتوفير الكهربا وقت ما الجهاز معروض في محل. مش عطل، بس الأكل مش هيتبرّد.",
+   "steps": [
+    "افتح باب ناحية الثلاجة، واضغط زرار FRIDGE مستمر وانت بتدوس Express FRZ تلات مرات.",
+    "في موديلات تانية: اضغط FRIDGE و Express FRZ مع بعض ٣ ثواني.",
+    "هتسمع صوت تأكيد إن الوضع اتقفل، وبعدها التبريد يرجع."
+   ],
+   "src": "LG USA Support — Help Library: [LG Refrigerator] Digital and Analog Error Codes (آخر تحديث 22 أكتوبر 2025)",
+   "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+   "level": "1 - الشركة المصنعة",
+   "id": "ff2249e432"
   }
  ]
 }

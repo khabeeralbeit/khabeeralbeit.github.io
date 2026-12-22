@@ -7797,7 +7797,8 @@
   "water": "Water and water heating",
   "home": "Cleaning and household appliances",
   "cooling": "Cooling and air conditioning",
-  "cooking": "Cookers and cooking"
+  "cooking": "Cookers and cooking",
+  "steps": []
  },
  "_devices": {
   "بوتاجاز": "Gas cooker",
@@ -7851,7 +7852,8 @@
   "منقّي هواء": "Air purifier",
   "موزّع مياه": "Water dispenser",
   "ميكروويف": "Microwave",
-  "هاند بلندر": "Hand blender"
+  "هاند بلندر": "Hand blender",
+  "steps": []
  },
  "b8660708bb": {
   "sym": "Code E1: Aquastop malfunction: The anti-flood system has worked (in the models that have it).",
@@ -16448,6 +16450,162 @@
    "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Contact service.",
    "This job requires a certified air conditioning technician — do not try to fix it yourself."
+  ]
+ },
+ "f75883202b": {
+  "sym": "CF code in LG refrigerator: Condenser fan malfunction",
+  "cause": "The fan that cools the condenser is standing or blocked. At that time, the compressor works more than necessary to maintain the temperature, as the temperature inside increases and the cooling decreases. The refrigerator has a sensor that detects that the fan is clogged.",
+  "steps": [
+   "Leave a ventilation gap behind the refrigerator and clean the dust off the condenser from the outside.",
+   "LG asks for service on this code — don't take the refrigerator apart yourself."
+  ]
+ },
+ "b1a39c6cac": {
+  "sym": "CO code in LG refrigerator: Communication malfunction between the main board and the screen",
+  "cause": "The main board does not send a signal to the screen. This is an internal communication malfunction, not a cooling malfunction.",
+  "steps": [
+   "Unplug the refrigerator for a minute and put it back in, and see if the code appears again or not.",
+   "LG asks for service on this code — don't take the refrigerator apart yourself."
+  ]
+ },
+ "a9716b33e4": {
+  "sym": "FS code in LG refrigerator: Freezer temperature sensor malfunction",
+  "cause": "The freezer temperature sensor is broken or shorted, so the refrigerator cannot read the freezer temperature, and the cooling is reduced.",
+  "steps": [
+   "Unplug the refrigerator for a minute and put it back in and see if the code is good or not.",
+   "LG asks for service on this code — don't take the refrigerator apart yourself."
+  ]
+ },
+ "28477b9424": {
+  "sym": "FU code in LG refrigerator: Cycle malfunction — the freezer does not heat up",
+  "cause": "After 10 minutes of operation, the freezer temperature is still above 3.5 degrees, or during operation it has risen above 3.5. This means that the cooling cycle itself has a problem.",
+  "steps": [
+   "Unplug the refrigerator from the electricity, wait 60 seconds, and put it back on a direct socket without a shared or multiple connection.",
+   "Make sure that the refrigerator is running, the compressor is on, and that the freezer temperature is set to -18 degrees.",
+   "Look at the refrigerator door: does it close well? Is there food that blocks the air holes inside? Does the door open often?",
+   "Test the door rubber with a piece of paper: place it between the door and the body, close it, and tighten it - it should resist if the rubber tire is intact.",
+   "If the code is broken after all this, request maintenance."
+  ]
+ },
+ "fa7bcf3070": {
+  "sym": "IF code in the LG refrigerator: Malfunction of the ice maker fan",
+  "cause": "The fan that transports cold air from the freezer to the ice maker is blocked, so ice making is affected. The refrigerator has a sensor that detects clogs.",
+  "steps": [
+   "LG asks for service on this code — don't take the refrigerator apart yourself."
+  ]
+ },
+ "6c9d8b2847": {
+  "sym": "IS code in LG refrigerator: Malfunction of the ice maker temperature sensor",
+  "cause": "The ice maker temperature sensor is broken, and the ice maker may stop because the ice cubes do not move to the bucket.",
+  "steps": [
+   "LG asks for service on this code — don't take the refrigerator apart yourself."
+  ]
+ },
+ "5d68c7a674": {
+  "sym": "It code in the LG refrigerator: The ice maker motor is faulty",
+  "cause": "The ice maker motor is faulty, so the ice making stops.",
+  "steps": [
+   "LG asks for service on this code — don't take the refrigerator apart yourself."
+  ]
+ },
+ "62e87b578c": {
+  "sym": "rS code in the LG refrigerator: Malfunction of the temperature sensor on the side of the refrigerator (upper R1)",
+  "cause": "The temperature sensor on the top side of the refrigerator has a short or the connection is broken, so the refrigerator does not read the temperature of this section well and the cooling is slow.",
+  "steps": [
+   "LG asks for service on this code — don't take the refrigerator apart yourself."
+  ]
+ },
+ "88ade25483": {
+  "sym": "dS code in the LG refrigerator: Defrost sensor malfunction",
+  "cause": "The defrost temperature sensor is worn out, and at that time the evaporator may become clogged with ice formed from atmospheric humidity, and cooling will decrease.",
+  "steps": [
+   "LG asks for service on this code — don't take the refrigerator apart yourself."
+  ]
+ },
+ "551001f75a": {
+  "sym": "rT code in LG refrigerator: Malfunction of the ambient temperature sensor",
+  "cause": "The sensor that measures the room temperature around the refrigerator is lost, and the cooling is reduced.",
+  "steps": [
+   "LG asks for service on this code — don't take the refrigerator apart yourself."
+  ]
+ },
+ "e8017fa784": {
+  "sym": "SS code in LG refrigerator: Problem with the water tank sensor",
+  "cause": "The sensor that measures the temperature of the water tank has a problem, and the device’s performance is reduced.",
+  "steps": [
+   "LG asks for service on this code — don't take the refrigerator apart yourself."
+  ]
+ },
+ "bc10193d6c": {
+  "sym": "R2 code in the LG refrigerator: Malfunction of the temperature sensor on the side of the refrigerator (bottom R2)",
+  "cause": "The temperature sensor in the lower part of the refrigerator is defective, and the cooling is slow.",
+  "steps": [
+   "LG asks for service on this code — don't take the refrigerator apart yourself."
+  ]
+ },
+ "b54a287f4d": {
+  "sym": "tt code in LG refrigerator: Water tank malfunction",
+  "cause": "The water tank is not there or is not installed correctly, or the detection sensor is broken.",
+  "steps": [
+   "Remove the tank and install it again in its correct place, and make sure that it is inside the end.",
+   "If the code is broken, request maintenance."
+  ]
+ },
+ "de78600e29": {
+  "sym": "Code C1 in the LG refrigerator: Communication failure between the dispenser and the screen",
+  "cause": "The dispenser does not communicate with the screen.",
+  "steps": [
+   "Unplug the refrigerator for a minute and put it back in.",
+   "LG asks for service on this code — don't take the refrigerator apart yourself."
+  ]
+ },
+ "3180a74d46": {
+  "sym": "gF code in the LG refrigerator: Malfunction of the water flow sensor",
+  "cause": "The water flow sensor has a problem, and the reason is most likely a closed valve, a rigid hose, or incorrect water pressure.",
+  "steps": [
+   "Unplug the refrigerator, wait 60 seconds, and put it back on a direct, unshared socket.",
+   "Wait until the refrigerator is fully operational - it may take up to 5 minutes.",
+   "Make sure that the water valve is open to the end, the water is running, and that the hose is not dead.",
+   "If the code is broken, request maintenance."
+  ]
+ },
+ "977bfec468": {
+  "sym": "CH code in the LG refrigerator: Freon leak in the high-pressure side",
+  "cause": "Freon leak in the high-pressure side of the cycle, and it may be caused by an overflow valve. The code appears when the temperature sensors and compressor read abnormal values.",
+  "steps": [
+   "LG asks for service on this code — don't take the refrigerator apart yourself."
+  ]
+ },
+ "15f3a27a4a": {
+  "sym": "CL code in the LG refrigerator: Freon leak in the low pressure side",
+  "cause": "Freon leak in the low pressure side of the cycle, and it may be caused by an overflow valve.",
+  "steps": [
+   "LG asks for service on this code — don't take the refrigerator apart yourself."
+  ]
+ },
+ "e4f08b7f51": {
+  "sym": "Lo code in LG refrigerator: Low air temperature warning",
+  "cause": "The room temperature around the refrigerator has dropped below -10 degrees, and the refrigerator is not performing at its best in this weather. This is a warning, not a malfunction.",
+  "steps": [
+   "Move the refrigerator to a warmer location or raise the room temperature.",
+   "If the temperature returns to normal and the code is broken, request maintenance."
+  ]
+ },
+ "54ec501561": {
+  "sym": "HI code in LG refrigerator: High air temperature warning",
+  "cause": "The room temperature around the refrigerator has risen above +50 degrees, and the refrigerator is not operating at its best in this weather. This is a warning, not a malfunction.",
+  "steps": [
+   "Lower the room temperature or move the refrigerator to a cooler location.",
+   "If the temperature returns to normal and the code is broken, request maintenance."
+  ]
+ },
+ "ff2249e432": {
+  "sym": "Demo Mode or Display Mode in the LG refrigerator: The cooling is intentionally turned off",
+  "cause": "Display Mode turns off the cooling in the refrigerator and freezer to save electricity while the device is on display in a store. It's not a malfunction, but the food won't get cold.",
+  "steps": [
+   "Open the door to the refrigerator side, and press and hold the FRIDGE button while pedaling the Express FRZ three times.",
+   "In other models: Press FRIDGE and Express FRZ together for 3 seconds.",
+   "You will hear a confirmation sound that the mode has been locked, and then cooling will resume."
   ]
  }
 }

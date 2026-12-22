@@ -3661,7 +3661,8 @@
   "water": "Agua y calentadores",
   "home": "Limpieza y electrodomésticos",
   "cooling": "Refrigeración y aire acondicionado",
-  "cooking": "Cocinas y cocción"
+  "cooking": "Cocinas y cocción",
+  "steps": []
  },
  "_devices": {
   "تلفزيون": "Televisor",
@@ -3713,7 +3714,8 @@
   "بوتاجاز": "Cocina de gas",
   "مضخة مياه": "Bomba de agua",
   "فلتر مياه": "Filtro de agua",
-  "ديب فريزر": "Arcón congelador"
+  "ديب فريزر": "Arcón congelador",
+  "steps": []
  },
  "85eddaa83f": {
   "cause": "La cabeza o la tapa del quemador no están bien colocadas, o los orificios del gas están atascados, o hay una corriente de aire fuerte alrededor de la placa, o el suministro de gas no es el adecuado para la placa.",
@@ -16446,6 +16448,162 @@
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Contactar con el servicio.",
    "Este trabajo requiere un técnico certificado en aire acondicionado; no intente arreglarlo usted mismo."
+  ]
+ },
+ "f75883202b": {
+  "sym": "Código CF en refrigerador LG: Mal funcionamiento del ventilador del condensador",
+  "cause": "El ventilador que enfría el condensador está parado o bloqueado. En ese momento, el compresor trabaja más de lo necesario para mantener la temperatura, ya que la temperatura en el interior aumenta y la refrigeración disminuye. El frigorífico tiene un sensor que detecta que el ventilador está obstruido.",
+  "steps": [
+   "Deje una separación de ventilación detrás del refrigerador y limpie el polvo del condensador por fuera.",
+   "LG pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+  ]
+ },
+ "b1a39c6cac": {
+  "sym": "Código CO en refrigerador LG: Mal funcionamiento de comunicación entre la placa principal y la pantalla",
+  "cause": "La placa principal no envía señal a la pantalla. Se trata de un mal funcionamiento de la comunicación interna, no de un mal funcionamiento del enfriamiento.",
+  "steps": [
+   "Desenchufe el frigorífico durante un minuto, vuelva a colocarlo y compruebe si el código vuelve a aparecer o no.",
+   "LG pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+  ]
+ },
+ "a9716b33e4": {
+  "sym": "Código FS en el refrigerador LG: Mal funcionamiento del sensor de temperatura del congelador",
+  "cause": "El sensor de temperatura del congelador está roto o en cortocircuito, por lo que el refrigerador no puede leer la temperatura del congelador y se reduce el enfriamiento.",
+  "steps": [
+   "Desenchufe el refrigerador por un minuto, vuelva a colocarlo y vea si el código es bueno o no.",
+   "LG pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+  ]
+ },
+ "28477b9424": {
+  "sym": "Código FU en el refrigerador LG: Mal funcionamiento del ciclo: el congelador no se calienta",
+  "cause": "Después de 10 minutos de funcionamiento, la temperatura del congelador todavía está por encima de los 3,5 grados o durante el funcionamiento ha subido por encima de los 3,5. Esto significa que el ciclo de enfriamiento en sí tiene un problema.",
+  "steps": [
+   "Desenchufe el frigorífico de la electricidad, espere 60 segundos y vuelva a conectarlo a una toma directa sin conexión compartida o múltiple.",
+   "Asegúrese de que el refrigerador esté funcionando, el compresor esté encendido y que la temperatura del congelador esté configurada en -18 grados.",
+   "Mira la puerta del frigorífico: ¿cierra bien? ¿Hay comida que bloquea los orificios de aire del interior? ¿La puerta se abre con frecuencia?",
+   "Pruebe la goma de la puerta con un trozo de papel: colóquelo entre la puerta y la carrocería, ciérrelo y apriételo; debe resistir si el neumático de goma está intacto.",
+   "Si el código se rompe después de todo esto, solicita mantenimiento."
+  ]
+ },
+ "fa7bcf3070": {
+  "sym": "Código IF en el refrigerador LG: Mal funcionamiento del ventilador de la fábrica de hielo",
+  "cause": "El ventilador que transporta aire frío desde el congelador a la fábrica de hielo está bloqueado, por lo que la fabricación de hielo se ve afectada. El frigorífico tiene un sensor que detecta atascos.",
+  "steps": [
+   "LG pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+  ]
+ },
+ "6c9d8b2847": {
+  "sym": "Código IS en el refrigerador LG: Mal funcionamiento del sensor de temperatura de la fábrica de hielo",
+  "cause": "El sensor de temperatura de la fábrica de hielo está roto y la fábrica de hielo puede detenerse porque los cubitos de hielo no se mueven hacia el cubo.",
+  "steps": [
+   "LG pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+  ]
+ },
+ "5d68c7a674": {
+  "sym": "Código en el refrigerador LG: El motor de la fábrica de hielo está defectuoso",
+  "cause": "El motor de la fábrica de hielo está defectuoso, por lo que la fabricación de hielo se detiene.",
+  "steps": [
+   "LG pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+  ]
+ },
+ "62e87b578c": {
+  "sym": "Código rS en el refrigerador LG: Mal funcionamiento del sensor de temperatura en el costado del refrigerador (R1 superior)",
+  "cause": "El sensor de temperatura en el lado superior del refrigerador tiene un cortocircuito o la conexión está rota, por lo que el refrigerador no lee bien la temperatura de esta sección y el enfriamiento es lento.",
+  "steps": [
+   "LG pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+  ]
+ },
+ "88ade25483": {
+  "sym": "Código dS en el refrigerador LG: Mal funcionamiento del sensor de descongelación",
+  "cause": "El sensor de temperatura de descongelación está desgastado y, en ese momento, el evaporador puede obstruirse con hielo formado por la humedad atmosférica y el enfriamiento disminuirá.",
+  "steps": [
+   "LG pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+  ]
+ },
+ "551001f75a": {
+  "sym": "Código rT en refrigerador LG: Mal funcionamiento del sensor de temperatura ambiente",
+  "cause": "El sensor que mide la temperatura ambiente alrededor del refrigerador se pierde y se reduce el enfriamiento.",
+  "steps": [
+   "LG pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+  ]
+ },
+ "e8017fa784": {
+  "sym": "Código SS en refrigerador LG: Problema con el sensor del tanque de agua",
+  "cause": "El sensor que mide la temperatura del tanque de agua tiene un problema y el rendimiento del dispositivo se reduce.",
+  "steps": [
+   "LG pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+  ]
+ },
+ "bc10193d6c": {
+  "sym": "Código R2 en el refrigerador LG: Mal funcionamiento del sensor de temperatura en el costado del refrigerador (R2 inferior)",
+  "cause": "El sensor de temperatura en la parte inferior del refrigerador está defectuoso y el enfriamiento es lento.",
+  "steps": [
+   "LG pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+  ]
+ },
+ "b54a287f4d": {
+  "sym": "Código tt en el refrigerador LG: Mal funcionamiento del tanque de agua",
+  "cause": "El tanque de agua no está allí o no está instalado correctamente, o el sensor de detección está roto.",
+  "steps": [
+   "Retire el tanque e instálelo nuevamente en su lugar correcto, y asegúrese de que quede dentro del extremo.",
+   "Si el código está roto, solicite mantenimiento."
+  ]
+ },
+ "de78600e29": {
+  "sym": "Código C1 en el frigorífico LG: Fallo de comunicación entre el dispensador y la pantalla",
+  "cause": "El dispensador no se comunica con la pantalla.",
+  "steps": [
+   "Desenchufe el refrigerador por un minuto y vuelva a colocarlo.",
+   "LG pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+  ]
+ },
+ "3180a74d46": {
+  "sym": "Código gF en el refrigerador LG: Mal funcionamiento del sensor de flujo de agua",
+  "cause": "El sensor de flujo de agua tiene un problema y lo más probable es que la razón sea una válvula cerrada, una manguera rígida o una presión de agua incorrecta.",
+  "steps": [
+   "Desenchufe el frigorífico, espere 60 segundos y vuelva a conectarlo a una toma directa no compartida.",
+   "Espere hasta que el refrigerador esté en pleno funcionamiento; puede tardar hasta 5 minutos.",
+   "Asegúrese de que la válvula de agua esté abierta hasta el final, que el agua esté corriendo y que la manguera no esté muerta.",
+   "Si el código está roto, solicite mantenimiento."
+  ]
+ },
+ "977bfec468": {
+  "sym": "Código CH en el refrigerador LG: fuga de freón en el lado de alta presión",
+  "cause": "Fuga de freón en el lado de alta presión del ciclo, y puede ser causada por una válvula de desbordamiento. El código aparece cuando los sensores de temperatura y el compresor leen valores anormales.",
+  "steps": [
+   "LG pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+  ]
+ },
+ "15f3a27a4a": {
+  "sym": "Código CL en el refrigerador LG: fuga de freón en el lado de baja presión",
+  "cause": "Fuga de freón en el lado de baja presión del ciclo, y puede ser causada por una válvula de desbordamiento.",
+  "steps": [
+   "LG pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+  ]
+ },
+ "e4f08b7f51": {
+  "sym": "Código Lo en el refrigerador LG: Advertencia de baja temperatura del aire",
+  "cause": "La temperatura ambiente alrededor del refrigerador ha caído por debajo de -10 grados y el refrigerador no está funcionando al máximo en este clima. Esto es una advertencia, no un mal funcionamiento.",
+  "steps": [
+   "Mueva el refrigerador a un lugar más cálido o aumente la temperatura ambiente.",
+   "Si la temperatura vuelve a la normalidad y el código se rompe, solicite mantenimiento."
+  ]
+ },
+ "54ec501561": {
+  "sym": "Código HI en el refrigerador LG: Advertencia de temperatura alta del aire",
+  "cause": "La temperatura ambiente alrededor del refrigerador ha aumentado por encima de +50 grados y el refrigerador no está funcionando de la mejor manera en este clima. Esto es una advertencia, no un mal funcionamiento.",
+  "steps": [
+   "Baje la temperatura ambiente o mueva el refrigerador a un lugar más fresco.",
+   "Si la temperatura vuelve a la normalidad y el código se rompe, solicite mantenimiento."
+  ]
+ },
+ "ff2249e432": {
+  "sym": "Modo de demostración o modo de visualización en el refrigerador LG: el enfriamiento se apaga intencionalmente",
+  "cause": "El modo de visualización apaga el enfriamiento en el refrigerador y el congelador para ahorrar electricidad mientras el dispositivo está en exhibición en una tienda. No es un mal funcionamiento, pero la comida no se enfriará.",
+  "steps": [
+   "Abra la puerta del lado del refrigerador y mantenga presionado el botón FRIDGE mientras pedalea el Express FRZ tres veces.",
+   "En otros modelos: Presione FRIDGE y Express FRZ juntos durante 3 segundos.",
+   "Escuchará un sonido de confirmación de que el modo se ha bloqueado y luego se reanudará el enfriamiento."
   ]
  }
 }
