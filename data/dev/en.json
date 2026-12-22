@@ -19622,5 +19622,96 @@
    "Switch the oven off at the mains for 30 to 60 seconds and back on, and see whether the code clears.",
    "If it stays, contact AEG service with the code on the display. The list is what helps their engineer narrow it down."
   ]
+ },
+ "8c1fddba01": {
+  "sym": "AEG washer codes E10, E11, C1: water inlet problem",
+  "cause": "AEG says the E10 family means the machine is not taking in enough water: the tap is closed, the water pressure is low, or the filter in the inlet hose is blocked.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Make sure the water tap is fully open and the inlet hose is not kinked or squashed.",
+   "Unplug the machine, unscrew the inlet hose at the machine end, clean the small mesh filter and refit it.",
+   "Run a short programme and see whether the code comes back.",
+   "If it returns with a good water supply, the machine needs a technician."
+  ],
+  "src": "AEG (United Kingdom) — official article: AEG washing machine code families"
+ },
+ "2d8c7b583c": {
+  "sym": "AEG washer codes E20, E21, C2: draining problem",
+  "cause": "AEG says the E20 family means the machine cannot pump the water out in the expected time: the pump filter is blocked, the drain hose is kinked, or the pump itself has failed.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the machine and wait a little, then open the pump filter at the bottom front and clear the lint and threads.",
+   "Check that the drain hose is not kinked and its end is not sitting in water.",
+   "Run a drain or spin programme and see whether the code comes back.",
+   "If it returns after cleaning, the machine needs a technician."
+  ],
+  "src": "AEG (United Kingdom) — official article: AEG washing machine code families"
+ },
+ "7430a38829": {
+  "sym": "AEG washer code E30: water pressure sensor fault",
+  "cause": "AEG says the E30 family means the pressure sensor cannot measure the water level correctly, so the machine stops to protect itself.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check that the drain hose is not hung too high and the machine is not overfilled with water.",
+   "Unplug the machine for a short while and plug it back in, then see whether the code returns.",
+   "If it returns, the sensor or its hose needs a technician; nothing here is fixed from outside."
+  ],
+  "src": "AEG (United Kingdom) — official article: AEG washing machine code families"
+ },
+ "da0201d3cf": {
+  "sym": "AEG washer codes E40, E41: door lock problem",
+  "cause": "AEG says the E40 family means the door lock is not working correctly: the door is not fully closed, or the lock itself or its sensor has failed.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Make sure the door is fully closed and nothing is trapped in the seal.",
+   "Unplug the machine for a minute and plug it back in, then see whether the code returns.",
+   "If it returns with the door properly closed, the lock needs a technician."
+  ],
+  "src": "AEG (United Kingdom) — official article: AEG washing machine code families"
+ },
+ "144770c3a7": {
+  "sym": "AEG washer code E50: motor fault",
+  "cause": "AEG says the E50 family means the control system has detected an abnormal condition in the motor circuit, and the machine stops.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check that the load is not too heavy and the programme is not an unusually demanding spin.",
+   "Unplug the machine for a minute, plug it back in and run a short programme.",
+   "If the code returns or the drum does not turn, the motor or its control circuit needs a technician."
+  ],
+  "src": "AEG (United Kingdom) — official article: AEG washing machine code families"
+ },
+ "93a5c9f4fa": {
+  "sym": "AEG washer code E60: heating fault",
+  "cause": "AEG says the E60 family means the machine cannot heat the water or does not detect the expected temperature rise, so it may run cold or stop.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check that the programme you chose actually heats water; some programmes are cold wash.",
+   "Unplug the machine for a minute, plug it back in and run a 40 °C cotton programme to see whether the code returns.",
+   "If it returns, the heater or the temperature sensor needs a technician."
+  ],
+  "src": "AEG (United Kingdom) — official article: AEG washing machine code families"
+ },
+ "7c761c009b": {
+  "sym": "AEG washer code EF0: water leak, too much foam or an unbalanced load",
+  "cause": "AEG says the EF0 family appears in three cases: water leaking inside the machine, too much detergent foam, or an unbalanced load in the drum.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "If there is water visible under the machine, close the tap, unplug it and call a technician; do not run it again.",
+   "If there is no leak: reduce the detergent and run a rinse and spin programme.",
+   "If the load is unbalanced, spread the washing around the drum and run a spin programme.",
+   "If the code returns with no visible cause, the machine needs a technician."
+  ],
+  "src": "AEG (United Kingdom) — official article: AEG washing machine code families"
+ },
+ "551004c228": {
+  "sym": "AEG washer code EH0 or EHO: power supply problem",
+  "cause": "AEG says the EH0 family means there is a problem with the power reaching the machine: low or interrupted voltage, or a faulty connection.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check that the plug is firmly in a sound socket and not on a long extension lead.",
+   "Try another socket in the same room and see whether the code returns.",
+   "If the code appears again on more than one socket, the room's supply needs an electrician."
+  ],
+  "src": "AEG (United Kingdom) — official article: AEG washing machine code families"
  }
 }

@@ -19622,5 +19622,96 @@
    "Fırının elektriğini 30-60 saniye kesip tekrar verin ve kodun geçip geçmediğine bakın.",
    "Kod kalırsa ekrandaki kodu söyleyerek AEG servisini arayın. Liste, servisin olasılıkları daraltmasına yarar."
   ]
+ },
+ "8c1fddba01": {
+  "sym": "AEG çamaşır makinesinde E10, E11, C1 kodları: su girişi sorunu",
+  "cause": "AEG, E10 ailesinin makinenin yeterli su almadığı anlamına geldiğini söylüyor: musluk kapalı, su basıncı düşük ya da giriş hortumundaki filtre tıkalı.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Su musluğunun tam açık olduğundan ve giriş hortumunun bükülmediğinden emin olun.",
+   "Makinenin fişini çekin, giriş hortumunu makine tarafından sökün, içindeki tel filtreyi temizleyip yerine takın.",
+   "Kısa bir program çalıştırın ve kodun geri gelip gelmediğine bakın.",
+   "Su beslemesi iyiyken kod geri geliyorsa makine teknisyen gerektirir."
+  ],
+  "src": "AEG (Birleşik Krallık) — resmî makale: AEG çamaşır makinesi kod aileleri"
+ },
+ "2d8c7b583c": {
+  "sym": "AEG çamaşır makinesinde E20, E21, C2 kodları: tahliye sorunu",
+  "cause": "AEG, E20 ailesinin makinenin suyu beklenen sürede boşaltamadığı anlamına geldiğini söylüyor: pompa filtresi tıkalı, tahliye hortumu bükülmüş ya da pompanın kendisi arızalı.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Makinenin fişini çekip biraz bekleyin, sonra ön alt taraftaki pompa filtresini açıp tüy ve iplikleri temizleyin.",
+   "Tahliye hortumunun bükülmediğinden ve ucunun su içinde olmadığından emin olun.",
+   "Tahliye veya sıkma programı çalıştırın ve kodun geri gelip gelmediğine bakın.",
+   "Temizlikten sonra kod geri geliyorsa makine teknisyen gerektirir."
+  ],
+  "src": "AEG (Birleşik Krallık) — resmî makale: AEG çamaşır makinesi kod aileleri"
+ },
+ "7430a38829": {
+  "sym": "AEG çamaşır makinesinde E30 kodu: su basınç sensörü arızası",
+  "cause": "AEG, E30 ailesinin basınç sensörünün su seviyesini doğru ölçemediği anlamına geldiğini söylüyor; makine kendini korumak için duruyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Tahliye hortumunun çok yükseğe asılmadığını ve makinede aşırı su olmadığını kontrol edin.",
+   "Makinenin fişini kısa süre çekip tekrar takın ve kodun geri gelip gelmediğine bakın.",
+   "Geri geliyorsa sensör veya hortumu teknisyen gerektirir; burada dışarıdan yapılacak bir şey yok."
+  ],
+  "src": "AEG (Birleşik Krallık) — resmî makale: AEG çamaşır makinesi kod aileleri"
+ },
+ "da0201d3cf": {
+  "sym": "AEG çamaşır makinesinde E40, E41 kodları: kapı kilidi sorunu",
+  "cause": "AEG, E40 ailesinin kapı kilidinin doğru çalışmadığı anlamına geldiğini söylüyor: kapı tam kapanmamış ya da kilidin kendisi veya sensörü arızalı.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kapının tam kapandığından ve contada sıkışan bir şey olmadığından emin olun.",
+   "Makinenin fişini bir dakika çekip tekrar takın ve kodun geri gelip gelmediğine bakın.",
+   "Kapı düzgün kapalıyken kod geri geliyorsa kilit teknisyen gerektirir."
+  ],
+  "src": "AEG (Birleşik Krallık) — resmî makale: AEG çamaşır makinesi kod aileleri"
+ },
+ "144770c3a7": {
+  "sym": "AEG çamaşır makinesinde E50 kodu: motor arızası",
+  "cause": "AEG, E50 ailesinin kontrol sisteminin motor devresinde anormal bir durum algıladığı anlamına geldiğini söylüyor; makine duruyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Yükün aşırı olmadığını ve programın alışılmadık derecede ağır bir sıkma olmadığını kontrol edin.",
+   "Makinenin fişini bir dakika çekin, tekrar takın ve kısa bir program çalıştırın.",
+   "Kod geri geliyorsa veya tambur dönmüyorsa motor ya da kontrol devresi teknisyen gerektirir."
+  ],
+  "src": "AEG (Birleşik Krallık) — resmî makale: AEG çamaşır makinesi kod aileleri"
+ },
+ "93a5c9f4fa": {
+  "sym": "AEG çamaşır makinesinde E60 kodu: ısıtma arızası",
+  "cause": "AEG, E60 ailesinin makinenin suyu ısıtamadığı ya da beklenen sıcaklık artışını algılamadığı anlamına geldiğini söylüyor; makine soğuk yıkayabilir veya durabilir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Seçtiğiniz programın gerçekten su ısıttığını kontrol edin; bazı programlar soğuk yıkamadır.",
+   "Makinenin fişini bir dakika çekin, tekrar takın ve kodun geri gelip gelmediğini görmek için 40 °C pamuklu programı çalıştırın.",
+   "Geri geliyorsa rezistans veya sıcaklık sensörü teknisyen gerektirir."
+  ],
+  "src": "AEG (Birleşik Krallık) — resmî makale: AEG çamaşır makinesi kod aileleri"
+ },
+ "7c761c009b": {
+  "sym": "AEG çamaşır makinesinde EF0 kodu: su kaçağı, aşırı köpük veya dengesiz yük",
+  "cause": "AEG, EF0 ailesinin üç durumda göründüğünü söylüyor: makine içinde su kaçağı, aşırı deterjan köpüğü veya tamburda dengesiz yük.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Makinenin altında su görünüyorsa musluğu kapatın, fişi çekin ve teknisyen çağırın; makineyi tekrar çalıştırmayın.",
+   "Kaçak yoksa: deterjanı azaltın ve durulama-sıkma programı çalıştırın.",
+   "Yük dengesizse çamaşırı tambura yayın ve sıkma programı çalıştırın.",
+   "Görünür bir neden yokken kod geri geliyorsa makine teknisyen gerektirir."
+  ],
+  "src": "AEG (Birleşik Krallık) — resmî makale: AEG çamaşır makinesi kod aileleri"
+ },
+ "551004c228": {
+  "sym": "AEG çamaşır makinesinde EH0 veya EHO kodu: elektrik beslemesi sorunu",
+  "cause": "AEG, EH0 ailesinin makineye gelen elektrikte sorun olduğu anlamına geldiğini söylüyor: düşük veya kesintili gerilim ya da hatalı bağlantı.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Fişin sağlam bir prize sıkıca takıldığını ve uzun bir uzatma kablosunda olmadığını kontrol edin.",
+   "Aynı odadaki başka bir prizi deneyin ve kodun geri gelip gelmediğine bakın.",
+   "Kod birden fazla prizde tekrar ediyorsa odanın elektrik tesisatı için elektrikçi gerekir."
+  ],
+  "src": "AEG (Birleşik Krallık) — resmî makale: AEG çamaşır makinesi kod aileleri"
  }
 }

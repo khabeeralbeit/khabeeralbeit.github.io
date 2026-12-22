@@ -19620,5 +19620,96 @@
    "Corta la corriente del horno de 30 a 60 segundos y vuelve a conectarlo, y mira si el código desaparece.",
    "Si sigue, llama al servicio de AEG con el código que aparece. La lista es lo que ayuda a su técnico a acotar."
   ]
+ },
+ "8c1fddba01": {
+  "sym": "Códigos E10, E11 y C1 en la lavadora AEG: problema de entrada de agua",
+  "cause": "AEG indica que la familia E10 significa que la máquina no toma agua suficiente: el grifo está cerrado, la presión es baja o el filtro del tubo de entrada está obstruido.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Comprueba que el grifo esté totalmente abierto y que el tubo de entrada no esté doblado ni aplastado.",
+   "Desenchufa la máquina, desenrosca el tubo de entrada por el lado de la lavadora, limpia el filtro de malla y vuelve a colocarlo.",
+   "Pon un programa corto y mira si el código vuelve.",
+   "Si vuelve con buen suministro de agua, la máquina necesita un técnico."
+  ],
+  "src": "AEG (Reino Unido) — artículo oficial: familias de códigos de lavadoras AEG"
+ },
+ "2d8c7b583c": {
+  "sym": "Códigos E20, E21 y C2 en la lavadora AEG: problema de desagüe",
+  "cause": "AEG indica que la familia E20 significa que la máquina no puede sacar el agua en el tiempo previsto: el filtro de la bomba está obstruido, el tubo de desagüe está doblado o la bomba ha fallado.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufa la máquina y espera un poco, luego abre el filtro de la bomba en la parte inferior frontal y quita las pelusas e hilos.",
+   "Comprueba que el tubo de desagüe no esté doblado y que su extremo no esté dentro del agua.",
+   "Pon un programa de desagüe o centrifugado y mira si el código vuelve.",
+   "Si vuelve después de limpiar, la máquina necesita un técnico."
+  ],
+  "src": "AEG (Reino Unido) — artículo oficial: familias de códigos de lavadoras AEG"
+ },
+ "7430a38829": {
+  "sym": "Código E30 en la lavadora AEG: avería del sensor de presión de agua",
+  "cause": "AEG indica que la familia E30 significa que el sensor de presión no mide bien el nivel de agua, y la máquina se detiene para protegerse.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Comprueba que el tubo de desagüe no esté colgado demasiado alto y que la máquina no tenga exceso de agua.",
+   "Desenchufa la máquina un momento y vuelve a enchufarla, y mira si el código vuelve.",
+   "Si vuelve, el sensor o su tubo necesitan un técnico; aquí no se arregla nada desde fuera."
+  ],
+  "src": "AEG (Reino Unido) — artículo oficial: familias de códigos de lavadoras AEG"
+ },
+ "da0201d3cf": {
+  "sym": "Códigos E40 y E41 en la lavadora AEG: problema del cierre de puerta",
+  "cause": "AEG indica que la familia E40 significa que el cierre de puerta no funciona bien: la puerta no está del todo cerrada, o el cierre o su sensor han fallado.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Comprueba que la puerta esté totalmente cerrada y que no haya nada atrapado en la goma.",
+   "Desenchufa la máquina un minuto y vuelve a enchufarla, y mira si el código vuelve.",
+   "Si vuelve con la puerta bien cerrada, el cierre necesita un técnico."
+  ],
+  "src": "AEG (Reino Unido) — artículo oficial: familias de códigos de lavadoras AEG"
+ },
+ "144770c3a7": {
+  "sym": "Código E50 en la lavadora AEG: avería del motor",
+  "cause": "AEG indica que la familia E50 significa que el sistema de control ha detectado una condición anormal en el circuito del motor, y la máquina se detiene.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Comprueba que la carga no sea excesiva y que el programa no sea un centrifugado muy exigente.",
+   "Desenchufa la máquina un minuto, vuelve a enchufarla y pon un programa corto.",
+   "Si el código vuelve o el tambor no gira, el motor o su circuito de control necesitan un técnico."
+  ],
+  "src": "AEG (Reino Unido) — artículo oficial: familias de códigos de lavadoras AEG"
+ },
+ "93a5c9f4fa": {
+  "sym": "Código E60 en la lavadora AEG: avería de calentamiento",
+  "cause": "AEG indica que la familia E60 significa que la máquina no puede calentar el agua o no detecta la subida de temperatura esperada, así que puede lavar en frío o pararse.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Comprueba que el programa elegido realmente calienta agua; algunos programas son en frío.",
+   "Desenchufa la máquina un minuto, vuelve a enchufarla y pon un programa de algodón a 40 °C para ver si el código vuelve.",
+   "Si vuelve, la resistencia o el sensor de temperatura necesitan un técnico."
+  ],
+  "src": "AEG (Reino Unido) — artículo oficial: familias de códigos de lavadoras AEG"
+ },
+ "7c761c009b": {
+  "sym": "Código EF0 en la lavadora AEG: fuga de agua, exceso de espuma o carga desequilibrada",
+  "cause": "AEG indica que la familia EF0 aparece en tres casos: fuga de agua dentro de la máquina, exceso de espuma del detergente o carga desequilibrada en el tambor.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Si hay agua visible bajo la máquina, cierra el grifo, desenchúfala y llama a un técnico; no la pongas otra vez.",
+   "Si no hay fuga: reduce el detergente y pon un programa de aclarado y centrifugado.",
+   "Si la carga está desequilibrada, reparte la colada por el tambor y pon un programa de centrifugado.",
+   "Si el código vuelve sin causa visible, la máquina necesita un técnico."
+  ],
+  "src": "AEG (Reino Unido) — artículo oficial: familias de códigos de lavadoras AEG"
+ },
+ "551004c228": {
+  "sym": "Código EH0 o EHO en la lavadora AEG: problema de alimentación eléctrica",
+  "cause": "AEG indica que la familia EH0 significa que hay un problema con la corriente que llega a la máquina: tensión baja o interrumpida, o una conexión defectuosa.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Comprueba que el enchufe esté firme en una toma en buen estado y no en una alargadera larga.",
+   "Prueba otra toma en la misma habitación y mira si el código vuelve.",
+   "Si el código aparece otra vez en más de una toma, la instalación de la habitación necesita un electricista."
+  ],
+  "src": "AEG (Reino Unido) — artículo oficial: familias de códigos de lavadoras AEG"
  }
 }
