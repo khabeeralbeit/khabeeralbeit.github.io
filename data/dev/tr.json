@@ -17228,5 +17228,206 @@
    "Bu iş elektrikle ilgilidir: Kurutucunun fişini çekin ve bir elektrikçiye kapı anahtarı kablolarını kontrol ettirin.",
    "Anahtar hasar görmüşse değiştirilecektir; Samsung servisini arayın."
   ]
+ },
+ "5098b5ee48": {
+  "sym": "Bosch çamaşır makinesindeki damlama tamburu simgesi: Bir tambur temizleme döngüsü gerekiyor",
+  "cause": "Çamaşır makinesi bir tambur temizleme döngüsü (Tambur Temizleme) gerektiriyor. Bir arıza değildir ancak temizliği ve kokuyu korur.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Giysiler olmadan ve varsa belirtilen temizleyiciyle tambur temizleme döngüsünü çalıştırın."
+  ]
+ },
+ "8990997f68": {
+  "sym": "Bosch çamaşır makinesinde duraklatma simgesi açılıp kapanıyor: Enerji tasarrufu modu",
+  "cause": "Çamaşır makinesi enerji tasarrufu modundadır ve ekran kapalıdır. Bu bir arıza değil.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Açma/kapama simgesine tıklayın, ekran tekrar aydınlanacaktır."
+  ]
+ },
+ "083a449722": {
+  "sym": "Bosch çamaşır makinesindeki köpük simgesi: Çok fazla sabun",
+  "cause": "Sabun miktarı fazla olduğu için sabun çekmecesinden fazla köpük çıkıyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Bir sonraki programda sabunu aynı miktarda deterjanla seyreltin.",
+   "İhtiyaç duyarsanız II. bölüme 2 bardak su (yarım litre) ile bir yemek kaşığı yumuşatıcı koyun, spor kıyafetlerin veya kuş tüyü astarlı kıyafetlerin yanına koymayın."
+  ]
+ },
+ "5b29cc9c09": {
+  "sym": "Bosch çamaşır makinesindeki CL kodu: Çocuk kilidi açık",
+  "cause": "Çocuk kilidi devrede ancak tuşlar yanıt vermiyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Modelinizin kullanım kılavuzuna göre ayarlardan çocuk kilidini kapatın."
+  ]
+ },
+ "16145822ec": {
+  "sym": "Bosch çamaşır makinesinde E:00 / -18 kodu: Tahliye pompası tıkalı",
+  "cause": "Tahliye pompası tıkalı olduğundan su tahliye olmuyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Tahliye hortumunu ve tahliye borusunu temizleyin.",
+   "Değilse pompaya bakım yapın ve fişi cihaz kılavuzuna göre çıkarın."
+  ]
+ },
+ "2054a6ca51": {
+  "sym": "Bosch çamaşır makinesi kodu E:00 / -23: Tabanda su veya sızıntı",
+  "cause": "Çamaşır makinesinin tabanında su birikmiş veya cihaz sızdırıyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Musluğu sonuna kadar kapatın.",
+   "Bosch servisini arayın - çamaşır makinesini sızıntı varken çalıştırmayın."
+  ]
+ },
+ "ee76bdee85": {
+  "sym": "Bosch çamaşır makinesinde E:10, -00, -10 ve -20 kodları: Dozaj pompası tıkalı",
+  "cause": "Akıllı Dozaj pompası tıkalı.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çamaşır makinesini bekleme moduna alın ve pompa ünitesini cihazın kullanım kılavuzuna göre temizleyin.",
+   "Tekrar oynatın; Kod geri gelirse veya program başlamazsa Bosch servisini arayın.",
+   "Ayrıca dozaj sistemini düzelene kadar geçici olarak durdurabilirsiniz."
+  ]
+ },
+ "8d716fe7de": {
+  "sym": "Bosch çamaşır makinesinde E16, E34, F16 ve F34 kodları: Kapak düzgün kapatılmamış",
+  "cause": "Çamaşır makinesinin kapısı düzgün kapatılmamış veya kapak ile gövde arasında bir şey var.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kilit sesini duyana kadar kapıyı kilitleyin ve hiçbir şeyin onu tutmadığından emin olun.",
+   "Yük büyükse biraz azaltın.",
+   "Programı tekrar çalıştırın."
+  ]
+ },
+ "6ccc8c6908": {
+  "sym": "Bosch çamaşır makinesinde E17, F17 ve F29 kodları: Giriş filtresi tıkalı veya su basıncı düşük",
+  "cause": "Su bağlantısındaki veya AquaStop hortumundaki filtre tıkalı veya su basıncı düşük.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Musluğu kapatın ve hortumu musluktan çıkarın.",
+   "Filtreyi küçük bir fırçayla temizleyin; unutmayın: AquaStop cihazı elektrikli bir valfe sahiptir, bu nedenle suya koymayın.",
+   "Hortumu tekrar takın ve sızıntı olmadığından emin olun.",
+   "Musluğu sonuna kadar açın; dakikada yaklaşık 10 litre çıkmalıdır.",
+   "Basınç düşükse tesisatçıyı arayın."
+  ]
+ },
+ "d78c53cc77": {
+  "sym": "Bosch çamaşır makinesinde E18 ve F18 kodları: Tahliye hortumu tıkalı veya tıkalı",
+  "cause": "Tahliye hortumu tıkalı veya tıkalı ve su tahliye etmiyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Programı kapatın ve fişi prizden çekin — çıkan su çok sıcak olabilir, bu nedenle ısıya dikkat edin.",
+   "Hortumun ölü olmadığından emin olun ve hortumu ve tahliye deliğini temizleyin.",
+   "BOŞALTMA programını ve kovadaki hortumu çalıştırın.",
+   "Hala varsa pompayı temizleyin: Kapağı yavaşça açın, suyu boşaltın, tekneyi ve kapağı temizleyin, pompa pervanesinin hasarlı olduğundan emin olun.",
+   "Kapağı iyice kapatın, drenaj programını çalıştırın ve sızıntı olmadığından emin olun."
+  ]
+ },
+ "384f384aff": {
+  "sym": "Kod E:30 / -10 veya Bosch çamaşır makinesindeki musluk simgesi: Giriş suyu",
+  "cause": "Yeterli su girişi yok: düşük basınç, tıkalı filtre, kapalı musluk, ölü hortum veya taşmış seviye sensörü.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Tahliye işlemi bitene kadar 5 dakika bekleyin, ardından çamaşır makinesini kapatıp tekrar açın.",
+   "Musluğun sonuna kadar açık olduğundan ve hortumun ölü olmadığından emin olun.",
+   "Giriş filtresini temizleyin.",
+   "Kod tekrar gelirse Bosch servisini arayın."
+  ]
+ },
+ "ea6422cd58": {
+  "sym": "Bosch çamaşır makinesinde E:30/-20 kodu: Ekstra köpük veya ekstra su",
+  "cause": "Ekstra sabun, ekstra su ilaveli veya fazla su vanası.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çamaşır makinesi çalışırken fazladan su eklemeyin.",
+   "II. kutuya sabunu azaltın ve gerekiyorsa büyük bir kaşık yumuşatıcıyı yarım litre suyla birlikte koyun (spor ayakkabılar ve tüylü ayakkabılarla değil).",
+   "Bundan sonra kod tekrar gelirse vananın kontrol edilmesi gerekir - Bosch servisini arayın."
+  ]
+ },
+ "c9f8d09158": {
+  "sym": "Bosch çamaşır makinesinde E:30 / -80 ve E:36 -10 kodları: Tahliye tıkalı",
+  "cause": "Tahliye borusu veya çıkış hortumu tıkalı veya sert veya hortum çok yükseğe monte edilmiş veya tahliye pompası tıkalı veya pompa kapağı düzgün kapatılmamış.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Tahliye borusunu ve hortumunu temizleyin ve sızıntı olmadığından emin olun.",
+   "Çıkış hortumunun bir metreden yüksek olmadığından emin olun.",
+   "Uygun olmayan tüm ekstra bağlantıları kaldırın.",
+   "Tahliye pompasını temizleyin, mandal dik konuma gelinceye kadar kapağını kapatın."
+  ]
+ },
+ "a91088e9c6": {
+  "sym": "Bosch çamaşır makinesinde E32, F32 ve H:32 kodları: Yük dengelenmemiş",
+  "cause": "Çamaşırlar iyi dağıtılmamış, sıkma işlemi durmuş veya çamaşır makinesini korumak için hız düşürülmüş.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çamaşır makinesini açın ve çamaşırları tamburun içine dağıtın.",
+   "Büyük ve küçük eşyaları bir arada yıkayın, yastık ve yastık kılıflarının fermuarlarını ve düğmelerini kapatın."
+  ]
+ },
+ "5d29dcc83e": {
+  "sym": "Bosch çamaşır makinesinde E33 ve F33 kodları: Aşırı köpük",
+  "cause": "Çamaşır makinesi fazla köpük tespit etti - Çok fazla sabun veya eski sabun, sabun çekmecesinden köpük çıkmasına neden oluyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Özellikle hafif kirli çamaşırlarda sabun miktarını azaltın.",
+   "Sabun kutusunun üzerinde yazan miktara uyun."
+  ]
+ },
+ "6e00b65ef1": {
+  "sym": "Bosch çamaşır makinesinde E:36 -25, -26 ve E:38 / -25 / -26 kodları: Tahliye pompası tıkalı",
+  "cause": "Tahliye pompası tıkalı.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Önce tencereyi temizleyin.",
+   "Kod geri gelirse tahliye pompasını cihazın kullanma kılavuzuna göre temizleyin."
+  ]
+ },
+ "518722cd48": {
+  "sym": "Bosch çamaşır makinesinde Kod E:60-2B: Çamaşırlar dağıtılmıyor",
+  "cause": "Çamaşırlar eşit şekilde dağılmıyor bu nedenle dengesizlik sensörü sıkmayı durduruyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Takım elbiseli kıyafetleri dağıtın ve öğleden sonraya yeniden başlayın.",
+   "Büyük ve küçük parçaları karıştırın — dağılım daha iyi olacaktır."
+  ]
+ },
+ "db4bbb6d7c": {
+  "sym": "Bosch çamaşır makinesinde E80 Kodu: Çalışma devresinde arıza",
+  "cause": "Motor çalışma devresinde arıza. Bu evde düzeltilemeyecek bir arızadır.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Bosch servisini arayın - onarım sertifikalı bir teknisyen tarafından gerçekleştirilmelidir."
+  ]
+ },
+ "22c5629158": {
+  "sym": "Bosch çamaşır makinesinde E:92 / -01 kodu: Su basıncı düşük veya filtre tıkalı",
+  "cause": "Su basıncı düşük veya giriş filtresi tıkalı.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Giriş filtresini temizleyin.",
+   "Basıncın kendisi düşükse tesisatçının su basıncını ayarlamasından başka çözüm yoktur."
+  ]
+ },
+ "717e46333e": {
+  "sym": "H9E kodu veya Bosch çamaşır makinesindeki musluk simgesi: Sıcak su",
+  "cause": "Çamaşır makinesi sıcak suya bağlı: musluk kapalı, hortum bağlı, basınç düşük veya filtre tıkalı.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Sıcak su hortumunun doğru bağlandığından ve musluğun açık olduğundan emin olun.",
+   "Bakın hortum ölmemiş ve tıkalı değil.",
+   "Hortumdaki filtreyi temizleyin.",
+   "Sıcak su basıncının uygun olduğundan emin olun."
+  ]
+ },
+ "debc5c10e7": {
+  "sym": "Bosch çamaşır makinesindeki diğer herhangi bir kod: bir çalışma arızası",
+  "cause": "Bosch şunu söylüyor: Yukarıda belirtilenlerin dışındaki herhangi bir kod, bir çalışma arızasıdır ve genellikle yeniden başlatmanın ardından meydana gelir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çamaşır makinesini kapatıp tekrar açın.",
+   "Kod geri gelirse, fişi en az 30 saniye prizden çekin ve tekrar takın.",
+   "Tekrar gelirse Bush'un servisini arayın ve onlara kodu harf harf söyleyin."
+  ]
  }
 }

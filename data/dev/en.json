@@ -17228,5 +17228,206 @@
    "This job is electrical: Unplug the dryer and have an electrician check the door switch wires.",
    "If the key is damaged, it will be replaced - call Samsung service."
   ]
+ },
+ "5098b5ee48": {
+  "sym": "Drip drum icon in Bosch washing machine: Needs a drum cleaning cycle",
+  "cause": "The washing machine requires a drum cleaning cycle (Drum Clean). It is not a malfunction, but it maintains cleanliness and smell.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Run a drum cleaning cycle without clothes, and with the designated cleaner if available."
+  ]
+ },
+ "8990997f68": {
+  "sym": "The pause icon turns on and off in the Bosch washing machine: Energy saving mode",
+  "cause": "The washing machine is in energy saving mode and the display is off. It's not a malfunction.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Press the on/off icon and the screen will light up again."
+  ]
+ },
+ "083a449722": {
+  "sym": "Foam icon in the Bosch washing machine: Too much soap",
+  "cause": "The amount of soap is large, so excess foam comes out of the soap drawer.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Dilute the soap in the next cycle with the same amount of detergent.",
+   "If you need to, put a tablespoon of fabric softener with 2 cups of water (half a liter) in section II — and do not put it with sports clothes or feather-lined clothes."
+  ]
+ },
+ "5b29cc9c09": {
+  "sym": "CL code in the Bosch washing machine: The child lock is on",
+  "cause": "The child lock is activated, but the buttons are not responding.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn off the child lock from the settings according to the manual for your model."
+  ]
+ },
+ "16145822ec": {
+  "sym": "Code E:00 / -18 in a Bosch washing machine: The drain pump is clogged",
+  "cause": "The drain pump is clogged, so the water is not draining.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Clean the drain hose and drain pipe.",
+   "If not, perform maintenance on the pump and remove the plug according to the device manual."
+  ]
+ },
+ "2054a6ca51": {
+  "sym": "Code E:00 / -23 in the Bosch washing machine: Water in the base or leakage",
+  "cause": "There is water accumulated in the base of the washing machine or the device is leaking.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Close the tap all the way.",
+   "Call Bosch service - do not run the washing machine while it is leaking."
+  ]
+ },
+ "ee76bdee85": {
+  "sym": "Codes E:10, -00, -10 and -20 in Bosch washing machine: Dosing pump clogged",
+  "cause": "Intelligent Dosing pump clogged.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Put the washing machine in standby mode and clean the pump unit according to the device’s manual.",
+   "Play it again; If the code is returned or the program does not start, call the Bosch service.",
+   "You can also temporarily stop the dosing system until it is fixed."
+  ]
+ },
+ "8d716fe7de": {
+  "sym": "Codes E16, E34, F16, and F34 in the Bosch washing machine: The door is not closed properly",
+  "cause": "The washing machine door is not closed properly, or there is something holding between the door and the body.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Lock the door until you hear the lock sound, and make sure that nothing is holding it.",
+   "If the load is large, reduce it a little.",
+   "Run the program again."
+  ]
+ },
+ "6ccc8c6908": {
+  "sym": "Codes E17, F17 and F29 in the Bosch washing machine: The inlet filter is clogged or the water pressure is low",
+  "cause": "The filter in the water connection or in the AquaStop hose is clogged, or the water pressure is low.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Close the tap, and remove the hose from the tap.",
+   "Clean the filter with a small brush - keep in mind: the AquaStop device has an electric valve, so do not put it in water.",
+   "Install the hose again and make sure there is no leakage.",
+   "Open the tap all the way — about 10 liters should come out per minute.",
+   "If the pressure is low, call the plumber."
+  ]
+ },
+ "d78c53cc77": {
+  "sym": "Codes E18 and F18 in the Bosch washing machine: The drain hose is clogged or clogged",
+  "cause": "The drain hose is clogged or clogged, and the water is not draining.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Close the program and disconnect the plug — the water coming out may be very hot, so be careful of the heat.",
+   "Make sure that the hose is not dead, and clean it and the drain hole.",
+   "Run the DRAIN program and the hose in a bucket.",
+   "If still, clean the pump: Open the cover slowly, drain the water, clean the basin and the cover, and make sure that the pump impeller is damaged.",
+   "Close the lid well, run the drainage program, and make sure there is no leakage."
+  ]
+ },
+ "384f384aff": {
+  "sym": "Code E:30 / -10 or the faucet icon in the Bosch washing machine: Inlet water",
+  "cause": "Not enough water in: low pressure, clogged filter, closed faucet, dead hose, or overflowing level sensor.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Wait 5 minutes until the drain is finished, then turn off the washing machine and turn it on again.",
+   "Make sure that the tap is open to the end and the hose is not dead.",
+   "Clean the entry filter.",
+   "If the code comes back, call Bosch service."
+  ]
+ },
+ "ea6422cd58": {
+  "sym": "Code E:30/-20 in Bosch washing machine: Extra foam or extra water",
+  "cause": "Extra soap, extra water added, or excess water valve.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Do not add extra water while the washing machine is running.",
+   "Reduce soap, and if you need to, put a large spoon of softener with half a liter of water in box II (not with sports shoes or ones lined with feathers).",
+   "If the code comes back after that, the valve needs to be checked - call Bosch service."
+  ]
+ },
+ "c9f8d09158": {
+  "sym": "Codes E:30 / -80 and E:36 -10 in a Bosch washing machine: The drain is clogged",
+  "cause": "The drain pipe or outlet hose is clogged or stiff, or the hose is installed too high, or the drain pump is clogged, or the pump cap is not closed properly.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Clean the drain pipe and hose, and make sure there are no leaks.",
+   "Make sure that the exit hose is not higher than one meter.",
+   "Remove any extra link that is not suitable.",
+   "Clean the drain pump, close its cover until the catch is in an upright position."
+  ]
+ },
+ "a91088e9c6": {
+  "sym": "Codes E32, F32 and H:32 in the Bosch washing machine: The load is not balanced",
+  "cause": "The clothes are not distributed well, the spinning stopped or the speed decreased to protect the washing machine.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Open the washing machine and distribute the clothes into the drum.",
+   "Wash large and small items together, and close the zippers and buttons on pillows and pillowcases."
+  ]
+ },
+ "5d29dcc83e": {
+  "sym": "Codes E33 and F33 in Bosch washing machine: Excessive foam",
+  "cause": "The washing machine has detected excess foam - Too much soap or old soap, and this makes foam come out of the soap drawer.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Reduce the amount of soap, especially on lightly dirty clothes.",
+   "Follow the quantity written on the soap box."
+  ]
+ },
+ "6e00b65ef1": {
+  "sym": "Codes E:36 -25, -26 and E:38 / -25 / -26 in Bosch washing machine: Drain pump clogged",
+  "cause": "Drain pump clogged.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Clean the pot first.",
+   "If the code returns, clean the drain pump according to the device’s manual."
+  ]
+ },
+ "518722cd48": {
+  "sym": "Code E:60-2B in the Bosch washing machine: The clothes are not distributed",
+  "cause": "The clothes are not distributed evenly, so the imbalance sensor stops the spinning.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Distribute the clothes in the suit and start the afternoon again.",
+   "Mix large and small pieces together — the distribution will be better."
+  ]
+ },
+ "db4bbb6d7c": {
+  "sym": "Code E80 in the Bosch washing machine: Malfunction in the operating circuit",
+  "cause": "Malfunction in the motor operating circuit. This is a malfunction that cannot be fixed at home.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Call Bosch service - the repair must be performed by a certified technician."
+  ]
+ },
+ "22c5629158": {
+  "sym": "Code E:92 / -01 in Bosch washing machine: Low water pressure or clogged filter",
+  "cause": "Low water pressure or clogged inlet filter.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Clean the entry filter.",
+   "If the pressure itself is low, there is no solution except for the plumber to adjust the water pressure."
+  ]
+ },
+ "717e46333e": {
+  "sym": "Code H9E or the faucet icon in the Bosch washing machine: Hot water",
+  "cause": "The washing machine is connected to hot water: the faucet is closed, the hose is connected, the pressure is low, or the filter is clogged.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Make sure that the hot water hose is connected correctly and that the tap is open.",
+   "Look, the hose is not dead and not blocked.",
+   "Clean the filter in the hose.",
+   "Make sure that the hot water pressure is appropriate."
+  ]
+ },
+ "debc5c10e7": {
+  "sym": "Any other code in the Bosch washing machine: an operational malfunction",
+  "cause": "Bosch says: Any code other than those mentioned above is an operational malfunction, and it usually occurs after restarting.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn off the washing machine and turn it on again.",
+   "If the code comes back, disconnect the plug for at least 30 seconds and put it back in.",
+   "If he comes back again, call Bush’s service and tell them the code letter by letter."
+  ]
  }
 }

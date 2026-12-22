@@ -17226,5 +17226,206 @@
    "Este trabajo es eléctrico: desenchufe la secadora y haga que un electricista revise los cables del interruptor de la puerta.",
    "Si la llave está dañada, será reemplazada; llame al servicio técnico de Samsung."
   ]
+ },
+ "5098b5ee48": {
+  "sym": "Ícono de tambor de goteo en lavadora Bosch: Necesita un ciclo de limpieza de tambor",
+  "cause": "La lavadora requiere un ciclo de limpieza de tambor (Drum Clean). No es un mal funcionamiento, pero mantiene la limpieza y el olor.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Ejecute un ciclo de limpieza del tambor sin ropa y con el limpiador designado, si está disponible."
+  ]
+ },
+ "8990997f68": {
+  "sym": "El icono de pausa se enciende y apaga en la lavadora Bosch: Modo de ahorro de energía",
+  "cause": "La lavadora está en modo de ahorro de energía y la pantalla está apagada. No es un mal funcionamiento.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Haga clic en el icono de encendido/apagado y la pantalla se iluminará nuevamente."
+  ]
+ },
+ "083a449722": {
+  "sym": "Icono de espuma en la lavadora Bosch: Demasiado jabón",
+  "cause": "La cantidad de jabón es grande, por lo que sale un exceso de espuma del cajón del jabón.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Diluya el jabón en el siguiente ciclo con la misma cantidad de detergente.",
+   "Si es necesario, pon una cucharada de suavizante con 2 tazas de agua (medio litro) en la sección II — y no lo pongas con ropa deportiva o ropa forrada de plumas."
+  ]
+ },
+ "5b29cc9c09": {
+  "sym": "Código CL en la lavadora Bosch: El seguro para niños está activado",
+  "cause": "El seguro para niños está activado, pero los botones no responden.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desactive el bloqueo para niños desde la configuración según el manual de su modelo."
+  ]
+ },
+ "16145822ec": {
+  "sym": "Código E:00 / -18 en una lavadora Bosch: La bomba de drenaje está obstruida",
+  "cause": "La bomba de drenaje está obstruida, por lo que el agua no drena.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Limpie la manguera de drenaje y el tubo de drenaje.",
+   "De lo contrario, realice el mantenimiento de la bomba y retire el enchufe de acuerdo con el manual del dispositivo."
+  ]
+ },
+ "2054a6ca51": {
+  "sym": "Código E:00/-23 en la lavadora Bosch: Agua en la base o fuga",
+  "cause": "Hay agua acumulada en la base de la lavadora o el aparato tiene fuga.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Cerrar el grifo por completo.",
+   "Llame al servicio técnico de Bosch; no haga funcionar la lavadora mientras tenga fugas."
+  ]
+ },
+ "ee76bdee85": {
+  "sym": "Códigos E:10, -00, -10 y -20 en lavadora Bosch: Bomba dosificadora obstruida",
+  "cause": "Bomba dosificadora inteligente obstruida.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Ponga la lavadora en modo de espera y limpie la unidad de bomba según el manual del dispositivo.",
+   "Juégalo de nuevo; Si se devuelve el código o el programa no se inicia, llame al servicio técnico de Bosch.",
+   "También puede detener temporalmente el sistema de dosificación hasta que se arregle."
+  ]
+ },
+ "8d716fe7de": {
+  "sym": "Códigos E16, E34, F16 y F34 en la lavadora Bosch: La puerta no está bien cerrada",
+  "cause": "La puerta de la lavadora no está bien cerrada o hay algo que se sujeta entre la puerta y la carrocería.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Cierra la puerta hasta que escuches el sonido de la cerradura y asegúrate de que no haya nada que la retenga.",
+   "Si la carga es grande, redúzcala un poco.",
+   "Ejecute el programa nuevamente."
+  ]
+ },
+ "6ccc8c6908": {
+  "sym": "Códigos E17, F17 y F29 en la lavadora Bosch: El filtro de entrada está obstruido o la presión del agua es baja",
+  "cause": "El filtro en la conexión de agua o en la manguera AquaStop está obstruido o la presión del agua es baja.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Cierre el grifo y retire la manguera del grifo.",
+   "Limpie el filtro con un cepillo pequeño; tenga en cuenta: el dispositivo AquaStop tiene una válvula eléctrica, así que no lo sumerja en agua.",
+   "Instale la manguera nuevamente y asegúrese de que no haya fugas.",
+   "Abra el grifo por completo; deberían salir unos 10 litros por minuto.",
+   "Si la presión es baja, llame al plomero."
+  ]
+ },
+ "d78c53cc77": {
+  "sym": "Códigos E18 y F18 en la lavadora Bosch: La manguera de drenaje está obstruida u obstruida",
+  "cause": "La manguera de drenaje está obstruida u obstruida y el agua no drena.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Cierra el programa y desconecta el enchufe; el agua que sale puede estar muy caliente, así que ten cuidado con el calor.",
+   "Asegúrese de que la manguera no esté muerta y límpiela junto con el orificio de drenaje.",
+   "Ejecute el programa DRENAJE y la manguera en un balde.",
+   "Si aún así, limpie la bomba: abra la tapa lentamente, drene el agua, limpie el recipiente y la tapa y asegúrese de que el impulsor de la bomba esté dañado.",
+   "Cierre bien la tapa, ejecute el programa de drenaje y asegúrese de que no haya fugas."
+  ]
+ },
+ "384f384aff": {
+  "sym": "Código E:30 / -10 o el ícono del grifo en la lavadora Bosch: Entrada de agua",
+  "cause": "No hay suficiente agua en: baja presión, filtro obstruido, grifo cerrado, manguera muerta o sensor de nivel desbordado.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Espere 5 minutos hasta que termine el drenaje, luego apague la lavadora y vuelva a encenderla.",
+   "Asegúrese de que el grifo esté abierto hasta el final y que la manguera no esté muerta.",
+   "Limpiar el filtro de entrada.",
+   "Si vuelve a aparecer el código, llame al servicio técnico de Bosch."
+  ]
+ },
+ "ea6422cd58": {
+  "sym": "Código E:30/-20 en lavadora Bosch: Espuma extra o agua extra",
+  "cause": "Jabón extra, agua extra añadida o válvula de exceso de agua.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "No agregue más agua mientras la lavadora esté funcionando.",
+   "Reducir el jabón, y si es necesario poner una cucharada grande de suavizante con medio litro de agua en la caja II (no con zapatillas deportivas ni forradas de plumas).",
+   "Si el código vuelve a aparecer después de eso, es necesario revisar la válvula; llame al servicio técnico de Bosch."
+  ]
+ },
+ "c9f8d09158": {
+  "sym": "Códigos E:30 / -80 y E:36 -10 en una lavadora Bosch: El drenaje está obstruido",
+  "cause": "El tubo de drenaje o la manguera de salida está obstruido o rígido, o la manguera está instalada demasiado alta, o la bomba de drenaje está obstruida, o la tapa de la bomba no está cerrada correctamente.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Limpie el tubo y la manguera de drenaje y asegúrese de que no haya fugas.",
+   "Asegúrese de que la manguera de salida no tenga una altura superior a un metro.",
+   "Elimine cualquier enlace adicional que no sea adecuado.",
+   "Limpie la bomba de drenaje, cierre su tapa hasta que el pestillo esté en posición vertical."
+  ]
+ },
+ "a91088e9c6": {
+  "sym": "Códigos E32, F32 y H:32 en la lavadora Bosch: La carga no está equilibrada",
+  "cause": "La ropa no está bien distribuida, se detiene el centrifugado o se reduce la velocidad para proteger la lavadora.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Abrir la lavadora y distribuir la ropa en el tambor.",
+   "Lave las prendas grandes y pequeñas juntas y cierre las cremalleras y botones de las almohadas y fundas de almohadas."
+  ]
+ },
+ "5d29dcc83e": {
+  "sym": "Códigos E33 y F33 en lavadora Bosch: Exceso de espuma",
+  "cause": "La lavadora ha detectado exceso de espuma - Demasiado jabón o jabón viejo, y esto hace que salga espuma del cajón del jabón.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Reducir la cantidad de jabón, especialmente en ropa poco sucia.",
+   "Siga la cantidad escrita en la caja de jabón."
+  ]
+ },
+ "6e00b65ef1": {
+  "sym": "Códigos E:36 -25, -26 y E:38 / -25 / -26 en lavadora Bosch: Bomba de desagüe obstruida",
+  "cause": "Bomba de desagüe obstruida.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Primero limpie la olla.",
+   "Si el código regresa, limpie la bomba de drenaje de acuerdo con el manual del dispositivo."
+  ]
+ },
+ "518722cd48": {
+  "sym": "Código E:60-2B en la lavadora Bosch: La ropa no está distribuida",
+  "cause": "La ropa no está distribuida uniformemente, por lo que el sensor de desequilibrio detiene el centrifugado.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Distribuir la ropa del traje y empezar de nuevo la tarde.",
+   "Mezcle piezas grandes y pequeñas: la distribución será mejor."
+  ]
+ },
+ "db4bbb6d7c": {
+  "sym": "Código E80 en la lavadora Bosch: Mal funcionamiento en el circuito de funcionamiento",
+  "cause": "Mal funcionamiento en el circuito de funcionamiento del motor. Se trata de una avería que no se puede solucionar en casa.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Llame al servicio técnico de Bosch: la reparación debe realizarla un técnico certificado."
+  ]
+ },
+ "22c5629158": {
+  "sym": "Código E:92 / -01 en lavadora Bosch: Baja presión de agua o filtro obstruido",
+  "cause": "Baja presión de agua o filtro de entrada obstruido.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Limpiar el filtro de entrada.",
+   "Si la presión en sí es baja, no hay solución excepto que el plomero ajuste la presión del agua."
+  ]
+ },
+ "717e46333e": {
+  "sym": "Código H9E o el icono del grifo en la lavadora Bosch: Agua caliente",
+  "cause": "La lavadora está conectada al agua caliente: el grifo está cerrado, la manguera está conectada, la presión es baja o el filtro está obstruido.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Asegúrese de que la manguera de agua caliente esté conectada correctamente y que el grifo esté abierto.",
+   "Mire, la manguera no está muerta ni bloqueada.",
+   "Limpiar el filtro de la manguera.",
+   "Asegúrese de que la presión del agua caliente sea la adecuada."
+  ]
+ },
+ "debc5c10e7": {
+  "sym": "Cualquier otro código en la lavadora Bosch: un mal funcionamiento operativo",
+  "cause": "Bosch dice: Cualquier código distinto a los mencionados anteriormente es un mal funcionamiento operativo y generalmente ocurre después de reiniciar.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague la lavadora y vuelva a encenderla.",
+   "Si vuelve el código, desconecta el enchufe durante al menos 30 segundos y vuelve a enchufarlo.",
+   "Si vuelve a aparecer, llama al servicio de Bush y diles el código letra por letra."
+  ]
  }
 }
