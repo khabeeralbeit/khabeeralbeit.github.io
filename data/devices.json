@@ -2450,6 +2450,7 @@
    "sym": "مفيش ماية سخنة خالص",
    "cause": "مفيش ماية سخنة خالص: يا إما الكهربا مش واصلة، أو الحنفيات مقفولة، أو صمام الأمان مسدود، أو السخّان أو الترموستات فيها عطل.",
    "steps": [
+    "افصل كهربا السخان من القاطع قبل أي حاجة، ومتفتحش غطا السخان ولا تلمس أي سلك وهو متوصّل، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
     "اتأكد إن كل الحنفيات مفتوحة وإن صمام الأمان مش مسدود من بره — أي فك أو تنضيف للصمام شغل فني.",
     "بصّ على لوحة الكهربا: القواطع مفصولة ولا الفيوزات بايظة؟",
     "اتأكد إن السخان موصول كويس ومفيش أسلاك مقطوعة.",
@@ -4264,6 +4265,7 @@
    "sym": "السخان بيسرّب مية",
    "cause": "وصلة سايبّة، أو صمام الأمان (T&P) بيسرّب من ضغط عالي، أو صمام التفريغ مش مقفول، أو جوان الهيتر، أو التانك نفسه اتآكل.",
    "steps": [
+    "افصل كهربا السخان من القاطع قبل أي حاجة، ومتفتحش غطا السخان ولا تلمس أي سلك وهو متوصّل، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
     "اتأكد إن صمام التفريغ اللي تحت مقفول كويس — ده أشهر سبب بسيط.",
     "اربط أي وصلة أو توصيلة سايبّة.",
     "اختبر صمام الأمان: ارفع الدراع وسيبه يرجع. لو فضل يسرّب، الصمام محتاج يتغيّر، واتأكد إن ضغط الماية في البيت 50–60 PSI ومش أكتر من 80.",
@@ -4379,7 +4381,7 @@
    "sym": "اللهب أصفر والسخان مش بيسخّن كويس",
    "cause": "اللهب الأصفر معناه إن الاحتراق مش مظبوط (نقص هوا أو فتحات مسدودة أو مشكلة في الشعلة)، وده بيعمل أول أكسيد كربون ومش شغل بيت.",
    "steps": [
-    "اقفل الغاز قبل أي حاجة.",
+    "لو فيه ريحة غاز، اقفل محبس الغاز وافتح الشبابيك وكلّم فني غاز مرخّص قبل أي حاجة.",
     "بصّ على الشعلة والمصافي من بره بس، ومتصلحش الشعلة ولا تفك أي جزء من الغاز.",
     "اتأكد إن فيه هوا كفاية حوالين السخان وإن مفيش حاجة سادّة فتحات الهوا من بره.",
     "لو اللهب فضل أصفر أو فيه ريحة غاز، متشغّلوش وكلّم فني غاز مرخّص فورًا."
@@ -29891,6 +29893,226 @@
    "url": "https://www.beko.com/content/dam/bulgaria-bg-aem/bulgaria-bg-aemProductCatalog/product-documents/8884353200-DTC36610W/en-US-8884353200-MDM2-USER-MANUAL-FILE-en-US.pdf",
    "level": "1 - الشركة المصنعة",
    "id": "2daeb67790"
+  },
+  {
+   "sec": "water",
+   "dev": "سخان مياه كهربائي",
+   "dev_en": "electric water heater",
+   "brand": "Ariston",
+   "sym": "كود Er 01 في سخان Ariston الكهربائي: عطل داخلي في البوردة",
+   "cause": "البوردة الإلكترونية فيها عطل داخلي، والسخان بيدخل حالة عطل والمؤشر بيومض أحمر. نطاق الموديل: VELIS PRO / VELIS Tech WiFi.",
+   "steps": [
+    "افصل كهربا السخان من القاطع قبل أي حاجة، ومتفتحش غطا السخان ولا تلمس أي سلك وهو متوصّل، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اعمل ريست: دوس زرار ON/OFF واقفل السخان وشغّله تاني.",
+    "لو الكود رجع، البوردة محتاجة تغيير — كلّم خدمة Ariston المعتمدة."
+   ],
+   "src": "Ariston — دليل استخدام سخان VELIS PRO / VELIS Tech WiFi، جدول الأعطال (TABELLA ERRORI)",
+   "url": "https://www.ariston.com/content/dam/ariston/pl/products/water-heaters/electric-heaters/velis-pro-1/velispro-pro-wifi-instrukcja.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "3e85eaecda"
+  },
+  {
+   "sec": "water",
+   "dev": "سخان مياه كهربائي",
+   "dev_en": "electric water heater",
+   "brand": "Ariston",
+   "sym": "كود Er 61 أو 62 في سخان Ariston الكهربائي: عطل في بيانات NFC",
+   "cause": "مشكلة داخلية في البوردة (تواصل أو بيانات NFC). نطاق الموديل: VELIS PRO / VELIS Tech WiFi.",
+   "steps": [
+    "افصل كهربا السخان من القاطع قبل أي حاجة، ومتفتحش غطا السخان ولا تلمس أي سلك وهو متوصّل، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اعمل ريست من زرار ON/OFF.",
+    "لو الكود رجع، كلّم خدمة Ariston المعتمدة."
+   ],
+   "src": "Ariston — دليل استخدام سخان VELIS PRO / VELIS Tech WiFi، جدول الأعطال (TABELLA ERRORI)",
+   "url": "https://www.ariston.com/content/dam/ariston/pl/products/water-heaters/electric-heaters/velis-pro-1/velispro-pro-wifi-instrukcja.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "ca0f6b285a"
+  },
+  {
+   "sec": "water",
+   "dev": "سخان مياه كهربائي",
+   "dev_en": "electric water heater",
+   "brand": "Ariston",
+   "sym": "كود Er 10 في سخان Ariston الكهربائي: حساس حرارة الخروج بايظ",
+   "cause": "حساس حرارة مخرج المية مفتوح أو مقفول، فالسخان مش قادر يقيس الحرارة. نطاق الموديل: VELIS PRO / VELIS Tech WiFi.",
+   "steps": [
+    "افصل كهربا السخان من القاطع قبل أي حاجة، ومتفتحش غطا السخان ولا تلمس أي سلك وهو متوصّل، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اعمل ريست من زرار ON/OFF.",
+    "لو الكود رجع، الحساس محتاج تغيير بفني — متفكش السخان بنفسك."
+   ],
+   "src": "Ariston — دليل استخدام سخان VELIS PRO / VELIS Tech WiFi، جدول الأعطال (TABELLA ERRORI)",
+   "url": "https://www.ariston.com/content/dam/ariston/pl/products/water-heaters/electric-heaters/velis-pro-1/velispro-pro-wifi-instrukcja.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "d293a16024"
+  },
+  {
+   "sec": "water",
+   "dev": "سخان مياه كهربائي",
+   "dev_en": "electric water heater",
+   "brand": "Ariston",
+   "sym": "كود Er 11 في سخان Ariston الكهربائي: حرارة المية عالية على حساس الخروج",
+   "cause": "حساس الخروج قرا حرارة عالية زيادة. نطاق الموديل: VELIS PRO / VELIS Tech WiFi.",
+   "steps": [
+    "افصل كهربا السخان من القاطع قبل أي حاجة، ومتفتحش غطا السخان ولا تلمس أي سلك وهو متوصّل، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "سيب السخان يبرد، واتأكد إن ضغط المية تمام وإن مفيش حاجة سادة الخروج.",
+    "لو الكود رجع، كلّم خدمة Ariston المعتمدة."
+   ],
+   "src": "Ariston — دليل استخدام سخان VELIS PRO / VELIS Tech WiFi، جدول الأعطال (TABELLA ERRORI)",
+   "url": "https://www.ariston.com/content/dam/ariston/pl/products/water-heaters/electric-heaters/velis-pro-1/velispro-pro-wifi-instrukcja.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "049f3642e5"
+  },
+  {
+   "sec": "water",
+   "dev": "سخان مياه كهربائي",
+   "dev_en": "electric water heater",
+   "brand": "Ariston",
+   "sym": "كود Er 12 في سخان Ariston الكهربائي: حرارة عالية عامة (بوردة)",
+   "cause": "البوردة سجّلت حرارة عالية عامة، وده بيشاور على عطل في البوردة نفسها. نطاق الموديل: VELIS PRO / VELIS Tech WiFi.",
+   "steps": [
+    "افصل كهربا السخان من القاطع قبل أي حاجة، ومتفتحش غطا السخان ولا تلمس أي سلك وهو متوصّل، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اعمل ريست، ولو الكود رجع متستخدمش السخان وكلّم خدمة Ariston المعتمدة."
+   ],
+   "src": "Ariston — دليل استخدام سخان VELIS PRO / VELIS Tech WiFi، جدول الأعطال (TABELLA ERRORI)",
+   "url": "https://www.ariston.com/content/dam/ariston/pl/products/water-heaters/electric-heaters/velis-pro-1/velispro-pro-wifi-instrukcja.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "2c9dec1f10"
+  },
+  {
+   "sec": "water",
+   "dev": "سخان مياه كهربائي",
+   "dev_en": "electric water heater",
+   "brand": "Ariston",
+   "sym": "كود Er 14 في سخان Ariston الكهربائي: المية مش بتتسخن رغم إن السخان شغال",
+   "cause": "المقاومة متغذية بالكهربا بس المية مش بتسخن — يعني المقاومة أو دايرتها فيها عطل. نطاق الموديل: VELIS PRO / VELIS Tech WiFi.",
+   "steps": [
+    "افصل كهربا السخان من القاطع قبل أي حاجة، ومتفتحش غطا السخان ولا تلمس أي سلك وهو متوصّل، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اعمل ريست وشوف المية بتسخن بعد شوية ولا لأ.",
+    "لو الكود رجع، المقاومة أو البوردة محتاجة فحص فني."
+   ],
+   "src": "Ariston — دليل استخدام سخان VELIS PRO / VELIS Tech WiFi، جدول الأعطال (TABELLA ERRORI)",
+   "url": "https://www.ariston.com/content/dam/ariston/pl/products/water-heaters/electric-heaters/velis-pro-1/velispro-pro-wifi-instrukcja.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "7ec9e2b51a"
+  },
+  {
+   "sec": "water",
+   "dev": "سخان مياه كهربائي",
+   "dev_en": "electric water heater",
+   "brand": "Ariston",
+   "sym": "كود Er 15 في سخان Ariston الكهربائي: سخونة زيادة بسبب نقص المية",
+   "cause": "السخان سخن زيادة لأن المية جواه قليلة أو مقطوعة. نطاق الموديل: VELIS PRO / VELIS Tech WiFi.",
+   "steps": [
+    "افصل كهربا السخان من القاطع قبل أي حاجة، ومتفتحش غطا السخان ولا تلمس أي سلك وهو متوصّل، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اتأكد إن مية السخان مش مقطوعة وإن المحبس مفتوح، وسيبه يبرد.",
+    "متشغّلش السخان وهو فاضي من المية.",
+    "لو الكود رجع والمية تمام، كلّم خدمة Ariston المعتمدة."
+   ],
+   "src": "Ariston — دليل استخدام سخان VELIS PRO / VELIS Tech WiFi، جدول الأعطال (TABELLA ERRORI)",
+   "url": "https://www.ariston.com/content/dam/ariston/pl/products/water-heaters/electric-heaters/velis-pro-1/velispro-pro-wifi-instrukcja.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "acc358f8f3"
+  },
+  {
+   "sec": "water",
+   "dev": "سخان مياه كهربائي",
+   "dev_en": "electric water heater",
+   "brand": "Ariston",
+   "sym": "كود Er 20 في سخان Ariston الكهربائي: حساس حرارة الدخول بايظ",
+   "cause": "حساس حرارة دخول المية مفتوح أو مقفول. نطاق الموديل: VELIS PRO / VELIS Tech WiFi.",
+   "steps": [
+    "افصل كهربا السخان من القاطع قبل أي حاجة، ومتفتحش غطا السخان ولا تلمس أي سلك وهو متوصّل، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اعمل ريست من زرار ON/OFF.",
+    "لو الكود رجع، الحساس محتاج تغيير بفني."
+   ],
+   "src": "Ariston — دليل استخدام سخان VELIS PRO / VELIS Tech WiFi، جدول الأعطال (TABELLA ERRORI)",
+   "url": "https://www.ariston.com/content/dam/ariston/pl/products/water-heaters/electric-heaters/velis-pro-1/velispro-pro-wifi-instrukcja.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "f8599d9958"
+  },
+  {
+   "sec": "water",
+   "dev": "سخان مياه كهربائي",
+   "dev_en": "electric water heater",
+   "brand": "Ariston",
+   "sym": "كود Er 21 في سخان Ariston الكهربائي: حرارة عالية على حساس الدخول",
+   "cause": "حساس الدخول قرا حرارة عالية. نطاق الموديل: VELIS PRO / VELIS Tech WiFi.",
+   "steps": [
+    "افصل كهربا السخان من القاطع قبل أي حاجة، ومتفتحش غطا السخان ولا تلمس أي سلك وهو متوصّل، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "سيب السخان يبرد، واتأكد إن مفيش مية سخنة راجعة من الشبكة.",
+    "لو الكود رجع، كلّم خدمة Ariston المعتمدة."
+   ],
+   "src": "Ariston — دليل استخدام سخان VELIS PRO / VELIS Tech WiFi، جدول الأعطال (TABELLA ERRORI)",
+   "url": "https://www.ariston.com/content/dam/ariston/pl/products/water-heaters/electric-heaters/velis-pro-1/velispro-pro-wifi-instrukcja.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "ed1b3380b3"
+  },
+  {
+   "sec": "water",
+   "dev": "سخان مياه كهربائي",
+   "dev_en": "electric water heater",
+   "brand": "Ariston",
+   "sym": "كود Er 22 في سخان Ariston الكهربائي: حرارة عالية عامة على الدخول",
+   "cause": "البوردة سجّلت حرارة عالية عامة على ناحية الدخول. نطاق الموديل: VELIS PRO / VELIS Tech WiFi.",
+   "steps": [
+    "افصل كهربا السخان من القاطع قبل أي حاجة، ومتفتحش غطا السخان ولا تلمس أي سلك وهو متوصّل، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اعمل ريست، ولو رجع متستخدمش السخان وكلّم الخدمة المعتمدة."
+   ],
+   "src": "Ariston — دليل استخدام سخان VELIS PRO / VELIS Tech WiFi، جدول الأعطال (TABELLA ERRORI)",
+   "url": "https://www.ariston.com/content/dam/ariston/pl/products/water-heaters/electric-heaters/velis-pro-1/velispro-pro-wifi-instrukcja.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "6b9a2b47a5"
+  },
+  {
+   "sec": "water",
+   "dev": "سخان مياه كهربائي",
+   "dev_en": "electric water heater",
+   "brand": "Ariston",
+   "sym": "كود Er 24 في سخان Ariston الكهربائي: مش بيسخّن والمقاومة متغذية",
+   "cause": "المقاومة واخدة كهربا بس مفيش تسخين على ناحية الدخول. نطاق الموديل: VELIS PRO / VELIS Tech WiFi.",
+   "steps": [
+    "افصل كهربا السخان من القاطع قبل أي حاجة، ومتفتحش غطا السخان ولا تلمس أي سلك وهو متوصّل، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اعمل ريست وشوف المية بتسخن.",
+    "لو الكود رجع، محتاج فحص فني للمقاومة."
+   ],
+   "src": "Ariston — دليل استخدام سخان VELIS PRO / VELIS Tech WiFi، جدول الأعطال (TABELLA ERRORI)",
+   "url": "https://www.ariston.com/content/dam/ariston/pl/products/water-heaters/electric-heaters/velis-pro-1/velispro-pro-wifi-instrukcja.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "648e4d79ee"
+  },
+  {
+   "sec": "water",
+   "dev": "سخان مياه كهربائي",
+   "dev_en": "electric water heater",
+   "brand": "Ariston",
+   "sym": "كود Er 25 في سخان Ariston الكهربائي: سخونة زيادة بسبب نقص المية (ناحية الدخول)",
+   "cause": "نفس سبب Er 15 بس على ناحية الدخول: مية قليلة أو مقطوعة. نطاق الموديل: VELIS PRO / VELIS Tech WiFi.",
+   "steps": [
+    "افصل كهربا السخان من القاطع قبل أي حاجة، ومتفتحش غطا السخان ولا تلمس أي سلك وهو متوصّل، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اتأكد إن المية واصلة والمحبس مفتوح، وسيب السخان يبرد.",
+    "لو الكود رجع والمية تمام، كلّم الخدمة المعتمدة."
+   ],
+   "src": "Ariston — دليل استخدام سخان VELIS PRO / VELIS Tech WiFi، جدول الأعطال (TABELLA ERRORI)",
+   "url": "https://www.ariston.com/content/dam/ariston/pl/products/water-heaters/electric-heaters/velis-pro-1/velispro-pro-wifi-instrukcja.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "4a60b3923e"
+  },
+  {
+   "sec": "water",
+   "dev": "سخان مياه كهربائي",
+   "dev_en": "electric water heater",
+   "brand": "Ariston",
+   "sym": "كود Er 60 في سخان Ariston الكهربائي: مفيش تواصل واي فاي",
+   "cause": "السخان مش قادر يتوصل بشبكة الواي فاي، فمش بيظهر في التطبيق. نطاق الموديل: VELIS PRO / VELIS Tech WiFi.",
+   "steps": [
+    "افصل كهربا السخان من القاطع قبل أي حاجة، ومتفتحش غطا السخان ولا تلمس أي سلك وهو متوصّل، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اتأكد إن الشبكة شغالة والراوتر في المدى، وأعد خطوات التوصيل في التطبيق.",
+    "لو لسه، كلّم خدمة Ariston المعتمدة."
+   ],
+   "src": "Ariston — دليل استخدام سخان VELIS PRO / VELIS Tech WiFi، جدول الأعطال (TABELLA ERRORI)",
+   "url": "https://www.ariston.com/content/dam/ariston/pl/products/water-heaters/electric-heaters/velis-pro-1/velispro-pro-wifi-instrukcja.pdf",
+   "level": "1 - الشركة المصنعة",
+   "id": "8dd2819aba"
   }
  ]
 }
