@@ -19713,5 +19713,60 @@
    "If the code appears again on more than one socket, the room's supply needs an electrician."
   ],
   "src": "AEG (United Kingdom) — official article: AEG washing machine code families"
+ },
+ "2f98bc66f6": {
+  "sym": "AEG dryer code E70: temperature sensor fault",
+  "cause": "AEG says the code means a problem with the temperature sensor. Their first step is a long reset: unplug the appliance for 2 hours, then plug it back in; if the code stays, contact AEG's consumer care centre.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the dryer for 2 hours exactly, then plug it back in and see whether the code clears.",
+   "If the code stays, do not keep using the dryer; contact AEG consumer care and quote the code.",
+   "AEG recommends a visit by one of their approved service providers."
+  ],
+  "src": "AEG (United Kingdom) — official article: dryer code E70"
+ },
+ "c0283ce3f6": {
+  "sym": "AEG dryer codes E20, C2: drainage or pump problem",
+  "cause": "AEG says E20 or C2 means a drainage, pump or software problem, and its own steps are about the drain hose.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "If the dryer is connected to an external drain hose, check that it is connected correctly to the drain.",
+   "Look at the hose: it must not be twisted or clogged and must have no loops; shorten it if needed so it hangs down freely.",
+   "If the code stays after that, the dryer needs a technician."
+  ],
+  "src": "AEG (United Kingdom) — official article: dryer codes E20 / C2"
+ },
+ "6f331e8eb8": {
+  "sym": "AEG dryer code E60: heating source problem, the dryer does not heat",
+  "cause": "AEG says E60 means a problem with the heating source: the dryer does not heat or the laundry stays wet, and their most common cause is the appliance built into an enclosed space with no ventilation.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Make sure the dryer is not built into an enclosed cabinet or under a counter without the required space.",
+   "Put it in a room with enough space and good ventilation; a room that is too small causes condensation.",
+   "If the code stays after that, the heating source needs a technician."
+  ],
+  "src": "AEG (United Kingdom) — official article: dryer code E60 and no heat"
+ },
+ "5f2bc0a94e": {
+  "sym": "AEG dryer code C6: moisture sensor fault",
+  "cause": "AEG says C6 means a problem with the moisture sensor, and the cycle takes longer than normal (more than 4.5 hours).",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check that the dryer is plugged into a socket with a working earth; without earthing the moisture measurement is wrong.",
+   "If the socket is earthed and the code stays, the sensor needs an approved technician.",
+   "AEG recommends a visit by one of their authorised engineers."
+  ],
+  "src": "AEG (United Kingdom) — official article: dryer code C6"
+ },
+ "0fcbfc55bf": {
+  "sym": "AEG dryer message Err: changing a cycle after it has started",
+  "cause": "AEG says Err appears when you try to change a cycle or setting after the cycle has started, or choose an option that cannot be used with the selected cycle.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Switch the dryer off and on, then select the cycle and options you want.",
+   "Make sure the door is fully closed before starting the programme.",
+   "If the message stays with ordinary settings, check the user manual or contact AEG service."
+  ],
+  "src": "AEG (United Kingdom) — official article: dryer message Err"
  }
 }

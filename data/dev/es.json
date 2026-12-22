@@ -19711,5 +19711,60 @@
    "Si el código aparece otra vez en más de una toma, la instalación de la habitación necesita un electricista."
   ],
   "src": "AEG (Reino Unido) — artículo oficial: familias de códigos de lavadoras AEG"
+ },
+ "2f98bc66f6": {
+  "sym": "Código E70 en la secadora AEG: avería del sensor de temperatura",
+  "cause": "AEG indica que el código significa un problema en el sensor de temperatura. Su primer paso es un reinicio largo: desenchufa el aparato 2 horas y vuelve a enchufarlo; si el código sigue, llama al servicio de AEG.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufa la secadora 2 horas exactas, vuelve a enchufarla y mira si el código desaparece.",
+   "Si el código sigue, no sigas usando la secadora; llama al servicio de AEG y da el código.",
+   "AEG recomienda una visita de uno de sus servicios técnicos aprobados."
+  ],
+  "src": "AEG (Reino Unido) — artículo oficial: código E70 en la secadora"
+ },
+ "c0283ce3f6": {
+  "sym": "Códigos E20 y C2 en la secadora AEG: problema de desagüe o bomba",
+  "cause": "AEG indica que E20 o C2 significa un problema de desagüe, de bomba o de software, y sus pasos tratan del tubo de desagüe.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Si la secadora está conectada a un tubo de desagüe externo, comprueba que esté bien conectado al desagüe.",
+   "Revisa el tubo: no debe estar doblado ni obstruido ni tener bucles; acórtalo si hace falta para que cuelgue libre.",
+   "Si el código sigue después de eso, la secadora necesita un técnico."
+  ],
+  "src": "AEG (Reino Unido) — artículo oficial: códigos E20 / C2 en la secadora"
+ },
+ "6f331e8eb8": {
+  "sym": "Código E60 en la secadora AEG: problema de la fuente de calor, no calienta",
+  "cause": "AEG indica que E60 significa un problema en la fuente de calor: la secadora no calienta o la colada queda húmeda, y su causa más común es tener el aparato dentro de un espacio cerrado sin ventilación.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Comprueba que la secadora no esté instalada en un armario cerrado o bajo una encimera sin el espacio necesario.",
+   "Colócala en una habitación con espacio y buena ventilación; una habitación demasiado pequeña provoca condensación.",
+   "Si el código sigue después de eso, la fuente de calor necesita un técnico."
+  ],
+  "src": "AEG (Reino Unido) — artículo oficial: código E60 y la secadora no calienta"
+ },
+ "5f2bc0a94e": {
+  "sym": "Código C6 en la secadora AEG: avería del sensor de humedad",
+  "cause": "AEG indica que C6 significa un problema en el sensor de humedad, y el ciclo tarda más de lo normal (más de 4,5 horas).",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Comprueba que la secadora esté enchufada a una toma con toma de tierra que funcione; sin tierra la medición de humedad es errónea.",
+   "Si la toma tiene tierra y el código sigue, el sensor necesita un técnico aprobado.",
+   "AEG recomienda una visita de uno de sus ingenieros autorizados."
+  ],
+  "src": "AEG (Reino Unido) — artículo oficial: código C6 en la secadora"
+ },
+ "0fcbfc55bf": {
+  "sym": "Mensaje Err en la secadora AEG: cambiar un programa ya iniciado",
+  "cause": "AEG indica que Err aparece al intentar cambiar un programa o ajuste después de que el ciclo haya empezado, o al elegir una opción que no vale con el programa seleccionado.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apaga y enciende la secadora, luego selecciona el programa y las opciones que quieras.",
+   "Comprueba que la puerta esté totalmente cerrada antes de iniciar el programa.",
+   "Si el mensaje sigue con ajustes normales, consulta el manual o llama al servicio de AEG."
+  ],
+  "src": "AEG (Reino Unido) — artículo oficial: mensaje Err en la secadora"
  }
 }

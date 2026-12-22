@@ -19713,5 +19713,60 @@
    "Kod birden fazla prizde tekrar ediyorsa odanın elektrik tesisatı için elektrikçi gerekir."
   ],
   "src": "AEG (Birleşik Krallık) — resmî makale: AEG çamaşır makinesi kod aileleri"
+ },
+ "2f98bc66f6": {
+  "sym": "AEG kurutma makinesinde E70 kodu: sıcaklık sensörü arızası",
+  "cause": "AEG, kodun sıcaklık sensöründe bir sorun anlamına geldiğini söylüyor. İlk adımları uzun bir sıfırlama: cihazın fişini 2 saat çekin, sonra tekrar takın; kod kalırsa AEG müşteri hizmetlerini arayın.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kurutma makinesinin fişini tam 2 saat çekin, sonra tekrar takın ve kodun geçip geçmediğine bakın.",
+   "Kod kalırsa makineyi kullanmaya devam etmeyin; kodu söyleyerek AEG müşteri hizmetlerini arayın.",
+   "AEG, yetkili servislerinden birinin gelmesini öneriyor."
+  ],
+  "src": "AEG (Birleşik Krallık) — resmî makale: kurutma makinesinde E70 kodu"
+ },
+ "c0283ce3f6": {
+  "sym": "AEG kurutma makinesinde E20, C2 kodları: tahliye veya pompa sorunu",
+  "cause": "AEG, E20 veya C2'nin tahliye, pompa ya da yazılım sorunu anlamına geldiğini söylüyor; adımları tahliye hortumuyla ilgili.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Makine harici bir tahliye hortumuna bağlıysa, hortumun tahliyeye doğru bağlandığını kontrol edin.",
+   "Hortumu inceleyin: bükülmemiş, tıkalı olmamalı ve kıvrım yapmamalı; gerekirse kısaltın ki serbest sarksın.",
+   "Bundan sonra kod kalırsa makine teknisyen gerektirir."
+  ],
+  "src": "AEG (Birleşik Krallık) — resmî makale: kurutma makinesinde E20 / C2 kodları"
+ },
+ "6f331e8eb8": {
+  "sym": "AEG kurutma makinesinde E60 kodu: ısı kaynağı sorunu, makine ısıtmıyor",
+  "cause": "AEG, E60'ın ısı kaynağında sorun anlamına geldiğini söylüyor: makine ısıtmıyor ya da çamaşır ıslak kalıyor; en sık neden olarak cihazın havalandırmasız kapalı bir yere kurulmasını gösteriyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Makinenin gerekli boşluk olmadan kapalı bir dolaba veya tezgâh altına kurulmadığından emin olun.",
+   "Yeterli boşluğu ve iyi havalandırması olan bir odaya koyun; çok küçük oda yoğuşmaya yol açar.",
+   "Bundan sonra kod kalırsa ısı kaynağı teknisyen gerektirir."
+  ],
+  "src": "AEG (Birleşik Krallık) — resmî makale: E60 kodu ve ısıtmama"
+ },
+ "5f2bc0a94e": {
+  "sym": "AEG kurutma makinesinde C6 kodu: nem sensörü arızası",
+  "cause": "AEG, C6'nın nem sensöründe sorun anlamına geldiğini söylüyor; program normalden uzun sürer (4,5 saatten fazla).",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Makinenin topraklı bir prize takılı olduğunu kontrol edin; topraklama yoksa nem ölçümü yanlış olur.",
+   "Priz topraklıysa ve kod kalıyorsa sensör yetkili servis gerektirir.",
+   "AEG, yetkili bir mühendisin gelmesini öneriyor."
+  ],
+  "src": "AEG (Birleşik Krallık) — resmî makale: kurutma makinesinde C6 kodu"
+ },
+ "0fcbfc55bf": {
+  "sym": "AEG kurutma makinesinde Err mesajı: başlamış programı değiştirmek",
+  "cause": "AEG, Err mesajının program başladıktan sonra programı veya ayarı değiştirmeye çalışınca ya da seçilen programla kullanılamayan bir seçenek seçince göründüğünü söylüyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Makineyi kapatıp açın, sonra istediğiniz programı ve seçenekleri seçin.",
+   "Programı başlatmadan önce kapının tam kapalı olduğundan emin olun.",
+   "Mesaj normal ayarlarla da kalıyorsa kullanım kılavuzuna bakın veya AEG servisini arayın."
+  ],
+  "src": "AEG (Birleşik Krallık) — resmî makale: kurutma makinesinde Err mesajı"
  }
 }
