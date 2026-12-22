@@ -875,6 +875,181 @@
    "m": "A fault in the indoor unit sensor circuit or in the drain, and which one depends on the serial number.",
    "k": "The indoor sensor, the drain pan, or the lead.",
    "f": "The user checks that no water is standing and no hose is blocked. If the code stays, a technician checks the sensor."
+  },
+  "Sharp|غسالة ملابس|E4": {
+   "m": "After 20 minutes of filling, the water level has still not reached the required point.",
+   "k": "A weak water supply, or a blocked inlet strainer or hose.",
+   "f": "Open the lid and go through the operating and common-fault sections of the manual, then close the lid and clear the alarm."
+  },
+  "IFB|غسالة ملابس|E1": {
+   "m": "Clothes are caught between the drum and the door on certain front-load models.",
+   "k": "Something is caught between the drum and the door.",
+   "f": "Follow the instructions for your model, which may include switching the machine off and running a drain programme. If the message comes back, call IFB service."
+  },
+  "Siemens|ثلاجة|E1": {
+   "m": "The fridge compartment is warm while the freezer works normally, with a temperature alarm on the display, because the fridge sensor has failed.",
+   "k": "The fridge sensor or its lead.",
+   "f": "A technician measures the sensor and replaces the failed one. The user unplugs the fridge for five minutes and restarts it first."
+  },
+  "Elba|غسالة أطباق|E1": {
+   "m": "Filling takes longer than allowed: the machine is not filling in the expected time.",
+   "k": "The tap is closed, the water flow is restricted, or the pressure is low.",
+   "f": "Open the tap, straighten the inlet hose, clean the inlet filter, and check that water is arriving at enough pressure."
+  },
+  "Haier|غسالة أطباق|E4": {
+   "m": "The drain hose is kinked or too high, so the water will not come out.",
+   "k": "The end of the drain hose is higher than 100 cm, or the hose is kinked.",
+   "f": "The user sets the end of the hose between 40 and 100 cm and straightens any kink. Do not take the hose off while there is water in the sump."
+  },
+  "Haier|غسالة ملابس|E4": {
+   "m": "The water level is not reached within 12 minutes.",
+   "k": "The tap is not fully open or the pressure is low, or the drain hose is siphoning the water out.",
+   "f": "Open the tap fully, and check that the drain hose is fitted correctly and its end is not sitting in water."
+  },
+  "Haier|غسالة أطباق|E1": {
+   "m": "The door is not shut properly, so the cycle will not start, with 10 beeps every 30 seconds.",
+   "k": "The door is not shut all the way, or the catch is not engaging.",
+   "f": "The user shuts the door firmly and checks that nothing is caught. If the code stays, the catch or the spring needs a technician."
+  },
+  "Sanyo|غسالة ملابس|E1": {
+   "m": "No water coming in, or only a weak flow.",
+   "k": "The tap is closed or the water is off, the inlet filter is blocked, or the hose is frozen.",
+   "f": "The user opens the tap, checks the water in the house and cleans the mesh filter. If the code returns, a technician checks the valve."
+  },
+  "Sanyo|غسالة ملابس|E2": {
+   "m": "The water will not drain.",
+   "k": "The drain hose is raised more than 15 cm, blocked, longer than 3 metres, or too narrow.",
+   "f": "The user takes the drain hose off the hook and checks that it is not blocked, raised or too long. If the code returns, a technician checks the pump."
+  },
+  "Hisense|غسالة ملابس|E2": {
+   "m": "Water fill error: the machine did not reach the required water level in time.",
+   "k": "The level sensor hose is blocked or disconnected, or the sensor itself has failed.",
+   "f": "Check the sensor hose and clean it; if it is clear, the sensor needs calibrating or replacing by a technician."
+  },
+  "Bosch|غسالة ملابس|E1": {
+   "m": "The inlet water is not coming in properly, so the machine does not reach the required level.",
+   "k": "Low pressure or a tap that is not fully open, a kinked or pinched inlet hose, or a blocked inlet filter.",
+   "f": "Check the pressure and the tap, straighten the hose, and clean the inlet filter."
+  },
+  "ASKO|غسالة ملابس|E2": {
+   "m": "Door lock error.",
+   "k": "The door or lid is not shut all the way or clothes are caught in it, or the lock or door switch has failed.",
+   "f": "Shut the door firmly until you hear the click and take any clothes out of the seal; if the code returns with the door shut, the lock or the switch needs replacing."
+  },
+  "Midea|غسالة ملابس|E4": {
+   "m": "The machine went out of balance more than three times during the spin; the manual explains how to distribute the load.",
+   "k": "The clothes have gathered on one side, the load is too big, or the machine is not level.",
+   "f": "Spread the clothes, reduce the load, level the machine's feet with a spirit level, and try the spin again."
+  },
+  "Electrolux|ثلاجة|E4": {
+   "m": "The condenser fan has stopped, and the compressor is at risk of overheating.",
+   "k": "The fan motor has failed or is jammed, its lead is broken, or the blades are stuck.",
+   "f": "A technician checks the blades, measures the fan winding and replaces the motor. The user cleans around the condenser after unplugging the fridge."
+  },
+  "Haier|غسالة ملابس|E1": {
+   "m": "Drain timeout.",
+   "k": "The pump filter is blocked, the drain hose is kinked or too high, or the pump is weak or has failed.",
+   "f": "Unplug the machine, open the pump filter and clean it, check the hose and its height, and if the pump runs without draining anything, it is the impeller or the pump."
+  },
+  "Frigidaire|غسالة ملابس|E2": {
+   "m": "Long drain, on a top-load model.",
+   "k": "The pump filter is blocked, the drain hose is kinked or too high, or the pump is weak or has failed.",
+   "f": "Unplug the machine, open the pump filter and clean it, check the hose and its height, and if the pump runs without draining anything, it is the impeller or the pump."
+  },
+  "Magic Chef|غسالة ملابس|E4": {
+   "m": "Drain timeout, on a portable machine.",
+   "k": "The pump filter is blocked, the drain hose is kinked or too high, or the pump is weak or has failed.",
+   "f": "Unplug the machine, open the pump filter and clean it, check the hose and its height, and if the pump runs without draining anything, it is the impeller or the pump."
+  },
+  "Magic Chef|غسالة ملابس|E2": {
+   "m": "Lid open, on a portable machine.",
+   "k": "The door or lid is not shut all the way or clothes are caught in it, or the lock or door switch has failed.",
+   "f": "Shut the door firmly until you hear the click and take any clothes out of the seal; if the code returns with the door shut, the lock or the switch needs replacing."
+  },
+  "Fisher & Paykel|غسالة ملابس|E1": {
+   "m": "The door is locked with clothes caught in the seal.",
+   "k": "The door or lid is not shut all the way or clothes are caught in it, or the lock or door switch has failed.",
+   "f": "Shut the door firmly until you hear the click and take any clothes out of the seal; if the code returns with the door shut, the lock or the switch needs replacing."
+  },
+  "Weissgauff|غسالة ملابس|E2": {
+   "m": "The door is not locked, in the WMD 788 and WMD 888 manuals. On other series E02 means no water is coming in, so check your model.",
+   "k": "Depending on the model: the door lock or the water inlet path.",
+   "f": "The user shuts the door firmly first. If the code stays, a technician checks the lock or the valve for that model."
+  },
+  "Midea|غسالة ملابس|E2": {
+   "m": "Drain timeout, on a top-load model.",
+   "k": "The pump filter is blocked, the drain hose is kinked or too high, or the pump is weak or has failed.",
+   "f": "Unplug the machine, open the pump filter and clean it, check the hose and its height, and if the pump runs without draining anything, it is the impeller or the pump."
+  },
+  "Altus|ثلاجة|E2": {
+   "m": "The evaporator sensor in the fridge compartment is not working, so the fridge temperature is not controlled and food may get too cold or too warm.",
+   "k": "The sensor has failed, its wire is broken, or it is frozen into ice.",
+   "f": "A technician replaces the sensor. The user can clear any ice visible around it without taking anything apart."
+  },
+  "Beko|ثلاجة|E2": {
+   "m": "The evaporator sensor in the fridge compartment is not working, so the fridge temperature is not controlled and food may get too cold or too warm.",
+   "k": "The sensor has failed, its wire is broken, or it is frozen into ice.",
+   "f": "A technician replaces the sensor. The user can clear any ice visible around it without taking anything apart."
+  },
+  "Blomberg|ثلاجة|E2": {
+   "m": "The evaporator sensor in the fridge compartment is not working, so the fridge temperature is not controlled and food may get too cold or too warm.",
+   "k": "The sensor has failed, its wire is broken, or it is frozen into ice.",
+   "f": "A technician replaces the sensor. The user can clear any ice visible around it without taking anything apart."
+  },
+  "Bosch|تكييف|E1": {
+   "m": "The indoor unit cannot communicate with the outdoor unit.",
+   "k": "The cable between the two units is broken, the terminals are loose, the wires are in the wrong order, or a board has failed.",
+   "f": "A technician checks the interconnecting cable, L, N and S, and the terminals, and replaces what has failed. The user checks that the outdoor unit has power."
+  },
+  "Grundig|ثلاجة|E2": {
+   "m": "The evaporator sensor in the fridge compartment is not working, so the fridge temperature is not controlled and food may get too cold or too warm.",
+   "k": "The sensor has failed, its wire is broken, or it is frozen into ice.",
+   "f": "A technician replaces the sensor. The user can clear any ice visible around it without taking anything apart."
+  },
+  "Unionaire|غسالة ملابس|E2": {
+   "m": "Water draining problem.",
+   "k": "The drain pump filter is blocked, the drain hose is kinked or blocked, the drain pump has failed, or the pressure switch is faulty.",
+   "f": "Clean the pump filter, check that the drain hose is not kinked or blocked, and run a drain programme. If the code returns, the pump or the pressure switch needs a technician."
+  },
+  "Whirlpool|مجفف ملابس|F15": {
+   "m": "MCU fault: the rectifier diode is open or shorted.",
+   "k": "An internal fault, or a wrong sensor reading in the control circuit.",
+   "f": "Reset it first: switch it on and hold POWER until the display shows 3-2-1 and then rES. If the fault stays, unplug it and follow the tests in the manual. The same steps as F07."
+  },
+  "Miele|فرن|F15": {
+   "m": "The pyrolytic cleaning temperature did not reach the target within 120 minutes.",
+   "k": "Heavy soiling or food left inside, or the grill element, the convection element, the catalytic converter, or the Pt1000 sensor on the converter.",
+   "f": "Clean the oven and remove any food, then check the heating elements, the converter and the Pt1000 sensor one at a time."
+  },
+  "Altus|ثلاجة|E1": {
+   "m": "The evaporator sensor in the freezer is not working, so the cooling cycle is not controlled and the freezer may ice up too much.",
+   "k": "The sensor, its wire, or where it is fitted on the evaporator.",
+   "f": "A technician measures the sensor, replaces it and refits it on the evaporator. The user can empty the freezer and switch it off for two hours before the visit."
+  },
+  "Beko|ثلاجة|E1": {
+   "m": "The evaporator sensor in the freezer is not working, so the cooling cycle is not controlled and the freezer may ice up too much.",
+   "k": "The sensor, its wire, or where it is fitted on the evaporator.",
+   "f": "A technician measures the sensor, replaces it and refits it on the evaporator. The user can empty the freezer and switch it off for two hours before the visit."
+  },
+  "Blomberg|ثلاجة|E1": {
+   "m": "The evaporator sensor in the freezer is not working, so the cooling cycle is not controlled and the freezer may ice up too much.",
+   "k": "The sensor, its wire, or where it is fitted on the evaporator.",
+   "f": "A technician measures the sensor, replaces it and refits it on the evaporator. The user can empty the freezer and switch it off for two hours before the visit."
+  },
+  "Grundig|ثلاجة|E1": {
+   "m": "The evaporator sensor in the freezer is not working, so the cooling cycle is not controlled and the freezer may ice up too much.",
+   "k": "The sensor, its wire, or where it is fitted on the evaporator.",
+   "f": "A technician measures the sensor, replaces it and refits it on the evaporator. The user can empty the freezer and switch it off for two hours before the visit."
+  },
+  "Fresh|غسالة ملابس|E2": {
+   "m": "The door (lid) safety switch is not reporting that the lid is shut.",
+   "k": "The lid is not shut all the way, the switch itself has failed, or the wire from it to the board is broken.",
+   "f": "Shut the lid firmly and take any clothes off the edge; if the code stays with the lid shut, the switch or its wire needs a technician."
+  },
+  "Hisense|غسالة ملابس|E1": {
+   "m": "Door lock error: the door is not fully closed, or the lock mechanism has failed.",
+   "k": "The door or lid is not shut all the way or clothes are caught in it, or the lock or door switch has failed.",
+   "f": "Shut the door firmly until you hear the click and take any clothes out of the seal; if the code returns with the door shut, the lock or the switch needs replacing."
   }
  }
 }
