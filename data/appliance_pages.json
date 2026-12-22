@@ -196,8 +196,8 @@
   "dev": "فرن",
   "name": "فرن",
   "slug": "فرن",
-  "rows": 101,
-  "brands": 3
+  "rows": 107,
+  "brands": 4
  },
  {
   "lang": "ar",
@@ -404,8 +404,8 @@
   "dev": "فرن",
   "name": "oven",
   "slug": "oven",
-  "rows": 101,
-  "brands": 3
+  "rows": 107,
+  "brands": 4
  },
  {
   "lang": "en",
@@ -612,8 +612,8 @@
   "dev": "فرن",
   "name": "oven",
   "slug": "oven",
-  "rows": 101,
-  "brands": 3
+  "rows": 107,
+  "brands": 4
  },
  {
   "lang": "es",
@@ -820,8 +820,8 @@
   "dev": "فرن",
   "name": "Fırın",
   "slug": "oven",
-  "rows": 101,
-  "brands": 3
+  "rows": 107,
+  "brands": 4
  },
  {
   "lang": "tr",
@@ -1028,8 +1028,8 @@
   "dev": "فرن",
   "name": "oven",
   "slug": "oven",
-  "rows": 101,
-  "brands": 3
+  "rows": 107,
+  "brands": 4
  },
  {
   "lang": "ur",
@@ -1236,8 +1236,8 @@
   "dev": "فرن",
   "name": "ओवन",
   "slug": "oven",
-  "rows": 101,
-  "brands": 3
+  "rows": 107,
+  "brands": 4
  },
  {
   "lang": "hi",
