@@ -18571,5 +18571,38 @@
    "Watch the oven for one minute; if the code does not come back, the oven is working.",
    "If the code comes back, book service with Whirlpool: the door latch needs a technician."
   ]
+ },
+ "1389bd91b4": {
+  "sym": "Whirlpool oven code F0 E0: the control cannot identify the fault",
+  "cause": "Whirlpool says this code appears when the electronic oven control cannot recognise what type of problem has occurred. There may be a problem with a component of the oven control system, the electronic control, or the wiring.",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Switch the oven off at the circuit breaker for one full minute.",
+   "Switch the breaker back on and start the oven.",
+   "Watch the oven for one minute; if the code does not come back, the oven is working.",
+   "If the code comes back, book service with Whirlpool: the control or its wiring needs a technician."
+  ]
+ },
+ "fef1d6d967": {
+  "sym": "Whirlpool oven code F1-1: the oven temperature sensor or the control",
+  "cause": "Whirlpool says there may be a problem with the oven temperature sensor, the control, or the wiring.",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Switch the oven off at the circuit breaker for one full minute.",
+   "Switch the breaker back on and start the oven.",
+   "Watch the oven for one minute; if the code does not come back, the oven is working.",
+   "If the code comes back, book service with Whirlpool: the sensor or the control needs a technician."
+  ]
+ },
+ "02b4e22e66": {
+  "sym": "Whirlpool oven code F8 E0: the cooling fan speed is too low",
+  "cause": "Whirlpool says the cooling fan speed is too low. There may be an airflow restriction, a problem with the oven cooling fan, or with the wiring.",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Switch the oven off at the circuit breaker for one full minute.",
+   "Check that the vents around the oven are not blocked.",
+   "Switch the breaker back on and start the oven.",
+   "If the code comes back, book service with Whirlpool: the cooling fan or its wiring needs a technician."
+  ]
  }
 }

@@ -18571,5 +18571,38 @@
    "Fırını bir dakika izleyin; kod geri gelmezse fırın çalışıyor demektir.",
    "Kod geri gelirse Whirlpool servisini arayın: kapı kilidi teknisyen gerektirir."
   ]
+ },
+ "1389bd91b4": {
+  "sym": "Whirlpool fırın F0 E0 kodu: kontrol arızanın türünü belirleyemiyor",
+  "cause": "Whirlpool, bu kodun elektronik fırın kontrolü sorunun türünü tanıyamadığında çıktığını söylüyor. Fırın kontrol sisteminin bir parçasında, elektronik kontrolde ya da kablolarda sorun olabilir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Fırını ana şalterden tam bir dakika boyunca kapatın.",
+   "Şalteri tekrar açın ve fırını çalıştırın.",
+   "Fırını bir dakika izleyin; kod geri gelmezse fırın çalışıyor demektir.",
+   "Kod geri gelirse Whirlpool servisini arayın: kontrol veya kabloları teknisyen gerektirir."
+  ]
+ },
+ "fef1d6d967": {
+  "sym": "Whirlpool fırın F1-1 kodu: fırın sıcaklık sensörü veya kontrol",
+  "cause": "Whirlpool, fırın sıcaklık sensöründe, kontrolde ya da kablolarda sorun olabileceğini söylüyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Fırını ana şalterden tam bir dakika boyunca kapatın.",
+   "Şalteri tekrar açın ve fırını çalıştırın.",
+   "Fırını bir dakika izleyin; kod geri gelmezse fırın çalışıyor demektir.",
+   "Kod geri gelirse Whirlpool servisini arayın: sensör veya kontrol teknisyen gerektirir."
+  ]
+ },
+ "02b4e22e66": {
+  "sym": "Whirlpool fırın F8 E0 kodu: soğutma fanı hızı çok düşük",
+  "cause": "Whirlpool, soğutma fanı hızının çok düşük olduğunu söylüyor. Hava akışında kısıtlama, fırın soğutma fanında sorun ya da kablolarda sorun olabilir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Fırını ana şalterden tam bir dakika boyunca kapatın.",
+   "Fırının çevresindeki havalandırma deliklerinin kapalı olmadığını kontrol edin.",
+   "Şalteri tekrar açın ve fırını çalıştırın.",
+   "Kod geri gelirse Whirlpool servisini arayın: soğutma fanı veya kabloları teknisyen gerektirir."
+  ]
  }
 }

@@ -18569,5 +18569,38 @@
    "Observe el horno un minuto; si el código no vuelve, el horno funciona.",
    "Si el código vuelve, pida servicio técnico a Whirlpool: el pestillo de la puerta necesita un técnico."
   ]
+ },
+ "1389bd91b4": {
+  "sym": "Código F0 E0 en el horno Whirlpool: el control no identifica la avería",
+  "cause": "Whirlpool dice que este código aparece cuando el control electrónico del horno no reconoce qué tipo de problema ha ocurrido. Puede haber un problema en un componente del sistema de control, en el control electrónico o en el cableado.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague el horno desde el interruptor general durante un minuto completo.",
+   "Vuelva a subir el interruptor y encienda el horno.",
+   "Observe el horno un minuto; si el código no vuelve, el horno funciona.",
+   "Si el código vuelve, pida servicio técnico a Whirlpool: el control o su cableado necesita un técnico."
+  ]
+ },
+ "fef1d6d967": {
+  "sym": "Código F1-1 en el horno Whirlpool: el sensor de temperatura o el control",
+  "cause": "Whirlpool dice que puede haber un problema en el sensor de temperatura del horno, en el control o en el cableado.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague el horno desde el interruptor general durante un minuto completo.",
+   "Vuelva a subir el interruptor y encienda el horno.",
+   "Observe el horno un minuto; si el código no vuelve, el horno funciona.",
+   "Si el código vuelve, pida servicio técnico a Whirlpool: el sensor o el control necesita un técnico."
+  ]
+ },
+ "02b4e22e66": {
+  "sym": "Código F8 E0 en el horno Whirlpool: la velocidad del ventilador de refrigeración es baja",
+  "cause": "Whirlpool dice que la velocidad del ventilador de refrigeración es demasiado baja. Puede haber una restricción del flujo de aire, un problema en el ventilador de refrigeración del horno o en el cableado.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague el horno desde el interruptor general durante un minuto completo.",
+   "Compruebe que las rejillas de ventilación alrededor del horno no estén bloqueadas.",
+   "Vuelva a subir el interruptor y encienda el horno.",
+   "Si el código vuelve, pida servicio técnico a Whirlpool: el ventilador o su cableado necesita un técnico."
+  ]
  }
 }
