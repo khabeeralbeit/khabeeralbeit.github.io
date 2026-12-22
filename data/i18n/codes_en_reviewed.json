@@ -2810,6 +2810,156 @@
    "m": "Door lock mechanism error: the lock did not engage, or did not release.",
    "k": "The door or lid is not shut all the way or clothes are caught in it, or the lock or door switch has failed.",
    "f": "Shut the door firmly until you hear the click and take any clothes out of the seal; if the code returns with the door shut, the lock or the switch needs replacing."
+  },
+  "Gree|تكييف|E7": {
+   "m": "Mode conflict, on multi-split systems.",
+   "k": "One indoor unit is set to heat while another is set to cool.",
+   "f": "The user sets every unit to the same mode."
+  },
+  "Daikin|تكييف|E7": {
+   "m": "Outdoor unit fan system fault.",
+   "k": "The fan or its driver.",
+   "f": "The fan needs checking."
+  },
+  "Hisense|مجفف ملابس|E7": {
+   "m": "Control unit fault.",
+   "k": "The board or the connections.",
+   "f": "Unplug the dryer and call authorised service."
+  },
+  "GE Appliances|مجفف ملابس|E7": {
+   "m": "A problem with the appliance's power connection.",
+   "k": "The dryer's supply connections.",
+   "f": "The supply connections need checking."
+  },
+  "ASKO|مجفف ملابس|E7": {
+   "m": "A fault related to the door.",
+   "k": "The manual classifies it as a control unit fault, and does not say the door is simply open.",
+   "f": "Note the code and call the service centre."
+  },
+  "White Whale|غسالة ملابس|E7": {
+   "m": "Motor system or speed sensor, shown as fault 7.",
+   "k": "The motor, the speed sensor or the board.",
+   "f": "The motor and the speed sensor need checking."
+  },
+  "Godrej|غسالة ملابس|E7": {
+   "m": "The lid was opened while the child lock is on.",
+   "k": "An attempt to open the lid with the lock engaged.",
+   "f": "Close the lid and switch the child lock off from the button."
+  },
+  "Dawlance|غسالة ملابس|E7": {
+   "m": "The machine does not spin and the lid or door state is uncertain.",
+   "k": "The lid switch or the door lock has failed.",
+   "f": "Shut the door properly; if the code returns, it is the switch or the lock."
+  },
+  "Voltas Beko|غسالة ملابس|E7": {
+   "m": "Water level sensor (pressure switch) fault.",
+   "k": "The sensor or its hose.",
+   "f": "The hose and the sensor need checking."
+  },
+  "Videocon|غسالة ملابس|E7": {
+   "m": "Unbalanced during the spin.",
+   "k": "The clothes are on one side.",
+   "f": "Spread the clothes and run a spin on its own."
+  },
+  "Onida|غسالة ملابس|E7": {
+   "m": "Motor or drive fault.",
+   "k": "The motor or the drive board.",
+   "f": "Reduce the load and try again; if the code returns, it needs service."
+  },
+  "ASKO|غسالة ملابس|E7": {
+   "m": "Draining error.",
+   "k": "The pump filter is blocked, the drain hose is kinked or too high, or the pump is weak or has failed.",
+   "f": "Unplug the machine, open the pump filter and clean it, check the hose and its height, and if the pump runs without draining anything, it is the impeller or the pump."
+  },
+  "Equator|غسالة ملابس|E7": {
+   "m": "Wash heater failure.",
+   "k": "The heater, the relay or the temperature sensor (NTC) is not working properly.",
+   "f": "A technician measures the heater, the sensor and the relay; do not use hot programmes before it is repaired."
+  },
+  "Fisher & Paykel|غسالة ملابس|E7": {
+   "m": "Motor or motor control unit error.",
+   "k": "The motor, the drive board or the tacho, an overload, or something caught between the drum and the tub.",
+   "f": "Reduce the load and run a spin cycle on its own; if the code returns, the motor, the tacho and the drive need checking."
+  },
+  "Hisense|غسالة ملابس|E7": {
+   "m": "Motor error: the motor speed signal is lost, or there is an overload.",
+   "k": "The motor, the drive board or the tacho, an overload, or something caught between the drum and the tub.",
+   "f": "Reduce the load and run a spin cycle on its own; if the code returns, the motor, the tacho and the drive need checking."
+  },
+  "Hitachi|غسالة ملابس|E7": {
+   "m": "Heating error: the water did not reach the required temperature in the time available.",
+   "k": "The heater, the relay or the temperature sensor (NTC) is not working properly.",
+   "f": "A technician measures the heater, the sensor and the relay; do not use hot programmes before it is repaired."
+  },
+  "Daewoo|غسالة ملابس|E7": {
+   "m": "Motor sensor.",
+   "k": "The motor, the tacho, the drive board, or an overload.",
+   "f": "Reduce the load and try again; if the code returns, the motor, the tacho and the drive need checking."
+  },
+  "Universal|غسالة ملابس|E7": {
+   "m": "The motor does not run.",
+   "k": "The motor, the tacho, the drive board, or an overload.",
+   "f": "Reduce the load and try again; if the code returns, the motor, the tacho and the drive need checking."
+  },
+  "Daewoo|ميكروويف|E7": {
+   "m": "Keypad or touch board fault.",
+   "k": "The touch panel or its lead.",
+   "f": "Check the lead, and if it is sound, the board needs replacing."
+  },
+  "Hisense|غسالة أطباق|E7": {
+   "m": "The water heater is running abnormally.",
+   "k": "The heater or its supply circuit has failed, and the water is not heating properly.",
+   "f": "Switch it off at the breaker and call a technician to check the heater and the circuit."
+  },
+  "Gorenje|غسالة أطباق|E7": {
+   "m": "Flow regulator turbine fault, on the models that have one: the machine cannot measure the water quantity accurately.",
+   "k": "The flow turbine or meter is jammed or has failed.",
+   "f": "Stop the programme, switch the machine off and on, and start again. If the code returns, it needs service."
+  },
+  "Mitsubishi Electric|تكييف|E7": {
+   "m": "Communication error between the indoor and outdoor units, on the sending side.",
+   "k": "The connecting cable or the indoor board.",
+   "f": "Same as E6: check the cable and the terminals."
+  },
+  "Fujitsu|تكييف|E7": {
+   "m": "The outdoor coil temperature sensor is shorted.",
+   "k": "The sensor or its wire.",
+   "f": "Technician job: measure and replace the sensor."
+  },
+  "Ballu|تكييف|E7": {
+   "m": "On some models: the outdoor ambient temperature sensor, or the communication cable.",
+   "k": "The T4 sensor or the connecting cable.",
+   "f": "A technician measures the sensor and checks the cable."
+  },
+  "Hisense|ثلاجة|E7": {
+   "m": "Main control board fault, or a fault in its connection.",
+   "k": "The control board, or an unstable supply.",
+   "f": "A technician switches it off and on, then checks the board."
+  },
+  "TCL|ثلاجة|E7": {
+   "m": "Control board memory (EEPROM) fault.",
+   "k": "The control board.",
+   "f": "Technician job: reprogramme or replace the board."
+  },
+  "Teka|غسالة أطباق|E7": {
+   "m": "Flow regulator turbine fault, on the models that have one: the machine cannot measure the water quantity accurately.",
+   "k": "The flow turbine or meter is jammed or has failed.",
+   "f": "Stop the programme, switch the machine off and on, and start again. If the code returns, it needs service."
+  },
+  "Amica|غسالة أطباق|E7": {
+   "m": "The thermistor circuit is open or shorted.",
+   "k": "The sensor or its wires have failed.",
+   "f": "Call Amica service."
+  },
+  "Smeg|غسالة أطباق|E7": {
+   "m": "Flow regulator turbine fault, on the models that have one: the machine cannot measure the water quantity accurately.",
+   "k": "The flow turbine or meter is jammed or has failed.",
+   "f": "Stop the programme, switch the machine off and on, and start again. If the code returns, it needs service."
+  },
+  "York|تكييف|E7": {
+   "m": "Communication fault between the indoor and outdoor units.",
+   "k": "The connecting cable, or a loose terminal.",
+   "f": "The user switches the breaker off for five minutes and tries. If the code returns, a technician is needed."
   }
  }
 }
