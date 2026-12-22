@@ -35401,6 +35401,58 @@
    "src": "Electrolux (المملكة المتحدة) — مقال الدعم الرسمي: Microwave combi-oven displays error code (أكواد أي كود F تاني)",
    "url": "https://support.electrolux.co.uk/support-articles/article/microwave-combi-oven-displays-error-code",
    "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "b74ee94af1",
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Whirlpool",
+   "sym": "كل لمبات البرامج بتومض في غسالة أطباق Whirlpool: الباب مفتوح",
+   "cause": "ويرلبول بتقول الوميض ده معناه إن الدورة متوقفة مؤقتًا — الباب اتفتح أثناء التشغيل عشان تضيف حاجة.",
+   "steps": [
+    "اقفل الباب كويس لحد ما تسمع الكليك بتاع القفل.",
+    "الوميض هيقف لما الباب يقفل صح، والدورة هتكمّل بعد شوية.",
+    "لو الوميض فضل والباب مقفول، اطلب صيانة من Whirlpool."
+   ],
+   "src": "Whirlpool (أمريكا) — مكتبة الدعم الرسمي: All Cycle And Option Lights flashing - Dishwasher",
+   "url": "https://producthelp.whirlpool.com/Dishwashers/Dishwasher/Error_Code_or_Flashing_Lights/Beeping%2F%2FFlashing/All_Cycle_And_Option_Lights_flashing_-_Dishwasher",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "4faf126bd0",
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Whirlpool",
+   "sym": "لمبة Clean بتومض في غسالة أطباق Whirlpool: دي طريقة الجهاز إنه يقولك كود العطل",
+   "cause": "ويرلبول بتقول الوميض ده غالبًا كود عطل: الغسالة بتستخدم وميض على مرحلتين — عدد الومضات الأولى رقم الوظيفة (F)، وبعد وقفة قصيرة عدد الومضات التانية رقم العطل (E).",
+   "steps": [
+    "عدّ الومضات الأولى — ده رقم F.",
+    "استنى وقفة قصيرة (ثانية أو ثانيتين).",
+    "عدّ الومضات التانية — ده رقم E، وبكده تعرف الكود (٣ ومضات ووقفة و٢ = F3E2).",
+    "دوّر على الكود عندنا، ولو مش موجود اطلب صيانة من Whirlpool وقول لهم الكود."
+   ],
+   "src": "Whirlpool (أمريكا) — مكتبة الدعم الرسمي: Clean Light Flashing - Dishwasher",
+   "url": "https://producthelp.whirlpool.com/Dishwashers/Dishwasher/Error_Code_or_Flashing_Lights/Beeping%2F%2FFlashing/Clean_Light_Flashing_-_Dishwasher",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "5972eca364",
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Whirlpool",
+   "sym": "لمبة Sanitize بتومض في غسالة أطباق Whirlpool: حرارة التعقيم مش وصلت",
+   "cause": "ويرلبول بتقول لمبة التعقيم بتومض لما الغسالة تلاقي إن حرارة التعقيم المطلوبة مش وصلت — يعني الأطباق مش متعقّمة.",
+   "steps": [
+    "شغّل صنبور المية السخنة حوالي ٣٠ ثانية قبل ما تبدأ.",
+    "اتأكد إن حرارة المية السخنة ٤٩ درجة مئوية (١٢٠ فهرنهايت) على الأقل زي ما الدليل بيقول.",
+    "لو الباب اتفتح أو الكهربا اتقطعت أثناء الدورة، شغّل الدورة تاني من غير ما تفتح الباب."
+   ],
+   "src": "Whirlpool (أمريكا) — مكتبة الدعم الرسمي: Sanitize Light Flashing - Dishwasher",
+   "url": "https://producthelp.whirlpool.com/Dishwashers/Dishwasher/Error_Code_or_Flashing_Lights/Beeping%2F%2FFlashing/Sanitize_Light_Flashing_-_Dishwasher",
+   "level": "1 - الشركة المصنعة"
   }
  ]
 }

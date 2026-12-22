@@ -18920,5 +18920,33 @@
    "Connect it again and switch it on.",
    "If the code comes back, book a service visit with Electrolux."
   ]
+ },
+ "b74ee94af1": {
+  "sym": "All cycle and option lights flashing on a Whirlpool dishwasher: the door is open",
+  "cause": "Whirlpool says this flashing means the cycle is suspended: the door was opened during a running cycle.",
+  "steps": [
+   "Close the door firmly until the latch clicks.",
+   "The lights stop flashing once the door is shut, and the cycle carries on after a short delay.",
+   "If the lights keep flashing with the door shut, book service with Whirlpool."
+  ]
+ },
+ "4faf126bd0": {
+  "sym": "Clean light flashing on a Whirlpool dishwasher: the machine is spelling out the code",
+  "cause": "Whirlpool says the flashing Clean light is usually a code being communicated: their dishwashers use a two-part flash sequence, first set for the F number, pause, second set for the E number.",
+  "steps": [
+   "Count the first set of flashes: that is the F number.",
+   "Watch for the short pause of one or two seconds.",
+   "Count the second set: that is the E number, which gives the code (three flashes, pause, two flashes means F3E2).",
+   "Look that code up here, and if it is not one of ours, book service with Whirlpool and give them the code."
+  ]
+ },
+ "5972eca364": {
+  "sym": "Sanitize light flashing on a Whirlpool dishwasher: the sanitize temperature was not reached",
+  "cause": "Whirlpool says the Sanitize light flashes when the dishwasher detects that the temperature needed for sanitizing was not met, which means the dishes were not sanitized.",
+  "steps": [
+   "Run the hot water tap for about 30 seconds before starting, so hot water reaches the dishwasher.",
+   "Check that your hot water is at least 49 degrees C (120 F) as the owner's manual states.",
+   "If the door was opened or the power was interrupted during the cycle, run the cycle again without opening the door."
+  ]
  }
 }

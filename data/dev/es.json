@@ -18918,5 +18918,33 @@
    "Vuelva a conectarlo y enciéndalo.",
    "Si el código vuelve, pida una visita de servicio técnico a Electrolux."
   ]
+ },
+ "b74ee94af1": {
+  "sym": "Todas las luces de programas parpadean en la lavadora de platos Whirlpool: la puerta está abierta",
+  "cause": "Whirlpool dice que este parpadeo significa que el ciclo está suspendido: se abrió la puerta durante un ciclo en marcha.",
+  "steps": [
+   "Cierre la puerta con firmeza hasta que el pestillo haga clic.",
+   "Las luces dejan de parpadear al cerrar la puerta y el ciclo continúa tras una pausa corta.",
+   "Si las luces siguen parpadeando con la puerta cerrada, pida servicio técnico a Whirlpool."
+  ]
+ },
+ "4faf126bd0": {
+  "sym": "La luz Clean parpadea en la lavadora de platos Whirlpool: la máquina está dictando el código",
+  "cause": "Whirlpool dice que la luz Clean parpadeando suele ser un código: sus lavavajillas usan una secuencia de dos partes, el primer grupo es el número F, pausa, y el segundo grupo es el número E.",
+  "steps": [
+   "Cuente el primer grupo de destellos: es el número F.",
+   "Espere la pausa corta de uno o dos segundos.",
+   "Cuente el segundo grupo: es el número E, que da el código (tres destellos, pausa, dos destellos significa F3E2).",
+   "Busque ese código aquí y, si no es uno de los nuestros, pida servicio técnico a Whirlpool y dele el código."
+  ]
+ },
+ "5972eca364": {
+  "sym": "La luz Sanitize parpadea en la lavadora de platos Whirlpool: no se alcanzó la temperatura de desinfección",
+  "cause": "Whirlpool dice que la luz Sanitize parpadea cuando el lavavajillas detecta que no se alcanzó la temperatura necesaria para desinfectar, es decir que los platos no se desinfectaron.",
+  "steps": [
+   "Deje correr el agua caliente unos 30 segundos antes de empezar.",
+   "Compruebe que su agua caliente esté al menos a 49 grados C (120 F), como indica el manual.",
+   "Si se abrió la puerta o se interrumpió la corriente durante el ciclo, repita el ciclo sin abrir la puerta."
+  ]
  }
 }

@@ -18920,5 +18920,33 @@
    "Tekrar bağlayın ve açın.",
    "Kod geri gelirse Electrolux'ten servis randevusu isteyin."
   ]
+ },
+ "b74ee94af1": {
+  "sym": "Whirlpool bulaşık makinesinde tüm program ışıkları yanıp sönüyor: kapı açık",
+  "cause": "Whirlpool, bu yanıp sönmenin programın askıya alındığı anlamına geldiğini söylüyor: çalışan program sırasında kapı açılmış.",
+  "steps": [
+   "Kapıyı kilit sesi duyulana kadar sıkıca kapatın.",
+   "Kapı kapanınca ışıklar susar ve program kısa bir gecikmeyle devam eder.",
+   "Kapı kapalıyken ışıklar yanıp sönmeye devam ederse Whirlpool servisini arayın."
+  ]
+ },
+ "4faf126bd0": {
+  "sym": "Whirlpool bulaşık makinesinde Clean ışığı yanıp sönüyor: makine kodu söylüyor",
+  "cause": "Whirlpool, yanıp sönen Clean ışığının genellikle bir kod olduğunu söylüyor: makineler iki aşamalı yanıp söner, ilk grup F numarası, duraklama, ikinci grup E numarası.",
+  "steps": [
+   "İlk yanıp sönme grubunu sayın: F numarasıdır.",
+   "Bir iki saniyelik kısa duraklamayı bekleyin.",
+   "İkinci grubu sayın: E numarasıdır ve kodu verir (üç yanıp sönme, duraklama, iki yanıp sönme F3E2 demektir).",
+   "Bu kodu burada arayın; bizde yoksa Whirlpool servisini arayın ve kodu söyleyin."
+  ]
+ },
+ "5972eca364": {
+  "sym": "Whirlpool bulaşık makinesinde Sanitize ışığı yanıp sönüyor: dezenfeksiyon sıcaklığına ulaşılmadı",
+  "cause": "Whirlpool, Sanitize ışığının, makine dezenfeksiyon için gereken sıcaklığa ulaşılmadığını algıladığında yanıp söndüğünü, yani bulaşıkların dezenfekte edilmediğini söylüyor.",
+  "steps": [
+   "Başlatmadan önce sıcak suyu yaklaşık 30 saniye akıtın.",
+   "Kılavuzda yazdığı gibi sıcak suyun en az 49 derece C (120 F) olduğunu kontrol edin.",
+   "Program sırasında kapı açıldıysa veya elektrik kesildiyse, kapıyı açmadan programı yeniden çalıştırın."
+  ]
  }
 }
