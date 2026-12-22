@@ -1,0 +1,1250 @@
+[
+ {
+  "lang": "ar",
+  "dev": "مكنسة كهربائية",
+  "name": "مكنسة كهربائية",
+  "slug": "مكنسة-كهربائية",
+  "rows": 11,
+  "brands": 2
+ },
+ {
+  "lang": "ar",
+  "dev": "قلاية هوائية",
+  "name": "قلاية هوائية",
+  "slug": "قلاية-هوائية",
+  "rows": 12,
+  "brands": 2
+ },
+ {
+  "lang": "ar",
+  "dev": "مكواة بخار",
+  "name": "مكواة بخار",
+  "slug": "مكواة-بخار",
+  "rows": 12,
+  "brands": 1
+ },
+ {
+  "lang": "ar",
+  "dev": "منقّي هواء",
+  "name": "منقّي هواء",
+  "slug": "منق-ي-هواء",
+  "rows": 12,
+  "brands": 1
+ },
+ {
+  "lang": "ar",
+  "dev": "تلفزيون",
+  "name": "تلفزيون",
+  "slug": "تلفزيون",
+  "rows": 13,
+  "brands": 2
+ },
+ {
+  "lang": "ar",
+  "dev": "غلاية مية",
+  "name": "غلاية مية",
+  "slug": "غلاية-مية",
+  "rows": 12,
+  "brands": 3
+ },
+ {
+  "lang": "ar",
+  "dev": "ماكينة إسبريسو",
+  "name": "ماكينة إسبريسو",
+  "slug": "ماكينة-إسبريسو",
+  "rows": 11,
+  "brands": 1
+ },
+ {
+  "lang": "ar",
+  "dev": "توتستر",
+  "name": "توتستر",
+  "slug": "توتستر",
+  "rows": 10,
+  "brands": 2
+ },
+ {
+  "lang": "ar",
+  "dev": "مكبس بخار",
+  "name": "مكبس بخار",
+  "slug": "مكبس-بخار",
+  "rows": 10,
+  "brands": 2
+ },
+ {
+  "lang": "ar",
+  "dev": "ماكينة خياطة",
+  "name": "ماكينة خياطة",
+  "slug": "ماكينة-خياطة",
+  "rows": 11,
+  "brands": 2
+ },
+ {
+  "lang": "ar",
+  "dev": "مكنسة روبوت",
+  "name": "مكنسة روبوت",
+  "slug": "مكنسة-روبوت",
+  "rows": 15,
+  "brands": 2
+ },
+ {
+  "lang": "ar",
+  "dev": "ميكروويف",
+  "name": "ميكروويف",
+  "slug": "ميكروويف",
+  "rows": 44,
+  "brands": 5
+ },
+ {
+  "lang": "ar",
+  "dev": "فرن بلت إن",
+  "name": "فرن بلت إن",
+  "slug": "فرن-بلت-إن",
+  "rows": 14,
+  "brands": 4
+ },
+ {
+  "lang": "ar",
+  "dev": "سخان مياه كهربائي",
+  "name": "سخان مياه كهربائي",
+  "slug": "سخان-مياه-كهربائي",
+  "rows": 22,
+  "brands": 3
+ },
+ {
+  "lang": "ar",
+  "dev": "موزّع مياه",
+  "name": "موزّع مياه",
+  "slug": "موز-ع-مياه",
+  "rows": 10,
+  "brands": 2
+ },
+ {
+  "lang": "ar",
+  "dev": "مجفّف هواء",
+  "name": "مجفّف هواء",
+  "slug": "مجف-ف-هواء",
+  "rows": 12,
+  "brands": 5
+ },
+ {
+  "lang": "ar",
+  "dev": "مروحة سقف",
+  "name": "مروحة سقف",
+  "slug": "مروحة-سقف",
+  "rows": 10,
+  "brands": 2
+ },
+ {
+  "lang": "ar",
+  "dev": "غسالة",
+  "name": "غسالة",
+  "slug": "غسالة",
+  "rows": 347,
+  "brands": 29
+ },
+ {
+  "lang": "ar",
+  "dev": "غسالة أطباق",
+  "name": "غسالة أطباق",
+  "slug": "غسالة-أطباق",
+  "rows": 519,
+  "brands": 37
+ },
+ {
+  "lang": "ar",
+  "dev": "ثلاجة",
+  "name": "ثلاجة",
+  "slug": "ثلاجة",
+  "rows": 130,
+  "brands": 16
+ },
+ {
+  "lang": "ar",
+  "dev": "مجفف ملابس",
+  "name": "مجفف ملابس",
+  "slug": "مجفف-ملابس",
+  "rows": 88,
+  "brands": 7
+ },
+ {
+  "lang": "ar",
+  "dev": "تكييف",
+  "name": "تكييف",
+  "slug": "تكييف",
+  "rows": 41,
+  "brands": 4
+ },
+ {
+  "lang": "ar",
+  "dev": "بوتاجاز",
+  "name": "بوتاجاز",
+  "slug": "بوتاجاز",
+  "rows": 12,
+  "brands": 2
+ },
+ {
+  "lang": "ar",
+  "dev": "ديب فريزر",
+  "name": "ديب فريزر",
+  "slug": "ديب-فريزر",
+  "rows": 13,
+  "brands": 2
+ },
+ {
+  "lang": "ar",
+  "dev": "فرن",
+  "name": "فرن",
+  "slug": "فرن",
+  "rows": 101,
+  "brands": 3
+ },
+ {
+  "lang": "ar",
+  "dev": "تكييف سبليت",
+  "name": "تكييف سبليت",
+  "slug": "تكييف-سبليت",
+  "rows": 337,
+  "brands": 17
+ },
+ {
+  "lang": "en",
+  "dev": "مكنسة كهربائية",
+  "name": "vacuum cleaner",
+  "slug": "vacuum-cleaner",
+  "rows": 11,
+  "brands": 2
+ },
+ {
+  "lang": "en",
+  "dev": "قلاية هوائية",
+  "name": "air fryer",
+  "slug": "air-fryer",
+  "rows": 12,
+  "brands": 2
+ },
+ {
+  "lang": "en",
+  "dev": "مكواة بخار",
+  "name": "steam iron",
+  "slug": "steam-iron",
+  "rows": 12,
+  "brands": 1
+ },
+ {
+  "lang": "en",
+  "dev": "منقّي هواء",
+  "name": "air purifier",
+  "slug": "air-purifier",
+  "rows": 12,
+  "brands": 1
+ },
+ {
+  "lang": "en",
+  "dev": "تلفزيون",
+  "name": "tV",
+  "slug": "tv",
+  "rows": 13,
+  "brands": 2
+ },
+ {
+  "lang": "en",
+  "dev": "غلاية مية",
+  "name": "kettle",
+  "slug": "electric-kettle",
+  "rows": 12,
+  "brands": 3
+ },
+ {
+  "lang": "en",
+  "dev": "ماكينة إسبريسو",
+  "name": "espresso machine",
+  "slug": "espresso-machine",
+  "rows": 11,
+  "brands": 1
+ },
+ {
+  "lang": "en",
+  "dev": "توتستر",
+  "name": "toaster",
+  "slug": "toaster",
+  "rows": 10,
+  "brands": 2
+ },
+ {
+  "lang": "en",
+  "dev": "مكبس بخار",
+  "name": "garment steamer",
+  "slug": "garment-steamer",
+  "rows": 10,
+  "brands": 2
+ },
+ {
+  "lang": "en",
+  "dev": "ماكينة خياطة",
+  "name": "sewing machine",
+  "slug": "sewing-machine",
+  "rows": 11,
+  "brands": 2
+ },
+ {
+  "lang": "en",
+  "dev": "مكنسة روبوت",
+  "name": "robot vacuum",
+  "slug": "robot-vacuum",
+  "rows": 15,
+  "brands": 2
+ },
+ {
+  "lang": "en",
+  "dev": "ميكروويف",
+  "name": "microwave",
+  "slug": "microwave",
+  "rows": 44,
+  "brands": 5
+ },
+ {
+  "lang": "en",
+  "dev": "فرن بلت إن",
+  "name": "built-in oven",
+  "slug": "built-in-oven",
+  "rows": 14,
+  "brands": 4
+ },
+ {
+  "lang": "en",
+  "dev": "سخان مياه كهربائي",
+  "name": "electric water heater",
+  "slug": "electric-water-heater",
+  "rows": 22,
+  "brands": 3
+ },
+ {
+  "lang": "en",
+  "dev": "موزّع مياه",
+  "name": "water dispenser",
+  "slug": "water-dispenser",
+  "rows": 10,
+  "brands": 2
+ },
+ {
+  "lang": "en",
+  "dev": "مجفّف هواء",
+  "name": "dehumidifier",
+  "slug": "dehumidifier",
+  "rows": 12,
+  "brands": 5
+ },
+ {
+  "lang": "en",
+  "dev": "مروحة سقف",
+  "name": "ceiling fan",
+  "slug": "ceiling-fan",
+  "rows": 10,
+  "brands": 2
+ },
+ {
+  "lang": "en",
+  "dev": "غسالة",
+  "name": "washing machine",
+  "slug": "washing-machine",
+  "rows": 347,
+  "brands": 29
+ },
+ {
+  "lang": "en",
+  "dev": "غسالة أطباق",
+  "name": "dishwasher",
+  "slug": "dishwasher",
+  "rows": 519,
+  "brands": 37
+ },
+ {
+  "lang": "en",
+  "dev": "ثلاجة",
+  "name": "refrigerator",
+  "slug": "refrigerator",
+  "rows": 130,
+  "brands": 16
+ },
+ {
+  "lang": "en",
+  "dev": "مجفف ملابس",
+  "name": "tumble dryer",
+  "slug": "tumble-dryer",
+  "rows": 88,
+  "brands": 7
+ },
+ {
+  "lang": "en",
+  "dev": "تكييف",
+  "name": "air conditioner",
+  "slug": "air-conditioner",
+  "rows": 41,
+  "brands": 4
+ },
+ {
+  "lang": "en",
+  "dev": "بوتاجاز",
+  "name": "gas cooker",
+  "slug": "gas-cooker",
+  "rows": 12,
+  "brands": 2
+ },
+ {
+  "lang": "en",
+  "dev": "ديب فريزر",
+  "name": "chest freezer",
+  "slug": "chest-freezer",
+  "rows": 13,
+  "brands": 2
+ },
+ {
+  "lang": "en",
+  "dev": "فرن",
+  "name": "oven",
+  "slug": "oven",
+  "rows": 101,
+  "brands": 3
+ },
+ {
+  "lang": "en",
+  "dev": "تكييف سبليت",
+  "name": "split air conditioning",
+  "slug": "split-air-conditioner",
+  "rows": 337,
+  "brands": 17
+ },
+ {
+  "lang": "es",
+  "dev": "مكنسة كهربائية",
+  "name": "Aspirador",
+  "slug": "vacuum-cleaner",
+  "rows": 11,
+  "brands": 2
+ },
+ {
+  "lang": "es",
+  "dev": "قلاية هوائية",
+  "name": "Freidora",
+  "slug": "air-fryer",
+  "rows": 12,
+  "brands": 2
+ },
+ {
+  "lang": "es",
+  "dev": "مكواة بخار",
+  "name": "Plancha de vapor",
+  "slug": "steam-iron",
+  "rows": 12,
+  "brands": 1
+ },
+ {
+  "lang": "es",
+  "dev": "منقّي هواء",
+  "name": "Purificador de aire",
+  "slug": "air-purifier",
+  "rows": 12,
+  "brands": 1
+ },
+ {
+  "lang": "es",
+  "dev": "تلفزيون",
+  "name": "Televisor",
+  "slug": "tv",
+  "rows": 13,
+  "brands": 2
+ },
+ {
+  "lang": "es",
+  "dev": "غلاية مية",
+  "name": "Hervidor",
+  "slug": "electric-kettle",
+  "rows": 12,
+  "brands": 3
+ },
+ {
+  "lang": "es",
+  "dev": "ماكينة إسبريسو",
+  "name": "Cafetera espresso",
+  "slug": "espresso-machine",
+  "rows": 11,
+  "brands": 1
+ },
+ {
+  "lang": "es",
+  "dev": "توتستر",
+  "name": "Tostadora",
+  "slug": "toaster",
+  "rows": 10,
+  "brands": 2
+ },
+ {
+  "lang": "es",
+  "dev": "مكبس بخار",
+  "name": "Vaporizador de ropa",
+  "slug": "garment-steamer",
+  "rows": 10,
+  "brands": 2
+ },
+ {
+  "lang": "es",
+  "dev": "ماكينة خياطة",
+  "name": "Máquina de coser",
+  "slug": "sewing-machine",
+  "rows": 11,
+  "brands": 2
+ },
+ {
+  "lang": "es",
+  "dev": "مكنسة روبوت",
+  "name": "robot aspirador",
+  "slug": "robot-vacuum",
+  "rows": 15,
+  "brands": 2
+ },
+ {
+  "lang": "es",
+  "dev": "ميكروويف",
+  "name": "Microondas",
+  "slug": "microwave",
+  "rows": 44,
+  "brands": 5
+ },
+ {
+  "lang": "es",
+  "dev": "فرن بلت إن",
+  "name": "Horno integrable",
+  "slug": "built-in-oven",
+  "rows": 14,
+  "brands": 4
+ },
+ {
+  "lang": "es",
+  "dev": "سخان مياه كهربائي",
+  "name": "Termo eléctrico",
+  "slug": "electric-water-heater",
+  "rows": 22,
+  "brands": 3
+ },
+ {
+  "lang": "es",
+  "dev": "موزّع مياه",
+  "name": "Dispensador de agua",
+  "slug": "water-dispenser",
+  "rows": 10,
+  "brands": 2
+ },
+ {
+  "lang": "es",
+  "dev": "مجفّف هواء",
+  "name": "Deshumidificador",
+  "slug": "dehumidifier",
+  "rows": 12,
+  "brands": 5
+ },
+ {
+  "lang": "es",
+  "dev": "مروحة سقف",
+  "name": "Ventilador de techo",
+  "slug": "ceiling-fan",
+  "rows": 10,
+  "brands": 2
+ },
+ {
+  "lang": "es",
+  "dev": "غسالة",
+  "name": "Lavadora",
+  "slug": "washing-machine",
+  "rows": 347,
+  "brands": 29
+ },
+ {
+  "lang": "es",
+  "dev": "غسالة أطباق",
+  "name": "Lavavajillas",
+  "slug": "dishwasher",
+  "rows": 519,
+  "brands": 37
+ },
+ {
+  "lang": "es",
+  "dev": "ثلاجة",
+  "name": "Frigorífico",
+  "slug": "refrigerator",
+  "rows": 130,
+  "brands": 16
+ },
+ {
+  "lang": "es",
+  "dev": "مجفف ملابس",
+  "name": "Secadora",
+  "slug": "tumble-dryer",
+  "rows": 88,
+  "brands": 7
+ },
+ {
+  "lang": "es",
+  "dev": "تكييف",
+  "name": "Aire acondicionado",
+  "slug": "air-conditioner",
+  "rows": 41,
+  "brands": 4
+ },
+ {
+  "lang": "es",
+  "dev": "بوتاجاز",
+  "name": "Cocina de gas",
+  "slug": "gas-cooker",
+  "rows": 12,
+  "brands": 2
+ },
+ {
+  "lang": "es",
+  "dev": "ديب فريزر",
+  "name": "Arcón congelador",
+  "slug": "chest-freezer",
+  "rows": 13,
+  "brands": 2
+ },
+ {
+  "lang": "es",
+  "dev": "فرن",
+  "name": "oven",
+  "slug": "oven",
+  "rows": 101,
+  "brands": 3
+ },
+ {
+  "lang": "es",
+  "dev": "تكييف سبليت",
+  "name": "split air conditioner",
+  "slug": "split-air-conditioner",
+  "rows": 337,
+  "brands": 17
+ },
+ {
+  "lang": "tr",
+  "dev": "مكنسة كهربائية",
+  "name": "Süpürge",
+  "slug": "vacuum-cleaner",
+  "rows": 11,
+  "brands": 2
+ },
+ {
+  "lang": "tr",
+  "dev": "قلاية هوائية",
+  "name": "Fritöz",
+  "slug": "air-fryer",
+  "rows": 12,
+  "brands": 2
+ },
+ {
+  "lang": "tr",
+  "dev": "مكواة بخار",
+  "name": "Buharlı ütü",
+  "slug": "steam-iron",
+  "rows": 12,
+  "brands": 1
+ },
+ {
+  "lang": "tr",
+  "dev": "منقّي هواء",
+  "name": "Hava temizleyici",
+  "slug": "air-purifier",
+  "rows": 12,
+  "brands": 1
+ },
+ {
+  "lang": "tr",
+  "dev": "تلفزيون",
+  "name": "Televizyon",
+  "slug": "tv",
+  "rows": 13,
+  "brands": 2
+ },
+ {
+  "lang": "tr",
+  "dev": "غلاية مية",
+  "name": "Su ısıtıcısı",
+  "slug": "electric-kettle",
+  "rows": 12,
+  "brands": 3
+ },
+ {
+  "lang": "tr",
+  "dev": "ماكينة إسبريسو",
+  "name": "Espresso makinesi",
+  "slug": "espresso-machine",
+  "rows": 11,
+  "brands": 1
+ },
+ {
+  "lang": "tr",
+  "dev": "توتستر",
+  "name": "Tost makinesi",
+  "slug": "toaster",
+  "rows": 10,
+  "brands": 2
+ },
+ {
+  "lang": "tr",
+  "dev": "مكبس بخار",
+  "name": "Buharlı ütü makinesi",
+  "slug": "garment-steamer",
+  "rows": 10,
+  "brands": 2
+ },
+ {
+  "lang": "tr",
+  "dev": "ماكينة خياطة",
+  "name": "Dikiş makinesi",
+  "slug": "sewing-machine",
+  "rows": 11,
+  "brands": 2
+ },
+ {
+  "lang": "tr",
+  "dev": "مكنسة روبوت",
+  "name": "robot süpürge",
+  "slug": "robot-vacuum",
+  "rows": 15,
+  "brands": 2
+ },
+ {
+  "lang": "tr",
+  "dev": "ميكروويف",
+  "name": "Mikrodalga fırın",
+  "slug": "microwave",
+  "rows": 44,
+  "brands": 5
+ },
+ {
+  "lang": "tr",
+  "dev": "فرن بلت إن",
+  "name": "Ankastre fırın",
+  "slug": "built-in-oven",
+  "rows": 14,
+  "brands": 4
+ },
+ {
+  "lang": "tr",
+  "dev": "سخان مياه كهربائي",
+  "name": "Elektrikli su ısıtıcısı (termosifon)",
+  "slug": "electric-water-heater",
+  "rows": 22,
+  "brands": 3
+ },
+ {
+  "lang": "tr",
+  "dev": "موزّع مياه",
+  "name": "Su sebili",
+  "slug": "water-dispenser",
+  "rows": 10,
+  "brands": 2
+ },
+ {
+  "lang": "tr",
+  "dev": "مجفّف هواء",
+  "name": "Nem alma cihazı",
+  "slug": "dehumidifier",
+  "rows": 12,
+  "brands": 5
+ },
+ {
+  "lang": "tr",
+  "dev": "مروحة سقف",
+  "name": "Tavan vantilatörü",
+  "slug": "ceiling-fan",
+  "rows": 10,
+  "brands": 2
+ },
+ {
+  "lang": "tr",
+  "dev": "غسالة",
+  "name": "Çamaşır makinesi",
+  "slug": "washing-machine",
+  "rows": 347,
+  "brands": 29
+ },
+ {
+  "lang": "tr",
+  "dev": "غسالة أطباق",
+  "name": "Bulaşık makinesi",
+  "slug": "dishwasher",
+  "rows": 519,
+  "brands": 37
+ },
+ {
+  "lang": "tr",
+  "dev": "ثلاجة",
+  "name": "Buzdolabı",
+  "slug": "refrigerator",
+  "rows": 130,
+  "brands": 16
+ },
+ {
+  "lang": "tr",
+  "dev": "مجفف ملابس",
+  "name": "Kurutma makinesi",
+  "slug": "tumble-dryer",
+  "rows": 88,
+  "brands": 7
+ },
+ {
+  "lang": "tr",
+  "dev": "تكييف",
+  "name": "Klima",
+  "slug": "air-conditioner",
+  "rows": 41,
+  "brands": 4
+ },
+ {
+  "lang": "tr",
+  "dev": "بوتاجاز",
+  "name": "Gazlı ocak",
+  "slug": "gas-cooker",
+  "rows": 12,
+  "brands": 2
+ },
+ {
+  "lang": "tr",
+  "dev": "ديب فريزر",
+  "name": "Sandık dondurucu",
+  "slug": "chest-freezer",
+  "rows": 13,
+  "brands": 2
+ },
+ {
+  "lang": "tr",
+  "dev": "فرن",
+  "name": "Fırın",
+  "slug": "oven",
+  "rows": 101,
+  "brands": 3
+ },
+ {
+  "lang": "tr",
+  "dev": "تكييف سبليت",
+  "name": "Split klima",
+  "slug": "split-air-conditioner",
+  "rows": 337,
+  "brands": 17
+ },
+ {
+  "lang": "ur",
+  "dev": "مكنسة كهربائية",
+  "name": "ویکیوم کلینر",
+  "slug": "vacuum-cleaner",
+  "rows": 11,
+  "brands": 2
+ },
+ {
+  "lang": "ur",
+  "dev": "قلاية هوائية",
+  "name": "ایئر فریئر",
+  "slug": "air-fryer",
+  "rows": 12,
+  "brands": 2
+ },
+ {
+  "lang": "ur",
+  "dev": "مكواة بخار",
+  "name": "بھاپ آئرن",
+  "slug": "steam-iron",
+  "rows": 12,
+  "brands": 1
+ },
+ {
+  "lang": "ur",
+  "dev": "منقّي هواء",
+  "name": "ہوا صاف کرنے والا",
+  "slug": "air-purifier",
+  "rows": 12,
+  "brands": 1
+ },
+ {
+  "lang": "ur",
+  "dev": "تلفزيون",
+  "name": "TV",
+  "slug": "tv",
+  "rows": 13,
+  "brands": 2
+ },
+ {
+  "lang": "ur",
+  "dev": "غلاية مية",
+  "name": "واٹر کیتلی",
+  "slug": "electric-kettle",
+  "rows": 12,
+  "brands": 3
+ },
+ {
+  "lang": "ur",
+  "dev": "ماكينة إسبريسو",
+  "name": "ایسپریسو مشین",
+  "slug": "espresso-machine",
+  "rows": 11,
+  "brands": 1
+ },
+ {
+  "lang": "ur",
+  "dev": "توتستر",
+  "name": "ٹوسٹر",
+  "slug": "toaster",
+  "rows": 10,
+  "brands": 2
+ },
+ {
+  "lang": "ur",
+  "dev": "مكبس بخار",
+  "name": "سٹیم پریس",
+  "slug": "garment-steamer",
+  "rows": 10,
+  "brands": 2
+ },
+ {
+  "lang": "ur",
+  "dev": "ماكينة خياطة",
+  "name": "سلائی مشین",
+  "slug": "sewing-machine",
+  "rows": 11,
+  "brands": 2
+ },
+ {
+  "lang": "ur",
+  "dev": "مكنسة روبوت",
+  "name": "روبوٹ ویکیوم",
+  "slug": "robot-vacuum",
+  "rows": 15,
+  "brands": 2
+ },
+ {
+  "lang": "ur",
+  "dev": "ميكروويف",
+  "name": "مائیکرو ویو",
+  "slug": "microwave",
+  "rows": 44,
+  "brands": 5
+ },
+ {
+  "lang": "ur",
+  "dev": "فرن بلت إن",
+  "name": "بلٹ ان اوون",
+  "slug": "built-in-oven",
+  "rows": 14,
+  "brands": 4
+ },
+ {
+  "lang": "ur",
+  "dev": "سخان مياه كهربائي",
+  "name": "الیکٹرک واٹر ہیٹر",
+  "slug": "electric-water-heater",
+  "rows": 22,
+  "brands": 3
+ },
+ {
+  "lang": "ur",
+  "dev": "موزّع مياه",
+  "name": "واٹر ڈسپنسر",
+  "slug": "water-dispenser",
+  "rows": 10,
+  "brands": 2
+ },
+ {
+  "lang": "ur",
+  "dev": "مجفّف هواء",
+  "name": "ایئر ڈرائر",
+  "slug": "dehumidifier",
+  "rows": 12,
+  "brands": 5
+ },
+ {
+  "lang": "ur",
+  "dev": "مروحة سقف",
+  "name": "چھت کا پنکھا",
+  "slug": "ceiling-fan",
+  "rows": 10,
+  "brands": 2
+ },
+ {
+  "lang": "ur",
+  "dev": "غسالة",
+  "name": "واشنگ مشین",
+  "slug": "washing-machine",
+  "rows": 347,
+  "brands": 29
+ },
+ {
+  "lang": "ur",
+  "dev": "غسالة أطباق",
+  "name": "ڈش واشر",
+  "slug": "dishwasher",
+  "rows": 519,
+  "brands": 37
+ },
+ {
+  "lang": "ur",
+  "dev": "ثلاجة",
+  "name": "فریج",
+  "slug": "refrigerator",
+  "rows": 130,
+  "brands": 16
+ },
+ {
+  "lang": "ur",
+  "dev": "مجفف ملابس",
+  "name": "ٹمبل ڈرائر",
+  "slug": "tumble-dryer",
+  "rows": 88,
+  "brands": 7
+ },
+ {
+  "lang": "ur",
+  "dev": "تكييف",
+  "name": "ایئر کنڈیشنر",
+  "slug": "air-conditioner",
+  "rows": 41,
+  "brands": 4
+ },
+ {
+  "lang": "ur",
+  "dev": "بوتاجاز",
+  "name": "گیس چولھا",
+  "slug": "gas-cooker",
+  "rows": 12,
+  "brands": 2
+ },
+ {
+  "lang": "ur",
+  "dev": "ديب فريزر",
+  "name": "چیسٹ فریزر",
+  "slug": "chest-freezer",
+  "rows": 13,
+  "brands": 2
+ },
+ {
+  "lang": "ur",
+  "dev": "فرن",
+  "name": "oven",
+  "slug": "oven",
+  "rows": 101,
+  "brands": 3
+ },
+ {
+  "lang": "ur",
+  "dev": "تكييف سبليت",
+  "name": "split air conditioner",
+  "slug": "split-air-conditioner",
+  "rows": 337,
+  "brands": 17
+ },
+ {
+  "lang": "hi",
+  "dev": "مكنسة كهربائية",
+  "name": "वैक्यूम क्लीनर",
+  "slug": "vacuum-cleaner",
+  "rows": 11,
+  "brands": 2
+ },
+ {
+  "lang": "hi",
+  "dev": "قلاية هوائية",
+  "name": "एयर फ्रायर",
+  "slug": "air-fryer",
+  "rows": 12,
+  "brands": 2
+ },
+ {
+  "lang": "hi",
+  "dev": "مكواة بخار",
+  "name": "स्टीम आयरन",
+  "slug": "steam-iron",
+  "rows": 12,
+  "brands": 1
+ },
+ {
+  "lang": "hi",
+  "dev": "منقّي هواء",
+  "name": "एयर प्यूरीफायर",
+  "slug": "air-purifier",
+  "rows": 12,
+  "brands": 1
+ },
+ {
+  "lang": "hi",
+  "dev": "تلفزيون",
+  "name": "टीवी",
+  "slug": "tv",
+  "rows": 13,
+  "brands": 2
+ },
+ {
+  "lang": "hi",
+  "dev": "غلاية مية",
+  "name": "पानी की केतली",
+  "slug": "electric-kettle",
+  "rows": 12,
+  "brands": 3
+ },
+ {
+  "lang": "hi",
+  "dev": "ماكينة إسبريسو",
+  "name": "एस्प्रेसो मशीन",
+  "slug": "espresso-machine",
+  "rows": 11,
+  "brands": 1
+ },
+ {
+  "lang": "hi",
+  "dev": "توتستر",
+  "name": "टोस्टर",
+  "slug": "toaster",
+  "rows": 10,
+  "brands": 2
+ },
+ {
+  "lang": "hi",
+  "dev": "مكبس بخار",
+  "name": "स्टीम प्रेस",
+  "slug": "garment-steamer",
+  "rows": 10,
+  "brands": 2
+ },
+ {
+  "lang": "hi",
+  "dev": "ماكينة خياطة",
+  "name": "सिलाई मशीन",
+  "slug": "sewing-machine",
+  "rows": 11,
+  "brands": 2
+ },
+ {
+  "lang": "hi",
+  "dev": "مكنسة روبوت",
+  "name": "रोबोट वैक्यूम",
+  "slug": "robot-vacuum",
+  "rows": 15,
+  "brands": 2
+ },
+ {
+  "lang": "hi",
+  "dev": "ميكروويف",
+  "name": "माइक्रोवेव",
+  "slug": "microwave",
+  "rows": 44,
+  "brands": 5
+ },
+ {
+  "lang": "hi",
+  "dev": "فرن بلت إن",
+  "name": "बिल्ट-इन ओवन",
+  "slug": "built-in-oven",
+  "rows": 14,
+  "brands": 4
+ },
+ {
+  "lang": "hi",
+  "dev": "سخان مياه كهربائي",
+  "name": "इलेक्ट्रिक वॉटर हीटर",
+  "slug": "electric-water-heater",
+  "rows": 22,
+  "brands": 3
+ },
+ {
+  "lang": "hi",
+  "dev": "موزّع مياه",
+  "name": "वॉटर डिस्पेंसर",
+  "slug": "water-dispenser",
+  "rows": 10,
+  "brands": 2
+ },
+ {
+  "lang": "hi",
+  "dev": "مجفّف هواء",
+  "name": "एयर ड्रायर",
+  "slug": "dehumidifier",
+  "rows": 12,
+  "brands": 5
+ },
+ {
+  "lang": "hi",
+  "dev": "مروحة سقف",
+  "name": "छत का पंखा",
+  "slug": "ceiling-fan",
+  "rows": 10,
+  "brands": 2
+ },
+ {
+  "lang": "hi",
+  "dev": "غسالة",
+  "name": "वॉशिंग मशीन",
+  "slug": "washing-machine",
+  "rows": 347,
+  "brands": 29
+ },
+ {
+  "lang": "hi",
+  "dev": "غسالة أطباق",
+  "name": "डिशवॉशर",
+  "slug": "dishwasher",
+  "rows": 519,
+  "brands": 37
+ },
+ {
+  "lang": "hi",
+  "dev": "ثلاجة",
+  "name": "फ्रिज",
+  "slug": "refrigerator",
+  "rows": 130,
+  "brands": 16
+ },
+ {
+  "lang": "hi",
+  "dev": "مجفف ملابس",
+  "name": "टम्बल ड्रायर",
+  "slug": "tumble-dryer",
+  "rows": 88,
+  "brands": 7
+ },
+ {
+  "lang": "hi",
+  "dev": "تكييف",
+  "name": "एयर कंडीशनर",
+  "slug": "air-conditioner",
+  "rows": 41,
+  "brands": 4
+ },
+ {
+  "lang": "hi",
+  "dev": "بوتاجاز",
+  "name": "गैस चूल्हा",
+  "slug": "gas-cooker",
+  "rows": 12,
+  "brands": 2
+ },
+ {
+  "lang": "hi",
+  "dev": "ديب فريزر",
+  "name": "चेस्ट फ्रीज़र",
+  "slug": "chest-freezer",
+  "rows": 13,
+  "brands": 2
+ },
+ {
+  "lang": "hi",
+  "dev": "فرن",
+  "name": "ओवन",
+  "slug": "oven",
+  "rows": 101,
+  "brands": 3
+ },
+ {
+  "lang": "hi",
+  "dev": "تكييف سبليت",
+  "name": "स्प्लिट एयर कंडीशनिंग",
+  "slug": "split-air-conditioner",
+  "rows": 337,
+  "brands": 17
+ }
+]
