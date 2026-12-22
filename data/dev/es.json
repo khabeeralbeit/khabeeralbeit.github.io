@@ -18602,5 +18602,180 @@
    "Vuelva a subir el interruptor y encienda el horno.",
    "Si el código vuelve, pida servicio técnico a Whirlpool: el ventilador o su cableado necesita un técnico."
   ]
+ },
+ "607065dddc": {
+  "sym": "Códigos F01, F02, F1, F1-2, F1-3, F1-H, F1-L, F2, F3-1, F3 E1 en el horno Whirlpool: problema en el sensor de temperatura del horno o el control",
+  "cause": "Whirlpool dice que puede haber un problema en el sensor de temperatura del horno o el control o en el cableado asociado.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague el horno desde el interruptor general durante un minuto completo.",
+   "Vuelva a subir el interruptor y encienda el horno.",
+   "Observe el horno un minuto; si el código no vuelve, el horno funciona.",
+   "Si el código vuelve, pida servicio técnico a Whirlpool: el sensor de temperatura del horno o el control necesita un técnico."
+  ]
+ },
+ "d9f83d277f": {
+  "sym": "Códigos F3 E3, F3 E2 en el horno Whirlpool: problema en el sensor de temperatura del horno o el sensor del cajón calientaplatos si el modelo lo tiene",
+  "cause": "Whirlpool dice que puede haber un problema en el sensor de temperatura del horno o el sensor del cajón calientaplatos si el modelo lo tiene o en el cableado asociado.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague el horno desde el interruptor general durante un minuto completo.",
+   "Vuelva a subir el interruptor y encienda el horno.",
+   "Observe el horno un minuto; si el código no vuelve, el horno funciona.",
+   "Si el código vuelve, pida servicio técnico a Whirlpool: el sensor o el sensor del cajón calientaplatos necesita un técnico."
+  ]
+ },
+ "7ee545fcc6": {
+  "sym": "Códigos F03, F04, F06, F1-7, F1-9, F1-E, F3, F6, F1 E1, F1 E2, F1 E5 en el horno Whirlpool: problema en el control del horno",
+  "cause": "Whirlpool dice que puede haber un problema en el control del horno o en el cableado asociado.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague el horno desde el interruptor general durante un minuto completo.",
+   "Vuelva a subir el interruptor y encienda el horno.",
+   "Observe el horno un minuto; si el código no vuelve, el horno funciona.",
+   "Si el código vuelve, pida servicio técnico a Whirlpool: el control del horno necesita un técnico."
+  ]
+ },
+ "fd71c89354": {
+  "sym": "Códigos F2 E1, F2 E2, F2 E3, F2 E4, F2 E5, F2 E6 en el horno Whirlpool: problema en la interfaz de usuario o el teclado, o el control",
+  "cause": "Whirlpool dice que puede haber un problema en la interfaz de usuario o el teclado, o el control o en el cableado asociado.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague el horno desde el interruptor general durante un minuto completo.",
+   "Vuelva a subir el interruptor y encienda el horno.",
+   "Observe el horno un minuto; si el código no vuelve, el horno funciona.",
+   "Si el código vuelve, pida servicio técnico a Whirlpool: la interfaz de usuario o el teclado, o el control necesita un técnico."
+  ]
+ },
+ "3def272028": {
+  "sym": "Códigos F1-8, F6 E5, F6 EA, F8 EA en el horno Whirlpool: problema en la interfaz de usuario",
+  "cause": "Whirlpool dice que puede haber un problema en la interfaz de usuario o en el cableado asociado.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague el horno desde el interruptor general durante un minuto completo.",
+   "Vuelva a subir el interruptor y encienda el horno.",
+   "Observe el horno un minuto; si el código no vuelve, el horno funciona.",
+   "Si el código vuelve, pida servicio técnico a Whirlpool: la interfaz de usuario necesita un técnico."
+  ]
+ },
+ "d90ef659f5": {
+  "sym": "Códigos F05, F5, F5 E0, F5 E2, F5 E3, F5 E7, F7 E1 en el horno Whirlpool: problema en el pestillo de la puerta o el interruptor de la puerta",
+  "cause": "Whirlpool dice que puede haber un problema en el pestillo de la puerta o el interruptor de la puerta o en el cableado asociado.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague el horno desde el interruptor general durante un minuto completo.",
+   "Vuelva a subir el interruptor y encienda el horno.",
+   "Observe el horno un minuto; si el código no vuelve, el horno funciona.",
+   "Si el código vuelve, pida servicio técnico a Whirlpool: el pestillo de la puerta o el interruptor de la puerta necesita un técnico."
+  ]
+ },
+ "26875915c2": {
+  "sym": "Códigos F1-A, F1-C, F9-1, F9-2, F9-3 en el horno Whirlpool: problema en el pestillo de la puerta del horno o el interruptor de bloqueo",
+  "cause": "Whirlpool dice que puede haber un problema en el pestillo de la puerta del horno o el interruptor de bloqueo o en el cableado asociado.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague el horno desde el interruptor general durante un minuto completo.",
+   "Vuelva a subir el interruptor y encienda el horno.",
+   "Observe el horno un minuto; si el código no vuelve, el horno funciona.",
+   "Si el código vuelve, pida servicio técnico a Whirlpool: el pestillo de la puerta del horno o el interruptor de bloqueo necesita un técnico."
+  ]
+ },
+ "b4f5c24f1a": {
+  "sym": "Códigos F1 E7, F1 E9, F6 E0, F6 E1, F6 E3, F6 E4 en el horno Whirlpool: problema en la placa de control del aparato o el gestor del aparato",
+  "cause": "Whirlpool dice que puede haber un problema en la placa de control del aparato o el gestor del aparato o en el cableado asociado.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague el horno desde el interruptor general durante un minuto completo.",
+   "Vuelva a subir el interruptor y encienda el horno.",
+   "Observe el horno un minuto; si el código no vuelve, el horno funciona.",
+   "Si el código vuelve, pida servicio técnico a Whirlpool: la placa de control del aparato o el gestor del aparato necesita un técnico."
+  ]
+ },
+ "74b7f1e82f": {
+  "sym": "Códigos F7 E5, F7 E6, F8 E2 en el horno Whirlpool: problema en el ventilador de refrigeración",
+  "cause": "Whirlpool dice que puede haber un problema en el ventilador de refrigeración o en el cableado asociado.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague el horno desde el interruptor general durante un minuto completo.",
+   "Vuelva a subir el interruptor y encienda el horno.",
+   "Observe el horno un minuto; si el código no vuelve, el horno funciona.",
+   "Si el código vuelve, pida servicio técnico a Whirlpool: el ventilador de refrigeración necesita un técnico."
+  ]
+ },
+ "1b2e336063": {
+  "sym": "Códigos F5 E5 en el horno Whirlpool: problema en las bisagras o la junta de la puerta",
+  "cause": "Whirlpool dice que puede haber un problema en las bisagras o la junta de la puerta o en el cableado asociado.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague el horno desde el interruptor general durante un minuto completo.",
+   "Vuelva a subir el interruptor y encienda el horno.",
+   "Observe el horno un minuto; si el código no vuelve, el horno funciona.",
+   "Si el código vuelve, pida servicio técnico a Whirlpool: las bisagras o la junta de la puerta necesita un técnico."
+  ]
+ },
+ "3e93e01fdd": {
+  "sym": "Códigos FEE6, FEE7 en el horno Whirlpool: problema en el elemento de horneado o el de gratinar",
+  "cause": "Whirlpool dice que puede haber un problema en el elemento de horneado o el de gratinar o en el cableado asociado.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague el horno desde el interruptor general durante un minuto completo.",
+   "Vuelva a subir el interruptor y encienda el horno.",
+   "Observe el horno un minuto; si el código no vuelve, el horno funciona.",
+   "Si el código vuelve, pida servicio técnico a Whirlpool: el elemento de horneado o el de gratinar necesita un técnico."
+  ]
+ },
+ "9a4da8bedc": {
+  "sym": "Códigos FC E4, FC E5, FC E6, FC E9 en el horno Whirlpool: problema en la antena Wi-Fi o el módulo Wi-Fi",
+  "cause": "Whirlpool dice que puede haber un problema en la antena Wi-Fi o el módulo Wi-Fi o en el cableado asociado.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague el horno desde el interruptor general durante un minuto completo.",
+   "Vuelva a subir el interruptor y encienda el horno.",
+   "Observe el horno un minuto; si el código no vuelve, el horno funciona.",
+   "Si el código vuelve, pida servicio técnico a Whirlpool: la antena Wi-Fi o el módulo Wi-Fi necesita un técnico."
+  ]
+ },
+ "746cce804f": {
+  "sym": "Códigos F3 E4 y F8 en el horno Whirlpool: la sonda de carne no está bien colocada",
+  "cause": "Whirlpool dice que compruebe que la sonda de carne esté bien insertada en su receptáculo y después reinicie la corriente.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Compruebe que la sonda de carne esté metida del todo en su receptáculo; la posición cambia según el modelo.",
+   "Apague el horno desde el interruptor general durante un minuto completo.",
+   "Vuelva a subir el interruptor y encienda el horno.",
+   "Si el código vuelve, pida servicio técnico a Whirlpool: la sonda o su receptáculo necesita un técnico."
+  ]
+ },
+ "e0d0b68034": {
+  "sym": "Códigos FC E2, FC E3 y FC E7 en el horno Whirlpool: el horno no puede conectar con el router",
+  "cause": "Whirlpool dice que el aparato no pudo conectar con el router: se agotó el tiempo de conexión, la señal es débil, el router falló, o el módulo Wi-Fi del horno o su cableado tienen un problema.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague el horno desde el interruptor general durante un minuto completo.",
+   "Vuelva a subir el interruptor y arranque un ciclo.",
+   "Observe el horno; si el código no vuelve, intente conectarlo al Wi-Fi otra vez desde la aplicación.",
+   "Si el código vuelve, pida servicio técnico a Whirlpool: el módulo Wi-Fi o su cableado necesita un técnico."
+  ]
+ },
+ "076730be35": {
+  "sym": "Código FC E8 en el horno Whirlpool: el número de registro (SAID) está mal escrito",
+  "cause": "Whirlpool dice que este código significa que el número SAID se introdujo mal, por eso aparece un error de registro.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Busque el número SAID en el aparato; Whirlpool indica su ubicación en la sección SAID Location.",
+   "Vuelva a introducir el número en la aplicación tal como está impreso.",
+   "Si el número es correcto y el código sigue, contacte con el soporte de Whirlpool."
+  ]
+ },
+ "a205568d7e": {
+  "sym": "Códigos FBE1 y FBE2 en el horno Whirlpool: una avería que Whirlpool no concreta",
+  "cause": "Whirlpool no nombra un componente concreto para estos dos códigos; su consejo es reiniciar la corriente y pedir servicio si vuelve.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague el horno desde el interruptor general durante un minuto completo.",
+   "Vuelva a subir el interruptor y encienda el horno.",
+   "Observe el horno un minuto; si el código no vuelve, el horno funciona.",
+   "Si el código vuelve, pida servicio técnico a Whirlpool."
+  ]
  }
 }
