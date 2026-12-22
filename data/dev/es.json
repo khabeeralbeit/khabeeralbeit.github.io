@@ -7914,7 +7914,9 @@
   "steps": [
    "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Abra la válvula, ajuste la manguera de entrada, limpie el filtro de entrada y compruebe que el agua se suministra con suficiente presión."
-  ]
+  ],
+  "doc": "Candy — manual de instrucciones del lavavajillas CDCP 8/E",
+  "note": "Candy escribe algunos de estos códigos de dos formas: E1 y E4 en algunos manuales, E01 y E04 en la página oficial de soporte. Ambas están aquí, cada una con su documento."
  },
  "61d38dbfb6": {
   "sym": "Código E4: Inundación: Cien más que el nivel.",
@@ -7922,7 +7924,9 @@
   "steps": [
    "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Cierre la válvula principal de agua, desconecte la electricidad y retire el agua del fregadero antes de volver a abrirlo; Si la fuga continúa, mantenimiento."
-  ]
+  ],
+  "doc": "Candy — manual de instrucciones del lavavajillas CDCP 8/E",
+  "note": "Candy escribe algunos de estos códigos de dos formas: E1 y E4 en algunos manuales, E01 y E04 en la página oficial de soporte. Ambas están aquí, cada una con su documento."
  },
  "901808b1cd": {
   "sym": "Código E10: Alarma sonora y Código E10: La lavadora no se llena de agua.",

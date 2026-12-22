@@ -7948,7 +7948,9 @@
   "steps": [
    "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Open the valve, adjust the inlet hose, clean the inlet filter, and check that the water is supplied with sufficient pressure."
-  ]
+  ],
+  "doc": "Candy — dishwasher instruction manual CDCP 8/E",
+  "note": "Candy prints some of these codes two ways: E1 and E4 in some instruction manuals, E01 and E04 on the official support page. Both are recorded here, each with its own document."
  },
  "61d38dbfb6": {
   "sym": "Code E4: Flood: A hundred more than the level.",
@@ -7956,7 +7958,9 @@
   "steps": [
    "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Close the main water valve, disconnect the electricity, and remove the water from the sink before turning it on again; If the leak continues, maintenance."
-  ]
+  ],
+  "doc": "Candy — dishwasher instruction manual CDCP 8/E",
+  "note": "Candy prints some of these codes two ways: E1 and E4 in some instruction manuals, E01 and E04 on the official support page. Both are recorded here, each with its own document."
  },
  "901808b1cd": {
   "sym": "Code E10: Audio alarm and Code E10: The washing machine does not fill with water.",

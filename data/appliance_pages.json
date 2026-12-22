@@ -148,8 +148,8 @@
   "dev": "غسالة أطباق",
   "name": "غسالة أطباق",
   "slug": "غسالة-أطباق",
-  "rows": 519,
-  "brands": 37
+  "rows": 527,
+  "brands": 38
  },
  {
   "lang": "ar",
@@ -356,8 +356,8 @@
   "dev": "غسالة أطباق",
   "name": "dishwasher",
   "slug": "dishwasher",
-  "rows": 519,
-  "brands": 37
+  "rows": 527,
+  "brands": 38
  },
  {
   "lang": "en",
@@ -564,8 +564,8 @@
   "dev": "غسالة أطباق",
   "name": "Lavavajillas",
   "slug": "dishwasher",
-  "rows": 519,
-  "brands": 37
+  "rows": 527,
+  "brands": 38
  },
  {
   "lang": "es",
@@ -772,8 +772,8 @@
   "dev": "غسالة أطباق",
   "name": "Bulaşık makinesi",
   "slug": "dishwasher",
-  "rows": 519,
-  "brands": 37
+  "rows": 527,
+  "brands": 38
  },
  {
   "lang": "tr",
@@ -980,8 +980,8 @@
   "dev": "غسالة أطباق",
   "name": "ڈش واشر",
   "slug": "dishwasher",
-  "rows": 519,
-  "brands": 37
+  "rows": 527,
+  "brands": 38
  },
  {
   "lang": "ur",
@@ -1188,8 +1188,8 @@
   "dev": "غسالة أطباق",
   "name": "डिशवॉशर",
   "slug": "dishwasher",
-  "rows": 519,
-  "brands": 37
+  "rows": 527,
+  "brands": 38
  },
  {
   "lang": "hi",

@@ -7772,7 +7772,9 @@
   "steps": [
    "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Vanayı açın, giriş hortumunu ayarlayın, giriş filtresini temizleyin ve suyun yeterli basınçla sağlanıp sağlanmadığını kontrol edin."
-  ]
+  ],
+  "doc": "Candy — bulaşık makinesi kullanım kılavuzu CDCP 8/E",
+  "note": "Candy bu kodların bazılarını iki şekilde yazar: bazı kılavuzlarda E1 ve E4, resmî destek sayfasında E01 ve E04. İkisi de burada, her biri kendi belgesiyle."
  },
  "61d38dbfb6": {
   "sym": "Kod E4: Sel: Seviyenin yüz fazlası.",
@@ -7780,7 +7782,9 @@
   "steps": [
    "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Ana su vanasını kapatın, elektriği kesin ve tekrar açmadan önce lavabodaki suyu boşaltın; Sızıntı devam ederse bakım yapın."
-  ]
+  ],
+  "doc": "Candy — bulaşık makinesi kullanım kılavuzu CDCP 8/E",
+  "note": "Candy bu kodların bazılarını iki şekilde yazar: bazı kılavuzlarda E1 ve E4, resmî destek sayfasında E01 ve E04. İkisi de burada, her biri kendi belgesiyle."
  },
  "901808b1cd": {
   "sym": "Kod E10: Sesli alarm ve Kod E10: Çamaşır makinesi su doldurmuyor.",
