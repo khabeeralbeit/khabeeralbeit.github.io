@@ -13732,7 +13732,7 @@
   "sym": "LC or LE code: Water leakage",
   "cause": "The washing machine has detected a possible water leakage, and the cause is most likely a loose hose connection, old seal, or drain pump.",
   "steps": [
-   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
    "Close the water valve.",
    "Turn off the washing machine’s electrical circuit breaker from the electrical panel.",
    "Contact a certified installation technician or a Samsung maintenance center."
@@ -13742,7 +13742,7 @@
   "sym": "Code 4C or 4E: The inlet water is not running",
   "cause": "The washing machine is not taking enough water: the valve is closed, the filter is clogged, or the hose is kinked or frozen.",
   "steps": [
-   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
    "Make sure that the water valve is fully open.",
    "Make sure that there are no water plots in the area.",
    "Check inlet hose: kinky? Frozen? Is there something urgent?",
@@ -13754,7 +13754,7 @@
   "sym": "HC or HE code: temperature problem in the heating",
   "cause": "The water heater or heating circuit is faulty.",
   "steps": [
-   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
    "Run a powder cycle to verify the malfunction.",
    "If the code comes back, turn off the washing machine’s circuit breaker.",
    "Samsung maintenance center."
@@ -13764,7 +13764,7 @@
   "sym": "PC or PE code: Malfunction in the water dividing valve",
   "cause": "The water dividing valve inside the washing machine is broken.",
   "steps": [
-   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
    "Do not open the washing machine yourself.",
    "Samsung maintenance center checks and changes the valve."
   ]
@@ -13773,7 +13773,7 @@
   "sym": "CA Code: Communication problem between the two boards",
   "cause": "The communication between the main and secondary board is broken or has a broken wire.",
   "steps": [
-   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
    "Turn off the electricity at the breaker for a minute and then turn it back on.",
    "If the code comes back, the Samsung maintenance center will check the connections."
   ]
@@ -13782,7 +13782,7 @@
   "sym": "Code bC2 or bE2: A button pressed for a long time",
   "cause": "A button on the board was pressed for more than 30 seconds, and this is most likely a temporary fault or moisture on the board.",
   "steps": [
-   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
    "Push the buttons and let them return to their position.",
    "If the screen is touch, wipe it with a dry cloth to protect it from moisture.",
    "If the code comes back, visit the Samsung maintenance center."
@@ -15862,7 +15862,7 @@
   "sym": "Code 5C or 5E: Exchange problem",
   "cause": "This code is completely covered on the combined page (5C, 5E, OC, and OE) — same reason and same steps, because there is no duplicate code on the site.",
   "steps": [
-   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first."
+   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول."
   ]
  },
  "ebe03a4b6f": {
@@ -16899,6 +16899,178 @@
   "steps": [
    "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the washing machine off for a minute, turn it on and start a new program."
+  ]
+ },
+ "e400c29b74": {
+  "sym": "Code 1C in the Samsung dishwasher: It cannot start or stop early",
+  "cause": "The washing machine tries to drain even if there is no water inside it, and after 10-30 seconds it shows 1C. Most likely the filter is clogged or the soap is not suitable.",
+  "steps": [
+   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Check if the washing machine filter is clogged and clean it.",
+   "Use special dishwasher soap, in the appropriate amount.",
+   "Arrange the dishes so that they do not block the levers.",
+   "Turn the washing machine off, wait 5 minutes, and turn it on again."
+  ]
+ },
+ "932d07ef76": {
+  "sym": "Codes 4C5 and 4E5 in the Samsung dishwasher: The dishwasher is trying to fill but there is no water",
+  "cause": "The washing machine starts and fills and then stops with the sink dry - the water is not coming in with enough pressure.",
+  "steps": [
+   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Make sure that the tap is open to the end and the water is not turned off.",
+   "Look, the hose is not dead and not clogged.",
+   "Make sure that the water pressure is appropriate."
+  ]
+ },
+ "43ace12bf7": {
+  "sym": "Code 5C2 in the Samsung dishwasher: The drain pump is not damaged",
+  "cause": "The washing machine is trying to drain, but the pump does not start or it is damaged for a while and stops - usually there is something standing in front of the fan.",
+  "steps": [
+   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Turn on a forced drain (cancel the cycle) and hear the pump sound.",
+   "Turn off the electricity, remove the bottom rack and the filter, and look in the sink for any objects, food debris, or bones blocking the fan."
+  ]
+ },
+ "30f316fe76": {
+  "sym": "Code 6C1 in the Samsung dishwasher: The soap drawer does not open",
+  "cause": "The washing machine is trying to open the soap drawer but is unable - The motor does not move or feels like it is overloaded.",
+  "steps": [
+   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Turn the washing machine off for 5 minutes, then turn it on again.",
+   "Make sure that the soap tablet is not standing in the drawer or blocking it."
+  ]
+ },
+ "f1affdd38c": {
+  "sym": "Code 7C in the Samsung dishwasher: The spray arm does not turn",
+  "cause": "The washing machine tries to move the arm and then stops - there is no spray, and the cleanliness is very weak.",
+  "steps": [
+   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Call Samsung service."
+  ]
+ },
+ "99537e2ddb": {
+  "sym": "Codes 9C1, 9E1, and UC in the Samsung dishwasher: Abnormal electricity",
+  "cause": "The washing machine detected an abnormal voltage or increase and entered protection mode — hours after a fluctuation in electricity or a circuit breaker.",
+  "steps": [
+   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Turn off the washing machine from the wall or the circuit breaker, wait at least a minute, then turn it on and try a normal cycle.",
+   "Make sure that the plug is in a designated socket, not shared or connected, and that there is no heating device (heater or dryer) on the same socket.",
+   "If the code appears on a clean socket, the problem is in the original electrical outlet, not in the washing machine."
+  ]
+ },
+ "e3986dbee1": {
+  "sym": "Code 9C2 in the Samsung dishwasher: The washing machine does not start or stops in the text (electrical)",
+  "cause": "The code appears after electrical problems such as a drop in voltage, disconnecting the breaker, or connecting to a connection.",
+  "steps": [
+   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Unplug the washing machine for 5 minutes and turn it on again, even if the code is repeated after 5 minutes.",
+   "Try it on a dedicated socket without connectors or joints.",
+   "If the code is on the correct socket, the fault is in the electrical power supply, not in the washing machine."
+  ]
+ },
+ "77ff052a65": {
+  "sym": "AC code in the Samsung dishwasher: It is on but does not start the cycle",
+  "cause": "The washing machine is on but does not start, or it stops in the middle and does not respond - usually after opening the door during the cycle or after transportation and installation.",
+  "steps": [
+   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Turn it off from the wall or circuit, wait a minute, turn it on and try again.",
+   "If the code was gone, it would be a temporary suspension."
+  ]
+ },
+ "e593051f1a": {
+  "sym": "Code AC6 in the Samsung dishwasher: Electronic lock",
+  "cause": "The washing machine is on, but the start button does not do anything - the panel is electronically locked.",
+  "steps": [
+   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Turn off the electricity at the breaker or disconnect the plug for 10 minutes.",
+   "Turn it on again and try a normal cycle."
+  ]
+ },
+ "27ce16206f": {
+  "sym": "bC3 and bE3 Codes in Samsung Dishwasher: Touchpad Not Responding",
+  "cause": "Touchpad vibrates or beeps continuously — usually after wiping with a wet cloth, steam, or after transporting.",
+  "steps": [
+   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Dry the touch surface well with a dry cloth without lint.",
+   "Turn off the electricity at the wall or breaker for at least 30 seconds, then turn it on.",
+   "Short presses, not long presses."
+  ]
+ },
+ "c603a6c639": {
+  "sym": "DC code in the Samsung dishwasher: The door is not closed correctly",
+  "cause": "The door is not closed properly or there is something preventing it (a drum holder or tools coming out).",
+  "steps": [
+   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Open the door and close it again forcefully, without violence.",
+   "Remove any protruding tools or holders.",
+   "Clean the lock tongue and its location, and make sure that the marble or cupboard is not blocking the door.",
+   "Turn off the electricity for at least 30 seconds and try again."
+  ]
+ },
+ "de460724f8": {
+  "sym": "FC code in the Samsung dishwasher: Drying fan",
+  "cause": "The washing machine washes normally, but it stops or comes out FC during the drying stage, and the dishes remain wet.",
+  "steps": [
+   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Look at the fan plug and the wires are connected well.",
+   "Try damaging the fan with your hand (with the electricity disconnected) to see if there is something standing in front of it."
+  ]
+ },
+ "0ab5dbb67b": {
+  "sym": "Codes FC2, FC3 and FC4 in the Samsung dishwasher: Drying stops early",
+  "cause": "The washing machine finishes the laundry and stops drying, the dishes remain wet and there is no hot air from the opening.",
+  "steps": [
+   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Make sure that the ventilation hole is not blocked.",
+   "Run a drying cycle and hear the fan at the vent.",
+   "Turn off the electricity for at least 5 minutes, load the dishes and try again."
+  ]
+ },
+ "2a41612e9f": {
+  "sym": "Code HC1 in the Samsung dishwasher: The inlet water is too hot",
+  "cause": "The washing machine stops or does not finish the cycle because the inlet water is too hot.",
+  "steps": [
+   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Make sure that the washing machine is not being fed with excessively hot water.",
+   "Clean the filters so that the water drains well."
+  ]
+ },
+ "bb8660c015": {
+  "sym": "Code HC2 in the Samsung dishwasher: Drying stops early",
+  "cause": "The washing machine finishes the laundry and fails to dry - there is no hot air or it works for a while and stops.",
+  "steps": [
+   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Make sure that nothing is covering the ventilation hole in the door from the outside.",
+   "A long piece of plastic stuck inside the air vent.",
+   "Leave the letter fatha clean and dry so that the air passes."
+  ]
+ },
+ "beee5946f8": {
+  "sym": "Code HC4 in the Samsung dishwasher: It gets too hot when drying",
+  "cause": "The washing machine removes the laundry and stops drying with abnormally hot air at the door opening.",
+  "steps": [
+   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Make sure that nothing is covering the opening.",
+   "Adjust the load so that there are no dishes stuck in the air vent inside."
+  ]
+ },
+ "aac1e309c0": {
+  "sym": "Codes tC and tE1 in the Samsung dishwasher: Temperature sensor",
+  "cause": "The washing machine lights up but does not start a program or stops after a while - the temperature sensor has a problem.",
+  "steps": [
+   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Turn off the electricity at the breaker or wall for at least 5 minutes.",
+   "Turn it on and try a normal cycle once.",
+   "If the code is returned, call Samsung service."
+  ]
+ },
+ "c09d9b88fb": {
+  "sym": "Codes tC1 and tC2 in the Samsung dishwasher: Drying fails",
+  "cause": "The washing machine ends the laundry and fails in the drying stage or stops early.",
+  "steps": [
+   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Make sure that the ventilation hole in the door is not covered.",
+   "Do not put long plastic glued into the air vent from the inside so that the air circulates."
   ]
  }
 }
