@@ -19048,5 +19048,41 @@
    "Observe si el código vuelve tras un minuto de funcionamiento.",
    "Si vuelve, pida servicio técnico a Toshiba: la placa de hielo o su cableado necesita un técnico."
   ]
+ },
+ "2794bb3903": {
+  "sym": "Código E01 en la lavadora de carga frontal Tornado (TWV): la puerta no está bien cerrada",
+  "cause": "El manual de Tornado dice que el código significa que la puerta no está bien cerrada, así que el tambor no gira.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Cierre la puerta bien hasta oír un clic.",
+   "Si el código sigue, apague la máquina, desenchúfela y llame al servicio técnico autorizado más cercano. No abra la máquina usted mismo."
+  ]
+ },
+ "027b830b52": {
+  "sym": "Código E02 en la lavadora de carga frontal Tornado (TWV): presión o nivel de agua bajo",
+  "cause": "El manual de Tornado dice que el código significa que la presión de la red o el nivel de agua dentro de la máquina pueden ser bajos.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Compruebe que el grifo está totalmente abierto y que no hay corte de agua.",
+   "Si el problema sigue, la máquina se parará sola al cabo de un rato: desenchúfela, cierre el grifo y llame al servicio técnico autorizado más cercano."
+  ]
+ },
+ "217b4ce438": {
+  "sym": "Código E03 en la lavadora de carga frontal Tornado (TWV): la bomba falla o su filtro está atascado",
+  "cause": "El manual de Tornado dice que el código significa que la bomba de desagüe falla, que el filtro de la bomba está atascado o que la conexión eléctrica de la bomba falla.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Limpie el filtro de la bomba como explica el capítulo de mantenimiento del manual.",
+   "Si el código sigue, llame al servicio técnico autorizado más cercano. La bomba o su cableado necesitan un técnico."
+  ]
+ },
+ "50d9446207": {
+  "sym": "Código E04 en la lavadora de carga frontal Tornado (TWV): demasiada agua en el tambor",
+  "cause": "El manual de Tornado dice que el código significa que la máquina tiene un exceso de agua.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "La máquina desaguará sola. Espere a que termine de vaciar.",
+   "Cuando el agua haya salido: apague la máquina, desenchúfela, cierre el grifo y llame al servicio técnico autorizado más cercano."
+  ]
  }
 }

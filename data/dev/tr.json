@@ -19050,5 +19050,41 @@
    "Bir dakika çalıştıktan sonra kodun geri gelip gelmediğini izleyin.",
    "Geri gelirse Toshiba servisini arayın: buz yapma kartı veya kabloları teknisyen gerektirir."
   ]
+ },
+ "2794bb3903": {
+  "sym": "Tornado önden yüklemeli çamaşır makinesi (TWV) E01 kodu: kapak tam kapanmamış",
+  "cause": "Tornado'nun kılavuzuna göre kod, makinenin kapağının tam kapanmadığı anlamına gelir; kazan çalışmaz.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kapağı klik sesi duyulana kadar iyice kapatın.",
+   "Kod devam ederse makineyi kapatın, fişini çekin ve en yakın yetkili servisi arayın. Makineyi kendiniz açmayın."
+  ]
+ },
+ "027b830b52": {
+  "sym": "Tornado önden yüklemeli çamaşır makinesi (TWV) E02 kodu: su basıncı ya da su seviyesi düşük",
+  "cause": "Tornado'nun kılavuzuna göre kod, şebeke su basıncının ya da makine içindeki su seviyesinin düşük olabileceğini gösterir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Musluğun tam açık olduğunu ve şebeke suyunun kesilmediğini kontrol edin.",
+   "Sorun sürerse makine bir süre sonra kendi kendine durur: fişini çekin, musluğu kapatın ve en yakın yetkili servisi arayın."
+  ]
+ },
+ "217b4ce438": {
+  "sym": "Tornado önden yüklemeli çamaşır makinesi (TWV) E03 kodu: pompa arızalı ya da pompa filtresi tıkalı",
+  "cause": "Tornado'nun kılavuzuna göre kod, tahliye pompasının arızalı, pompa filtresinin tıkalı ya da pompanın elektrik bağlantısının arızalı olduğunu gösterir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Pompa filtresini kılavuzun bakım bölümünde anlatıldığı gibi temizleyin.",
+   "Kod devam ederse en yakın yetkili servisi arayın. Pompanın kendisi ya da kablosu için teknisyen gerekir."
+  ]
+ },
+ "50d9446207": {
+  "sym": "Tornado önden yüklemeli çamaşır makinesi (TWV) E04 kodu: kazanda fazla su var",
+  "cause": "Tornado'nun kılavuzuna göre kod, makinede aşırı miktarda su olduğunu gösterir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Makine suyu kendi tahliye eder. Tahliye bitene kadar bekleyin.",
+   "Su çıktıktan sonra: makineyi kapatın, fişini çekin, musluğu kapatın ve en yakın yetkili servisi arayın."
+  ]
  }
 }

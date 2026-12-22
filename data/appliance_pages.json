@@ -140,7 +140,7 @@
   "dev": "غسالة",
   "name": "غسالة",
   "slug": "غسالة",
-  "rows": 347,
+  "rows": 351,
   "brands": 29
  },
  {
@@ -348,7 +348,7 @@
   "dev": "غسالة",
   "name": "washing machine",
   "slug": "washing-machine",
-  "rows": 347,
+  "rows": 351,
   "brands": 29
  },
  {
@@ -556,7 +556,7 @@
   "dev": "غسالة",
   "name": "Lavadora",
   "slug": "washing-machine",
-  "rows": 347,
+  "rows": 351,
   "brands": 29
  },
  {
@@ -764,7 +764,7 @@
   "dev": "غسالة",
   "name": "Çamaşır makinesi",
   "slug": "washing-machine",
-  "rows": 347,
+  "rows": 351,
   "brands": 29
  },
  {
@@ -972,7 +972,7 @@
   "dev": "غسالة",
   "name": "واشنگ مشین",
   "slug": "washing-machine",
-  "rows": 347,
+  "rows": 351,
   "brands": 29
  },
  {
@@ -1180,7 +1180,7 @@
   "dev": "غسالة",
   "name": "वॉशिंग मशीन",
   "slug": "washing-machine",
-  "rows": 347,
+  "rows": 351,
   "brands": 29
  },
  {

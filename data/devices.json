@@ -35635,6 +35635,74 @@
    "src": "Toshiba — دليل مالك ثلاجة GR-RS905WIA-PGY، جدول Notification of errors",
    "url": "https://www.toshiba-lifestyle.com/content/dam/toshiba-aem/my/refrigerator/side-by-side-refrigerator/gr-rs905wia-pgy(67)---820l-naturepure-side-by-side-iot-refrigerator/GR-RS905WIA-PGY-67-User-Manual.pdf",
    "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "2794bb3903",
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Tornado",
+   "sym": "كود E01 في غسالة Tornado الفول أوتوماتيك (TWV): الباب مش مقفول كويس",
+   "cause": "دليل Tornado بيقول الكود ده معناه إن باب الغسالة مش مقفول صح، فالحلة مش هتشتغل.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اقفل باب الغسالة كويس لحد ما تسمع صوت الكليك.",
+    "لو الكود فضل ظاهر، اقفل الغسالة وافصل الفيشة وكلّم أقرب مركز خدمة معتمد — متحاولش تفتح الغسالة بنفسك."
+   ],
+   "src": "Tornado (Elaraby) — دليل المستخدم TWV-FN68SLOA، فصل الأعطال التلقائية",
+   "url": "https://tornadoapis.blob.core.windows.net/tornado/Media/Files/Products/11370/TORNADO%20Washing%20Machine%20TWV-FN68SLOA%20Owner%20Manual%20In%20EN.pdf",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "027b830b52",
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Tornado",
+   "sym": "كود E02 في غسالة Tornado الفول أوتوماتيك (TWV): ضغط المية ضعيف أو مستوى المية واطي",
+   "cause": "دليل Tornado بيقول الكود ده معناه إن ضغط مية الشبكة واطي أو إن مستوى المية جوه الغسالة واطي.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اتأكد إن الحنفية مفتوحة للآخر وإن مية الشبكة مش مقطوعة.",
+    "لو المشكلة فضلت، الغسالة هتقف لوحدها بعد شوية: افصل الفيشة، اقفل الحنفية، وكلّم أقرب مركز خدمة معتمد."
+   ],
+   "src": "Tornado (Elaraby) — دليل المستخدم TWV-FN68SLOA، فصل الأعطال التلقائية",
+   "url": "https://tornadoapis.blob.core.windows.net/tornado/Media/Files/Products/11370/TORNADO%20Washing%20Machine%20TWV-FN68SLOA%20Owner%20Manual%20In%20EN.pdf",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "217b4ce438",
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Tornado",
+   "sym": "كود E03 في غسالة Tornado الفول أوتوماتيك (TWV): الطلمبة بايظة أو فلتر الطلمبة مسدود",
+   "cause": "دليل Tornado بيقول الكود ده معناه إن طلمبة الصرف بايظة، أو فلتر الطلمبة مسدود، أو توصيل الطلمبة الكهربي فيه مشكلة.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "نضّف فلتر الطلمبة زي ما الدليل بيشرح في فصل الصيانة.",
+    "لو الكود فضل، كلّم أقرب مركز خدمة معتمد — الطلمبة نفسها أو توصيلها محتاج فني."
+   ],
+   "src": "Tornado (Elaraby) — دليل المستخدم TWV-FN68SLOA، فصل الأعطال التلقائية",
+   "url": "https://tornadoapis.blob.core.windows.net/tornado/Media/Files/Products/11370/TORNADO%20Washing%20Machine%20TWV-FN68SLOA%20Owner%20Manual%20In%20EN.pdf",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "50d9446207",
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Tornado",
+   "sym": "كود E04 في غسالة Tornado الفول أوتوماتيك (TWV): مية زيادة في الحلة",
+   "cause": "دليل Tornado بيقول الكود ده معناه إن فيه كمية مية زيادة جوه الغسالة.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "الغسالة هتصرّف المية لوحدها؛ استنى لحد ما تخلص.",
+    "بعد ما المية تخرج: اقفل الغسالة وافصل الفيشة، اقفل الحنفية، وكلّم أقرب مركز خدمة معتمد."
+   ],
+   "src": "Tornado (Elaraby) — دليل المستخدم TWV-FN68SLOA، فصل الأعطال التلقائية",
+   "url": "https://tornadoapis.blob.core.windows.net/tornado/Media/Files/Products/11370/TORNADO%20Washing%20Machine%20TWV-FN68SLOA%20Owner%20Manual%20In%20EN.pdf",
+   "level": "1 - الشركة المصنعة"
   }
  ]
 }

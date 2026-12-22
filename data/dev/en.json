@@ -19050,5 +19050,41 @@
    "Watch whether the code returns after the fridge has run for a minute.",
    "If it returns, book service with Toshiba: the ice-making board or its wiring needs a technician."
   ]
+ },
+ "2794bb3903": {
+  "sym": "Tornado front-load washer (TWV) code E01: the door is not shut properly",
+  "cause": "Tornado's manual says the code means the machine door is not shut properly, so the drum will not run.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Shut the door properly until you hear a click.",
+   "If the code stays, switch the machine off, unplug it and contact the nearest authorised service agent. Do not open the machine yourself."
+  ]
+ },
+ "027b830b52": {
+  "sym": "Tornado front-load washer (TWV) code E02: low water pressure or low water level",
+  "cause": "Tornado's manual says the code means the mains water pressure or the water level inside the machine may be low.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check the tap is fully open and the mains water is not cut off.",
+   "If the problem continues, the machine will stop by itself after a while: unplug it, turn off the tap and contact the nearest authorised service agent."
+  ]
+ },
+ "217b4ce438": {
+  "sym": "Tornado front-load washer (TWV) code E03: the pump is faulty or its filter is clogged",
+  "cause": "Tornado's manual says the code means the drain pump is faulty, the pump filter is clogged, or the pump's electrical connection is faulty.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Clean the pump filter as the manual's maintenance chapter describes.",
+   "If the code stays, contact the nearest authorised service agent. The pump itself or its wiring needs a technician."
+  ]
+ },
+ "50d9446207": {
+  "sym": "Tornado front-load washer (TWV) code E04: too much water in the drum",
+  "cause": "Tornado's manual says the code means the machine has an excessive amount of water.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "The machine will discharge the water by itself. Wait until it has drained.",
+   "Once the water is out: switch the machine off, unplug it, turn off the tap and contact the nearest authorised service agent."
+  ]
  }
 }
