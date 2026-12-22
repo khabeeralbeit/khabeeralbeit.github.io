@@ -17792,5 +17792,54 @@
    "Programı baştan seçin ve Başlat'a tıklayın.",
    "Kod geri gelirse, çamaşır makinesinin kalifiye bir teknisyen tarafından teşhis edilmesi için Whirlpool'dan bakım talebinde bulunun."
   ]
+ },
+ "55938e6354": {
+  "sym": "Electrolux fırınındaki F11, F111 ve F129 kodları: Çatal sensörü (kızartma termometresi)",
+  "cause": "Et probu (kızartma termometresi) arızalı ya da doğru takılmamış.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Probu çıkarıp yeniden takın; fişin fırındaki prob yuvasına tam oturduğundan emin olun.",
+   "Probu ve kablosunu kesik, eğilmiş temas ya da hasar için kontrol edin; hasarlı prob değiştirilmelidir.",
+   "Fırını elektrikten yaklaşık 30 saniye ayırıp yeniden bağlayın.",
+   "Sağlam bir prob takıldıktan sonra kod devam ederse yetkili servis çağırın."
+  ]
+ },
+ "12202bc36c": {
+  "sym": "Electrolux fırınında Kod F21: Başlangıç ​​sıcaklığı yüksek",
+  "cause": "Başlangıçtaki sıcaklık fırının izin verdiğinden yüksek.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kontrol panelini kapatıp yeniden açın.",
+   "Kod tekrar gelirse yetkili servise başvurun."
+  ]
+ },
+ "ba9f8708df": {
+  "sym": "Electrolux fırında F102 kodu: Kapı sonuna kadar kapanmıyor",
+  "cause": "Kapı tam kapanmamış, kapı kilidi arızalı ya da elektronik arıza var.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Fırın kapağını tam kapatın; zayıf kapı kilidi neden olabilir.",
+   "Fırını birkaç dakika elektrikten ayırıp yeniden bağlayın, sigortayı veya kaçak akım rolesini kontrol edin.",
+   "F102 tekrar görünürse servis randevusu alın."
+  ]
+ },
+ "90bb85fc34": {
+  "sym": "Electrolux fırınında F1 Kodu: Kapı ısıyla temizleme modunda veya elektronik arıza.",
+  "cause": "Pirolitik temizliği olan fırınlarda kod, pirolitik temizlik açık olduğu için kapının kapanamadığını gösterir. Pirolitik olmayan fırınlarda neden elektronik arızadır.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Pirolitik fırınlarda: kapağın üst parçasının sağlam ve kapağa düzgün bağlı olduğunu kontrol edin.",
+   "Kapı yakın zamanda çıkarıldı ya da temizlendiyse kılavuzda yazdığı gibi yeniden takın.",
+   "Fırında pirolitik temizlik yoksa veya bu adımlar işe yaramazsa yetkili servise başvurun."
+  ]
+ },
+ "1e15033b80": {
+  "sym": "Electrolux fırında (F1'den F999'a kadar) numaralı F kodu: teknisyen gerektiren bir arıza",
+  "cause": "Bir ila üç haneli F kodları uzman teknisyen gerektiren arızaları gösterir. Üretici bu kodları nedeni daraltmak için kullanır ve kendi sayfasında servis gerektiren kodları listeler.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Fırını 30-60 saniye elektrikten ayırıp yeniden bağlayın ve kodun silinip silinmediğine bakın.",
+   "Kod devam ederse yetkili teknisyen çağırın; fırını açmayın ve parça değiştirmeyin."
+  ]
  }
 }

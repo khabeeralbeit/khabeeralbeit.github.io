@@ -17792,5 +17792,54 @@
    "Select the program from the beginning and click Start.",
    "If the code comes back, request maintenance from Whirlpool to have a qualified technician diagnose the washing machine."
   ]
+ },
+ "55938e6354": {
+  "sym": "Codes F11, F111, and F129 in the Electrolux oven: Fork sensor (roasting thermometer)",
+  "cause": "The food probe (roasting thermometer) is faulty or not plugged in correctly.",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Pull the probe out and plug it back in, making sure the plug goes fully into the probe socket.",
+   "Check the probe and its cable for cuts, bent contacts or other damage; a damaged probe must be replaced.",
+   "Switch the oven off at the mains for about 30 seconds, then switch it back on.",
+   "If the code stays after fitting a working probe, ask for an authorised technician."
+  ]
+ },
+ "12202bc36c": {
+  "sym": "Code F21 in the Electrolux oven: The starting temperature is high",
+  "cause": "The temperature at the start of the cycle is higher than the oven allows.",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Switch the control panel off and on again.",
+   "If the code comes back, contact an authorised service centre."
+  ]
+ },
+ "ba9f8708df": {
+  "sym": "Code F102 in the Electrolux oven: The door is not closed until the end",
+  "cause": "The door is not fully closed, the door lock is faulty, or there is an electronics fault.",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Close the oven door fully; a weak door lock can be the cause.",
+   "Disconnect the oven for a few minutes, then reconnect, and check the fuse or safety switch in the consumer unit.",
+   "If F102 shows again, book a service visit."
+  ]
+ },
+ "90bb85fc34": {
+  "sym": "Code F1 in the Electrolux oven: The door is in heat cleaning mode or an electronic malfunction.",
+  "cause": "On pyrolytic ovens the code means the door cannot close because the pyrolytic cleaning function is on. On ovens without pyrolytic cleaning the cause is an electronic fault.",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "On pyrolytic ovens: check that the top part of the door is intact and properly fixed to the door.",
+   "If the door was removed or cleaned recently, refit it as the manual describes.",
+   "If the oven has no pyrolytic cleaning, or these steps do not help, contact an authorised service centre."
+  ]
+ },
+ "1e15033b80": {
+  "sym": "F code with a number (F1 to F999) in the Electrolux oven: a malfunction that requires a technician",
+  "cause": "F codes with one to three digits mean faults that need a specialist engineer. The maker uses them to narrow down the cause, and its own page lists the codes that need a service visit.",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Switch the oven off at the mains for 30 to 60 seconds, then back on, and see whether the code clears.",
+   "If the code stays, book a visit from an authorised engineer; do not open the oven or change parts yourself."
+  ]
  }
 }

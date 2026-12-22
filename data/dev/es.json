@@ -17790,5 +17790,54 @@
    "Seleccione el programa desde el principio y haga clic en Iniciar.",
    "Si el código vuelve a aparecer, solicite mantenimiento a Whirlpool para que un técnico calificado diagnostique la lavadora."
   ]
+ },
+ "55938e6354": {
+  "sym": "Códigos F11, F111 y F129 en el horno Electrolux: Sensor de tenedor (termómetro para asar)",
+  "cause": "La sonda de alimentos (termómetro de asado) está averiada o no está bien conectada.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Saca la sonda y vuelve a conectarla, asegurándote de que el conector entra hasta el fondo en su toma.",
+   "Revisa la sonda y su cable por cortes, contactos doblados o daños; si está dañada hay que cambiarla.",
+   "Desconecta el horno de la corriente unos 30 segundos y vuelve a conectarlo.",
+   "Si el código sigue saliendo con una sonda en buen estado, pide un técnico autorizado."
+  ]
+ },
+ "12202bc36c": {
+  "sym": "Código F21 en el horno Electrolux: La temperatura inicial es alta",
+  "cause": "La temperatura al empezar es más alta de la que el horno permite.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apaga y vuelve a encender el panel de control.",
+   "Si el código vuelve, contacta con un servicio técnico autorizado."
+  ]
+ },
+ "ba9f8708df": {
+  "sym": "Código F102 en el horno Electrolux: La puerta no está cerrada hasta el final",
+  "cause": "La puerta no está del todo cerrada, el cierre está averiado o hay un fallo electrónico.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Cierra del todo la puerta del horno; un cierre flojo puede ser la causa.",
+   "Desconecta el horno unos minutos, vuelve a conectarlo y revisa el fusible o el diferencial del cuadro.",
+   "Si vuelve a salir F102, pide una visita técnica."
+  ]
+ },
+ "90bb85fc34": {
+  "sym": "Código F1 en el horno Electrolux: La puerta está en modo de limpieza térmica o hay un mal funcionamiento electrónico.",
+  "cause": "En hornos pirolíticos el código significa que la puerta no puede cerrarse porque la limpieza pirolítica está activada. En hornos sin pirolisis la causa es un fallo electrónico.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "En hornos pirolíticos: comprueba que la parte superior de la puerta está intacta y bien sujeta.",
+   "Si la puerta se desmontó o se limpió hace poco, vuelve a montarla como indica el manual.",
+   "Si el horno no tiene pirolisis, o estos pasos no ayudan, contacta con un servicio técnico autorizado."
+  ]
+ },
+ "1e15033b80": {
+  "sym": "Código F con un número (F1 a F999) en el horno Electrolux: un mal funcionamiento que requiere un técnico",
+  "cause": "Los códigos F de uno a tres dígitos indican averías que necesitan un técnico especialista. El fabricante los usa para acotar la causa y su propia página lista los códigos que requieren visita técnica.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desconecta el horno de la corriente de 30 a 60 segundos, vuelve a conectarlo y mira si el código desaparece.",
+   "Si el código sigue, pide la visita de un técnico autorizado; no abras el horno ni cambies piezas por tu cuenta."
+  ]
  }
 }
