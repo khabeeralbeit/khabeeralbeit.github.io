@@ -156,8 +156,8 @@
   "dev": "ثلاجة",
   "name": "ثلاجة",
   "slug": "ثلاجة",
-  "rows": 130,
-  "brands": 16
+  "rows": 131,
+  "brands": 17
  },
  {
   "lang": "ar",
@@ -364,8 +364,8 @@
   "dev": "ثلاجة",
   "name": "refrigerator",
   "slug": "refrigerator",
-  "rows": 130,
-  "brands": 16
+  "rows": 131,
+  "brands": 17
  },
  {
   "lang": "en",
@@ -572,8 +572,8 @@
   "dev": "ثلاجة",
   "name": "Frigorífico",
   "slug": "refrigerator",
-  "rows": 130,
-  "brands": 16
+  "rows": 131,
+  "brands": 17
  },
  {
   "lang": "es",
@@ -780,8 +780,8 @@
   "dev": "ثلاجة",
   "name": "Buzdolabı",
   "slug": "refrigerator",
-  "rows": 130,
-  "brands": 16
+  "rows": 131,
+  "brands": 17
  },
  {
   "lang": "tr",
@@ -988,8 +988,8 @@
   "dev": "ثلاجة",
   "name": "فریج",
   "slug": "refrigerator",
-  "rows": 130,
-  "brands": 16
+  "rows": 131,
+  "brands": 17
  },
  {
   "lang": "ur",
@@ -1196,8 +1196,8 @@
   "dev": "ثلاجة",
   "name": "फ्रिज",
   "slug": "refrigerator",
-  "rows": 130,
-  "brands": 16
+  "rows": 131,
+  "brands": 17
  },
  {
   "lang": "hi",
