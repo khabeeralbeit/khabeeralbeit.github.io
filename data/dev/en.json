@@ -20017,5 +20017,13 @@
    "Take out anything caught between the door and the housing.",
    "Restart the programme."
   ]
+ },
+ "eff53ed6c3": {
+  "sym": "code E19 / F19: heating time exceeded",
+  "cause": "Bosch's own support page says the code means the heating time has been exceeded, and that this fault cannot be put right by itself: an engineer visit is needed.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Contact Bosch service and book an engineer visit."
+  ]
  }
 }

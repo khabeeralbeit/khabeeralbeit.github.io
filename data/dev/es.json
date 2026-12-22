@@ -20017,5 +20017,13 @@
    "Retire lo que esté atrapado entre la puerta y el marco.",
    "Reinicie el programa."
   ]
+ },
+ "eff53ed6c3": {
+  "sym": "código E19 / F19: tiempo de calentamiento excedido",
+  "cause": "La página de soporte de Bosch indica que se ha superado el tiempo de calentamiento y que esta avería no se resuelve sola: hace falta la visita de un técnico.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Llame al servicio de Bosch y pida la visita de un técnico."
+  ]
  }
 }

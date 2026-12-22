@@ -37344,6 +37344,22 @@
    "src": "Siemens (BSH) — صفحة الأعطال الرسمية: أكواد ورموز غسالات Siemens",
    "url": "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/washing-machines/error-codes-symbols",
    "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "eff53ed6c3",
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Bosch",
+   "sym": "كود E19 / F19: وقت التسخين عدّى الحد",
+   "cause": "صفحة Bosch الرسمية بتقول الكود ده معناه إن وقت التسخين عدّى الحد، وإن العطل ده مينفعش يتصلح لوحده ولازم فني من خدمة Bosch.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اتصل بخدمة Bosch واحجز زيارة فني."
+   ],
+   "src": "Bosch — صفحة الدعم الرسمية: كود E19 / F19 في غسالة Bosch",
+   "url": "https://www.bosch-home.ie/customer-service/get-support/error-e19-or-f19-washing-machine",
+   "level": "1 - الشركة المصنعة"
   }
  ]
 }

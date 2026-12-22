@@ -623,7 +623,8 @@
   "مصدرين متفقين — CTechnician (فنيين مصريين) + AC Error Code — أكواد تكييف يونيون اير": "Two agreed sources - CTechnician (Egyptian technicians) + AC Error Code - Unionaire air conditioning codes",
   "موقع خدمة إنديست (indesitservice.co.uk) — موقع خدمة مستقل، مش مؤكد إنه مملوك لإنديست": "Indesit service website (indesitservice.co.uk) — independent service website, not confirmed to be owned by Indesit",
   "Tornado (Elaraby) — دليل المستخدم TDV-FN128CDX، جدول الأعطال التلقائية": "Tornado (Elaraby) — TDV-FN128CDX user manual, automatic fault table",
-  "Siemens (BSH) — صفحة الأعطال الرسمية: أكواد ورموز غسالات Siemens": "Siemens (BSH) — official troubleshooting page: Siemens washing machine error codes and symbols"
+  "Siemens (BSH) — صفحة الأعطال الرسمية: أكواد ورموز غسالات Siemens": "Siemens (BSH) — official troubleshooting page: Siemens washing machine error codes and symbols",
+  "Bosch — صفحة الدعم الرسمية: كود E19 / F19 في غسالة Bosch": "Bosch — official support page: error code E19 / F19 on a Bosch washing machine"
  },
  "es": {
   "A. O. Smith — How to drain and flush a water heater": "A.O. Smith — Cómo drenar y lavar un calentador de agua",
@@ -1249,7 +1250,8 @@
   "مصدرين متفقين — CTechnician (فنيين مصريين) + AC Error Code — أكواد تكييف يونيون اير": "Dos fuentes acordadas: CTechnician (técnicos egipcios) + Código de error de CA - Códigos de aire acondicionado Unionaire",
   "موقع خدمة إنديست (indesitservice.co.uk) — موقع خدمة مستقل، مش مؤكد إنه مملوك لإنديست": "Sitio web de servicio de Indesit (indesitservice.co.uk): sitio web de servicio independiente, no confirmado como propiedad de Indesit",
   "Tornado (Elaraby) — دليل المستخدم TDV-FN128CDX، جدول الأعطال التلقائية": "Tornado (Elaraby) — manual del usuario TDV-FN128CDX, tabla de averías automáticas",
-  "Siemens (BSH) — صفحة الأعطال الرسمية: أكواد ورموز غسالات Siemens": "Siemens (BSH) — página oficial de averías: códigos y símbolos de la lavadora Siemens"
+  "Siemens (BSH) — صفحة الأعطال الرسمية: أكواد ورموز غسالات Siemens": "Siemens (BSH) — página oficial de averías: códigos y símbolos de la lavadora Siemens",
+  "Bosch — صفحة الدعم الرسمية: كود E19 / F19 في غسالة Bosch": "Bosch — página de soporte oficial: código E19 / F19 en la lavadora Bosch"
  },
  "hi": {
   "A. O. Smith — How to drain and flush a water heater": "ए. ओ. स्मिथ - वॉटर हीटर की निकासी और फ्लश कैसे करें",
@@ -1875,7 +1877,8 @@
   "مصدرين متفقين — CTechnician (فنيين مصريين) + AC Error Code — أكواد تكييف يونيون اير": "दो सहमत स्रोत - CTechnician (मिस्र के तकनीशियन) + AC त्रुटि कोड - यूनियनेयर एयर कंडीशनिंग कोड",
   "موقع خدمة إنديست (indesitservice.co.uk) — موقع خدمة مستقل، مش مؤكد إنه مملوك لإنديست": "Indesit सेवा वेबसाइट (indesitservice.co.uk) - स्वतंत्र सेवा वेबसाइट, Indesit के स्वामित्व की पुष्टि नहीं की गई है",
   "Tornado (Elaraby) — دليل المستخدم TDV-FN128CDX، جدول الأعطال التلقائية": "टोर्नेडो (एलारेबी) — TDV-FN128CDX उपयोगकर्ता पुस्तिका, स्वचालित फ़ॉल्ट तालिका",
-  "Siemens (BSH) — صفحة الأعطال الرسمية: أكواد ورموز غسالات Siemens": "Siemens (BSH) — आधिकारिक ट्रबलशूटिंग पेज: Siemens वॉशिंग मशीन के कोड और चिह्न"
+  "Siemens (BSH) — صفحة الأعطال الرسمية: أكواد ورموز غسالات Siemens": "Siemens (BSH) — आधिकारिक ट्रबलशूटिंग पेज: Siemens वॉशिंग मशीन के कोड और चिह्न",
+  "Bosch — صفحة الدعم الرسمية: كود E19 / F19 في غسالة Bosch": "Bosch — आधिकारिक सपोर्ट पेज: Bosch वॉशिंग मशीन में E19 / F19 कोड"
  },
  "tr": {
   "A. O. Smith — How to drain and flush a water heater": "A.O. Smith — Bir su ısıtıcısı nasıl boşaltılır ve yıkanır",
@@ -2501,7 +2504,8 @@
   "مصدرين متفقين — CTechnician (فنيين مصريين) + AC Error Code — أكواد تكييف يونيون اير": "Üzerinde anlaşmaya varılan iki kaynak - C Teknisyeni (Mısırlı teknisyenler) + AC Hata Kodu - Unionaire klima kodları",
   "موقع خدمة إنديست (indesitservice.co.uk) — موقع خدمة مستقل، مش مؤكد إنه مملوك لإنديست": "Indesit hizmet web sitesi (indesitservice.co.uk) — bağımsız hizmet web sitesi, Indesit'e ait olduğu doğrulanmadı",
   "Tornado (Elaraby) — دليل المستخدم TDV-FN128CDX، جدول الأعطال التلقائية": "Tornado (Elaraby) — TDV-FN128CDX kullanım kılavuzu, otomatik arıza tablosu",
-  "Siemens (BSH) — صفحة الأعطال الرسمية: أكواد ورموز غسالات Siemens": "Siemens (BSH) — resmî sorun giderme sayfası: Siemens çamaşır makinesi hata kodları ve simgeleri"
+  "Siemens (BSH) — صفحة الأعطال الرسمية: أكواد ورموز غسالات Siemens": "Siemens (BSH) — resmî sorun giderme sayfası: Siemens çamaşır makinesi hata kodları ve simgeleri",
+  "Bosch — صفحة الدعم الرسمية: كود E19 / F19 في غسالة Bosch": "Bosch — resmî destek sayfası: Bosch çamaşır makinesinde E19 / F19 kodu"
  },
  "ur": {
   "A. O. Smith — How to drain and flush a water heater": "A. O. Smith — پانی کے ہیٹر کو کیسے نکالیں اور فلش کریں۔",
@@ -3127,6 +3131,7 @@
   "مصدرين متفقين — CTechnician (فنيين مصريين) + AC Error Code — أكواد تكييف يونيون اير": "دو متفق ذرائع - CTechnician (مصری تکنیکی ماہرین) + AC ایرر کوڈ - یونینیئر ایئر کنڈیشنگ کوڈز",
   "موقع خدمة إنديست (indesitservice.co.uk) — موقع خدمة مستقل، مش مؤكد إنه مملوك لإنديست": "انڈیسیٹ سروس ویب سائٹ (indesitservice.co.uk) - آزاد سروس ویب سائٹ، انڈیسیٹ کی ملکیت ہونے کی تصدیق نہیں ہوئی",
   "Tornado (Elaraby) — دليل المستخدم TDV-FN128CDX، جدول الأعطال التلقائية": "ٹورنیڈو (العرابی) — TDV-FN128CDX صارف کتاب، خودکار فالٹ ٹیبل",
-  "Siemens (BSH) — صفحة الأعطال الرسمية: أكواد ورموز غسالات Siemens": "Siemens (BSH) — سرکاری ٹربل شوٹنگ صفحہ: Siemens واشنگ مشین کے کوڈ اور نشانات"
+  "Siemens (BSH) — صفحة الأعطال الرسمية: أكواد ورموز غسالات Siemens": "Siemens (BSH) — سرکاری ٹربل شوٹنگ صفحہ: Siemens واشنگ مشین کے کوڈ اور نشانات",
+  "Bosch — صفحة الدعم الرسمية: كود E19 / F19 في غسالة Bosch": "Bosch — سرکاری سپورٹ صفحہ: Bosch واشنگ مشین میں E19 / F19 کوڈ"
  }
 }

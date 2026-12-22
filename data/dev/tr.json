@@ -20019,5 +20019,13 @@
    "Kapakla gövde arasına sıkışan ne varsa çıkarın.",
    "Programı yeniden başlatın."
   ]
+ },
+ "eff53ed6c3": {
+  "sym": "E19 / F19 kodu: ısıtma süresi aşıldı",
+  "cause": "Bosch'un destek sayfasına göre ısıtma süresi aşılmış ve bu arıza kendi kendine düzelmez: teknisyen ziyareti gerekir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Bosch servisini arayıp teknisyen randevusu isteyin."
+  ]
  }
 }
