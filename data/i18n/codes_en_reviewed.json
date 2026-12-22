@@ -1050,6 +1050,91 @@
    "m": "Door lock error: the door is not fully closed, or the lock mechanism has failed.",
    "k": "The door or lid is not shut all the way or clothes are caught in it, or the lock or door switch has failed.",
    "f": "Shut the door firmly until you hear the click and take any clothes out of the seal; if the code returns with the door shut, the lock or the switch needs replacing."
+  },
+  "Whirlpool|غسالة ملابس|E2": {
+   "m": "Door lock fault, or a fault in its connections; make sure the door is properly shut.",
+   "k": "The door or lid is not shut all the way or clothes are caught in it, or the lock or door switch has failed.",
+   "f": "Shut the door firmly until you hear the click and take any clothes out of the seal; if the code returns with the door shut, the lock or the switch needs replacing."
+  },
+  "Danby|غسالة ملابس|E1": {
+   "m": "No water coming in, on a portable machine.",
+   "k": "The tap is not fully open, the water pressure is low, the inlet hose is kinked, the valve filter is blocked, or the inlet valve has failed.",
+   "f": "Open the tap fully, straighten the hose, clean the mesh filter at the valve inlet, and if water is arriving and the code stays, it is the valve or the level sensor."
+  },
+  "Frigidaire|غسالة ملابس|E1": {
+   "m": "Long fill, on a top-load model.",
+   "k": "The tap is not fully open, the water pressure is low, the inlet hose is kinked, the valve filter is blocked, or the inlet valve has failed.",
+   "f": "Open the tap fully, straighten the hose, clean the mesh filter at the valve inlet, and if water is arriving and the code stays, it is the valve or the level sensor."
+  },
+  "Hitachi|غسالة ملابس|E1": {
+   "m": "Door lock error: the door is not fully closed, or the latch mechanism has failed.",
+   "k": "The door or lid is not shut all the way or clothes are caught in it, or the lock or door switch has failed.",
+   "f": "Shut the door firmly until you hear the click and take any clothes out of the seal; if the code returns with the door shut, the lock or the switch needs replacing."
+  },
+  "Miele|غسالة ملابس|F15": {
+   "m": "The hot water inlet is restricted.",
+   "k": "The tap is not fully open, the water pressure is low, the inlet hose is kinked, the valve filter is blocked, or the inlet valve has failed.",
+   "f": "Open the tap fully, straighten the hose, clean the mesh filter at the valve inlet, and if water is arriving and the code stays, it is the valve or the level sensor."
+  },
+  "Magic Chef|غسالة ملابس|E1": {
+   "m": "Fill timeout, on a portable machine.",
+   "k": "The tap is not fully open, the water pressure is low, the inlet hose is kinked, the valve filter is blocked, or the inlet valve has failed.",
+   "f": "Open the tap fully, straighten the hose, clean the mesh filter at the valve inlet, and if water is arriving and the code stays, it is the valve or the level sensor."
+  },
+  "Sharp|غسالة أطباق|E1": {
+   "m": "Filling takes longer than normal, or draining is incomplete.",
+   "k": "The tap is closed, the water flow is restricted, the pressure is low, or the drain hose is longer than 10 feet, badly routed, kinked or damaged.",
+   "f": "Open the tap, check the pressure, and check how the drain hose is fitted, its length, its routing and any kink, using the original hose only."
+  },
+  "Unionaire|غسالة ملابس|E1": {
+   "m": "Water fill problem: the drum does not fill in time and the machine stops before starting.",
+   "k": "The inlet valve filter is blocked, the valve itself has failed, or the pressure is weak, the tap is closed or the hose is kinked.",
+   "f": "Open the tap, check the pressure and clean the inlet valve filter. If the problem continues, the inlet valve needs replacing."
+  },
+  "Haier|غسالة أطباق|E2": {
+   "m": "Water draining problem, on the kitchen and counter models.",
+   "k": "The drain hose is kinked or blocked, something is stuck in the drain outlet, or the filter is blocked.",
+   "f": "The user straightens the hose, clears the drain outlet with a stick or thin wire, and cleans the filter. If draining is then fine, run a cycle with white vinegar to clean the turbidity sensor; otherwise it needs a technician."
+  },
+  "Fresh|غسالة ملابس|E4": {
+   "m": "The machine is not draining the water.",
+   "k": "The drain pump is weak or stopped, the pump filter or drain hose is blocked, or the level switch is reading wrong so the board thinks water is still there.",
+   "f": "Unplug it, open the pump filter underneath and clean it, check the hose is not kinked or blocked, and run a drain programme. If the pump runs but does not drain, its impeller is broken or blocked."
+  },
+  "Hitachi|غسالة ملابس|E2": {
+   "m": "Water supply error: the water did not reach the required level in time.",
+   "k": "The tap is not fully open, the water pressure is low, the inlet hose is kinked, the valve filter is blocked, or the inlet valve has failed.",
+   "f": "Open the tap fully, straighten the hose, clean the mesh filter at the valve inlet, and if water is arriving and the code stays, it is the valve or the level sensor."
+  },
+  "Altus|ثلاجة|E4": {
+   "m": "The freezer defrost system is not working, so ice builds up on the evaporator and cooling drops off gradually.",
+   "k": "The defrost heater, the thermostat, or the timer or board that switches them.",
+   "f": "A technician measures the defrost heater and the thermostat for continuity and replaces what has failed. The user can defrost by hand, unplugged for a full day with the door open, until the visit."
+  },
+  "Beko|ثلاجة|E4": {
+   "m": "The freezer defrost system is not working, so ice builds up on the evaporator and cooling drops off gradually.",
+   "k": "The defrost heater, the thermostat, or the timer or board that switches them.",
+   "f": "A technician measures the defrost heater and the thermostat for continuity and replaces what has failed. The user can defrost by hand, unplugged for a full day with the door open, until the visit."
+  },
+  "Blomberg|ثلاجة|E4": {
+   "m": "The freezer defrost system is not working, so ice builds up on the evaporator and cooling drops off gradually.",
+   "k": "The defrost heater, the thermostat, or the timer or board that switches them.",
+   "f": "A technician measures the defrost heater and the thermostat for continuity and replaces what has failed. The user can defrost by hand, unplugged for a full day with the door open, until the visit."
+  },
+  "Grundig|ثلاجة|E4": {
+   "m": "The freezer defrost system is not working, so ice builds up on the evaporator and cooling drops off gradually.",
+   "k": "The defrost heater, the thermostat, or the timer or board that switches them.",
+   "f": "A technician measures the defrost heater and the thermostat for continuity and replaces what has failed. The user can defrost by hand, unplugged for a full day with the door open, until the visit."
+  },
+  "Fresh|غسالة ملابس|E1": {
+   "m": "Weak water fill: the drum does not fill within the allowed time.",
+   "k": "The inlet valve is not opening properly, there is a blockage in the level hose, the thin hose that runs to the sensor, or the level sensor itself has failed.",
+   "f": "Open the tap fully, take the inlet hose off and clean the mesh filter, check that the level hose is not blocked or broken, and if all of that is fine, the valve or the level sensor needs replacing."
+  },
+  "Midea|غسالة ملابس|E1": {
+   "m": "The machine takes more than 30 minutes to fill; the error clears by itself once filling finishes.",
+   "k": "The tap is not fully open, the water pressure is low, the inlet hose is kinked, the valve filter is blocked, or the inlet valve has failed.",
+   "f": "Open the tap fully, straighten the hose, clean the mesh filter at the valve inlet, and if water is arriving and the code stays, it is the valve or the level sensor."
   }
  }
 }
