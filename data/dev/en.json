@@ -19827,5 +19827,109 @@
    "If a wheel is cracked or damaged, throw it away and never use it again."
   ],
   "src": "Worx (USA) — official user manual WX741LM, wheel and guard fitting"
+ },
+ "f3a05dde65": {
+  "sym": "Code FF (Tornado TDV-FN128): no water getting into the dishwasher",
+  "cause": "Tornado's manual says the code means the water inlet system has failed: the tap is closed, the water is cut off, or the filter in the inlet hose is clogged.",
+  "steps": [
+   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check that the water tap is open and water is flowing.",
+   "Take the inlet hose off the tap and clean the filter inside it.",
+   "If the code stays on, contact Tornado authorised service."
+  ]
+ },
+ "1cca35031a": {
+  "sym": "Code F5 (Tornado TDV-FN128): pressure system fault",
+  "cause": "Tornado's manual says the code means a fault in the pressure system inside the dishwasher, and gives the user no action beyond contacting service.",
+  "steps": [
+   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "The maker says this code is fixed by authorised service: contact Tornado authorised service."
+  ]
+ },
+ "45e5af2105": {
+  "sym": "Code F3 (Tornado TDV-FN128): water keeps coming in",
+  "cause": "Tornado's manual says the code means water keeps entering and does not stop, and asks you to close the tap straight away.",
+  "steps": [
+   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Close the water tap straight away.",
+   "The maker says this code is fixed by authorised service: contact Tornado authorised service."
+  ]
+ },
+ "2aa58f6730": {
+  "sym": "Code F2 (Tornado TDV-FN128): the dishwasher will not drain",
+  "cause": "Tornado's manual says the code means the machine cannot discharge water: the drain hose or the filters may be clogged.",
+  "steps": [
+   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Clean the dishwasher filter and the drain hose.",
+   "Cancel the programme.",
+   "If the code stays on, contact Tornado authorised service."
+  ]
+ },
+ "85aa568032": {
+  "sym": "Code F8 (Tornado TDV-FN128): heater fault",
+  "cause": "Tornado's manual says the code means the heater has failed, with no user action beyond contacting service.",
+  "steps": [
+   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "The maker says this code is fixed by authorised service: contact Tornado authorised service."
+  ]
+ },
+ "ac864710ee": {
+  "sym": "Code F1 (Tornado TDV-FN128): overflow",
+  "cause": "Tornado's manual says the code means water rose above the limit, and asks you to unplug the machine and close the tap.",
+  "steps": [
+   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Close the water tap.",
+   "The maker says this code is fixed by authorised service: contact Tornado authorised service."
+  ]
+ },
+ "c5ea9f304c": {
+  "sym": "Code FE (Tornado TDV-FN128): faulty electronic card",
+  "cause": "Tornado's manual says the code means the electronic card has failed, with no user action beyond contacting service.",
+  "steps": [
+   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "The maker says this code is fixed by authorised service: contact Tornado authorised service."
+  ]
+ },
+ "6d16918fc6": {
+  "sym": "Code F7 (Tornado TDV-FN128): overheating",
+  "cause": "Tornado's manual says the code means the machine has overheated, with no user action beyond contacting service.",
+  "steps": [
+   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "The maker says this code is fixed by authorised service: contact Tornado authorised service."
+  ]
+ },
+ "e42e6f442e": {
+  "sym": "Code F9 (Tornado TDV-FN128): diverter position error",
+  "cause": "Tornado's manual says the code means the water diverter is in the wrong position, with no user action beyond contacting service.",
+  "steps": [
+   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "The maker says this code is fixed by authorised service: contact Tornado authorised service."
+  ]
+ },
+ "4b23f1f913": {
+  "sym": "Code F6 (Tornado TDV-FN128): faulty heater sensor",
+  "cause": "Tornado's manual says the code means the heater sensor has failed, with no user action beyond contacting service.",
+  "steps": [
+   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "The maker says this code is fixed by authorised service: contact Tornado authorised service."
+  ]
+ },
+ "f323dbd2aa": {
+  "sym": "Code HI (Tornado TDV-FN128): mains voltage too high",
+  "cause": "Tornado's manual says the code means the supply voltage is higher than the dishwasher accepts.",
+  "steps": [
+   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check that the supply is steady, and do not run the dishwasher on the same line as heavy appliances.",
+   "The maker says this code is fixed by authorised service: contact Tornado authorised service."
+  ]
+ },
+ "1abe38baac": {
+  "sym": "Code LO (Tornado TDV-FN128): mains voltage too low",
+  "cause": "Tornado's manual says the code means the supply voltage is lower than the dishwasher accepts.",
+  "steps": [
+   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check that the supply is steady; a long extension lead or a line shared with heavy appliances can cause it.",
+   "The maker says this code is fixed by authorised service: contact Tornado authorised service."
+  ]
  }
 }

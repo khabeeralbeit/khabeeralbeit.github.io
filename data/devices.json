@@ -36978,6 +36978,206 @@
    "src": "Worx (أمريكا) — دليل الاستخدام الرسمي WX741LM، تركيب القرص والواقي",
    "url": "https://www.worx.com/media/wysiwyg/pdp-pages/manuals/WX741LM.pdf",
    "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "f3a05dde65",
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Tornado",
+   "sym": "كود FF (Tornado TDV-FN128): مية الدخول مش واصلة للغسالة",
+   "cause": "دليل Tornado بيقول الكود ده معناه فشل في نظام دخول المية: المحبس مقفول، أو المية مقطوعة، أو فلتر خرطوم الدخول مسدود.",
+   "steps": [
+    "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اتأكد إن محبس المية مفتوح والمية واصلة.",
+    "افصل خرطوم الدخول من المحبس ونضّف الفلتر اللي جواه.",
+    "لو الكود فضل ظاهر، اتصل بخدمة Tornado المعتمدة."
+   ],
+   "src": "Tornado (Elaraby) — دليل المستخدم TDV-FN128CDX، جدول الأعطال التلقائية",
+   "url": "https://tornadoapis.blob.core.windows.net/tornado/Media/Files/Products/12284/TORNADO%20Dishwasher%20TDV-FN128CDX%20Owner%20Manual%20In%20EN.pdf",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "1cca35031a",
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Tornado",
+   "sym": "كود F5 (Tornado TDV-FN128): عطل في نظام الضغط",
+   "cause": "دليل Tornado بيقول الكود ده معناه عطل في نظام الضغط جوه الغسالة، والمصنّع مش بيقول للمستخدم يعمل إيه غير إنه يتصل بالخدمة.",
+   "steps": [
+    "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "المصنّع بيقول الكود ده بيتصلح عند خدمة معتمدة: اتصل بخدمة Tornado المعتمدة."
+   ],
+   "src": "Tornado (Elaraby) — دليل المستخدم TDV-FN128CDX، جدول الأعطال التلقائية",
+   "url": "https://tornadoapis.blob.core.windows.net/tornado/Media/Files/Products/12284/TORNADO%20Dishwasher%20TDV-FN128CDX%20Owner%20Manual%20In%20EN.pdf",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "45e5af2105",
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Tornado",
+   "sym": "كود F3 (Tornado TDV-FN128): مية داخلة باستمرار",
+   "cause": "دليل Tornado بيقول الكود ده معناه إن المية بتفضل داخلة ومش بتقف، وبيطلب إنك تقفل المحبس على طول.",
+   "steps": [
+    "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اقفل محبس المية على طول.",
+    "المصنّع بيقول الكود ده بيتصلح عند خدمة معتمدة: اتصل بخدمة Tornado المعتمدة."
+   ],
+   "src": "Tornado (Elaraby) — دليل المستخدم TDV-FN128CDX، جدول الأعطال التلقائية",
+   "url": "https://tornadoapis.blob.core.windows.net/tornado/Media/Files/Products/12284/TORNADO%20Dishwasher%20TDV-FN128CDX%20Owner%20Manual%20In%20EN.pdf",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "2aa58f6730",
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Tornado",
+   "sym": "كود F2 (Tornado TDV-FN128): الغسالة مش بتصرّف المية",
+   "cause": "دليل Tornado بيقول الكود ده معناه إن الغسالة مش قادرة تصرّف المية: خرطوم الصرف أو الفلاتر مسدودة.",
+   "steps": [
+    "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "نضّف فلتر الغسالة وخرطوم الصرف.",
+    "اقفل البرنامج (Cancel).",
+    "لو الكود فضل ظاهر، اتصل بخدمة Tornado المعتمدة."
+   ],
+   "src": "Tornado (Elaraby) — دليل المستخدم TDV-FN128CDX، جدول الأعطال التلقائية",
+   "url": "https://tornadoapis.blob.core.windows.net/tornado/Media/Files/Products/12284/TORNADO%20Dishwasher%20TDV-FN128CDX%20Owner%20Manual%20In%20EN.pdf",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "85aa568032",
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Tornado",
+   "sym": "كود F8 (Tornado TDV-FN128): عطل في السخان",
+   "cause": "دليل Tornado بيقول الكود ده معناه عطل في السخان، ومفيش إجراء للمستخدم غير الاتصال بالخدمة.",
+   "steps": [
+    "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "المصنّع بيقول الكود ده بيتصلح عند خدمة معتمدة: اتصل بخدمة Tornado المعتمدة."
+   ],
+   "src": "Tornado (Elaraby) — دليل المستخدم TDV-FN128CDX، جدول الأعطال التلقائية",
+   "url": "https://tornadoapis.blob.core.windows.net/tornado/Media/Files/Products/12284/TORNADO%20Dishwasher%20TDV-FN128CDX%20Owner%20Manual%20In%20EN.pdf",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "ac864710ee",
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Tornado",
+   "sym": "كود F1 (Tornado TDV-FN128): طفح مية",
+   "cause": "دليل Tornado بيقول الكود ده معناه إن المية زادت عن الحد، وبيطلب فصل الغسالة من الكهربا وقفل المحبس.",
+   "steps": [
+    "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اقفل محبس المية.",
+    "المصنّع بيقول الكود ده بيتصلح عند خدمة معتمدة: اتصل بخدمة Tornado المعتمدة."
+   ],
+   "src": "Tornado (Elaraby) — دليل المستخدم TDV-FN128CDX، جدول الأعطال التلقائية",
+   "url": "https://tornadoapis.blob.core.windows.net/tornado/Media/Files/Products/12284/TORNADO%20Dishwasher%20TDV-FN128CDX%20Owner%20Manual%20In%20EN.pdf",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "c5ea9f304c",
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Tornado",
+   "sym": "كود FE (Tornado TDV-FN128): عطل في الكارتة الإلكترونية",
+   "cause": "دليل Tornado بيقول الكود ده معناه عطل في الكارتة الإلكترونية، ومفيش إجراء للمستخدم غير الاتصال بالخدمة.",
+   "steps": [
+    "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "المصنّع بيقول الكود ده بيتصلح عند خدمة معتمدة: اتصل بخدمة Tornado المعتمدة."
+   ],
+   "src": "Tornado (Elaraby) — دليل المستخدم TDV-FN128CDX، جدول الأعطال التلقائية",
+   "url": "https://tornadoapis.blob.core.windows.net/tornado/Media/Files/Products/12284/TORNADO%20Dishwasher%20TDV-FN128CDX%20Owner%20Manual%20In%20EN.pdf",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "6d16918fc6",
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Tornado",
+   "sym": "كود F7 (Tornado TDV-FN128): سخونة زيادة",
+   "cause": "دليل Tornado بيقول الكود ده معناه سخونة زيادة في الغسالة، ومفيش إجراء للمستخدم غير الاتصال بالخدمة.",
+   "steps": [
+    "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "المصنّع بيقول الكود ده بيتصلح عند خدمة معتمدة: اتصل بخدمة Tornado المعتمدة."
+   ],
+   "src": "Tornado (Elaraby) — دليل المستخدم TDV-FN128CDX، جدول الأعطال التلقائية",
+   "url": "https://tornadoapis.blob.core.windows.net/tornado/Media/Files/Products/12284/TORNADO%20Dishwasher%20TDV-FN128CDX%20Owner%20Manual%20In%20EN.pdf",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "e42e6f442e",
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Tornado",
+   "sym": "كود F9 (Tornado TDV-FN128): عطل في موضع الموزّع (Diverter)",
+   "cause": "دليل Tornado بيقول الكود ده معناه إن موضع موزّع المية غلط، ومفيش إجراء للمستخدم غير الاتصال بالخدمة.",
+   "steps": [
+    "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "المصنّع بيقول الكود ده بيتصلح عند خدمة معتمدة: اتصل بخدمة Tornado المعتمدة."
+   ],
+   "src": "Tornado (Elaraby) — دليل المستخدم TDV-FN128CDX، جدول الأعطال التلقائية",
+   "url": "https://tornadoapis.blob.core.windows.net/tornado/Media/Files/Products/12284/TORNADO%20Dishwasher%20TDV-FN128CDX%20Owner%20Manual%20In%20EN.pdf",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "4b23f1f913",
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Tornado",
+   "sym": "كود F6 (Tornado TDV-FN128): حساس السخان بايظ",
+   "cause": "دليل Tornado بيقول الكود ده معناه إن حساس السخان بايظ، ومفيش إجراء للمستخدم غير الاتصال بالخدمة.",
+   "steps": [
+    "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "المصنّع بيقول الكود ده بيتصلح عند خدمة معتمدة: اتصل بخدمة Tornado المعتمدة."
+   ],
+   "src": "Tornado (Elaraby) — دليل المستخدم TDV-FN128CDX، جدول الأعطال التلقائية",
+   "url": "https://tornadoapis.blob.core.windows.net/tornado/Media/Files/Products/12284/TORNADO%20Dishwasher%20TDV-FN128CDX%20Owner%20Manual%20In%20EN.pdf",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "f323dbd2aa",
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Tornado",
+   "sym": "كود HI (Tornado TDV-FN128): جهد الكهربا عالي",
+   "cause": "دليل Tornado بيقول الكود ده معناه إن جهد الكهربا أعلى من اللي الغسالة بتقبله.",
+   "steps": [
+    "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اتأكد إن الكهربا مستقرة، ومتشغّلش الغسالة على نفس الخط مع أجهزة كبيرة.",
+    "المصنّع بيقول الكود ده بيتصلح عند خدمة معتمدة: اتصل بخدمة Tornado المعتمدة."
+   ],
+   "src": "Tornado (Elaraby) — دليل المستخدم TDV-FN128CDX، جدول الأعطال التلقائية",
+   "url": "https://tornadoapis.blob.core.windows.net/tornado/Media/Files/Products/12284/TORNADO%20Dishwasher%20TDV-FN128CDX%20Owner%20Manual%20In%20EN.pdf",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "1abe38baac",
+   "sec": "home",
+   "dev": "غسالة أطباق",
+   "dev_en": "dishwasher",
+   "brand": "Tornado",
+   "sym": "كود LO (Tornado TDV-FN128): جهد الكهربا واطي",
+   "cause": "دليل Tornado بيقول الكود ده معناه إن جهد الكهربا أقل من اللي الغسالة بتقبله.",
+   "steps": [
+    "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اتأكد إن الكهربا مستقرة، وخد بالك إن الوصلة الطويلة أو الخط المشترك مع أجهزة كبيرة ممكن تكون السبب.",
+    "المصنّع بيقول الكود ده بيتصلح عند خدمة معتمدة: اتصل بخدمة Tornado المعتمدة."
+   ],
+   "src": "Tornado (Elaraby) — دليل المستخدم TDV-FN128CDX، جدول الأعطال التلقائية",
+   "url": "https://tornadoapis.blob.core.windows.net/tornado/Media/Files/Products/12284/TORNADO%20Dishwasher%20TDV-FN128CDX%20Owner%20Manual%20In%20EN.pdf",
+   "level": "1 - الشركة المصنعة"
   }
  ]
 }

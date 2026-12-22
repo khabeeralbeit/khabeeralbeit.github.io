@@ -19827,5 +19827,111 @@
    "Disk çatlak veya hasarlıysa atın ve bir daha kullanmayın."
   ],
   "src": "Worx (ABD) — resmî kullanım kılavuzu WX741LM, disk ve muhafaza montajı"
+ },
+ "f3a05dde65": {
+  "sym": "Kod FF (Tornado TDV-FN128): bulaşık makinesine su girmiyor",
+  "cause": "Tornado'nun kılavuzuna göre kod, su giriş sisteminde arıza olduğunu gösterir: musluk kapalı, su kesik ya da giriş hortumunun filtresi tıkalı.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Musluğun açık ve suyun geldiğinden emin olun.",
+   "Giriş hortumunu musluktan çıkarıp içindeki filtreyi temizleyin.",
+   "Kod devam ederse Tornado yetkili servisini arayın.",
+   "Üretici bu kodun yetkili serviste çözüldüğünü söylüyor: Tornado yetkili servisini arayın."
+  ]
+ },
+ "1cca35031a": {
+  "sym": "Kod F5 (Tornado TDV-FN128): basınç sistemi arızası",
+  "cause": "Tornado'nun kılavuzuna göre kod, makinenin içindeki basınç sisteminde arıza olduğunu gösterir ve kullanıcıya servisi aramaktan başka bir işlem vermez.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Üretici bu kodun yetkili serviste çözüldüğünü söylüyor: Tornado yetkili servisini arayın."
+  ]
+ },
+ "45e5af2105": {
+  "sym": "Kod F3 (Tornado TDV-FN128): su sürekli giriyor",
+  "cause": "Tornado'nun kılavuzuna göre su girmeye devam ediyor ve durmuyor; musluğu hemen kapatmanızı istiyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Su musluğunu hemen kapatın.",
+   "Üretici bu kodun yetkili serviste çözüldüğünü söylüyor: Tornado yetkili servisini arayın."
+  ]
+ },
+ "2aa58f6730": {
+  "sym": "Kod F2 (Tornado TDV-FN128): bulaşık makinesi suyu boşaltmıyor",
+  "cause": "Tornado'nun kılavuzuna göre makine suyu tahliye edemiyor: tahliye hortumu veya filtreler tıkalı olabilir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Makinenin filtresini ve tahliye hortumunu temizleyin.",
+   "Programı iptal edin.",
+   "Kod devam ederse Tornado yetkili servisini arayın.",
+   "Üretici bu kodun yetkili serviste çözüldüğünü söylüyor: Tornado yetkili servisini arayın."
+  ]
+ },
+ "85aa568032": {
+  "sym": "Kod F8 (Tornado TDV-FN128): ısıtıcı arızası",
+  "cause": "Tornado'nun kılavuzuna göre ısıtıcı arızalanmış; kullanıcı için servisi aramaktan başka işlem yok.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Üretici bu kodun yetkili serviste çözüldüğünü söylüyor: Tornado yetkili servisini arayın."
+  ]
+ },
+ "ac864710ee": {
+  "sym": "Kod F1 (Tornado TDV-FN128): su taşması",
+  "cause": "Tornado'nun kılavuzuna göre su sınırın üzerine çıkmış; makinenin fişini çekmenizi ve musluğu kapatmanızı istiyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Su musluğunu kapatın.",
+   "Üretici bu kodun yetkili serviste çözüldüğünü söylüyor: Tornado yetkili servisini arayın."
+  ]
+ },
+ "c5ea9f304c": {
+  "sym": "Kod FE (Tornado TDV-FN128): elektronik kart arızası",
+  "cause": "Tornado'nun kılavuzuna göre elektronik kart arızalanmış; kullanıcı için servisi aramaktan başka işlem yok.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Üretici bu kodun yetkili serviste çözüldüğünü söylüyor: Tornado yetkili servisini arayın."
+  ]
+ },
+ "6d16918fc6": {
+  "sym": "Kod F7 (Tornado TDV-FN128): aşırı ısınma",
+  "cause": "Tornado'nun kılavuzuna göre makine aşırı ısınmış; kullanıcı için servisi aramaktan başka işlem yok.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Üretici bu kodun yetkili serviste çözüldüğünü söylüyor: Tornado yetkili servisini arayın."
+  ]
+ },
+ "e42e6f442e": {
+  "sym": "Kod F9 (Tornado TDV-FN128): yönlendirici konum hatası",
+  "cause": "Tornado'nun kılavuzuna göre su yönlendiricisi yanlış konumda; kullanıcı için servisi aramaktan başka işlem yok.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Üretici bu kodun yetkili serviste çözüldüğünü söylüyor: Tornado yetkili servisini arayın."
+  ]
+ },
+ "4b23f1f913": {
+  "sym": "Kod F6 (Tornado TDV-FN128): ısıtıcı sensörü arızalı",
+  "cause": "Tornado'nun kılavuzuna göre ısıtıcı sensörü arızalanmış; kullanıcı için servisi aramaktan başka işlem yok.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Üretici bu kodun yetkili serviste çözüldüğünü söylüyor: Tornado yetkili servisini arayın."
+  ]
+ },
+ "f323dbd2aa": {
+  "sym": "Kod HI (Tornado TDV-FN128): şebeke gerilimi çok yüksek",
+  "cause": "Tornado'nun kılavuzuna göre besleme gerilimi makinenin kabul ettiğinden yüksek.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Tesisatın düzenli olduğunu kontrol edin ve makineyi ağır cihazlarla aynı hatta çalıştırmayın.",
+   "Üretici bu kodun yetkili serviste çözüldüğünü söylüyor: Tornado yetkili servisini arayın."
+  ]
+ },
+ "1abe38baac": {
+  "sym": "Kod LO (Tornado TDV-FN128): şebeke gerilimi çok düşük",
+  "cause": "Tornado'nun kılavuzuna göre besleme gerilimi makinenin kabul ettiğinden düşük.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Tesisatın düzenli olduğunu kontrol edin; uzun uzatma kablosu veya ağır cihazlarla paylaşılan hat buna yol açabilir.",
+   "Üretici bu kodun yetkili serviste çözüldüğünü söylüyor: Tornado yetkili servisini arayın."
+  ]
  }
 }

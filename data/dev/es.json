@@ -19825,5 +19825,111 @@
    "Si un disco está agrietado o dañado, tírelo y no lo use nunca más."
   ],
   "src": "Worx (EE. UU.) — manual de usuario oficial WX741LM, montaje del disco y la protección"
+ },
+ "f3a05dde65": {
+  "sym": "Código FF (Tornado TDV-FN128): no entra agua en el lavavajillas",
+  "cause": "El manual de Tornado indica que el código significa un fallo del sistema de entrada de agua: el grifo está cerrado, no hay agua o el filtro del tubo de entrada está obstruido.",
+  "steps": [
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Compruebe que el grifo está abierto y que sale agua.",
+   "Quite el tubo de entrada del grifo y limpie el filtro que lleva dentro.",
+   "Si el código sigue apareciendo, llame al servicio técnico autorizado de Tornado.",
+   "El fabricante indica que este código lo resuelve el servicio técnico autorizado: llame al servicio técnico autorizado de Tornado."
+  ]
+ },
+ "1cca35031a": {
+  "sym": "Código F5 (Tornado TDV-FN128): fallo del sistema de presión",
+  "cause": "El manual de Tornado indica un fallo en el sistema de presión del lavavajillas y no da al usuario otra acción que llamar al servicio técnico.",
+  "steps": [
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "El fabricante indica que este código lo resuelve el servicio técnico autorizado: llame al servicio técnico autorizado de Tornado."
+  ]
+ },
+ "45e5af2105": {
+  "sym": "Código F3 (Tornado TDV-FN128): el agua entra sin parar",
+  "cause": "El manual de Tornado indica que el agua sigue entrando y no se detiene, y pide cerrar el grifo de inmediato.",
+  "steps": [
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Cierre el grifo de inmediato.",
+   "El fabricante indica que este código lo resuelve el servicio técnico autorizado: llame al servicio técnico autorizado de Tornado."
+  ]
+ },
+ "2aa58f6730": {
+  "sym": "Código F2 (Tornado TDV-FN128): el lavavajillas no desagua",
+  "cause": "El manual de Tornado indica que la máquina no puede evacuar el agua: el tubo de desagüe o los filtros pueden estar obstruidos.",
+  "steps": [
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Limpie el filtro del lavavajillas y el tubo de desagüe.",
+   "Cancele el programa.",
+   "Si el código sigue apareciendo, llame al servicio técnico autorizado de Tornado.",
+   "El fabricante indica que este código lo resuelve el servicio técnico autorizado: llame al servicio técnico autorizado de Tornado."
+  ]
+ },
+ "85aa568032": {
+  "sym": "Código F8 (Tornado TDV-FN128): fallo del calentador",
+  "cause": "El manual de Tornado indica que el calentador ha fallado y no da al usuario otra acción que llamar al servicio técnico.",
+  "steps": [
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "El fabricante indica que este código lo resuelve el servicio técnico autorizado: llame al servicio técnico autorizado de Tornado."
+  ]
+ },
+ "ac864710ee": {
+  "sym": "Código F1 (Tornado TDV-FN128): desbordamiento",
+  "cause": "El manual de Tornado indica que el agua subió por encima del límite y pide desenchufar la máquina y cerrar el grifo.",
+  "steps": [
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Cierre el grifo.",
+   "El fabricante indica que este código lo resuelve el servicio técnico autorizado: llame al servicio técnico autorizado de Tornado."
+  ]
+ },
+ "c5ea9f304c": {
+  "sym": "Código FE (Tornado TDV-FN128): fallo de la tarjeta electrónica",
+  "cause": "El manual de Tornado indica que la tarjeta electrónica ha fallado y no da al usuario otra acción que llamar al servicio técnico.",
+  "steps": [
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "El fabricante indica que este código lo resuelve el servicio técnico autorizado: llame al servicio técnico autorizado de Tornado."
+  ]
+ },
+ "6d16918fc6": {
+  "sym": "Código F7 (Tornado TDV-FN128): sobrecalentamiento",
+  "cause": "El manual de Tornado indica que la máquina se ha sobrecalentado y no da al usuario otra acción que llamar al servicio técnico.",
+  "steps": [
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "El fabricante indica que este código lo resuelve el servicio técnico autorizado: llame al servicio técnico autorizado de Tornado."
+  ]
+ },
+ "e42e6f442e": {
+  "sym": "Código F9 (Tornado TDV-FN128): error de posición del distribuidor",
+  "cause": "El manual de Tornado indica que el distribuidor de agua está en la posición equivocada y no da al usuario otra acción que llamar al servicio técnico.",
+  "steps": [
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "El fabricante indica que este código lo resuelve el servicio técnico autorizado: llame al servicio técnico autorizado de Tornado."
+  ]
+ },
+ "4b23f1f913": {
+  "sym": "Código F6 (Tornado TDV-FN128): sensor del calentador averiado",
+  "cause": "El manual de Tornado indica que el sensor del calentador ha fallado y no da al usuario otra acción que llamar al servicio técnico.",
+  "steps": [
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "El fabricante indica que este código lo resuelve el servicio técnico autorizado: llame al servicio técnico autorizado de Tornado."
+  ]
+ },
+ "f323dbd2aa": {
+  "sym": "Código HI (Tornado TDV-FN128): tensión de red demasiado alta",
+  "cause": "El manual de Tornado indica que la tensión de alimentación es más alta de lo que acepta el lavavajillas.",
+  "steps": [
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Compruebe que la instalación es estable y no use el lavavajillas en la misma línea que aparatos de gran consumo.",
+   "El fabricante indica que este código lo resuelve el servicio técnico autorizado: llame al servicio técnico autorizado de Tornado."
+  ]
+ },
+ "1abe38baac": {
+  "sym": "Código LO (Tornado TDV-FN128): tensión de red demasiado baja",
+  "cause": "El manual de Tornado indica que la tensión de alimentación es más baja de lo que acepta el lavavajillas.",
+  "steps": [
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Compruebe que la instalación es estable; una alargadera larga o una línea compartida con aparatos de gran consumo puede causarlo.",
+   "El fabricante indica que este código lo resuelve el servicio técnico autorizado: llame al servicio técnico autorizado de Tornado."
+  ]
  }
 }
