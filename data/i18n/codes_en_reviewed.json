@@ -1810,6 +1810,156 @@
    "m": "On older models: the discharge temperature sensor.",
    "k": "The sensor or its lead.",
    "f": "A technician measures and replaces the sensor."
+  },
+  "TCL|ثلاجة|E5": {
+   "m": "Freezer temperature sensor fault.",
+   "k": "The sensor or its lead.",
+   "f": "A technician measures and replaces the sensor."
+  },
+  "Teka|غسالة أطباق|E5": {
+   "m": "Water inlet fault: the machine is not taking water, or is taking it wrongly.",
+   "k": "The water connections are wrong, the tap is closed, or the inlet filter is blocked.",
+   "f": "Check the connections, open the tap and clean the filter; if the code stays, it needs service."
+  },
+  "Amica|غسالة أطباق|E5": {
+   "m": "Fan fault.",
+   "k": "The drying fan is jammed, or its motor has failed.",
+   "f": "Call Amica service."
+  },
+  "Smeg|غسالة أطباق|E5": {
+   "m": "Water inlet fault: the machine is not taking water, or is taking it wrongly.",
+   "k": "The water connections are wrong, the tap is closed, or the inlet filter is blocked.",
+   "f": "Check the connections, open the tap and clean the filter; if the code stays, it needs service."
+  },
+  "Blue Star|تكييف|E5": {
+   "m": "Compressor 1 discharge temperature is high.",
+   "k": "Low refrigerant, or a blockage.",
+   "f": "Technician job: measure the temperature and the pressure."
+  },
+  "Kelvinator|تكييف|E5": {
+   "m": "Overcurrent protection.",
+   "k": "An unstable supply or a high load.",
+   "f": "The user checks the supply and runs it through a voltage regulator. If the code returns, a technician is needed."
+  },
+  "York|تكييف|E5": {
+   "m": "Evaporator coil temperature sensor fault.",
+   "k": "The sensor or its lead.",
+   "f": "A technician measures and replaces the sensor."
+  },
+  "Voltas|تكييف|E5": {
+   "m": "Fan motor fault.",
+   "k": "The fan motor, the capacitor or the board.",
+   "f": "Technician job: the fan needs checking. There is no fix at home."
+  },
+  "Orient|تكييف|E5": {
+   "m": "Communication fault between the indoor and outdoor units.",
+   "k": "The connecting cable, the lead or the board.",
+   "f": "The connecting cable, the lead and the board need checking."
+  },
+  "PEL|تكييف|E5": {
+   "m": "Communication fault between the indoor and outdoor units, which also shows as 5E.",
+   "k": "The connecting cable, the lead or the board.",
+   "f": "The connecting cable, the lead and the board need checking."
+  },
+  "Tornado|غسالة أطباق|F1": {
+   "m": "Water flooding.",
+   "k": "The document does not give the cause.",
+   "f": "Switch the machine off and close the tap. Call customer service."
+  },
+  "Tornado|مجفف ملابس|F1": {
+   "m": "The dryer does not start the drying cycle.",
+   "k": "The control board is not fitted properly in its housing, or it has failed.",
+   "f": "Check that the electronic board is fitted properly in its housing and that the START/PAUSE button on the board is not stuck. If the board is in place, replace the power board."
+  },
+  "Fresh|تكييف|F1": {
+   "m": "Room sensor fault.",
+   "k": "The indoor air temperature sensor (room sensor) is open or out of range.",
+   "f": "Measure the sensor and its connection on the indoor board, and replace it if it is out of range."
+  },
+  "Beko|غسالة ملابس|F1": {
+   "m": "The water level sensor is abnormal.",
+   "k": "A fault in the water level sensor.",
+   "f": "Unplug it and have someone qualified look at it."
+  },
+  "Bosch|تكييف|F1": {
+   "m": "The outdoor ambient temperature sensor (T4) is open or shorted.",
+   "k": "The sensor on the outdoor unit, or its lead.",
+   "f": "A technician measures and replaces the sensor."
+  },
+  "Whirlpool|ميكروويف|F1": {
+   "m": "The cavity temperature sensor is open, so the machine stops the magnetron as a protection.",
+   "k": "The sensor, its lead or its plug.",
+   "f": "A technician measures the sensor resistance and replaces it. The user unplugs it for two minutes; if the code returns, do not use the machine and wait for the technician."
+  },
+  "Haier|ثلاجة|F1": {
+   "m": "Fridge temperature sensor R1 fault.",
+   "k": "The sensor is open or shorted.",
+   "f": "Check the sensor and its connection."
+  },
+  "Haier|تكييف|F1": {
+   "m": "IPM protection has triggered.",
+   "k": "Overheating, an overload, or a fault in the IPM module.",
+   "f": "Check the cooling, the load and the IPM circuit."
+  },
+  "Carrier|تكييف|F1": {
+   "m": "The outdoor ambient temperature sensor (T4) is open or shorted.",
+   "k": "The sensor or its connection.",
+   "f": "The sensor needs checking."
+  },
+  "Gree|تكييف|F1": {
+   "m": "Evaporator temperature sensor fault.",
+   "k": "The sensor or its connection.",
+   "f": "Check the sensor and the connections."
+  },
+  "Electrolux|غسالة أطباق|F1": {
+   "m": "Overflow.",
+   "k": "Too much water inside the machine.",
+   "f": "Unplug it and close the tap straight away, take the water out of the base before running it again, and call service."
+  },
+  "Electrolux|فرن|F1": {
+   "m": "The door will not lock.",
+   "k": "The door lock system.",
+   "f": "The door lock system needs checking."
+  },
+  "KitchenAid|ثلاجة|F1": {
+   "m": "Fridge compartment air sensor fault.",
+   "k": "The sensor or its connection.",
+   "f": "Check the sensor and the connection."
+  },
+  "Miele|مجفف ملابس|F1": {
+   "m": "The heater bank temperature sensor (2R30) is shorted and read above 250C.",
+   "k": "The sensor, its terminals or its plug.",
+   "f": "Check the sensor, its terminals and its plug for a short or a break, and measure how it performs."
+  },
+  "KitchenAid|فرن|F1": {
+   "m": "A fault in the electronics.",
+   "k": "The control board.",
+   "f": "The electronic control board needs replacing."
+  },
+  "Vestel|سطح طبخ|F1": {
+   "m": "Ambient light is too bright on the touch sensor.",
+   "k": "Strong light on the control surface.",
+   "f": "Dim the light or move the light source away."
+  },
+  "Godrej|تكييف|F1": {
+   "m": "Abnormal compressor start: a missing phase, or rotation in the wrong direction.",
+   "k": "The service manual gives the fault description only, with no specific cause.",
+   "f": "Check the outdoor unit supply, the phases and the terminal order."
+  },
+  "Videocon|غسالة ملابس|F1": {
+   "m": "Electronic board fault.",
+   "k": "The control board.",
+   "f": "A technician checks the board."
+  },
+  "Miele|غسالة ملابس|F1": {
+   "m": "A short in the wash heater temperature sensor.",
+   "k": "The heater, the relay or the temperature sensor (NTC) is not working properly.",
+   "f": "A technician measures the heater, the sensor and the relay; do not use hot programmes before it is repaired."
+  },
+  "Universal|غسالة ملابس|F1": {
+   "m": "The machine's draining needs checking.",
+   "k": "The pump filter is blocked, the drain hose is kinked or too high, or the pump or its connection has failed.",
+   "f": "Unplug it, clean the pump filter, check the hose and its height, and measure the pump; if it runs without draining, it is the pump or its impeller."
   }
  }
 }
