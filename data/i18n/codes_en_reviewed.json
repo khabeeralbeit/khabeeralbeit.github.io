@@ -425,6 +425,156 @@
    "m": "The machine cannot drain after the cycle, shown as fault 2.",
    "k": "The drain or the pump.",
    "f": "Check the filter, the hose and the pump."
+  },
+  "White Point|غسالة ملابس|E2": {
+   "m": "The spin takes longer than it should.",
+   "k": "The drain filter is blocked, or the drain hose is kinked or blocked.",
+   "f": "Clean the drain filter and the drain hose."
+  },
+  "Arçelik|ثلاجة|E2": {
+   "m": "Fridge evaporator sensor (FF Eva Sensor) fault.",
+   "k": "The sensor or its connection.",
+   "f": "The sensor needs checking. The compressor runs for 35 minutes and stops for 25."
+  },
+  "Gorenje|غسالة أطباق|E4": {
+   "m": "Water temperature monitoring fault.",
+   "k": "The temperature sensor is not reading correctly.",
+   "f": "Switch the machine off and on and start the programme again. If the code returns, it needs service."
+  },
+  "Bosch|غسالة ملابس|E4": {
+   "m": "Unbalanced load.",
+   "k": "The clothes are not spread out, or the machine is not level.",
+   "f": "Spread the clothes by hand and press Start, and level the machine's feet."
+  },
+  "Fujitsu|تكييف|E1": {
+   "m": "Communication error between the indoor and outdoor units.",
+   "k": "The cable between the two units.",
+   "f": "The user switches the breaker off for five minutes. If the code returns, a technician is needed."
+  },
+  "Mitsubishi Electric|تكييف|E1": {
+   "m": "Wired remote control board fault.",
+   "k": "The wired remote board or its lead.",
+   "f": "A technician checks the remote lead and replaces the board if it is faulty."
+  },
+  "Samsung|تكييف|E1": {
+   "m": "A sensor or an internal component has failed; it needs authorised service.",
+   "k": "A sensor or a board in the indoor unit.",
+   "f": "Technician job: the sensors and the board need diagnosing."
+  },
+  "Voltas Beko|غسالة ملابس|E2": {
+   "m": "Heater or heating circuit fault.",
+   "k": "The heater is open or the relay has failed, so the temperature does not rise as it should.",
+   "f": "The heater and the relay need measuring."
+  },
+  "Blue Star|تكييف|E2": {
+   "m": "The high pressure switch has tripped for the third time in an hour.",
+   "k": "A recurring high pressure fault.",
+   "f": "Urgent technician job: the pressure, the coil and the fan need checking."
+  },
+  "Elba|غسالة ملابس|E1": {
+   "m": "No water entering the machine (fill fault).",
+   "k": "The inlet valve, the water pressure or the filter.",
+   "f": "Check the tap, the hose, the filter and the inlet valve."
+  },
+  "Videocon|غسالة ملابس|E1": {
+   "m": "Not enough water has come in to start the programme.",
+   "k": "Low water pressure, or a blocked inlet filter.",
+   "f": "Open the tap, clean the inlet filter and straighten the hose."
+  },
+  "Amica|غسالة أطباق|E1": {
+   "m": "Flooding or a water leak.",
+   "k": "Too much water, or a leak from a component inside.",
+   "f": "Close the main water tap straight away and call service. Do not run the machine."
+  },
+  "Zanussi|غسالة ملابس|E1": {
+   "m": "The machine is not taking water into the drum.",
+   "k": "The tap is closed, or the inlet hose or filter is blocked.",
+   "f": "Open the tap, and clean the tap filter and the inlet filter."
+  },
+  "Ariston|غسالة ملابس|F15": {
+   "m": "The drying heater relay is stuck, on washer-dryers.",
+   "k": "The relay has welded closed on the board.",
+   "f": "A board fault: do not use a drying programme before it is repaired."
+  },
+  "PEL|تكييف|E2": {
+   "m": "The outdoor coil sensor is faulty.",
+   "k": "The sensor, its lead, or dust built up on the coil.",
+   "f": "The sensor, its lead and the coil need checking."
+  },
+  "Weissgauff|غسالة ملابس|E4": {
+   "m": "Draining fault, in the WMD 788 and WMD 888 manuals.",
+   "k": "The filter, the hose or the drain pump.",
+   "f": "The user cleans the filter and the hose. If the code returns, a technician is needed."
+  },
+  "White Point|غسالة ملابس|E1": {
+   "m": "Filling takes longer than it should.",
+   "k": "A problem with the inlet strainer, or low water pressure.",
+   "f": "Clean the inlet strainer and check the water pressure."
+  },
+  "Haier|تكييف|E1": {
+   "m": "Indoor room temperature sensor fault.",
+   "k": "The sensor or its connection on the indoor board.",
+   "f": "Measure the sensor resistance and compare it with the table, and check the connection."
+  },
+  "Miele|غسالة أطباق|F15": {
+   "m": "Water inlet fault on the hot water line.",
+   "k": "The hot water line or the valve.",
+   "f": "The user connects the machine to cold water. If the code stays, a technician is needed."
+  },
+  "TCL|ثلاجة|E1": {
+   "m": "Evaporator sensor fault.",
+   "k": "The sensor, how it is fitted, or its lead.",
+   "f": "A technician measures and replaces the sensor. The signs are ice on the evaporator and weak cooling."
+  },
+  "Dawlance|غسالة ملابس|E2": {
+   "m": "The water will not drain and the drum stays full.",
+   "k": "The pump filter or the drain hose is blocked, or the pump is weak.",
+   "f": "Clean the filter and the hose, and check the pump."
+  },
+  "Hisense|ثلاجة|E4": {
+   "m": "Defrost heater or circuit fault.",
+   "k": "The heater, the thermostat or the thermal fuse.",
+   "f": "Technician job: measure the heater and the fuse for continuity and replace what has failed."
+  },
+  "Toshiba|غسالة أطباق|E4": {
+   "m": "Flooding, or a problem with the water tank.",
+   "k": "Too much water in the sump, or the float is stuck.",
+   "f": "Close the tap, unplug the machine and take the water out; service needs to check the float."
+  },
+  "Teka|غسالة أطباق|E1": {
+   "m": "Aquastop fault: the anti-flood system has triggered.",
+   "k": "A water leak set the protection off.",
+   "f": "Close the tap and call Teka service. Do not run the machine before it is checked."
+  },
+  "Godrej|تكييف|E1": {
+   "m": "Indoor unit fan fault.",
+   "k": "The service manual gives the fault description only, with no specific cause.",
+   "f": "The indoor fan motor and its lead need checking."
+  },
+  "Hisense|مجفف ملابس|E4": {
+   "m": "The system is overheating.",
+   "k": "Blocked filters or a blocked air path.",
+   "f": "Clean the filters, the door filter and the exchanger grille, and call a technician if the code keeps coming back."
+  },
+  "Lloyd|غسالة ملابس|E1": {
+   "m": "Low water level, or no water, on a semi-automatic machine.",
+   "k": "The water has not reached the minimum level.",
+   "f": "Fill above the minimum level mark and the code clears."
+  },
+  "Elba|غسالة أطباق|E4": {
+   "m": "Flooding: more water than the level allows.",
+   "k": "A leak from one of the machine's components.",
+   "f": "Close the tap, unplug the machine and take the water out of the sump; service is needed if the leak continues."
+  },
+  "White Point|غسالة ملابس|E4": {
+   "m": "The machine is unbalanced.",
+   "k": "Too many clothes or tangled clothes, the machine not level on the floor, or worn shock absorbers.",
+   "f": "Spread the clothes and reduce the load, level the machine, and check the shock absorbers."
+  },
+  "Toshiba|غسالة ملابس|E2": {
+   "m": "A drain-not-complete alarm.",
+   "k": "The end of the drain hose is too high, or it is sitting in water and blocked.",
+   "f": "Set the drain hose height correctly and keep its end out of the water."
   }
  }
 }
