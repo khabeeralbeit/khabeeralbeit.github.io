@@ -18398,5 +18398,57 @@
    "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Ejecute el programa de cuidado básico del electrodoméstico de acuerdo con el manual de su electrodoméstico."
   ]
+ },
+ "a838f8ed70": {
+  "sym": "Código E15 en la lavadora Hoover: la máquina se ha parado y necesita un reinicio",
+  "cause": "El código significa que la máquina se ha parado. Hoover aconseja desenchufarla unos 5 minutos, volver a enchufarla y probar otra vez.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Vuelva a enchufarla y arranque otro programa.",
+   "Si el código vuelve, pida servicio técnico a Hoover. No abra la máquina usted mismo."
+  ]
+ },
+ "19caaf7cad": {
+  "sym": "Código E20 en la lavadora Hoover: la bomba de desagüe está atascada",
+  "cause": "Algo está bloqueando la bomba de desagüe. Hoover dice que E20 aparece cuando hay una obstrucción o atasco en la bomba de desagüe.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Compruebe que nada atasque la bomba de desagüe. Hoover señala el atasco en la bomba como la causa de este código y muestra la comprobación en su propio vídeo.",
+   "Si el código sigue, llame al servicio técnico de Hoover."
+  ]
+ },
+ "169704052a": {
+  "sym": "P1 o P2 en la pantalla de la lavadora Hoover: no es una avería, es el número de programa",
+  "cause": "Hoover dice que la letra P con un número aparece mientras elige un programa. No es un error ni una avería.",
+  "steps": [
+   "Si el número que aparece es el programa que quiere, siga adelante.",
+   "Si no lo es, gire el selector a otro programa."
+  ]
+ },
+ "0ab278b072": {
+  "sym": "Código E03 en la secadora Hoover: el depósito de agua está lleno",
+  "cause": "El depósito de agua se ha llenado y hay que vaciarlo.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Saque el depósito de agua y vacíelo. Según el modelo está en la puerta o detrás de la tapa inferior.",
+   "Vuelva a colocar el depósito bien y arranque el ciclo otra vez."
+  ]
+ },
+ "121317bb28": {
+  "sym": "A10 en la pantalla de una secadora Hoover: no es un error, es el ciclo All In One",
+  "cause": "Lo que parece A10 es en realidad AIO, es decir, el ciclo All In One está seleccionado. Hoover dice que no es una avería.",
+  "steps": [
+   "Si no quería ese ciclo, gire el selector a otro programa."
+  ]
+ },
+ "0ce54a35aa": {
+  "sym": "Código E7 o E11 en la secadora Hoover: el filtro de pelusa o el condensador está atascado",
+  "cause": "El filtro de pelusa o el condensador están atascados, así que el aire no pasa bien y el secado tarda más.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Abra la puerta y quite la pelusa del filtro de la puerta.",
+   "Limpie también el condensador. Hoover dice que ambos necesitan limpieza regular.",
+   "Si el código sigue, pida servicio técnico a Hoover."
+  ]
  }
 }

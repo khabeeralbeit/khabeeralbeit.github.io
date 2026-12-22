@@ -18400,5 +18400,57 @@
    "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Temel cihaz bakım programını cihazınızın kullanım kılavuzuna göre çalıştırın."
   ]
+ },
+ "a838f8ed70": {
+  "sym": "Hoover çamaşır makinesi E15 kodu: makine durdu, elektriği kesip yeniden açmak gerekiyor",
+  "cause": "Kod, makinenin durduğu anlamına gelir. Hoover yaklaşık 5 dakika fişten çekip tekrar takmanızı ve yeniden denemenizi öneriyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Fişi tekrar takın ve başka bir program başlatın.",
+   "Kod tekrar gelirse Hoover servisini arayın. Makineyi kendiniz açmayın."
+  ]
+ },
+ "19caaf7cad": {
+  "sym": "Hoover çamaşır makinesi E20 kodu: tahliye pompası tıkalı",
+  "cause": "Tahliye pompasını bir şey tıkıyor. Hoover, E20 kodunun tahliye pompasında tıkanma olduğunda çıktığını söylüyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Tahliye pompasını tıkayan bir şey olmadığını kontrol edin. Hoover bu kodun nedenini pompadaki tıkanma olarak gösteriyor ve kontrolü kendi videosunda anlatıyor.",
+   "Kod buna rağmen devam ederse Hoover servisini arayın."
+  ]
+ },
+ "169704052a": {
+  "sym": "Hoover çamaşır makinesi ekranında P1 veya P2: arıza değil, program numarası",
+  "cause": "Hoover, program seçerken P harfiyle birlikte bir sayının göründüğünü söylüyor. Bu bir hata ya da arıza değildir.",
+  "steps": [
+   "Görünen sayı istediğiniz programsa devam edin.",
+   "Değilse program düğmesini başka bir programa çevirin."
+  ]
+ },
+ "0ab278b072": {
+  "sym": "Hoover kurutma makinesi E03 kodu: su haznesi doldu",
+  "cause": "Su haznesi doldu ve boşaltılması gerekiyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Su haznesini çıkarıp boşaltın. Modele göre kapının içinde ya da alt kapağın arkasındadır.",
+   "Hazneyi yerine iyice takın ve programı yeniden başlatın."
+  ]
+ },
+ "121317bb28": {
+  "sym": "Hoover kurutma makinesi ekranında A10: hata değil, All In One programı",
+  "cause": "A10 gibi görünen şey aslında AIO, yani All In One programı seçilmiş. Hoover bunun arıza olmadığını söylüyor.",
+  "steps": [
+   "Bu programı istemiyorsanız program düğmesini başka bir programa çevirin."
+  ]
+ },
+ "0ce54a35aa": {
+  "sym": "Hoover kurutma makinesi E7 veya E11 kodu: tüy filtresi ya da kondenser tıkalı",
+  "cause": "Tüy filtresi ya da kondenser tıkalı, hava düzgün geçmiyor ve kurutma uzuyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kapağı açın ve kapı filtresindeki tüyleri temizleyin.",
+   "Kondenseri de temizleyin. Hoover ikisinin de düzenli temizlenmesi gerektiğini söylüyor.",
+   "Kod devam ederse Hoover servisini arayın."
+  ]
  }
 }

@@ -34469,6 +34469,106 @@
    "url": "https://www.bosch-home.com/us/en/c/spotlight/blt56ded3b491bda225/owner-support/dryers/error-codes",
    "level": "1 - الشركة المصنعة",
    "id": "68e014f2f3"
+  },
+  {
+   "id": "a838f8ed70",
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washer",
+   "brand": "Hoover",
+   "sym": "كود E15 في غسالة Hoover: الغسالة وقفت ومحتاجة فصل وتشغيل تاني",
+   "cause": "الكود ده معناه إن الغسالة وقفت. Hoover بتقول افصلها من الكهربا حوالي ٥ دقايق وبعدين رجّعها وجرّب تاني.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "رجّع الفيش وشغّل برنامج تاني.",
+    "لو الكود رجع تاني، اطلب صيانة من Hoover — متحاولش تفتح الغسالة بنفسك."
+   ],
+   "src": "Hoover (المملكة المتحدة) — مركز النصائح الرسمي: Error code E15 — Unplug the appliance for a few minutes",
+   "url": "https://service.hoover.co.uk/advice-centre/error-code-15/unplug-the-appliance-for-a-few-minutes/",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "19caaf7cad",
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washer",
+   "brand": "Hoover",
+   "sym": "كود E20 في غسالة Hoover: طلمبة التصريف مسدودة",
+   "cause": "فيه حاجة سادّة طلمبة التصريف. Hoover بتقول الكود ده بيظهر لما يكون فيه انسداد في طلمبة التصريف.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اتأكد إن مفيش حاجة سادّة طلمبة التصريف — Hoover بتقول الانسداد في الطلمبة هو سبب الكود ده، وبتورّي طريقة الفحص في فيديو عندها.",
+    "لو الكود فضل بعد كده، كلّم خدمة عملاء Hoover."
+   ],
+   "src": "Hoover (المملكة المتحدة) — مركز النصائح الرسمي: Error message E20 — Check the drain pump is not blocked",
+   "url": "https://service.hoover.co.uk/advice-centre/error-code-e20/",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "169704052a",
+   "sec": "home",
+   "dev": "غسالة",
+   "dev_en": "washer",
+   "brand": "Hoover",
+   "sym": "كود P1 أو P2 في غسالة Hoover: مش عطل — ده رقم البرنامج",
+   "cause": "Hoover بتقول إن حرف P مع رقم بيظهروا وانت بتختار البرنامج، وده مش إنذار ولا عطل.",
+   "steps": [
+    "لو الرقم اللي ظاهر هو البرنامج اللي انت عايزه، كمّل عادي.",
+    "لو مش هو، لفّ زرار البرامج لبرنامج تاني."
+   ],
+   "src": "Hoover (المملكة المتحدة) — مركز النصائح الرسمي: P1, P2 codes in the display — This is not a fault",
+   "url": "https://service.hoover.co.uk/advice-centre/p1-p2-codes-in-the-display/",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "0ab278b072",
+   "sec": "home",
+   "dev": "مجفف ملابس",
+   "dev_en": "dryer",
+   "brand": "Hoover",
+   "sym": "كود E03 في مجفف Hoover: خزان المية مليان",
+   "cause": "خزان المية (خزان التكثيف) اتملى ومحتاج يتفضّى.",
+   "steps": [
+    "افصل فيش المجفف من الكهربا قبل أي حاجة، ونضّف فلتر الوبر قبل كل دورة، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "طلّع خزان المية وفضّيه — مكانه يا إما في الباب يا إما ورا الغطا السفلي حسب الموديل.",
+    "رجّع الخزان مكانه كويس وشغّل الدورة تاني."
+   ],
+   "src": "Hoover (المملكة المتحدة) — مركز النصائح الرسمي: Error message E03 — Empty the water tank",
+   "url": "https://service.hoover.co.uk/advice-centre/error-message-e03-appears-in-the-display-of-the-washing-machine/",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "121317bb28",
+   "sec": "home",
+   "dev": "مجفف ملابس",
+   "dev_en": "dryer",
+   "brand": "Hoover",
+   "sym": "A10 في شاشة مجفف Hoover: مش كود عطل — ده برنامج All In One",
+   "cause": "اللي ظاهر مش A10، ده AIO — يعني برنامج All In One متختار. Hoover بتقول ده مش عطل.",
+   "steps": [
+    "لو مش عايز البرنامج ده، لفّ زرار البرامج لبرنامج تاني."
+   ],
+   "src": "Hoover (المملكة المتحدة) — مركز النصائح الرسمي: 'A10' appears in display — You have selected the 'all in one' cycle (it is not an error code)",
+   "url": "https://service.hoover.co.uk/advice-centre/a10-appears-in-display/",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "0ce54a35aa",
+   "sec": "home",
+   "dev": "مجفف ملابس",
+   "dev_en": "dryer",
+   "brand": "Hoover",
+   "sym": "كود E7 أو E11 في مجفف Hoover: فلتر الوبر أو المكثّف مسدود",
+   "cause": "فلتر الوبر أو المكثّف مسدودين، والهوا مش بيعدّ كويس فالتجفيف بيطول.",
+   "steps": [
+    "افصل فيش المجفف من الكهربا قبل أي حاجة، ونضّف فلتر الوبر قبل كل دورة، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "افتح الباب ونضّف الوبر من فلتر الباب.",
+    "نضّف المكثّف كمان — Hoover بتقول الاتنين محتاجين تنضيف منتظم.",
+    "لو الكود فضل، اطلب صيانة من Hoover."
+   ],
+   "src": "Hoover (المملكة المتحدة) — مركز النصائح الرسمي: Error code 7 or 11 in the display — Check the filter and condenser for blockages",
+   "url": "https://service.hoover.co.uk/advice-centre/error-code-7-in-the-display/",
+   "level": "1 - الشركة المصنعة"
   }
  ]
 }

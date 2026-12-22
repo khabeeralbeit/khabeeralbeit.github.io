@@ -18400,5 +18400,57 @@
    "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Run the basic appliance care program according to your appliance manual."
   ]
+ },
+ "a838f8ed70": {
+  "sym": "Hoover washer code E15: the machine has stopped and needs a power reset",
+  "cause": "The code means the machine has stopped. Hoover's advice is to unplug it for about 5 minutes, plug it back in and try again.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Plug it back in and start another programme.",
+   "If the code comes back, book service with Hoover. Do not open the machine yourself."
+  ]
+ },
+ "19caaf7cad": {
+  "sym": "Hoover washer code E20: the drain pump is blocked",
+  "cause": "Something is blocking the drain pump. Hoover says E20 appears when there is an obstruction or blockage in the drain pump.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check that nothing is blocking the drain pump. Hoover names a blockage in the pump as the cause of this code and shows the check in their own video.",
+   "If the code stays after that, call Hoover service."
+  ]
+ },
+ "169704052a": {
+  "sym": "Hoover washer P1 or P2 in the display: not a fault, it is the programme number",
+  "cause": "Hoover says a letter P with a number appears while you are choosing a programme. It is not an error or a fault.",
+  "steps": [
+   "If the number shown is the programme you want, carry on.",
+   "If it is not, turn the programme control to another one."
+  ]
+ },
+ "0ab278b072": {
+  "sym": "Hoover dryer code E03: the water tank is full",
+  "cause": "The water container has filled up and needs emptying.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Take out the water container and empty it. Depending on the model it sits in the door or behind the lower cover.",
+   "Put the container back firmly and start the cycle again."
+  ]
+ },
+ "121317bb28": {
+  "sym": "A10 on a Hoover dryer display: not an error, it is the All In One cycle",
+  "cause": "What looks like A10 is in fact AIO, meaning the All In One cycle has been selected. Hoover says this is not a fault.",
+  "steps": [
+   "If you did not want that cycle, turn the programme control to another one."
+  ]
+ },
+ "0ce54a35aa": {
+  "sym": "Hoover dryer code E7 or E11: the lint filter or condenser is blocked",
+  "cause": "The lint filter or the condenser is blocked, so air cannot pass properly and drying takes longer.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Open the door and clean the fluff out of the door filter.",
+   "Clean the condenser as well. Hoover says both need cleaning regularly.",
+   "If the code stays, book service with Hoover."
+  ]
  }
 }
