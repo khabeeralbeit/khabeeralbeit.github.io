@@ -18260,5 +18260,107 @@
    "Fırını yeniden başlatmadan önce tam kod numarasını kaydedin.",
    "Kod geri gelirse bakımı arayın ve numarayı olduğu gibi söyleyin."
   ]
+ },
+ "39f07a0973": {
+  "sym": "Bosch kurutucuda E01 ve E02 kodları: Tüy filtresi tıkalı",
+  "cause": "Tüy filtresi tıkalı ve temizlenmesi gerekiyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Tüy filtresini her kurutma işleminden sonra temizleyin.",
+   "Tüy ve hav filtresini ara sıra ılık suyla yıkayın.",
+   "Temizlik sonrasında kod devam ederse Bosch'tan bakım talep edin."
+  ]
+ },
+ "d2ee87bcc8": {
+  "sym": "Bosch kurutucudaki E02 Kodu: kontrol panosundaki röle",
+  "cause": "Ana kontrol panosundaki rölede arıza.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kurutma makinesinin şalterini 30 saniye kapatıp tekrar açın.",
+   "kod devam ederse Bosch'tan bakım isteyin."
+  ]
+ },
+ "0fe0068e22": {
+  "sym": "Bosch kurutucuda E03 kodu: Yoğuşma suyu tahliye hortumu tıkalı veya keçeleşmiş",
+  "cause": "Yoğuşma suyu tahliye hortumu tıkalı veya keçeleşmiş, su tahliye etmiyor.",
+  "steps": [
+   "Yoğuşma tahliye hortumu tıkanmış veya bükülmüş, bu yüzden su tahliye olmuyor.",
+   "Tahliye hortumunun bükülme veya keskin kıvrım olmadan takıldığından emin olun.",
+   "kod devam ederse Bosch'tan bakım isteyin."
+  ]
+ },
+ "75dcaf8c31": {
+  "sym": "Bosch kurutma makinesinde E04 Kodu: Aşırı yük",
+  "cause": "Bu kod genellikle kurutucu aşırı yüklendiğinde görüntülenir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Yükü azaltın ve çamaşırların üstünde bir el genişliği kadar boşluk bırakın.",
+   "Döngüyü tekrar çalıştırın."
+  ]
+ },
+ "f95ae57276": {
+  "sym": "Bosch kurutucu kodu E12: Isı pompasında kireç birikintileri",
+  "cause": "Isı pompasının içinde kireç birikintileri ve hava sirkülasyonunun olmaması nedeniyle kurutucu aşırı ısınır.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Tiftik filtresini iyice temizleyin.",
+   "Dış hava kanalının tıkalı, bükülmüş veya evden çıktığı yerde kapalı olmadığından emin olun.",
+   "kod devam ederse Bosch'tan bakım isteyin."
+  ]
+ },
+ "8fc873d1c6": {
+  "sym": "Bosch kurutma makinesinde E16 kodu: Kurutma sırasında kapı açıldı",
+  "cause": "Kurutma makinesinin kapısı çalışırken açıldı.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kapıyı iyice kapatın ve döngüyü tamamlamak için Başlat'a basın.",
+   "Tekrar tekrar meydana geliyorsa, kapının yanlışlıkla açılmaması için çocuk kilidini etkinleştirin."
+  ]
+ },
+ "9e22909e39": {
+  "sym": "Bosch kurutucuda E06, E08, E09, E24, E25, E28, E36 ve E90 kodları: Elektronik arıza",
+  "cause": "Kurutucudaki elektronik arızalar - şirket bunların yalnızca sertifikalı bir teknisyen tarafından çözülebileceğini söylüyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kurutma makinesini kendiniz açmayın.",
+   "Bosch'tan bakım talebinde bulunun ve onlara tam kodu söyleyin."
+  ]
+ },
+ "6a4a61e975": {
+  "sym": "Bosch kurutma makinesi kodu E56: Nem sensörü",
+  "cause": "Giysilerin kuruluğunu ölçen nem sensöründe sorun.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Nem sensörünü yumuşak bir havlu ve yumuşak bir deterjanla temizleyin; genellikle tamburun içinde, tüy filtresinin yanında bulunur.",
+   "Sensör üzerinde sabun veya lif kalıntısı olmadığından emin olun.",
+   "kod devam ederse Bosch'tan bakım isteyin."
+  ]
+ },
+ "e3c742cef9": {
+  "sym": "Bosch kurutucuda E63 kodu: kurutucu ısıtıcısı",
+  "cause": "Kod, kurutucu ısıtıcısında (ısıtma elemanı) bir arıza olduğu anlamına gelir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kurutma makinesinin fişini elektrikten çekin.",
+   "Bağlantıların sağlam olduğundan ve görünür yanma belirtileri olmadığından emin olun - kurutucunun içindeki hiçbir şeye kendiniz dokunmayın.",
+   "Yanma belirtileri varsa veya kod devam ederse sertifikalı bir teknisyene danışın."
+  ]
+ },
+ "9b9b506562": {
+  "sym": "Bosch kurutucudaki DR kodu: Kapı kilitli değil veya kapı anahtarı",
+  "cause": "Kapı düzgün kilitlenmemiş veya kapı anahtarında sorun var.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kapıyı sıkıca kapatın ve hiçbir şeyin kapıyı engellemediğinden emin olun.",
+   "kod devam ederse bakım isteyin; kapı anahtarı veya bağlantılarının teknik incelemeye ihtiyacı vardır."
+  ]
+ },
+ "68e014f2f3": {
+  "sym": "Bosch kurutucudaki CrE kodu: cihaz bakım programı zamanı",
+  "cause": "Kod, kurutucunun temel bakım programını çalıştırma zamanının geldiği anlamına gelir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Temel cihaz bakım programını cihazınızın kullanım kılavuzuna göre çalıştırın."
+  ]
  }
 }

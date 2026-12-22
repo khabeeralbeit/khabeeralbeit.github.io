@@ -18260,5 +18260,107 @@
    "Record the exact code number before you restart the oven.",
    "If the code comes back, call maintenance and tell them the number as it is."
   ]
+ },
+ "39f07a0973": {
+  "sym": "Code E01 and E02 in Bosch dryer: Lint filter clogged",
+  "cause": "Lint filter clogged and needs cleaning.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Clean the lint filter after each drying cycle.",
+   "Wash the lint and fluff filter with warm water now and then.",
+   "If the code stays after cleaning, request maintenance from Bosch."
+  ]
+ },
+ "d2ee87bcc8": {
+  "sym": "Code E02 in the Bosch dryer: relay in the control board",
+  "cause": "Malfunction in the relay in the main control board.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Switch the dryer's breaker off for 30 seconds, then back on.",
+   "If the code stays, request maintenance from Bosch."
+  ]
+ },
+ "0fe0068e22": {
+  "sym": "Code E03 in Bosch dryer: The condensate drain hose is clogged or matted",
+  "cause": "The condensate drain hose is clogged or matted, the water is not draining.",
+  "steps": [
+   "The condensate drain hose is clogged or kinked, so the water is not draining.",
+   "Make sure the drain hose is fitted without any kink or sharp bend.",
+   "If the code stays, request maintenance from Bosch."
+  ]
+ },
+ "75dcaf8c31": {
+  "sym": "Code E04 in Bosch dryer: Overload",
+  "cause": "This code often appears when the dryer is overloaded.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Lighten the load and leave about a hand's width of space above the clothes.",
+   "Run the cycle again."
+  ]
+ },
+ "f95ae57276": {
+  "sym": "Bosch dryer code E12: Limescale deposits in the heat pump",
+  "cause": "Limescale deposits inside the heat pump, and the dryer overheats due to the lack of air circulation.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Clean the lint filter well.",
+   "Make sure the outside air duct is not blocked, kinked, or closed where it leaves the house.",
+   "If the code stays, request maintenance from Bosch."
+  ]
+ },
+ "8fc873d1c6": {
+  "sym": "Code E16 in Bosch dryer: The door opened while drying",
+  "cause": "The dryer door opened while it was running.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Close the door well and press Start to complete the cycle.",
+   "If it happens repeatedly, activate the child lock so that the door does not open by mistake."
+  ]
+ },
+ "9e22909e39": {
+  "sym": "Codes E06, E08, E09, E24, E25, E28, E36, and E90 in Bosch dryer: Electronic malfunction",
+  "cause": "Electronic malfunctions in the dryer - the company says that they can only be solved by a certified technician.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Do not open the dryer yourself.",
+   "Request maintenance from Bosch and tell them the exact code."
+  ]
+ },
+ "6a4a61e975": {
+  "sym": "Bosch dryer code E56: Humidity sensor",
+  "cause": "A problem with the moisture sensor that measures the dryness of clothes.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Clean the humidity sensor with a soft towel and mild detergent — it is usually located inside the drum next to the lint filter.",
+   "Make sure that there are no soap or lint residues on the sensor.",
+   "If the code stays, request maintenance from Bosch."
+  ]
+ },
+ "e3c742cef9": {
+  "sym": "Code E63 in the Bosch dryer: dryer heater",
+  "cause": "The code means a malfunction in the dryer heater (heating element).",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the dryer from the electricity.",
+   "Make sure that the connections are intact and there are no visible signs of burning - do not touch anything inside the dryer yourself.",
+   "If there are signs of burning or the code stays, ask a certified technician."
+  ]
+ },
+ "9b9b506562": {
+  "sym": "DR code in Bosch dryer: The door is not locked or the door switch",
+  "cause": "The door is not locked properly, or the door switch has a problem.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Close the door tightly and make sure that nothing is blocking the door.",
+   "If the code stays, request maintenance - the door switch or its connections need a technical inspection."
+  ]
+ },
+ "68e014f2f3": {
+  "sym": "CrE code in the Bosch dryer: time for the device care program",
+  "cause": "The code means that it is time to run the basic care program for the dryer.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Run the basic appliance care program according to your appliance manual."
+  ]
  }
 }

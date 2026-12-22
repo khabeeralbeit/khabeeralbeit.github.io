@@ -18258,5 +18258,107 @@
    "Registre el número de código exacto antes de reiniciar el horno.",
    "Si vuelve el código, llame a mantenimiento y dígales el número tal como está."
   ]
+ },
+ "39f07a0973": {
+  "sym": "Código E01 y E02 en secadora Bosch: Filtro de pelusa obstruido",
+  "cause": "Filtro de pelusa obstruido y necesita limpieza.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Limpie el filtro de pelusa después de cada ciclo de secado.",
+   "Lave el filtro de pelusa con agua tibia de vez en cuando.",
+   "Si el código se rompe después de la limpieza, solicite mantenimiento a Bosch."
+  ]
+ },
+ "d2ee87bcc8": {
+  "sym": "Código E02 en la secadora Bosch: relé en el tablero de control",
+  "cause": "Mal funcionamiento en el relé en el tablero de control principal.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Baje el disyuntor de la secadora 30 segundos y vuelva a subirlo.",
+   "Si el código no funciona, solicite mantenimiento a Bosch."
+  ]
+ },
+ "0fe0068e22": {
+  "sym": "Código E03 en secadora Bosch: La manguera de drenaje de condensado está obstruida o enmarañada",
+  "cause": "La manguera de drenaje de condensado está obstruida o enmarañada, el agua no drena.",
+  "steps": [
+   "El tubo de desagüe del condensado está atascado o doblado, así que el agua no se vacía.",
+   "Compruebe que el tubo de desagüe esté colocado sin dobleces ni curvas cerradas.",
+   "Si el código no funciona, solicite mantenimiento a Bosch."
+  ]
+ },
+ "75dcaf8c31": {
+  "sym": "Código E04 en secadora Bosch: Sobrecarga",
+  "cause": "Este código aparece a menudo cuando la secadora está sobrecargada.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Reduzca la carga y deje un palmo de espacio por encima de la ropa.",
+   "Ejecute el ciclo nuevamente."
+  ]
+ },
+ "f95ae57276": {
+  "sym": "Secadora Bosch código E12: Depósitos de cal en la bomba de calor",
+  "cause": "Se deposita cal dentro de la bomba de calor y la secadora se sobrecalienta debido a la falta de circulación de aire.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Limpia bien el filtro de pelusa.",
+   "Compruebe que el conducto de aire exterior no esté tapado, doblado ni cerrado en el punto donde sale de la casa.",
+   "Si el código no funciona, solicite mantenimiento a Bosch."
+  ]
+ },
+ "8fc873d1c6": {
+  "sym": "Código E16 en secadora Bosch: La puerta se abrió mientras se secaba",
+  "cause": "La puerta de la secadora se abrió mientras estaba en funcionamiento.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Cierra bien la puerta y presiona Start para completar el ciclo.",
+   "Si sucede repetidamente, active el seguro para niños para que la puerta no se abra por error."
+  ]
+ },
+ "9e22909e39": {
+  "sym": "Códigos E06, E08, E09, E24, E25, E28, E36 y E90 en la secadora Bosch: Fallo electrónico",
+  "cause": "Fallos electrónicos en la secadora: la empresa dice que solo los puede solucionar un técnico certificado.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "No abra la secadora usted mismo.",
+   "Solicite mantenimiento a Bosch y dígales el código exacto."
+  ]
+ },
+ "6a4a61e975": {
+  "sym": "Código de secadora Bosch E56: Sensor de humedad",
+  "cause": "Un problema con el sensor de humedad que mide la sequedad de la ropa.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Limpie el sensor de humedad con una toalla suave y un detergente suave; generalmente se encuentra dentro del tambor, al lado del filtro de pelusa.",
+   "Asegúrese de que no queden residuos de jabón o pelusa en el sensor.",
+   "Si el código no funciona, solicite mantenimiento a Bosch."
+  ]
+ },
+ "e3c742cef9": {
+  "sym": "Código E63 en la secadora Bosch: calentador de secadora",
+  "cause": "El código significa un mal funcionamiento en el calentador de la secadora (elemento calefactor).",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe la secadora de la electricidad.",
+   "Asegúrese de que las conexiones estén intactas y que no haya signos visibles de quemadura; no toque nada dentro de la secadora usted mismo.",
+   "Si hay signos de quemado o el código sigue, consulte a un técnico certificado."
+  ]
+ },
+ "9b9b506562": {
+  "sym": "Código DR en secadora Bosch: La puerta no está bloqueada o el interruptor de la puerta",
+  "cause": "La puerta no está bloqueada correctamente o el interruptor de la puerta tiene un problema.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Cierre bien la puerta y asegúrese de que nada la bloquee.",
+   "Si el código sigue, solicite mantenimiento: el interruptor de la puerta o sus conexiones necesitan una inspección técnica."
+  ]
+ },
+ "68e014f2f3": {
+  "sym": "Código CrE en la secadora Bosch: hora del programa de cuidado del dispositivo",
+  "cause": "El código significa que es hora de ejecutar el programa de cuidado básico de la secadora.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Ejecute el programa de cuidado básico del electrodoméstico de acuerdo con el manual de su electrodoméstico."
+  ]
  }
 }
