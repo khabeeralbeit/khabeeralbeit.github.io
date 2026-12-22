@@ -18516,5 +18516,60 @@
    "Toz haznesini çıkarıp yeniden takın ve yerine oturana kadar itin.",
    "Robotu yeniden başlatın; kod devam ederse Hoover servisini arayın."
   ]
+ },
+ "e6e285cc67": {
+  "sym": "Whirlpool fırın F1 E0 kodu: fırın kontrol kartında sorun",
+  "cause": "Whirlpool, fırın kontrolünde ya da ona bağlı kablolarda sorun olabileceğini söylüyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Fırını ana şalterden tam bir dakika boyunca kapatın.",
+   "Şalteri tekrar açın ve fırını çalıştırın.",
+   "Fırını bir dakika izleyin; kod geri gelmezse fırın çalışıyor demektir.",
+   "Kod geri gelirse Whirlpool servisini arayın: kontrol veya kabloları teknisyen gerektirir."
+  ]
+ },
+ "c01aa3e2c6": {
+  "sym": "Whirlpool fırın F2 E0 kodu: kullanıcı arayüzü veya tuş takımında sorun",
+  "cause": "Whirlpool, kullanıcı arayüzünde veya tuş takımında, kontrolde ya da kablolarda sorun olabileceğini söylüyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Fırını ana şalterden tam bir dakika boyunca kapatın.",
+   "Şalteri tekrar açın ve fırını çalıştırın.",
+   "Fırını bir dakika izleyin; kod geri gelmezse fırın çalışıyor demektir.",
+   "Kod geri gelirse Whirlpool servisini arayın: arayüz veya kontrol teknisyen gerektirir."
+  ]
+ },
+ "51685ba139": {
+  "sym": "Whirlpool fırın F3 E0 kodu: fırın sıcaklık sensöründe sorun",
+  "cause": "Whirlpool, fırın sıcaklık sensöründe, kontrolde ya da kablolarda sorun olabileceğini söylüyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Fırını ana şalterden tam bir dakika boyunca kapatın.",
+   "Şalteri tekrar açın ve fırını çalıştırın.",
+   "Fırını bir dakika izleyin; kod geri gelmezse fırın çalışıyor demektir.",
+   "Kod geri gelirse Whirlpool servisini arayın: sensör veya kontrol teknisyen gerektirir."
+  ]
+ },
+ "bb027c939b": {
+  "sym": "Whirlpool fırın F5 E1 kodu: ana fırın kapısı kilidinde sorun",
+  "cause": "Whirlpool, ana fırın kapısı kilit düzeneğinde, kapı anahtarında ya da kablolarda sorun olabileceğini söylüyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Fırını ana şalterden tam bir dakika boyunca kapatın.",
+   "Şalteri tekrar açın ve fırını çalıştırın.",
+   "Fırını bir dakika izleyin; kod geri gelmezse fırın çalışıyor demektir.",
+   "Kod geri gelirse Whirlpool servisini arayın: kapı kilidi veya anahtarı teknisyen gerektirir."
+  ]
+ },
+ "72da7ffc55": {
+  "sym": "Whirlpool fırın F7 E0 kodu: fırın kapısı kilidinde sorun",
+  "cause": "Whirlpool, fırın kapısı kilit düzeneğinde ya da kablolarda sorun olabileceğini söylüyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Fırını ana şalterden tam bir dakika boyunca kapatın.",
+   "Şalteri tekrar açın ve fırını çalıştırın.",
+   "Fırını bir dakika izleyin; kod geri gelmezse fırın çalışıyor demektir.",
+   "Kod geri gelirse Whirlpool servisini arayın: kapı kilidi teknisyen gerektirir."
+  ]
  }
 }

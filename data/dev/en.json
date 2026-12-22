@@ -18516,5 +18516,60 @@
    "Take the dust box out and fit it again, pushing it home until it locks in place.",
    "Start the vacuum again; if the code stays, book service with Hoover."
   ]
+ },
+ "e6e285cc67": {
+  "sym": "Whirlpool oven code F1 E0: a problem with the oven control",
+  "cause": "Whirlpool says there may be a problem with the oven control, or with the wiring that goes with it.",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Switch the oven off at the circuit breaker for one full minute.",
+   "Switch the breaker back on and start the oven.",
+   "Watch the oven for one minute; if the code does not come back, the oven is working.",
+   "If the code comes back, book service with Whirlpool: the control or its wiring needs a technician."
+  ]
+ },
+ "c01aa3e2c6": {
+  "sym": "Whirlpool oven code F2 E0: a problem with the user interface or keypad",
+  "cause": "Whirlpool says there may be a problem with the user interface or keypad, the control, or the wiring.",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Switch the oven off at the circuit breaker for one full minute.",
+   "Switch the breaker back on and start the oven.",
+   "Watch the oven for one minute; if the code does not come back, the oven is working.",
+   "If the code comes back, book service with Whirlpool: the interface or the control needs a technician."
+  ]
+ },
+ "51685ba139": {
+  "sym": "Whirlpool oven code F3 E0: a problem with the oven temperature sensor",
+  "cause": "Whirlpool says there may be a problem with the oven temperature sensor, the control, or the wiring.",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Switch the oven off at the circuit breaker for one full minute.",
+   "Switch the breaker back on and start the oven.",
+   "Watch the oven for one minute; if the code does not come back, the oven is working.",
+   "If the code comes back, book service with Whirlpool: the sensor or the control needs a technician."
+  ]
+ },
+ "bb027c939b": {
+  "sym": "Whirlpool oven code F5 E1: a problem with the main oven door latch",
+  "cause": "Whirlpool says there may be a problem with the main oven door latch assembly, the door switch, or the wiring.",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Switch the oven off at the circuit breaker for one full minute.",
+   "Switch the breaker back on and start the oven.",
+   "Watch the oven for one minute; if the code does not come back, the oven is working.",
+   "If the code comes back, book service with Whirlpool: the door latch or its switch needs a technician."
+  ]
+ },
+ "72da7ffc55": {
+  "sym": "Whirlpool oven code F7 E0: a problem with the oven door latch",
+  "cause": "Whirlpool says there may be a problem with the oven door latch assembly or the wiring.",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Switch the oven off at the circuit breaker for one full minute.",
+   "Switch the breaker back on and start the oven.",
+   "Watch the oven for one minute; if the code does not come back, the oven is working.",
+   "If the code comes back, book service with Whirlpool: the door latch needs a technician."
+  ]
  }
 }
