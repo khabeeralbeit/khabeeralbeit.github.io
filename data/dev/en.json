@@ -19030,5 +19030,25 @@
    "Switch the washer off and on again and try a programme.",
    "If it comes back, book service with Toshiba and give them the code."
   ]
+ },
+ "83fad2bac2": {
+  "sym": "Toshiba fridge code Eh: the humidity control sensor",
+  "cause": "Toshiba says this code means a fault of the humidity control sensor: the reading is below 5%RH or above 105%RH, with no alarm after 3 minutes, and their treatment is to control the humidity at a moderate level.",
+  "steps": [
+   "Do not open the refrigeration circuit yourself and do not touch any electrical part inside the fridge before unplugging it; the refrigerant is under pressure and only a technician should work on the circuit.",
+   "Check that nothing is blocking the air vents inside the fridge.",
+   "Let the fridge run and watch whether the code comes back.",
+   "If it comes back, book service with Toshiba: the sensor needs a technician."
+  ]
+ },
+ "28f47fefcf": {
+  "sym": "Toshiba fridge code CA: communication between the main board and the ice-making board",
+  "cause": "Toshiba says this code means the main board and the ice-making board are not communicating, and the ice maker does not make ice.",
+  "steps": [
+   "Do not open the refrigeration circuit yourself and do not touch any electrical part inside the fridge before unplugging it; the refrigerant is under pressure and only a technician should work on the circuit.",
+   "Unplug the fridge for one full minute and plug it back in.",
+   "Watch whether the code returns after the fridge has run for a minute.",
+   "If it returns, book service with Toshiba: the ice-making board or its wiring needs a technician."
+  ]
  }
 }

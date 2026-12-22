@@ -35599,6 +35599,42 @@
    "src": "Toshiba — دليل مالك غسالة AW-K731APH (تحميل علوي)، جدول الأكواد",
    "url": "https://www.toshiba-lifestyle.com/content/dam/toshiba-aem/hk/category-page/washing-machine/top-load-washing-machine/aw-k731aph-(ww)/download-en/AW-K731APH(WW)%20Owner%27s%20Manual%20English%20version.pdf",
    "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "83fad2bac2",
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "Toshiba",
+   "sym": "كود Eh في ثلاجة Toshiba: حساس التحكم في الرطوبة",
+   "cause": "توشيبا بتقول الكود ده معناه عطل في حساس التحكم في الرطوبة: القراية أقل من ٥٪ أو أكتر من ١٠٥٪ رطوبة، ومفيش إنذار بعد ٣ دقايق، والعلاج عندهم إن الرطوبة تتظبط على مستوى متوسط.",
+   "steps": [
+    "متفتحش دورة التبريد بنفسك ومتلمسش أي جزء كهربائي جوه الثلاجة قبل ما تفصلها من الكهربا — الغاز مضغوط والفني هو اللي يتعامل مع الدورة.",
+    "اتأكد إن مفيش حاجة سادّة فتحات الهوا جوه الثلاجة.",
+    "سيب الثلاجة تشتغل عادي وراقب لو الكود رجع.",
+    "لو رجع، اطلب صيانة من Toshiba — الحساس محتاج فحص فني."
+   ],
+   "src": "Toshiba — دليل مالك ثلاجة GR-RS905WIA-PGY، جدول Notification of errors",
+   "url": "https://www.toshiba-lifestyle.com/content/dam/toshiba-aem/my/refrigerator/side-by-side-refrigerator/gr-rs905wia-pgy(67)---820l-naturepure-side-by-side-iot-refrigerator/GR-RS905WIA-PGY-67-User-Manual.pdf",
+   "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "28f47fefcf",
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "Toshiba",
+   "sym": "كود CA في ثلاجة Toshiba: التواصل بين البوردة الرئيسية وبوردة ماكينة التلج",
+   "cause": "توشيبا بتقول الكود ده معناه فشل التواصل بين البوردة الرئيسية وبوردة ماكينة التلج، والنتيجة إن ماكينة التلج مش بتعمل تلج.",
+   "steps": [
+    "متفتحش دورة التبريد بنفسك ومتلمسش أي جزء كهربائي جوه الثلاجة قبل ما تفصلها من الكهربا — الغاز مضغوط والفني هو اللي يتعامل مع الدورة.",
+    "افصل الثلاجة من الكهربا دقيقة كاملة ورجّعها.",
+    "راقب لو الكود رجع بعد ما الثلاجة تشتغل دقيقة.",
+    "لو رجع، اطلب صيانة من Toshiba — بوردة ماكينة التلج أو توصيلاتها محتاجة فحص فني."
+   ],
+   "src": "Toshiba — دليل مالك ثلاجة GR-RS905WIA-PGY، جدول Notification of errors",
+   "url": "https://www.toshiba-lifestyle.com/content/dam/toshiba-aem/my/refrigerator/side-by-side-refrigerator/gr-rs905wia-pgy(67)---820l-naturepure-side-by-side-iot-refrigerator/GR-RS905WIA-PGY-67-User-Manual.pdf",
+   "level": "1 - الشركة المصنعة"
   }
  ]
 }

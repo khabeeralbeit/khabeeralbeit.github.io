@@ -19028,5 +19028,25 @@
    "Apague y vuelva a encender la lavadora y pruebe un programa.",
    "Si vuelve, pida servicio técnico a Toshiba y dele el código."
   ]
+ },
+ "83fad2bac2": {
+  "sym": "Código Eh en la nevera Toshiba: el sensor de control de humedad",
+  "cause": "Toshiba dice que este código significa un fallo del sensor de control de humedad: la lectura está por debajo del 5% de humedad relativa o por encima del 105%, sin alarma tras 3 minutos, y su tratamiento es controlar la humedad a un nivel moderado.",
+  "steps": [
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Compruebe que nada bloquee las rejillas de aire dentro de la nevera.",
+   "Deje la nevera funcionando y observe si el código vuelve.",
+   "Si vuelve, pida servicio técnico a Toshiba: el sensor necesita un técnico."
+  ]
+ },
+ "28f47fefcf": {
+  "sym": "Código CA en la nevera Toshiba: comunicación entre la placa principal y la placa de la máquina de hielo",
+  "cause": "Toshiba dice que este código significa que la placa principal y la placa de la máquina de hielo no se comunican, y la máquina de hielo no hace hielo.",
+  "steps": [
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Desenchufe la nevera un minuto completo y vuelva a enchufarla.",
+   "Observe si el código vuelve tras un minuto de funcionamiento.",
+   "Si vuelve, pida servicio técnico a Toshiba: la placa de hielo o su cableado necesita un técnico."
+  ]
  }
 }

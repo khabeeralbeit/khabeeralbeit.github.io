@@ -19030,5 +19030,25 @@
    "Makineyi kapatıp tekrar açın ve bir program deneyin.",
    "Geri gelirse Toshiba servisini arayın ve kodu söyleyin."
   ]
+ },
+ "83fad2bac2": {
+  "sym": "Toshiba buzdolabında Eh kodu: nem kontrol sensörü",
+  "cause": "Toshiba bu kodun nem kontrol sensörü arızası olduğunu söylüyor: okuma %5 RH'nin altında ya da %105 RH'nin üstünde, 3 dakika sonra alarm yok, ve önerileri nemi orta düzeyde tutmak.",
+  "steps": [
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Buzdolabının içindeki hava deliklerini bir şeyin kapatmadığını kontrol edin.",
+   "Buzdolabını çalışır bırakın ve kodun geri gelip gelmediğini izleyin.",
+   "Geri gelirse Toshiba servisini arayın: sensör teknisyen gerektirir."
+  ]
+ },
+ "28f47fefcf": {
+  "sym": "Toshiba buzdolabında CA kodu: ana kart ile buz yapma kartı arasındaki iletişim",
+  "cause": "Toshiba bu kodun ana kart ile buz yapma kartının haberleşemediği anlamına geldiğini ve buz makinesinin buz yapmadığını söylüyor.",
+  "steps": [
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Buzdolabını tam bir dakika fişten çekin ve tekrar takın.",
+   "Bir dakika çalıştıktan sonra kodun geri gelip gelmediğini izleyin.",
+   "Geri gelirse Toshiba servisini arayın: buz yapma kartı veya kabloları teknisyen gerektirir."
+  ]
  }
 }
