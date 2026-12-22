@@ -3652,7 +3652,8 @@
   "home": "Limpieza y electrodomésticos",
   "cooling": "Refrigeración y aire acondicionado",
   "cooking": "Cocinas y cocción",
-  "steps": []
+  "steps": [],
+  "clean": "Aspiradoras y limpiadores eléctricos"
  },
  "_devices": {
   "تلفزيون": "Televisor",
@@ -3687,7 +3688,7 @@
   "مشاية كهربائية": "Cinta de correr",
   "مضرب يدوي": "Batidora de varillas",
   "مكبس بخار": "Vaporizador de ropa",
-  "مكنسة روبوت": "Robot aspirador",
+  "مكنسة روبوت": "robot aspirador",
   "مكنسة كهربائية": "Aspirador",
   "مكواة الشعر": "Plancha de pelo",
   "مكواة بخار": "Plancha de vapor",
@@ -18449,6 +18450,69 @@
    "Abra la puerta y quite la pelusa del filtro de la puerta.",
    "Limpie también el condensador. Hoover dice que ambos necesitan limpieza regular.",
    "Si el código sigue, pida servicio técnico a Hoover."
+  ]
+ },
+ "afe4e0ef92": {
+  "sym": "Código Er 01 en el robot aspirador Hoover: algo atrapado en el cepillo de bordes",
+  "cause": "Hoover dice que este código significa que hay suciedad atrapada en el cepillo de limpieza de bordes.",
+  "steps": [
+   "Apague el robot y desenchufe la base de carga antes de limpiar los cepillos o las ruedas, y no lave el cuerpo del robot ni la base con agua: la batería es de litio y no debe abrirse.",
+   "Quite el cepillo de bordes y mire si tiene pelo o hilo enrollado.",
+   "Limpie el cepillo y retire lo que esté atrapado, y vuelva a colocarlo."
+  ]
+ },
+ "9472a4c75e": {
+  "sym": "Código Er 02 en el robot aspirador Hoover: algo enredado en los agitadores",
+  "cause": "Hoover dice que este código significa que hay suciedad atrapada o enredada alrededor de los agitadores.",
+  "steps": [
+   "Apague el robot y desenchufe la base de carga antes de limpiar los cepillos o las ruedas, y no lave el cuerpo del robot ni la base con agua: la batería es de litio y no debe abrirse.",
+   "Saque el agitador y quite el pelo y el hilo enrollados.",
+   "Vuelva a colocarlo y compruebe que gira con libertad."
+  ]
+ },
+ "80387af877": {
+  "sym": "Código Er 04 en el robot aspirador Hoover: la rueda motriz izquierda está sobrecargada",
+  "cause": "Hoover dice que este código significa que la rueda motriz izquierda se ha sobrecargado, normalmente por algo enrollado a su alrededor.",
+  "steps": [
+   "Apague el robot y desenchufe la base de carga antes de limpiar los cepillos o las ruedas, y no lave el cuerpo del robot ni la base con agua: la batería es de litio y no debe abrirse.",
+   "Mire la rueda izquierda y quite cualquier hilo o pelo enrollado en su eje.",
+   "Gire la rueda con la mano y compruebe que gira con libertad."
+  ]
+ },
+ "6a03b9f48d": {
+  "sym": "Código Er 05 en el robot aspirador Hoover: la rueda motriz derecha está sobrecargada",
+  "cause": "Hoover dice que este código significa que la rueda motriz derecha se ha sobrecargado, normalmente por algo enrollado a su alrededor.",
+  "steps": [
+   "Apague el robot y desenchufe la base de carga antes de limpiar los cepillos o las ruedas, y no lave el cuerpo del robot ni la base con agua: la batería es de litio y no debe abrirse.",
+   "Mire la rueda derecha y quite cualquier hilo o pelo enrollado en su eje.",
+   "Gire la rueda con la mano y compruebe que gira con libertad."
+  ]
+ },
+ "b94b1aa578": {
+  "sym": "Código Er 07 en el robot aspirador Hoover: una rueda no toca el suelo",
+  "cause": "Hoover dice que este código significa que una de las ruedas motrices, o las dos, no tocan el suelo.",
+  "steps": [
+   "Apague el robot y desenchufe la base de carga antes de limpiar los cepillos o las ruedas, y no lave el cuerpo del robot ni la base con agua: la batería es de litio y no debe abrirse.",
+   "Limpie las ruedas y mire si hay algo atrapado en ellas o en sus ejes.",
+   "Ponga el robot en un suelo nivelado y arránquelo otra vez; si el código sigue, pida servicio técnico a Hoover."
+  ]
+ },
+ "6de0005311": {
+  "sym": "Código Er 08 en el robot aspirador Hoover: problema en el parachoques",
+  "cause": "Hoover dice que este código significa que hay un problema en el parachoques.",
+  "steps": [
+   "Apague el robot y desenchufe la base de carga antes de limpiar los cepillos o las ruedas, y no lave el cuerpo del robot ni la base con agua: la batería es de litio y no debe abrirse.",
+   "Compruebe que el parachoques no esté dañado ni agrietado y que se mueva con libertad y vuelva a su sitio.",
+   "Si el parachoques está dañado o no se mueve, pida servicio técnico a Hoover."
+  ]
+ },
+ "545b676731": {
+  "sym": "Código Er 09 en el robot aspirador Hoover: el depósito de polvo no está bien puesto",
+  "cause": "Hoover dice que este código significa que el depósito de polvo no está puesto o no está bien encajado.",
+  "steps": [
+   "Apague el robot y desenchufe la base de carga antes de limpiar los cepillos o las ruedas, y no lave el cuerpo del robot ni la base con agua: la batería es de litio y no debe abrirse.",
+   "Saque el depósito de polvo y vuelva a ponerlo, empujándolo hasta que encaje en su sitio.",
+   "Arranque el robot otra vez; si el código sigue, pida servicio técnico a Hoover."
   ]
  }
 }

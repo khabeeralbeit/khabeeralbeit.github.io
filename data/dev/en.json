@@ -7810,7 +7810,8 @@
   "home": "Cleaning and household appliances",
   "cooling": "Cooling and air conditioning",
   "cooking": "Cookers and cooking",
-  "steps": []
+  "steps": [],
+  "clean": "Vacuums and electric cleaners"
  },
  "_devices": {
   "بوتاجاز": "Gas cooker",
@@ -7856,7 +7857,7 @@
   "مضخة مياه": "Water pump",
   "مضرب يدوي": "Hand mixer",
   "مكبس بخار": "Garment steamer",
-  "مكنسة روبوت": "Robot vacuum",
+  "مكنسة روبوت": "robot vacuum",
   "مكنسة كهربائية": "Vacuum cleaner",
   "مكواة الشعر": "Hair straightener",
   "مكواة بخار": "Steam iron",
@@ -18451,6 +18452,69 @@
    "Open the door and clean the fluff out of the door filter.",
    "Clean the condenser as well. Hoover says both need cleaning regularly.",
    "If the code stays, book service with Hoover."
+  ]
+ },
+ "afe4e0ef92": {
+  "sym": "Hoover robot vacuum code Er 01: something is caught in the edge brush",
+  "cause": "Hoover says this code means debris is trapped in the edge cleaning brush.",
+  "steps": [
+   "Switch the vacuum off and unplug the charging base before you clean the brushes or the wheels, and never wash the vacuum body or the base with water: the battery is lithium and must not be opened.",
+   "Take off the edge brush and look for hair or thread wound round it.",
+   "Clean the brush and remove whatever is caught, then fit it back."
+  ]
+ },
+ "9472a4c75e": {
+  "sym": "Hoover robot vacuum code Er 02: something is tangled round the agitators",
+  "cause": "Hoover says this code means debris is trapped or tangled around the agitators.",
+  "steps": [
+   "Switch the vacuum off and unplug the charging base before you clean the brushes or the wheels, and never wash the vacuum body or the base with water: the battery is lithium and must not be opened.",
+   "Take out the agitator and clear the hair and thread wound round it.",
+   "Fit it back and check that it turns freely."
+  ]
+ },
+ "80387af877": {
+  "sym": "Hoover robot vacuum code Er 04: the left drive wheel is overloaded",
+  "cause": "Hoover says this code means the left drive wheel has become overloaded, usually by something tangled around it.",
+  "steps": [
+   "Switch the vacuum off and unplug the charging base before you clean the brushes or the wheels, and never wash the vacuum body or the base with water: the battery is lithium and must not be opened.",
+   "Look at the left wheel and clear any thread or hair wound round its axle.",
+   "Turn the wheel by hand and check that it spins freely."
+  ]
+ },
+ "6a03b9f48d": {
+  "sym": "Hoover robot vacuum code Er 05: the right drive wheel is overloaded",
+  "cause": "Hoover says this code means the right drive wheel has become overloaded, usually by something tangled around it.",
+  "steps": [
+   "Switch the vacuum off and unplug the charging base before you clean the brushes or the wheels, and never wash the vacuum body or the base with water: the battery is lithium and must not be opened.",
+   "Look at the right wheel and clear any thread or hair wound round its axle.",
+   "Turn the wheel by hand and check that it spins freely."
+  ]
+ },
+ "b94b1aa578": {
+  "sym": "Hoover robot vacuum code Er 07: a wheel is not touching the floor",
+  "cause": "Hoover says this code means one or both of the drive wheels is not making contact with the floor.",
+  "steps": [
+   "Switch the vacuum off and unplug the charging base before you clean the brushes or the wheels, and never wash the vacuum body or the base with water: the battery is lithium and must not be opened.",
+   "Clean the wheels and look for anything caught on them or round their axles.",
+   "Put the vacuum on a level floor and start it again; if the code stays, book service with Hoover."
+  ]
+ },
+ "6de0005311": {
+  "sym": "Hoover robot vacuum code Er 08: bumper problem",
+  "cause": "Hoover says this code means there is a problem with the bumper.",
+  "steps": [
+   "Switch the vacuum off and unplug the charging base before you clean the brushes or the wheels, and never wash the vacuum body or the base with water: the battery is lithium and must not be opened.",
+   "Check that the bumper is not damaged or cracked and that it moves freely and springs back.",
+   "If the bumper is damaged or will not move, book service with Hoover."
+  ]
+ },
+ "545b676731": {
+  "sym": "Hoover robot vacuum code Er 09: the dust container is not fitted properly",
+  "cause": "Hoover says this code means the dust container is not fitted, or has not been fitted properly.",
+  "steps": [
+   "Switch the vacuum off and unplug the charging base before you clean the brushes or the wheels, and never wash the vacuum body or the base with water: the battery is lithium and must not be opened.",
+   "Take the dust box out and fit it again, pushing it home until it locks in place.",
+   "Start the vacuum again; if the code stays, book service with Hoover."
   ]
  }
 }

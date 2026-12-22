@@ -4438,7 +4438,8 @@
   "home": "Temizlik ve ev aletleri",
   "cooling": "Soğutma ve klima",
   "cooking": "Ocaklar ve pişirme",
-  "steps": []
+  "steps": [],
+  "clean": "Süpürgeler ve elektrikli temizleyiciler"
  },
  "_devices": {
   "بوتاجاز": "Gazlı ocak",
@@ -4484,7 +4485,7 @@
   "مضخة مياه": "Su pompası",
   "مضرب يدوي": "El mikseri",
   "مكبس بخار": "Buharlı ütü makinesi",
-  "مكنسة روبوت": "Robot süpürge",
+  "مكنسة روبوت": "robot süpürge",
   "مكنسة كهربائية": "Süpürge",
   "مكواة الشعر": "Saç düzleştirici",
   "مكواة بخار": "Buharlı ütü",
@@ -18451,6 +18452,69 @@
    "Kapağı açın ve kapı filtresindeki tüyleri temizleyin.",
    "Kondenseri de temizleyin. Hoover ikisinin de düzenli temizlenmesi gerektiğini söylüyor.",
    "Kod devam ederse Hoover servisini arayın."
+  ]
+ },
+ "afe4e0ef92": {
+  "sym": "Hoover robot süpürge Er 01 kodu: kenar fırçasına bir şey sıkışmış",
+  "cause": "Hoover bu kodun, kenar temizleme fırçasına kalıntı sıkıştığı anlamına geldiğini söylüyor.",
+  "steps": [
+   "Fırçaları veya tekerlekleri temizlemeden önce robotu kapatın ve şarj ünitesinin fişini çekin; robotun gövdesini ve üniteyi suyla yıkamayın: batarya lityumdur ve açılmamalıdır.",
+   "Kenar fırçasını çıkarın ve üzerine dolanmış saç veya iplik var mı bakın.",
+   "Fırçayı temizleyin ve sıkışanı alın, sonra yerine takın."
+  ]
+ },
+ "9472a4c75e": {
+  "sym": "Hoover robot süpürge Er 02 kodu: karıştırıcıların etrafına bir şey dolanmış",
+  "cause": "Hoover bu kodun, karıştırıcıların etrafına kalıntı dolandığı anlamına geldiğini söylüyor.",
+  "steps": [
+   "Fırçaları veya tekerlekleri temizlemeden önce robotu kapatın ve şarj ünitesinin fişini çekin; robotun gövdesini ve üniteyi suyla yıkamayın: batarya lityumdur ve açılmamalıdır.",
+   "Karıştırıcıyı çıkarın ve etrafına dolanan saçı ve ipliği temizleyin.",
+   "Yerine takın ve serbestçe döndüğünü kontrol edin."
+  ]
+ },
+ "80387af877": {
+  "sym": "Hoover robot süpürge Er 04 kodu: sol tahrik tekerleği aşırı yüklenmiş",
+  "cause": "Hoover bu kodun, sol tahrik tekerleğinin genellikle etrafına bir şey dolanarak aşırı yüklendiği anlamına geldiğini söylüyor.",
+  "steps": [
+   "Fırçaları veya tekerlekleri temizlemeden önce robotu kapatın ve şarj ünitesinin fişini çekin; robotun gövdesini ve üniteyi suyla yıkamayın: batarya lityumdur ve açılmamalıdır.",
+   "Sol tekerleğe bakın ve aksının etrafına dolanan iplik veya saçı temizleyin.",
+   "Tekerleği elle çevirin ve serbestçe döndüğünü kontrol edin."
+  ]
+ },
+ "6a03b9f48d": {
+  "sym": "Hoover robot süpürge Er 05 kodu: sağ tahrik tekerleği aşırı yüklenmiş",
+  "cause": "Hoover bu kodun, sağ tahrik tekerleğinin genellikle etrafına bir şey dolanarak aşırı yüklendiği anlamına geldiğini söylüyor.",
+  "steps": [
+   "Fırçaları veya tekerlekleri temizlemeden önce robotu kapatın ve şarj ünitesinin fişini çekin; robotun gövdesini ve üniteyi suyla yıkamayın: batarya lityumdur ve açılmamalıdır.",
+   "Sağ tekerleğe bakın ve aksının etrafına dolanan iplik veya saçı temizleyin.",
+   "Tekerleği elle çevirin ve serbestçe döndüğünü kontrol edin."
+  ]
+ },
+ "b94b1aa578": {
+  "sym": "Hoover robot süpürge Er 07 kodu: bir tekerlek zemine değmiyor",
+  "cause": "Hoover bu kodun, tahrik tekerleklerinden birinin ya da ikisinin zemine değmediği anlamına geldiğini söylüyor.",
+  "steps": [
+   "Fırçaları veya tekerlekleri temizlemeden önce robotu kapatın ve şarj ünitesinin fişini çekin; robotun gövdesini ve üniteyi suyla yıkamayın: batarya lityumdur ve açılmamalıdır.",
+   "Tekerlekleri temizleyin ve üzerlerine ya da akslarına bir şey sıkışmış mı bakın.",
+   "Robotu düz bir zemine koyup yeniden başlatın; kod devam ederse Hoover servisini arayın."
+  ]
+ },
+ "6de0005311": {
+  "sym": "Hoover robot süpürge Er 08 kodu: tampon sorunu",
+  "cause": "Hoover bu kodun tamponda bir sorun olduğu anlamına geldiğini söylüyor.",
+  "steps": [
+   "Fırçaları veya tekerlekleri temizlemeden önce robotu kapatın ve şarj ünitesinin fişini çekin; robotun gövdesini ve üniteyi suyla yıkamayın: batarya lityumdur ve açılmamalıdır.",
+   "Tamponun hasarlı veya çatlak olmadığını, serbestçe hareket edip yerine döndüğünü kontrol edin.",
+   "Tampon hasarlıysa veya hareket etmiyorsa Hoover servisini arayın."
+  ]
+ },
+ "545b676731": {
+  "sym": "Hoover robot süpürge Er 09 kodu: toz haznesi düzgün takılmamış",
+  "cause": "Hoover bu kodun, toz haznesinin takılı olmadığı ya da düzgün takılmadığı anlamına geldiğini söylüyor.",
+  "steps": [
+   "Fırçaları veya tekerlekleri temizlemeden önce robotu kapatın ve şarj ünitesinin fişini çekin; robotun gövdesini ve üniteyi suyla yıkamayın: batarya lityumdur ve açılmamalıdır.",
+   "Toz haznesini çıkarıp yeniden takın ve yerine oturana kadar itin.",
+   "Robotu yeniden başlatın; kod devam ederse Hoover servisini arayın."
   ]
  }
 }
