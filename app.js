@@ -506,7 +506,7 @@ function uiNote(){
   if(LANG==='ar'||LANG==='en'){ e.style.display='none'; e.textContent=''; return; }
   e.style.display='block'; e.textContent=t('uiOnlyNote')+' — '+t('mtNote');
 }
-const BLOG=['المدونة · Blog','https://betakdiy.blogspot.com'];
+const BLOG=['دليل الأجهزة · Blog','https://beytak-diy.blogspot.com'];
 const SOCIAL=[
  ['YouTube','https://www.youtube.com/@ahmedalidiy'],
  ['YouTube 2','https://www.youtube.com/@diyahmedali'],
