@@ -654,7 +654,7 @@
    "Herhangi bir işlem yapmadan önce su ısıtıcısının fişini çekin, fişe takılıyken kapağını açmayın ve su doldurmayın, kaynar su taşmasın diye maksimum çizgisini geçmeyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Filtreyi çıkarıp musluk altında yumuşak naylon fırçayla yıkayın.",
    "Kireç çözme döngüsünü çalıştırırken ısıtıcının içinde bırakabilirsiniz.",
-   "Kireci tutan tel örgü de musluk altında yıkanır.",
+   "Kireci tutan tel süzgeç de musluk altında yıkanır.",
    "Kılavuz izin veriyorsa filtre bulaşık makinesinde yıkanabilir."
   ]
  },
@@ -5541,35 +5541,35 @@
   "sym": "Kod F8: Sensör ölü veya okuması aralık dışında.",
   "cause": "Sensörün direnci değişti veya örgü koptu. · Model aralığı: Haier Pakistan — buzdolapları ve dondurucular: Kod seriye göre değişir ve şirketin kendisi de teknisyen olmadan çözülebilecek bir kod olmadığını söylüyor",
   "steps": [
-   "Sensörün direnci değişti veya örgü bozuldu."
+   "Sensörün direnci değişti veya kablo demeti bozuldu."
   ]
  },
  "a89f287d26": {
   "sym": "Kod F9: Sensör ölü veya okuması aralık dışında.",
   "cause": "Sensörün direnci değişti veya örgü koptu. · Model aralığı: Haier Pakistan — buzdolapları ve dondurucular: Kod seriye göre değişir ve şirketin kendisi de teknisyen olmadan çözülebilecek bir kod olmadığını söylüyor",
   "steps": [
-   "Sensörün direnci değişti veya örgü bozuldu."
+   "Sensörün direnci değişti veya kablo demeti bozuldu."
   ]
  },
  "9cf456660c": {
   "sym": "Fr kodu: Ölü bir sensör veya okuması aralık dışında.",
   "cause": "Sensörün direnci değişti veya örgü koptu. · Model aralığı: Haier Pakistan — buzdolapları ve dondurucular: Kod seriye göre değişir ve şirketin kendisi de teknisyen olmadan çözülebilecek bir kod olmadığını söylüyor",
   "steps": [
-   "Sensörün direnci değişti veya örgü bozuldu."
+   "Sensörün direnci değişti veya kablo demeti bozuldu."
   ]
  },
  "73b9066995": {
   "sym": "Kod E6: Soğutma fanında veya dondurucu fanında arıza.",
   "cause": "Fan buza sıkışmış, motor durmuş veya örgü kırılmış. · Model aralığı: Haier Pakistan — buzdolapları ve dondurucular: Kod seriye göre değişir ve şirketin kendisi de teknisyen olmadan çözülebilecek hiçbir kod olmadığını söylüyor",
   "steps": [
-   "Fan buza sıkışmış, motor durmuş veya örgü kırılmış."
+   "Fan buza sıkışmış, motor durmuş veya kablo demeti kırılmış."
   ]
  },
  "b8722bb23d": {
   "sym": "Kod E9: Soğutma fanı veya dondurucu fanı arızası.",
   "cause": "Fan buza sıkışmış, motor durmuş veya örgü kırılmış. · Model aralığı: Haier Pakistan — buzdolapları ve dondurucular: Kod seriye göre değişir ve şirketin kendisi de teknisyen olmadan çözülebilecek hiçbir kod olmadığını söylüyor",
   "steps": [
-   "Fan buza sıkışmış, motor durmuş veya örgü kırılmış."
+   "Fan buza sıkışmış, motor durmuş veya kablo demeti kırılmış."
   ]
  },
  "5ad4d662e1": {
@@ -5691,7 +5691,7 @@
   "cause": "Bobin üzerinde sensör, örgü veya toz birikmiş. · Model aralığı: Orient (BlueEast) Pakistan — Inverter klimalar",
   "steps": [
    "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
-   "Bobin üzerinde sensör, örgü veya toz birikmiş."
+   "Bobin üzerinde sensör, kablo demeti veya toz birikmiş."
   ]
  },
  "bd1c6e3cba": {
@@ -5835,7 +5835,7 @@
   "cause": "Bobin üzerinde sensör, örgü veya toz birikmiş. · Model aralığı: PEL Pakistan — invertör klimalar (kodlar seriye göre değişir ve E5 kodu bazen 5E olarak görünür)",
   "steps": [
    "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
-   "Bobin üzerinde sensör, örgü veya toz birikmiş."
+   "Bobin üzerinde sensör, kablo demeti veya toz birikmiş."
   ]
  },
  "a681fc6786": {
@@ -5955,7 +5955,7 @@
   "cause": "Bölgesinde hassasiyet, örgü veya kir birikmiş. · Model aralığı: PEL Pakistan — Inverter klimalar (kodlar seriye göre değişir ve E5 kodu bazen 5E olarak görünür)",
   "steps": [
    "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
-   "Alanında sensör, örgü veya kir birikmiştir."
+   "Alanında sensör, kablo demeti veya kir birikmiştir."
   ]
  },
  "aa2ce74299": {
@@ -8228,7 +8228,7 @@
   "steps": [
    "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kapının yakınındaki veya arkasındaki her şeyi kaldırın.",
-   "Kodun bozuk olması durumunda açma elemanlarının bakımı yapılmalıdır."
+   "kod devam ederse açma elemanlarının bakımı yapılmalıdır."
   ]
  },
  "13ad2559f2": {
@@ -8518,7 +8518,7 @@
   "steps": [
    "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Durgun suyu çıkarın, pompa kapağını açın, tıkanıklıkları temizleyin (kırık cam, yemek artıkları) ve kapağı iyice kapatın.",
-   "Kod geçerliyse bakım yapın."
+   "kod devam ederse bakım yapın."
   ]
  },
  "0b6f924418": {
@@ -8551,7 +8551,7 @@
   "steps": [
    "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Devre kesicinin elektriğini 30 saniye süreyle kesin ve tekrar açın.",
-   "Kod bozulursa Bosch bakımı."
+   "kod devam ederse Bosch bakımı."
   ]
  },
  "59afa933d7": {
@@ -9098,7 +9098,7 @@
   "steps": [
    "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Havalandırmayı temizleyin, hortumu ayarlayın veya değiştirin ve karıştırıcıyı/boruları temizleyin.",
-   "Kod geçerliyse bakım yapın."
+   "kod devam ederse bakım yapın."
   ]
  },
  "09ca3e7d81": {
@@ -9115,7 +9115,7 @@
   "steps": [
    "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "30 saniye boyunca kesiciden elektriği kesin ve yeniden başlatın.",
-   "Kod geçerliyse bakım yapın."
+   "kod devam ederse bakım yapın."
   ]
  },
  "7748730264": {
@@ -9292,7 +9292,7 @@
   "steps": [
    "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Vanayı açın ve suyun aktığından ve hortumun ölü olmadığından emin olun.",
-   "Kod geçerliyse bakım yapın."
+   "kod devam ederse bakım yapın."
   ]
  },
  "c774b3ea27": {
@@ -10638,7 +10638,7 @@
   "cause": "Örgü veya iki panelden biri. · Model aralığı: Gree split klima — U-Match platformu ve benzer platformlar; Küçük modellerde bazı kodlar farklılık gösterir",
   "steps": [
    "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
-   "Örgü veya iki panelden biri."
+   "kablo demeti veya iki panelden biri."
   ]
  },
  "0140871ced": {
@@ -10699,7 +10699,7 @@
   "steps": [
    "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kilit sesini duyana kadar kapıyı kilitleyin.",
-   "Kapı kilitliyse ve kod bozuksa, kapı kilidinde veya sensöründe - Bakım Merkezinde sorun var demektir."
+   "Kapı kilitliyse ve kod devam ederse, kapı kilidinde veya sensöründe - Bakım Merkezinde sorun var demektir."
   ]
  },
  "25c7ccc75c": {
@@ -10769,7 +10769,7 @@
    "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesin.",
    "Termometreyi çıkarın, temizleyin ve tekrar doğru yerine koyun.",
-   "Kod bozuksa termometre veya modül değiştirilecektir - Bakım Merkezi."
+   "kod devam ederse termometre veya modül değiştirilecektir - Bakım Merkezi."
   ]
  },
  "932a408c6a": {
@@ -14211,7 +14211,7 @@
   "cause": "Kart, ekrana bağlanamıyor, büyük ihtimalle kablo bağlantısı kesilmiş veya doğru takılmamış.",
   "steps": [
    "Buzdolabının fişini 10 dakikalığına prizden çekin ve tekrar açın.",
-   "Kod geçerliyse, ekranın bağlanması teknik bir inceleme gerektirir; kapıyı veya paneli sökmeye çalışmayın."
+   "kod devam ederse, ekranın bağlanması teknik bir inceleme gerektirir; kapıyı veya paneli sökmeye çalışmayın."
   ]
  },
  "433fbca1be": {
@@ -14575,7 +14575,7 @@
    "Aynı prize başka bir cihaz bağlamayı deneyin: O da çalışmıyorsa sorun elektrik bağlantısındadır ve bu bir elektrik işidir.",
    "Çamaşır makinesini bir kabloya veya bağlantı noktasına bağlamak yasaktır - Zanussi, bunun kısa devreye veya yangın riskine neden olabileceği konusunda uyarıyor.",
    "Fişi çıkarın, 30 ila 60 saniye bekleyin, tekrar takın ve bir programı çalıştırın.",
-   "Elektrik iyiyse ve kod geçerliyse yetkili bakım merkezini arayın."
+   "Elektrik iyiyse ve kod devam ederse yetkili bakım merkezini arayın."
   ]
  },
  "d0653c0f65": {
@@ -14789,7 +14789,7 @@
    "Çamaşır makinesi üstten yüklemeli ise tambur kapılarının düzgün kapatıldığından emin olun.",
    "Çamaşır makinesinin bulunduğu yerin çok soğuk (5 dereceden az) olmamasına dikkat edin. Cihaz hala soğuk bir yerden (örneğin bir depo) geliyorsa, açmadan önce en az bir saat bekleyin.",
    "Çamaşır makinesini sıfırlayın: fişi prizden çekin, bir dakika bekleyin ve tekrar takın.",
-   "Kod bozulursa bir teknisyeni arayın."
+   "kod devam ederse bir teknisyeni arayın."
   ]
  },
  "a01164fd29": {
@@ -14820,7 +14820,7 @@
   "steps": [
    "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kapıyı açıp sıkıca kapatın ve içine herhangi bir kıyafet sıkışmadığından emin olun.",
-   "Kapı iyi kilitlenmişse ve kod geçerliyse kapı kilidinin veya bağlantısının teknik incelemeye ihtiyacı vardır."
+   "Kapı iyi kilitlenmişse ve kod devam ederse kapı kilidinin veya bağlantısının teknik incelemeye ihtiyacı vardır."
   ]
  },
  "898f158cba": {
@@ -15029,7 +15029,7 @@
   "steps": [
    "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Çamaşır makinesinin fişini çekin, bir dakika bekleyin, tekrar takın ve kodu görün.",
-   "Kod bozuksa LG bakımını arayın; bu sorunlar kartlarda veya Wi-Fi modülündedir ve dışarıdan çözülemez."
+   "kod devam ederse LG bakımını arayın; bu sorunlar kartlarda veya Wi-Fi modülündedir ve dışarıdan çözülemez."
   ]
  },
  "f6499b0442": {
@@ -15194,7 +15194,7 @@
    "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Musluğun tamamen açık olduğundan ve evdeki suyun aktığından emin olun.",
    "Giriş hortumunun sert veya tıkalı olmadığından ve kışın donmadığından emin olun.",
-   "Hortum bağlantısındaki örgü filtreyi temizleyin — tıkanma yaygın bir nedendir.",
+   "Hortum bağlantısındaki tel süzgeci temizleyin — tıkanma yaygın bir nedendir.",
    "Soğuk su hortumunun gerçekten soğuk musluğa bağlı olduğundan emin olun; sıcak olana bağlanırsa çamaşırlar lekelenebilir.",
    "Dikkatli olun: **Kod göründükten sonra 3 dakika boyunca tüm düğmeler arızalanacaktır** - tekrar denemeden önce bekleyin."
   ]
@@ -15247,7 +15247,7 @@
   "steps": [
    "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Çamaşır makinesini kapatın, bir dakika bekleyin ve tekrar açın.",
-   "Kod bozuksa Samsung servis merkezini arayın; sorun kartlardadır ve dışarıdan çözülmeyecektir."
+   "kod devam ederse Samsung servis merkezini arayın; sorun kartlardadır ve dışarıdan çözülmeyecektir."
   ]
  },
  "267fa9a53f": {
@@ -15686,7 +15686,7 @@
   "cause": "Buzdolabı sabit bir nem seviyesinde (%85) çalıştığı için nem sensörü %5'ten az veya %105'ten fazla okuyor.",
   "steps": [
    "Kapının iyice kapatıldığından ve buzdolabının içindeki havalandırma deliklerini hiçbir şeyin engellemediğinden emin olun.",
-   "Kod geçerliyse sensörün teknik incelemeye ihtiyacı vardır."
+   "kod devam ederse sensörün teknik incelemeye ihtiyacı vardır."
   ]
  },
  "3fdbe13055": {
@@ -16028,7 +16028,7 @@
   "steps": [
    "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Hoover uygulamasına bağlanmak için en baştan adımları tekrarlamayı deneyin.",
-   "Kod bozuksa kılavuzda modelin değişeceği yazıyor - Hoover yetkili servisini arayın."
+   "kod devam ederse kılavuzda modelin değişeceği yazıyor - Hoover yetkili servisini arayın."
   ]
  },
  "68b546eeec": {
@@ -16057,7 +16057,7 @@
   "steps": [
    "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Düğme panelini kuru bir havluyla silin ve çıkarmak için her düğmeye bir kez basın.",
-   "Kod bozuksa kontrol panelinin teknik incelemeye ihtiyacı vardır."
+   "kod devam ederse kontrol panelinin teknik incelemeye ihtiyacı vardır."
   ]
  },
  "2daeb67790": {
@@ -16433,7 +16433,7 @@
    "Buzdolabının çalıştığından, kompresörün açık olduğundan ve dondurucu sıcaklığının -18 dereceye ayarlandığından emin olun.",
    "Buzdolabının kapısına bakın: iyi kapanıyor mu? İçerideki hava deliklerini tıkayan yiyecek var mı? Kapı sık sık açılıyor mu?",
    "Kapı lastiğini bir parça kağıtla test edin: kapı ile gövde arasına yerleştirin, kapatın ve sıkın; lastik lastik sağlamsa direnç göstermelidir.",
-   "Tüm bunlardan sonra kod bozulursa bakım talebinde bulunun."
+   "Tüm bunlardan sonra kod devam ederse bakım talebinde bulunun."
   ]
  },
  "fa7bcf3070": {
@@ -16497,7 +16497,7 @@
   "cause": "Su deposu yok veya doğru takılmamış veya algılama sensörü bozuk.",
   "steps": [
    "Depoyu çıkarıp tekrar doğru yerine takınız ve uç kısımda olduğundan emin olunuz.",
-   "Kod bozuksa bakım isteyin."
+   "kod devam ederse bakım isteyin."
   ]
  },
  "de78600e29": {
@@ -16515,7 +16515,7 @@
    "Buzdolabının fişini çekin, 60 saniye bekleyin ve tekrar doğrudan, paylaşılmayan bir prize takın.",
    "Buzdolabı tam olarak çalışmaya başlayana kadar bekleyin; bu 5 dakika kadar sürebilir.",
    "Su vanasının sonuna kadar açık olduğundan, suyun aktığından ve hortumun ölü olmadığından emin olun.",
-   "Kod bozuksa bakım isteyin."
+   "kod devam ederse bakım isteyin."
   ]
  },
  "977bfec468": {
@@ -16537,7 +16537,7 @@
   "cause": "Buzdolabının etrafındaki oda sıcaklığı -10 derecenin altına düştü ve buzdolabı bu havalarda en iyi performansını göstermiyor. Bu bir arıza değil uyarıdır.",
   "steps": [
    "Buzdolabını daha sıcak bir yere taşıyın veya oda sıcaklığını yükseltin.",
-   "Sıcaklık normale dönerse ve kod bozulursa bakım isteyin."
+   "Sıcaklık normale dönerse ve kod devam ederse bakım isteyin."
   ]
  },
  "54ec501561": {
@@ -16545,7 +16545,7 @@
   "cause": "Buzdolabının etrafındaki oda sıcaklığı +50 derecenin üzerine çıktı ve bu havalarda buzdolabı en iyi şekilde çalışmıyor. Bu bir arıza değil uyarıdır.",
   "steps": [
    "Oda sıcaklığını düşürün veya buzdolabını daha serin bir yere taşıyın.",
-   "Sıcaklık normale dönerse ve kod bozulursa bakım isteyin."
+   "Sıcaklık normale dönerse ve kod devam ederse bakım isteyin."
   ]
  },
  "ff2249e432": {
@@ -17086,7 +17086,7 @@
    "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kurutma makinesini kapatın, en az 30 saniye bekleyin ve ardından tekrar açın; yalnızca birkaç saat, kurutucuyu normale döndürecektir.",
    "Döngüyü kapatıp yeniden başlatmayı deneyin.",
-   "Kod geçerliyse Samsung servisini arayın; motor evde yapılacak bir iş değildir."
+   "kod devam ederse Samsung servisini arayın; motor evde yapılacak bir iş değildir."
   ]
  },
  "f019eee11c": {
@@ -17457,7 +17457,7 @@
   "steps": [
    "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini prizden çekin ve su vanasını kapatın, alt paneli kendiniz açmayın. Şeytan kokusu alırsanız veya kıvılcımlar görürseniz elektriği ilk şalterden kapatın.",
    "Güç düğmesini kullanarak cihazı kapatın, birkaç dakika bekleyin ve tekrar açın.",
-   "Kod geçerliyse: vanayı kapatın, elektriği kesin ve Siemens bakımını arayın."
+   "kod devam ederse: vanayı kapatın, elektriği kesin ve Siemens bakımını arayın."
   ]
  },
  "4084e3eb61": {
@@ -17528,7 +17528,7 @@
    "Kapağı açın ve tamburun aşırı yüklenip yüklenmediğine bakın ve yük kapasiteyi aşıyorsa kıyafetleri çıkarın.",
    "Elbisenin içini tutan hiçbir şeyin olmadığından emin olun.",
    "Kapağı kapatın ve programı yeniden başlatın.",
-   "Kod geçerliyse: elektriği bir dakikalığına kapatın (fiş veya kesici) ve tekrar açın.",
+   "kod devam ederse: elektriği bir dakikalığına kapatın (fiş veya kesici) ve tekrar açın.",
    "Bu kod her seferinde görünüyorsa veya tambur normal yük altında hasar görmemişse veya sirkülasyon sisteminden garip bir ses geliyorsa, bu gerçek bir arızadır ve bir teknisyen gerektirir."
   ]
  },
@@ -17735,7 +17735,7 @@
    "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Deterjanın sıvı olduğunu, toz ya da katılaşmış olmadığını kontrol edin.",
    "Sabun yolunu tıkayabileceği için çekmecedeki sabun kalıntısını temizleyin.",
-   "Kod bozuksa LG'den bakım talebinde bulunun."
+   "kod devam ederse LG'den bakım talebinde bulunun."
   ]
  },
  "79f3617b06": {
@@ -18080,7 +18080,7 @@
   "steps": [
    "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Bir dakikalığına gücü kesin, tekrar takın ve kurutucuyu açın.",
-   "Kod bozuksa bakım isteyin - bu kod basit adımlarla çözülemez."
+   "kod devam ederse bakım isteyin - bu kod basit adımlarla çözülemez."
   ]
  },
  "18dd7eaef0": {

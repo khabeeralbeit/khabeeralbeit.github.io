@@ -5481,35 +5481,35 @@
   "sym": "Code F8: The sensor is dead or its reading is out of range.",
   "cause": "The resistance of the sensor has changed or the braid is broken. · Model range: Haier Pakistan — refrigerators and freezers: The code varies by series, and the company itself says that there is no code that can be solved without a technician",
   "steps": [
-   "The resistance of the sensor has changed or the braid is broken."
+   "The resistance of the sensor has changed or the wire harness is broken."
   ]
  },
  "a89f287d26": {
   "sym": "Code F9: Sensor is dead or its reading is out of range.",
   "cause": "The resistance of the sensor has changed or the braid is broken. · Model range: Haier Pakistan — refrigerators and freezers: The code varies by series, and the company itself says that there is no code that can be solved without a technician",
   "steps": [
-   "The resistance of the sensor has changed or the braid is broken."
+   "The resistance of the sensor has changed or the wire harness is broken."
   ]
  },
  "9cf456660c": {
   "sym": "Fr code: A dead sensor or its reading is out of range.",
   "cause": "The resistance of the sensor has changed or the braid is broken. · Model range: Haier Pakistan — refrigerators and freezers: The code varies by series, and the company itself says that there is no code that can be solved without a technician",
   "steps": [
-   "The resistance of the sensor has changed or the braid is broken."
+   "The resistance of the sensor has changed or the wire harness is broken."
   ]
  },
  "73b9066995": {
   "sym": "Code E6: Malfunction in the cooling fan or freezer fan.",
   "cause": "The fan is stuck in ice, the motor has stopped, or the braid is broken. · Model range: Haier Pakistan — refrigerators and freezers: The code varies by series, and the company itself says that there is no code that can be solved without a technician",
   "steps": [
-   "The fan is stuck in ice, the motor has stopped, or the braid is broken."
+   "The fan is stuck in ice, the motor has stopped, or the wire harness is broken."
   ]
  },
  "b8722bb23d": {
   "sym": "Code E9: Malfunction in the cooling fan or freezer fan.",
   "cause": "The fan is stuck in ice, the motor has stopped, or the braid is broken. · Model range: Haier Pakistan — refrigerators and freezers: The code varies by series, and the company itself says that there is no code that can be solved without a technician",
   "steps": [
-   "The fan is stuck in ice, the motor has stopped, or the braid is broken."
+   "The fan is stuck in ice, the motor has stopped, or the wire harness is broken."
   ]
  },
  "59f0673766": {
@@ -5638,7 +5638,7 @@
   "cause": "The sensor, the braid, or dust accumulated on the coil. · Model range: Orient (BlueEast) Pakistan — Inverter air conditioners",
   "steps": [
    "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
-   "Sensor, braid, or dust accumulated on the coil."
+   "Sensor, wire harness, or dust accumulated on the coil."
   ]
  },
  "bd1c6e3cba": {
@@ -5670,7 +5670,7 @@
   "cause": "The braid or one of the two panels. · Model range: Orient (BlueEast) Pakistan — Inverter air conditioners",
   "steps": [
    "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
-   "the braid or one of the two panels."
+   "the wire harness or one of the two panels."
   ]
  },
  "47b19ca8c5": {
@@ -5734,7 +5734,7 @@
   "cause": "The braid or one of the two panels. · Model range: Orient (BlueEast) Pakistan — Inverter air conditioners",
   "steps": [
    "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
-   "the braid or one of the two panels."
+   "the wire harness or one of the two panels."
   ]
  },
  "b0016fb9c8": {
@@ -5774,7 +5774,7 @@
   "cause": "The sensor, its braid, or its wire is separated. · Model range: PEL Pakistan — inverter air conditioners (codes vary depending on the series, and code E5 sometimes appears as 5E)",
   "steps": [
    "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
-   "The sensor, its braid, or its separator wire."
+   "The sensor, its wire harness, or its separator wire."
   ]
  },
  "9e8bbd5ecc": {
@@ -5782,7 +5782,7 @@
   "cause": "The sensor, the braid, or dust accumulated on the coil. · Model range: PEL Pakistan — inverter air conditioners (codes vary in series, and code E5 sometimes appears as 5E)",
   "steps": [
    "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
-   "Sensor, braid, or dust accumulated on the coil."
+   "Sensor, wire harness, or dust accumulated on the coil."
   ]
  },
  "a681fc6786": {
@@ -5814,7 +5814,7 @@
   "cause": "The braid or one of the two panels. · Model range: PEL Pakistan — Inverter air conditioners (codes vary in series, and code E5 sometimes appears as 5E)",
   "steps": [
    "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
-   "the braid or one of the two panels."
+   "the wire harness or one of the two panels."
   ]
  },
  "a9d250461e": {
@@ -5886,7 +5886,7 @@
   "cause": "The braid or one of the two panels. · Model range: PEL Pakistan — Inverter air conditioners (codes vary in series, and code E5 sometimes appears as 5E)",
   "steps": [
    "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
-   "the braid or one of the two panels."
+   "the wire harness or one of the two panels."
   ]
  },
  "7f562f706a": {
@@ -5902,7 +5902,7 @@
   "cause": "Sensitivity, braid, or dirt accumulated on its area. · Model range: PEL Pakistan — Inverter air conditioners (codes vary in series, and code E5 sometimes appears as 5E)",
   "steps": [
    "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
-   "Sensor, braid, or dirt accumulated on its area."
+   "Sensor, wire harness, or dirt accumulated on its area."
   ]
  },
  "19a5864329": {
@@ -6117,7 +6117,7 @@
   "sym": "Code E1: The refrigerator cabin temperature sensor is dead (invalid reading).",
   "cause": "Thermistor or its braid. · Model range: Godrej No Frost refrigerators with digital screen — the rest of the codes (F0/F1/F2/F3) The sources differ in their meaning, so they do not include",
   "steps": [
-   "the thermistor or its braid."
+   "the thermistor or its wire harness."
   ]
  },
  "a2646cd23c": {
@@ -6700,7 +6700,7 @@
   "cause": "The braid or one of the two panels. · Model range: Gree split air conditioning — U-Match platform and similar platforms; Some codes differ for small models",
   "steps": [
    "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
-   "the braid or one of the two panels."
+   "the wire harness or one of the two panels."
   ]
  },
  "0140871ced": {
@@ -8402,7 +8402,7 @@
   "steps": [
    "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Remove anything close to or behind the door.",
-   "If the code is broken, maintenance of the opening components."
+   "If the code stays, maintenance of the opening components."
   ]
  },
  "13ad2559f2": {
@@ -8692,7 +8692,7 @@
   "steps": [
    "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Remove stagnant water, open the pump cover, clean out any obstruction (broken glass, leftover food), and close the cover well.",
-   "If the code is valid, maintenance."
+   "If the code stays, maintenance."
   ]
  },
  "0b6f924418": {
@@ -8725,7 +8725,7 @@
   "steps": [
    "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Disconnect the power from the circuit breaker for 30 seconds and turn it on again.",
-   "If the code is broken, Bosch maintenance."
+   "If the code stays, Bosch maintenance."
   ]
  },
  "59afa933d7": {
@@ -9272,7 +9272,7 @@
   "steps": [
    "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Clean the vent, adjust or replace the hose, and run the mixer/pipes are cleaned.",
-   "If the code is valid, maintenance."
+   "If the code stays, maintenance."
   ]
  },
  "09ca3e7d81": {
@@ -9289,7 +9289,7 @@
   "steps": [
    "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Disconnect the power from the breaker for 30 seconds and restart.",
-   "If the code is valid, maintenance."
+   "If the code stays, maintenance."
   ]
  },
  "7748730264": {
@@ -9466,7 +9466,7 @@
   "steps": [
    "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Open the valve and make sure that the water is running and the hose is not dead.",
-   "If the code is valid, maintenance."
+   "If the code stays, maintenance."
   ]
  },
  "c774b3ea27": {
@@ -10699,7 +10699,7 @@
   "steps": [
    "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Lock the door until you hear the lock.",
-   "If the door is locked and the code is broken, there is a problem with the door lock or its sensor - Maintenance Center."
+   "If the door is locked and the code stays, there is a problem with the door lock or its sensor - Maintenance Center."
   ]
  },
  "25c7ccc75c": {
@@ -10769,7 +10769,7 @@
    "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Disconnect the electricity.",
    "Remove the thermometer, clean it, and put it back in its correct place.",
-   "If the code is broken, the thermometer or module will be changed - Maintenance Center."
+   "If the code stays, the thermometer or module will be changed - Maintenance Center."
   ]
  },
  "932a408c6a": {
@@ -11326,7 +11326,7 @@
    "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Make sure that the water valve is open and the house water is running.",
    "Close the valve, disconnect the electricity, remove the hose from the valve side, and clean the filter.",
-   "If the code is broken, the entry lock — maintenance center."
+   "If the code stays, the entry lock — maintenance center."
   ]
  },
  "75aa7c1047": {
@@ -11534,7 +11534,7 @@
    "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Make sure the valve is fully open.",
    "Turn off the water, disconnect the electricity, remove the hose, and clean the filter.",
-   "If the code is broken, the entry lock — maintenance center."
+   "If the code stays, the entry lock — maintenance center."
   ]
  },
  "6d66300afd": {
@@ -11583,7 +11583,7 @@
    "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Make sure that the valve is open and the house water is running.",
    "Turn off the water, disconnect the electricity, remove the hose, and clean the filter.",
-   "If the code is broken, the entry lock — maintenance center."
+   "If the code stays, the entry lock — maintenance center."
   ]
  },
  "6c82661a2f": {
@@ -14156,7 +14156,7 @@
   "sym": "Code E1: Malfunction in the cabin sensor (internal cooling sensor)",
   "cause": "The cabin temperature sensor is faulty or read incorrectly, so the panel reads E1 and you cannot adjust the cooling.",
   "steps": [
-   "Unplug the refrigerator for 10 minutes, then plug it back in and see if the code is valid or not.",
+   "Unplug the refrigerator for 10 minutes, then plug it back in and see if the code stays or not.",
    "If the code comes back, the sensor or its wire needs a technical examination - do not disassemble it yourself.",
    "If the cooling is weak with the code, do not try to supply Freon yourself; This is an artistic work."
   ]
@@ -14192,7 +14192,7 @@
   "sym": "Code E4: Malfunction in the evaporator sensor",
   "cause": "The evaporator sensor (the cooling sensor on the coil) is faulty or read incorrectly, so the panel shows E4.",
   "steps": [
-   "Unplug the refrigerator for 10 minutes and turn it on again and see if the code is valid or not.",
+   "Unplug the refrigerator for 10 minutes and turn it on again and see if the code stays or not.",
    "If it comes back, the sensor or its wire needs a technical inspection.",
    "Do not try to disassemble the sensor or open the cooling circuit."
   ]
@@ -14211,7 +14211,7 @@
   "cause": "The board cannot connect to the display screen, most likely a disconnected wire or not installed correctly.",
   "steps": [
    "Unplug the refrigerator for 10 minutes and turn it on again.",
-   "If the code is valid, connecting the screen requires a technical inspection - do not try to disassemble the door or panel."
+   "If the code stays, connecting the screen requires a technical inspection - do not try to disassemble the door or panel."
   ]
  },
  "433fbca1be": {
@@ -14575,7 +14575,7 @@
    "Try connecting another device to the same socket: If it is not working either, the problem is in the electrical connection itself and this is an electrical work.",
    "It is forbidden to connect the washing machine to a cable or joint - Zanussi warns that this may cause a short circuit or a fire risk.",
    "Disconnect the plug, wait 30 to 60 seconds, put it back in and run a program.",
-   "If the electricity is fine and the code is valid, call an authorized maintenance center."
+   "If the electricity is fine and the code stays, call an authorized maintenance center."
   ]
  },
  "d0653c0f65": {
@@ -14789,7 +14789,7 @@
    "If the washing machine is top loading, make sure that the drum doors are closed properly.",
    "Make sure that the location of the washing machine is not too cold (less than 5 degrees). If the device still comes from a cold place (a warehouse, for example), wait at least an hour before turning it on.",
    "Reset the washing machine: disconnect the plug, wait a minute, and put it back.",
-   "If the code is broken, call a technician."
+   "If the code stays, call a technician."
   ]
  },
  "a01164fd29": {
@@ -14820,7 +14820,7 @@
   "steps": [
    "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Open the door and close it firmly, and make sure that there are no clothes stuck inside.",
-   "If the door is locked well and the code is valid, the door lock or its connection needs a technical inspection."
+   "If the door is locked well and the code stays, the door lock or its connection needs a technical inspection."
   ]
  },
  "898f158cba": {
@@ -14840,7 +14840,7 @@
    "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Disconnect the electricity, and try to twist the drum with your hand: if it is twisted freely, nothing will be closed.",
    "If the drum is not damaged, there is something standing in the way - remove it.",
-   "If the drum is damaged freely and the code is broken, the coals or the speed sensor need a technical inspection and replacement."
+   "If the drum is damaged freely and the code stays, the coals or the speed sensor need a technical inspection and replacement."
   ]
  },
  "6fc6a40a64": {
@@ -14871,15 +14871,15 @@
    "Make sure that the tap (or both taps in two-inlet appliances) is fully open.",
    "Check the inlet filter and clean it, and make sure that the pressure is sufficient and the hose is not stiff.",
    "Make sure that the device actually has two hoses before you deal with F11 or F12 - these codes are for older models with only two ports.",
-   "If the code is valid with water and proper pressure, the inlet valve needs technical inspection."
+   "If the code stays with water and proper pressure, the inlet valve needs technical inspection."
   ]
  },
  "8bab56bcfe": {
   "sym": "Er codes in the LG refrigerator: What does it mean and what should I do?",
   "cause": "When the LG refrigerator finds a problem with an internal component, control circuit, or disconnected wire, it displays a code that begins with Er — such as Er CO, Er IF, Er CF, Er FS, and Er E1. The code says there is an internal problem, it doesn't say the exact part.",
   "steps": [
-   "Unplug the refrigerator, wait about 5 minutes, then put it back in, and see if the code is valid or not.",
-   "If the code is broken, it is most likely a temporary electrical or communication problem, but if it comes back again, normal use will not be completed.",
+   "Unplug the refrigerator, wait about 5 minutes, then put it back in, and see if the code stays or not.",
+   "If the code stays, it is most likely a temporary electrical or communication problem, but if it comes back again, normal use will not be completed.",
    "If the code is still visible: reduce usage and call LG support to book a technician.",
    "Do not disassemble the refrigerator or change its internal parts yourself - LG warns that this may cause a fire, electric shock, or serious injury."
   ]
@@ -14964,7 +14964,7 @@
   "cause": "PE means an overflowing water level sensor. SE means sensor error. AE means leaking inside the device. CE means an increased current in the motor circuit due to a short, loose connection, ground, or voltage fluctuation.",
   "steps": [
    "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
-   "Unplug the washing machine, wait a minute, put it back in and see if the code is valid or not.",
+   "Unplug the washing machine, wait a minute, put it back in and see if the code stays or not.",
    "If AE: Look at any water under the washing machine or in the tray - if there is a leak, do not turn it on.",
    "If the code comes back after the reset, call LG maintenance - all of these codes refer to parts or circuits inside the device."
   ]
@@ -15018,7 +15018,7 @@
   "cause": "These codes mean a possible problem with the vibration sensor - either a connection problem, or the sensor itself is broken. It may appear written as vS, u5, or uS.",
   "steps": [
    "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
-   "Click Start/Pause and see if the code is valid or not.",
+   "Click Start/Pause and see if the code stays or not.",
    "If it comes back again, turn off the washing machine and turn it on again.",
    "If the problem persists, the sensor needs to be checked - call LG maintenance."
   ]
@@ -15029,7 +15029,7 @@
   "steps": [
    "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Unplug the washing machine, wait a minute, put it back in and see the code.",
-   "If the code is broken, call LG maintenance - these problems are in the boards or the Wi-Fi module and cannot be solved from the outside."
+   "If the code stays, call LG maintenance - these problems are in the boards or the Wi-Fi module and cannot be solved from the outside."
   ]
  },
  "f6499b0442": {
@@ -15039,7 +15039,7 @@
    "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Make sure that the electricity is connected to the socket and that the circuit breaker is not closed.",
    "Try another device in the same socket: If it does not work either, the problem is in the electrical connection and this is an electrical work.",
-   "Unplug the washing machine for a minute and return it. If the code is valid with proper electricity, call LG maintenance."
+   "Unplug the washing machine for a minute and return it. If the code stays with proper electricity, call LG maintenance."
   ]
  },
  "f7c2fb20f1": {
@@ -15247,7 +15247,7 @@
   "steps": [
    "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the washing machine off, wait a minute, and turn it on again.",
-   "If the code is broken, call the Samsung service center - the problem is in the boards and it will not be solved from the outside."
+   "If the code stays, call the Samsung service center - the problem is in the boards and it will not be solved from the outside."
   ]
  },
  "267fa9a53f": {
@@ -15686,7 +15686,7 @@
   "cause": "The humidity sensor reads less than 5% or more than 105%, as the refrigerator operates at a constant humidity level (85%).",
   "steps": [
    "Make sure that the door is closed well and that nothing is obstructing the air vents inside the refrigerator.",
-   "If the code is valid, the sensor needs technical inspection."
+   "If the code stays, the sensor needs technical inspection."
   ]
  },
  "3fdbe13055": {
@@ -16028,7 +16028,7 @@
   "steps": [
    "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Try repeating the steps to connect to the Hoover app from the beginning.",
-   "If the code is broken, the manual says the model will change - call Hoover authorized service."
+   "If the code stays, the manual says the model will change - call Hoover authorized service."
   ]
  },
  "68b546eeec": {
@@ -16057,7 +16057,7 @@
   "steps": [
    "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Wipe the button panel with a dry towel, and step on each button once to remove it.",
-   "If the code is broken, the control panel needs technical inspection."
+   "If the code stays, the control panel needs technical inspection."
   ]
  },
  "2daeb67790": {
@@ -16433,7 +16433,7 @@
    "Make sure that the refrigerator is running, the compressor is on, and that the freezer temperature is set to -18 degrees.",
    "Look at the refrigerator door: does it close well? Is there food that blocks the air holes inside? Does the door open often?",
    "Test the door rubber with a piece of paper: place it between the door and the body, close it, and tighten it - it should resist if the rubber tire is intact.",
-   "If the code is broken after all this, request maintenance."
+   "If the code stays after all this, request maintenance."
   ]
  },
  "fa7bcf3070": {
@@ -16497,7 +16497,7 @@
   "cause": "The water tank is not there or is not installed correctly, or the detection sensor is broken.",
   "steps": [
    "Remove the tank and install it again in its correct place, and make sure that it is inside the end.",
-   "If the code is broken, request maintenance."
+   "If the code stays, request maintenance."
   ]
  },
  "de78600e29": {
@@ -16515,7 +16515,7 @@
    "Unplug the refrigerator, wait 60 seconds, and put it back on a direct, unshared socket.",
    "Wait until the refrigerator is fully operational - it may take up to 5 minutes.",
    "Make sure that the water valve is open to the end, the water is running, and that the hose is not dead.",
-   "If the code is broken, request maintenance."
+   "If the code stays, request maintenance."
   ]
  },
  "977bfec468": {
@@ -16537,7 +16537,7 @@
   "cause": "The room temperature around the refrigerator has dropped below -10 degrees, and the refrigerator is not performing at its best in this weather. This is a warning, not a malfunction.",
   "steps": [
    "Move the refrigerator to a warmer location or raise the room temperature.",
-   "If the temperature returns to normal and the code is broken, request maintenance."
+   "If the temperature returns to normal and the code stays, request maintenance."
   ]
  },
  "54ec501561": {
@@ -16545,7 +16545,7 @@
   "cause": "The room temperature around the refrigerator has risen above +50 degrees, and the refrigerator is not operating at its best in this weather. This is a warning, not a malfunction.",
   "steps": [
    "Lower the room temperature or move the refrigerator to a cooler location.",
-   "If the temperature returns to normal and the code is broken, request maintenance."
+   "If the temperature returns to normal and the code stays, request maintenance."
   ]
  },
  "ff2249e432": {
@@ -17086,7 +17086,7 @@
    "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the dryer off, wait at least 30 seconds, then turn it back on — a few hours alone will return the dryer to normal.",
    "Try closing the cycle and starting it again.",
-   "If the code is valid, call Samsung service - the motor is not a home job."
+   "If the code stays, call Samsung service - the motor is not a home job."
   ]
  },
  "f019eee11c": {
@@ -17457,7 +17457,7 @@
   "steps": [
    "Disconnect the dishwasher plug from the electricity and close the water valve before doing anything, and do not open the bottom panel yourself. If you smell the smell of devil or see sparks, turn off the electricity from the first switch.",
    "Turn off the device using the power button, wait a few minutes, and turn it on again.",
-   "If the code is valid: close the valve, disconnect the electricity, and call Siemens maintenance."
+   "If the code stays: close the valve, disconnect the electricity, and call Siemens maintenance."
   ]
  },
  "4084e3eb61": {
@@ -17528,7 +17528,7 @@
    "Open the door and see if the drum is overloaded or not, and remove clothes if the load exceeds the capacity.",
    "Make sure that there is nothing holding the inside of the suit.",
    "Close the door and start the program again.",
-   "If the code is valid: turn off the electricity for a minute (plug or breaker) and turn it on again.",
+   "If the code stays: turn off the electricity for a minute (plug or breaker) and turn it on again.",
    "If the code appears every time, or the drum is not damaged under normal load, or there is a strange sound from the circulation system - this is a real malfunction and requires a technician."
   ]
  },
@@ -17735,7 +17735,7 @@
    "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Check that the detergent is a liquid type, not powder and not hardened.",
    "Clean the soap residue from the drawer because it can block the soap path.",
-   "If the code is broken, request maintenance from LG."
+   "If the code stays, request maintenance from LG."
   ]
  },
  "79f3617b06": {
@@ -18080,7 +18080,7 @@
   "steps": [
    "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Unplug the power for a minute, plug it back in and turn on the dryer.",
-   "If the code is broken, request maintenance - this code cannot be solved with simple steps."
+   "If the code stays, request maintenance - this code cannot be solved with simple steps."
   ]
  },
  "18dd7eaef0": {

@@ -5549,35 +5549,35 @@
   "sym": "Código F8: El sensor está muerto o su lectura está fuera de rango.",
   "cause": "La resistencia del sensor ha cambiado o la trenza está rota. · Gama de modelos: Haier Pakistán — frigoríficos y congeladores: El código varía según la serie, y la propia empresa dice que no existe ningún código que pueda solucionarse sin un técnico",
   "steps": [
-   "La resistencia del sensor ha cambiado o la trenza está rota."
+   "La resistencia del sensor ha cambiado o el mazo de cables está roto."
   ]
  },
  "a89f287d26": {
   "sym": "Código F9: El sensor está muerto o su lectura está fuera de rango.",
   "cause": "La resistencia del sensor ha cambiado o la trenza está rota. · Gama de modelos: Haier Pakistán — frigoríficos y congeladores: El código varía según la serie, y la propia empresa dice que no existe ningún código que pueda solucionarse sin un técnico",
   "steps": [
-   "La resistencia del sensor ha cambiado o la trenza está rota."
+   "La resistencia del sensor ha cambiado o el mazo de cables está roto."
   ]
  },
  "9cf456660c": {
   "sym": "Código Fr: Un sensor muerto o su lectura está fuera de rango.",
   "cause": "La resistencia del sensor ha cambiado o la trenza está rota. · Gama de modelos: Haier Pakistán — frigoríficos y congeladores: El código varía según la serie, y la propia empresa dice que no existe ningún código que pueda solucionarse sin un técnico",
   "steps": [
-   "La resistencia del sensor ha cambiado o la trenza está rota."
+   "La resistencia del sensor ha cambiado o el mazo de cables está roto."
   ]
  },
  "73b9066995": {
   "sym": "Código E6: Mal funcionamiento en el ventilador de refrigeración o en el ventilador del congelador.",
   "cause": "El ventilador está bloqueado por la nieve, el motor está parado o la trenza está rota. · Gama de modelos: Haier Pakistán — frigoríficos y congeladores: El código varía según la serie, y la propia empresa dice que no existe ningún código que pueda solucionarse sin un técnico",
   "steps": [
-   "El ventilador está bloqueado por la nieve, el motor está parado o la trenza está rota."
+   "El ventilador está bloqueado por la nieve, el motor está parado o el mazo de cables está roto."
   ]
  },
  "b8722bb23d": {
   "sym": "Código E9: Mal funcionamiento del ventilador de refrigeración o del congelador.",
   "cause": "El ventilador está atascado en hielo, el motor se ha parado o la trenza está rota. · Gama de modelos: Haier Pakistán — frigoríficos y congeladores: El código varía según la serie y la propia empresa dice que no existe ningún código que pueda solucionarse sin un técnico",
   "steps": [
-   "El ventilador está atascado en el hielo, el motor se ha parado o la trenza está rota."
+   "El ventilador está atascado en el hielo, el motor se ha parado o el mazo de cables está roto."
   ]
  },
  "59f0673766": {
@@ -5698,7 +5698,7 @@
   "cause": "El sensor o su trenza. · Gama de modelos: Orient (BlueEast) Pakistán — Aires acondicionados inverter",
   "steps": [
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "Sensor o su trenza."
+   "Sensor o su mazo de cables."
   ]
  },
  "8d3474e655": {
@@ -5706,7 +5706,7 @@
   "cause": "El sensor, la trenza o el polvo acumulado en la bobina. · Gama de modelos: Orient (BlueEast) Pakistán — Aires acondicionados inverter",
   "steps": [
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "Sensor, trenza o polvo acumulado en la bobina."
+   "Sensor, mazo de cables o polvo acumulado en la bobina."
   ]
  },
  "bd1c6e3cba": {
@@ -5714,7 +5714,7 @@
   "cause": "El sensor o su trenza. · Gama de modelos: Orient (BlueEast) Pakistán — Aires acondicionados inverter",
   "steps": [
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "Sensor o su trenza."
+   "Sensor o su mazo de cables."
   ]
  },
  "03b746da56": {
@@ -5842,7 +5842,7 @@
   "cause": "El sensor, su trenza o su cable están separados. · Gama de modelos: PEL Pakistán: acondicionadores de aire inverter (los códigos varían según la serie y el código E5 a veces aparece como 5E)",
   "steps": [
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "El sensor, su trenza o su cable separador."
+   "El sensor, su mazo de cables o su cable separador."
   ]
  },
  "9e8bbd5ecc": {
@@ -5850,7 +5850,7 @@
   "cause": "El sensor, la trenza o el polvo acumulado en la bobina. · Gama de modelos: PEL Pakistán: acondicionadores de aire inversores (los códigos varían según la serie y el código E5 a veces aparece como 5E)",
   "steps": [
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "Sensor, trenza o polvo acumulado en la bobina."
+   "Sensor, mazo de cables o polvo acumulado en la bobina."
   ]
  },
  "a681fc6786": {
@@ -5922,7 +5922,7 @@
   "cause": "El sensor o su trenza. · Gama de modelos: PEL Pakistán: acondicionadores de aire inversores (los códigos varían según la serie y el código E5 a veces aparece como 5E)",
   "steps": [
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "El sensor o su trenza."
+   "El sensor o su mazo de cables."
   ]
  },
  "3414779a02": {
@@ -5930,7 +5930,7 @@
   "cause": "El sensor o su trenza. · Gama de modelos: PEL Pakistán: acondicionadores de aire inversores (los códigos varían según la serie y el código E5 a veces aparece como 5E)",
   "steps": [
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "El sensor o su trenza."
+   "El sensor o su mazo de cables."
   ]
  },
  "4e15b61729": {
@@ -5970,7 +5970,7 @@
   "cause": "Sensibilidad, trenza o suciedad acumulada en su zona. · Gama de modelos: PEL Pakistán — Aires acondicionados inverter (los códigos varían según la serie y el código E5 a veces aparece como 5E)",
   "steps": [
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "Sensor, trenza o suciedad acumulada en su área."
+   "Sensor, mazo de cables o suciedad acumulada en su área."
   ]
  },
  "19a5864329": {
@@ -6185,7 +6185,7 @@
   "sym": "Código E1: El sensor de temperatura de la cabina del frigorífico se ha quemado (lectura no válida).",
   "cause": "Termistor o su trenza. · Gama de modelos: Frigoríficos Godrej No Frost con pantalla digital — resto de códigos (F0/F1/F2/F3) Las fuentes difieren en su significado, por lo que no incluyen",
   "steps": [
-   "el termistor ni su trenza."
+   "el termistor ni su mazo de cables."
   ]
  },
  "a2646cd23c": {
@@ -6224,7 +6224,7 @@
   "cause": "El sensor o su trenza. · Gama de modelos: aire acondicionado split Samsung — dispositivos en la plataforma Wind-Free (AR24TXEAAWK y similares); Los códigos tienen la forma Cxxx",
   "steps": [
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "el sensor o su trenza."
+   "el sensor o su mazo de cables."
   ]
  },
  "3934662fdd": {
@@ -6232,7 +6232,7 @@
   "cause": "El sensor o su trenza. · Gama de modelos: aire acondicionado split Samsung — dispositivos en la plataforma Wind-Free (AR24TXEAAWK y similares); Los códigos tienen la forma Cxxx",
   "steps": [
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "el sensor o su trenza."
+   "el sensor o su mazo de cables."
   ]
  },
  "e51f599c6d": {
@@ -6240,7 +6240,7 @@
   "cause": "El sensor o su trenza. · Gama de modelos: aire acondicionado split Samsung — dispositivos en la plataforma Wind-Free (AR24TXEAAWK y similares); Los códigos tienen la forma Cxxx",
   "steps": [
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "el sensor o su trenza."
+   "el sensor o su mazo de cables."
   ]
  },
  "e5049c13cd": {
@@ -6360,7 +6360,7 @@
   "cause": "El sensor o su trenza. · Gama de modelos: aire acondicionado split Samsung — dispositivos en la plataforma Wind-Free (AR24TXEAAWK y similares); Los códigos tienen la forma Cxxx",
   "steps": [
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "el sensor o su trenza."
+   "el sensor o su mazo de cables."
   ]
  },
  "0b32440d4a": {
@@ -6376,7 +6376,7 @@
   "cause": "El sensor o su trenza. · Gama de modelos: aire acondicionado split Samsung — dispositivos en la plataforma Wind-Free (AR24TXEAAWK y similares); Los códigos tienen la forma Cxxx",
   "steps": [
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "el sensor o su trenza."
+   "el sensor o su mazo de cables."
   ]
  },
  "967eac4c49": {
@@ -6424,7 +6424,7 @@
   "cause": "El sensor o su trenza. · Gama de modelos: aire acondicionado split Samsung — dispositivos en la plataforma Wind-Free (AR24TXEAAWK y similares); Los códigos tienen la forma Cxxx",
   "steps": [
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "el sensor o su trenza."
+   "el sensor o su mazo de cables."
   ]
  },
  "cd4a7d7ca7": {
@@ -6536,7 +6536,7 @@
   "cause": "El sensor o su trenza. · Gama de modelos: Aire acondicionado Samsung: códigos que aparecen en la pantalla de la unidad interior (distintos de la familia Cxxx)",
   "steps": [
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "El sensor o su trenza."
+   "El sensor o su mazo de cables."
   ]
  },
  "21b60fc573": {
@@ -6544,7 +6544,7 @@
   "cause": "El sensor o su trenza. · Gama de modelos: Aire acondicionado Samsung: códigos que aparecen en la pantalla de la unidad interior (distintos de la familia Cxxx)",
   "steps": [
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "El sensor o su trenza."
+   "El sensor o su mazo de cables."
   ]
  },
  "fc07b3d6e0": {
@@ -6624,7 +6624,7 @@
   "cause": "El sensor o su trenza. · Gama de modelos: Aire acondicionado split Gree — plataforma U-Match y plataformas similares; Algunos códigos difieren en modelos pequeños.",
   "steps": [
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "El sensor o su trenza."
+   "El sensor o su mazo de cables."
   ]
  },
  "0776352998": {
@@ -6632,7 +6632,7 @@
   "cause": "El sensor o su trenza. · Gama de modelos: Aire acondicionado split Gree — plataforma U-Match y plataformas similares; Algunos códigos difieren en modelos pequeños.",
   "steps": [
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "El sensor o su trenza."
+   "El sensor o su mazo de cables."
   ]
  },
  "e48e113469": {
@@ -6640,7 +6640,7 @@
   "cause": "El sensor o su trenza. · Gama de modelos: Aire acondicionado split Gree — plataforma U-Match y plataformas similares; Algunos códigos difieren en modelos pequeños.",
   "steps": [
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "El sensor o su trenza."
+   "El sensor o su mazo de cables."
   ]
  },
  "a03753bf75": {
@@ -6648,7 +6648,7 @@
   "cause": "El sensor o su trenza. · Gama de modelos: Aire acondicionado split Gree — plataforma U-Match y plataformas similares; Algunos códigos difieren en modelos pequeños.",
   "steps": [
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "El sensor o su trenza."
+   "El sensor o su mazo de cables."
   ]
  },
  "185c8521ef": {
@@ -6736,7 +6736,7 @@
   "cause": "La trenza o uno de los dos paneles. · Gama de modelos: Aire acondicionado split Gree — plataforma U-Match y plataformas similares; Algunos códigos difieren para los modelos pequeños",
   "steps": [
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "la trenza o uno de los dos paneles."
+   "el mazo de cables o uno de los dos paneles."
   ]
  },
  "0140871ced": {
@@ -7152,7 +7152,7 @@
   "cause": "El sensor o su trenza. · Gama de modelos: aire acondicionado split Daikin — serie FTXP/RXP (el código aparece en el formato A1-00 y la parte después del guión es un subcódigo)",
   "steps": [
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "El sensor o su trenza."
+   "El sensor o su mazo de cables."
   ]
  },
  "6df94fd2d2": {
@@ -7160,7 +7160,7 @@
   "cause": "El sensor o su trenza. · Gama de modelos: aire acondicionado split Daikin — serie FTXP/RXP (el código aparece en el formato A1-00 y la parte después del guión es un subcódigo)",
   "steps": [
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "El sensor o su trenza."
+   "El sensor o su mazo de cables."
   ]
  },
  "4060d7e55d": {
@@ -7272,7 +7272,7 @@
   "cause": "El sensor o su trenza. · Gama de modelos: aire acondicionado split Daikin — serie FTXP/RXP (el código aparece en el formato A1-00 y la parte después del guión es un subcódigo)",
   "steps": [
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "El sensor o su trenza."
+   "El sensor o su mazo de cables."
   ]
  },
  "53747796d6": {
@@ -7288,7 +7288,7 @@
   "cause": "El sensor o su trenza. · Gama de modelos: aire acondicionado split Daikin — serie FTXP/RXP (el código aparece en el formato A1-00 y la parte después del guión es un subcódigo)",
   "steps": [
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "El sensor o su trenza."
+   "El sensor o su mazo de cables."
   ]
  },
  "823c6e6b09": {
@@ -7320,7 +7320,7 @@
   "cause": "El sensor o su trenza. · Gama de modelos: aire acondicionado split Daikin — serie FTXP/RXP (el código aparece en el formato A1-00 y la parte después del guión es un subcódigo)",
   "steps": [
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "El sensor o su trenza."
+   "El sensor o su mazo de cables."
   ]
  },
  "f98c222dc1": {
@@ -7376,7 +7376,7 @@
   "cause": "El sensor o su trenza. · Gama de modelos: Aire acondicionado split Carrier inverter - Serie 11M (el código aparece haciendo parpadear la lámpara de funcionamiento/temporizador)",
   "steps": [
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "El sensor o su trenza."
+   "El sensor o su mazo de cables."
   ]
  },
  "548c2d229d": {
@@ -7384,7 +7384,7 @@
   "cause": "El sensor o su trenza. · Gama de modelos: Aire acondicionado split Carrier inverter - Serie 11M (el código aparece haciendo parpadear la lámpara de funcionamiento/temporizador)",
   "steps": [
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "El sensor o su trenza."
+   "El sensor o su mazo de cables."
   ]
  },
  "b8eab3c2ff": {
@@ -7400,7 +7400,7 @@
   "cause": "El sensor o su trenza. · Gama de modelos: Aire acondicionado split Carrier inverter - Serie 11M (el código aparece haciendo parpadear la lámpara de funcionamiento/temporizador)",
   "steps": [
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "El sensor o su trenza."
+   "El sensor o su mazo de cables."
   ]
  },
  "92192d4aed": {
@@ -7408,7 +7408,7 @@
   "cause": "El sensor o su trenza. · Gama de modelos: Aire acondicionado split Carrier inverter - Serie 11M (el código aparece haciendo parpadear la lámpara de funcionamiento/temporizador)",
   "steps": [
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "El sensor o su trenza."
+   "El sensor o su mazo de cables."
   ]
  },
  "1b3a8b439b": {
@@ -7416,7 +7416,7 @@
   "cause": "El sensor o su trenza. · Gama de modelos: Aire acondicionado split Carrier inverter - Serie 11M (el código aparece haciendo parpadear la lámpara de funcionamiento/temporizador)",
   "steps": [
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "El sensor o su trenza."
+   "El sensor o su mazo de cables."
   ]
  },
  "679f7b2699": {
@@ -8368,7 +8368,7 @@
   "steps": [
    "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Retire todo lo que esté cerca o detrás de la puerta.",
-   "Si el código está roto, mantenimiento de los componentes de apertura."
+   "Si el código sigue, mantenimiento de los componentes de apertura."
   ]
  },
  "13ad2559f2": {
@@ -8658,7 +8658,7 @@
   "steps": [
    "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Quitar el agua estancada, abrir la tapa de la bomba, limpiar cualquier obstrucción (vidrios rotos, restos de comida) y cerrar bien la tapa.",
-   "Si el código es válido, mantenimiento."
+   "Si el código sigue, mantenimiento."
   ]
  },
  "0b6f924418": {
@@ -8691,7 +8691,7 @@
   "steps": [
    "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la alimentación del disyuntor durante 30 segundos y vuelva a encenderlo.",
-   "Si el código está roto, mantenimiento de Bosch."
+   "Si el código sigue, mantenimiento de Bosch."
   ]
  },
  "59afa933d7": {
@@ -9238,7 +9238,7 @@
   "steps": [
    "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Limpie la ventilación, ajuste o reemplace la manguera y haga funcionar la batidora/se limpian las tuberías.",
-   "Si el código es válido, mantenimiento."
+   "Si el código sigue, mantenimiento."
   ]
  },
  "09ca3e7d81": {
@@ -9255,7 +9255,7 @@
   "steps": [
    "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la alimentación del disyuntor durante 30 segundos y reinicie.",
-   "Si el código es válido, mantenimiento."
+   "Si el código sigue, mantenimiento."
   ]
  },
  "7748730264": {
@@ -9432,7 +9432,7 @@
   "steps": [
    "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Abra la válvula y asegúrese de que el agua esté corriendo y que la manguera no esté muerta.",
-   "Si el código es válido, mantenimiento."
+   "Si el código sigue, mantenimiento."
   ]
  },
  "c774b3ea27": {
@@ -11324,7 +11324,7 @@
    "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Asegúrese de que la válvula de agua esté abierta y que el agua de la casa esté corriendo.",
    "Cierre la válvula, desconecte la electricidad, retire la manguera del lado de la válvula y limpie el filtro.",
-   "Si el código está roto, la cerradura de entrada — centro de mantenimiento."
+   "Si el código sigue, la cerradura de entrada — centro de mantenimiento."
   ]
  },
  "75aa7c1047": {
@@ -11532,7 +11532,7 @@
    "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Asegúrese de que la válvula esté completamente abierta.",
    "Cierre el agua, desconecte la electricidad, retire la manguera y limpie el filtro.",
-   "Si el código está roto, la cerradura de entrada — centro de mantenimiento."
+   "Si el código sigue, la cerradura de entrada — centro de mantenimiento."
   ]
  },
  "6d66300afd": {
@@ -11581,7 +11581,7 @@
    "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Asegúrese de que la válvula esté abierta y que el agua de la casa esté corriendo.",
    "Cierre el agua, desconecte la electricidad, retire la manguera y limpie el filtro.",
-   "Si el código está roto, la cerradura de entrada — centro de mantenimiento."
+   "Si el código sigue, la cerradura de entrada — centro de mantenimiento."
   ]
  },
  "6c82661a2f": {
@@ -14154,7 +14154,7 @@
   "sym": "Código E1: Mal funcionamiento en el sensor de cabina (sensor de enfriamiento interno)",
   "cause": "El sensor de temperatura de la cabina está defectuoso o se lee incorrectamente, por lo que el panel lee E1 y no se puede ajustar el enfriamiento.",
   "steps": [
-   "Desenchufe el refrigerador durante 10 minutos, luego vuelva a enchufarlo y vea si el código es válido o no.",
+   "Desenchufe el refrigerador durante 10 minutos, luego vuelva a enchufarlo y vea si el código sigue o no.",
    "Si el código vuelve a aparecer, el sensor o su cable necesitan un examen técnico; no lo desmonte usted mismo.",
    "Si el enfriamiento es débil según el código, no intente suministrar freón usted mismo; Esta es una obra artística."
   ]
@@ -14190,7 +14190,7 @@
   "sym": "Código E4: Mal funcionamiento en el sensor del evaporador",
   "cause": "El sensor del evaporador (el sensor de enfriamiento en el serpentín) está defectuoso o se lee incorrectamente, por lo que el panel muestra E4.",
   "steps": [
-   "Desenchufe el frigorífico durante 10 minutos y vuelva a encenderlo y compruebe si el código es válido o no.",
+   "Desenchufe el frigorífico durante 10 minutos y vuelva a encenderlo y compruebe si el código sigue o no.",
    "Si vuelve, el sensor o su cable necesitan una inspección técnica.",
    "No intente desmontar el sensor ni abrir el circuito de refrigeración."
   ]
@@ -14209,7 +14209,7 @@
   "cause": "La placa no se puede conectar a la pantalla, muy probablemente un cable desconectado o no instalado correctamente.",
   "steps": [
    "Desenchufe el frigorífico durante 10 minutos y vuelva a encenderlo.",
-   "Si el código es válido, conectar la pantalla requiere una inspección técnica; no intente desmontar la puerta o el panel."
+   "Si el código sigue, conectar la pantalla requiere una inspección técnica; no intente desmontar la puerta o el panel."
   ]
  },
  "433fbca1be": {
@@ -14573,7 +14573,7 @@
    "Prueba a conectar otro dispositivo al mismo enchufe: Si tampoco funciona, el problema está en la propia conexión eléctrica y se trata de una obra eléctrica.",
    "Está prohibido conectar la lavadora a un cable o empalme - Zanussi advierte que esto puede provocar un cortocircuito o riesgo de incendio.",
    "Desconecte el enchufe, espere de 30 a 60 segundos, vuelva a enchufarlo y ejecute un programa.",
-   "Si la electricidad está bien y el código es válido, llame a un centro de mantenimiento autorizado."
+   "Si la electricidad está bien y el código sigue, llame a un centro de mantenimiento autorizado."
   ]
  },
  "d0653c0f65": {
@@ -14818,7 +14818,7 @@
   "steps": [
    "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Abra la puerta y ciérrela firmemente, y asegúrese de que no haya ropa atrapada en el interior.",
-   "Si la puerta está bien cerrada y el código es válido, la cerradura de la puerta o su conexión necesitan una inspección técnica."
+   "Si la puerta está bien cerrada y el código sigue, la cerradura de la puerta o su conexión necesitan una inspección técnica."
   ]
  },
  "898f158cba": {
@@ -14838,7 +14838,7 @@
    "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desconecte la electricidad e intente girar el tambor con la mano: si lo gira libremente, no se cerrará nada.",
    "Si el tambor no está dañado, hay algo que se interpone en su camino: retírelo.",
-   "Si el tambor está dañado libremente y el código está roto, las brasas o el sensor de velocidad necesitan una inspección técnica y reemplazo."
+   "Si el tambor está dañado libremente y el código sigue, las brasas o el sensor de velocidad necesitan una inspección técnica y reemplazo."
   ]
  },
  "6fc6a40a64": {
@@ -14869,15 +14869,15 @@
    "Asegúrese de que el grifo (o ambos grifos en aparatos de dos entradas) esté completamente abierto.",
    "Compruebe el filtro de entrada y límpielo, y asegúrese de que la presión sea suficiente y que la manguera no esté rígida.",
    "Asegúrese de que el dispositivo tenga dos mangueras antes de utilizar F11 o F12; estos códigos son para modelos más antiguos con solo dos puertos.",
-   "Si el código es válido con agua y presión adecuada, la válvula de entrada necesita inspección técnica."
+   "Si el código sigue con agua y presión adecuada, la válvula de entrada necesita inspección técnica."
   ]
  },
  "8bab56bcfe": {
   "sym": "Códigos Er en el frigorífico LG: ¿Qué significa y qué debo hacer?",
   "cause": "Cuando el refrigerador LG encuentra un problema con un componente interno, un circuito de control o un cable desconectado, muestra un código que comienza con Er, como Er CO, Er IF, Er CF, Er FS y Er E1. El código dice que hay un problema interno, no dice la parte exacta.",
   "steps": [
-   "Desenchufe el frigorífico, espere unos 5 minutos, luego vuelva a colocarlo y compruebe si el código es válido o no.",
-   "Si el código se rompe, lo más probable es que se trate de un problema eléctrico o de comunicación temporal, pero si vuelve a aparecer, no se completará el uso normal.",
+   "Desenchufe el frigorífico, espere unos 5 minutos, luego vuelva a colocarlo y compruebe si el código sigue o no.",
+   "Si el código sigue, lo más probable es que se trate de un problema eléctrico o de comunicación temporal, pero si vuelve a aparecer, no se completará el uso normal.",
    "Si el código aún está visible: reduzca el uso y llame al soporte de LG para reservar un técnico.",
    "No desmonte el refrigerador ni cambie sus piezas internas usted mismo: LG advierte que esto puede provocar un incendio, una descarga eléctrica o lesiones graves."
   ]
@@ -14962,7 +14962,7 @@
   "cause": "PE significa sensor de nivel de agua desbordado. SE significa error del sensor. AE significa fuga dentro del dispositivo. CE significa un aumento de corriente en el circuito del motor debido a una conexión corta y suelta, a tierra o a una fluctuación de voltaje.",
   "steps": [
    "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "Desenchufe la lavadora, espere un minuto, vuelva a conectarla y compruebe si el código es válido o no.",
+   "Desenchufe la lavadora, espere un minuto, vuelva a conectarla y compruebe si el código sigue o no.",
    "Si AE: Mire si hay agua debajo de la lavadora o en la bandeja; si hay una fuga, no la encienda.",
    "Si el código vuelve después del reinicio, llame al mantenimiento de LG; todos estos códigos se refieren a piezas o circuitos dentro del dispositivo."
   ]
@@ -15016,7 +15016,7 @@
   "cause": "Estos códigos significan un posible problema con el sensor de vibración, ya sea un problema de conexión o el sensor en sí está roto. Puede aparecer escrito como vS, u5 o uS.",
   "steps": [
    "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
-   "Haga clic en Inicio/Pausa y vea si el código es válido o no.",
+   "Haga clic en Inicio/Pausa y vea si el código sigue o no.",
    "Si vuelve a aparecer, apaga la lavadora y vuelve a encenderla.",
    "Si el problema persiste, es necesario revisar el sensor; llame al mantenimiento de LG."
   ]
@@ -15037,7 +15037,7 @@
    "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Asegúrese de que la electricidad esté conectada a la toma de corriente y que el disyuntor no esté cerrado.",
    "Prueba con otro dispositivo en el mismo enchufe: Si tampoco funciona, el problema está en la conexión eléctrica y esto es una obra eléctrica.",
-   "Desenchufe la lavadora por un minuto y regrésela. Si el código es válido con la electricidad adecuada, llame al mantenimiento de LG."
+   "Desenchufe la lavadora por un minuto y regrésela. Si el código sigue con la electricidad adecuada, llame al mantenimiento de LG."
   ]
  },
  "f7c2fb20f1": {
@@ -15684,7 +15684,7 @@
   "cause": "El sensor de humedad indica menos del 5% o más del 105%, ya que el refrigerador funciona a un nivel de humedad constante (85%).",
   "steps": [
    "Asegúrese de que la puerta esté bien cerrada y que nada obstruya las salidas de aire del interior del frigorífico.",
-   "Si el código es válido, el sensor necesita inspección técnica."
+   "Si el código sigue, el sensor necesita inspección técnica."
   ]
  },
  "3fdbe13055": {
@@ -16026,7 +16026,7 @@
   "steps": [
    "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Intente repetir los pasos para conectarse a la aplicación Hoover desde el principio.",
-   "Si el código está roto, el manual dice que el modelo cambiará; llame al servicio autorizado de Hoover."
+   "Si el código sigue, el manual dice que el modelo cambiará; llame al servicio autorizado de Hoover."
   ]
  },
  "68b546eeec": {
@@ -16055,7 +16055,7 @@
   "steps": [
    "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Limpie el panel de botones con una toalla seca y pise cada botón una vez para quitarlo.",
-   "Si el código está roto, el panel de control necesita inspección técnica."
+   "Si el código sigue, el panel de control necesita inspección técnica."
   ]
  },
  "2daeb67790": {
@@ -16431,7 +16431,7 @@
    "Asegúrese de que el refrigerador esté funcionando, el compresor esté encendido y que la temperatura del congelador esté configurada en -18 grados.",
    "Mira la puerta del frigorífico: ¿cierra bien? ¿Hay comida que bloquea los orificios de aire del interior? ¿La puerta se abre con frecuencia?",
    "Pruebe la goma de la puerta con un trozo de papel: colóquelo entre la puerta y la carrocería, ciérrelo y apriételo; debe resistir si el neumático de goma está intacto.",
-   "Si el código se rompe después de todo esto, solicita mantenimiento."
+   "Si el código sigue después de todo esto, solicita mantenimiento."
   ]
  },
  "fa7bcf3070": {
@@ -16495,7 +16495,7 @@
   "cause": "El tanque de agua no está allí o no está instalado correctamente, o el sensor de detección está roto.",
   "steps": [
    "Retire el tanque e instálelo nuevamente en su lugar correcto, y asegúrese de que quede dentro del extremo.",
-   "Si el código está roto, solicite mantenimiento."
+   "Si el código sigue, solicite mantenimiento."
   ]
  },
  "de78600e29": {
@@ -16513,7 +16513,7 @@
    "Desenchufe el frigorífico, espere 60 segundos y vuelva a conectarlo a una toma directa no compartida.",
    "Espere hasta que el refrigerador esté en pleno funcionamiento; puede tardar hasta 5 minutos.",
    "Asegúrese de que la válvula de agua esté abierta hasta el final, que el agua esté corriendo y que la manguera no esté muerta.",
-   "Si el código está roto, solicite mantenimiento."
+   "Si el código sigue, solicite mantenimiento."
   ]
  },
  "977bfec468": {
@@ -16535,7 +16535,7 @@
   "cause": "La temperatura ambiente alrededor del refrigerador ha caído por debajo de -10 grados y el refrigerador no está funcionando al máximo en este clima. Esto es una advertencia, no un mal funcionamiento.",
   "steps": [
    "Mueva el refrigerador a un lugar más cálido o aumente la temperatura ambiente.",
-   "Si la temperatura vuelve a la normalidad y el código se rompe, solicite mantenimiento."
+   "Si la temperatura vuelve a la normalidad y el código sigue, solicite mantenimiento."
   ]
  },
  "54ec501561": {
@@ -16543,7 +16543,7 @@
   "cause": "La temperatura ambiente alrededor del refrigerador ha aumentado por encima de +50 grados y el refrigerador no está funcionando de la mejor manera en este clima. Esto es una advertencia, no un mal funcionamiento.",
   "steps": [
    "Baje la temperatura ambiente o mueva el refrigerador a un lugar más fresco.",
-   "Si la temperatura vuelve a la normalidad y el código se rompe, solicite mantenimiento."
+   "Si la temperatura vuelve a la normalidad y el código sigue, solicite mantenimiento."
   ]
  },
  "ff2249e432": {
@@ -17084,7 +17084,7 @@
    "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague la secadora, espere al menos 30 segundos y luego vuelva a encenderla; solo unas horas la secadora volverá a la normalidad.",
    "Intente cerrar el ciclo y comenzarlo de nuevo.",
-   "Si el código es válido, llame al servicio técnico de Samsung; el motor no es un trabajo a domicilio."
+   "Si el código sigue, llame al servicio técnico de Samsung; el motor no es un trabajo a domicilio."
   ]
  },
  "f019eee11c": {
@@ -17455,7 +17455,7 @@
   "steps": [
    "Desconecte el enchufe del lavavajillas de la electricidad y cierre la válvula de agua antes de hacer cualquier cosa, y no abra usted mismo el panel inferior. Si hueles olor a diablo o ves chispas, corta la electricidad desde el primer interruptor.",
    "Apague el dispositivo usando el botón de encendido, espere unos minutos y vuelva a encenderlo.",
-   "Si el código es válido: cerrar la válvula, desconectar la electricidad y llamar a mantenimiento de Siemens."
+   "Si el código sigue: cerrar la válvula, desconectar la electricidad y llamar a mantenimiento de Siemens."
   ]
  },
  "4084e3eb61": {
@@ -17526,7 +17526,7 @@
    "Abra la puerta y vea si el tambor está sobrecargado o no, y retire la ropa si la carga excede la capacidad.",
    "Asegúrese de que no haya nada que sujete el interior del traje.",
    "Cerrar la puerta y volver a iniciar el programa.",
-   "Si el código es válido: corta la electricidad por un minuto (enchufe o disyuntor) y vuelve a encenderla.",
+   "Si el código sigue: corta la electricidad por un minuto (enchufe o disyuntor) y vuelve a encenderla.",
    "Si el código aparece cada vez, o el tambor no está dañado bajo carga normal, o hay un sonido extraño en el sistema de circulación, esto es un mal funcionamiento real y requiere la intervención de un técnico."
   ]
  },
