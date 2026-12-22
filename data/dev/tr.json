@@ -19563,5 +19563,64 @@
    "Kablolara dokunmayın, üniteyi kendiniz sökmeyin.",
    "Haier bu kodun satış sonrası serviste çözüleceğini söylüyor: hattı arayın ve ekrandaki kodu söyleyin."
   ]
+ },
+ "96e2b73b8c": {
+  "sym": "AEG fırında F11, F111, F129 kodları: et termometresi arızalı ya da düzgün takılmamış",
+  "cause": "AEG'ye göre kod, et termometresinin (food probe) arızalı ya da yanlış takılı olduğunu gösterir; bazı modellerde F11 veya F129 olarak görünür.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Termometreyi yuvasından çıkarıp tekrar takın ve fişin sonuna kadar girdiğinden emin olun.",
+   "Termometre kablosuna bakın: hasarlıysa ya da temaslar eğilmişse değişmesi gerekir.",
+   "Fırını şalterden yaklaşık 30 saniye kapatıp tekrar açın.",
+   "Kod tekrar gelirse AEG servisini arayın."
+  ]
+ },
+ "f0a8e57fd5": {
+  "sym": "AEG fırında F102 kodu: kapak tam kapanmamış, kapak kilidi ya da elektronik sorunu",
+  "cause": "AEG'ye göre F102, kapağın tam kapanmadığını, kapak kilidinin arızalı olduğunu ya da elektronikte bir sorun olduğunu gösterir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Fırın kapağını tam kapatın.",
+   "Fırının elektriğini birkaç dakika kesip tekrar bağlayın; sigorta ya da kaçak akım şalterini kontrol edin.",
+   "F102 tekrar gelirse AEG servisini arayın."
+  ]
+ },
+ "bc4419fb45": {
+  "sym": "AEG fırında F21 kodu: başlangıç sıcaklığı çok yüksek",
+  "cause": "AEG'ye göre F21, başlangıç sıcaklığının çok yüksek olduğunu gösterir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kontrol panelini kapatıp tekrar açın.",
+   "Kod devam ederse yetkili AEG servisini arayın."
+  ]
+ },
+ "fd23616dad": {
+  "sym": "AEG bağlantılı fırında F601 kodu: Wi-Fi sinyali sorunu",
+  "cause": "AEG'ye göre F601 Wi-Fi sinyalinde sorun olduğunu, F604 ise ilk Wi-Fi bağlantısının başarısız olduğunu gösterir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Router'ın açık olduğunu ve Wi-Fi ağının telefona ulaştığını kontrol edin.",
+   "Fırını kapatıp açın ve Wi-Fi kurulumunu yeniden yapın.",
+   "Sinyal zayıfsa router'ı fırına yaklaştırın."
+  ]
+ },
+ "4a41d1df29": {
+  "sym": "AEG bağlantılı fırında F602 ve F603 kodları: Wi-Fi sinyali yok",
+  "cause": "AEG'ye göre F602 ve F603 Wi-Fi sinyalinin olmadığını gösterir; fırının diğer işlevleri normal çalışmaya devam eder.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Fırını kapatıp açın ve Wi-Fi router'ı yeniden başlatın.",
+   "Aynı ağdan bir telefon ya da dizüstü Wi-Fi alıyor mu, kontrol edin.",
+   "Sinyal zayıfsa router'ı fırına yaklaştırın."
+  ]
+ },
+ "2de98c52de": {
+  "sym": "AEG fırında F ile başlayan kodlar (tam liste): AEG yeniden başlatma, sonra teknisyen diyor",
+  "cause": "AEG fırın F kodlarının uzun bir listesini yayımlıyor (F101, F102, F104, F2, F21, F31, F113, F908 ve daha fazlası). AEG bu listede her kodun anlamını açıklamıyor ve bu arızaların uzman teknisyen gerektirdiğini söylüyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Fırının elektriğini 30-60 saniye kesip tekrar verin ve kodun geçip geçmediğine bakın.",
+   "Kod kalırsa ekrandaki kodu söyleyerek AEG servisini arayın. Liste, servisin olasılıkları daraltmasına yarar."
+  ]
  }
 }

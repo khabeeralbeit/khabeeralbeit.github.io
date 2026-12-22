@@ -19563,5 +19563,64 @@
    "Do not touch the wiring or take the unit apart yourself.",
    "Haier says this code is solved by after-sales service: call the hotline and give them the code on the display."
   ]
+ },
+ "96e2b73b8c": {
+  "sym": "AEG oven codes F11, F111, F129: the food probe is faulty or not connected properly",
+  "cause": "AEG says the code means the food probe (roasting thermometer) is faulty or not connected correctly; some models show it as F11 or F129.",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the probe from its socket and plug it back in, making sure it is fully inserted.",
+   "Look at the probe cable: if it is damaged or the contacts are bent, the probe needs replacing.",
+   "Switch the oven off at the mains for about 30 seconds, then back on.",
+   "If the code returns, contact AEG service."
+  ]
+ },
+ "f0a8e57fd5": {
+  "sym": "AEG oven code F102: door not fully closed, door lock or electronics problem",
+  "cause": "AEG says F102 means the door is not fully closed, the door lock is defective, or there is a problem with the electronics.",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Close the oven door fully.",
+   "Isolate the oven for a few minutes and reconnect it, and check the fuse or safety switch in the fuse box.",
+   "If F102 comes back, contact AEG service."
+  ]
+ },
+ "bc4419fb45": {
+  "sym": "AEG oven code F21: starting temperature too high",
+  "cause": "AEG says F21 means the starting temperature is too high.",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn the control panel off and on again.",
+   "If the code stays, contact an authorised AEG service centre."
+  ]
+ },
+ "fd23616dad": {
+  "sym": "AEG connected oven code F601: Wi-Fi signal problem",
+  "cause": "AEG says F601 means there is a problem with the Wi-Fi signal, and F604 means the first Wi-Fi connection failed.",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check the router is on and the Wi-Fi network reaches your phone.",
+   "Turn the oven off and on, then run the Wi-Fi setup again.",
+   "Move the router closer to the oven if the signal is weak."
+  ]
+ },
+ "4a41d1df29": {
+  "sym": "AEG connected oven codes F602 and F603: Wi-Fi signal not available",
+  "cause": "AEG says F602 and F603 mean the Wi-Fi signal is not available, and the rest of the oven keeps working normally.",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn the oven off and on, and restart the Wi-Fi router.",
+   "Check that a phone or laptop gets Wi-Fi from the same network.",
+   "Move the router closer to the oven if the signal is weak."
+  ]
+ },
+ "2de98c52de": {
+  "sym": "AEG oven codes starting with F (the full list): AEG says restart, then a technician",
+  "cause": "AEG publishes a long list of oven F codes (F101, F102, F104, F2, F21, F31, F113, F908 and more). AEG does not explain each one there, and says these faults need a specialist engineer.",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Switch the oven off at the mains for 30 to 60 seconds and back on, and see whether the code clears.",
+   "If it stays, contact AEG service with the code on the display. The list is what helps their engineer narrow it down."
+  ]
  }
 }

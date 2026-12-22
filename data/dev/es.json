@@ -19561,5 +19561,64 @@
    "No toques el cableado ni desmontes la unidad tú mismo.",
    "Haier indica que este código lo resuelve el servicio posventa: llama y diles el código que aparece."
   ]
+ },
+ "96e2b73b8c": {
+  "sym": "Códigos F11, F111 y F129 en el horno AEG: la sonda de alimentos está averiada o mal conectada",
+  "cause": "AEG indica que el código significa que la sonda de alimentos (termómetro de asado) está averiada o mal conectada; en algunos modelos aparece como F11 o F129.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufa la sonda de su toma y vuelve a enchufarla, comprobando que entra hasta el fondo.",
+   "Revisa el cable de la sonda: si está dañado o los contactos están doblados, hay que cambiarla.",
+   "Apaga el horno en el cuadro unos 30 segundos y vuelve a encenderlo.",
+   "Si el código vuelve, llama al servicio de AEG."
+  ]
+ },
+ "f0a8e57fd5": {
+  "sym": "Código F102 en el horno AEG: puerta no cerrada del todo, cerradura o electrónica",
+  "cause": "AEG indica que F102 significa que la puerta no está del todo cerrada, que la cerradura falla o que hay un problema en la electrónica.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Cierra la puerta del horno del todo.",
+   "Deja el horno sin corriente unos minutos y vuelve a conectarlo; revisa el fusible o el diferencial.",
+   "Si F102 vuelve, llama al servicio de AEG."
+  ]
+ },
+ "bc4419fb45": {
+  "sym": "Código F21 en el horno AEG: temperatura inicial demasiado alta",
+  "cause": "AEG indica que F21 significa que la temperatura de inicio es demasiado alta.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apaga y enciende el panel de control.",
+   "Si el código sigue, llama a un servicio técnico autorizado de AEG."
+  ]
+ },
+ "fd23616dad": {
+  "sym": "Código F601 en el horno conectado AEG: problema con la señal Wi-Fi",
+  "cause": "AEG indica que F601 significa un problema con la señal Wi-Fi, y F604 que falló la primera conexión Wi-Fi.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Comprueba que el router está encendido y que la red Wi-Fi llega al móvil.",
+   "Apaga y enciende el horno y vuelve a hacer la configuración Wi-Fi.",
+   "Acerca el router al horno si la señal es débil."
+  ]
+ },
+ "4a41d1df29": {
+  "sym": "Códigos F602 y F603 en el horno conectado AEG: señal Wi-Fi no disponible",
+  "cause": "AEG indica que F602 y F603 significan que la señal Wi-Fi no está disponible, y el resto del horno sigue funcionando con normalidad.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apaga y enciende el horno, y reinicia el router.",
+   "Comprueba que un móvil o portátil recibe Wi-Fi de la misma red.",
+   "Acerca el router al horno si la señal es débil."
+  ]
+ },
+ "2de98c52de": {
+  "sym": "Códigos F del horno AEG (la lista completa): AEG dice reiniciar y después técnico",
+  "cause": "AEG publica una lista larga de códigos F (F101, F102, F104, F2, F21, F31, F113, F908 y más). AEG no explica cada uno ahí y dice que estas averías necesitan un técnico especialista.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Corta la corriente del horno de 30 a 60 segundos y vuelve a conectarlo, y mira si el código desaparece.",
+   "Si sigue, llama al servicio de AEG con el código que aparece. La lista es lo que ayuda a su técnico a acotar."
+  ]
  }
 }
