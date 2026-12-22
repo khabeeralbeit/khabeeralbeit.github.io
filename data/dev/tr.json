@@ -177,7 +177,7 @@
   "sym": "Siyah ekran, görüntü yok",
   "cause": "Giriş kaynağı harici cihazla eşleşmiyor, ya da o cihaz (uydu alıcısı, konsol) kapalı veya kablosu gevşek, ya da besleme veya arka aydınlatma arızası var.",
   "steps": [
-   "Home tuşuna basın. Menü görünüyorsa ekran sağlamdır ve sorun kaynakta.",
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kaynak listesinden doğru girişi seçin.",
    "Harici cihazın açık olduğunu kontrol edip başka bir HDMI kablosu veya girişi deneyin.",
    "One Connect kutulu modellerde güç kablosunu ve One Connect kablosunu çıkarıp yeniden takın. Kablonun kıvrılmadığından veya sıkışmadığından emin olun.",
@@ -375,7 +375,7 @@
   "sym": "Görüntü var, ses yok",
   "cause": "Ses başka bir çıkışa yönlenmiş (harici hoparlör veya soundbar), ya da ses seviyesi sıfırda veya sessizde, ya da HDMI kablosu gevşek, ya da ses ayarı yanlış.",
   "steps": [
-   "Home, Ayarlar, Ses, Hoparlör Ayarları: TV Hoparlörü seçili olsun.",
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Sesi yükseltin ve sessize alma kapalı olsun.",
    "Hoparlörlerin çalıştığını doğrulamak için destek menüsünden ses testini çalıştırın.",
    "HDMI kablosunu çıkarıp yeniden takın, başka bir giriş veya kablo deneyin.",
@@ -1245,7 +1245,7 @@
   "sym": "Mikrodalganın içinde su yoğunlaşması",
   "cause": "Yüksek nem veya çok su içeren yemeklerin sık sık ısıtılması: genelde tehlikeli değildir.",
   "steps": [
-   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Her kullanımdan sonra mikrodalganın iyi havalandığından emin olun.",
    "Pişirmeden sonra buharın çıkması için kapağı bir süre aralık bırakın.",
    "Her kullanımdan sonra iç bölmeyi kuru bir bezle silin."
@@ -1576,7 +1576,7 @@
   "sym": "Mikrodalganın kapağının çevresinden buhar veya hava çıkıyor",
   "cause": "Kapak contası yerinde değil veya bozuk, ya da contada yemek artığı var.",
   "steps": [
-   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kapak contasına bakın, yemek artığı veya tanecik varsa silin.",
    "Contanın kesik veya yıpranmış olup olmadığını kontrol edin.",
    "Kapağın boşluk kalmadan iyi kapandığından emin olun.",
@@ -1587,7 +1587,7 @@
   "sym": "START'a basınca mikrodalga başlamıyor",
   "cause": "Kapak tam kapanmamış ve yerine oturmamış, ya da fiş takılı değil veya elektrik yok, ya da kontrol paneli donmuş.",
   "steps": [
-   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kapağın sonuna kadar kapandığından emin olun.",
    "Fişin takılı olduğundan ve elektrik olduğundan emin olun.",
    "Kontrol panelinin donukluğunu çözmek için CANCEL'a basın.",
@@ -1598,7 +1598,7 @@
   "sym": "Mikrodalganın içinde kıvılcım veya arklar",
   "cause": "İç bölmede metal bir şey var: tabaklarda metal kenar, ya da kaşık ve çatal, ya da duvara yakın alüminyum folyo.",
   "steps": [
-   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kıvılcım varsa mikrodalgayı hemen kapatın.",
    "Metal kenarlı veya metal boyalı kapları çıkarın.",
    "İçeride kaşık, çatal veya metal alet bırakmayın.",
@@ -1610,7 +1610,7 @@
   "sym": "İlk kullanımda kötü koku veya duman",
   "cause": "Yeni parçalar ilk birkaç kullanımda ısınır: bu normaldir.",
   "steps": [
-   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Koku gitsin diye mikrodalgayı 10 dakika boş çalıştırın.",
    "İçine limon dilimleri veya limon suyu koyup bir dakika çalıştırın, süreç hızlanır.",
    "Bundan sonra koku veya duman devam ederse: servis."
@@ -1620,7 +1620,7 @@
   "sym": "Mikrodalganın lambası yanmıyor",
   "cause": "Ampul bozuk.",
   "steps": [
-   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Güvenlik için kendiniz değiştirmeyin.",
    "Teknisyen için Samsung servisini arayın.",
    "Ya da en yakın servis merkezine gidin."
@@ -1630,7 +1630,7 @@
   "sym": "Mikrodalga radyoya veya televizyona parazit yapıyor",
   "cause": "Mikrodalganın normal elektromanyetik yayılımı yakındaki cihazları etkiler.",
   "steps": [
-   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Mikrodalgayı radyodan, televizyondan ve antenlerden uzaklaştırın.",
    "Parazit yüzünden ekran kesiliyorsa: mikrodalgayı fişten çekin, 10 saniye bekleyin ve geri takın."
   ]
@@ -4028,7 +4028,7 @@
   "sym": "Çamaşır makinesinin içinde küf kokusu",
   "cause": "Küf ve koku, tekrarlanan kullanımdan sonra iyi kurumadan kalan nemden, ya da biriken deterjan, yumuşatıcı ve kir kalıntısından, ya da yıkama sonrası kapı kapalıyken yetersiz havalandırmadan kaynaklanır.",
   "steps": [
-   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kazanın boş olduğundan emin olun ve kalan suyu boşaltmak için sadece sıkma programını çalıştırın.",
    "Sıvı klorlu çamaşır suyunu deterjan bölmesine maksimum çizgisine kadar dökün (çamaşır suyu bölmesine değil).",
    "Self Clean, Self Clean+ veya Pure Cycle programını çalıştırın: üstten yüklemelide yaklaşık bir saat, önden yüklemelide 4 saat sürer; program yoksa normal program kullanın.",
@@ -13681,7 +13681,7 @@
   "sym": "LC veya LE kodu: Su sızıntısı",
   "cause": "Çamaşır makinesi olası bir su sızıntısı tespit etti ve nedeni büyük ihtimalle gevşek hortum bağlantısı, eski conta veya drenaj pompasından kaynaklanıyor.",
   "steps": [
-   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Su vanasını kapatın.",
    "Çamaşır makinesinin elektrik şalterini elektrik panosundan kapatın.",
    "Sertifikalı bir kurulum teknisyenine veya bir Samsung bakım merkezine başvurun."
@@ -13691,7 +13691,7 @@
   "sym": "Kod 4C veya 4E: Giriş suyu akmıyor",
   "cause": "Çamaşır makinesi yeterli su almıyor: vana kapalı, filtre tıkanmış veya hortum bükülmüş veya donmuş.",
   "steps": [
-   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Su vanasının tamamen açık olduğundan emin olun.",
    "Bölgede su birikintisi olmadığından emin olun.",
    "Giriş hortumunu kontrol edin: bükülmüş mü? Dondurulmuş mu? Acil bir şey mi var?",
@@ -13703,7 +13703,7 @@
   "sym": "HC veya HE kodu: ısıtmada sıcaklık sorunu",
   "cause": "Su ısıtıcısı veya ısıtma devresi arızalı.",
   "steps": [
-   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Arızayı doğrulamak için bir toz döngüsü çalıştırın.",
    "Kod tekrar gelirse çamaşır makinesinin şalterini kapatın.",
    "Samsung bakım merkezi."
@@ -13713,7 +13713,7 @@
   "sym": "PC veya PE kodu: Su bölme vanasında arıza",
   "cause": "Çamaşır makinesinin içindeki su bölme vanası bozuk.",
   "steps": [
-   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Çamaşır makinesini kendiniz açmayın.",
    "Samsung bakım merkezi valfi kontrol eder ve değiştirir."
   ]
@@ -13722,7 +13722,7 @@
   "sym": "CA Kodu: İki kart arasındaki iletişim sorunu",
   "cause": "Ana kart ile ikincil kart arasındaki iletişim bozuk veya kabloda kopukluk var.",
   "steps": [
-   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kesiciden elektriği bir dakikalığına kapatın ve ardından tekrar açın.",
    "Kod geri gelirse Samsung bakım merkezi bağlantıları kontrol edecektir."
   ]
@@ -13731,7 +13731,7 @@
   "sym": "Kod bC2 veya bE2: Bir düğmeye uzun süre basıldı",
   "cause": "Karttaki bir düğmeye 30 saniyeden uzun süre basıldı ve bu büyük olasılıkla kartta geçici bir arıza veya nemdir.",
   "steps": [
-   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Düğmelere basın ve konumlarına dönmelerini sağlayın.",
    "Ekrana dokunulursa nemden korumak için kuru bir bezle silin.",
    "Kod iade edilirse Samsung bakım merkezini ziyaret edin."
@@ -15811,7 +15811,7 @@
   "sym": "Kod 5C veya 5E: Değişim sorunu",
   "cause": "Bu kod, birleştirilmiş sayfada (5C, 5E, OC ve OE) tamamen ele alınmıştır — aynı neden ve aynı adımlar, çünkü sitede yinelenen kod yoktur.",
   "steps": [
-   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin."
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin."
   ]
  },
  "ebe03a4b6f": {
@@ -17615,6 +17615,31 @@
    "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Whirlpool servisini arayın ve onlara kodu aynen söyleyin.",
    "Kurutucuyu kendiniz sökmeye çalışmayın."
+  ]
+ },
+ "36f5a0a24a": {
+  "sym": "Samsung klimadaki CI kodu: Otomatik temizleme açık",
+  "cause": "Otomatik temizleme işlevi (Otomatik Temizleme) çalıştı - klimayı kapattıktan sonra kendi kendine başlıyor. Bu bir arıza değil.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kendi haline bırakın veya model kılavuzuna göre uzaktan kumandayla kilitleyin."
+  ]
+ },
+ "6630cbb051": {
+  "sym": "Samsung klimada 54 numara (C1'den sonra yanıp sönüyor): Fan hasar görmemiş.",
+  "cause": "İç ünite panelinde fanın hasar görmediği belirtiliyor. Kod C1 olarak görünür ve ardından 54 rakamı yanıp söner.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Klimayı bir dakikalığına kapatıp tekrar açın.",
+   "Kod tekrar gelirse Samsung servis merkezini arayın; fan ve motor teknik bir çalışmadır."
+  ]
+ },
+ "3497eca06a": {
+  "sym": "Samsung klimada No. 63 (C1'den sonra yanıp sönüyor): Kart hafızası",
+  "cause": "Ana kart verileri (EEPROM) yanlış veya silinmiş. Kod C1 olarak görünür ve ardından 63 rakamı yanıp söner.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Samsung servis merkezini arayın - kartın kontrol edilmesi veya değiştirilmesi gerekiyor."
   ]
  }
 }

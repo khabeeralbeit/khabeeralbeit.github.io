@@ -177,7 +177,7 @@
   "sym": "La pantalla está negra y no hay imagen",
   "cause": "La fuente de entrada no está bien elegida, o el aparato externo (receptor o consola) está apagado o su cable no está bien conectado, o hay una avería en la alimentación o en la retroiluminación.",
   "steps": [
-   "Pulse Home en el mando: si aparece el menú, la pantalla funciona y el fallo está en la fuente.",
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Elija la fuente correcta en el menú Input/Source.",
    "Compruebe que el aparato externo está encendido y pruebe otro cable HDMI u otra toma.",
    "En pantallas con One Connect: desconecte el cable de corriente y el cable One Connect y vuelva a conectarlos, y compruebe que el cable no esté doblado ni aplastado.",
@@ -375,7 +375,7 @@
   "sym": "Hay imagen y no hay sonido",
   "cause": "El sonido sale por otra salida (altavoces externos o barra de sonido) o el volumen está a cero o en silencio, o el cable HDMI no está bien conectado, o los ajustes de sonido están mal.",
   "steps": [
-   "Pulse Home, Ajustes, Sonido, Ajustes del altavoz, y compruebe que está elegido el altavoz de la pantalla.",
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Suba el volumen y compruebe que el silencio está quitado.",
    "Ejecute la prueba de sonido desde el menú de asistencia para confirmar que los altavoces funcionan.",
    "Desconecte el cable HDMI y vuelva a conectarlo, y pruebe otra toma u otro cable.",
@@ -1245,7 +1245,7 @@
   "sym": "Se forma condensación dentro del microondas",
   "cause": "Humedad alta o uso repetido con comida que lleva mucha agua: normalmente no es peligroso.",
   "steps": [
-   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Compruebe que el microondas se ventila bien después de cada uso.",
    "Deje la puerta un poco abierta después de cocinar para que salga el vapor.",
    "Pase un paño seco por dentro de la cavidad después de cada uso."
@@ -1576,7 +1576,7 @@
   "sym": "Sale vapor o aire por alrededor de la puerta del microondas",
   "cause": "La junta de la puerta no está bien ajustada o está estropeada, o hay restos de comida en la junta.",
   "steps": [
-   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Mire la junta de la puerta por si hay restos de comida o granos, y límpielos.",
    "Revise la junta por si está cortada o desgastada.",
    "Compruebe que la puerta cierra bien, sin ningún hueco.",
@@ -1587,7 +1587,7 @@
   "sym": "El microondas no arranca al pulsar START",
   "cause": "La puerta no está bien cerrada y encajada, o el enchufe no está metido o no hay corriente, o el panel de control se ha colgado.",
   "steps": [
-   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Compruebe que la puerta está cerrada hasta el final.",
    "Compruebe que el enchufe está metido y que hay corriente.",
    "Pulse CANCEL para descolgar el panel de control.",
@@ -1598,7 +1598,7 @@
   "sym": "Chispas o arcos dentro del microondas",
   "cause": "Hay algo metálico dentro de la cavidad: bordes metálicos en los platos, o cucharas y tenedores, o papel de aluminio cerca de la pared.",
   "steps": [
-   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague el microondas de inmediato si hay chispas.",
    "Quite cualquier recipiente con bordes metálicos o pintura metálica.",
    "No deje cucharas, tenedores ni utensilios metálicos dentro.",
@@ -1610,7 +1610,7 @@
   "sym": "Olor feo o humo en el primer uso",
   "cause": "Los componentes nuevos se calientan las primeras veces: es normal.",
   "steps": [
-   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Encienda el microondas vacío 10 minutos para que se vaya el olor.",
    "Ponga rodajas de limón o zumo de limón dentro y enciéndalo un minuto para acelerar el proceso.",
    "Si el olor o el humo siguen después de eso: servicio técnico."
@@ -1620,7 +1620,7 @@
   "sym": "La luz del microondas no se enciende",
   "cause": "La bombilla está estropeada.",
   "steps": [
-   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "No la cambie usted, por seguridad.",
    "Llame al servicio de Samsung para pedir un técnico.",
    "O vaya al centro de servicio más cercano."
@@ -1630,7 +1630,7 @@
   "sym": "El microondas hace interferencias en la radio o el televisor",
   "cause": "Las emisiones electromagnéticas normales del microondas afectan a los aparatos cercanos.",
   "steps": [
-   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Aleje el microondas de la radio, el televisor y las antenas.",
    "Si la pantalla se corta por la interferencia: desenchufe el microondas, espere 10 segundos y vuelva a enchufarlo."
   ]
@@ -4096,7 +4096,7 @@
   "sym": "Olor a moho dentro de la lavadora",
   "cause": "El moho y el olor vienen de la humedad que queda tras un uso repetido sin secarse bien, o de restos acumulados de detergente, suavizante y suciedad, o de poca ventilación con la puerta cerrada después de lavar.",
   "steps": [
-   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Compruebe que el tambor está vacío y ponga un ciclo solo de centrifugado para vaciar el agua que quede.",
    "Vierta lejía líquida con cloro en el compartimento del detergente hasta la línea del máximo (no en el del blanqueador).",
    "Ponga el programa Self Clean, Self Clean+ o Pure Cycle: tarda alrededor de una hora en carga superior y 4 horas en carga frontal, y si el programa no está, use un ciclo normal.",
@@ -13679,7 +13679,7 @@
   "sym": "Código LC o LE: Fuga de agua",
   "cause": "La lavadora ha detectado una posible fuga de agua y lo más probable es que la causa sea una conexión de manguera floja, un sello viejo o una bomba de drenaje.",
   "steps": [
-   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Cierre la válvula de agua.",
    "Apague el disyuntor eléctrico de la lavadora desde el panel eléctrico.",
    "Comuníquese con un técnico de instalación certificado o un centro de mantenimiento de Samsung."
@@ -13689,7 +13689,7 @@
   "sym": "Código 4C o 4E: El agua de entrada no corre",
   "cause": "La lavadora no toma suficiente agua: la válvula está cerrada, el filtro está obstruido o la manguera está doblada o congelada.",
   "steps": [
-   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Asegúrese de que la válvula de agua esté completamente abierta.",
    "Asegúrese de que no haya puntos de agua en la zona.",
    "Revise la manguera de entrada: ¿está torcida? ¿Congelado? ¿Hay algo urgente?",
@@ -13701,7 +13701,7 @@
   "sym": "Código HC o HE: problema de temperatura en la calefacción",
   "cause": "El calentador de agua o el circuito de calefacción están defectuosos.",
   "steps": [
-   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Ejecute un ciclo de polvo para verificar el mal funcionamiento.",
    "Si el código vuelve, apague el disyuntor de la lavadora.",
    "Centro de mantenimiento Samsung."
@@ -13711,7 +13711,7 @@
   "sym": "Código PC o PE: Mal funcionamiento en la válvula divisoria de agua",
   "cause": "La válvula divisoria de agua dentro de la lavadora está rota.",
   "steps": [
-   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "No abra usted mismo la lavadora.",
    "El centro de mantenimiento de Samsung revisa y cambia la válvula."
   ]
@@ -13720,7 +13720,7 @@
   "sym": "Código CA: Problema de comunicación entre las dos placas",
   "cause": "La comunicación entre la placa principal y secundaria está rota o tiene un cable roto.",
   "steps": [
-   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague la electricidad en el disyuntor durante un minuto y luego vuelva a encenderla.",
    "Si el código vuelve, el centro de mantenimiento de Samsung comprobará las conexiones."
   ]
@@ -13729,7 +13729,7 @@
   "sym": "Código bC2 o bE2: Un botón presionado durante mucho tiempo",
   "cause": "Se presionó un botón en el tablero durante más de 30 segundos, y lo más probable es que se trate de una falla temporal o humedad en el tablero.",
   "steps": [
-   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Pulse los botones y déjelos volver a su posición.",
    "Si toca la pantalla, límpiela con un paño seco para protegerla de la humedad.",
    "Si se devuelve el código, visite el centro de mantenimiento de Samsung."
@@ -15809,7 +15809,7 @@
   "sym": "Código 5C o 5E: problema de intercambio",
   "cause": "Este código está completamente cubierto en la página combinada (5C, 5E, OC y OE): el mismo motivo y los mismos pasos, porque no hay ningún código duplicado en el sitio.",
   "steps": [
-   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general."
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general."
   ]
  },
  "ebe03a4b6f": {
@@ -17613,6 +17613,31 @@
    "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Llame al servicio técnico de Whirlpool y dígales el código textualmente.",
    "No intente desmontar la secadora usted mismo."
+  ]
+ },
+ "36f5a0a24a": {
+  "sym": "Código CI en el aire acondicionado Samsung: La limpieza automática está activada",
+  "cause": "La función de limpieza automática (Auto Clean) ha funcionado; comienza por sí sola después de apagar el aire acondicionado. No es un mal funcionamiento.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Déjelo en paz o ciérrelo con el control remoto según el manual del modelo."
+  ]
+ },
+ "6630cbb051": {
+  "sym": "No. 54 en el aire acondicionado Samsung (parpadeando después de C1): El ventilador no está dañado.",
+  "cause": "El panel interno de la unidad dice que el ventilador no está dañado. El código aparece como C1 y el número 54 parpadea después.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague el aire acondicionado por un minuto y vuelva a encenderlo.",
+   "Si vuelve a aparecer el código, llame al centro de servicio de Samsung: el ventilador y el motor son trabajos técnicos."
+  ]
+ },
+ "3497eca06a": {
+  "sym": "No. 63 en el aire acondicionado Samsung (parpadeando después de C1): La memoria de la placa",
+  "cause": "Los datos de la placa principal (EEPROM) son incorrectos o se han borrado. El código aparece como C1 y el número 63 parpadea después.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Llame al centro de servicio de Samsung: es necesario revisar o cambiar la placa."
   ]
  }
 }

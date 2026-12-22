@@ -177,7 +177,7 @@
   "sym": "Black screen, no picture",
   "cause": "The input source does not match the external device, or that device (receiver, console) is off or its cable is loose, or there is a power or backlight fault.",
   "steps": [
-   "Press Home. If the menu appears, the screen is fine and the fault is with the source.",
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Select the correct input from the Source list.",
    "Check that the external device is on, then try another HDMI cable or port.",
    "On sets with a One Connect box, unplug the power cable and the One Connect cable and reconnect them. Make sure the cable is not kinked or pinched.",
@@ -375,7 +375,7 @@
   "sym": "Picture but no sound",
   "cause": "The audio is routed to another output (external speakers or a soundbar), or the volume is at zero or muted, or an HDMI cable is loose, or a sound setting is wrong.",
   "steps": [
-   "Home, Settings, Sound, Speaker Settings: make sure TV Speaker is selected.",
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Raise the volume and check that mute is off.",
    "Run the sound test from the support menu to confirm the speakers work.",
    "Unplug and reseat the HDMI cable, and try another port or cable.",
@@ -1245,7 +1245,7 @@
   "sym": "Condensation inside the microwave",
   "cause": "High humidity or frequent use with water-heavy food; usually harmless.",
   "steps": [
-   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Make sure the microwave is well ventilated after each use.",
    "Leave the door slightly open after cooking so steam escapes.",
    "Wipe the interior with a dry cloth after every use."
@@ -1576,7 +1576,7 @@
   "sym": "Steam or air escapes around the microwave door",
   "cause": "The door seal is misaligned or worn, or there is food debris on the gasket.",
   "steps": [
-   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Check the door gasket for food debris or particles and wipe them off.",
    "Inspect the seal for damage or wear.",
    "Make sure the door closes securely with no gaps.",
@@ -1587,7 +1587,7 @@
   "sym": "The microwave does not start when START is pressed",
   "cause": "The door is not fully closed and latched, the plug is not in or there is no power, or the control panel has frozen.",
   "steps": [
-   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Make sure the door is fully closed.",
    "Make sure the plug is in and there is power.",
    "Press CANCEL to unfreeze the control panel.",
@@ -1598,7 +1598,7 @@
   "sym": "Sparking or arcing inside the microwave",
   "cause": "Metal inside the cavity: metal trimmings on dishes, cutlery left in, or foil placed too close to the walls.",
   "steps": [
-   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Stop the microwave straight away if it sparks.",
    "Take out any dishes with metal rims or metallic decoration.",
    "Do not leave spoons, forks or other metal utensils inside.",
@@ -1610,7 +1610,7 @@
   "sym": "Bad smell or smoke during first use",
   "cause": "New components heating up for the first few uses; this is normal.",
   "steps": [
-   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Run the microwave empty for 10 minutes to clear the smell.",
    "Put lemon slices or lemon juice inside and run it for 1 minute to speed that up.",
    "If the smell or smoke continues after that, it needs service."
@@ -1620,7 +1620,7 @@
   "sym": "The microwave light is not working",
   "cause": "The bulb has failed.",
   "steps": [
-   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Do not replace it yourself, for safety.",
    "Contact Samsung support to book a technician.",
    "Or take it to your nearest service centre."
@@ -1630,7 +1630,7 @@
   "sym": "The microwave interferes with the radio or TV",
   "cause": "Normal electromagnetic emission from the microwave affecting nearby electronics.",
   "steps": [
-   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Move the microwave away from radios, TVs and antennas.",
    "If the display resets because of the interference, unplug it, wait 10 seconds and plug it back in."
   ]
@@ -4028,7 +4028,7 @@
   "sym": "A mouldy smell inside the washing machine",
   "cause": "Mould and the smell come from moisture left after repeated use without proper drying, or from built-up detergent, softener and dirt residue, or from poor ventilation with the door shut after washing.",
   "steps": [
-   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Make sure the drum is empty, and run a spin-only cycle to drain any water left in it.",
    "Pour liquid chlorine bleach into the detergent compartment up to the max line (not the bleach compartment).",
    "Run the Self Clean, Self Clean+ or Pure Cycle programme: it takes about an hour on a top loader and 4 hours on a front loader, and if the programme is not there use a normal cycle.",
@@ -13681,7 +13681,7 @@
   "sym": "LC or LE code: Water leakage",
   "cause": "The washing machine has detected a possible water leakage, and the cause is most likely a loose hose connection, old seal, or drain pump.",
   "steps": [
-   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Close the water valve.",
    "Turn off the washing machine’s electrical circuit breaker from the electrical panel.",
    "Contact a certified installation technician or a Samsung maintenance center."
@@ -13691,7 +13691,7 @@
   "sym": "Code 4C or 4E: The inlet water is not running",
   "cause": "The washing machine is not taking enough water: the valve is closed, the filter is clogged, or the hose is kinked or frozen.",
   "steps": [
-   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Make sure that the water valve is fully open.",
    "Make sure that there are no water plots in the area.",
    "Check inlet hose: kinky? Frozen? Is there something urgent?",
@@ -13703,7 +13703,7 @@
   "sym": "HC or HE code: temperature problem in the heating",
   "cause": "The water heater or heating circuit is faulty.",
   "steps": [
-   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Run a powder cycle to verify the malfunction.",
    "If the code comes back, turn off the washing machine’s circuit breaker.",
    "Samsung maintenance center."
@@ -13713,7 +13713,7 @@
   "sym": "PC or PE code: Malfunction in the water dividing valve",
   "cause": "The water dividing valve inside the washing machine is broken.",
   "steps": [
-   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Do not open the washing machine yourself.",
    "Samsung maintenance center checks and changes the valve."
   ]
@@ -13722,7 +13722,7 @@
   "sym": "CA Code: Communication problem between the two boards",
   "cause": "The communication between the main and secondary board is broken or has a broken wire.",
   "steps": [
-   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn off the electricity at the breaker for a minute and then turn it back on.",
    "If the code comes back, the Samsung maintenance center will check the connections."
   ]
@@ -13731,7 +13731,7 @@
   "sym": "Code bC2 or bE2: A button pressed for a long time",
   "cause": "A button on the board was pressed for more than 30 seconds, and this is most likely a temporary fault or moisture on the board.",
   "steps": [
-   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Push the buttons and let them return to their position.",
    "If the screen is touch, wipe it with a dry cloth to protect it from moisture.",
    "If the code comes back, visit the Samsung maintenance center."
@@ -15811,7 +15811,7 @@
   "sym": "Code 5C or 5E: Exchange problem",
   "cause": "This code is completely covered on the combined page (5C, 5E, OC, and OE) — same reason and same steps, because there is no duplicate code on the site.",
   "steps": [
-   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first."
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first."
   ]
  },
  "ebe03a4b6f": {
@@ -17615,6 +17615,31 @@
    "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Call Whirlpool service and tell them the code verbatim.",
    "Do not try to disassemble the dryer yourself."
+  ]
+ },
+ "36f5a0a24a": {
+  "sym": "CI code in Samsung air conditioner: Automatic cleaning is on",
+  "cause": "The automatic cleaning function (Auto Clean) has worked - it starts on its own after you turn off the air conditioner. It's not a malfunction.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Leave it alone, or lock it with the remote according to the model manual."
+  ]
+ },
+ "6630cbb051": {
+  "sym": "No. 54 in Samsung air conditioner (flashing after C1): The fan is not damaged.",
+  "cause": "The internal unit panel says that the fan is not damaged. The code appears as C1 and the number 54 flashes after it.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn off the air conditioner for a minute and turn it on again.",
+   "If the code comes back, call the Samsung service center - the fan and motor are technical work."
+  ]
+ },
+ "3497eca06a": {
+  "sym": "No. 63 in the Samsung air conditioner (flashing after C1): The board memory",
+  "cause": "The main board data (EEPROM) is incorrect or has been erased. The code appears as C1 and the number 63 flashes after it.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Call the Samsung service center - the board needs to be checked or changed."
   ]
  }
 }

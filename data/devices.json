@@ -32702,6 +32702,55 @@
    "url": "https://producthelp.whirlpool.com/Laundry/Dryers/Product_Info/Dryer_Product_Assistance/Error_Codes_in_Dryers",
    "level": "1 - الشركة المصنعة",
    "id": "08d9d2f5d4"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Samsung",
+   "sym": "كود CI في تكييف سامسونج: التنضيف الأوتوماتيك شغال",
+   "cause": "وظيفة التنضيف الأوتوماتيك (Auto Clean) اشتغلت — بتبدأ لوحدها بعد ما تقفل التكييف. مش عطل.",
+   "steps": [
+    "افصل التكييف من الكهربا واقفل القاطع بتاعه قبل أي حاجة، ومتفتحش اللوحة بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "سيبها تخلص، أو اقفلها من الريموت حسب دليل الموديل."
+   ],
+   "src": "Samsung (الخليج) — صفحة الدعم الرسمية: Error codes on Samsung indoor air conditioner (تحديث ٣١ أغسطس ٢٠٢٥)",
+   "url": "https://www.samsung.com/ae/support/home-appliances/error-codes-on-samsung-indoor-air-conditioner/",
+   "level": "1 - الشركة المصنعة",
+   "id": "36f5a0a24a"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Samsung",
+   "sym": "رقم 54 في تكييف سامسونج (بيومض بعد C1): المروحة مش بتلف",
+   "cause": "لوحة الوحدة الداخلية بتقول إن المروحة مش بتلف. الكود بيظهر على شكل C1 والرقم 54 بيومض بعده.",
+   "steps": [
+    "افصل التكييف من الكهربا واقفل القاطع بتاعه قبل أي حاجة، ومتفتحش اللوحة بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اقفل التكييف من الكهربا دقيقة وشغّله تاني.",
+    "لو الكود رجع، كلّم مركز خدمة سامسونج — المروحة والموتور شغل فني."
+   ],
+   "src": "Samsung (الخليج) — صفحة الدعم الرسمية: Error codes on Samsung indoor air conditioner (تحديث ٣١ أغسطس ٢٠٢٥)",
+   "url": "https://www.samsung.com/ae/support/home-appliances/error-codes-on-samsung-indoor-air-conditioner/",
+   "level": "1 - الشركة المصنعة",
+   "id": "6630cbb051"
+  },
+  {
+   "sec": "cooling",
+   "dev": "تكييف سبليت",
+   "dev_en": "split air conditioner",
+   "brand": "Samsung",
+   "sym": "رقم 63 في تكييف سامسونج (بيومض بعد C1): ذاكرة البوردة",
+   "cause": "بيانات البوردة الرئيسية (EEPROM) غلط أو اتمسحت. الكود بيظهر على شكل C1 والرقم 63 بيومض بعده.",
+   "steps": [
+    "افصل التكييف من الكهربا واقفل القاطع بتاعه قبل أي حاجة، ومتفتحش اللوحة بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "كلّم مركز خدمة سامسونج — البوردة محتاجة فحص أو تغيير."
+   ],
+   "src": "Samsung (الخليج) — صفحة الدعم الرسمية: Error codes on Samsung indoor air conditioner (تحديث ٣١ أغسطس ٢٠٢٥)",
+   "url": "https://www.samsung.com/ae/support/home-appliances/error-codes-on-samsung-indoor-air-conditioner/",
+   "level": "1 - الشركة المصنعة",
+   "id": "3497eca06a"
   }
  ]
 }
