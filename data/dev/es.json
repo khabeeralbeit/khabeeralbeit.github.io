@@ -17913,5 +17913,125 @@
    "Ajuste la temperatura nuevamente a una configuración apropiada para el modo que eligió.",
    "Cierra el mensaje y comienza a cocinar."
   ]
+ },
+ "2d7b781301": {
+  "sym": "Código F1E1 en microondas Whirlpool: Tablero de relés",
+  "cause": "El microondas no puede realizar la función; existe un posible problema con el tablero de control de relés o el cable flexible conectado a él.",
+  "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague el disyuntor (o desconecte el enchufe) durante un minuto completo y luego vuelva a encender la alimentación.",
+   "Observe la pantalla del microondas durante un minuto completo; si el código no regresa, intente el funcionamiento normal y asegúrese de que esté funcionando.",
+   "Si vuelve a aparecer el código, no intente abrir el microondas; llame a un técnico calificado."
+  ]
+ },
+ "81acad8f59": {
+  "sym": "Código F2E1 en microondas Whirlpool: Panel de botones",
+  "cause": "Existe un posible problema con el panel de botones (interfaz de usuario/teclado) o el cable flexible conectado a él.",
+  "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague el disyuntor (o desconecte el enchufe) durante un minuto completo y luego vuelva a encender la alimentación.",
+   "Observe la pantalla del microondas durante un minuto completo; si el código no regresa, intente el funcionamiento normal y asegúrese de que esté funcionando.",
+   "Si vuelve a aparecer el código, no intente abrir el microondas; llame a un técnico calificado."
+  ]
+ },
+ "078d7597ca": {
+  "sym": "Código F2 en el microondas Whirlpool: el panel de botones informó un mal funcionamiento",
+  "cause": "El panel de botones informó un problema al tablero de control; es probable que el mal funcionamiento esté en el panel mismo o en el cable flexible.",
+  "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague el disyuntor (o desconecte el enchufe) durante un minuto completo y luego vuelva a encender la alimentación.",
+   "Observe la pantalla del microondas durante un minuto completo; si el código no regresa, intente el funcionamiento normal y asegúrese de que esté funcionando.",
+   "Si vuelve a aparecer el código, no intente abrir el microondas; llame a un técnico calificado."
+  ]
+ },
+ "622234d082": {
+  "sym": "Código F3C del microondas Whirlpool: Termistor de temperatura de la cavidad",
+  "cause": "Posible problema con el termistor de temperatura de la cavidad o el cable flexible.",
+  "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague el disyuntor (o desconecte el enchufe) durante un minuto completo y luego vuelva a encender la alimentación.",
+   "Observe la pantalla del microondas durante un minuto completo; si el código no regresa, intente el funcionamiento normal y asegúrese de que esté funcionando.",
+   "Si vuelve a aparecer el código, no intente abrir el microondas; llame a un técnico calificado."
+  ]
+ },
+ "cea4876037": {
+  "sym": "Microondas Whirlpool F3H Código: Termistor de humedad",
+  "cause": "Posible problema con el termistor de humedad o el cable flexible.",
+  "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague el disyuntor (o desconecte el enchufe) durante un minuto completo y luego vuelva a encender la alimentación.",
+   "Observe la pantalla del microondas durante un minuto completo; si el código no regresa, intente el funcionamiento normal y asegúrese de que esté funcionando.",
+   "Si vuelve a aparecer el código, no intente abrir el microondas; llame a un técnico calificado."
+  ]
+ },
+ "5938d44844": {
+  "sym": "Código del microondas Whirlpool F3T1: Termistor del tablero de botones",
+  "cause": "Posible problema con el termistor de la interfaz de usuario o el cable flexible.",
+  "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague el disyuntor (o desconecte el enchufe) durante un minuto completo y luego vuelva a encender la alimentación.",
+   "Observe la pantalla del microondas durante un minuto completo; si el código no regresa, intente el funcionamiento normal y asegúrese de que esté funcionando.",
+   "Si vuelve a aparecer el código, no intente abrir el microondas; llame a un técnico calificado."
+  ]
+ },
+ "588c055ada": {
+  "sym": "Microondas Whirlpool F4E1 Código: Termistor de cavidad (conjunto F4)",
+  "cause": "Posible problema con el termistor de temperatura de la cavidad o el cable flexible al que está conectado.",
+  "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague el disyuntor (o desconecte el enchufe) durante un minuto completo y luego vuelva a encender la alimentación.",
+   "Observe la pantalla del microondas durante un minuto completo; si el código no regresa, intente el funcionamiento normal y asegúrese de que esté funcionando.",
+   "Si vuelve a aparecer el código, no intente abrir el microondas; llame a un técnico calificado."
+  ]
+ },
+ "3746cc79f6": {
+  "sym": "Código F6 en el microondas Whirlpool: Tablero de relés",
+  "cause": "El microondas no puede realizar la función; posible problema con el tablero de relés o el cable flexible.",
+  "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague el disyuntor (o desconecte el enchufe) durante un minuto completo y luego vuelva a encender la alimentación.",
+   "Observe la pantalla del microondas durante un minuto completo; si el código no regresa, intente el funcionamiento normal y asegúrese de que esté funcionando.",
+   "Si vuelve a aparecer el código, no intente abrir el microondas; llame a un técnico calificado."
+  ]
+ },
+ "9606357b2e": {
+  "sym": "Código F7 en el microondas Whirlpool: Tablero de control principal",
+  "cause": "El microondas no puede realizar la función; posible problema con el tablero de control del electrodoméstico o el cable flexible.",
+  "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague el disyuntor (o desconecte el enchufe) durante un minuto completo y luego vuelva a encender la alimentación.",
+   "Observe la pantalla del microondas durante un minuto completo; si el código no regresa, intente el funcionamiento normal y asegúrese de que esté funcionando.",
+   "Si vuelve a aparecer el código, no intente abrir el microondas; llame a un técnico calificado."
+  ]
+ },
+ "3f661f4bb1": {
+  "sym": "Código F8E5 en microondas Whirlpool: Sensor de temperatura del aire de escape",
+  "cause": "El microondas no puede realizar la función; posible problema con el sensor de temperatura del aire de escape o la trenza.",
+  "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague el disyuntor (o desconecte el enchufe) durante un minuto completo y luego vuelva a encender la alimentación.",
+   "Observe la pantalla del microondas durante un minuto completo; si el código no regresa, intente el funcionamiento normal y asegúrese de que esté funcionando.",
+   "Si vuelve a aparecer el código, no intente abrir el microondas; llame a un técnico calificado."
+  ]
+ },
+ "4b66d6fa3c": {
+  "sym": "Código F9 en el microondas Whirlpool: tableros de control y relés",
+  "cause": "El microondas no puede realizar la función; es probable que el problema esté en el tablero de control, en el tablero de relés o en el cable flexible.",
+  "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague el disyuntor (o desconecte el enchufe) durante un minuto completo y luego vuelva a encender la alimentación.",
+   "Observe la pantalla del microondas durante un minuto completo; si el código no regresa, intente el funcionamiento normal y asegúrese de que esté funcionando.",
+   "Si vuelve a aparecer el código, no intente abrir el microondas; llame a un técnico calificado."
+  ]
+ },
+ "e934b4cd5b": {
+  "sym": "Código FCE1 en el microondas Whirlpool: No se puede conectar al enrutador (Wi-Fi)",
+  "cause": "El microondas no se puede conectar al enrutador: el tiempo de intento ha expirado, una señal débil, un enrutador inactivo o el módulo Wi-Fi en el dispositivo.",
+  "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Asegúrese de que el enrutador esté funcionando y que el microondas esté dentro del alcance de la señal.",
+   "Intente reiniciar el enrutador y el microondas.",
+   "Si aún no se conecta, se trata de un mal funcionamiento en el módulo Wi-Fi y necesitas un técnico; no abras el microondas."
+  ]
  }
 }

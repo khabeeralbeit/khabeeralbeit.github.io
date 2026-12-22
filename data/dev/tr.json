@@ -17915,5 +17915,125 @@
    "Sıcaklığı tekrar seçtiğiniz moda uygun bir ayara ayarlayın.",
    "Mesajı kapatın ve pişirmeye başlayın."
   ]
+ },
+ "2d7b781301": {
+  "sym": "Whirlpool mikrodalgada F1E1 Kodu: Röle kartı",
+  "cause": "Mikrodalga işlevi gerçekleştiremiyor — Röle Kontrol Kartında veya ona bağlı pigtailde olası bir sorun var.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Devre kesiciyi bir dakika süreyle kapatın (veya fişi çekin), ardından gücü tekrar açın.",
+   "Mikrodalga ekranını bir dakika boyunca izleyin — kod görüntülenmezse normal çalışmayı deneyin ve çalıştığından emin olun.",
+   "Kod geri gelirse, mikrodalga fırını açmaya çalışmayın; kalifiye bir teknisyeni arayın."
+  ]
+ },
+ "81acad8f59": {
+  "sym": "Whirlpool mikrodalgada F2E1 Kodu: Düğme paneli",
+  "cause": "Düğme panelinde (Kullanıcı Arayüzü/Tuş Takımı) veya ona bağlı pigtail'de olası bir sorun var.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Devre kesiciyi bir dakika süreyle kapatın (veya fişi çekin), ardından gücü tekrar açın.",
+   "Mikrodalga ekranını bir dakika boyunca izleyin — kod görüntülenmezse normal çalışmayı deneyin ve çalıştığından emin olun.",
+   "Kod geri gelirse, mikrodalga fırını açmaya çalışmayın; kalifiye bir teknisyeni arayın."
+  ]
+ },
+ "078d7597ca": {
+  "sym": "Whirlpool mikrodalga fırınında F2 kodu: Düğme paneli bir arıza bildirdi",
+  "cause": "Düğme paneli kontrol paneline bir sorun bildirdi - arıza muhtemelen panelin kendisinde veya pigtail'de.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Devre kesiciyi bir dakika süreyle kapatın (veya fişi çekin), ardından gücü tekrar açın.",
+   "Mikrodalga ekranını bir dakika boyunca izleyin — kod görüntülenmezse normal çalışmayı deneyin ve çalıştığından emin olun.",
+   "Kod geri gelirse, mikrodalga fırını açmaya çalışmayın; kalifiye bir teknisyeni arayın."
+  ]
+ },
+ "622234d082": {
+  "sym": "Whirlpool Mikrodalga F3C Kodu: Boşluk Sıcaklığı Termistörü",
+  "cause": "Boşluk Sıcaklığı Termistörü veya pigtail ile ilgili olası sorun.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Devre kesiciyi bir dakika süreyle kapatın (veya fişi çekin), ardından gücü tekrar açın.",
+   "Mikrodalga ekranını bir dakika boyunca izleyin — kod görüntülenmezse normal çalışmayı deneyin ve çalıştığından emin olun.",
+   "Kod geri gelirse, mikrodalga fırını açmaya çalışmayın; kalifiye bir teknisyeni arayın."
+  ]
+ },
+ "cea4876037": {
+  "sym": "Whirlpool Mikrodalga F3H Kod: Nem Termistörü",
+  "cause": "Nem Termistörü veya helezonda olası sorun.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Devre kesiciyi bir dakika süreyle kapatın (veya fişi çekin), ardından gücü tekrar açın.",
+   "Mikrodalga ekranını bir dakika boyunca izleyin — kod görüntülenmezse normal çalışmayı deneyin ve çalıştığından emin olun.",
+   "Kod geri gelirse, mikrodalga fırını açmaya çalışmayın; kalifiye bir teknisyeni arayın."
+  ]
+ },
+ "5938d44844": {
+  "sym": "Whirlpool Mikrodalga F3T1 Kod: Düğme Kartı Termistörü",
+  "cause": "Kullanıcı Arayüzü Termistörü veya pigtail ile ilgili olası sorun.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Devre kesiciyi bir dakika süreyle kapatın (veya fişi çekin), ardından gücü tekrar açın.",
+   "Mikrodalga ekranını bir dakika boyunca izleyin — kod görüntülenmezse normal çalışmayı deneyin ve çalıştığından emin olun.",
+   "Kod geri gelirse, mikrodalga fırını açmaya çalışmayın; kalifiye bir teknisyeni arayın."
+  ]
+ },
+ "588c055ada": {
+  "sym": "Whirlpool Mikrodalga F4E1 Kod: Boşluk Termistörü (F4 Tertibatı)",
+  "cause": "Boşluk sıcaklığı termistörü veya bağlı olduğu pigtail ile ilgili olası sorun.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Devre kesiciyi bir dakika süreyle kapatın (veya fişi çekin), ardından gücü tekrar açın.",
+   "Mikrodalga ekranını bir dakika boyunca izleyin — kod görüntülenmezse normal çalışmayı deneyin ve çalıştığından emin olun.",
+   "Kod geri gelirse, mikrodalga fırını açmaya çalışmayın; kalifiye bir teknisyeni arayın."
+  ]
+ },
+ "3746cc79f6": {
+  "sym": "Whirlpool mikrodalgada F6 kodu: Röle kartı",
+  "cause": "Mikrodalga, işlevi gerçekleştiremiyor — röle kartında veya pigtailde olası sorun.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Devre kesiciyi bir dakika süreyle kapatın (veya fişi çekin), ardından gücü tekrar açın.",
+   "Mikrodalga ekranını bir dakika boyunca izleyin — kod görüntülenmezse normal çalışmayı deneyin ve çalıştığından emin olun.",
+   "Kod geri gelirse, mikrodalga fırını açmaya çalışmayın; kalifiye bir teknisyeni arayın."
+  ]
+ },
+ "9606357b2e": {
+  "sym": "Whirlpool mikrodalga fırınında F7 kodu: Ana kontrol panosu",
+  "cause": "Mikrodalga, işlevi gerçekleştiremiyor — Cihaz Kontrol Panosu veya helezonda olası sorun.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Devre kesiciyi bir dakika süreyle kapatın (veya fişi çekin), ardından gücü tekrar açın.",
+   "Mikrodalga ekranını bir dakika boyunca izleyin — kod görüntülenmezse normal çalışmayı deneyin ve çalıştığından emin olun.",
+   "Kod geri gelirse, mikrodalga fırını açmaya çalışmayın; kalifiye bir teknisyeni arayın."
+  ]
+ },
+ "3f661f4bb1": {
+  "sym": "Whirlpool mikrodalga fırınında F8E5 Kodu: Egzoz Havası Sıcaklık Sensörü",
+  "cause": "Mikrodalga işlevi gerçekleştiremiyor — Egzoz Havası Sıcaklık Sensöründe veya örgüde olası sorun.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Devre kesiciyi bir dakika süreyle kapatın (veya fişi çekin), ardından gücü tekrar açın.",
+   "Mikrodalga ekranını bir dakika boyunca izleyin — kod görüntülenmezse normal çalışmayı deneyin ve çalıştığından emin olun.",
+   "Kod geri gelirse, mikrodalga fırını açmaya çalışmayın; kalifiye bir teknisyeni arayın."
+  ]
+ },
+ "4b66d6fa3c": {
+  "sym": "Whirlpool mikrodalgada F9 kodu: kontrol ve röle kartları",
+  "cause": "Mikrodalga işlevi gerçekleştiremiyor - sorun muhtemelen kontrol panosunda, röle panosunda veya pigtail'dedir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Devre kesiciyi bir dakika süreyle kapatın (veya fişi çekin), ardından gücü tekrar açın.",
+   "Mikrodalga ekranını bir dakika boyunca izleyin — kod görüntülenmezse normal çalışmayı deneyin ve çalıştığından emin olun.",
+   "Kod geri gelirse, mikrodalga fırını açmaya çalışmayın; kalifiye bir teknisyeni arayın."
+  ]
+ },
+ "e934b4cd5b": {
+  "sym": "Whirlpool mikrodalga fırınında FCE1 kodu: Yönlendiriciye (Wi-Fi) bağlanamıyor",
+  "cause": "Mikrodalga yönlendiriciye bağlanamıyor: deneme süresi dolmuştur, zayıf bir sinyal, ölü bir yönlendirici veya cihazdaki Wi-Fi modülü.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Yönlendiricinin çalıştığından ve mikrodalganın sinyal aralığında olduğundan emin olun.",
+   "Yönlendiriciyi ve mikrodalgayı yeniden başlatmayı deneyin.",
+   "Hala bağlanmıyorsa, bu Wi-Fi modülünde bir arızadır ve bir teknisyene ihtiyacınız vardır - mikrodalgayı açmayın."
+  ]
  }
 }

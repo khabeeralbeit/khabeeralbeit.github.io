@@ -17915,5 +17915,125 @@
    "Adjust the temperature again to a setting appropriate for the mode you selected.",
    "Close the message and start cooking."
   ]
+ },
+ "2d7b781301": {
+  "sym": "Code F1E1 in Whirlpool microwave: Relay board",
+  "cause": "The microwave is unable to perform the function — there is a possible problem with the Relay Control Board or the pigtail connected to it.",
+  "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn off the circuit breaker (or disconnect the plug) for a full minute, then turn the power back on.",
+   "Watch the microwave display for a full minute — if the code does not return, try normal operation and make sure it is working.",
+   "If the code comes back, do not try to open the microwave — call a qualified technician."
+  ]
+ },
+ "81acad8f59": {
+  "sym": "Code F2E1 in Whirlpool microwave: Button panel",
+  "cause": "There is a possible problem with the button panel (User Interface/Keypad) or the pigtail connected to it.",
+  "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn off the circuit breaker (or disconnect the plug) for a full minute, then turn the power back on.",
+   "Watch the microwave display for a full minute — if the code does not return, try normal operation and make sure it is working.",
+   "If the code comes back, do not try to open the microwave — call a qualified technician."
+  ]
+ },
+ "078d7597ca": {
+  "sym": "F2 code in the Whirlpool microwave: The button panel reported a malfunction",
+  "cause": "The button panel reported a problem to the control board - the malfunction is likely in the panel itself or the pigtail.",
+  "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn off the circuit breaker (or disconnect the plug) for a full minute, then turn the power back on.",
+   "Watch the microwave display for a full minute — if the code does not return, try normal operation and make sure it is working.",
+   "If the code comes back, do not try to open the microwave — call a qualified technician."
+  ]
+ },
+ "622234d082": {
+  "sym": "Whirlpool Microwave F3C Code: Cavity Temperature Thermistor",
+  "cause": "Possible problem with the Cavity Temperature Thermistor or pigtail.",
+  "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn off the circuit breaker (or disconnect the plug) for a full minute, then turn the power back on.",
+   "Watch the microwave display for a full minute — if the code does not return, try normal operation and make sure it is working.",
+   "If the code comes back, do not try to open the microwave — call a qualified technician."
+  ]
+ },
+ "cea4876037": {
+  "sym": "Whirlpool Microwave F3H Code: Humidity Thermistor",
+  "cause": "Possible problem with the Humidity Thermistor or pigtail.",
+  "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn off the circuit breaker (or disconnect the plug) for a full minute, then turn the power back on.",
+   "Watch the microwave display for a full minute — if the code does not return, try normal operation and make sure it is working.",
+   "If the code comes back, do not try to open the microwave — call a qualified technician."
+  ]
+ },
+ "5938d44844": {
+  "sym": "Whirlpool Microwave F3T1 Code: Button Board Thermistor",
+  "cause": "Possible problem with the User Interface Thermistor or pigtail.",
+  "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn off the circuit breaker (or disconnect the plug) for a full minute, then turn the power back on.",
+   "Watch the microwave display for a full minute — if the code does not return, try normal operation and make sure it is working.",
+   "If the code comes back, do not try to open the microwave — call a qualified technician."
+  ]
+ },
+ "588c055ada": {
+  "sym": "Whirlpool Microwave F4E1 Code: Cavity Thermistor (F4 Assembly)",
+  "cause": "Possible problem with the cavity temperature thermistor or the pigtail it is connected to.",
+  "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn off the circuit breaker (or disconnect the plug) for a full minute, then turn the power back on.",
+   "Watch the microwave display for a full minute — if the code does not return, try normal operation and make sure it is working.",
+   "If the code comes back, do not try to open the microwave — call a qualified technician."
+  ]
+ },
+ "3746cc79f6": {
+  "sym": "F6 code in Whirlpool microwave: Relay board",
+  "cause": "The microwave is unable to perform the function — possible problem with the relay board or pigtail.",
+  "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn off the circuit breaker (or disconnect the plug) for a full minute, then turn the power back on.",
+   "Watch the microwave display for a full minute — if the code does not return, try normal operation and make sure it is working.",
+   "If the code comes back, do not try to open the microwave — call a qualified technician."
+  ]
+ },
+ "9606357b2e": {
+  "sym": "F7 code in Whirlpool microwave: Main control board",
+  "cause": "The microwave is unable to perform the function — possible problem with the Appliance Control Board or the pigtail.",
+  "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn off the circuit breaker (or disconnect the plug) for a full minute, then turn the power back on.",
+   "Watch the microwave display for a full minute — if the code does not return, try normal operation and make sure it is working.",
+   "If the code comes back, do not try to open the microwave — call a qualified technician."
+  ]
+ },
+ "3f661f4bb1": {
+  "sym": "Code F8E5 in Whirlpool microwave: Exhaust Air Temperature Sensor",
+  "cause": "The microwave is unable to perform the function — possible problem with the Exhaust Air Temperature Sensor or the braid.",
+  "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn off the circuit breaker (or disconnect the plug) for a full minute, then turn the power back on.",
+   "Watch the microwave display for a full minute — if the code does not return, try normal operation and make sure it is working.",
+   "If the code comes back, do not try to open the microwave — call a qualified technician."
+  ]
+ },
+ "4b66d6fa3c": {
+  "sym": "F9 code in Whirlpool microwave: control and relay boards",
+  "cause": "The microwave is unable to perform the function - the problem is likely in the control board, relay board, or pigtail.",
+  "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn off the circuit breaker (or disconnect the plug) for a full minute, then turn the power back on.",
+   "Watch the microwave display for a full minute — if the code does not return, try normal operation and make sure it is working.",
+   "If the code comes back, do not try to open the microwave — call a qualified technician."
+  ]
+ },
+ "e934b4cd5b": {
+  "sym": "FCE1 code on Whirlpool microwave: It cannot connect to the router (Wi-Fi)",
+  "cause": "The microwave cannot connect to the router: the attempt time has expired, a weak signal, a dead router, or the Wi-Fi module in the device.",
+  "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Make sure that the router is working and that the microwave is within signal range.",
+   "Try restarting the router and microwave.",
+   "If it still does not connect, this is a malfunction in the Wi-Fi module and you need a technician - do not open the microwave."
+  ]
  }
 }
