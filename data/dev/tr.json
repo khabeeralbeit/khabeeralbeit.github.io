@@ -19768,5 +19768,17 @@
    "Mesaj normal ayarlarla da kalıyorsa kullanım kılavuzuna bakın veya AEG servisini arayın."
   ],
   "src": "AEG (Birleşik Krallık) — resmî makale: kurutma makinesinde Err mesajı"
+ },
+ "685de3e146": {
+  "sym": "Whirlpool buzdolabında F# E# kodları (F1 E1, F3 E1, F6 E1 gibi): Whirlpool sıfırlama sonra servis diyor ve her kodu açıklamıyor",
+  "cause": "Whirlpool her F# E# buzdolabı kodu için bir sayfa yayımlıyor (F1 E1, F3 E1, F4 E1, F6 E1, F7 E1, F9 E1, FB, FD, FE ve daha fazlası), ancak tüm sayfalarda aynı metin var: her kodun ne anlama geldiğini açıklamıyor. Üreticinin söylediği şu: cihazın elektriğini bir dakika kesin, tekrar verin, soğutmanın açık olduğundan emin olun ve bir dakika izleyin; kod geri gelirse Whirlpool servisini arayın.",
+  "steps": [
+   "Soğutma devresini kendiniz açmayın ve fişi çekmeden buzdolabının içindeki hiçbir elektrikli parçaya dokunmayın; soğutucu akışkan basınç altındadır ve devreye yalnızca teknisyen müdahale etmelidir.",
+   "Buzdolabının elektriğini sigortadan kesin ya da fişini tam bir dakika çekin.",
+   "Tekrar açın ve soğutma fonksiyonunun açık olduğundan emin olun.",
+   "Buzdolabını bir dakika izleyin ve kodun geri gelip gelmediğine bakın.",
+   "Kod geri gelirse ekrandaki kodu söyleyerek Whirlpool servisini arayın."
+  ],
+  "src": "Whirlpool (ABD) — Whirlpool buzdolabı kodları için resmî ürün yardım sayfaları"
  }
 }

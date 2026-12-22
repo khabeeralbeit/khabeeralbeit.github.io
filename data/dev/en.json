@@ -19768,5 +19768,17 @@
    "If the message stays with ordinary settings, check the user manual or contact AEG service."
   ],
   "src": "AEG (United Kingdom) — official article: dryer message Err"
+ },
+ "685de3e146": {
+  "sym": "Whirlpool refrigerator codes F# E# (such as F1 E1, F3 E1, F6 E1): Whirlpool says reset, then service, and does not explain each code",
+  "cause": "Whirlpool publishes a page for each F# E# refrigerator code (F1 E1, F3 E1, F4 E1, F6 E1, F7 E1, F9 E1, FB, FD, FE and more), but every page carries the same text: it does not explain what each code means. What the maker does say: power the unit down for one minute, power it up, make sure cooling is on, and monitor for a minute; if the code returns, contact Whirlpool service.",
+  "steps": [
+   "Do not open the refrigeration circuit yourself and do not touch any electrical part inside the fridge before unplugging it; the refrigerant is under pressure and only a technician should work on the circuit.",
+   "Switch the refrigerator off at the breaker, or unplug it, for a full minute.",
+   "Power it back up and make sure the cooling function is turned on.",
+   "Watch the refrigerator for a minute and see whether the code returns.",
+   "If the code returns, contact Whirlpool service and quote the code on the display."
+  ],
+  "src": "Whirlpool (USA) — official product-help pages for Whirlpool refrigerator codes"
  }
 }

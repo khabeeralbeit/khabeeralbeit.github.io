@@ -36884,6 +36884,25 @@
    "src": "AEG (المملكة المتحدة) — مقال رسمي: رسالة Err في المجفف",
    "url": "https://support.aeg.co.uk/support-articles/article/tumble-dryer-displays-error-message-err",
    "level": "1 - الشركة المصنعة"
+  },
+  {
+   "id": "685de3e146",
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "Whirlpool",
+   "sym": "أكواد F في ثلاجة Whirlpool (زي F1 E1 وF3 E1 وF6 E1): Whirlpool بتقول ريستارت وبعدها خدمة — ومش بتشرح معنى كل كود",
+   "cause": "Whirlpool بتنشر صفحة لكل كود من أكواد F# E# في الثلاجات (F1 E1، F3 E1، F4 E1، F6 E1، F7 E1، F9 E1، FB، FD، FE وغيرها)، لكن كل الصفحات بنفس النص: مفيش شرح لمعنى كل كود على حدة. اللي بتقوله الشركة: افصل الكهربا دقيقة، رجّعها، اتأكد إن التبريد شغال، وراقب دقيقة — ولو الكود رجع كلّم خدمة Whirlpool.",
+   "steps": [
+    "متفتحش دورة التبريد بنفسك ومتلمسش أي جزء كهربائي جوه الثلاجة قبل ما تفصلها من الكهربا — الغاز مضغوط والفني هو اللي يتعامل مع الدورة.",
+    "اقفل كهربا الثلاجة من القاطع أو افصل الفيش لمدة دقيقة كاملة.",
+    "رجّع الكهربا وشغّلها، واتأكد إن وظيفة التبريد مش مقفولة.",
+    "راقب الثلاجة دقيقة وشوف الكود ظهر تاني ولا لأ.",
+    "لو رجع الكود، كلّم خدمة Whirlpool وقولهم الكود اللي على الشاشة."
+   ],
+   "src": "Whirlpool (أمريكا) — صفحات المساعدة الرسمية لأكواد ثلاجات Whirlpool",
+   "url": "https://producthelp.whirlpool.com/Refrigeration/Full-Size_Refrigerators/Bottom_Freezer_Refrigerator/Control_Usage_and_Idicator_Lights/Error_Codes",
+   "level": "1 - الشركة المصنعة"
   }
  ]
 }

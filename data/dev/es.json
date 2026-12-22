@@ -19766,5 +19766,17 @@
    "Si el mensaje sigue con ajustes normales, consulta el manual o llama al servicio de AEG."
   ],
   "src": "AEG (Reino Unido) — artículo oficial: mensaje Err en la secadora"
+ },
+ "685de3e146": {
+  "sym": "Códigos F# E# en el frigorífico Whirlpool (como F1 E1, F3 E1, F6 E1): Whirlpool dice reiniciar y luego servicio, y no explica cada código",
+  "cause": "Whirlpool publica una página por cada código F# E# de frigorífico (F1 E1, F3 E1, F4 E1, F6 E1, F7 E1, F9 E1, FB, FD, FE y más), pero todas llevan el mismo texto: no explican qué significa cada código. Lo que sí dice el fabricante: corte la corriente un minuto, vuelva a conectarla, compruebe que la refrigeración está activa y observe un minuto; si el código vuelve, llame al servicio de Whirlpool.",
+  "steps": [
+   "No abra usted mismo el circuito de refrigeración ni toque ninguna parte eléctrica dentro de la nevera antes de desenchufarla; el refrigerante está a presión y solo un técnico debe trabajar en el circuito.",
+   "Corta la corriente del frigorífico desde el cuadro o desenchúfalo durante un minuto completo.",
+   "Vuelve a conectarlo y comprueba que la función de refrigeración está activada.",
+   "Observa el frigorífico un minuto y mira si el código vuelve.",
+   "Si el código vuelve, llama al servicio de Whirlpool y da el código que aparece en pantalla."
+  ],
+  "src": "Whirlpool (EE. UU.) — páginas oficiales de ayuda para códigos de frigoríficos Whirlpool"
  }
 }
