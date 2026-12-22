@@ -19225,5 +19225,96 @@
   ],
   "doc": "Midea — AB serisi servis kılavuzu (2020)",
   "note": "Midea aynı kodu seriye göre farklı numaralandırır; bir kod başka bir modelde başka anlama gelebilir. Seri, iç ünitenin model plakasında ya da cihazın kılavuzunda yazar: plakada AB yazıyorsa AB serisi tablosu sizin için geçerlidir; başka bir şey yazıyorsa diğer tablo geçerlidir."
+ },
+ "cc2884a11d": {
+  "sym": "Candy bulaşık makinesi E01 kodu: kapak kilitleme sisteminde sorun",
+  "cause": "Candy'nin resmî destek sayfasına göre kod, kapak kilitleme sisteminde bir sorun olduğunu gösterir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Cihazı yeniden başlatın: kapatıp tekrar açın.",
+   "Kod devam ederse teknisyeni arayın. Kapak ya da kilidi kontrol edilmeli."
+  ],
+  "doc": "Candy — resmî hata kodu sayfası (candy-home.com, İspanya)",
+  "note": "Candy bu kodların bazılarını iki şekilde yazar: bazı kılavuzlarda E1 ve E4, resmî destek sayfasında E01 ve E04. İkisi de burada, her biri kendi belgesiyle kayıtlı; ekran hangisini gösterirse göstersin satırını bulursun."
+ },
+ "098fbd67cd": {
+  "sym": "Candy bulaşık makinesi E02 kodu: makine su almıyor",
+  "cause": "Candy'nin resmî destek sayfasına göre kod, bulaşık makinesinin su alamadığını gösterir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Musluğun açık ve çalışıyor olduğunu, giriş hortumunun bükülmemiş ya da tıkalı olmadığını kontrol edin.",
+   "Tel filtre tıkalıysa temizleyin ve su basıncının 0,3 MPa'nın altında olmadığını kontrol edin.",
+   "Tahliye ve giriş hortumlarının kılavuzda yazan yükseklikte olduğunu kontrol edin."
+  ],
+  "doc": "Candy — resmî hata kodu sayfası (candy-home.com, İspanya)",
+  "note": "Candy bu kodların bazılarını iki şekilde yazar: bazı kılavuzlarda E1 ve E4, resmî destek sayfasında E01 ve E04. İkisi de burada, her biri kendi belgesiyle kayıtlı; ekran hangisini gösterirse göstersin satırını bulursun."
+ },
+ "117fa5ce1e": {
+  "sym": "Candy bulaşık makinesi E03 kodu: makine suyu tahliye edemiyor",
+  "cause": "Candy'nin resmî destek sayfasına göre kod, bulaşık makinesinin suyu atamadığını gösterir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kazan içindeki filtre tıkalıysa temizleyin.",
+   "Duvardaki tahliye borusunun açık olduğunu kontrol edin ve açık bir lavaboya tahliye etmeyi deneyin.",
+   "Tahliye hortumu tıkalı ya da hasarlıysa değiştirin."
+  ],
+  "doc": "Candy — resmî hata kodu sayfası (candy-home.com, İspanya)",
+  "note": "Candy bu kodların bazılarını iki şekilde yazar: bazı kılavuzlarda E1 ve E4, resmî destek sayfasında E01 ve E04. İkisi de burada, her biri kendi belgesiyle kayıtlı; ekran hangisini gösterirse göstersin satırını bulursun."
+ },
+ "6d672a67a3": {
+  "sym": "Candy bulaşık makinesi E04 kodu: su kaçağı",
+  "cause": "Candy'nin resmî destek sayfasına göre kod, su kaçağı olduğunu gösterir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Makinenin çevresindeki zemine bakın: su varsa musluğu ve makinenin elektriğini kapatın.",
+   "Program çalışırken kapağı açarken dikkatli olun; su sıçrayabilir.",
+   "Kaçak tekrarlarsa teknisyeni arayın. Makineyi ıslak zeminde çalıştırmayın."
+  ],
+  "doc": "Candy — resmî hata kodu sayfası (candy-home.com, İspanya)",
+  "note": "Candy bu kodların bazılarını iki şekilde yazar: bazı kılavuzlarda E1 ve E4, resmî destek sayfasında E01 ve E04. İkisi de burada, her biri kendi belgesiyle kayıtlı; ekran hangisini gösterirse göstersin satırını bulursun."
+ },
+ "8cc6507013": {
+  "sym": "Candy bulaşık makinesi E18 kodu: su seviyesi sorunu",
+  "cause": "Candy'nin resmî destek sayfasına göre kod, su seviyesiyle ilgili bir sorun olduğunu gösterir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Cihazı yeniden başlatın.",
+   "Kod devam ederse teknisyeni arayın. Seviye, makine içindeki bir sensörle okunur."
+  ],
+  "doc": "Candy — resmî hata kodu sayfası (candy-home.com, İspanya)",
+  "note": "Candy bu kodların bazılarını iki şekilde yazar: bazı kılavuzlarda E1 ve E4, resmî destek sayfasında E01 ve E04. İkisi de burada, her biri kendi belgesiyle kayıtlı; ekran hangisini gösterirse göstersin satırını bulursun."
+ },
+ "481b5582db": {
+  "sym": "Candy bulaşık makinesi E21 kodu: su seviyesi okuma sorunu",
+  "cause": "Candy'nin resmî destek sayfasına göre kod, su seviyesinin okunmasında sorun olduğunu gösterir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Cihazı yeniden başlatın.",
+   "Kod devam ederse teknisyeni arayın."
+  ],
+  "doc": "Candy — resmî hata kodu sayfası (candy-home.com, İspanya)",
+  "note": "Candy bu kodların bazılarını iki şekilde yazar: bazı kılavuzlarda E1 ve E4, resmî destek sayfasında E01 ve E04. İkisi de burada, her biri kendi belgesiyle kayıtlı; ekran hangisini gösterirse göstersin satırını bulursun."
+ },
+ "c1f8a91c37": {
+  "sym": "Candy bulaşık makinesi E05, E06, E07, E08, E09, E10, E12, E14, E15, E16, E17 kodları: iç arıza, teknisyen gerekir",
+  "cause": "Candy'nin resmî destek sayfası bunların hepsini aynı öneride topluyor: bir devre, kart, ısıtıcı ya da pompa sorunu ve ilk adım yeniden başlatma.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Cihazı yeniden başlatın: kapatın, biraz bekleyin, tekrar açın.",
+   "Kod ekranda kalırsa teknisyeni arayın. Bu kodlar makine içindeki bir kartı ya da devreyi gösterir."
+  ],
+  "doc": "Candy — resmî hata kodu sayfası (candy-home.com, İspanya)",
+  "note": "Candy bu kodların bazılarını iki şekilde yazar: bazı kılavuzlarda E1 ve E4, resmî destek sayfasında E01 ve E04. İkisi de burada, her biri kendi belgesiyle kayıtlı; ekran hangisini gösterirse göstersin satırını bulursun."
+ },
+ "baedfce6e5": {
+  "sym": "Candy bulaşık makinesi SL göstergesi: tuz bitti, bu arıza değil",
+  "cause": "Candy'nin resmî destek sayfasına göre SL bir hata kodu değil: bulaşık makinesi tuzunun bittiğini hatırlatır ve tuz kılavuzda anlatıldığı gibi eklenir. Bazı modellerde 5L olarak görünür.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Tuz kapağını açın ve kılavuzda anlatıldığı gibi bulaşık makinesi tuzu ekleyin.",
+   "Tuzu ekledikten sonra tam bir program çalıştırın ki fazla su tahliye olsun."
+  ],
+  "doc": "Candy — resmî hata kodu sayfası (candy-home.com, İspanya)",
+  "note": "Candy bu kodların bazılarını iki şekilde yazar: bazı kılavuzlarda E1 ve E4, resmî destek sayfasında E01 ve E04. İkisi de burada, her biri kendi belgesiyle kayıtlı; ekran hangisini gösterirse göstersin satırını bulursun."
  }
 }

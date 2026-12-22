@@ -19223,5 +19223,96 @@
   ],
   "doc": "Midea — manual de servicio de la serie AB (2020)",
   "note": "Midea numera el mismo código de forma distinta según la serie, así que un código puede significar otra cosa en otro modelo. La serie viene en la placa de modelo de la unidad interior o en el manual: si la placa dice AB, le corresponde la tabla de la serie AB; si dice otra cosa, le corresponde la otra tabla."
+ },
+ "cc2884a11d": {
+  "sym": "Código E01 en el lavavajillas Candy: problema en el sistema de cierre de la puerta",
+  "cause": "La página oficial de soporte de Candy dice que el código indica un problema en el sistema de cierre de la puerta.",
+  "steps": [
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Reinicia el aparato: apágalo y vuelve a encenderlo.",
+   "Si el código sigue, llama a un técnico. Hay que revisar la puerta o su cierre."
+  ],
+  "doc": "Candy — página oficial de códigos de error (candy-home.com, España)",
+  "note": "Candy escribe algunos de estos códigos de dos formas: E1 y E4 en algunos manuales, E01 y E04 en la página oficial de soporte. Ambas están aquí, cada una con su documento, para que encuentres tu fila con cualquiera de las dos."
+ },
+ "098fbd67cd": {
+  "sym": "Código E02 en el lavavajillas Candy: no entra agua",
+  "cause": "La página oficial de soporte de Candy dice que el código indica que el lavavajillas no consigue cargar agua.",
+  "steps": [
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Comprueba que el grifo esté abierto y funcione, y que la manguera de llenado no esté doblada ni obstruida.",
+   "Limpia el filtro de malla si está sucio y comprueba que la presión no sea inferior a 0,3 MPa.",
+   "Comprueba que las mangueras de llenado y desagüe estén a la altura que indica el manual."
+  ],
+  "doc": "Candy — página oficial de códigos de error (candy-home.com, España)",
+  "note": "Candy escribe algunos de estos códigos de dos formas: E1 y E4 en algunos manuales, E01 y E04 en la página oficial de soporte. Ambas están aquí, cada una con su documento, para que encuentres tu fila con cualquiera de las dos."
+ },
+ "117fa5ce1e": {
+  "sym": "Código E03 en el lavavajillas Candy: no desagua",
+  "cause": "La página oficial de soporte de Candy dice que el código indica que el lavavajillas no consigue evacuar el agua.",
+  "steps": [
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Limpia el filtro del interior de la cuba si está sucio.",
+   "Comprueba que el tubo de desagüe de la pared no esté obstruido y prueba a desaguar en un fregadero.",
+   "Si la manguera de desagüe está bloqueada o dañada, cámbiala."
+  ],
+  "doc": "Candy — página oficial de códigos de error (candy-home.com, España)",
+  "note": "Candy escribe algunos de estos códigos de dos formas: E1 y E4 en algunos manuales, E01 y E04 en la página oficial de soporte. Ambas están aquí, cada una con su documento, para que encuentres tu fila con cualquiera de las dos."
+ },
+ "6d672a67a3": {
+  "sym": "Código E04 en el lavavajillas Candy: fuga de agua",
+  "cause": "La página oficial de soporte de Candy dice que el código indica una fuga de agua.",
+  "steps": [
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Mira el suelo alrededor del aparato: si hay agua, cierra el grifo y corta la corriente.",
+   "Ten cuidado al abrir la puerta con el ciclo en marcha; el agua puede salpicar.",
+   "Si la fuga vuelve, llama a un técnico. No uses el aparato sobre un suelo mojado."
+  ],
+  "doc": "Candy — página oficial de códigos de error (candy-home.com, España)",
+  "note": "Candy escribe algunos de estos códigos de dos formas: E1 y E4 en algunos manuales, E01 y E04 en la página oficial de soporte. Ambas están aquí, cada una con su documento, para que encuentres tu fila con cualquiera de las dos."
+ },
+ "8cc6507013": {
+  "sym": "Código E18 en el lavavajillas Candy: problema con el nivel de agua",
+  "cause": "La página oficial de soporte de Candy dice que el código indica un problema con el nivel de agua.",
+  "steps": [
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Reinicia el aparato.",
+   "Si el código sigue, llama a un técnico. El nivel lo lee un sensor dentro de la máquina."
+  ],
+  "doc": "Candy — página oficial de códigos de error (candy-home.com, España)",
+  "note": "Candy escribe algunos de estos códigos de dos formas: E1 y E4 en algunos manuales, E01 y E04 en la página oficial de soporte. Ambas están aquí, cada una con su documento, para que encuentres tu fila con cualquiera de las dos."
+ },
+ "481b5582db": {
+  "sym": "Código E21 en el lavavajillas Candy: problema al leer el nivel de agua",
+  "cause": "La página oficial de soporte de Candy dice que el código indica un problema en la lectura del nivel de agua.",
+  "steps": [
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Reinicia el aparato.",
+   "Si el código sigue, llama a un técnico."
+  ],
+  "doc": "Candy — página oficial de códigos de error (candy-home.com, España)",
+  "note": "Candy escribe algunos de estos códigos de dos formas: E1 y E4 en algunos manuales, E01 y E04 en la página oficial de soporte. Ambas están aquí, cada una con su documento, para que encuentres tu fila con cualquiera de las dos."
+ },
+ "c1f8a91c37": {
+  "sym": "Códigos E05, E06, E07, E08, E09, E10, E12, E14, E15, E16, E17 en el lavavajillas Candy: avería interna, requiere técnico",
+  "cause": "La página oficial de soporte de Candy agrupa todos bajo el mismo consejo: un problema en un circuito, placa, calentador o bomba, y el primer paso es reiniciar.",
+  "steps": [
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Reinicia el aparato: apágalo, espera un momento y vuelve a encenderlo.",
+   "Si el código sigue en la pantalla, llama a un técnico. Estos códigos apuntan a una placa o un circuito dentro de la máquina."
+  ],
+  "doc": "Candy — página oficial de códigos de error (candy-home.com, España)",
+  "note": "Candy escribe algunos de estos códigos de dos formas: E1 y E4 en algunos manuales, E01 y E04 en la página oficial de soporte. Ambas están aquí, cada una con su documento, para que encuentres tu fila con cualquiera de las dos."
+ },
+ "baedfce6e5": {
+  "sym": "Indicador SL en el lavavajillas Candy: se ha acabado la sal, no es una avería",
+  "cause": "La página oficial de soporte de Candy dice que SL no es un código de error: avisa de que se ha acabado la sal, y se añade como indica el manual. En algunos modelos aparece como 5L.",
+  "steps": [
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Abre la tapa de la sal y rellena con sal para lavavajillas como explica el manual.",
+   "Haz un programa completo después de rellenar para que se vaya el agua sobrante."
+  ],
+  "doc": "Candy — página oficial de códigos de error (candy-home.com, España)",
+  "note": "Candy escribe algunos de estos códigos de dos formas: E1 y E4 en algunos manuales, E01 y E04 en la página oficial de soporte. Ambas están aquí, cada una con su documento, para que encuentres tu fila con cualquiera de las dos."
  }
 }

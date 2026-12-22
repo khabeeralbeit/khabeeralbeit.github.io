@@ -19225,5 +19225,96 @@
   ],
   "doc": "Midea — AB series service manual (2020)",
   "note": "Midea numbers the same code differently between series, so a code can mean something else on another model. The series is printed on the model plate on the indoor unit or in the unit's manual: if the plate says AB, the AB series table is yours; if it says something else, the other table is."
+ },
+ "cc2884a11d": {
+  "sym": "Candy dishwasher code E01: problem with the door locking system",
+  "cause": "Candy's official support page says the code means there is a problem with the door locking system.",
+  "steps": [
+   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Restart the appliance: switch it off and on again.",
+   "If the code stays, contact a technician. The door or its lock needs checking."
+  ],
+  "doc": "Candy — official error code page (candy-home.com, Spain)",
+  "note": "Candy prints some of these codes two ways: E1 and E4 in some instruction manuals, E01 and E04 on the official support page. Both are recorded here, each with its own document, so a display showing either form finds its row."
+ },
+ "098fbd67cd": {
+  "sym": "Candy dishwasher code E02: the machine cannot take water in",
+  "cause": "Candy's official support page says the code means the dishwasher cannot fill with water.",
+  "steps": [
+   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Check the tap is open and working, and the inlet hose is not kinked or blocked.",
+   "Clean the mesh filter if it is clogged, and check the water pressure is not below 0.3 MPa.",
+   "Check the drain and inlet hoses sit at the height the manual gives."
+  ],
+  "doc": "Candy — official error code page (candy-home.com, Spain)",
+  "note": "Candy prints some of these codes two ways: E1 and E4 in some instruction manuals, E01 and E04 on the official support page. Both are recorded here, each with its own document, so a display showing either form finds its row."
+ },
+ "117fa5ce1e": {
+  "sym": "Candy dishwasher code E03: the machine cannot drain",
+  "cause": "Candy's official support page says the code means the dishwasher cannot get the water out.",
+  "steps": [
+   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Clean the filter inside the tub if it is clogged.",
+   "Check the drain pipe in the wall is clear, and try draining into an open sink.",
+   "If the drain hose is blocked or damaged, replace it."
+  ],
+  "doc": "Candy — official error code page (candy-home.com, Spain)",
+  "note": "Candy prints some of these codes two ways: E1 and E4 in some instruction manuals, E01 and E04 on the official support page. Both are recorded here, each with its own document, so a display showing either form finds its row."
+ },
+ "6d672a67a3": {
+  "sym": "Candy dishwasher code E04: water leak",
+  "cause": "Candy's official support page says the code means there is a water leak.",
+  "steps": [
+   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Look at the floor around the machine: if there is water, turn off the tap and the power to it.",
+   "Be careful opening the door mid-cycle; water can splash out.",
+   "If the leak comes back, contact a technician. Do not run the machine on a wet floor."
+  ],
+  "doc": "Candy — official error code page (candy-home.com, Spain)",
+  "note": "Candy prints some of these codes two ways: E1 and E4 in some instruction manuals, E01 and E04 on the official support page. Both are recorded here, each with its own document, so a display showing either form finds its row."
+ },
+ "8cc6507013": {
+  "sym": "Candy dishwasher code E18: water level problem",
+  "cause": "Candy's official support page says the code means there is a problem with the water level.",
+  "steps": [
+   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Restart the appliance.",
+   "If the code stays, contact a technician. The level is read by a sensor inside the machine."
+  ],
+  "doc": "Candy — official error code page (candy-home.com, Spain)",
+  "note": "Candy prints some of these codes two ways: E1 and E4 in some instruction manuals, E01 and E04 on the official support page. Both are recorded here, each with its own document, so a display showing either form finds its row."
+ },
+ "481b5582db": {
+  "sym": "Candy dishwasher code E21: water level reading problem",
+  "cause": "Candy's official support page says the code means there is a problem reading the water level.",
+  "steps": [
+   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Restart the appliance.",
+   "If the code stays, contact a technician."
+  ],
+  "doc": "Candy — official error code page (candy-home.com, Spain)",
+  "note": "Candy prints some of these codes two ways: E1 and E4 in some instruction manuals, E01 and E04 on the official support page. Both are recorded here, each with its own document, so a display showing either form finds its row."
+ },
+ "c1f8a91c37": {
+  "sym": "Candy dishwasher codes E05, E06, E07, E08, E09, E10, E12, E14, E15, E16, E17: internal fault, needs a technician",
+  "cause": "Candy's official support page groups all of these under the same advice: a problem in a circuit, board, heater or pump, and the first step is a restart.",
+  "steps": [
+   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Restart the appliance: switch it off, wait a moment, switch it on again.",
+   "If the code stays on the display, contact a technician. These codes point at a board or circuit inside the machine."
+  ],
+  "doc": "Candy — official error code page (candy-home.com, Spain)",
+  "note": "Candy prints some of these codes two ways: E1 and E4 in some instruction manuals, E01 and E04 on the official support page. Both are recorded here, each with its own document, so a display showing either form finds its row."
+ },
+ "baedfce6e5": {
+  "sym": "Candy dishwasher SL indicator: the salt has run out, this is not a fault",
+  "cause": "Candy's official support page says SL is not an error code: it is a reminder that the dishwasher salt has run out, and you add salt as the manual shows. Some models print it as 5L.",
+  "steps": [
+   "Unplug the dishwasher and close the water tap before doing anything, don't open the base panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Open the salt cap and top up with dishwasher salt as the manual describes.",
+   "Run a full programme after filling so the extra water drains away."
+  ],
+  "doc": "Candy — official error code page (candy-home.com, Spain)",
+  "note": "Candy prints some of these codes two ways: E1 and E4 in some instruction manuals, E01 and E04 on the official support page. Both are recorded here, each with its own document, so a display showing either form finds its row."
  }
 }
