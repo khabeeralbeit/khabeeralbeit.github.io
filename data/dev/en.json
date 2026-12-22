@@ -17821,5 +17821,99 @@
    "Switch the oven off at the mains for 30 to 60 seconds, then back on, and see whether the code clears.",
    "If the code stays, book a visit from an authorised engineer; do not open the oven or change parts yourself."
   ]
+ },
+ "8262df45b2": {
+  "sym": "C-d0 code in a Samsung oven: a constantly pressed button",
+  "cause": "The code appears when a button has been pressed and held for a while, or there is water on or around the buttons.",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Clean the buttons with a damp cloth and remove any water on or around them.",
+   "Turn the oven off and on again."
+  ]
+ },
+ "bd2708f0c1": {
+  "sym": "Code S-01 in the Samsung oven: Safety lock due to long operation",
+  "cause": "The oven continued to operate at the same temperature for a long period: below 105°C for 16 hours, from 105 to 240°C for 8 hours, and from 245°C and above for 4 hours. This is not a malfunction.",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn off the oven and remove the food.",
+   "Turn it on again normally."
+  ]
+ },
+ "1fd10ec94d": {
+  "sym": "Coda dC and dE in a Samsung oven: The divider is not in place",
+  "cause": "The divider is on and the oven is in double cooking mode (Dual Cook), or the divider is installed and the oven is in regular cooking mode (Single Cook).",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "In Dual Cook mode: do not remove the divider during cooking.",
+   "In Single Cook mode: remove the divider.",
+   "Turn the oven off and on again.",
+   "If the code stays, disconnect the power for 30 seconds or more, then reconnect."
+  ]
+ },
+ "6ff73b8072": {
+  "sym": "Code C-d1 in the Samsung oven: The door lock is faulty",
+  "cause": "The oven door lock is not working correctly.",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn the oven off and on again.",
+   "If the code stays, disconnect the power for 30 seconds or more, then reconnect."
+  ]
+ },
+ "8f21a1d42b": {
+  "sym": "Codes C-20, C-21, and C-22 in the Samsung oven: Sensor malfunction",
+  "cause": "One of the oven’s (temperature) sensors is malfunctioning.",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn the oven off and on again.",
+   "If the code stays, disconnect the power for 30 seconds or more, then reconnect.",
+   "If it comes back, call Samsung service."
+  ]
+ },
+ "6f24d25dfd": {
+  "sym": "C-F1 code in the Samsung oven: a malfunction in reading/writing the memory (EEPROM)",
+  "cause": "This code only shows the time of reading or writing the electronic memory (EEPROM).",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn the oven off and on again.",
+   "If the code stays, disconnect the power for 30 seconds or more, then reconnect."
+  ]
+ },
+ "868b27464d": {
+  "sym": "Code C-F0 in the Samsung oven: There is no communication between the main board and the sub board",
+  "cause": "There is no communication between the main PCB and the sub PCB.",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn the oven off and on again.",
+   "If the code stays, disconnect the power for 30 seconds or more, then reconnect.",
+   "If it comes back, call Samsung service."
+  ]
+ },
+ "69c8014fbf": {
+  "sym": "Code C-F2 in the Samsung oven: a communication problem between the touch panel and the motherboard",
+  "cause": "A persistent communication problem between the touch chip (Touch IC) and the main or sub-microphone.",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn the oven off and on again.",
+   "If the code stays, disconnect the power for 30 seconds or more, then reconnect.",
+   "If it comes back, call Samsung service."
+  ]
+ },
+ "76da7a28bb": {
+  "sym": "Pr E code in a Samsung oven: The oven is heating up (normally)",
+  "cause": "The code means that the oven is in the first heating stage, and this is not a malfunction.",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Leave the oven door closed until the temperature reaches the desired temperature and the code disappears."
+  ]
+ },
+ "c9f2cf7392": {
+  "sym": "'----' sign on the Samsung oven screen: Temperature setting not allowed",
+  "cause": "The sign appears when you choose the grill and set a temperature between 50 and 250°C, or choose normal cooking and set the grill temperature from 1 to 3 - the oven asks you to set the temperature again.",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Adjust the temperature again to a setting appropriate for the mode you selected.",
+   "Close the message and start cooking."
+  ]
  }
 }

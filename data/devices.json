@@ -33083,6 +33083,179 @@
    "url": "https://support.electrolux.co.uk/support-articles/article/oven-displays-error-code-with-prefix-f",
    "level": "1 - الشركة المصنعة",
    "id": "1e15033b80"
+  },
+  {
+   "sec": "cooking",
+   "dev": "فرن",
+   "dev_en": "oven",
+   "brand": "Samsung",
+   "sym": "كود C-d0 في فرن سامسونج: زرار مضغوط باستمرار",
+   "cause": "الكود بيظهر لما يكون زرار مضغوط ومتثبّت فترة، أو فيه مية على الأزرار أو حواليها.",
+   "steps": [
+    "افصل فيش الفرن من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "نضّف الأزرار بفوطة مبلولة وشيل أي مية على الأزرار أو حواليها.",
+    "اقفل الفرن وافتحه تاني وجرّب."
+   ],
+   "src": "Samsung (بريطانيا) — صفحة الدعم الرسمية: Check out the information codes on my oven",
+   "url": "https://www.samsung.com/uk/support/home-appliances/check-out-the-information-codes-on-my-oven/",
+   "level": "1 - الشركة المصنعة",
+   "id": "8262df45b2"
+  },
+  {
+   "sec": "cooking",
+   "dev": "فرن",
+   "dev_en": "oven",
+   "brand": "Samsung",
+   "sym": "كود S-01 في فرن سامسونج: قفل أمان بسبب طول التشغيل",
+   "cause": "الفرن فضل شغال على نفس الحرارة مدة طويلة: تحت ١٠٥°م ١٦ ساعة، ومن ١٠٥ لـ٢٤٠°م ٨ ساعات، ومن ٢٤٥°م وطالع ٤ ساعات. ده مش عطل.",
+   "steps": [
+    "افصل فيش الفرن من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اقفل الفرن واطلع الأكل.",
+    "شغّله تاني عادي."
+   ],
+   "src": "Samsung (بريطانيا) — صفحة الدعم الرسمية: Check out the information codes on my oven",
+   "url": "https://www.samsung.com/uk/support/home-appliances/check-out-the-information-codes-on-my-oven/",
+   "level": "1 - الشركة المصنعة",
+   "id": "bd2708f0c1"
+  },
+  {
+   "sec": "cooking",
+   "dev": "فرن",
+   "dev_en": "oven",
+   "brand": "Samsung",
+   "sym": "كودا dC و dE في فرن سامسونج: الفاصل (Divider) مش في مكانه",
+   "cause": "الفاصل شايله والفرن شغال على وضع الطهي المزدوج (Dual Cook)، أو الفاصل مركّب والفرن على الطهي العادي (Single Cook).",
+   "steps": [
+    "افصل فيش الفرن من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "في الطهي المزدوج: متشيلش الفاصل أثناء الطهي.",
+    "في الطهي العادي: شيل الفاصل.",
+    "اقفل الفرن وافتحه تاني، ولو الكود فضل افصل الكهربا ٣٠ ثانية وبعدها وصّلها."
+   ],
+   "src": "Samsung (بريطانيا) — صفحة الدعم الرسمية: Check out the information codes on my oven",
+   "url": "https://www.samsung.com/uk/support/home-appliances/check-out-the-information-codes-on-my-oven/",
+   "level": "1 - الشركة المصنعة",
+   "id": "1fd10ec94d"
+  },
+  {
+   "sec": "cooking",
+   "dev": "فرن",
+   "dev_en": "oven",
+   "brand": "Samsung",
+   "sym": "كود C-d1 في فرن سامسونج: قفل الباب فيه عطل",
+   "cause": "قفل باب الفرن مش شغال صح.",
+   "steps": [
+    "افصل فيش الفرن من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اقفل الفرن وافتحه تاني.",
+    "لو الكود فضل، افصل الكهربا ٣٠ ثانية أو أكتر وبعدها وصّلها."
+   ],
+   "src": "Samsung (بريطانيا) — صفحة الدعم الرسمية: Check out the information codes on my oven",
+   "url": "https://www.samsung.com/uk/support/home-appliances/check-out-the-information-codes-on-my-oven/",
+   "level": "1 - الشركة المصنعة",
+   "id": "6ff73b8072"
+  },
+  {
+   "sec": "cooking",
+   "dev": "فرن",
+   "dev_en": "oven",
+   "brand": "Samsung",
+   "sym": "أكواد C-20 و C-21 و C-22 في فرن سامسونج: عطل في الحساسات",
+   "cause": "واحد من حساسات الفرن (الحرارة) فيه عطل.",
+   "steps": [
+    "افصل فيش الفرن من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اقفل الفرن وافتحه تاني.",
+    "لو الكود فضل، افصل الكهربا ٣٠ ثانية أو أكتر وبعدها وصّلها.",
+    "لو رجع تاني، كلّم خدمة سامسونج."
+   ],
+   "src": "Samsung (بريطانيا) — صفحة الدعم الرسمية: Check out the information codes on my oven",
+   "url": "https://www.samsung.com/uk/support/home-appliances/check-out-the-information-codes-on-my-oven/",
+   "level": "1 - الشركة المصنعة",
+   "id": "8f21a1d42b"
+  },
+  {
+   "sec": "cooking",
+   "dev": "فرن",
+   "dev_en": "oven",
+   "brand": "Samsung",
+   "sym": "كود C-F1 في فرن سامسونج: عطل في قراءة/كتابة الذاكرة (EEPROM)",
+   "cause": "الكود ده بيظهر وقت قراءة أو كتابة الذاكرة الإلكترونية (EEPROM) بس.",
+   "steps": [
+    "افصل فيش الفرن من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اقفل الفرن وافتحه تاني.",
+    "لو الكود فضل، افصل الكهربا ٣٠ ثانية أو أكتر وبعدها وصّلها."
+   ],
+   "src": "Samsung (بريطانيا) — صفحة الدعم الرسمية: Check out the information codes on my oven",
+   "url": "https://www.samsung.com/uk/support/home-appliances/check-out-the-information-codes-on-my-oven/",
+   "level": "1 - الشركة المصنعة",
+   "id": "6f24d25dfd"
+  },
+  {
+   "sec": "cooking",
+   "dev": "فرن",
+   "dev_en": "oven",
+   "brand": "Samsung",
+   "sym": "كود C-F0 في فرن سامسونج: مفيش تواصل بين البوردة الرئيسية والفرعية",
+   "cause": "مفيش اتصال بين البوردة الأم (Main PCB) والبوردة الفرعية (Sub PCB).",
+   "steps": [
+    "افصل فيش الفرن من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اقفل الفرن وافتحه تاني.",
+    "لو الكود فضل، افصل الكهربا ٣٠ ثانية أو أكتر وبعدها وصّلها.",
+    "لو رجع، كلّم خدمة سامسونج."
+   ],
+   "src": "Samsung (بريطانيا) — صفحة الدعم الرسمية: Check out the information codes on my oven",
+   "url": "https://www.samsung.com/uk/support/home-appliances/check-out-the-information-codes-on-my-oven/",
+   "level": "1 - الشركة المصنعة",
+   "id": "868b27464d"
+  },
+  {
+   "sec": "cooking",
+   "dev": "فرن",
+   "dev_en": "oven",
+   "brand": "Samsung",
+   "sym": "كود C-F2 في فرن سامسونج: مشكلة تواصل بين لوحة اللمس والبوردة",
+   "cause": "مشكلة تواصل مستمرة بين شريحة اللمس (Touch IC) والمايكوم الرئيسي أو الفرعي.",
+   "steps": [
+    "افصل فيش الفرن من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اقفل الفرن وافتحه تاني.",
+    "لو الكود فضل، افصل الكهربا ٣٠ ثانية أو أكتر وبعدها وصّلها.",
+    "لو رجع، كلّم خدمة سامسونج."
+   ],
+   "src": "Samsung (بريطانيا) — صفحة الدعم الرسمية: Check out the information codes on my oven",
+   "url": "https://www.samsung.com/uk/support/home-appliances/check-out-the-information-codes-on-my-oven/",
+   "level": "1 - الشركة المصنعة",
+   "id": "69c8014fbf"
+  },
+  {
+   "sec": "cooking",
+   "dev": "فرن",
+   "dev_en": "oven",
+   "brand": "Samsung",
+   "sym": "كود Pr E في فرن سامسونج: الفرن بيسخّن (طبيعي)",
+   "cause": "الكود معناه إن الفرن في مرحلة التسخين الأولى، وده مش عطل.",
+   "steps": [
+    "افصل فيش الفرن من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "سيب باب الفرن مقفول لحد ما الحرارة توصل للدرجة المطلوبة والكود يختفي."
+   ],
+   "src": "Samsung (بريطانيا) — صفحة الدعم الرسمية: Check out the information codes on my oven",
+   "url": "https://www.samsung.com/uk/support/home-appliances/check-out-the-information-codes-on-my-oven/",
+   "level": "1 - الشركة المصنعة",
+   "id": "76da7a28bb"
+  },
+  {
+   "sec": "cooking",
+   "dev": "فرن",
+   "dev_en": "oven",
+   "brand": "Samsung",
+   "sym": "علامة '----' على شاشة فرن سامسونج: إعداد حرارة مش مسموح",
+   "cause": "العلامة بتظهر لما تختار الشواية (Grill) وتحدّد حرارة بين ٥٠ و٢٥٠°م، أو تختار الطهي العادي وتحط حرارة شواية من ١ لـ٣ — الفرن بيطلب منك تظبّط الحرارة من جديد.",
+   "steps": [
+    "افصل فيش الفرن من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "ظبّط الحرارة من جديد على إعداد مناسب للوضع اللي اختارته.",
+    "اقفل الرسالة وابدأ الطهي."
+   ],
+   "src": "Samsung (بريطانيا) — صفحة الدعم الرسمية: Check out the information codes on my oven",
+   "url": "https://www.samsung.com/uk/support/home-appliances/check-out-the-information-codes-on-my-oven/",
+   "level": "1 - الشركة المصنعة",
+   "id": "c9f2cf7392"
   }
  ]
 }

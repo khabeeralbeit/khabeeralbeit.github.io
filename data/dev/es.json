@@ -17819,5 +17819,99 @@
    "Desconecta el horno de la corriente de 30 a 60 segundos, vuelve a conectarlo y mira si el código desaparece.",
    "Si el código sigue, pide la visita de un técnico autorizado; no abras el horno ni cambies piezas por tu cuenta."
   ]
+ },
+ "8262df45b2": {
+  "sym": "Código C-d0 en un horno Samsung: un botón presionado constantemente",
+  "cause": "El código aparece cuando se presiona y mantiene presionado un botón por un tiempo, o hay agua sobre o alrededor de los botones.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Limpia los botones con un paño húmedo y quita cualquier agua que haya sobre ellos o alrededor.",
+   "Apaga y vuelve a encender el horno."
+  ]
+ },
+ "bd2708f0c1": {
+  "sym": "Código S-01 en el horno Samsung: Bloqueo de seguridad debido a una operación prolongada",
+  "cause": "El horno continuó funcionando a la misma temperatura durante un período prolongado: por debajo de 105 °C durante 16 horas, de 105 a 240 °C durante 8 horas y de 245 °C y más durante 4 horas. Esto no es un mal funcionamiento.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague el horno y retire la comida.",
+   "Vuelva a encenderlo normalmente."
+  ]
+ },
+ "1fd10ec94d": {
+  "sym": "Coda dC y dE en un horno Samsung: El divisor no está en su lugar",
+  "cause": "El divisor está encendido y el horno está en modo de cocción doble (Cocción dual), o el divisor está instalado y el horno está en modo de cocción normal (Cocción única).",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "En modo Dual Cook: no quites el separador durante el cocinado.",
+   "En modo Single Cook: quita el separador.",
+   "Apaga y vuelve a encender el horno.",
+   "Si el código sigue, desconecta la corriente 30 segundos o más y vuelve a conectarlo."
+  ]
+ },
+ "6ff73b8072": {
+  "sym": "Código C-d1 en el horno Samsung: La cerradura de la puerta está defectuosa",
+  "cause": "La cerradura de la puerta del horno no funciona correctamente.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apaga y vuelve a encender el horno.",
+   "Si el código sigue, desconecta la corriente 30 segundos o más y vuelve a conectarlo."
+  ]
+ },
+ "8f21a1d42b": {
+  "sym": "Códigos C-20, C-21 y C-22 en el horno Samsung: Mal funcionamiento del sensor",
+  "cause": "Uno de los sensores (de temperatura) del horno no funciona correctamente.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apaga y vuelve a encender el horno.",
+   "Si el código sigue, desconecta la corriente 30 segundos o más y vuelve a conectarlo.",
+   "Si vuelve a salir, llama al servicio de Samsung."
+  ]
+ },
+ "6f24d25dfd": {
+  "sym": "Código C-F1 en el horno Samsung: mal funcionamiento en la lectura/escritura de la memoria (EEPROM)",
+  "cause": "Este código solo muestra el tiempo de lectura o escritura de la memoria electrónica (EEPROM).",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apaga y vuelve a encender el horno.",
+   "Si el código sigue, desconecta la corriente 30 segundos o más y vuelve a conectarlo."
+  ]
+ },
+ "868b27464d": {
+  "sym": "Código C-F0 en el horno Samsung: No hay comunicación entre la placa principal y la placa secundaria",
+  "cause": "No hay comunicación entre la PCB principal y la PCB secundaria.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apaga y vuelve a encender el horno.",
+   "Si el código sigue, desconecta la corriente 30 segundos o más y vuelve a conectarlo.",
+   "Si vuelve a salir, llama al servicio de Samsung."
+  ]
+ },
+ "69c8014fbf": {
+  "sym": "Código C-F2 en el horno Samsung: un problema de comunicación entre el panel táctil y la placa base",
+  "cause": "Un problema de comunicación persistente entre el chip táctil (Touch IC) y el micrófono principal o secundario.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apaga y vuelve a encender el horno.",
+   "Si el código sigue, desconecta la corriente 30 segundos o más y vuelve a conectarlo.",
+   "Si vuelve a salir, llama al servicio de Samsung."
+  ]
+ },
+ "76da7a28bb": {
+  "sym": "Código Pr E en un horno Samsung: El horno se está calentando (normalmente)",
+  "cause": "El código significa que el horno está en la primera etapa de calentamiento y esto no es un mal funcionamiento.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Deje la puerta del horno cerrada hasta que la temperatura alcance la temperatura deseada y el código desaparezca."
+  ]
+ },
+ "c9f2cf7392": {
+  "sym": "Signo '----' en la pantalla del horno Samsung: Ajuste de temperatura no permitido",
+  "cause": "El signo aparece cuando eliges el grill y configuras una temperatura entre 50 y 250°C, o eliges cocción normal y configuras la temperatura del grill de 1 a 3 - el horno te pide que configures la temperatura nuevamente.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Ajuste la temperatura nuevamente a una configuración apropiada para el modo que eligió.",
+   "Cierra el mensaje y comienza a cocinar."
+  ]
  }
 }

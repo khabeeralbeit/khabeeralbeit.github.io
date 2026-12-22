@@ -17821,5 +17821,99 @@
    "Fırını 30-60 saniye elektrikten ayırıp yeniden bağlayın ve kodun silinip silinmediğine bakın.",
    "Kod devam ederse yetkili teknisyen çağırın; fırını açmayın ve parça değiştirmeyin."
   ]
+ },
+ "8262df45b2": {
+  "sym": "Samsung fırında C-d0 kodu: sürekli basılan bir düğme",
+  "cause": "Bir düğme bir süre basılı tutulduğunda veya düğmelerin üzerinde veya çevresinde su olduğunda kod görünür.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Düğmeleri nemli bir bezle silin ve üzerlerindeki veya çevresindeki suyu alın.",
+   "Fırını kapatıp yeniden açın."
+  ]
+ },
+ "bd2708f0c1": {
+  "sym": "Samsung fırında Kod S-01: Uzun çalışma nedeniyle emniyet kilidi",
+  "cause": "Fırın uzun süre aynı sıcaklıkta çalışmaya devam etti: 16 saat boyunca 105°C'nin altında, 8 saat boyunca 105 ila 240°C arasında ve 4 saat boyunca 245°C ve üzerinde. Bu bir arıza değildir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Fırını kapatın ve yiyeceği çıkarın.",
+   "Normal şekilde tekrar açın."
+  ]
+ },
+ "1fd10ec94d": {
+  "sym": "Samsung fırında Coda dC ve dE: Bölücü yerinde değil",
+  "cause": "Bölücü açık ve fırın çift pişirme modunda (Dual Cook) veya bölücü takılı ve fırın normal pişirme modunda (Single Cook).",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Dual Cook modunda: pişirme sırasında ayırıcıyı çıkarmayın.",
+   "Single Cook modunda: ayırıcıyı çıkarın.",
+   "Fırını kapatıp yeniden açın.",
+   "Kod devam ederse elektriği 30 saniye veya daha fazla kesin, sonra yeniden bağlayın."
+  ]
+ },
+ "6ff73b8072": {
+  "sym": "Samsung fırında C-d1 kodu: Kapı kilidi arızalı",
+  "cause": "Fırın kapısı kilidi düzgün çalışmıyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Fırını kapatıp yeniden açın.",
+   "Kod devam ederse elektriği 30 saniye veya daha fazla kesin, sonra yeniden bağlayın."
+  ]
+ },
+ "8f21a1d42b": {
+  "sym": "Samsung fırında C-20, C-21 ve C-22 kodları: Sensör arızası",
+  "cause": "Fırının (sıcaklık) sensörlerinden biri arızalı.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Fırını kapatıp yeniden açın.",
+   "Kod devam ederse elektriği 30 saniye veya daha fazla kesin, sonra yeniden bağlayın.",
+   "Tekrar gelirse Samsung servisini arayın."
+  ]
+ },
+ "6f24d25dfd": {
+  "sym": "Samsung fırınındaki C-F1 kodu: hafızanın (EEPROM) okunması/yazılmasında arıza",
+  "cause": "Bu kod yalnızca elektronik hafızanın (EEPROM) okunması veya yazılması zamanını gösterir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Fırını kapatıp yeniden açın.",
+   "Kod devam ederse elektriği 30 saniye veya daha fazla kesin, sonra yeniden bağlayın."
+  ]
+ },
+ "868b27464d": {
+  "sym": "Samsung fırında C-F0 Kodu: Ana kart ile alt kart arasında iletişim yok",
+  "cause": "Ana PCB ile alt PCB arasında iletişim yok.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Fırını kapatıp yeniden açın.",
+   "Kod devam ederse elektriği 30 saniye veya daha fazla kesin, sonra yeniden bağlayın.",
+   "Tekrar gelirse Samsung servisini arayın."
+  ]
+ },
+ "69c8014fbf": {
+  "sym": "Samsung fırınında C-F2 Kodu: dokunmatik panel ile anakart arasında bir iletişim sorunu",
+  "cause": "Dokunmatik çip (Dokunmatik IC) ile ana veya alt mikrofon arasında kalıcı bir iletişim sorunu.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Fırını kapatıp yeniden açın.",
+   "Kod devam ederse elektriği 30 saniye veya daha fazla kesin, sonra yeniden bağlayın.",
+   "Tekrar gelirse Samsung servisini arayın."
+  ]
+ },
+ "76da7a28bb": {
+  "sym": "Samsung fırında Pr E kodu: Fırın ısınıyor (normalde)",
+  "cause": "Kod, fırının ilk ısıtma aşamasında olduğu anlamına gelir ve bu bir arıza değildir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Sıcaklık istenen sıcaklığa ulaşana ve kod kaybolana kadar fırın kapağını kapalı bırakın."
+  ]
+ },
+ "c9f2cf7392": {
+  "sym": "Samsung fırın ekranında '----' işareti: Sıcaklık ayarına izin verilmiyor",
+  "cause": "Izgarayı seçip sıcaklığı 50 ila 250°C arasında ayarladığınızda veya normal pişirmeyi seçip ızgara sıcaklığını 1'den 3'e ayarladığınızda bu işaret görünür - fırın sizden sıcaklığı tekrar ayarlamanızı ister.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Sıcaklığı tekrar seçtiğiniz moda uygun bir ayara ayarlayın.",
+   "Mesajı kapatın ve pişirmeye başlayın."
+  ]
  }
 }
