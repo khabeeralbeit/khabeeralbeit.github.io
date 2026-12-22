@@ -18152,5 +18152,73 @@
    "Filtreyi çıkarın ve yuvasına tam olarak yeniden takın.",
    "Mesaj devam ederse servis isteyin."
   ]
+ },
+ "77a448e98d": {
+  "sym": "Samsung mikrodalgasındaki C-10, C-11 ve C-12 kodları: Gaz/Easy/PH sensörü",
+  "cause": "Bu kod, Samsung tanımına göre Gas/Easy/PH sensöründe (gaz/ easy/PH sensörü) bir arıza olduğu anlamına gelir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Mikrodalga fırının fişini çekin veya devre kesiciyi kapatın, ardından tekrar açın.",
+   "Elektronik parçalara (ocaktaki tavadan veya dökülen sıvıdan) buhar veya nem girmişse, önce kurumasını bekleyin.",
+   "Bundan sonra kod tekrar gelirse Samsung'dan servis talebinde bulunun."
+  ]
+ },
+ "e51d3282bf": {
+  "sym": "Samsung mikrodalgasındaki C-70, C-71 ve C-72 kodları: Buhar sensörü",
+  "cause": "Kod, buhar sensöründe arıza olduğu anlamına gelir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Mikrodalga fırının fişini çekin veya devre kesiciyi kapatın, ardından tekrar açın.",
+   "Elektronik parçalara (ocaktaki tavadan veya dökülen sıvıdan) buhar veya nem girmişse, önce kurumasını bekleyin.",
+   "Bundan sonra kod tekrar gelirse Samsung'dan servis talebinde bulunun."
+  ]
+ },
+ "b057a53587": {
+  "sym": "Samsung mikrodalga fırınındaki E-01 Kodu: Açık hata",
+  "cause": "Samsung buna Open error diyor; sayfası daha fazla açıklamıyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Mikrodalga fırının fişini çekin veya devre kesiciyi kapatın, ardından tekrar açın.",
+   "Elektronik parçalara (ocaktaki tavadan veya dökülen sıvıdan) buhar veya nem girmişse, önce kurumasını bekleyin.",
+   "Bundan sonra kod tekrar gelirse Samsung'dan servis talebinde bulunun."
+  ]
+ },
+ "2fb6cd316d": {
+  "sym": "Samsung mikrodalgada E-02, E-03, E-04 ve E-05 kodları: İzin verilenden daha uzun pişirme süresi",
+  "cause": "Belirtilen pişirme süresi seçilen mod için izin verilen sınırı aşıyor: Mikrodalga için E-02, ızgara için E-03, konveksiyon için E-04, kombinasyon için E-05.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Pişirme süresini seçilen modda izin verilen maksimum süreye düşürün, daha uzun bir süreye ihtiyacınız varsa aşamalı olarak devam edin.",
+   "Kod uzun süre belirtilmeden görünüyorsa Samsung'tan bakım talebinde bulunun."
+  ]
+ },
+ "c060738869": {
+  "sym": "Samsung mikrodalgada Kod E-06: Salınımlı ısıtıcı",
+  "cause": "Salınımlı ısıtıcı arızası.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Mikrodalga fırının fişini çekin veya devre kesiciyi kapatın, ardından tekrar açın.",
+   "Elektronik parçalara (ocaktaki tavadan veya dökülen sıvıdan) buhar veya nem girmişse, önce kurumasını bekleyin.",
+   "Bundan sonra kod tekrar gelirse Samsung'dan servis talebinde bulunun."
+  ]
+ },
+ "cf5f9548bb": {
+  "sym": "Samsung mikrodalgasında E-11, E-12, E-13 ve E-14 kodları: Gaz sensörü",
+  "cause": "Gaz sensörü arızaları: E-11 sensör açık, E-12 sensör kapalı (kısa), E-13 T1 zaman sınırını aşıyor, E-14 yüksüz çalışıyor (kuru / yüksüz).",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Mikrodalgayı boş çalıştırmayın — boş tabak varsa çıkarın.",
+   "Gücün fişini çekin ve bir dakika sonra tekrar açın.",
+   "Kod geri dönerse Samsung'tan bakım talebinde bulunun."
+  ]
+ },
+ "bf980eb99f": {
+  "sym": "Samsung mikrodalgada E-23, E-25 ve E-26 kodları: Sıcaklık sensörü",
+  "cause": "Sıcaklık sensörü arızaları: E-23 T1 zaman sınırını aşıyor, E-25 mikrodalgada pişirme sırasında anormal sıcaklık, E-26 sıcaklık okuması AD değerini aşmıyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Bir dakikalığına gücü kesin ve tekrar açın.",
+   "Kod geri dönerse Samsung'tan bakım talebinde bulunun."
+  ]
  }
 }

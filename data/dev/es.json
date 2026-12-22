@@ -18150,5 +18150,73 @@
    "Saca el filtro y vuelve a colocarlo del todo en su alojamiento.",
    "Si el mensaje sigue, pide servicio técnico."
   ]
+ },
+ "77a448e98d": {
+  "sym": "Códigos C-10, C-11 y C-12 en el microondas Samsung: Sensor Gas/Easy/PH",
+  "cause": "El código significa un mal funcionamiento en el sensor Gas/Easy/PH (sensor gas/easy/PH), según la designación Samsung.",
+  "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe el microondas o apague el disyuntor y luego vuelva a encenderlo.",
+   "Si ha entrado vapor o humedad en los componentes electrónicos (de una sartén en la estufa o de líquido derramado), déjelos secar primero.",
+   "Si el código vuelve después de eso, solicite servicio a Samsung."
+  ]
+ },
+ "e51d3282bf": {
+  "sym": "Códigos C-70, C-71 y C-72 en el microondas Samsung: Sensor de vapor",
+  "cause": "El código significa un mal funcionamiento en el sensor de vapor.",
+  "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe el microondas o apague el disyuntor y luego vuelva a encenderlo.",
+   "Si ha entrado vapor o humedad en los componentes electrónicos (de una sartén en la estufa o de líquido derramado), déjelos secar primero.",
+   "Si el código vuelve después de eso, solicite servicio a Samsung."
+  ]
+ },
+ "b057a53587": {
+  "sym": "Código E-01 en el microondas Samsung: Error de apertura",
+  "cause": "Samsung lo llama Open error; su página no lo explica más.",
+  "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe el microondas o apague el disyuntor y luego vuelva a encenderlo.",
+   "Si ha entrado vapor o humedad en los componentes electrónicos (de una sartén en la estufa o de líquido derramado), déjelos secar primero.",
+   "Si el código vuelve después de eso, solicite servicio a Samsung."
+  ]
+ },
+ "2fb6cd316d": {
+  "sym": "Códigos E-02, E-03, E-04 y E-05 en el microondas Samsung: Tiempo de cocción mayor al permitido",
+  "cause": "El tiempo de cocción especificado excede el límite permitido para el modo seleccionado: E-02 para microondas, E-03 para grill, E-04 para convección, E-05 para combinación.",
+  "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Reduzca el tiempo de cocción al máximo permitido en el modo seleccionado y continúe por etapas si necesita más tiempo.",
+   "Si el código aparece sin especificarlo durante mucho tiempo, solicite mantenimiento a Samsung."
+  ]
+ },
+ "c060738869": {
+  "sym": "Código E-06 en microondas Samsung: Calentador oscilante",
+  "cause": "Mal funcionamiento del calentador oscilante.",
+  "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe el microondas o apague el disyuntor y luego vuelva a encenderlo.",
+   "Si ha entrado vapor o humedad en los componentes electrónicos (de una sartén en la estufa o de líquido derramado), déjelos secar primero.",
+   "Si el código vuelve después de eso, solicite servicio a Samsung."
+  ]
+ },
+ "cf5f9548bb": {
+  "sym": "Códigos E-11, E-12, E-13 y E-14 en el microondas Samsung: Sensor de gas",
+  "cause": "Mal funcionamiento del sensor de gas: E-11 el sensor está abierto, E-12 el sensor está cerrado (corto), E-13 excediendo el límite de tiempo T1, E-14 funcionando sin carga (seco / sin carga).",
+  "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "No ponga el microondas en marcha vacío: saque cualquier plato vacío.",
+   "Desenchufe la alimentación y vuelva a encenderla después de un minuto.",
+   "Si el código regresa, solicite mantenimiento a Samsung."
+  ]
+ },
+ "bf980eb99f": {
+  "sym": "Códigos E-23, E-25 y E-26 en el microondas Samsung: Sensor de temperatura",
+  "cause": "Mal funcionamiento del sensor de temperatura: E-23 excede el límite de tiempo T1, E-25 temperatura anormal al momento de cocinar en el microondas, E-26 la lectura de temperatura no excede el valor AD.",
+  "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe la alimentación por un minuto y enciéndala nuevamente.",
+   "Si el código regresa, solicite mantenimiento a Samsung."
+  ]
  }
 }

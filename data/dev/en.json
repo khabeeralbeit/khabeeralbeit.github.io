@@ -18152,5 +18152,73 @@
    "Take the filter out and refit it fully into its housing.",
    "If the message stays, request service."
   ]
+ },
+ "77a448e98d": {
+  "sym": "Codes C-10, C-11, and C-12 in the Samsung microwave: Gas/Easy/PH sensor",
+  "cause": "The code means a malfunction in the Gas/Easy/PH sensor (gas/easy/PH sensor), according to the Samsung designation.",
+  "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the microwave or turn off the circuit breaker, then turn it back on.",
+   "If there is steam or moisture that has entered the electronics (from a pan on the stove or spilled liquid), let it dry first.",
+   "If the code comes back after that, request service from Samsung."
+  ]
+ },
+ "e51d3282bf": {
+  "sym": "Codes C-70, C-71, and C-72 in the Samsung microwave: Steam sensor",
+  "cause": "The code means a malfunction in the steam sensor.",
+  "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the microwave or turn off the circuit breaker, then turn it back on.",
+   "If there is steam or moisture that has entered the electronics (from a pan on the stove or spilled liquid), let it dry first.",
+   "If the code comes back after that, request service from Samsung."
+  ]
+ },
+ "b057a53587": {
+  "sym": "Code E-01 in the Samsung microwave: Open error",
+  "cause": "Samsung calls it an Open error; its page does not explain it further.",
+  "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the microwave or turn off the circuit breaker, then turn it back on.",
+   "If there is steam or moisture that has entered the electronics (from a pan on the stove or spilled liquid), let it dry first.",
+   "If the code comes back after that, request service from Samsung."
+  ]
+ },
+ "2fb6cd316d": {
+  "sym": "Codes E-02, E-03, E-04 and E-05 in the Samsung microwave: Cooking time longer than allowed",
+  "cause": "The specified cooking time exceeds the allowed limit for the selected mode: E-02 for microwave, E-03 for grill, E-04 for convection, E-05 for combination.",
+  "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Reduce the cooking time to the maximum allowed in the selected mode, and continue in stages if you need a longer time.",
+   "If the code appears without specifying a long time, request maintenance from Samsung."
+  ]
+ },
+ "c060738869": {
+  "sym": "Code E-06 in Samsung microwave: Swing heater",
+  "cause": "Swing heater malfunction.",
+  "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the microwave or turn off the circuit breaker, then turn it back on.",
+   "If there is steam or moisture that has entered the electronics (from a pan on the stove or spilled liquid), let it dry first.",
+   "If the code comes back after that, request service from Samsung."
+  ]
+ },
+ "cf5f9548bb": {
+  "sym": "Codes E-11, E-12, E-13 and E-14 in the Samsung microwave: Gas sensor",
+  "cause": "Gas sensor malfunctions: E-11 the sensor is open, E-12 the sensor is closed (short), E-13 exceeding the time limit T1, E-14 running without load (dry up / no load).",
+  "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Do not run the microwave empty — take out any empty dish.",
+   "Unplug the power and turn it on again after a minute.",
+   "If the code returns, request maintenance from Samsung."
+  ]
+ },
+ "bf980eb99f": {
+  "sym": "Codes E-23, E-25 and E-26 in the Samsung microwave: Temperature sensor",
+  "cause": "Temperature sensor malfunctions: E-23 exceeding the time limit T1, E-25 abnormal temperature at the time of cooking in the microwave, E-26 the temperature reading does not exceed the AD value.",
+  "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the power for a minute and turn it on again.",
+   "If the code returns, request maintenance from Samsung."
+  ]
  }
 }
