@@ -59,7 +59,7 @@
     <a href="#/jobs" data-tab="jobs">شغل</a>
     <a href="#/comp" data-tab="comp">الضواغط</a>
     <a href="#/courses" data-tab="courses">كورسات</a>
-    <a href="/best/2027/">أفضل الأجهزة</a>
+    <a href="/best/2027/" id="navBest">أفضل الأجهزة</a>
   </nav>
   <div id="roleBar" class="rolebar"></div>
 </header>
@@ -141,6 +141,8 @@
   var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
+  var nav={'ar':'أفضل الأجهزة','en':'Best appliances','es':'Mejores aparatos','tr':'En iyi cihazlar','ur':'بہترین آلات','hi':'सबसे अच्छे उपकरण'};
+  var nb=document.getElementById('navBest'); if(nb&&nav[pick]) nb.textContent=nav[pick];
 })();</script>
 
 <main id="view"><div id="boot" aria-hidden="true"><p><span class="bl"></span><span class="bl"></span><span class="bl"></span></p></div></main>
