@@ -16607,5 +16607,63 @@
    "Diğer modellerde: BUZDOLABI ve Ekspres FRZ tuşlarına birlikte 3 saniye boyunca basın.",
    "Modun kilitlendiğini belirten bir onay sesi duyacaksınız ve ardından soğutma devam edecek."
   ]
+ },
+ "440fd42b8b": {
+  "sym": "Samsung buzdolabında AP kodu: Buzdolabı sıcak nokta modunda",
+  "cause": "Wi-Fi (SmartThings) kurulumu sırasında buzdolabı bu modda kalır. Bu bir arıza değildir ve kurulum bittiğinde veya zaman geçtiğinde kod kendi kendine gider.",
+  "steps": [
+   "SmartThings uygulamasında Wi-Fi kurulum adımlarını tamamlayın.",
+   "Ayarlama durursa bir süre bekleyin, kod kendiliğinden kaybolacaktır."
+  ]
+ },
+ "0726df34c0": {
+  "sym": "Samsung buzdolabında Kod 5E: Buz çözme sensörü arızası",
+  "cause": "Buzdolabının yan tarafındaki buz çözme sensörü arızalı ve evaporatörde buz birikebileceğinden buz çözme düzgün çalışmıyor.",
+  "steps": [
+   "Samsung bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+  ]
+ },
+ "9fde3421b5": {
+  "sym": "Samsung buzdolabında Kod 8E: Dondurucudaki buz yapıcı sensörü arızası",
+  "cause": "Dondurucudaki buz yapıcı sensörü bozuk ve buz yapımı etkilenebilir veya durabilir.",
+  "steps": [
+   "Samsung bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+  ]
+ },
+ "440d3110b6": {
+  "sym": "Samsung buzdolabında Kod 14E: Buz yapıcı sensörü arızalı",
+  "cause": "Buz yapıcı sensörü arızalı ve buz yapımı etkilenebilir.",
+  "steps": [
+   "Samsung bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+  ]
+ },
+ "518d222ad5": {
+  "sym": "Samsung buzdolabında Kod 33E: Buz borusu ısıtıcısının arızası",
+  "cause": "Boru donup buzu durdurabileceğinden buz borusu ısıtıcısı (borunun donmasını önleyen) arızalıdır.",
+  "steps": [
+   "Samsung bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+  ]
+ },
+ "ad55d0570e": {
+  "sym": "Samsung buzdolabında Kod 39E veya 39C: buz yapıcının işlevinde bir arıza",
+  "cause": "Buz yapıcının kendisinde tek bir sensörde değil, işlevinde bir arıza vardır.",
+  "steps": [
+   "Samsung bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+  ]
+ },
+ "83da3af9af": {
+  "sym": "Samsung buzdolabında 40E veya 40C kodu: Buz odası fanı arızalı",
+  "cause": "Buz odası fanı arızalı, dolayısıyla soğuk hava buz yapıcıya iyi ulaşmıyor.",
+  "steps": [
+   "Samsung bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+  ]
+ },
+ "9de5c37910": {
+  "sym": "Samsung buzdolabında Kod 84C: Kompresör kilitli",
+  "cause": "Kompresör kilitlendi — dahili koruma, genellikle elektrikle veya kompresörün kendisiyle ilgili bir sorundan sonra bağlantıyı kesti. Bu konumdayken buzdolabı soğumayacaktır.",
+  "steps": [
+   "Kodu kaydedin ve buzdolabı hiç soğutmuyorsa sürekli açıp kapatmaya çalışmayın.",
+   "Samsung bu kod için servis çağırmanızı istiyor; buzdolabını kendiniz sökmeyin."
+  ]
  }
 }

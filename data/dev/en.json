@@ -16607,5 +16607,63 @@
    "In other models: Press FRIDGE and Express FRZ together for 3 seconds.",
    "You will hear a confirmation sound that the mode has been locked, and then cooling will resume."
   ]
+ },
+ "440fd42b8b": {
+  "sym": "AP code in Samsung refrigerator: The refrigerator is in access point mode",
+  "cause": "The refrigerator remains in this mode while setting up Wi-Fi (SmartThings). It is not a malfunction, and the code goes on its own when the setup finishes or when time passes.",
+  "steps": [
+   "Complete the Wi-Fi setup steps in the SmartThings app.",
+   "If the setting stops, wait a while and the code will go away on its own."
+  ]
+ },
+ "0726df34c0": {
+  "sym": "Code 5E in the Samsung refrigerator: Defrost sensor malfunction",
+  "cause": "The defrost sensor in the side of the refrigerator is malfunctioning, and the defrost does not work properly, as ice can accumulate on the evaporator.",
+  "steps": [
+   "Samsung asks for service on this code — don't take the refrigerator apart yourself."
+  ]
+ },
+ "9fde3421b5": {
+  "sym": "Code 8E in the Samsung refrigerator: Malfunction of the ice maker sensor in the freezer",
+  "cause": "The ice maker sensor in the freezer is broken, and ice making may be affected or stopped.",
+  "steps": [
+   "Samsung asks for service on this code — don't take the refrigerator apart yourself."
+  ]
+ },
+ "440d3110b6": {
+  "sym": "Code 14E in a Samsung refrigerator: The ice maker sensor is faulty",
+  "cause": "The ice maker sensor is faulty, and ice making may be affected.",
+  "steps": [
+   "Samsung asks for service on this code — don't take the refrigerator apart yourself."
+  ]
+ },
+ "518d222ad5": {
+  "sym": "Code 33E in the Samsung refrigerator: Malfunction of the ice pipe heater",
+  "cause": "The ice pipe heater (which prevents the pipe from freezing) is malfunctioning, as the pipe may freeze and stop the ice.",
+  "steps": [
+   "Samsung asks for service on this code — don't take the refrigerator apart yourself."
+  ]
+ },
+ "ad55d0570e": {
+  "sym": "Code 39E or 39C in a Samsung refrigerator: a malfunction in the function of the ice maker",
+  "cause": "The ice maker itself has a malfunction in its function, not a single sensor.",
+  "steps": [
+   "Samsung asks for service on this code — don't take the refrigerator apart yourself."
+  ]
+ },
+ "83da3af9af": {
+  "sym": "Code 40E or 40C in a Samsung refrigerator: The ice room fan is faulty",
+  "cause": "The ice room fan is faulty, so the cold air does not reach the ice maker well.",
+  "steps": [
+   "Samsung asks for service on this code — don't take the refrigerator apart yourself."
+  ]
+ },
+ "9de5c37910": {
+  "sym": "Code 84C in a Samsung refrigerator: Compressor locked",
+  "cause": "The compressor is locked — the internal protection disconnected it, often after a problem with the electricity or with the compressor itself. The refrigerator will not cool while in this position.",
+  "steps": [
+   "Register the code, and if the refrigerator is not cooling at all, do not try to turn it on and off constantly.",
+   "Samsung asks for service on this code — don't take the refrigerator apart yourself."
+  ]
  }
 }

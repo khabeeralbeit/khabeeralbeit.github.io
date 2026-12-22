@@ -30837,6 +30837,128 @@
    "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
    "level": "1 - الشركة المصنعة",
    "id": "ff2249e432"
+  },
+  {
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "Samsung",
+   "sym": "كود AP في ثلاجة سامسونج: الثلاجة في وضع نقطة الاتصال",
+   "cause": "الثلاجة بتبقى في الوضع ده وقت إعداد الواي فاي (SmartThings). مش عطل، والكود بيروح لوحده لما الإعداد يخلص أو لما الوقت يعدّي.",
+   "steps": [
+    "كمّل خطوات إعداد الواي فاي في تطبيق SmartThings.",
+    "لو الإعداد اتوقف، استنى شوية والكود هيروح لوحده."
+   ],
+   "src": "Samsung (أمريكا) — صفحة الدعم الرسمية: Samsung refrigerator error codes",
+   "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007315/",
+   "level": "1 - الشركة المصنعة",
+   "id": "440fd42b8b"
+  },
+  {
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "Samsung",
+   "sym": "كود 5E في ثلاجة سامسونج: عطل حساس الإذابة",
+   "cause": "حساس الإذابة في ناحية الثلاجة فيه عطل، والإذابة مش بتشتغل صح فالتلج ممكن يتراكم على المبخر.",
+   "steps": [
+    "Samsung بتقول للكود ده: اطلب خدمة الصيانة — متحاولش تفك أجزاء الثلاجة بنفسك."
+   ],
+   "src": "Samsung (أمريكا) — صفحة الدعم الرسمية: Samsung refrigerator error codes",
+   "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007315/",
+   "level": "1 - الشركة المصنعة",
+   "id": "0726df34c0"
+  },
+  {
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "Samsung",
+   "sym": "كود 8E في ثلاجة سامسونج: عطل حساس صانع التلج في الفريزر",
+   "cause": "حساس صانع التلج في الفريزر بايظ، وصناعة التلج ممكن تتأثر أو تقف.",
+   "steps": [
+    "Samsung بتقول للكود ده: اطلب خدمة الصيانة — متحاولش تفك أجزاء الثلاجة بنفسك."
+   ],
+   "src": "Samsung (أمريكا) — صفحة الدعم الرسمية: Samsung refrigerator error codes",
+   "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007315/",
+   "level": "1 - الشركة المصنعة",
+   "id": "9fde3421b5"
+  },
+  {
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "Samsung",
+   "sym": "كود 14E في ثلاجة سامسونج: عطل حساس صانع التلج",
+   "cause": "حساس صانع التلج فيه عطل، وصناعة التلج ممكن تتأثر.",
+   "steps": [
+    "Samsung بتقول للكود ده: اطلب خدمة الصيانة — متحاولش تفك أجزاء الثلاجة بنفسك."
+   ],
+   "src": "Samsung (أمريكا) — صفحة الدعم الرسمية: Samsung refrigerator error codes",
+   "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007315/",
+   "level": "1 - الشركة المصنعة",
+   "id": "440d3110b6"
+  },
+  {
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "Samsung",
+   "sym": "كود 33E في ثلاجة سامسونج: عطل سخّان ماسورة التلج",
+   "cause": "سخّان ماسورة التلج (اللي بيمنع تجمّد الماسورة) فيه عطل، فالماسورة ممكن تتجمّد وتوقف التلج.",
+   "steps": [
+    "Samsung بتقول للكود ده: اطلب خدمة الصيانة — متحاولش تفك أجزاء الثلاجة بنفسك."
+   ],
+   "src": "Samsung (أمريكا) — صفحة الدعم الرسمية: Samsung refrigerator error codes",
+   "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007315/",
+   "level": "1 - الشركة المصنعة",
+   "id": "518d222ad5"
+  },
+  {
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "Samsung",
+   "sym": "كود 39E أو 39C في ثلاجة سامسونج: عطل في وظيفة صانع التلج",
+   "cause": "صانع التلج نفسه فيه عطل في وظيفته، مش حساس واحد.",
+   "steps": [
+    "Samsung بتقول للكود ده: اطلب خدمة الصيانة — متحاولش تفك أجزاء الثلاجة بنفسك."
+   ],
+   "src": "Samsung (أمريكا) — صفحة الدعم الرسمية: Samsung refrigerator error codes",
+   "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007315/",
+   "level": "1 - الشركة المصنعة",
+   "id": "ad55d0570e"
+  },
+  {
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "Samsung",
+   "sym": "كود 40E أو 40C في ثلاجة سامسونج: عطل مروحة غرفة التلج",
+   "cause": "مروحة غرفة التلج فيها عطل، فالهوا البارد مش بيوصل كويس لصانع التلج.",
+   "steps": [
+    "Samsung بتقول للكود ده: اطلب خدمة الصيانة — متحاولش تفك أجزاء الثلاجة بنفسك."
+   ],
+   "src": "Samsung (أمريكا) — صفحة الدعم الرسمية: Samsung refrigerator error codes",
+   "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007315/",
+   "level": "1 - الشركة المصنعة",
+   "id": "83da3af9af"
+  },
+  {
+   "sec": "home",
+   "dev": "ثلاجة",
+   "dev_en": "refrigerator",
+   "brand": "Samsung",
+   "sym": "كود 84C في ثلاجة سامسونج: قفل الكومبريسور",
+   "cause": "الكومبريسور مقفول — الحماية الداخلية فصلته، وغالبًا بعد مشكلة في الكهربا أو في الكومبريسور نفسه. الثلاجة مش هتبرّد وهو في الوضع ده.",
+   "steps": [
+    "سجّل الكود، ولو الثلاجة مش بتبرّد خالص متحاولش تشغّلها وتقفلها باستمرار.",
+    "Samsung بتقول للكود ده: اطلب خدمة الصيانة — متحاولش تفك أجزاء الثلاجة بنفسك."
+   ],
+   "src": "Samsung (أمريكا) — صفحة الدعم الرسمية: Samsung refrigerator error codes",
+   "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007315/",
+   "level": "1 - الشركة المصنعة",
+   "id": "9de5c37910"
   }
  ]
 }

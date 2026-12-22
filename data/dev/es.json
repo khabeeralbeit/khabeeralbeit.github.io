@@ -16605,5 +16605,63 @@
    "En otros modelos: Presione FRIDGE y Express FRZ juntos durante 3 segundos.",
    "Escuchará un sonido de confirmación de que el modo se ha bloqueado y luego se reanudará el enfriamiento."
   ]
+ },
+ "440fd42b8b": {
+  "sym": "Código AP en el refrigerador Samsung: El refrigerador está en modo de punto de acceso",
+  "cause": "El refrigerador permanece en este modo mientras configura Wi-Fi (SmartThings). No es un mal funcionamiento y el código continúa solo cuando finaliza la configuración o cuando pasa el tiempo.",
+  "steps": [
+   "Complete los pasos de configuración de Wi-Fi en la aplicación SmartThings.",
+   "Si la configuración se detiene, espere un momento y el código desaparecerá por sí solo."
+  ]
+ },
+ "0726df34c0": {
+  "sym": "Código 5E en el refrigerador Samsung: Mal funcionamiento del sensor de descongelación",
+  "cause": "El sensor de descongelación en el costado del refrigerador no funciona correctamente y el descongelamiento no funciona correctamente, ya que se puede acumular hielo en el evaporador.",
+  "steps": [
+   "Samsung pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+  ]
+ },
+ "9fde3421b5": {
+  "sym": "Código 8E en el refrigerador Samsung: Mal funcionamiento del sensor de la fábrica de hielo en el congelador",
+  "cause": "El sensor de la fábrica de hielo en el congelador está roto y la producción de hielo puede verse afectada o detenerse.",
+  "steps": [
+   "Samsung pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+  ]
+ },
+ "440d3110b6": {
+  "sym": "Código 14E en un refrigerador Samsung: el sensor de la fábrica de hielo está defectuoso",
+  "cause": "El sensor de la fábrica de hielo está defectuoso y la fabricación de hielo puede verse afectada.",
+  "steps": [
+   "Samsung pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+  ]
+ },
+ "518d222ad5": {
+  "sym": "Código 33E en el refrigerador Samsung: Mal funcionamiento del calentador del tubo de hielo",
+  "cause": "El calentador del tubo de hielo (que evita que el tubo se congele) no funciona correctamente, ya que el tubo puede congelarse y detener el hielo.",
+  "steps": [
+   "Samsung pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+  ]
+ },
+ "ad55d0570e": {
+  "sym": "Código 39E o 39C en un frigorífico Samsung: un mal funcionamiento en el funcionamiento de la máquina de hielo",
+  "cause": "La propia máquina de hielo tiene un mal funcionamiento en su funcionamiento, ni un solo sensor.",
+  "steps": [
+   "Samsung pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+  ]
+ },
+ "83da3af9af": {
+  "sym": "Código 40E o 40C en un frigorífico Samsung: El ventilador de la sala de hielo está defectuoso",
+  "cause": "El ventilador de la sala de hielo está defectuoso, por lo que el aire frío no llega bien a la fábrica de hielo.",
+  "steps": [
+   "Samsung pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+  ]
+ },
+ "9de5c37910": {
+  "sym": "Código 84C en un refrigerador Samsung: Compresor bloqueado",
+  "cause": "El compresor está bloqueado: la protección interna lo desconectó, a menudo después de un problema con la electricidad o con el propio compresor. El refrigerador no enfriará mientras esté en esta posición.",
+  "steps": [
+   "Registre el código y, si el frigorífico no enfría en absoluto, no intente encenderlo y apagarlo constantemente.",
+   "Samsung pide servicio técnico para este código: no desmonte el refrigerador usted mismo."
+  ]
  }
 }
