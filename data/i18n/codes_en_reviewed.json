@@ -1310,6 +1310,181 @@
    "m": "The lid is open, or the machine is not level.",
    "k": "The door or lid is not shut all the way or clothes are caught in it, or the lock or door switch has failed.",
    "f": "Shut the door firmly until you hear the click and take any clothes out of the seal; if the code returns with the door shut, the lock or the switch needs replacing."
+  },
+  "Toshiba|غسالة ملابس|E3": {
+   "m": "An alarm that the lid is not shut before washing and spinning.",
+   "k": "The lid is open.",
+   "f": "Close the lid."
+  },
+  "Toshiba|ثلاجة|E3": {
+   "m": "Fault in the variable temperature compartment sensor.",
+   "k": "The sensor or its connection.",
+   "f": "Needs service."
+  },
+  "Toshiba|غسالة أطباق|E3": {
+   "m": "Abnormal heating.",
+   "k": "The heating element or the thermistor is in an abnormal state.",
+   "f": "Unplug it from the socket straight away and call a technician."
+  },
+  "Sharp|غسالة ملابس|E3": {
+   "m": "The spin is unbalanced.",
+   "k": "The clothes have gathered on one side.",
+   "f": "Open the lid, spread the clothes evenly, close the lid and clear the alarm."
+  },
+  "Sharp|ثلاجة|E3": {
+   "m": "Freezer defrost temperature sensor fault.",
+   "k": "The sensor or how it is fitted.",
+   "f": "A technician measures and replaces the sensor."
+  },
+  "Carrier|تكييف|E3": {
+   "m": "The indoor fan speed is outside its normal range.",
+   "k": "The motor, the fan blade, or the board.",
+   "f": "The motor and the blade need checking."
+  },
+  "Gree|تكييف|E3": {
+   "m": "Low pressure protection, from low refrigerant or a blockage.",
+   "k": "A gas leak or a blockage in the circuit.",
+   "f": "Technician job: find and fix the leak, then recharge."
+  },
+  "Daikin|تكييف|E3": {
+   "m": "The high pressure switch (HPS) has tripped.",
+   "k": "High pressure.",
+   "f": "Check the condenser, the airflow and the pressure."
+  },
+  "Electrolux|غسالة أطباق|E3": {
+   "m": "The machine is not reaching the required temperature.",
+   "k": "A fault in the heating element.",
+   "f": "Call service."
+  },
+  "Arçelik|ثلاجة|E3": {
+   "m": "Fridge air sensor (FF Air Sensor) fault.",
+   "k": "The sensor or its connection.",
+   "f": "The sensor needs checking. The compressor runs for 35 minutes and stops for 25."
+  },
+  "Hisense|مجفف ملابس|E3": {
+   "m": "Pump fault.",
+   "k": "The condensate drain pump or its circuit.",
+   "f": "Call authorised service; the pump and the drain path need checking."
+  },
+  "GE Appliances|مجفف ملابس|E3": {
+   "m": "A short in the inlet air temperature sensor circuit.",
+   "k": "The inlet thermistor circuit.",
+   "f": "Check the inlet thermistor and replace it if the test confirms the fault."
+  },
+  "ASKO|مجفف ملابس|E3": {
+   "m": "Condensation water pump fault.",
+   "k": "The dryer is not moving the condensation water to the tank properly.",
+   "f": "Note the code and call the service centre."
+  },
+  "Godrej|تكييف|E3": {
+   "m": "Fault in the indoor coil or its sensor.",
+   "k": "The service manual gives the fault description only, with no specific cause.",
+   "f": "Check the indoor coil sensor and the lead."
+  },
+  "White Whale|غسالة ملابس|E3": {
+   "m": "A problem with the drum turning.",
+   "k": "The belt is broken or loose, the motor is weak, or the speed sensor (tacho) is not reading.",
+   "f": "Check the belt first, and if it is fine, listen to the motor. A tacho or motor fault needs a technician."
+  },
+  "Godrej|غسالة ملابس|E3": {
+   "m": "The lid was opened during the spin.",
+   "k": "The lid is open, or the lid switch has failed.",
+   "f": "Close the lid and take the clothes off the edge; if the code stays, the switch has failed."
+  },
+  "Dawlance|غسالة ملابس|E3": {
+   "m": "The drum does not spin, or the spin is very weak.",
+   "k": "A loose or broken belt, or a problem with the motor drive.",
+   "f": "Check the belt first, and if it is fine, it is the drive or the motor."
+  },
+  "Lloyd|غسالة ملابس|E3": {
+   "m": "The lid is open, on a semi-automatic machine.",
+   "k": "The lid is not shut.",
+   "f": "Close the lid and start again."
+  },
+  "Voltas Beko|غسالة ملابس|E3": {
+   "m": "The heater relay is stuck and the heater is on when it should be off.",
+   "k": "The relay has welded closed on the board, which is an overheating risk.",
+   "f": "Unplug it straight away and do not run the machine until a technician has checked it."
+  },
+  "Videocon|غسالة ملابس|E3": {
+   "m": "The door or lid is not shut.",
+   "k": "The door is open, or the switch has failed.",
+   "f": "Shut the door properly; if the code returns, it is the switch."
+  },
+  "Onida|غسالة ملابس|E3": {
+   "m": "The machine is not draining.",
+   "k": "The pump filter is blocked or the hose is kinked.",
+   "f": "Clean the filter and check the hose."
+  },
+  "ASKO|غسالة ملابس|E3": {
+   "m": "Water fill error.",
+   "k": "The tap is not fully open, the water pressure is low, the inlet hose is kinked, the valve filter is blocked, or the inlet valve has failed.",
+   "f": "Open the tap fully, straighten the hose, clean the mesh filter at the valve inlet, and if water is arriving and the code stays, it is the valve or the level sensor."
+  },
+  "Danby|غسالة ملابس|E3": {
+   "m": "Lid open on the portable machine.",
+   "k": "The door or lid is not shut all the way or clothes are caught in it, or the lock or door switch has failed.",
+   "f": "Shut the door firmly until you hear the click and take any clothes out of the seal; if the code returns with the door shut, the lock or the switch needs replacing."
+  },
+  "Frigidaire|غسالة ملابس|E3": {
+   "m": "Lid open, or a lid lock failure, on a top-load model.",
+   "k": "The door or lid is not shut all the way or clothes are caught in it, or the lock or door switch has failed.",
+   "f": "Shut the door firmly until you hear the click and take any clothes out of the seal; if the code returns with the door shut, the lock or the switch needs replacing."
+  },
+  "Hisense|غسالة ملابس|E3": {
+   "m": "Drain error: the machine did not empty the water in the expected time.",
+   "k": "The pump filter is blocked, the drain hose is kinked or too high, or the pump is weak or has failed.",
+   "f": "Unplug the machine, open the pump filter and clean it, check the hose and its height, and if the pump runs without draining anything, it is the impeller or the pump."
+  },
+  "Hitachi|غسالة ملابس|E3": {
+   "m": "Drain error: the machine did not empty the water in the expected time.",
+   "k": "The pump filter is blocked, the drain hose is kinked or too high, or the pump is weak or has failed.",
+   "f": "Unplug the machine, open the pump filter and clean it, check the hose and its height, and if the pump runs without draining anything, it is the impeller or the pump."
+  },
+  "Magic Chef|غسالة ملابس|E3": {
+   "m": "Out of balance three times, on a portable machine.",
+   "k": "The clothes have gathered on one side, the load is too big, or the machine is not level.",
+   "f": "Spread the clothes, reduce the load, level the machine's feet with a spirit level, and try the spin again."
+  },
+  "Grundig|ثلاجة|E3": {
+   "m": "The fridge compartment air sensor is not working, so the fridge temperature is no longer controlled.",
+   "k": "The sensor, its connection, or the air duct it reads from is blocked.",
+   "f": "A technician measures the sensor and replaces it. The user checks that no food is blocking the air vents inside the fridge."
+  },
+  "Blomberg|ثلاجة|E3": {
+   "m": "The fridge compartment air sensor is not working, so the fridge temperature is no longer controlled.",
+   "k": "The sensor, its connection, or the air duct it reads from is blocked.",
+   "f": "A technician measures the sensor and replaces it. The user checks that no food is blocking the air vents inside the fridge."
+  },
+  "Altus|ثلاجة|E3": {
+   "m": "The fridge compartment air sensor is not working, so the fridge temperature is no longer controlled.",
+   "k": "The sensor, its connection, or the air duct it reads from is blocked.",
+   "f": "A technician measures the sensor and replaces it. The user checks that no food is blocking the air vents inside the fridge."
+  },
+  "Frigidaire|ثلاجة|E3": {
+   "m": "Freezer defrost temperature sensor fault.",
+   "k": "The defrost sensor, ice stuck to it, or its plug.",
+   "f": "A technician defrosts it, measures the sensor once it has thawed, and replaces it if it is out of specification."
+  },
+  "Hisense|غسالة أطباق|E3": {
+   "m": "Water draining problem.",
+   "k": "The drain hose is kinked or blocked, the sump filter is blocked, or the drain pump has failed.",
+   "f": "Clean the filters, set the drain hose right and check the pump; if the code stays, it needs service."
+  },
+  "Gorenje|غسالة أطباق|E3": {
+   "m": "Water heating fault: the water does not heat, or the temperature is wrong.",
+   "k": "The heater or the heating circuit.",
+   "f": "Run the programme again; if the code returns, Gorenje service is needed."
+  },
+  "Mitsubishi Electric|تكييف|E3": {
+   "m": "Transmission error from the remote to the unit.",
+   "k": "The remote, or the signal path.",
+   "f": "The user tries a known-good remote. If the code stays, a technician checks the unit's receiver."
+  },
+  "Fujitsu|تكييف|E3": {
+   "m": "The return air temperature sensor is shorted.",
+   "k": "The sensor or its wire.",
+   "f": "Technician job: measure and replace the sensor."
   }
  }
 }
