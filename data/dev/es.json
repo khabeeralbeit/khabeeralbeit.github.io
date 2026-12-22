@@ -17744,5 +17744,51 @@
    "Vacíe el tanque de jabón y lávelo, luego llénelo con agua hasta la línea Max.",
    "Active la función Limpieza de boquillas desde el menú (puede limpiar un tanque o ambos); consulte el manual de su dispositivo para conocer los pasos exactos."
   ]
+ },
+ "8fa7dffcfa": {
+  "sym": "Código dET en lavadora Whirlpool: No se reconoce el cajón de jabón",
+  "cause": "La lavadora no encuentra el cartucho de jabón en el cajón. Este código es sólo para modelos específicos.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Asegúrese de que el cartucho de jabón esté instalado correctamente y que el cajón del jabón esté completamente cerrado.",
+   "Si solo usas una dosis de jabón para un lavado, ignora el mensaje."
+  ]
+ },
+ "be58560277": {
+  "sym": "Código int en lavadora Whirlpool: El ciclo se detuvo o se canceló",
+  "cause": "El ciclo se canceló o se detuvo, y la lavadora puede tardar de 20 a 30 minutos en dejar de girar y escurrir, y el código seguirá apareciendo en este momento.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Presione Pausa o Cancelar dos veces y luego el botón de Encendido una vez.",
+   "Si el código aún aparece, desenchufe la lavadora durante 5 minutos y luego vuelva a enchufarla."
+  ]
+ },
+ "c070748ae9": {
+  "sym": "Código rL o F34 en la lavadora Whirlpool: daño en el interior del tambor durante el ciclo de limpieza de la lavadora",
+  "cause": "La lavadora encuentra algo dentro del tambor durante el ciclo de Limpieza de Lavadora.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Saca cualquier prenda u objeto del tambor.",
+   "Ejecute el ciclo Limpiar lavadora desde el principio."
+  ]
+ },
+ "1b8385d798": {
+  "sym": "Código F8 E2 en lavadora Whirlpool: Un problema con el sistema de jabón",
+  "cause": "El sistema dispensador de jabón tiene un problema; este código se encuentra en ciertos modelos.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Asegúrese de que el cajón o el cartucho de jabón no esté obstruido con residuos de jabón endurecido.",
+   "Limpie la bandeja y el cartucho y vuelva a intentarlo."
+  ]
+ },
+ "d84cabb0d1": {
+  "sym": "Otro código F#E# en la lavadora Whirlpool (no mencionado)",
+  "cause": "Cualquier código de la familia F#E# que no sea uno de los códigos escritos anteriormente significa otro mal funcionamiento que no está especificado en la página de la empresa.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe la lavadora durante 5 minutos y luego vuelva a enchufarla.",
+   "Seleccione el programa desde el principio y haga clic en Iniciar.",
+   "Si el código vuelve a aparecer, solicite mantenimiento a Whirlpool para que un técnico calificado diagnostique la lavadora."
+  ]
  }
 }

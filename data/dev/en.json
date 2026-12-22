@@ -17746,5 +17746,51 @@
    "Empty the soap tank and wash it, then fill it with water up to the Max line.",
    "Activate the Nozzle Clean function from the menu (you can clean one tank or both) — check your device’s manual for the exact steps."
   ]
+ },
+ "8fa7dffcfa": {
+  "sym": "dET code in Whirlpool washing machine: The soap drawer is not recognized",
+  "cause": "The washing machine does not find the soap cartridge in the drawer. This code is for specific models only.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Make sure that the soap cartridge is installed correctly and that the soap drawer is closed all the way.",
+   "If you only use one dose of soap for one wash, ignore the message."
+  ]
+ },
+ "be58560277": {
+  "sym": "Int code in Whirlpool washing machine: The cycle has stopped or been canceled",
+  "cause": "The cycle has been canceled or stopped, and the washing machine may take from 20 to 30 minutes until it stops spinning and draining, and the code will still appear at this time.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Press Pause or Cancel twice, then the Power button once.",
+   "If the code still appears, unplug the washing machine for 5 minutes and then plug it back in."
+  ]
+ },
+ "c070748ae9": {
+  "sym": "Code rL or F34 in the Whirlpool washing machine: damage to the inside of the drum during the cleaning cycle of the washing machine",
+  "cause": "The washing machine finds something inside the drum during the Clean Washer cycle.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Remove any clothes or items from the drum.",
+   "Run the Clean Washer cycle from the beginning."
+  ]
+ },
+ "1b8385d798": {
+  "sym": "Code F8 E2 in Whirlpool washing machine: A problem with the soap system",
+  "cause": "The soap dispensing system has a problem — this code is in certain models.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Make sure that the soap drawer or cartridge is not clogged with hardened soap residue.",
+   "Clean the tray and cartridge and try again."
+  ]
+ },
+ "d84cabb0d1": {
+  "sym": "Another F#E# code in the Whirlpool washing machine (not mentioned)",
+  "cause": "Any code from the F#E# family that is not one of the codes written above means another malfunction that is not specified on the company’s page.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the washing machine for 5 minutes, then plug it back in.",
+   "Select the program from the beginning and click Start.",
+   "If the code comes back, request maintenance from Whirlpool to have a qualified technician diagnose the washing machine."
+  ]
  }
 }

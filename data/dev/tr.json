@@ -17746,5 +17746,51 @@
    "Sabun haznesini boşaltıp yıkayın, ardından Max çizgisine kadar suyla doldurun.",
    "Menüden Nozul Temizleme fonksiyonunu etkinleştirin (bir tankı veya her ikisini birden temizleyebilirsiniz) — tam adımlar için cihazınızın kılavuzuna bakın."
   ]
+ },
+ "8fa7dffcfa": {
+  "sym": "Whirlpool çamaşır makinesinde dET kodu: Sabun çekmecesi tanınmıyor",
+  "cause": "Çamaşır makinesi çekmecedeki sabun kartuşunu bulamıyor. Bu kod yalnızca belirli modeller içindir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Sabun kartuşunun doğru takıldığından ve sabun çekmecesinin tamamen kapalı olduğundan emin olun.",
+   "Bir yıkamada yalnızca tek doz sabun kullanıyorsanız mesajı dikkate almayın."
+  ]
+ },
+ "be58560277": {
+  "sym": "Whirlpool çamaşır makinesindeki Int kodu: Döngü durduruldu veya iptal edildi",
+  "cause": "Döngü iptal edildi veya durduruldu ve çamaşır makinesinin sıkma ve boşaltmayı durdurması 20 ila 30 dakika sürebilir ve kod bu sırada görünmeye devam edecektir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Duraklat veya İptal'e iki kez basın, ardından Güç düğmesine bir kez basın.",
+   "Kod hala görünüyorsa, çamaşır makinesinin fişini 5 dakikalığına prizden çekin ve ardından tekrar takın."
+  ]
+ },
+ "c070748ae9": {
+  "sym": "Whirlpool çamaşır makinesinde rL veya F34 kodu: çamaşır makinesinin temizleme döngüsü sırasında tamburun iç kısmında hasar",
+  "cause": "Çamaşır makinesi, Temiz Yıkayıcı döngüsü sırasında tamburun içinde bir şey buluyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Tamburdaki çamaşırları veya nesneleri çıkarın.",
+   "Temiz Yıkama programını baştan çalıştırın."
+  ]
+ },
+ "1b8385d798": {
+  "sym": "Whirlpool çamaşır makinesinde F8 E2 Kodu: Sabun sisteminde sorun var",
+  "cause": "Sabun dağıtım sisteminde sorun var — bu kod bazı modellerde var.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Sabun çekmecesinin veya kartuşunun sertleşmiş sabun artıklarıyla tıkanmadığından emin olun.",
+   "Tepsiyi ve kartuşu temizleyip tekrar deneyin."
+  ]
+ },
+ "d84cabb0d1": {
+  "sym": "Whirlpool çamaşır makinesinde başka bir F#E# kodu (belirtilmiyor)",
+  "cause": "Yukarıda yazılan kodlardan olmayan F#E# ailesinden herhangi bir kod, firmanın sayfasında belirtilmeyen başka bir arıza anlamına gelir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çamaşır makinesinin fişini 5 dakika prizden çekin ve tekrar takın.",
+   "Programı baştan seçin ve Başlat'a tıklayın.",
+   "Kod geri gelirse, çamaşır makinesinin kalifiye bir teknisyen tarafından teşhis edilmesi için Whirlpool'dan bakım talebinde bulunun."
+  ]
  }
 }

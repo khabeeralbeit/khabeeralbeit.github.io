@@ -32944,6 +32944,92 @@
    "url": "https://www.lg.com/us/support/help-library/lg-front-load-washer-error-code-list--20155069413456",
    "level": "1 - الشركة المصنعة",
    "id": "79f3617b06"
+  },
+  {
+   "sec": "garment",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Whirlpool",
+   "sym": "كود dET في غسالة ويرلبول: درج الصابون مش متعرّف عليه",
+   "cause": "الغسالة مش لاقية خرطوشة الصابون في الدرج. الكود ده في موديلات معيّنة بس.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اتأكد إن خرطوشة الصابون مركّبة صح وإن درج الصابون مقفول للآخر.",
+    "لو بتستعمل جرعة صابون للغسلة الواحدة بس، تجاهل الرسالة."
+   ],
+   "src": "Whirlpool (أمريكا) — صفحة الدعم الرسمية: Error Codes in Front Load Washers",
+   "url": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+   "level": "1 - الشركة المصنعة",
+   "id": "8fa7dffcfa"
+  },
+  {
+   "sec": "garment",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Whirlpool",
+   "sym": "كود Int في غسالة ويرلبول: الدورة اتوقفت أو اتلغت",
+   "cause": "الدورة اتلغت أو اتوقفت، والغسالة ممكن تاخد من ٢٠ لـ٣٠ دقيقة لحد ما تبطّل تعصر وتصرّف، والكود بيفضل ظاهر في الوقت ده.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "دوس Pause أو Cancel مرتين، وبعدها زرار Power مرة.",
+    "لو الكود فضل ظاهر، افصل الغسالة من الكهربا ٥ دقايق وبعدها وصّلها تاني."
+   ],
+   "src": "Whirlpool (أمريكا) — صفحة الدعم الرسمية: Error Codes in Front Load Washers",
+   "url": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+   "level": "1 - الشركة المصنعة",
+   "id": "be58560277"
+  },
+  {
+   "sec": "garment",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Whirlpool",
+   "sym": "كود rL أو F34 في غسالة ويرلبول: هدوم جوه الحلة في دورة تنظيف الغسالة",
+   "cause": "الغسالة لقت حاجة جوه الحلة وقت دورة Clean Washer.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اطلع أي هدوم أو حاجة من الحلة.",
+    "شغّل دورة تنظيف الغسالة (Clean Washer) من الأول."
+   ],
+   "src": "Whirlpool (أمريكا) — صفحة الدعم الرسمية: Error Codes in Front Load Washers",
+   "url": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+   "level": "1 - الشركة المصنعة",
+   "id": "c070748ae9"
+  },
+  {
+   "sec": "garment",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Whirlpool",
+   "sym": "كود F8 E2 في غسالة ويرلبول: مشكلة في نظام الصابون",
+   "cause": "نظام توزيع الصابون فيه مشكلة — الكود ده في موديلات معيّنة.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "اتأكد إن درج الصابون أو الخرطوشة مش مسدودة ببقايا صابون متحجّر.",
+    "نضّف الدرج والخرطوشة وجرّب تاني."
+   ],
+   "src": "Whirlpool (أمريكا) — صفحة الدعم الرسمية: Error Codes in Front Load Washers",
+   "url": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+   "level": "1 - الشركة المصنعة",
+   "id": "1b8385d798"
+  },
+  {
+   "sec": "garment",
+   "dev": "غسالة",
+   "dev_en": "washing machine",
+   "brand": "Whirlpool",
+   "sym": "كود F# E# تاني في غسالة ويرلبول (غير المذكورين)",
+   "cause": "أي كود من عيلة F# E# مش من الأكواد المكتوبة فوق معناه عطل تاني مش محدّد في صفحة الشركة.",
+   "steps": [
+    "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+    "افصل الغسالة من الكهربا ٥ دقايق وبعدها وصّلها تاني.",
+    "اختار البرنامج من الأول ودوس Start.",
+    "لو الكود رجع، اطلب صيانة من ويرلبول عشان فني مؤهّل يشخّص الغسالة."
+   ],
+   "src": "Whirlpool (أمريكا) — صفحة الدعم الرسمية: Error Codes in Front Load Washers",
+   "url": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+   "level": "1 - الشركة المصنعة",
+   "id": "d84cabb0d1"
   }
  ]
 }
