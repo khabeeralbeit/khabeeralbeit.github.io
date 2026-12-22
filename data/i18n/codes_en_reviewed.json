@@ -1485,6 +1485,181 @@
    "m": "The return air temperature sensor is shorted.",
    "k": "The sensor or its wire.",
    "f": "Technician job: measure and replace the sensor."
+  },
+  "Ballu|تكييف|E3": {
+   "m": "The evaporator temperature sensor is open or shorted.",
+   "k": "The T2 sensor or its line.",
+   "f": "A technician measures and replaces the sensor."
+  },
+  "Hisense|ثلاجة|E3": {
+   "m": "The evaporator (defrost) sensor has failed, so ice builds up and cooling drops.",
+   "k": "The sensor or how it is fitted on the evaporator.",
+   "f": "A technician measures and replaces the sensor. The user can defrost by hand in the meantime."
+  },
+  "Hisense|تكييف|E3": {
+   "m": "On older models: the outdoor coil sensor.",
+   "k": "The sensor or its lead.",
+   "f": "A technician measures and replaces the sensor."
+  },
+  "TCL|ثلاجة|E3": {
+   "m": "Overcurrent protection.",
+   "k": "A high load, the compressor, or the supply circuit.",
+   "f": "Technician job: measure the current and check the compressor."
+  },
+  "Teka|غسالة أطباق|E3": {
+   "m": "Water heating fault: the water does not heat, or the heating readings are wrong.",
+   "k": "The heater or the heating circuit.",
+   "f": "Run the programme again; if the code returns, Teka service is needed."
+  },
+  "Smeg|غسالة أطباق|E3": {
+   "m": "Water heating fault: the water does not heat, or the heating readings are wrong.",
+   "k": "The heater or the heating circuit.",
+   "f": "Run the programme again; if the code returns, Smeg service is needed."
+  },
+  "Blue Star|تكييف|E3": {
+   "m": "Low pressure (LP).",
+   "k": "Low refrigerant, or a blockage.",
+   "f": "Technician job: find the leak and measure the pressure."
+  },
+  "York|تكييف|E3": {
+   "m": "Indoor unit fan speed fault.",
+   "k": "The motor, the speed sensor, or the board.",
+   "f": "Technician job: the fan needs checking."
+  },
+  "Orient|تكييف|E3": {
+   "m": "The indoor coil (evaporator) sensor is faulty.",
+   "k": "The sensor or its lead.",
+   "f": "The sensor and its lead need checking."
+  },
+  "PEL|تكييف|E3": {
+   "m": "The indoor coil sensor is faulty.",
+   "k": "The sensor or the lead.",
+   "f": "The sensor and the lead need checking."
+  },
+  "Tornado|غسالة ملابس|E5": {
+   "m": "Water fill failure: filling did not finish within 20 minutes.",
+   "k": "The inlet hose is not connected or the tap is closed, the hose or tap is frozen, the water is off, the tap filter is blocked, the taps are crossed, or the pressure is low.",
+   "f": "Check that the hose is connected and the tap is open, thaw anything frozen, check the tap filter, make sure hot and cold are not crossed, check the pressure, then press Start/Pause."
+  },
+  "White Point|غسالة ملابس|E5": {
+   "m": "The door was opened with the child lock on.",
+   "k": "The child lock is on.",
+   "f": "Turn the child lock off, then open the door."
+  },
+  "Fresh|غسالة ملابس|E5": {
+   "m": "Too much water in the drum.",
+   "k": "The inlet valve is not closing fully so water keeps coming in, or the level sensor is reading higher than the truth.",
+   "f": "Close the tap after the cycle and see whether the water rises by itself. If it does, the valve has failed; if it does not, the level sensor needs calibrating or replacing."
+  },
+  "Fresh|تكييف|E5": {
+   "m": "The overcurrent protection fuse has failed.",
+   "k": "High current, or a short in the supply circuit.",
+   "f": "Check the fuse and the supply circuit; do not replace the fuse before you know what caused the short."
+  },
+  "Elba|غسالة ملابس|E5": {
+   "m": "A supply voltage problem, which conflicts with the programme.",
+   "k": "The supply voltage.",
+   "f": "Measure the voltage."
+  },
+  "Beko|غسالة ملابس|E5": {
+   "m": "The pump filter is blocked.",
+   "k": "A blockage in the pump filter.",
+   "f": "Clean the pump filter and run a spin; if the problem continues, call service."
+  },
+  "Beko|ثلاجة|E5": {
+   "m": "The ambient temperature or humidity sensor is not working, so the appliance cannot adjust itself to the room.",
+   "k": "The sensor, usually underneath or behind the appliance, or its connection.",
+   "f": "A technician replaces it. The user keeps the fridge out of the sun and away from heat sources, and 10 cm from the wall."
+  },
+  "LG|مجفف ملابس|E5": {
+   "m": "Water pump valve: the reading is below 10 in test mode.",
+   "k": "The pump valve or its connection.",
+   "f": "Check the harness connection, and if it is fine, replace the water pump."
+  },
+  "Samsung|ميكروويف|E5": {
+   "m": "The board memory (EEPROM) or the controller (MICOM) has failed.",
+   "k": "The main board.",
+   "f": "The board needs replacing."
+  },
+  "Samsung|تكييف|E5": {
+   "m": "Indoor heat exchanger temperature sensor fault.",
+   "k": "The sensor or its plug.",
+   "f": "A technician measures the sensor and replaces it."
+  },
+  "Bosch|غسالة ملابس|E5": {
+   "m": "Safety switch fault.",
+   "k": "The safety switch is not working, or the machine is not level.",
+   "f": "Level the feet; if the fault keeps coming back, call service."
+  },
+  "Bosch|سطح طبخ|E5": {
+   "m": "Zone relay error.",
+   "k": "A failed ADB board, or poor-quality pans.",
+   "f": "Check the ADB and MB software versions in the service programme, try different pans, and check the ADB capacitors before replacing anything."
+  },
+  "Bosch|تكييف|E5": {
+   "m": "The evaporator temperature sensor (T2) is open or shorted.",
+   "k": "The sensor, its plug or its lead.",
+   "f": "A technician measures the resistance and replaces the sensor. The signs are ice on the coil and weak cooling."
+  },
+  "Siemens|سطح طبخ|E5": {
+   "m": "Zone relay error.",
+   "k": "A failed ADB board, or poor-quality pans.",
+   "f": "Check the ADB and MB software versions in the service programme, try different pans, and check the ADB capacitors before replacing anything."
+  },
+  "Siemens|ثلاجة|E5": {
+   "m": "Defrosting is not working, ice builds up on the evaporator and airflow drops, because the defrost heater circuit has failed.",
+   "k": "The defrost heater, the thermostat, the thermal fuse, or the board that switches them.",
+   "f": "A technician measures the heater and the thermostat for continuity and replaces what has failed. The user can defrost by hand, unplugged for 24 hours with the door open, until the visit."
+  },
+  "Zanussi|غسالة ملابس|E5": {
+   "m": "The water will not drain.",
+   "k": "The drain hose is too high, or blocked, kinked or pinched.",
+   "f": "Lower the drain hose and check that it is not blocked or kinked, then press Start/Pause."
+  },
+  "Haier|ميكروويف|E5": {
+   "m": "Inverter circuit or high voltage supply fault, so the machine does not heat.",
+   "k": "The inverter board, the capacitor or the diode has failed.",
+   "f": "Technician job only: there is dangerous high voltage on the capacitor even after unplugging. The user must not open it."
+  },
+  "Haier|غسالة أطباق|E5": {
+   "m": "No water reaching the machine.",
+   "k": "The tap is closed, the water is off, the pressure is low, or the inlet hose filter is blocked.",
+   "f": "The user opens the tap, checks that the house has water and cleans the inlet hose filter. If water is there at good pressure, it needs a technician."
+  },
+  "Midea|ثلاجة|E5": {
+   "m": "Freezer defrost sensor fault.",
+   "k": "The sensor or its connection.",
+   "f": "Check the connections and the sensor resistance, and replace it if the reading is wrong."
+  },
+  "Midea|غسالة ملابس|E5": {
+   "m": "The machine is not level and the shock switch has failed; adjust the level with the adjustable feet.",
+   "k": "The clothes have gathered on one side, the load is too big, or the machine is not level.",
+   "f": "Spread the clothes, reduce the load, level the machine's feet with a spirit level, and try the spin again."
+  },
+  "Midea|ميكروويف|E5": {
+   "m": "Inverter or power supply protection.",
+   "k": "The inverter board, the magnetron or the supply.",
+   "f": "Check the inverter circuit and the magnetron; do not run it before it is checked."
+  },
+  "Toshiba|ثلاجة|E5": {
+   "m": "Fault in the freezer defrost sensor detection circuit.",
+   "k": "The sensor or the detection circuit.",
+   "f": "Call a technician."
+  },
+  "Toshiba|غسالة ملابس|E5": {
+   "m": "Water fill error: the machine did not reach the required water level.",
+   "k": "The level sensor hose is blocked or disconnected, or the sensor itself has failed.",
+   "f": "Check the sensor hose and clean it; if it is clear, the sensor needs calibrating or replacing by a technician."
+  },
+  "Sharp|غسالة ملابس|E5": {
+   "m": "The lid was opened after the child lock was switched on, with the lock light flashing.",
+   "k": "The child lock is on and the lid was opened.",
+   "f": "Close the lid and clear the alarm."
+  },
+  "Sharp|ثلاجة|E5": {
+   "m": "Fault in the defrost heater or the fuse connected to it.",
+   "k": "The heater or the fuse.",
+   "f": "Technician job: measure the heater and the fuse and replace what has failed."
   }
  }
 }
