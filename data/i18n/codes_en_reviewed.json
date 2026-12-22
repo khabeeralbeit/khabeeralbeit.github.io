@@ -2135,6 +2135,181 @@
    "m": "The heater has failed.",
    "k": "The heating element is open.",
    "f": "The heater needs measuring and replacing."
+  },
+  "Miele|غسالة ملابس|F2": {
+   "m": "The wash heater temperature sensor is open.",
+   "k": "The heater, the relay or the temperature sensor (NTC) is not working properly.",
+   "f": "A technician measures the heater, the sensor and the relay; do not use hot programmes before it is repaired."
+  },
+  "Daewoo|غسالة ملابس|F2": {
+   "m": "Weak water fill.",
+   "k": "The tap is not fully open, the pressure is low, the hose is kinked, the valve filter is blocked, or the valve has failed.",
+   "f": "Open the tap fully, straighten the hose, clean the mesh filter, and if water is arriving it is the valve or the level sensor."
+  },
+  "Universal|غسالة ملابس|F2": {
+   "m": "The temperature sensor needs checking.",
+   "k": "The heater, the relay or the temperature sensor (NTC) is not working properly.",
+   "f": "Measure the heater, the sensor and the relay; do not use hot programmes before it is repaired."
+  },
+  "AEG|غسالة أطباق|F2": {
+   "m": "Draining problem, shown as an alternative code.",
+   "k": "The same causes as i20.",
+   "f": "The same steps as i20."
+  },
+  "GE Appliances|ميكروويف|F2": {
+   "m": "The temperature sensor is shorted, so the reading makes no sense.",
+   "k": "The sensor, or a short in its lead.",
+   "f": "A technician measures and replaces the sensor. The user stops using the convection and grill programmes until it is repaired."
+  },
+  "Mitsubishi Electric|تكييف|F2": {
+   "m": "Phase loss detected (L3).",
+   "k": "One of the phases is missing.",
+   "f": "An electrician measures the phases and repairs the break."
+  },
+  "Atlant|ثلاجة|F2": {
+   "m": "No signal from the evaporator sensor.",
+   "k": "The sensor, or the ribbon from the main module to it.",
+   "f": "A technician checks the ribbon and the connectors for continuity and replaces the sensor if needed."
+  },
+  "Hisense|ثلاجة|F2": {
+   "m": "The freezer temperature reading is inaccurate or unstable.",
+   "k": "The freezer sensor or its lead.",
+   "f": "A technician measures the sensor and replaces it."
+  },
+  "Hisense|تكييف|F2": {
+   "m": "The clock chip inside the wired remote has failed.",
+   "k": "The remote.",
+   "f": "A technician replaces the remote."
+  },
+  "TCL|ثلاجة|F2": {
+   "m": "Condenser sensor fault.",
+   "k": "The sensor or its lead.",
+   "f": "A technician measures and replaces the sensor."
+  },
+  "Blue Star|تكييف|F2": {
+   "m": "Compressor 1 discharge temperature sensor fault.",
+   "k": "The sensor or its lead.",
+   "f": "A technician measures and replaces the sensor."
+  },
+  "York|تكييف|F2": {
+   "m": "Compressor overcurrent.",
+   "k": "The compressor, abnormal pressure, or the supply.",
+   "f": "Technician job: measure the current and the pressure."
+  },
+  "Orient|تكييف|F2": {
+   "m": "PFC protection in the outdoor unit.",
+   "k": "The power factor correction circuit on the board.",
+   "f": "The power factor correction circuit needs checking."
+  },
+  "PEL|تكييف|F2": {
+   "m": "Power factor correction (PFC) board fault.",
+   "k": "The board or its components.",
+   "f": "The board and its components need checking."
+  },
+  "Tornado|غسالة أطباق|F3": {
+   "m": "Continuous water inlet: the water will not stop.",
+   "k": "The document does not give the cause.",
+   "f": "Close the tap and call customer service."
+  },
+  "Tornado|مجفف ملابس|F3": {
+   "m": "The dryer is not heating.",
+   "k": "The drum NTC sensor is disconnected or has failed, or the control board has failed.",
+   "f": "Check that the room is between 10 and 35C. Check that the drum sensor wiring is sound and its terminals are connected to the board."
+  },
+  "Fresh|تكييف|F3": {
+   "m": "Indoor unit sensor fault.",
+   "k": "The indoor sensor, or its connection to the board.",
+   "f": "The sensor connections and the indoor board need checking."
+  },
+  "Bosch|تكييف|F3": {
+   "m": "The compressor discharge temperature sensor (TP/T5) is open or shorted.",
+   "k": "The sensor or its lead.",
+   "f": "A technician measures and replaces the sensor, which matters for protecting the compressor from overheating."
+  },
+  "Whirlpool|ميكروويف|F3": {
+   "m": "Touch panel or keypad fault, usually preceded by buttons sticking or beeping on their own.",
+   "k": "The touch panel, its ribbon, or moisture on it.",
+   "f": "A technician replaces the touch panel. The user cleans and dries the surface and tries it before the visit."
+  },
+  "Haier|ثلاجة|F3": {
+   "m": "Ambient temperature sensor fault.",
+   "k": "The sensor is open or shorted.",
+   "f": "Check the sensor and its connection."
+  },
+  "Haier|تكييف|F3": {
+   "m": "Communication lost between the IPM and the outdoor board.",
+   "k": "The connection, or the module.",
+   "f": "Check the connection between the module and the board."
+  },
+  "Carrier|تكييف|F3": {
+   "m": "The compressor discharge temperature sensor (TP) is open or shorted.",
+   "k": "The sensor or its connection.",
+   "f": "The sensor needs checking."
+  },
+  "Gree|تكييف|F3": {
+   "m": "Outdoor air temperature sensor fault.",
+   "k": "The sensor or its connection.",
+   "f": "Check the sensor and the connections."
+  },
+  "Electrolux|غسالة أطباق|F3": {
+   "m": "Water keeps coming into the machine.",
+   "k": "The inlet valve is not closing.",
+   "f": "Close the tap and call service."
+  },
+  "Electrolux|فرن|F3": {
+   "m": "Software fault.",
+   "k": "The board or the settings.",
+   "f": "Reset it by cutting the power and switching it back on."
+  },
+  "KitchenAid|ثلاجة|F3": {
+   "m": "Special fridge compartment air sensor fault.",
+   "k": "The sensor or its connection.",
+   "f": "Check the sensor and the connection."
+  },
+  "Miele|فرن|F3": {
+   "m": "The roast probe is shorted.",
+   "k": "The probe.",
+   "f": "The roast probe needs replacing."
+  },
+  "Miele|مجفف ملابس|F3": {
+   "m": "The packing ring temperature sensor (1R30) is shorted and read above 160C.",
+   "k": "The sensor or its terminals.",
+   "f": "Check the sensor, its terminals and its plug."
+  },
+  "KitchenAid|فرن|F3": {
+   "m": "Cavity temperature sensor fault.",
+   "k": "The sensor, or a relay welded closed.",
+   "f": "Check the relays for welding or sticking, and if they are sound, replace the temperature sensor."
+  },
+  "Vestel|سطح طبخ|F3": {
+   "m": "A sensor is covered by something shiny.",
+   "k": "A shiny object or liquid on the control surface.",
+   "f": "Clean and dry the control surface."
+  },
+  "Godrej|تكييف|F3": {
+   "m": "IPM module fault.",
+   "k": "The service manual gives the fault description only, with no specific cause.",
+   "f": "Check the IPM module on the outdoor board."
+  },
+  "Godrej|غسالة ملابس|F3": {
+   "m": "Control board fault, on the Rhine.",
+   "k": "A failed board.",
+   "f": "The board needs checking."
+  },
+  "Daewoo|غسالة ملابس|F3": {
+   "m": "Door lock problem.",
+   "k": "The door or lid is not shut all the way or clothes are caught in it, or the lock or door switch has failed.",
+   "f": "Shut the door firmly until you hear the click and take any clothes out of the seal; if the code returns with the door shut, the lock or the switch needs replacing."
+  },
+  "Universal|غسالة ملابس|F3": {
+   "m": "The motor speed needs checking.",
+   "k": "The motor, the tacho, the drive board, or an overload.",
+   "f": "Reduce the load and try again; if the code returns, the motor, the tacho and the drive need checking."
+  },
+  "GE Appliances|ميكروويف|F3": {
+   "m": "A short in the touch pad, so the machine does not accept commands properly.",
+   "k": "The touch panel, its ribbon, or moisture on it.",
+   "f": "A technician replaces the touch panel. The user cleans and dries the surface and tries it before the visit."
   }
  }
 }
