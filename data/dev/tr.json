@@ -13732,7 +13732,7 @@
   "sym": "LC veya LE kodu: Su sızıntısı",
   "cause": "Çamaşır makinesi olası bir su sızıntısı tespit etti ve nedeni büyük ihtimalle gevşek hortum bağlantısı, eski conta veya drenaj pompasından kaynaklanıyor.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Su vanasını kapatın.",
    "Çamaşır makinesinin elektrik şalterini elektrik panosundan kapatın.",
    "Sertifikalı bir kurulum teknisyenine veya bir Samsung bakım merkezine başvurun."
@@ -13742,7 +13742,7 @@
   "sym": "Kod 4C veya 4E: Giriş suyu akmıyor",
   "cause": "Çamaşır makinesi yeterli su almıyor: vana kapalı, filtre tıkanmış veya hortum bükülmüş veya donmuş.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Su vanasının tamamen açık olduğundan emin olun.",
    "Bölgede su birikintisi olmadığından emin olun.",
    "Giriş hortumunu kontrol edin: bükülmüş mü? Dondurulmuş mu? Acil bir şey mi var?",
@@ -13754,7 +13754,7 @@
   "sym": "HC veya HE kodu: ısıtmada sıcaklık sorunu",
   "cause": "Su ısıtıcısı veya ısıtma devresi arızalı.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Arızayı doğrulamak için bir toz döngüsü çalıştırın.",
    "Kod tekrar gelirse çamaşır makinesinin şalterini kapatın.",
    "Samsung bakım merkezi."
@@ -13764,7 +13764,7 @@
   "sym": "PC veya PE kodu: Su bölme vanasında arıza",
   "cause": "Çamaşır makinesinin içindeki su bölme vanası bozuk.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Çamaşır makinesini kendiniz açmayın.",
    "Samsung bakım merkezi valfi kontrol eder ve değiştirir."
   ]
@@ -13773,7 +13773,7 @@
   "sym": "CA Kodu: İki kart arasındaki iletişim sorunu",
   "cause": "Ana kart ile ikincil kart arasındaki iletişim bozuk veya kabloda kopukluk var.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kesiciden elektriği bir dakikalığına kapatın ve ardından tekrar açın.",
    "Kod geri gelirse Samsung bakım merkezi bağlantıları kontrol edecektir."
   ]
@@ -13782,7 +13782,7 @@
   "sym": "Kod bC2 veya bE2: Bir düğmeye uzun süre basıldı",
   "cause": "Karttaki bir düğmeye 30 saniyeden uzun süre basıldı ve bu büyük olasılıkla kartta geçici bir arıza veya nemdir.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Düğmelere basın ve konumlarına dönmelerini sağlayın.",
    "Ekrana dokunulursa nemden korumak için kuru bir bezle silin.",
    "Kod iade edilirse Samsung bakım merkezini ziyaret edin."
@@ -15862,7 +15862,7 @@
   "sym": "Kod 5C veya 5E: Değişim sorunu",
   "cause": "Bu kod, birleştirilmiş sayfada (5C, 5E, OC ve OE) tamamen ele alınmıştır — aynı neden ve aynı adımlar, çünkü sitede yinelenen kod yoktur.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول."
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin."
   ]
  },
  "ebe03a4b6f": {
@@ -16905,7 +16905,7 @@
   "sym": "Samsung bulaşık makinesinde Kod 1C: Erken çalışıp duramıyor",
   "cause": "Çamaşır makinesi, içinde su olmasa bile boşaltmaya çalışıyor ve 10-30 saniye sonra 1C gösteriyor. Büyük ihtimalle filtre tıkalı veya sabun uygun değil.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Çamaşır makinesi filtresinin tıkalı olup olmadığını kontrol edin ve temizleyin.",
    "Uygun miktarda özel bulaşık makinesi sabunu kullanın.",
    "Bulaşıkları kolları engellemeyecek şekilde düzenleyin.",
@@ -16916,7 +16916,7 @@
   "sym": "Samsung bulaşık makinesinde 4C5 ve 4E5 kodları: Bulaşık makinesi doldurmaya çalışıyor ancak su yok",
   "cause": "Çamaşır makinesi çalışıyor, doluyor ve lavabo kuruyken duruyor - su yeterli basınçla gelmiyor.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Musluğun sonuna kadar açık olduğundan ve suyun kapalı olmadığından emin olun.",
    "Bakın hortum ölmemiş ve tıkanmamış.",
    "Su basıncının uygun olduğundan emin olun."
@@ -16926,7 +16926,7 @@
   "sym": "Samsung bulaşık makinesinde Kod 5C2: Tahliye pompası hasar görmemiş",
   "cause": "Çamaşır makinesi tahliye etmeye çalışıyor ancak pompa çalışmıyor veya bir süreliğine hasar görüp duruyor - genellikle fanın önünde duran bir şey var.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Zorunlu tahliyeyi açın (döngüsü iptal edin) ve pompa sesini duyun.",
    "Elektriği kapatın, alt rafı ve filtreyi çıkarın ve lavaboda fanı tıkayan herhangi bir nesne, yiyecek artıkları veya kemik olup olmadığına bakın."
   ]
@@ -16935,7 +16935,7 @@
   "sym": "Samsung bulaşık makinesinde Kod 6C1: Sabun çekmecesi açılmıyor",
   "cause": "Çamaşır makinesi sabun çekmecesini açmaya çalışıyor ancak açamıyor - Motor hareket etmiyor veya aşırı yüklenmiş gibi hissediyor.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Çamaşır makinesini 5 dakika süreyle kapatın, ardından tekrar açın.",
    "Sabun tabletinin çekmecede durmadığından veya çekmeceyi engellemediğinden emin olun."
   ]
@@ -16944,7 +16944,7 @@
   "sym": "Samsung bulaşık makinesinde Kod 7C: Püskürtme kolu dönmüyor",
   "cause": "Çamaşır makinesi kolu hareket ettirmeye çalışıyor ve sonra duruyor - püskürtme yok ve temizliği çok zayıf.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Samsung servisini arayın."
   ]
  },
@@ -16952,7 +16952,7 @@
   "sym": "Samsung bulaşık makinesindeki 9C1, 9E1 ve UC kodları: Anormal elektrik",
   "cause": "Çamaşır makinesi, elektrikte bir dalgalanma veya devre kesiciden saatler sonra anormal bir voltaj veya artış tespit etti ve koruma moduna girdi.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Çamaşır makinesini duvardan veya devre kesiciden kapatın, en az bir dakika bekleyin, ardından açın ve normal bir program deneyin.",
    "Fişin belirlenmiş bir prizde olduğundan, paylaşılmadığından veya bağlanmadığından ve aynı priz üzerinde herhangi bir ısıtma cihazının (ısıtıcı veya kurutucu) bulunmadığından emin olun.",
    "Kod temiz bir prizde görünüyorsa sorun çamaşır makinesinde değil, orijinal elektrik prizindedir."
@@ -16962,7 +16962,7 @@
   "sym": "Samsung bulaşık makinesinde Kod 9C2: Çamaşır makinesi çalışmıyor veya metinde duruyor (elektrik)",
   "cause": "Kod, voltaj düşmesi, kesicinin kapatılması veya bir bağlantıya bağlanması gibi elektrik sorunlarından sonra ortaya çıkıyor.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "5 dakika sonra kod tekrarlansa bile çamaşır makinesinin fişini 5 dakika prizden çekin ve tekrar açın.",
    "Konektör veya bağlantı noktası olmayan özel bir prizde deneyin.",
    "Kod doğru prizdeyse arıza çamaşır makinesinde değil elektrik güç kaynağındadır."
@@ -16972,7 +16972,7 @@
   "sym": "Samsung bulaşık makinesindeki AC kodu: Açık ancak döngüyü başlatmıyor",
   "cause": "Çamaşır makinesi açık ancak çalışmıyor veya ortasında duruyor ve yanıt vermiyor - genellikle döngü sırasında kapı açıldıktan sonra veya taşıma ve kurulum sonrasında.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Duvardan veya devreden kapatın, bir dakika bekleyin, açın ve tekrar deneyin.",
    "Kod kaybolursa, bu geçici bir askıya alma anlamına gelir."
   ]
@@ -16981,7 +16981,7 @@
   "sym": "Samsung bulaşık makinesinde AC6 kodu: Elektronik kilit",
   "cause": "Çamaşır makinesi açık ancak başlatma düğmesi hiçbir şey yapmıyor - panel elektronik olarak kilitlendi.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "10 dakika süreyle kesiciden elektriği kapatın veya fişi prizden çekin.",
    "Tekrar açın ve normal bir döngüyü deneyin."
   ]
@@ -16990,7 +16990,7 @@
   "sym": "Samsung Bulaşık Makinesindeki bC3 ve bE3 Kodları: Dokunmatik Yüzey Yanıt Vermiyor",
   "cause": "Dokunmatik yüzey sürekli olarak titriyor veya bip sesi çıkarıyor — genellikle ıslak bir bezle, buharla sildikten sonra veya taşıma sonrasında.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Dokunma yüzeyini tüy bırakmayan kuru bir bezle iyice kurulayın.",
    "Duvardaki veya kesicideki elektriği en az 30 saniye kapatın, ardından açın.",
    "Kısa basışlar, uzun basışlar değil."
@@ -17000,7 +17000,7 @@
   "sym": "Samsung bulaşık makinesinde DC kodu: Kapak düzgün kapatılmamış",
   "cause": "Kapak düzgün kapatılmamış veya bunu engelleyen bir şey var (tambur tutucusu veya aletlerin dışarı çıkması).",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kapıyı açın ve şiddet uygulamadan güçlü bir şekilde tekrar kapatın.",
    "Çıkıntılı aletleri veya tutucuları çıkarın.",
    "Kilit dilini ve yerini temizleyin, mermer veya dolabın kapıyı engellemediğinden emin olun.",
@@ -17011,7 +17011,7 @@
   "sym": "Samsung bulaşık makinesindeki FC kodu: Kurutma fanı",
   "cause": "Çamaşır makinesi normal şekilde yıkama yapıyor ancak kurutma aşamasında duruyor veya FC çıkıyor ve bulaşıklar ıslak kalıyor.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Fan fişine bakın ve kablolar iyi bağlanmış.",
    "Önünde bir şey olup olmadığını görmek için fana elinizle (elektrik bağlantısı kesikken) zarar vermeyi deneyin."
   ]
@@ -17020,7 +17020,7 @@
   "sym": "Samsung bulaşık makinesinde FC2, FC3 ve FC4 kodları: Kurutma erken duruyor",
   "cause": "Çamaşır makinesi çamaşırları bitiriyor ve kurutmayı bırakıyor, bulaşıklar ıslak kalıyor ve açıklıktan sıcak hava gelmiyor.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Havalandırma deliğinin kapalı olmadığından emin olun.",
    "Bir kurutma programı çalıştırın ve havalandırma deliğinden fanın sesini duyun.",
    "Elektriği en az 5 dakika kapatın, bulaşıkları yükleyin ve tekrar deneyin."
@@ -17030,7 +17030,7 @@
   "sym": "Samsung bulaşık makinesinde Kod HC1: Giriş suyu çok sıcak",
   "cause": "Giriş suyu çok sıcak olduğu için çamaşır makinesi duruyor veya yıkama işlemini tamamlamıyor.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Çamaşır makinesine aşırı sıcak su beslenmediğinden emin olun.",
    "Suyun iyice akması için filtreleri temizleyin."
   ]
@@ -17039,7 +17039,7 @@
   "sym": "Samsung bulaşık makinesinde Kod HC2: Kurutma erken duruyor",
   "cause": "Çamaşır makinesi çamaşırları bitiriyor ve kurutmuyor - sıcak hava yok veya bir süre çalışıp duruyor.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kapıdaki havalandırma deliğini dışarıdan hiçbir şeyin kapatmadığından emin olun.",
    "Havalandırma deliğinin içine uzun bir plastik parçası sıkışmış.",
    "Fatha harfini temiz ve kuru bırakın ki hava geçsin."
@@ -17049,7 +17049,7 @@
   "sym": "Samsung bulaşık makinesinde Kod HC4: Kurutma sırasında çok ısınıyor",
   "cause": "Çamaşır makinesi, kapı açıldığında anormal derecede sıcak hava ile çamaşırları çıkarıyor ve kurutmayı durduruyor.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Açıklığı hiçbir şeyin kapatmadığından emin olun.",
    "Yükü, içerideki havalandırma deliğine bulaşık sıkışmayacak şekilde ayarlayın."
   ]
@@ -17058,7 +17058,7 @@
   "sym": "Samsung bulaşık makinesinde tC ve tE1 kodları: Sıcaklık sensörü",
   "cause": "Çamaşır makinesi yanıyor ancak bir program başlatmıyor veya bir süre sonra duruyor - sıcaklık sensöründe sorun var.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Elektriği kesiciden veya duvardan en az 5 dakika süreyle kapatın.",
    "Açın ve bir kez normal döngüyü deneyin.",
    "Kod döndürülürse Samsung servisini arayın."
@@ -17068,7 +17068,7 @@
   "sym": "Samsung bulaşık makinesinde tC1 ve tC2 kodları: Kurutma başarısız",
   "cause": "Çamaşır makinesi çamaşırları bitiriyor ve kurutma aşamasında başarısız oluyor veya erken duruyor.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Herhangi bir işlem yapmadan önce bulaşık makinesinin fişini çekin ve su vanasını kapatın, alt paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Kapıdaki havalandırma deliğinin kapalı olmadığından emin olun.",
    "Hava sirkülasyonu sağlamak için havalandırma deliğine içeriden yapıştırılmış uzun plastik koymayın."
   ]

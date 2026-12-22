@@ -13730,7 +13730,7 @@
   "sym": "Código LC o LE: Fuga de agua",
   "cause": "La lavadora ha detectado una posible fuga de agua y lo más probable es que la causa sea una conexión de manguera floja, un sello viejo o una bomba de drenaje.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Cierre la válvula de agua.",
    "Apague el disyuntor eléctrico de la lavadora desde el panel eléctrico.",
    "Comuníquese con un técnico de instalación certificado o un centro de mantenimiento de Samsung."
@@ -13740,7 +13740,7 @@
   "sym": "Código 4C o 4E: El agua de entrada no corre",
   "cause": "La lavadora no toma suficiente agua: la válvula está cerrada, el filtro está obstruido o la manguera está doblada o congelada.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Asegúrese de que la válvula de agua esté completamente abierta.",
    "Asegúrese de que no haya puntos de agua en la zona.",
    "Revise la manguera de entrada: ¿está torcida? ¿Congelado? ¿Hay algo urgente?",
@@ -13752,7 +13752,7 @@
   "sym": "Código HC o HE: problema de temperatura en la calefacción",
   "cause": "El calentador de agua o el circuito de calefacción están defectuosos.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Ejecute un ciclo de polvo para verificar el mal funcionamiento.",
    "Si el código vuelve, apague el disyuntor de la lavadora.",
    "Centro de mantenimiento Samsung."
@@ -13762,7 +13762,7 @@
   "sym": "Código PC o PE: Mal funcionamiento en la válvula divisoria de agua",
   "cause": "La válvula divisoria de agua dentro de la lavadora está rota.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "No abra usted mismo la lavadora.",
    "El centro de mantenimiento de Samsung revisa y cambia la válvula."
   ]
@@ -13771,7 +13771,7 @@
   "sym": "Código CA: Problema de comunicación entre las dos placas",
   "cause": "La comunicación entre la placa principal y secundaria está rota o tiene un cable roto.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague la electricidad en el disyuntor durante un minuto y luego vuelva a encenderla.",
    "Si el código vuelve, el centro de mantenimiento de Samsung comprobará las conexiones."
   ]
@@ -13780,7 +13780,7 @@
   "sym": "Código bC2 o bE2: Un botón presionado durante mucho tiempo",
   "cause": "Se presionó un botón en el tablero durante más de 30 segundos, y lo más probable es que se trate de una falla temporal o humedad en el tablero.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Pulse los botones y déjelos volver a su posición.",
    "Si toca la pantalla, límpiela con un paño seco para protegerla de la humedad.",
    "Si se devuelve el código, visite el centro de mantenimiento de Samsung."
@@ -15860,7 +15860,7 @@
   "sym": "Código 5C o 5E: problema de intercambio",
   "cause": "Este código está completamente cubierto en la página combinada (5C, 5E, OC y OE): el mismo motivo y los mismos pasos, porque no hay ningún código duplicado en el sitio.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول."
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general."
   ]
  },
  "ebe03a4b6f": {
@@ -16903,7 +16903,7 @@
   "sym": "Código 1C en el lavavajillas Samsung: no puede arrancar ni detenerse antes de tiempo",
   "cause": "La lavadora intenta drenar incluso si no hay agua en su interior y después de 10 a 30 segundos muestra 1C. Lo más probable es que el filtro esté obstruido o que el jabón no sea el adecuado.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Compruebe si el filtro de la lavadora está obstruido y límpielo.",
    "Utilice jabón especial para lavavajillas, en la cantidad adecuada.",
    "Coloque los platos de manera que no bloqueen las palancas.",
@@ -16914,7 +16914,7 @@
   "sym": "Códigos 4C5 y 4E5 en el lavavajillas Samsung: El lavavajillas intenta llenarse pero no hay agua",
   "cause": "La lavadora arranca y se llena y luego se detiene con el fregadero seco: el agua no entra con suficiente presión.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Asegúrese de que el grifo esté abierto hasta el final y que el agua no esté cerrada.",
    "Mire, la manguera no está muerta ni obstruida.",
    "Asegúrese de que la presión del agua sea la adecuada."
@@ -16924,7 +16924,7 @@
   "sym": "Código 5C2 en el lavavajillas Samsung: la bomba de drenaje no está dañada",
   "cause": "La lavadora intenta drenar, pero la bomba no arranca o está dañada por un tiempo y se detiene; generalmente hay algo frente al ventilador.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Active un drenaje forzado (cancele el ciclo) y escuche el sonido de la bomba.",
    "Apague la electricidad, retire la rejilla inferior y el filtro, y busque en el fregadero cualquier objeto, restos de comida o huesos que bloqueen el ventilador."
   ]
@@ -16933,7 +16933,7 @@
   "sym": "Código 6C1 en el lavavajillas Samsung: El cajón del jabón no se abre",
   "cause": "La lavadora intenta abrir el cajón del jabón pero no puede - El motor no se mueve o se siente sobrecargado.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague la lavadora durante 5 minutos y luego vuelva a encenderla.",
    "Asegúrese de que la pastilla de jabón no esté en el cajón ni lo bloquee."
   ]
@@ -16942,7 +16942,7 @@
   "sym": "Código 7C en el lavavajillas Samsung: el brazo rociador no gira",
   "cause": "La lavadora intenta mover el brazo y luego se detiene; no hay rociado y la limpieza es muy débil.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Llame al servicio de Samsung."
   ]
  },
@@ -16950,7 +16950,7 @@
   "sym": "Códigos 9C1, 9E1 y UC en el lavavajillas Samsung: Electricidad anormal",
   "cause": "La lavadora detectó un voltaje anormal o un aumento y entró en modo de protección, horas después de una fluctuación en la electricidad o un disyuntor.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague la lavadora desde la pared o el disyuntor, espere al menos un minuto, luego enciéndala e intente un ciclo normal.",
    "Asegúrese de que el enchufe esté en un enchufe designado, no compartido ni conectado, y que no haya ningún dispositivo de calefacción (calentador o secadora) en el mismo enchufe.",
    "Si el código aparece en un enchufe limpio, el problema está en el tomacorriente original, no en la lavadora."
@@ -16960,7 +16960,7 @@
   "sym": "Código 9C2 en el lavavajillas Samsung: La lavadora no arranca ni se detiene en el texto (eléctrico)",
   "cause": "El código aparece después de problemas eléctricos como una caída de voltaje, desconectar el disyuntor o conectarse a una conexión.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Desenchufe la lavadora durante 5 minutos y vuelva a encenderla, incluso si el código se repite después de 5 minutos.",
    "Pruébelo en un enchufe dedicado sin conectores ni juntas.",
    "Si el código está en la toma correcta, el fallo está en la fuente de alimentación eléctrica, no en la lavadora."
@@ -16970,7 +16970,7 @@
   "sym": "Código AC en el lavavajillas Samsung: está encendido pero no inicia el ciclo",
   "cause": "La lavadora está encendida pero no arranca, o se detiene en el medio y no responde, generalmente después de abrir la puerta durante el ciclo o después del transporte e instalación.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apágalo de la pared o circuito, espera un minuto, enciéndelo y vuelve a intentarlo.",
    "Si el código desapareciera, sería una suspensión temporal."
   ]
@@ -16979,7 +16979,7 @@
   "sym": "Código AC6 en el lavavajillas Samsung: Cerradura electrónica",
   "cause": "La lavadora está encendida, pero el botón de inicio no hace nada: el panel está bloqueado electrónicamente.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague la electricidad en el disyuntor o desconecte el enchufe durante 10 minutos.",
    "Turn it on again and try a normal cycle."
   ]
@@ -16988,7 +16988,7 @@
   "sym": "Códigos bC3 y bE3 en lavavajillas Samsung: el panel táctil no responde",
   "cause": "El panel táctil vibra o emite un pitido continuamente, generalmente después de limpiarlo con un paño húmedo, vapor o después de transportarlo.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Seque bien la superficie táctil con un paño seco y sin pelusas.",
    "Apague la electricidad en la pared o en el disyuntor durante al menos 30 segundos y luego enciéndala.",
    "Pulsaciones cortas, no pulsaciones largas."
@@ -16998,7 +16998,7 @@
   "sym": "Código DC en el lavavajillas Samsung: La puerta no está cerrada correctamente",
   "cause": "La puerta no está cerrada correctamente o hay algo que lo impide (se sale un portabidón o herramientas).",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Abra la puerta y vuelva a cerrarla con fuerza, sin violencia.",
    "Retire cualquier herramienta o soporte que sobresalga.",
    "Limpie la lengüeta de la cerradura y su ubicación, y asegúrese de que el mármol o el armario no bloqueen la puerta.",
@@ -17009,7 +17009,7 @@
   "sym": "Código FC en el lavavajillas Samsung: Ventilador de secado",
   "cause": "La lavadora lava normalmente, pero se detiene o sale FC durante la etapa de secado y los platos quedan mojados.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Mire el enchufe del ventilador y los cables están bien conectados.",
    "Intente dañar el ventilador con la mano (con la electricidad desconectada) para ver si hay algo frente a él."
   ]
@@ -17018,7 +17018,7 @@
   "sym": "Códigos FC2, FC3 y FC4 en el lavavajillas Samsung: El secado se detiene antes de tiempo",
   "cause": "La lavadora termina de lavar la ropa y deja de secar, los platos quedan húmedos y no sale aire caliente por la abertura.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Asegúrese de que el orificio de ventilación no esté bloqueado.",
    "Ejecute un ciclo de secado y escuche el ventilador en el respiradero.",
    "Apague la electricidad durante al menos 5 minutos, cargue los platos y vuelva a intentarlo."
@@ -17028,7 +17028,7 @@
   "sym": "Código HC1 en el lavavajillas Samsung: El agua de entrada está demasiado caliente",
   "cause": "La lavadora se detiene o no termina el ciclo porque el agua de entrada está demasiado caliente.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Asegúrese de que la lavadora no esté siendo alimentada con agua excesivamente caliente.",
    "Limpiar los filtros para que escurra bien el agua."
   ]
@@ -17037,7 +17037,7 @@
   "sym": "Código HC2 en el lavavajillas Samsung: El secado se detiene antes de tiempo",
   "cause": "La lavadora termina de lavar la ropa y no seca: no hay aire caliente o funciona por un tiempo y se detiene.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Asegúrese de que nada cubra el orificio de ventilación de la puerta desde el exterior.",
    "Un trozo largo de plástico atrapado dentro del respiradero.",
    "Dejar la letra fatha limpia y seca para que pase el aire."
@@ -17047,7 +17047,7 @@
   "sym": "Código HC4 en el lavavajillas Samsung: Hace demasiado calor al secar",
   "cause": "La lavadora retira la ropa y deja de secar con aire anormalmente caliente en la apertura de la puerta.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Asegúrese de que nada cubra la abertura.",
    "Ajuste la carga para que no queden platos atascados en el respiradero del interior."
   ]
@@ -17056,7 +17056,7 @@
   "sym": "Códigos tC y tE1 en el lavavajillas Samsung: Sensor de temperatura",
   "cause": "La lavadora se enciende pero no inicia un programa o se detiene después de un tiempo; el sensor de temperatura tiene un problema.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague la electricidad en el disyuntor o en la pared durante al menos 5 minutos.",
    "Enciéndelo y prueba un ciclo normal una vez.",
    "Si se devuelve el código, llame al servicio de Samsung."
@@ -17066,7 +17066,7 @@
   "sym": "Códigos tC1 y tC2 en el lavavajillas Samsung: Falla el secado",
   "cause": "La lavadora finaliza el lavado y falla en la etapa de secado o se detiene antes de tiempo.",
   "steps": [
-   "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "Desenchufe el lavavajillas y cierre la llave de agua antes de hacer cualquier cosa, no abra el panel inferior usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Asegúrese de que el orificio de ventilación de la puerta no esté cubierto.",
    "No coloque plástico largo pegado en el respiradero desde el interior para que circule el aire."
   ]
