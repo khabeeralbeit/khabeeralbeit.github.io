@@ -17641,5 +17641,42 @@
    "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Samsung servis merkezini arayın - kartın kontrol edilmesi veya değiştirilmesi gerekiyor."
   ]
+ },
+ "a1fed75784": {
+  "sym": "Samsung çamaşır makinesindeki SDC ve 5DC kodları: Sabun çekmecesi",
+  "cause": "Sabun çekmecesi kapatılmamış veya doğru takılmadığından sensör algılanamıyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çekmeceyi sonuna kadar dışarı çekin ve iyice kapanıncaya kadar tekrar takın.",
+   "Çekmecenin kapanmasını engelleyen sertleşmiş sabun veya kalıntı olmadığından emin olun.",
+   "Kod döndürülürse Samsung servisini arayın."
+  ]
+ },
+ "0bc19b627a": {
+  "sym": "Samsung çamaşır makinesindeki DN kodu: Güncelleme indiriliyor",
+  "cause": "Çamaşır makinesi bir yazılım güncellemesi indiriyor. Güncelleme sırasında düğmeler yanıt vermiyor ve güncelleme yaklaşık 15 dakika sürüyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Güncelleme tamamlanana ve mesaj kaybolana kadar çamaşır makinesini açık bırakın.",
+   "Kod 30 dakikadan uzun sürerse ve elektrik ve Wi-Fi iyi durumdaysa Samsung servisini arayın."
+  ]
+ },
+ "d41aef5fbc": {
+  "sym": "Samsung çamaşır makinesindeki CL kodu: Çocuk kilidi açık",
+  "cause": "Çocuk kilidi devrede ancak tuşlar yanıt vermiyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çocuk kilidini panelden kilitleyin — genellikle modele bağlı olarak iki belirli düğmeyi basılı tutarak, cihazınızın kılavuzuna bakın."
+  ]
+ },
+ "2a5d211b0a": {
+  "sym": "Samsung çamaşır makinesinde U6 ve Ur kodları: Yük dengesiz",
+  "cause": "Çamaşırlar tamburun içinde dağılmıyor. Ur, çamaşır makinesinin su sağlamaya, yükü dengelemeye ve tekrar sıkmaya çalıştığı anlamına gelir - bu bir arıza değildir, ancak döngü daha uzun olacaktır.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Çamaşır makinesini açın ve çamaşırları dağıtın.",
+   "Tek büyük parça varsa 2-3 parça daha ekleyerek dengeleyin.",
+   "Çamaşır makinesinin düz ve sağlam bir zemin üzerinde olduğundan emin olun."
+  ]
  }
 }

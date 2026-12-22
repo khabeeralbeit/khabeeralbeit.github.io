@@ -17639,5 +17639,42 @@
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Llame al centro de servicio de Samsung: es necesario revisar o cambiar la placa."
   ]
+ },
+ "a1fed75784": {
+  "sym": "Códigos SDC y 5DC en la lavadora Samsung: Cajón de jabón",
+  "cause": "El cajón de jabón no está cerrado o no está instalado correctamente, por lo que no se puede detectar el sensor.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Saque el cajón hasta el final y vuelva a instalarlo hasta que cierre bien.",
+   "Asegúrese de que no haya jabón endurecido ni residuos que impidan que el cajón se cierre.",
+   "Si se devuelve el código, llame al servicio de Samsung."
+  ]
+ },
+ "0bc19b627a": {
+  "sym": "Código DN en lavadora Samsung: Descargando una actualización",
+  "cause": "La lavadora está descargando una actualización de software. Los botones no responden durante la actualización y la actualización tarda unos 15 minutos.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Deje la lavadora encendida hasta que finalice la actualización y desaparezca el mensaje.",
+   "Si el código dura más de 30 minutos y la electricidad y el Wi-Fi están bien, llame al servicio de Samsung."
+  ]
+ },
+ "d41aef5fbc": {
+  "sym": "Código CL en la lavadora Samsung: El bloqueo para niños está activado",
+  "cause": "El bloqueo para niños está activado, pero los botones no responden.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Bloquee el bloqueo para niños desde el panel; generalmente, mantenga presionados dos botones específicos según el modelo; consulte el manual de su dispositivo."
+  ]
+ },
+ "2a5d211b0a": {
+  "sym": "Códigos U6 y Ur en la lavadora Samsung: La carga no está equilibrada",
+  "cause": "La ropa no está distribuida en el tambor. Ur significa que la lavadora está intentando suministrar agua, equilibrar la carga y volver a centrifugar; esto no es un mal funcionamiento, pero el ciclo será más largo.",
+  "steps": [
+   "Desenchufe la lavadora antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Abrir la lavadora y distribuir la ropa.",
+   "Si solo hay una pieza grande, agregue otras 2 o 3 piezas para equilibrar.",
+   "Asegúrese de que la lavadora esté sobre un suelo nivelado y estable."
+  ]
  }
 }

@@ -17641,5 +17641,42 @@
    "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Call the Samsung service center - the board needs to be checked or changed."
   ]
+ },
+ "a1fed75784": {
+  "sym": "SDC and 5DC codes in the Samsung washing machine: Soap drawer",
+  "cause": "The soap drawer is not closed or not installed correctly, so the sensor cannot be detected.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Pull the drawer out to the end and install it again until it closes well.",
+   "Make sure that there is no hardened soap or residue preventing the drawer from closing.",
+   "If the code is returned, call Samsung service."
+  ]
+ },
+ "0bc19b627a": {
+  "sym": "DN code in Samsung washing machine: Downloading an update",
+  "cause": "The washing machine is downloading a software update. The buttons do not respond during the update, and the update takes about 15 minutes.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Leave the washing machine on power until the update is finished and the message disappears.",
+   "If the code lasts more than 30 minutes and the electricity and Wi-Fi are fine, call Samsung service."
+  ]
+ },
+ "d41aef5fbc": {
+  "sym": "CL code in the Samsung washing machine: The child lock is on",
+  "cause": "The child lock is activated, but the buttons are not responding.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Lock the child lock from the panel — usually by holding down two specific buttons depending on the model, see your device manual."
+  ]
+ },
+ "2a5d211b0a": {
+  "sym": "U6 and Ur codes in the Samsung washing machine: The load is not balanced",
+  "cause": "Clothes are not distributed in the drum. Ur means that the washing machine is trying to supply water, balance the load, and spin again - this is not a malfunction, but the cycle will be longer.",
+  "steps": [
+   "Unplug the washing machine before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Open the washing machine and distribute the clothes.",
+   "If only one large piece, add 2-3 other pieces to balance.",
+   "Make sure that the washing machine is on a level and stable floor."
+  ]
  }
 }
