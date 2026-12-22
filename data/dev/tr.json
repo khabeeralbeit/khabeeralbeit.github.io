@@ -17429,5 +17429,95 @@
    "Kod geri gelirse, fişi en az 30 saniye prizden çekin ve tekrar takın.",
    "Tekrar gelirse Bush'un servisini arayın ve onlara kodu harf harf söyleyin."
   ]
+ },
+ "21b663edb9": {
+  "sym": "Samsung mikrodalga fırınındaki C-20, E-21 ve E-22 kodları: Sıcaklık sensörü",
+  "cause": "Sıcaklık sensörü açık veya kısa devre yaptığından mikrodalga sıcaklığı ölçemiyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Mikrodalga fişini çekin ve Samsung servisini arayın."
+  ]
+ },
+ "43cb4526a5": {
+  "sym": "Samsung mikrodalgada C-A1 veya E-A1 kodu: Damper",
+  "cause": "Mikrodalga, damperin bir dakika içinde açılıp kapandığını hissetmiyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Mikrodalga fişini çekin ve Samsung servisini arayın."
+  ]
+ },
+ "e25ea1847d": {
+  "sym": "Samsung mikrodalgasında C-F0 veya E-83 kodu: İki kart iletişim kurar",
+  "cause": "Ana kart ile alt kart (MICOM) arasında iletişim yoktur.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Mikrodalga fişini çekin ve Samsung servisini arayın."
+  ]
+ },
+ "ae221b4397": {
+  "sym": "Samsung mikrodalga fırınında C-21 veya E-24 kodu: Yüksek sıcaklık",
+  "cause": "Mikrodalga sıcaklığı, çalışma sırasında izin verilen sınırı aştı ve cihaz aşırı ısınma algılıyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Fişi prizden çekin, mikrodalganın yeterince soğumasını bekleyin ve ardından tekrar açın.",
+   "Kod döndürülürse Samsung servisini arayın."
+  ]
+ },
+ "7b7f1bb25d": {
+  "sym": "Samsung mikrodalgada C-F2 veya tE kodu: Dokunmatik tuş iletişimi",
+  "cause": "Dokunmatik Tuş iletişimi hatalı.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Durun ve tekrar deneyin.",
+   "Kod eksikse Samsung servisini arayın."
+  ]
+ },
+ "cd43c3abaf": {
+  "sym": "Samsung mikrodalga fırınında C-d0 veya SE kodu: Uzun süre basılan bir düğme",
+  "cause": "10 saniyeden uzun süre basılan bir düğme veya düğmelerin üzerinde kir veya su var.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce mikrodalga fırının fişini çekin, gövdesini kendiniz açmayın — içindeki yüksek gerilim kondansatörü fiş çekildikten sonra bile tehlikeli yük tutabilir; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Fişi prizden çekin ve düğmeleri kir veya sudan temizleyin.",
+   "Kod döndürülürse Samsung servisini arayın."
+  ]
+ },
+ "b87537ed8b": {
+  "sym": "Electrolux fırında F10 kodu: normalden yüksek sıcaklık",
+  "cause": "Fırın normalden yüksek bir sıcaklık algılar — cihazı korumak için dahili güvenlik alarmı. Taş pizza fırınlarında pizza çekmecesi (Pizza Shield) yanlış yerde olabilir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Fırını kapatın ve tekrar kullanmadan önce soğumasını bekleyin.",
+   "Tuğla pizza fırını ise: Çekmecenin doğru yerde olduğundan emin olun (çoğu modelde seviye 7 – cihazınızın kullanım kılavuzuna bakın).",
+   "Kod iade edilirse Electrolux servisini arayın."
+  ]
+ },
+ "c9f48b2b9c": {
+  "sym": "Electrolux fırında F30 Kodu: Sıcaklık sensörü açık",
+  "cause": "Sıcaklık sensörü (Prob) açık veya okunamıyor.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Fırının fişini 30 saniyeliğine prizden çekin ve geri verin veya devre kesiciyi kapatıp açın.",
+   "Kod iade edilirse Electrolux servisini arayın."
+  ]
+ },
+ "0c887536d6": {
+  "sym": "Electrolux fırında F90, F91, F92, F93 ve F94 kodları: Kapı kilidi",
+  "cause": "Fırın kapısı kilidinde sorun var, kumanda ve kapı kilitli.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "KİLİT AÇ düğmesine basın ve ekrandaki talimatları izleyin - kapıyı açmak ve kontrol etmek için sizden bir kod istenecektir.",
+   "Açılmazsa 30 saniye süreyle fırının bağlantısını kesin ve tekrar açın.",
+   "Kod iade edilirse Electrolux servisini arayın."
+  ]
+ },
+ "f7955c3f75": {
+  "sym": "Electrolux fırında DEMO modu: Demo Modu",
+  "cause": "Fırın Demo Modundadır — ısıtma kapalıdır. Bu bir arıza değil ama yiyecekler iyi olmayacak.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce fırının fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Fırının elektriğini devre kesiciden kapatın.",
+   "45 saniye bekleyin ve kesiciyi tekrar açın.",
+   "Fırın ayarları menüsüne girin ve ekran modunu kapatın."
+  ]
  }
 }

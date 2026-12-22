@@ -17427,5 +17427,95 @@
    "Si vuelve el código, desconecta el enchufe durante al menos 30 segundos y vuelve a enchufarlo.",
    "Si vuelve a aparecer, llama al servicio de Bush y diles el código letra por letra."
   ]
+ },
+ "21b663edb9": {
+  "sym": "Códigos C-20, E-21 y E-22 en el microondas Samsung: Sensor de temperatura",
+  "cause": "El sensor de temperatura está abierto o en cortocircuito, por lo que el microondas no puede medir la temperatura.",
+  "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe el enchufe del microondas y llame al servicio técnico de Samsung."
+  ]
+ },
+ "43cb4526a5": {
+  "sym": "Código C-A1 o E-A1 en un microondas Samsung: Compuerta",
+  "cause": "El microondas no siente que la compuerta se abre o se cierra en un minuto.",
+  "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe el enchufe del microondas y llame al servicio técnico de Samsung."
+  ]
+ },
+ "e25ea1847d": {
+  "sym": "Código C-F0 o E-83 en un microondas Samsung: Las dos placas se comunican",
+  "cause": "No hay comunicación entre la placa principal y la placa secundaria (MICOM).",
+  "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe el enchufe del microondas y llame al servicio técnico de Samsung."
+  ]
+ },
+ "ae221b4397": {
+  "sym": "Código C-21 o E-24 en un microondas Samsung: temperatura alta",
+  "cause": "La temperatura del microondas ha excedido el límite permitido durante el funcionamiento y el dispositivo detecta un sobrecalentamiento.",
+  "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desconecte el enchufe, deje que el microondas se enfríe lo suficiente y luego vuelva a encenderlo.",
+   "Si se devuelve el código, llame al servicio de Samsung."
+  ]
+ },
+ "7b7f1bb25d": {
+  "sym": "Código C-F2 o tE en microondas Samsung: Comunicación de teclas táctiles",
+  "cause": "La comunicación de teclas táctiles es defectuosa.",
+  "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Deténgase y vuelva a intentarlo.",
+   "Si falta el código, llame al servicio de Samsung."
+  ]
+ },
+ "cd43c3abaf": {
+  "sym": "Código C-d0 o SE en un microondas Samsung: Un botón presionado durante mucho tiempo",
+  "cause": "Un botón presionado durante más de 10 segundos, o hay suciedad o agua en los botones.",
+  "steps": [
+   "Desenchufe el microondas antes de hacer cualquier cosa, no abra la carcasa usted mismo: el condensador de alta tensión puede guardar carga peligrosa incluso después de desenchufarlo, y si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desconecte el enchufe y limpie los botones de suciedad o agua.",
+   "Si se devuelve el código, llame al servicio de Samsung."
+  ]
+ },
+ "b87537ed8b": {
+  "sym": "Código F10 en el horno Electrolux: temperatura superior a la normal",
+  "cause": "El horno detecta una temperatura superior a la normal: alarma de seguridad incorporada para proteger el dispositivo. En los hornos para pizza de piedra, el cajón para pizza (Pizza Shield) puede estar en el lugar equivocado.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague el horno y déjelo enfriar antes de volver a usarlo.",
+   "Si es un horno de pizza de ladrillo: asegúrese de que el cajón esté en el lugar correcto (nivel 7 en la mayoría de los modelos; consulte el manual de su electrodoméstico).",
+   "Si se devuelve el código, llame al servicio técnico de Electrolux."
+  ]
+ },
+ "c9f48b2b9c": {
+  "sym": "Código F30 en el horno Electrolux: El sensor de temperatura está abierto",
+  "cause": "El sensor de temperatura (Sonda) está abierto o no es legible.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Desenchufe el horno durante 30 segundos y regréselo, o cierre y abra el disyuntor.",
+   "Si se devuelve el código, llame al servicio técnico de Electrolux."
+  ]
+ },
+ "0c887536d6": {
+  "sym": "Códigos F90, F91, F92, F93 y F94 en el horno Electrolux: Bloqueo de la puerta",
+  "cause": "El bloqueo de la puerta del horno tiene un problema y el control y la puerta están bloqueados.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Presione el botón DESBLOQUEAR y siga las instrucciones en la pantalla; se le pedirá un código para abrir la puerta y el control.",
+   "Si no abre, desconecta el horno durante 30 segundos y vuelve a encenderlo.",
+   "Si se devuelve el código, llame al servicio técnico de Electrolux."
+  ]
+ },
+ "f7955c3f75": {
+  "sym": "Modo DEMO en el horno Electrolux: Modo Demo",
+  "cause": "El horno está en Modo Demostración: la calefacción está apagada. No es una avería, pero la comida no estará buena.",
+  "steps": [
+   "Desenchufe el horno antes de hacer cualquier cosa, no abra el panel trasero usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Apague la electricidad del horno desde el disyuntor.",
+   "Espere 45 segundos y vuelva a encender la cortadora.",
+   "Ingrese al menú de configuración del horno y apague el modo de visualización."
+  ]
  }
 }

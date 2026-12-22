@@ -17429,5 +17429,95 @@
    "If the code comes back, disconnect the plug for at least 30 seconds and put it back in.",
    "If he comes back again, call Bush’s service and tell them the code letter by letter."
   ]
+ },
+ "21b663edb9": {
+  "sym": "Codes C-20, E-21, and E-22 in the Samsung microwave: Temperature sensor",
+  "cause": "The temperature sensor is open or shorted, so the microwave is not able to measure temperature.",
+  "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the microwave plug and call Samsung service."
+  ]
+ },
+ "43cb4526a5": {
+  "sym": "Code C-A1 or E-A1 in a Samsung microwave: Damper",
+  "cause": "The microwave does not feel that the damper is opening or closing within a minute.",
+  "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the microwave plug and call Samsung service."
+  ]
+ },
+ "e25ea1847d": {
+  "sym": "Code C-F0 or E-83 in a Samsung microwave: The two boards communicate",
+  "cause": "There is no communication between the main board and the sub board (MICOM).",
+  "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the microwave plug and call Samsung service."
+  ]
+ },
+ "ae221b4397": {
+  "sym": "Code C-21 or E-24 in a Samsung microwave: High temperature",
+  "cause": "The microwave temperature has exceeded the permissible limit during operation, and the device senses overheating.",
+  "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Disconnect the plug, let the microwave cool enough, and then turn it on again.",
+   "If the code is returned, call Samsung service."
+  ]
+ },
+ "7b7f1bb25d": {
+  "sym": "Code C-F2 or tE in Samsung microwave: Touch keys communication",
+  "cause": "Touch Key communication is faulty.",
+  "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Stop and try again.",
+   "If the code is missing, call Samsung service."
+  ]
+ },
+ "cd43c3abaf": {
+  "sym": "Code C-d0 or SE in a Samsung microwave: A button pressed for a long time",
+  "cause": "A button pressed for more than 10 seconds, or there is dirt or water on the buttons.",
+  "steps": [
+   "Unplug the microwave before doing anything, don't open its casing yourself — the high-voltage capacitor inside can hold a dangerous charge even after unplugging, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Disconnect the plug and clean the buttons from dirt or water.",
+   "If the code is returned, call Samsung service."
+  ]
+ },
+ "b87537ed8b": {
+  "sym": "F10 code in Electrolux oven: higher than normal temperature",
+  "cause": "The oven senses a higher than normal temperature — built-in safety alarm to protect the device. In stone pizza ovens, the pizza drawer (Pizza Shield) may be in the wrong place.",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn off the oven and let it cool before using it again.",
+   "If a brick pizza oven: Make sure the drawer is in the correct place (level 7 in most models — check your appliance’s manual).",
+   "If the code is returned, call Electrolux service."
+  ]
+ },
+ "c9f48b2b9c": {
+  "sym": "Code F30 in the Electrolux oven: The temperature sensor is open",
+  "cause": "The temperature sensor (Probe) is open or not readable.",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Unplug the oven for 30 seconds and return it, or close and open the circuit breaker.",
+   "If the code is returned, call Electrolux service."
+  ]
+ },
+ "0c887536d6": {
+  "sym": "Codes F90, F91, F92, F93 and F94 in Electrolux oven: Door lock",
+  "cause": "The oven door lock has a problem, and the control and door are locked.",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Press the UNLOCK button and follow the instructions on the screen - you will be asked for a code to open the door and control.",
+   "If it does not open, disconnect the oven for 30 seconds and then put it back on.",
+   "If the code is returned, call Electrolux service."
+  ]
+ },
+ "f7955c3f75": {
+  "sym": "DEMO mode in the Electrolux oven: Demo Mode",
+  "cause": "The oven is in Demo Mode — heating is off. It's not a malfunction, but the food won't be good.",
+  "steps": [
+   "Unplug the oven before doing anything, don't open the back panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Turn off the oven’s electricity from the circuit breaker.",
+   "Wait 45 seconds and turn on the cutter again.",
+   "Enter the oven settings menu and turn off the display mode."
+  ]
  }
 }
