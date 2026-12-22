@@ -24,7 +24,7 @@ td.num{white-space:nowrap;font-variant-numeric:tabular-nums}
 .kv{display:grid;grid-template-columns:170px 1fr;gap:6px 12px;font-size:15px}
 .kv dt{color:var(--muted)}
 .kv dd{margin:0}
-.warn{background:#fff4e5;border:1px solid #e0a343;border-inline-start:6px solid #c9770a;color:#7a3d00;font-size:15px;font-weight:600;padding:10px 12px;border-radius:6px}
+.warn{background:#fff7e8;border-color:#f0dcb4;color:var(--warn);font-size:14px}
 .note{font-size:13px;color:var(--muted)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:18px 0}
 .grid a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--ink)}
@@ -33,5 +33,8 @@ td.num{white-space:nowrap;font-variant-numeric:tabular-nums}
 footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:13px;margin-top:36px;padding-top:14px}
 .buy{display:inline-block;margin-top:10px;background:var(--accent);color:#fff;padding:9px 16px;border-radius:9px;font-weight:600}
 .buy:hover{text-decoration:none;opacity:.92}
+.pn{display:inline-block;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;color:#334;background:#eef1f5;border-radius:5px;padding:0 6px;margin-inline-start:4px;direction:ltr}
+.pn-big{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:17px;direction:ltr;font-weight:600}
+.pnsearch{width:100%;max-width:420px;padding:10px 12px;border:1px solid var(--line);border-radius:9px;font:inherit;margin:6px 0 14px}
 
 .sitenav{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:14px;padding:8px 0}.sitenav .brand{font-weight:700;font-size:16px}.sitenav a{color:#0d3b66;text-decoration:none}.sitenav a.on{font-weight:700;border-bottom:2px solid #0d3b66}.sitenav .langsw{color:#5b6b7b;font-size:13px;margin-inline-start:auto}.sitenav .langsw a{color:#5b6b7b}
