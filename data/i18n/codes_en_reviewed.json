@@ -2500,6 +2500,166 @@
    "m": "Level sensor fault.",
    "k": "The level hose is blocked or disconnected, or the sensor itself has failed.",
    "f": "Check the level hose first and clean it; if it is clear, the sensor needs replacing."
+  },
+  "LG|تكييف|E6": {
+   "m": "Indoor unit fan problem.",
+   "k": "A fault in the indoor fan, or something blocking it.",
+   "f": "Check that nothing is blocking or icing around the fans and clean them; if nothing is visible, it needs service."
+  },
+  "Samsung|تكييف|E6": {
+   "m": "Outdoor heat exchanger temperature sensor fault.",
+   "k": "The sensor or its lead on the outdoor unit.",
+   "f": "A technician measures the sensor and replaces it."
+  },
+  "Bosch|غسالة ملابس|E6": {
+   "m": "The water level is too high.",
+   "k": "More water than there should be.",
+   "f": "Check that the drain hose is laid properly into the floor drain and wait 10 seconds; if it keeps happening, call service."
+  },
+  "Bosch|سطح طبخ|E6": {
+   "m": "Power level fault.",
+   "k": "An error in how the inductors are driven.",
+   "f": "Check the power connections between the ADB and the MB."
+  },
+  "Siemens|سطح طبخ|E6": {
+   "m": "Power level fault.",
+   "k": "An error in how the inductors are driven.",
+   "f": "Check the power connections between the ADB and the MB."
+  },
+  "Siemens|ثلاجة|E6": {
+   "m": "The main control board has an internal fault or a communication problem, so the appliance does not respond to temperature changes.",
+   "k": "The control board, its lead, or an unstable supply.",
+   "f": "A technician switches it off and on and checks the leads; if the code returns, the board needs replacing."
+  },
+  "Zanussi|غسالة ملابس|E6": {
+   "m": "Heater problem.",
+   "k": "The heater, the relay or the temperature sensor (NTC) is not working properly.",
+   "f": "A technician measures the heater, the sensor and the relay; do not use hot programmes before it is repaired."
+  },
+  "Whirlpool|ثلاجة|E6": {
+   "m": "The EEPROM on the dispenser board has failed.",
+   "k": "The dispenser board.",
+   "f": "The board needs replacing."
+  },
+  "Haier|ثلاجة|E6": {
+   "m": "Fan fault.",
+   "k": "The cooling fan or its motor.",
+   "f": "Haier service is needed."
+  },
+  "Haier|ميكروويف|E6": {
+   "m": "A fault in the main board, its memory, or its connection to the main board.",
+   "k": "The memory has lost its data, or the board was affected by heat or a power surge.",
+   "f": "A technician resets or replaces the board. If the appliance is new and under warranty, call service before opening anything."
+  },
+  "Midea|ثلاجة|E6": {
+   "m": "Communication failure between the main control board and the display board.",
+   "k": "The connections, a broken wire, possibly in the door, the display board, or the main board.",
+   "f": "Check the connections and the wire continuity, and if the wire is broken in the door, the door needs replacing."
+  },
+  "Midea|غسالة أطباق|E6": {
+   "m": "The thermistor is open.",
+   "k": "The thermistor or its wire.",
+   "f": "The thermistor needs checking."
+  },
+  "Midea|ميكروويف|E6": {
+   "m": "Keypad or touch board fault.",
+   "k": "The touch panel or its lead.",
+   "f": "Check the board's lead, and if it is sound, the board needs replacing."
+  },
+  "Toshiba|ثلاجة|E6": {
+   "m": "Communication fault.",
+   "k": "Between the boards, or with the display.",
+   "f": "Call a technician."
+  },
+  "Toshiba|غسالة ملابس|E6": {
+   "m": "Motor error, or water level sensor error.",
+   "k": "The level sensor hose is blocked or disconnected, or the sensor itself has failed.",
+   "f": "Check the sensor hose and clean it; if it is clear, the sensor needs calibrating or replacing by a technician."
+  },
+  "Sharp|غسالة ملابس|E6": {
+   "m": "Water level sensor (pressure switch) fault.",
+   "k": "The level sensor hose is blocked or disconnected, or the sensor itself has failed.",
+   "f": "Check the sensor hose and clean it; if it is clear, the sensor needs calibrating or replacing by a technician."
+  },
+  "Gree|تكييف|E6": {
+   "m": "Communication malfunction.",
+   "k": "The connection between the units is broken.",
+   "f": "Check the communication wires between the indoor and outdoor units."
+  },
+  "Daikin|تكييف|E6": {
+   "m": "Overcurrent or a lock in the STD compressor.",
+   "k": "The compressor or its circuit.",
+   "f": "Needs service."
+  },
+  "Hisense|مجفف ملابس|E6": {
+   "m": "Control unit fault.",
+   "k": "The board or the connections.",
+   "f": "Unplug the dryer and call authorised service."
+  },
+  "GE Appliances|مجفف ملابس|E6": {
+   "m": "The outlet air temperature sensor circuit is open.",
+   "k": "The outlet thermistor circuit.",
+   "f": "Check the outlet thermistor and replace it if the test confirms the fault."
+  },
+  "ASKO|مجفف ملابس|E6": {
+   "m": "Relay fault.",
+   "k": "The manual classifies it as a control unit fault.",
+   "f": "Note the code and call the service centre."
+  },
+  "Godrej|تكييف|E6": {
+   "m": "Communication fault between the indoor and outdoor units.",
+   "k": "The service manual gives the fault description only, with no specific cause.",
+   "f": "Check the communication cable between the units and the terminals."
+  },
+  "White Whale|غسالة ملابس|E6": {
+   "m": "The machine door is not shut tightly.",
+   "k": "The door is partly open, the lock has failed, or clothes are caught in the seal.",
+   "f": "Shut the door properly and take out anything caught. If the code stays, the lock needs replacing."
+  },
+  "Godrej|غسالة ملابس|E6": {
+   "m": "Water flooding.",
+   "k": "The inlet valve is not closing, or the pressure switch has failed.",
+   "f": "Close the tap and unplug the machine, then check the valve and the pressure switch."
+  },
+  "Dawlance|غسالة ملابس|E6": {
+   "m": "The machine does not turn, or stops suddenly, sometimes humming without rotating.",
+   "k": "Motor protection has triggered: an overload, or a failed motor or drive.",
+   "f": "Reduce the load and try again; if the code returns, the motor and the drive need checking."
+  },
+  "Voltas Beko|غسالة ملابس|E6": {
+   "m": "Motor or motor control circuit fault.",
+   "k": "The motor, the drive, or the connections.",
+   "f": "The motor and its connections need checking."
+  },
+  "Videocon|غسالة ملابس|E6": {
+   "m": "Motor fault.",
+   "k": "An overload, or the motor connections.",
+   "f": "Reduce the load and check the motor connections."
+  },
+  "Onida|غسالة ملابس|E6": {
+   "m": "Unbalanced load during the spin, which also shows as Ub.",
+   "k": "The clothes are on one side, or one heavy item on its own.",
+   "f": "Spread the clothes and run the spin again."
+  },
+  "ASKO|غسالة ملابس|E6": {
+   "m": "Water heating error.",
+   "k": "The heater, the relay or the temperature sensor (NTC) is not working properly.",
+   "f": "A technician measures the heater, the sensor and the relay; do not use hot programmes before it is repaired."
+  },
+  "Danby|غسالة ملابس|E6": {
+   "m": "Level sensor failure in the portable machine.",
+   "k": "The level sensor hose is blocked or disconnected, or the sensor itself has failed.",
+   "f": "Check the sensor hose and clean it; if it is clear, the sensor needs calibrating or replacing by a technician."
+  },
+  "Hitachi|غسالة ملابس|E6": {
+   "m": "Water level sensor error: the pressure switch signal or the hose is abnormal.",
+   "k": "The level sensor hose is blocked or disconnected, or the sensor itself has failed.",
+   "f": "Check the sensor hose and clean it; if it is clear, the sensor needs calibrating or replacing by a technician."
+  },
+  "Magic Chef|غسالة ملابس|E6": {
+   "m": "Door lock, on the MCSTCW21.",
+   "k": "The door or lid is not shut all the way or clothes are caught in it, or the lock or door switch has failed.",
+   "f": "Shut the door firmly until you hear the click and take any clothes out of the seal; if the code returns with the door shut, the lock or the switch needs replacing."
   }
  }
 }
