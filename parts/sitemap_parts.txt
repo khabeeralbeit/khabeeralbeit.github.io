@@ -35,6 +35,8 @@ https://khabeeralbeit.com/parts/dishwasher/drain_pump/
 https://khabeeralbeit.com/parts/dishwasher/filter/
 https://khabeeralbeit.com/parts/dishwasher/spray_arm/
 https://khabeeralbeit.com/parts/dishwasher/other/
+https://khabeeralbeit.com/parts/dishwasher/shelf/
+https://khabeeralbeit.com/parts/dishwasher/hose/
 https://khabeeralbeit.com/parts/refrigerant/
 https://khabeeralbeit.com/parts/refrigerant/refrigerant/
 https://khabeeralbeit.com/parts/washer/motor/موتور-عصر-نشافة-غسالة-نص-أوتوماتيك---متوافق-مع-توشيبا-وفريش/
@@ -511,6 +513,13 @@ https://khabeeralbeit.com/parts/washer/other/us-LG-Washer-Spider-Spinner-Support
 https://khabeeralbeit.com/parts/fridge/capacitor/كباسترات-تكييف-وتبريد-جميع-المقاسات-بسعر-موحد-من-30-5-إلى-60/
 https://khabeeralbeit.com/parts/fridge/other/كونتاكتور-30-أمبير-100-جنيه-عرض-الجمعة-البيضاء/
 https://khabeeralbeit.com/parts/fridge/other/وصلات-ألومنيوم-ماركة-DREAM-طول-3-متر-أسعار-عرض-بلاك-فرايدي-ا/
+https://khabeeralbeit.com/parts/washer/hose/Water-Inlet-Hose-for-Automatic-Washing-Machine-1-5m/
+https://khabeeralbeit.com/parts/washer/filter/Aqua-Special-Water-Filter-for-Washing-Machine/
+https://khabeeralbeit.com/parts/dishwasher/shelf/Eacam-Universal-Dishwasher-Basket-Cutlery-Dinnerware-Dishwas/
+https://khabeeralbeit.com/parts/dishwasher/filter/Generic-Dishwasher-Filter---Filter-for-Washing-Machines/
+https://khabeeralbeit.com/parts/dishwasher/hose/Universal-Drain-Hose-Extension-Pipe-Set-Washing-Machine-Drai/
+https://khabeeralbeit.com/parts/fridge/door_gasket/5304507202-Refrigerator-Door-Gasket-Seal/
+https://khabeeralbeit.com/parts/dishwasher/hose/Washing-Machine-and-Dishwasher-Drain-Hose-Y-Connector-18-24-/
 https://khabeeralbeit.com/parts/dishwasher/drain_pump/ae-POENVFPO-30W-Washing-Machine-Drain-Pump-Replacement-20L-per-/
 https://khabeeralbeit.com/parts/dishwasher/drain_pump/ae-00631200-631200-Drain-Pump-for-Dishwasher-BLP3-02-015-I-BLP3/
 https://khabeeralbeit.com/parts/dishwasher/drain_pump/ae-EAU62043401-EAU62043403-Dishwasher-Drain-Pump-Motor-for-Dish/
@@ -1040,6 +1049,7 @@ https://khabeeralbeit.com/parts/pn/mds38265303/
 https://khabeeralbeit.com/parts/pn/aha75673401/
 https://khabeeralbeit.com/parts/pn/agm30030702/
 https://khabeeralbeit.com/parts/pn/4434er0002h/
+https://khabeeralbeit.com/parts/pn/5304507202/
 https://khabeeralbeit.com/parts/pn/00631200/
 https://khabeeralbeit.com/parts/pn/eau62043401/
 https://khabeeralbeit.com/parts/pn/1748200100/
