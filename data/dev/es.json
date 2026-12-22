@@ -17517,5 +17517,62 @@
    "Asegúrese de que la lavadora no esté siendo alimentada con agua excesivamente caliente.",
    "Limpiar los filtros para que escurra bien el agua."
   ]
+ },
+ "4102ca9ae9": {
+  "sym": "Código E50 o E5E en la secadora Electrolux: El tambor está sobrecargado o no está dañado.",
+  "cause": "El tambor está sobrecargado, así que sobrecargue el motor o hay un problema con el sistema de rotación del tambor. Entre sus síntomas: el ciclo se detiene antes de terminar, o el tambor no está bien dañado.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Abra la puerta y vea si el tambor está sobrecargado o no, y retire la ropa si la carga excede la capacidad.",
+   "Asegúrese de que no haya nada que sujete el interior del traje.",
+   "Cerrar la puerta y volver a iniciar el programa.",
+   "Si el código es válido: corta la electricidad por un minuto (enchufe o disyuntor) y vuelve a encenderla.",
+   "Si el código aparece cada vez, o el tambor no está dañado bajo carga normal, o hay un sonido extraño en el sistema de circulación, esto es un mal funcionamiento real y requiere la intervención de un técnico."
+  ]
+ },
+ "f7f52238f2": {
+  "sym": "Código E40 en la secadora Electrolux: La puerta no está cerrada correctamente",
+  "cause": "La puerta no está cerrada correctamente, o la goma está sucia o dañada, o la cerradura de la puerta tiene suciedad y pelusa, o el tambor está sobrecargado.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Asegúrese de que no haya ropa atrapada entre la puerta y el neumático, y cierre la puerta hasta que escuche el sonido de la cerradura.",
+   "Limpiar la goma de la puerta con un paño suave y jabón neutro, y si está dañada sustituirla por una pieza original.",
+   "Limpie la cerradura de la puerta de suciedad y pelusa.",
+   "No aumente la carga más allá de la capacidad, porque el aumento ejerce presión sobre la puerta y la goma.",
+   "Desenchufe la alimentación durante 30 a 60 segundos y vuelva a encenderla.",
+   "Si el código no es válido, llame a un centro de servicio autorizado."
+  ]
+ },
+ "d76f05c596": {
+  "sym": "Código E60 en la secadora Electrolux: No calienta",
+  "cause": "La secadora no calienta y la ropa se moja: problema con la fuente de calor o la ventilación.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Asegúrese de que la secadora no esté instalada dentro de un armario cerrado y que haya espacio de ventilación a su alrededor.",
+   "Colóquelo en un lugar espacioso (más de 10-12 metros cuadrados) o abra una ventana/puerta durante el secado.",
+   "Limpie el filtro de pelusa, el intercambiador de calor y el sello de la puerta; la pelusa obstruye el aire y dificulta el secado.",
+   "Ejecutó un programa de secado cronometrado y, después de unos 30 minutos, la secadora se sentía caliente o no.",
+   "Si todavía hace frío, comuníquese con un centro de servicio autorizado."
+  ]
+ },
+ "eacf3ba6d7": {
+  "sym": "Código CE o CF en la secadora Electrolux: un problema con la electrónica",
+  "cause": "La electrónica de la secadora tiene un problema y no es un mal funcionamiento que se pueda solucionar en casa.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Llame a un centro de servicio autorizado.",
+   "Electrolux dice: No utilice el dispositivo hasta que esté reparado; desconecte el enchufe y no lo vuelva a conectar hasta que esté seguro de que está en buenas condiciones."
+  ]
+ },
+ "530345280d": {
+  "sym": "Código E20, C2 o pitido dos veces en la secadora Electrolux: Problema de drenaje",
+  "cause": "Problema de drenaje, bomba o software. Este código aparece en secadoras que drenan agua por una tubería.",
+  "steps": [
+   "Desenchufe la secadora antes de hacer cualquier cosa, limpie el filtro de pelusa antes de cada ciclo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Asegúrese de que la manguera de drenaje externa esté conectada correctamente al drenaje (si está presente).",
+   "Asegúrese de que la manguera no esté muerta, obstruida y que no tenga espirales; acórtela si es necesario para que pueda ir por el desagüe libremente.",
+   "Desconecte el enchufe durante 30 segundos y vuelva a encenderlo, luego elija un programa.",
+   "Si el código no es válido, llame a un centro de servicio autorizado."
+  ]
  }
 }

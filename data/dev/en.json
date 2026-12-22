@@ -17519,5 +17519,62 @@
    "Make sure that the washing machine is not being fed with excessively hot water.",
    "Clean the filters so that the water drains well."
   ]
+ },
+ "4102ca9ae9": {
+  "sym": "Code E50 or E5E in the Electrolux dryer: The drum is overloaded or not damaged.",
+  "cause": "The drum is overloaded, so overload the motor, or there is a problem with the drum rotation system. Among its signs: the cycle stops before it finishes, or the drum is not damaged well.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Open the door and see if the drum is overloaded or not, and remove clothes if the load exceeds the capacity.",
+   "Make sure that there is nothing holding the inside of the suit.",
+   "Close the door and start the program again.",
+   "If the code is valid: turn off the electricity for a minute (plug or breaker) and turn it on again.",
+   "If the code appears every time, or the drum is not damaged under normal load, or there is a strange sound from the circulation system - this is a real malfunction and requires a technician."
+  ]
+ },
+ "f7f52238f2": {
+  "sym": "Code E40 in the Electrolux dryer: The door is not closed correctly",
+  "cause": "The door is not closed correctly, or the rubber is dirty or damaged, or the door lock has dirt and lint in it, or the drum is overloaded.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Make sure that there are no clothes holding between the door and the tire, and close the door until you hear the lock sound.",
+   "Clean the door rubber with a soft cloth and mild soap, and if it is damaged, replace it with an original piece.",
+   "Clean the door lock from dirt and lint.",
+   "Do not increase the load beyond the capacity, because the increase puts pressure on the door and the rubber.",
+   "Unplug the power for 30-60 seconds and turn it on again.",
+   "If the code is invalid, call an authorized service center."
+  ]
+ },
+ "d76f05c596": {
+  "sym": "Code E60 in the Electrolux dryer: It does not heat up",
+  "cause": "The dryer does not heat up and the clothes get wet - a problem with the heating source or ventilation.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Make sure that the dryer is not installed inside a closed cupboard, and that there is ventilation space around it.",
+   "Place it in a spacious place (more than 10-12 square metres) or open a window/door during drying.",
+   "Clean the lint filter, heat exchanger, and door seal — lint clogs the air and impairs drying.",
+   "He ran a timed drying program, and after about 30 minutes, the dryer felt hot or not.",
+   "If it is still cold, contact an authorized service center."
+  ]
+ },
+ "eacf3ba6d7": {
+  "sym": "CE or CF code on the Electrolux dryer: a problem with the electronics",
+  "cause": "The electronics in the dryer have a problem, and this is not a malfunction that can be fixed at home.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Call an authorized service center.",
+   "Electrolux says: Do not use the device until it is repaired - disconnect the plug and do not connect it again until you are sure that it is in good condition."
+  ]
+ },
+ "530345280d": {
+  "sym": "Code E20, C2, or beep twice in Electrolux dryer: Drain problem",
+  "cause": "Drain, pump, or software problem. This code appears in dryers that drain water into a pipe.",
+  "steps": [
+   "Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Make sure that the external drain hose is properly connected to the drain (if present).",
+   "Make sure that the hose is not dead, not clogged, and has no coils - shorten it if necessary so that it goes down the drain freely.",
+   "Disconnect the plug for 30 seconds and turn it on again, then choose a program.",
+   "If the code is invalid, call an authorized service center."
+  ]
  }
 }

@@ -17519,5 +17519,62 @@
    "Çamaşır makinesine aşırı sıcak su beslenmediğinden emin olun.",
    "Suyun iyice akması için filtreleri temizleyin."
   ]
+ },
+ "4102ca9ae9": {
+  "sym": "Electrolux kurutucuda E50 veya E5E kodu: Tambur aşırı yüklenmiş veya hasar görmemiş.",
+  "cause": "Tambur aşırı yüklenmiş, dolayısıyla motora aşırı yük binmiş veya tambur dönüş sisteminde bir sorun var. Belirtileri arasında: döngünün bitmeden durması veya tamburun iyi hasar görmemiş olması.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kapağı açın ve tamburun aşırı yüklenip yüklenmediğine bakın ve yük kapasiteyi aşıyorsa kıyafetleri çıkarın.",
+   "Elbisenin içini tutan hiçbir şeyin olmadığından emin olun.",
+   "Kapağı kapatın ve programı yeniden başlatın.",
+   "Kod geçerliyse: elektriği bir dakikalığına kapatın (fiş veya kesici) ve tekrar açın.",
+   "Bu kod her seferinde görünüyorsa veya tambur normal yük altında hasar görmemişse veya sirkülasyon sisteminden garip bir ses geliyorsa, bu gerçek bir arızadır ve bir teknisyen gerektirir."
+  ]
+ },
+ "f7f52238f2": {
+  "sym": "Electrolux kurutucudaki E40 Kodu: Kapak doğru kapatılmamış",
+  "cause": "Kapak doğru kapatılmamış veya lastik kirli veya hasarlı veya kapı kilidinde kir ve tüy var veya tambur aşırı yüklenmiş.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kapı ile lastik arasında elbise kalmadığından emin olun ve kilit sesini duyana kadar kapıyı kapatın.",
+   "Kapı lastiğini yumuşak bir bez ve yumuşak sabunla temizleyin, hasarlıysa orijinal parçayla değiştirin.",
+   "Kapı kilidini kir ve tüylerden temizleyin.",
+   "Yükü kapasitenin üzerine çıkarmayın, çünkü bu artış kapıya ve kauçuğa baskı uygular.",
+   "Gücü 30-60 saniyeliğine prizden çekin ve tekrar açın.",
+   "Kod geçersizse yetkili servis merkezini arayın."
+  ]
+ },
+ "d76f05c596": {
+  "sym": "Electrolux kurutma makinesindeki E60 Kodu: Isınmıyor",
+  "cause": "Kurutma makinesi ısınmıyor ve çamaşırlar ıslanıyor - ısıtma kaynağında veya havalandırmada sorun var.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Kurutucunun kapalı bir dolap içerisine monte edilmediğinden ve çevresinde havalandırma boşluğu bulunduğundan emin olun.",
+   "Geniş bir yere (10-12 metrekareden fazla) yerleştirin veya kurutma sırasında bir pencere/kapı açın.",
+   "Tüy filtresini, ısı eşanjörünü ve kapı contasını temizleyin; tüy havayı tıkar ve kurumayı olumsuz etkiler.",
+   "Zamanlanmış bir kurutma programı çalıştırdı ve yaklaşık 30 dakika sonra kurutucunun sıcak olduğu veya ısınmadığı görüldü.",
+   "Hala soğuksa yetkili servise başvurun."
+  ]
+ },
+ "eacf3ba6d7": {
+  "sym": "Electrolux kurutma makinesinde CE veya CF kodu: elektroniklerde sorun var",
+  "cause": "Kurutma makinesinin elektroniklerinde sorun var ve bu evde düzeltilebilecek bir arıza değil.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Yetkili bir servis merkezini arayın.",
+   "Electrolux diyor ki: Cihazı tamir edilene kadar kullanmayın - fişini çekin ve iyi durumda olduğundan emin olana kadar tekrar takmayın."
+  ]
+ },
+ "530345280d": {
+  "sym": "Electrolux kurutma makinesinde E20, C2 kodu veya iki kez bip sesi: Tahliye sorunu",
+  "cause": "Tahliye, pompa veya yazılım sorunu. Bu kod, suyu bir boruya boşaltan kurutucularda görülür.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her döngüden önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Harici drenaj hortumunun drenaja (varsa) düzgün şekilde bağlandığından emin olun.",
+   "Hortumun ölü olmadığından, tıkalı olmadığından ve sarmal olmadığından emin olun; gerekirse kanalizasyona serbestçe akması için kısaltın.",
+   "Fişi 30 saniyeliğine çıkarın ve tekrar açın, ardından bir program seçin.",
+   "Kod geçersizse yetkili servis merkezini arayın."
+  ]
  }
 }
