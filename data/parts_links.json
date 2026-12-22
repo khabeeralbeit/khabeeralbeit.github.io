@@ -1,0 +1,3582 @@
+{
+ "9f5a626dec": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/washer/drain_pump/"
+  },
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "ec52a88aa2": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/washer/drain_pump/"
+  },
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "c1f1497af2": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/washer/drain_pump/"
+  },
+  {
+   "label": "قفل الباب",
+   "url": "/parts/washer/door_lock/"
+  }
+ ],
+ "6cf9b4cc74": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/washer/drain_pump/"
+  },
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "d076b5ed08": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  },
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "b9bbd2ef3b": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  }
+ ],
+ "d766019903": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "3bdf4743cd": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "226a1a674d": [
+  {
+   "label": "ترموستات",
+   "url": "/parts/fridge/thermostat/"
+  }
+ ],
+ "697d7bfbdb": [
+  {
+   "label": "فريون وشحن",
+   "url": "/parts/refrigerant/"
+  }
+ ],
+ "52e3c36365": [
+  {
+   "label": "جوان الباب",
+   "url": "/parts/washer/door_gasket/"
+  },
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "45ef6b5fea": [
+  {
+   "label": "ذراع الرش",
+   "url": "/parts/dishwasher/spray_arm/"
+  }
+ ],
+ "1246ac6aed": [
+  {
+   "label": "جوان الباب",
+   "url": "/parts/fridge/door_gasket/"
+  }
+ ],
+ "51463ac0c7": [
+  {
+   "label": "قفل الباب",
+   "url": "/parts/washer/door_lock/"
+  }
+ ],
+ "6a7498b58b": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "e3a3629f89": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "24b3bb10bf": [
+  {
+   "label": "قفل الباب",
+   "url": "/parts/washer/door_lock/"
+  }
+ ],
+ "995f700203": [
+  {
+   "label": "قفل الباب",
+   "url": "/parts/washer/door_lock/"
+  }
+ ],
+ "0e21d47736": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "6fbb0b3703": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "774b0ae16a": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "406d73027a": [
+  {
+   "label": "موتور",
+   "url": "/parts/washer/motor/"
+  }
+ ],
+ "13d92b0ca7": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "a9a8d74755": [
+  {
+   "label": "موتور",
+   "url": "/parts/washer/motor/"
+  }
+ ],
+ "231b9d5d0a": [
+  {
+   "label": "سير",
+   "url": "/parts/washer/belt/"
+  },
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "351abf8ba9": [
+  {
+   "label": "قفل الباب",
+   "url": "/parts/washer/door_lock/"
+  }
+ ],
+ "300d06a825": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "8efd98d1c8": [
+  {
+   "label": "قفل الباب",
+   "url": "/parts/washer/door_lock/"
+  }
+ ],
+ "5bcb4c40bb": [
+  {
+   "label": "قفل الباب",
+   "url": "/parts/washer/door_lock/"
+  }
+ ],
+ "41694c5e17": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "b1590394d6": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  },
+  {
+   "label": "موتور",
+   "url": "/parts/washer/motor/"
+  }
+ ],
+ "9d1b02dbd9": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  },
+  {
+   "label": "موتور",
+   "url": "/parts/washer/motor/"
+  }
+ ],
+ "17fb6cadb9": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  },
+  {
+   "label": "موتور",
+   "url": "/parts/washer/motor/"
+  }
+ ],
+ "c6d20412d0": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  },
+  {
+   "label": "موتور",
+   "url": "/parts/washer/motor/"
+  }
+ ],
+ "f4d2b6422b": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  },
+  {
+   "label": "حساس مستوى المياه",
+   "url": "/parts/washer/level_sensor/"
+  }
+ ],
+ "89391c3f67": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  },
+  {
+   "label": "موتور",
+   "url": "/parts/washer/motor/"
+  }
+ ],
+ "a83b224dcb": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "6178857dfd": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "37c6d58990": [
+  {
+   "label": "مؤقت",
+   "url": "/parts/washer/timer/"
+  }
+ ],
+ "29eb309921": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/washer/drain_pump/"
+  },
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "97546b0358": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  },
+  {
+   "label": "حساس مستوى المياه",
+   "url": "/parts/washer/level_sensor/"
+  }
+ ],
+ "451670717d": [
+  {
+   "label": "سخان/هيتر",
+   "url": "/parts/washer/heater/"
+  }
+ ],
+ "152f4b518b": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  },
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "f128e0c365": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/washer/drain_pump/"
+  },
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "c2784a06bc": [
+  {
+   "label": "حساس مستوى المياه",
+   "url": "/parts/washer/level_sensor/"
+  },
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "a68f6aed47": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  },
+  {
+   "label": "موتور",
+   "url": "/parts/washer/motor/"
+  }
+ ],
+ "44dfb651bd": [
+  {
+   "label": "سخان/هيتر",
+   "url": "/parts/washer/heater/"
+  }
+ ],
+ "ca2418f300": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "78e0cceedb": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "ae0a0fcefa": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "7b8316bddc": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  },
+  {
+   "label": "موتور",
+   "url": "/parts/washer/motor/"
+  }
+ ],
+ "8ec886c034": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "9c596bd338": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "c491c76b9a": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  },
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "d51ca79f72": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "e392873746": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/fridge/control_board/"
+  }
+ ],
+ "deb9f2c855": [
+  {
+   "label": "قفل الباب",
+   "url": "/parts/washer/door_lock/"
+  }
+ ],
+ "6ed9ab76f4": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "9d2495d4e2": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/washer/drain_pump/"
+  },
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "2de6c0001a": [
+  {
+   "label": "سير",
+   "url": "/parts/washer/belt/"
+  },
+  {
+   "label": "موتور",
+   "url": "/parts/washer/motor/"
+  }
+ ],
+ "a64464e835": [
+  {
+   "label": "جوان الباب",
+   "url": "/parts/washer/door_gasket/"
+  }
+ ],
+ "027b7dfd54": [
+  {
+   "label": "قفل الباب",
+   "url": "/parts/washer/door_lock/"
+  }
+ ],
+ "9ea1abbad0": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "ba5c449e16": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "71d8ddc403": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  }
+ ],
+ "132e3857c7": [
+  {
+   "label": "فريون وشحن",
+   "url": "/parts/refrigerant/"
+  }
+ ],
+ "5ad4d662e1": [
+  {
+   "label": "سخان/هيتر",
+   "url": "/parts/fridge/heater/"
+  }
+ ],
+ "f679986ae6": [
+  {
+   "label": "سخان/هيتر",
+   "url": "/parts/fridge/heater/"
+  }
+ ],
+ "97b1cfdd4e": [
+  {
+   "label": "سخان/هيتر",
+   "url": "/parts/fridge/heater/"
+  }
+ ],
+ "1e26d6e6eb": [
+  {
+   "label": "سخان/هيتر",
+   "url": "/parts/fridge/heater/"
+  }
+ ],
+ "eddcf1d8d0": [
+  {
+   "label": "مؤقت",
+   "url": "/parts/washer/timer/"
+  }
+ ],
+ "fb56740b24": [
+  {
+   "label": "حساس مستوى المياه",
+   "url": "/parts/washer/level_sensor/"
+  },
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "51a70209e0": [
+  {
+   "label": "فريون وشحن",
+   "url": "/parts/refrigerant/"
+  }
+ ],
+ "ffef1a7878": [
+  {
+   "label": "فريون وشحن",
+   "url": "/parts/refrigerant/"
+  }
+ ],
+ "a2646cd23c": [
+  {
+   "label": "سخان/هيتر",
+   "url": "/parts/fridge/heater/"
+  }
+ ],
+ "fee547fd27": [
+  {
+   "label": "فريون وشحن",
+   "url": "/parts/refrigerant/"
+  }
+ ],
+ "e1fea95c26": [
+  {
+   "label": "فريون وشحن",
+   "url": "/parts/refrigerant/"
+  }
+ ],
+ "c22cdb4545": [
+  {
+   "label": "فريون وشحن",
+   "url": "/parts/refrigerant/"
+  }
+ ],
+ "e710d1839b": [
+  {
+   "label": "فريون وشحن",
+   "url": "/parts/refrigerant/"
+  }
+ ],
+ "bf85534daf": [
+  {
+   "label": "فريون وشحن",
+   "url": "/parts/refrigerant/"
+  }
+ ],
+ "8a4075499d": [
+  {
+   "label": "فريون وشحن",
+   "url": "/parts/refrigerant/"
+  }
+ ],
+ "f98c222dc1": [
+  {
+   "label": "فريون وشحن",
+   "url": "/parts/refrigerant/"
+  }
+ ],
+ "b8eab3c2ff": [
+  {
+   "label": "فريون وشحن",
+   "url": "/parts/refrigerant/"
+  }
+ ],
+ "4dbaa2208d": [
+  {
+   "label": "فريون وشحن",
+   "url": "/parts/refrigerant/"
+  }
+ ],
+ "537f2604c5": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/washer/drain_pump/"
+  }
+ ],
+ "b7ec8f72e3": [
+  {
+   "label": "قفل الباب",
+   "url": "/parts/washer/door_lock/"
+  },
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "0971a6e95b": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/washer/drain_pump/"
+  },
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "d9eb64835a": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "87099e09a0": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "e99b7fa42f": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "901808b1cd": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "ea69cadd9a": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  }
+ ],
+ "cb26fa7930": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "ee0bea20bc": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "618085909f": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "eefde96fcd": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "84ecc99751": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "12df038dfa": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  },
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "de75d62da1": [
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "88ecf8c648": [
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "1f1e6439ae": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "9216dbd419": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "896e635e70": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "de9d3058b6": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "6731614567": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "2bc4087eb8": [
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "3f4f02fdfd": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "80cde94b3d": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  }
+ ],
+ "5f226b2c68": [
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "2b641b8ab6": [
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "014d6b1377": [
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "13b943b0e0": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "fc5925c454": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  },
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "27c8cdd8bd": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "9c75e464bf": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "dcbd6b91b2": [
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "db7377cae6": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "168ca96324": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "959e31ebe2": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  }
+ ],
+ "f3cf8dcaa1": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "4084e3eb61": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "9001e846a8": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "7fc2a8b309": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "3e7b3f9fb6": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "006e7f4ccd": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "075ed27b5e": [
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "1f53251d13": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  }
+ ],
+ "6f3185a192": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  }
+ ],
+ "3885789c39": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "e88fb32e77": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  }
+ ],
+ "6bfd198e9f": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  },
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "59afa933d7": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "4a9afe3790": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "b837fbe030": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "947255b7e8": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "3f31a858d9": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "7a280e2fa2": [
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "3f41106ddf": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "824210d09d": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  }
+ ],
+ "1d96d49c92": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  },
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "52387ca96c": [
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "cdbdae61e2": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  },
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "9485ab4069": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "ea3a35724d": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "f46ad70f9c": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  },
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "8f43a55c8a": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  },
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "3cd5c43d3b": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  }
+ ],
+ "6a8e2fca44": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "bb8ed65348": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  }
+ ],
+ "b09e6f9f5e": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "4d3d9be9d6": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  }
+ ],
+ "2513c0c2ff": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "b668f09101": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  }
+ ],
+ "ffe7165d90": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "09ca3e7d81": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  },
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "ccd40ca509": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  }
+ ],
+ "98e91bf8da": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "3575eb6f47": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "5396c38571": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "8d2fcc8d2d": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  }
+ ],
+ "1faead8257": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  }
+ ],
+ "78176bd3d7": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  },
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "15d0071547": [
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "8a8f11dd8f": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "02359bff12": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  }
+ ],
+ "2f87760ee9": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  }
+ ],
+ "2e8c5c9ef1": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "3d056a735a": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "3379d58a59": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "f49582e928": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  }
+ ],
+ "ab4eed430d": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "16d8d8e00e": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  },
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "a3cd4e17e0": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  },
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "4382f88a33": [
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "5fd6a64669": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "f37f35f5fb": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "9fa684c19d": [
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "3b20c11b07": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "8f45d40ba5": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "b07e90b581": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "abc8eed9e2": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  },
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "8b3914a604": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  },
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "caf93e94bb": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  },
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "a0ccbd1470": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  },
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "339be23339": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  },
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "2b62f5284c": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "f9c2da8898": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "1975602735": [
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "af75c06903": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "a88e355d14": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "c0896666f1": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  },
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "ecb0fa996a": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "f0fb902c7f": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "ea7e3d1b11": [
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "e6b3328830": [
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "55b8148908": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "c7e008444e": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  }
+ ],
+ "4b552f393e": [
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "fd8984bf59": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  }
+ ],
+ "bbe446c859": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  }
+ ],
+ "b3e5baad51": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  },
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "82913108fc": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  }
+ ],
+ "8b439d943a": [
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "0841fcd98c": [
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "a684cbf301": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "50a85b4341": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "57a689711f": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "34a996b8c3": [
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "882fcf1ada": [
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "f2d182cfbf": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "c1eed04fb9": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "bf5829fa99": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  },
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "4d6aa42b2f": [
+  {
+   "label": "قفل الباب",
+   "url": "/parts/washer/door_lock/"
+  }
+ ],
+ "95f9ef1d37": [
+  {
+   "label": "موتور",
+   "url": "/parts/washer/motor/"
+  }
+ ],
+ "b35cf2db4d": [
+  {
+   "label": "موتور",
+   "url": "/parts/washer/motor/"
+  }
+ ],
+ "6f3dcc4e13": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  },
+  {
+   "label": "موتور",
+   "url": "/parts/washer/motor/"
+  }
+ ],
+ "366a055880": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "55992d3bd7": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  },
+  {
+   "label": "موتور",
+   "url": "/parts/washer/motor/"
+  }
+ ],
+ "350aa8a39f": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "937a2c1c30": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "ba3a03f572": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "58f86c12fd": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  },
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "e63461664d": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "632dce7c44": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  },
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "9dc73e8e89": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  },
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "dfa19535a3": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  },
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "2497d14bc3": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  },
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "129bf5a6ec": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "78b1309ca7": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  },
+  {
+   "label": "موتور",
+   "url": "/parts/washer/motor/"
+  }
+ ],
+ "92406e3574": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  },
+  {
+   "label": "سخان/هيتر",
+   "url": "/parts/washer/heater/"
+  }
+ ],
+ "2e4ce782c3": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "311845fc0d": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "fb4cbe518a": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "35e05a919d": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "ac1ea9a4ec": [
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "64ab7d7613": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  },
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "b12cb82419": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  },
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "424844c76e": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "63e17b05b8": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "ea31779321": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "57848c06ae": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "36be0a4dbe": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "c9e4582a12": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "274287b799": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "fd50da3e48": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "0353e38de6": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  },
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "1fc2a2c29f": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "d14081ea9a": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "8f4c513b5d": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "dc5ebdf142": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  },
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "11323efd26": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "6c82661a2f": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "fcce408fc5": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "c6b0d37ad9": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/washer/drain_pump/"
+  },
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "74570bd084": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/washer/drain_pump/"
+  },
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "f0e639ef19": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "b783e72087": [
+  {
+   "label": "حساس مستوى المياه",
+   "url": "/parts/washer/level_sensor/"
+  }
+ ],
+ "8a349a5d9d": [
+  {
+   "label": "قفل الباب",
+   "url": "/parts/washer/door_lock/"
+  },
+  {
+   "label": "مؤقت",
+   "url": "/parts/washer/timer/"
+  }
+ ],
+ "5b4f4e3ce3": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  },
+  {
+   "label": "قفل الباب",
+   "url": "/parts/washer/door_lock/"
+  }
+ ],
+ "fd812497d8": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  },
+  {
+   "label": "قفل الباب",
+   "url": "/parts/washer/door_lock/"
+  }
+ ],
+ "599af876c6": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  },
+  {
+   "label": "قفل الباب",
+   "url": "/parts/washer/door_lock/"
+  }
+ ],
+ "75e80d17b8": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  },
+  {
+   "label": "قفل الباب",
+   "url": "/parts/washer/door_lock/"
+  }
+ ],
+ "d94bf1c7fb": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  },
+  {
+   "label": "موتور",
+   "url": "/parts/washer/motor/"
+  }
+ ],
+ "8990ff30d5": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  },
+  {
+   "label": "موتور",
+   "url": "/parts/washer/motor/"
+  }
+ ],
+ "aabd242f51": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  },
+  {
+   "label": "موتور",
+   "url": "/parts/washer/motor/"
+  }
+ ],
+ "0f7507a4a5": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  },
+  {
+   "label": "موتور",
+   "url": "/parts/washer/motor/"
+  }
+ ],
+ "373cb05896": [
+  {
+   "label": "سخان/هيتر",
+   "url": "/parts/washer/heater/"
+  }
+ ],
+ "ba1b6c1fbc": [
+  {
+   "label": "سخان/هيتر",
+   "url": "/parts/washer/heater/"
+  }
+ ],
+ "ed588f6de5": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  },
+  {
+   "label": "سخان/هيتر",
+   "url": "/parts/washer/heater/"
+  }
+ ],
+ "2dc20af467": [
+  {
+   "label": "سخان/هيتر",
+   "url": "/parts/washer/heater/"
+  },
+  {
+   "label": "موتور",
+   "url": "/parts/washer/motor/"
+  }
+ ],
+ "eb83d7b76a": [
+  {
+   "label": "سخان/هيتر",
+   "url": "/parts/washer/heater/"
+  }
+ ],
+ "84054fa95b": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "ac93d3e966": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "9bea22f3e2": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "5ce1559817": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "f5757b8281": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "51c48109b4": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "709488b1ec": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "897bebd6b1": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "bcd9cf68c6": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  },
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "b7e57daa1f": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  },
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "28d7076232": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  },
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "85d7b3071d": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  },
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "e2d6c969e3": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "f2c854bfcf": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "c413dd21e4": [
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "21323236ca": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "74bd4d95ef": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  },
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "9a51ce5247": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "dad7806fa5": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "c2e66d8dd2": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "3618c8bc24": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "3d72b06152": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "6ec04285e5": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "f1fa50dc32": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "aff2fb9484": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "13dd1f2e29": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "e1ea34feee": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "54ef94fbf4": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  },
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "37b2b65db7": [
+  {
+   "label": "فريون وشحن",
+   "url": "/parts/refrigerant/"
+  }
+ ],
+ "b07d5518f0": [
+  {
+   "label": "فريون وشحن",
+   "url": "/parts/refrigerant/"
+  }
+ ],
+ "5eb2cb5df9": [
+  {
+   "label": "فريون وشحن",
+   "url": "/parts/refrigerant/"
+  }
+ ],
+ "8db7a929e8": [
+  {
+   "label": "فريون وشحن",
+   "url": "/parts/refrigerant/"
+  }
+ ],
+ "12550e4be0": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "14edc31ea1": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  },
+  {
+   "label": "مؤقت",
+   "url": "/parts/washer/timer/"
+  }
+ ],
+ "1970402442": [
+  {
+   "label": "سير",
+   "url": "/parts/washer/belt/"
+  },
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "050340ff03": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  },
+  {
+   "label": "سخان/هيتر",
+   "url": "/parts/washer/heater/"
+  }
+ ],
+ "3c829665af": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "cc61729a8c": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "0b1d3d3a12": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "facf555fe2": [
+  {
+   "label": "سير",
+   "url": "/parts/washer/belt/"
+  },
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "b92dd79bcd": [
+  {
+   "label": "سير",
+   "url": "/parts/washer/belt/"
+  },
+  {
+   "label": "موتور",
+   "url": "/parts/washer/motor/"
+  }
+ ],
+ "0e74cb2a22": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/washer/drain_pump/"
+  },
+  {
+   "label": "صمام دخول المياه",
+   "url": "/parts/washer/water_inlet_valve/"
+  }
+ ],
+ "e25926885b": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "fd6a29f0b1": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "f0c2349140": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "957e4e8129": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/washer/drain_pump/"
+  },
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "c468c7e900": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "498403f337": [
+  {
+   "label": "ممتص الاهتزاز",
+   "url": "/parts/washer/shock_absorber/"
+  }
+ ],
+ "741743827c": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "bf576a4b5d": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "24472c705f": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/washer/drain_pump/"
+  },
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "ed59c640c3": [
+  {
+   "label": "ممتص الاهتزاز",
+   "url": "/parts/washer/shock_absorber/"
+  }
+ ],
+ "9d1862a3e9": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "801b3d2236": [
+  {
+   "label": "حساس مستوى المياه",
+   "url": "/parts/washer/level_sensor/"
+  }
+ ],
+ "ed7066beb4": [
+  {
+   "label": "قفل الباب",
+   "url": "/parts/washer/door_lock/"
+  }
+ ],
+ "5280d546eb": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "a5b81b83b3": [
+  {
+   "label": "حساس مستوى المياه",
+   "url": "/parts/washer/level_sensor/"
+  },
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "9e3cfa3360": [
+  {
+   "label": "حساس مستوى المياه",
+   "url": "/parts/washer/level_sensor/"
+  }
+ ],
+ "afc7961178": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "080a668e1f": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "646b952918": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "730b034947": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  },
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "8a73cadc73": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "1fc3716160": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  },
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "d18256d4e8": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "28ade7fdff": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "cbf22889c4": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "d412ae24fb": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "d53f494414": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "3c5c4ae4f4": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "2f215f8e79": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "34c7c10e20": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "9ba137076d": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "5035fabdc7": [
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "3a6450ef44": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  },
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "3d1555a944": [
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "0b4ac457cd": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  }
+ ],
+ "aa8a4759cc": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  },
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "86fbc960df": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  }
+ ],
+ "1d127fa049": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "dac18f8db4": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "1c7ac7c973": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/washer/drain_pump/"
+  },
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "63017912c4": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  },
+  {
+   "label": "قفل الباب",
+   "url": "/parts/washer/door_lock/"
+  }
+ ],
+ "3e1cfb8c93": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  },
+  {
+   "label": "موتور",
+   "url": "/parts/washer/motor/"
+  }
+ ],
+ "1ca7d6939d": [
+  {
+   "label": "سير",
+   "url": "/parts/washer/belt/"
+  },
+  {
+   "label": "موتور",
+   "url": "/parts/washer/motor/"
+  }
+ ],
+ "f4711b261b": [
+  {
+   "label": "سير",
+   "url": "/parts/washer/belt/"
+  },
+  {
+   "label": "موتور",
+   "url": "/parts/washer/motor/"
+  }
+ ],
+ "9ec049842d": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "45b69e4c20": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "fbd9bf3ab4": [
+  {
+   "label": "صمام دخول المياه",
+   "url": "/parts/washer/water_inlet_valve/"
+  },
+  {
+   "label": "حساس مستوى المياه",
+   "url": "/parts/washer/level_sensor/"
+  }
+ ],
+ "f360f30dba": [
+  {
+   "label": "حساس مستوى المياه",
+   "url": "/parts/washer/level_sensor/"
+  }
+ ],
+ "b713379437": [
+  {
+   "label": "قفل الباب",
+   "url": "/parts/washer/door_lock/"
+  }
+ ],
+ "810a663061": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/washer/drain_pump/"
+  }
+ ],
+ "6679d892f3": [
+  {
+   "label": "سخان/هيتر",
+   "url": "/parts/fridge/heater/"
+  },
+  {
+   "label": "ترموستات",
+   "url": "/parts/fridge/thermostat/"
+  }
+ ],
+ "fa5d53d91d": [
+  {
+   "label": "سخان/هيتر",
+   "url": "/parts/fridge/heater/"
+  }
+ ],
+ "ed9399b30f": [
+  {
+   "label": "فريون وشحن",
+   "url": "/parts/refrigerant/"
+  }
+ ],
+ "94077c1f1c": [
+  {
+   "label": "فريون وشحن",
+   "url": "/parts/refrigerant/"
+  }
+ ],
+ "de2b5f42e3": [
+  {
+   "label": "فريون وشحن",
+   "url": "/parts/refrigerant/"
+  }
+ ],
+ "4fa0bddf59": [
+  {
+   "label": "كومبروسر (كباس)",
+   "url": "/parts/fridge/compressor/"
+  },
+  {
+   "label": "فريون وشحن",
+   "url": "/parts/refrigerant/"
+  }
+ ],
+ "c0873e9631": [
+  {
+   "label": "جوان الباب",
+   "url": "/parts/fridge/door_gasket/"
+  }
+ ],
+ "ccdee601e6": [
+  {
+   "label": "كومبروسر (كباس)",
+   "url": "/parts/fridge/compressor/"
+  }
+ ],
+ "e048c64572": [
+  {
+   "label": "جوان الباب",
+   "url": "/parts/fridge/door_gasket/"
+  }
+ ],
+ "5aa3d4bd7b": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/fridge/control_board/"
+  }
+ ],
+ "dd6a3f9a17": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/fridge/control_board/"
+  }
+ ],
+ "1184f9f3e5": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/fridge/control_board/"
+  }
+ ],
+ "c879a23516": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/fridge/control_board/"
+  },
+  {
+   "label": "سخان/هيتر",
+   "url": "/parts/fridge/heater/"
+  }
+ ],
+ "0b9242e205": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/fridge/control_board/"
+  }
+ ],
+ "826e295890": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/fridge/control_board/"
+  }
+ ],
+ "d2008d4bd5": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/fridge/control_board/"
+  }
+ ],
+ "4d413b3c97": [
+  {
+   "label": "سخان/هيتر",
+   "url": "/parts/fridge/heater/"
+  },
+  {
+   "label": "كومبروسر (كباس)",
+   "url": "/parts/fridge/compressor/"
+  }
+ ],
+ "5a776baf2c": [
+  {
+   "label": "كومبروسر (كباس)",
+   "url": "/parts/fridge/compressor/"
+  }
+ ],
+ "0ed5b6ffe0": [
+  {
+   "label": "جوان الباب",
+   "url": "/parts/fridge/door_gasket/"
+  },
+  {
+   "label": "كومبروسر (كباس)",
+   "url": "/parts/fridge/compressor/"
+  }
+ ],
+ "9c46532892": [
+  {
+   "label": "كومبروسر (كباس)",
+   "url": "/parts/fridge/compressor/"
+  }
+ ],
+ "65726df66c": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "a039b26dc2": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/washer/drain_pump/"
+  },
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "de708a5c7d": [
+  {
+   "label": "جوان الباب",
+   "url": "/parts/washer/door_gasket/"
+  },
+  {
+   "label": "قفل الباب",
+   "url": "/parts/washer/door_lock/"
+  }
+ ],
+ "7fc73935d4": [
+  {
+   "label": "موتور",
+   "url": "/parts/washer/motor/"
+  }
+ ],
+ "1a9be8ef4e": [
+  {
+   "label": "سخان/هيتر",
+   "url": "/parts/washer/heater/"
+  }
+ ],
+ "d0653c0f65": [
+  {
+   "label": "جوان الباب",
+   "url": "/parts/washer/door_gasket/"
+  }
+ ],
+ "a8a485d4fa": [
+  {
+   "label": "موتور",
+   "url": "/parts/washer/motor/"
+  },
+  {
+   "label": "قفل الباب",
+   "url": "/parts/washer/door_lock/"
+  }
+ ],
+ "ba53aa8c60": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "bd1f3a3ace": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "f5daaf0c9e": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  }
+ ],
+ "61102c3cbc": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "076169060f": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  },
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "8ca3a464a7": [
+  {
+   "label": "جوان الباب",
+   "url": "/parts/washer/door_gasket/"
+  },
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "30f1ee6b60": [
+  {
+   "label": "جوان الباب",
+   "url": "/parts/washer/door_gasket/"
+  },
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "b054ee1bb9": [
+  {
+   "label": "جوان الباب",
+   "url": "/parts/washer/door_gasket/"
+  },
+  {
+   "label": "قفل الباب",
+   "url": "/parts/washer/door_lock/"
+  }
+ ],
+ "b6309382da": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/washer/drain_pump/"
+  },
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "73f956e0ae": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "cc0c2c44d6": [
+  {
+   "label": "موتور",
+   "url": "/parts/washer/motor/"
+  }
+ ],
+ "a01164fd29": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  },
+  {
+   "label": "قفل الباب",
+   "url": "/parts/washer/door_lock/"
+  }
+ ],
+ "235ca2b1a6": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/washer/drain_pump/"
+  },
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "c0f29fdda0": [
+  {
+   "label": "جوان الباب",
+   "url": "/parts/washer/door_gasket/"
+  },
+  {
+   "label": "قفل الباب",
+   "url": "/parts/washer/door_lock/"
+  }
+ ],
+ "898f158cba": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  },
+  {
+   "label": "مؤقت",
+   "url": "/parts/washer/timer/"
+  }
+ ],
+ "183611f781": [
+  {
+   "label": "موتور",
+   "url": "/parts/washer/motor/"
+  }
+ ],
+ "6fc6a40a64": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "5a58c03f11": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  },
+  {
+   "label": "سخان/هيتر",
+   "url": "/parts/washer/heater/"
+  }
+ ],
+ "766e6774da": [
+  {
+   "label": "موتور",
+   "url": "/parts/washer/motor/"
+  },
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "431fc0ef4c": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/washer/drain_pump/"
+  },
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "fff21eb3af": [
+  {
+   "label": "صمام دخول المياه",
+   "url": "/parts/washer/water_inlet_valve/"
+  },
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "3a1214e041": [
+  {
+   "label": "جوان الباب",
+   "url": "/parts/washer/door_gasket/"
+  },
+  {
+   "label": "قفل الباب",
+   "url": "/parts/washer/door_lock/"
+  }
+ ],
+ "9f6d112ea3": [
+  {
+   "label": "موتور",
+   "url": "/parts/washer/motor/"
+  }
+ ],
+ "c85c1eff53": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/washer/drain_pump/"
+  }
+ ],
+ "f98dbe8594": [
+  {
+   "label": "موتور",
+   "url": "/parts/washer/motor/"
+  }
+ ],
+ "e205fe3166": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "892e9520fa": [
+  {
+   "label": "مؤقت",
+   "url": "/parts/washer/timer/"
+  }
+ ],
+ "883d6bd647": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "043ec2a9fd": [
+  {
+   "label": "فريون وشحن",
+   "url": "/parts/refrigerant/"
+  }
+ ],
+ "7dde2027a4": [
+  {
+   "label": "فريون وشحن",
+   "url": "/parts/refrigerant/"
+  }
+ ],
+ "bef23b3a07": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "dfee04d3fc": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "bf029cc597": [
+  {
+   "label": "جوان الباب",
+   "url": "/parts/washer/door_gasket/"
+  },
+  {
+   "label": "قفل الباب",
+   "url": "/parts/washer/door_lock/"
+  }
+ ],
+ "487221bdd9": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "267fa9a53f": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/fridge/control_board/"
+  },
+  {
+   "label": "جوان الباب",
+   "url": "/parts/fridge/door_gasket/"
+  }
+ ],
+ "cd408be3cb": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/fridge/control_board/"
+  }
+ ],
+ "248b615e8d": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/fridge/control_board/"
+  }
+ ],
+ "1e792a5a12": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/fridge/control_board/"
+  }
+ ],
+ "9b8b5bb16e": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/fridge/control_board/"
+  },
+  {
+   "label": "كومبروسر (كباس)",
+   "url": "/parts/fridge/compressor/"
+  }
+ ],
+ "eafa9e5439": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/fridge/control_board/"
+  }
+ ],
+ "4d218146d2": [
+  {
+   "label": "كومبروسر (كباس)",
+   "url": "/parts/fridge/compressor/"
+  },
+  {
+   "label": "ترموستات",
+   "url": "/parts/fridge/thermostat/"
+  }
+ ],
+ "3a2b777079": [
+  {
+   "label": "جوان الباب",
+   "url": "/parts/fridge/door_gasket/"
+  }
+ ],
+ "c3c265729c": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/washer/drain_pump/"
+  }
+ ],
+ "8d11e00b8f": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "9ac40bd6cc": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/washer/drain_pump/"
+  },
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "89a34962ee": [
+  {
+   "label": "قفل الباب",
+   "url": "/parts/washer/door_lock/"
+  }
+ ],
+ "b345355a1e": [
+  {
+   "label": "حساس مستوى المياه",
+   "url": "/parts/washer/level_sensor/"
+  }
+ ],
+ "c4490ffc82": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/washer/drain_pump/"
+  },
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "adab32c63b": [
+  {
+   "label": "موتور",
+   "url": "/parts/washer/motor/"
+  }
+ ],
+ "43513ffa71": [
+  {
+   "label": "سخان/هيتر",
+   "url": "/parts/washer/heater/"
+  }
+ ],
+ "bf3d57d307": [
+  {
+   "label": "صمام دخول المياه",
+   "url": "/parts/washer/water_inlet_valve/"
+  },
+  {
+   "label": "حساس مستوى المياه",
+   "url": "/parts/washer/level_sensor/"
+  }
+ ],
+ "80073cb657": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/washer/drain_pump/"
+  },
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "c480ab1fff": [
+  {
+   "label": "حساس مستوى المياه",
+   "url": "/parts/washer/level_sensor/"
+  }
+ ],
+ "8d1e16eadc": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "46327ff461": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "1c9e59a428": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "68b04e1813": [
+  {
+   "label": "فريون وشحن",
+   "url": "/parts/refrigerant/"
+  }
+ ],
+ "7f077980fa": [
+  {
+   "label": "فريون وشحن",
+   "url": "/parts/refrigerant/"
+  }
+ ],
+ "3fdbe13055": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/fridge/control_board/"
+  }
+ ],
+ "ebe03a4b6f": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/washer/drain_pump/"
+  }
+ ],
+ "27b71996b9": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "4197bfdef9": [
+  {
+   "label": "قفل الباب",
+   "url": "/parts/washer/door_lock/"
+  },
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "79b3518f18": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "325ecf5542": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "79879faf9a": [
+  {
+   "label": "قفل الباب",
+   "url": "/parts/washer/door_lock/"
+  }
+ ],
+ "d54176c946": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "2629081875": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "682b5488c3": [
+  {
+   "label": "سخان/هيتر",
+   "url": "/parts/washer/heater/"
+  }
+ ],
+ "b9292f600f": [
+  {
+   "label": "موتور",
+   "url": "/parts/washer/motor/"
+  }
+ ],
+ "2e0bfeb094": [
+  {
+   "label": "حساس مستوى المياه",
+   "url": "/parts/washer/level_sensor/"
+  }
+ ],
+ "2a8df11edf": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "d319e33722": [
+  {
+   "label": "فريون وشحن",
+   "url": "/parts/refrigerant/"
+  }
+ ],
+ "b1a39c6cac": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/fridge/control_board/"
+  }
+ ],
+ "28477b9424": [
+  {
+   "label": "جوان الباب",
+   "url": "/parts/fridge/door_gasket/"
+  }
+ ],
+ "977bfec468": [
+  {
+   "label": "فريون وشحن",
+   "url": "/parts/refrigerant/"
+  }
+ ],
+ "15f3a27a4a": [
+  {
+   "label": "فريون وشحن",
+   "url": "/parts/refrigerant/"
+  }
+ ],
+ "4cce1cfd63": [
+  {
+   "label": "حساس مستوى المياه",
+   "url": "/parts/washer/level_sensor/"
+  }
+ ],
+ "6b8c32341f": [
+  {
+   "label": "موتور",
+   "url": "/parts/washer/motor/"
+  }
+ ],
+ "1acc3572e4": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "292f81fe51": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "15b9ef684b": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "b9c0092e30": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "6e76c88d58": [
+  {
+   "label": "قفل الباب",
+   "url": "/parts/washer/door_lock/"
+  }
+ ],
+ "dfaf2ab09b": [
+  {
+   "label": "قفل الباب",
+   "url": "/parts/washer/door_lock/"
+  }
+ ],
+ "d5c6f7bc7e": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "e400c29b74": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "43ace12bf7": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  },
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "30f316fe76": [
+  {
+   "label": "موتور",
+   "url": "/parts/dishwasher/motor/"
+  }
+ ],
+ "f1affdd38c": [
+  {
+   "label": "ذراع الرش",
+   "url": "/parts/dishwasher/spray_arm/"
+  }
+ ],
+ "8990997f68": [
+  {
+   "label": "مؤقت",
+   "url": "/parts/washer/timer/"
+  }
+ ],
+ "16145822ec": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/washer/drain_pump/"
+  },
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "ee76bdee85": [
+  {
+   "label": "مؤقت",
+   "url": "/parts/washer/timer/"
+  }
+ ],
+ "8d716fe7de": [
+  {
+   "label": "قفل الباب",
+   "url": "/parts/washer/door_lock/"
+  }
+ ],
+ "6ccc8c6908": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "d78c53cc77": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "384f384aff": [
+  {
+   "label": "حساس مستوى المياه",
+   "url": "/parts/washer/level_sensor/"
+  },
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "c9f8d09158": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/washer/drain_pump/"
+  },
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "6e00b65ef1": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/washer/drain_pump/"
+  }
+ ],
+ "db4bbb6d7c": [
+  {
+   "label": "موتور",
+   "url": "/parts/washer/motor/"
+  }
+ ],
+ "717e46333e": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "79f3617b06": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "19caaf7cad": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/washer/drain_pump/"
+  }
+ ],
+ "617a9e1cd1": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/washer/control_board/"
+  }
+ ],
+ "159f3d2d89": [
+  {
+   "label": "حساس مستوى المياه",
+   "url": "/parts/washer/level_sensor/"
+  },
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "cbda0136ad": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "e07e5322f1": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "c2211e2a43": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "fcd3d263ff": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "8f780531cc": [
+  {
+   "label": "خرطوم",
+   "url": "/parts/washer/hose/"
+  }
+ ],
+ "28f47fefcf": [
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/fridge/control_board/"
+  }
+ ],
+ "217b4ce438": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/washer/drain_pump/"
+  }
+ ],
+ "b8e88fb881": [
+  {
+   "label": "فريون وشحن",
+   "url": "/parts/refrigerant/"
+  }
+ ],
+ "c0a1b1c073": [
+  {
+   "label": "فريون وشحن",
+   "url": "/parts/refrigerant/"
+  }
+ ],
+ "098fbd67cd": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "117fa5ce1e": [
+  {
+   "label": "فلتر",
+   "url": "/parts/dishwasher/filter/"
+  }
+ ],
+ "c1f8a91c37": [
+  {
+   "label": "طلمبة الصرف",
+   "url": "/parts/dishwasher/drain_pump/"
+  },
+  {
+   "label": "بوردة/كارته التحكم",
+   "url": "/parts/dishwasher/control_board/"
+  }
+ ],
+ "0622a56fc9": [
+  {
+   "label": "فريون وشحن",
+   "url": "/parts/refrigerant/"
+  }
+ ],
+ "e86956b680": [
+  {
+   "label": "فريون وشحن",
+   "url": "/parts/refrigerant/"
+  }
+ ]
+}

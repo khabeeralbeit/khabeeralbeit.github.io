@@ -24,7 +24,7 @@ td.num{white-space:nowrap;font-variant-numeric:tabular-nums}
 .kv{display:grid;grid-template-columns:170px 1fr;gap:6px 12px;font-size:15px}
 .kv dt{color:var(--muted)}
 .kv dd{margin:0}
-.warn{background:#fff7e8;border-color:#f0dcb4;color:var(--warn);font-size:14px}
+.warn{background:#fff4e5;border:1px solid #e0a343;border-inline-start:6px solid #c9770a;color:#7a3d00;font-size:15px;font-weight:600;padding:10px 12px;border-radius:6px}
 .note{font-size:13px;color:var(--muted)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:18px 0}
 .grid a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--ink)}
