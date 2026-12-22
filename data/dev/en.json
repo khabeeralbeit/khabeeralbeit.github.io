@@ -12545,7 +12545,9 @@
    "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn off the air conditioner at the breaker for a minute and turn it back on, and see if the code comes back or not.",
    "If it comes back soon, the internal board needs to be replaced - certified technician."
-  ]
+  ],
+  "doc": "Midea — New Error Code System, technical support (December 2019)",
+  "note": "Midea numbers the same code differently between series, so a code can mean something else on another model. The series is printed on the model plate on the indoor unit or in the unit's manual: if the plate says AB, the AB series table is yours; if it says something else, the other table is."
  },
  "4db1794431": {
   "sym": "Code E1: Communication error between the indoor and outdoor unit",
@@ -12555,7 +12557,9 @@
    "Turn the breaker off for a minute, then switch it back on.",
    "Make sure that the cable between the two units is intact and not crushed or cut.",
    "If the code comes back, use the communication cable or the two boards - a certified technician."
-  ]
+  ],
+  "doc": "Midea — New Error Code System, technical support (December 2019)",
+  "note": "Midea numbers the same code differently between series, so a code can mean something else on another model. The series is printed on the model plate on the indoor unit or in the unit's manual: if the plate says AB, the AB series table is yours; if it says something else, the other table is."
  },
  "2f79899d7e": {
   "sym": "Code E2: Error in detecting the zero-crossing signal",
@@ -12564,7 +12568,9 @@
    "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, the internal board — certified technician."
-  ]
+  ],
+  "doc": "Midea — New Error Code System, technical support (December 2019)",
+  "note": "Midea numbers the same code differently between series, so a code can mean something else on another model. The series is printed on the model plate on the indoor unit or in the unit's manual: if the plate says AB, the AB series table is yours; if it says something else, the other table is."
  },
  "6373f377cd": {
   "sym": "Code E3: The indoor unit fan speed is out of control",
@@ -12574,7 +12580,9 @@
    "Turn off the air conditioning, disconnect the electricity, and clean the filters.",
    "Make sure that nothing is blocking the path of the air or standing in the head of the shuttlecock.",
    "If the code comes back, use the fan motor or board - a certified technician."
-  ]
+  ],
+  "doc": "Midea — New Error Code System, technical support (December 2019)",
+  "note": "Midea numbers the same code differently between series, so a code can mean something else on another model. The series is printed on the model plate on the indoor unit or in the unit's manual: if the plate says AB, the AB series table is yours; if it says something else, the other table is."
  },
  "ef477dc9ff": {
   "sym": "Code E4: The room temperature sensor T1 is open or closed",
@@ -12583,7 +12591,9 @@
    "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, the sensor or its connector will need to be checked and changed - a certified technician."
-  ]
+  ],
+  "doc": "Midea — New Error Code System, technical support (December 2019)",
+  "note": "Midea numbers the same code differently between series, so a code can mean something else on another model. The series is printed on the model plate on the indoor unit or in the unit's manual: if the plate says AB, the AB series table is yours; if it says something else, the other table is."
  },
  "394665f165": {
   "sym": "Code E5: Cooling coil temperature sensor T2 is open or closed",
@@ -12592,7 +12602,9 @@
    "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, the sensor needs to be replaced - certified technician."
-  ]
+  ],
+  "doc": "Midea — New Error Code System, technical support (December 2019)",
+  "note": "Midea numbers the same code differently between series, so a code can mean something else on another model. The series is printed on the model plate on the indoor unit or in the unit's manual: if the plate says AB, the AB series table is yours; if it says something else, the other table is."
  },
  "37b2b65db7": {
   "sym": "EC code: Freon leak detection",
@@ -12602,7 +12614,9 @@
    "Turn off the air conditioner.",
    "Do not try to supply Freon yourself and do not open any connection in the circuit.",
    "Freon and welding are the work of a certified refrigeration technician, and he is the one who detects the location of the leak."
-  ]
+  ],
+  "doc": "Midea — New Error Code System, technical support (December 2019)",
+  "note": "Midea numbers the same code differently between series, so a code can mean something else on another model. The series is printed on the model plate on the indoor unit or in the unit's manual: if the plate says AB, the AB series table is yours; if it says something else, the other table is."
  },
  "d3cc971969": {
   "sym": "Code E6 or Eb: Communication error between the indoor unit board and the display board",
@@ -12611,7 +12625,9 @@
    "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, use the display cable or motherboard - a certified technician."
-  ]
+  ],
+  "doc": "Midea — New Error Code System, technical support (December 2019)",
+  "note": "Midea numbers the same code differently between series, so a code can mean something else on another model. The series is printed on the model plate on the indoor unit or in the unit's manual: if the plate says AB, the AB series table is yours; if it says something else, the other table is."
  },
  "1c72798988": {
   "sym": "Code F0: Over-current protection",
@@ -12620,7 +12636,9 @@
    "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, a certified technician will check the compressor and external board."
-  ]
+  ],
+  "doc": "Midea — New Error Code System, technical support (December 2019)",
+  "note": "Midea numbers the same code differently between series, so a code can mean something else on another model. The series is printed on the model plate on the indoor unit or in the unit's manual: if the plate says AB, the AB series table is yours; if it says something else, the other table is."
  },
  "39f7a75493": {
   "sym": "Code F1: The outside air temperature sensor T4 is open or closed.",
@@ -12629,7 +12647,9 @@
    "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, the sensor needs to be replaced - certified technician."
-  ]
+  ],
+  "doc": "Midea — New Error Code System, technical support (December 2019)",
+  "note": "Midea numbers the same code differently between series, so a code can mean something else on another model. The series is printed on the model plate on the indoor unit or in the unit's manual: if the plate says AB, the AB series table is yours; if it says something else, the other table is."
  },
  "9f7b8b9584": {
   "sym": "Code F2: Condensing coil temperature sensor T3 is open or closed",
@@ -12638,7 +12658,9 @@
    "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, the sensor needs to be replaced - certified technician."
-  ]
+  ],
+  "doc": "Midea — New Error Code System, technical support (December 2019)",
+  "note": "Midea numbers the same code differently between series, so a code can mean something else on another model. The series is printed on the model plate on the indoor unit or in the unit's manual: if the plate says AB, the AB series table is yours; if it says something else, the other table is."
  },
  "a3b940cdf8": {
   "sym": "Code F3: Compressor exhaust temperature sensor T5 is open or closed",
@@ -12647,7 +12669,9 @@
    "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, the sensor needs to be replaced - certified technician."
-  ]
+  ],
+  "doc": "Midea — New Error Code System, technical support (December 2019)",
+  "note": "Midea numbers the same code differently between series, so a code can mean something else on another model. The series is printed on the model plate on the indoor unit or in the unit's manual: if the plate says AB, the AB series table is yours; if it says something else, the other table is."
  },
  "0f38555417": {
   "sym": "Code F4: Malfunction in the EEPROM settings of the external unit",
@@ -12656,7 +12680,9 @@
    "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, the external board - certified technician."
-  ]
+  ],
+  "doc": "Midea — New Error Code System, technical support (December 2019)",
+  "note": "Midea numbers the same code differently between series, so a code can mean something else on another model. The series is printed on the model plate on the indoor unit or in the unit's manual: if the plate says AB, the AB series table is yours; if it says something else, the other table is."
  },
  "7789ab2f8b": {
   "sym": "Code F5: The outdoor unit fan speed is out of control",
@@ -12665,7 +12691,9 @@
    "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn off the air conditioner, and see that the outdoor unit is not covered and the air conditioner is open.",
    "If the code comes back, the fan or the board - a certified technician."
-  ]
+  ],
+  "doc": "Midea — New Error Code System, technical support (December 2019)",
+  "note": "Midea numbers the same code differently between series, so a code can mean something else on another model. The series is printed on the model plate on the indoor unit or in the unit's manual: if the plate says AB, the AB series table is yours; if it says something else, the other table is."
  },
  "bdaf6c733a": {
   "sym": "Code P0: Malfunction of IPM module or IGBT surge protection",
@@ -12674,7 +12702,9 @@
    "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, use the IPM module or the external board - a certified technician."
-  ]
+  ],
+  "doc": "Midea — New Error Code System, technical support (December 2019)",
+  "note": "Midea numbers the same code differently between series, so a code can mean something else on another model. The series is printed on the model plate on the indoor unit or in the unit's manual: if the plate says AB, the AB series table is yours; if it says something else, the other table is."
  },
  "b69eaf4675": {
   "sym": "Code P1: DC voltage between P and N outside the range",
@@ -12684,7 +12714,9 @@
    "Make sure that the house’s electricity is stable and that the breaker is not disconnected.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back with proper electricity, the external power supply is certified by a technician."
-  ]
+  ],
+  "doc": "Midea — New Error Code System, technical support (December 2019)",
+  "note": "Midea numbers the same code differently between series, so a code can mean something else on another model. The series is printed on the model plate on the indoor unit or in the unit's manual: if the plate says AB, the AB series table is yours; if it says something else, the other table is."
  },
  "a1ab0d297b": {
   "sym": "Code P2: Protection against overheating of the compressor head or IPM",
@@ -12694,7 +12726,9 @@
    "Clean the coil of the outdoor unit and make sure that the air around it is open.",
    "Leave the air conditioner to cool for 20 minutes and try again.",
    "If the code is repeated, a certified technician will check the charge and ventilation."
-  ]
+  ],
+  "doc": "Midea — New Error Code System, technical support (December 2019)",
+  "note": "Midea numbers the same code differently between series, so a code can mean something else on another model. The series is printed on the model plate on the indoor unit or in the unit's manual: if the plate says AB, the AB series table is yours; if it says something else, the other table is."
  },
  "4994bc5701": {
   "sym": "Code P4: Malfunction in the inverter compressor drive",
@@ -12703,7 +12737,9 @@
    "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
    "Turn the breaker off for a minute, then switch it back on.",
    "If the code comes back, a certified technician will check the drive and compressor."
-  ]
+  ],
+  "doc": "Midea — New Error Code System, technical support (December 2019)",
+  "note": "Midea numbers the same code differently between series, so a code can mean something else on another model. The series is printed on the model plate on the indoor unit or in the unit's manual: if the plate says AB, the AB series table is yours; if it says something else, the other table is."
  },
  "11d3749e4c": {
   "sym": "Code P1: Protection from high or low voltage",
@@ -19086,5 +19122,108 @@
    "The machine will discharge the water by itself. Wait until it has drained.",
    "Once the water is out: switch the machine off, unplug it, turn off the tap and contact the nearest authorised service agent."
   ]
+ },
+ "1a34272879": {
+  "sym": "Code E1 (AB series): indoor unit EEPROM parameter error",
+  "cause": "The AB series service manual says the code means the EEPROM parameters on the indoor board are faulty.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "A technician checks the indoor board and replaces it if the parameters are damaged. This is not home work."
+  ],
+  "doc": "Midea — AB series service manual (2020)",
+  "note": "Midea numbers the same code differently between series, so a code can mean something else on another model. The series is printed on the model plate on the indoor unit or in the unit's manual: if the plate says AB, the AB series table is yours; if it says something else, the other table is."
+ },
+ "2a7b70b82b": {
+  "sym": "Code E2 (AB series): zero-crossing signal detection error",
+  "cause": "The AB series service manual says the code means the board cannot read the zero-crossing signal from the power supply.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "A technician checks the power feed to the unit and the indoor board."
+  ],
+  "doc": "Midea — AB series service manual (2020)",
+  "note": "Midea numbers the same code differently between series, so a code can mean something else on another model. The series is printed on the model plate on the indoor unit or in the unit's manual: if the plate says AB, the AB series table is yours; if it says something else, the other table is."
+ },
+ "c8743e2656": {
+  "sym": "Code E3 (AB series): indoor fan speed outside the normal range",
+  "cause": "The AB series service manual says the code means the indoor fan is running outside its normal speed range.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Clean the indoor filter first; a clogged filter loads the fan.",
+   "If the code stays, a technician checks the indoor fan motor."
+  ],
+  "doc": "Midea — AB series service manual (2020)",
+  "note": "Midea numbers the same code differently between series, so a code can mean something else on another model. The series is printed on the model plate on the indoor unit or in the unit's manual: if the plate says AB, the AB series table is yours; if it says something else, the other table is."
+ },
+ "52da378b04": {
+  "sym": "Code E5 (AB series): room temperature sensor T1 open or short circuited",
+  "cause": "The AB series service manual says the code means the indoor room sensor T1 is open circuit or short circuited.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "A technician measures sensor T1 and replaces it if its reading is wrong."
+  ],
+  "doc": "Midea — AB series service manual (2020)",
+  "note": "Midea numbers the same code differently between series, so a code can mean something else on another model. The series is printed on the model plate on the indoor unit or in the unit's manual: if the plate says AB, the AB series table is yours; if it says something else, the other table is."
+ },
+ "40586e77cb": {
+  "sym": "Code E6 (AB series): evaporator coil sensor T2 open or short circuited",
+  "cause": "The AB series service manual says the code means the evaporator coil sensor T2 is open circuit or short circuited.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "A technician measures sensor T2 on the coil and replaces it if its reading is wrong."
+  ],
+  "doc": "Midea — AB series service manual (2020)",
+  "note": "Midea numbers the same code differently between series, so a code can mean something else on another model. The series is printed on the model plate on the indoor unit or in the unit's manual: if the plate says AB, the AB series table is yours; if it says something else, the other table is."
+ },
+ "da4db70a09": {
+  "sym": "Code E7 (AB series): condenser sensor T3 or outdoor sensor T4 open or short circuited",
+  "cause": "The AB series service manual says the code means the condenser coil sensor T3 or the outdoor temperature sensor T4 is open circuit or short circuited, on some models.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "A technician measures both sensors in the outdoor unit and replaces the faulty one."
+  ],
+  "doc": "Midea — AB series service manual (2020)",
+  "note": "Midea numbers the same code differently between series, so a code can mean something else on another model. The series is printed on the model plate on the indoor unit or in the unit's manual: if the plate says AB, the AB series table is yours; if it says something else, the other table is."
+ },
+ "7cc85a0304": {
+  "sym": "Code E8 (AB series): outdoor fan speed outside the normal range",
+  "cause": "The AB series service manual says the code means the outdoor fan is running outside its normal speed range, on some models.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "A technician checks the outdoor fan motor and its run capacitor."
+  ],
+  "doc": "Midea — AB series service manual (2020)",
+  "note": "Midea numbers the same code differently between series, so a code can mean something else on another model. The series is printed on the model plate on the indoor unit or in the unit's manual: if the plate says AB, the AB series table is yours; if it says something else, the other table is."
+ },
+ "f04110b073": {
+  "sym": "Code E9 (AB series): indoor to outdoor communication error",
+  "cause": "The AB series service manual says the code means communication between the indoor and outdoor units has failed, on some models.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "A technician checks the cable between the two units and its terminals, then the communication board."
+  ],
+  "doc": "Midea — AB series service manual (2020)",
+  "note": "Midea numbers the same code differently between series, so a code can mean something else on another model. The series is printed on the model plate on the indoor unit or in the unit's manual: if the plate says AB, the AB series table is yours; if it says something else, the other table is."
+ },
+ "b8e88fb881": {
+  "sym": "Code EC (AB series): refrigerant leak detected",
+  "cause": "The AB series service manual says the code means the unit has detected a leak in the refrigerant circuit.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Do not just top up the gas; a technician finds and repairs the leak first, then recharges.",
+   "Any work on the refrigerant circuit must be done by a licensed air-conditioning technician."
+  ],
+  "doc": "Midea — AB series service manual (2020)",
+  "note": "Midea numbers the same code differently between series, so a code can mean something else on another model. The series is printed on the model plate on the indoor unit or in the unit's manual: if the plate says AB, the AB series table is yours; if it says something else, the other table is."
+ },
+ "c0a1b1c073": {
+  "sym": "Code P6 (AB series): high pressure protection",
+  "cause": "The AB series service manual says the code means the unit has entered high pressure protection, on some models.",
+  "steps": [
+   "Unplug the air conditioner and switch off its breaker before doing anything, don't open the panel yourself, and if you smell burning or see sparks, cut the power from the main breaker first.",
+   "Clean the indoor filter and the outdoor condenser, and let the unit cool before restarting.",
+   "If the code returns, a technician measures the pressure and finds the cause. Do not top up gas blindly."
+  ],
+  "doc": "Midea — AB series service manual (2020)",
+  "note": "Midea numbers the same code differently between series, so a code can mean something else on another model. The series is printed on the model plate on the indoor unit or in the unit's manual: if the plate says AB, the AB series table is yours; if it says something else, the other table is."
  }
 }

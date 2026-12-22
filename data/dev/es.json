@@ -12543,7 +12543,9 @@
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague el aire acondicionado en el disyuntor por un minuto y vuelva a encenderlo, y vea si se devuelve el código o no.",
    "Si vuelve pronto, es necesario reemplazar la placa interna - técnico certificado."
-  ]
+  ],
+  "doc": "Midea — nuevo sistema de códigos de error, soporte técnico (diciembre de 2019)",
+  "note": "Midea numera el mismo código de forma distinta según la serie, así que un código puede significar otra cosa en otro modelo. La serie viene en la placa de modelo de la unidad interior o en el manual: si la placa dice AB, le corresponde la tabla de la serie AB; si dice otra cosa, le corresponde la otra tabla."
  },
  "4db1794431": {
   "sym": "Código E1: Error de comunicación entre la unidad interior y exterior",
@@ -12553,7 +12555,9 @@
    "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Asegúrese de que el cable entre las dos unidades esté intacto y no aplastado ni cortado.",
    "Si el código vuelve, utilice el cable de comunicación o las dos placas - un técnico certificado."
-  ]
+  ],
+  "doc": "Midea — nuevo sistema de códigos de error, soporte técnico (diciembre de 2019)",
+  "note": "Midea numera el mismo código de forma distinta según la serie, así que un código puede significar otra cosa en otro modelo. La serie viene en la placa de modelo de la unidad interior o en el manual: si la placa dice AB, le corresponde la tabla de la serie AB; si dice otra cosa, le corresponde la otra tabla."
  },
  "2f79899d7e": {
   "sym": "Código E2: Error al detectar la señal de cruce por cero",
@@ -12562,7 +12566,9 @@
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve, la placa interna es un técnico certificado."
-  ]
+  ],
+  "doc": "Midea — nuevo sistema de códigos de error, soporte técnico (diciembre de 2019)",
+  "note": "Midea numera el mismo código de forma distinta según la serie, así que un código puede significar otra cosa en otro modelo. La serie viene en la placa de modelo de la unidad interior o en el manual: si la placa dice AB, le corresponde la tabla de la serie AB; si dice otra cosa, le corresponde la otra tabla."
  },
  "6373f377cd": {
   "sym": "Código E3: La velocidad del ventilador de la unidad interior está fuera de control",
@@ -12572,7 +12578,9 @@
    "Apagar el aire acondicionado, desconectar la electricidad y limpiar los filtros.",
    "Asegúrese de que no haya nada que bloquee el paso del aire o que quede en la cabeza del volante.",
    "Si el código vuelve a aparecer, utilice el motor o la placa del ventilador (un técnico certificado)."
-  ]
+  ],
+  "doc": "Midea — nuevo sistema de códigos de error, soporte técnico (diciembre de 2019)",
+  "note": "Midea numera el mismo código de forma distinta según la serie, así que un código puede significar otra cosa en otro modelo. La serie viene en la placa de modelo de la unidad interior o en el manual: si la placa dice AB, le corresponde la tabla de la serie AB; si dice otra cosa, le corresponde la otra tabla."
  },
  "ef477dc9ff": {
   "sym": "Código E4: El sensor de temperatura ambiente T1 está abierto o cerrado",
@@ -12581,7 +12589,9 @@
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve a aparecer, será necesario revisar y cambiar el sensor o su conector: un técnico certificado."
-  ]
+  ],
+  "doc": "Midea — nuevo sistema de códigos de error, soporte técnico (diciembre de 2019)",
+  "note": "Midea numera el mismo código de forma distinta según la serie, así que un código puede significar otra cosa en otro modelo. La serie viene en la placa de modelo de la unidad interior o en el manual: si la placa dice AB, le corresponde la tabla de la serie AB; si dice otra cosa, le corresponde la otra tabla."
  },
  "394665f165": {
   "sym": "Código E5: El sensor de temperatura del serpentín de refrigeración T2 está abierto o cerrado",
@@ -12590,7 +12600,9 @@
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve a aparecer, es necesario reemplazar el sensor - técnico certificado."
-  ]
+  ],
+  "doc": "Midea — nuevo sistema de códigos de error, soporte técnico (diciembre de 2019)",
+  "note": "Midea numera el mismo código de forma distinta según la serie, así que un código puede significar otra cosa en otro modelo. La serie viene en la placa de modelo de la unidad interior o en el manual: si la placa dice AB, le corresponde la tabla de la serie AB; si dice otra cosa, le corresponde la otra tabla."
  },
  "37b2b65db7": {
   "sym": "Código CE: Detección de fuga de freón",
@@ -12600,7 +12612,9 @@
    "Apague el aire acondicionado.",
    "No intente suministrar freón usted mismo y no abra ninguna conexión en el circuito.",
    "El freón y la soldadura son trabajo de un técnico en refrigeración certificado, y él es quien detecta la ubicación de la fuga."
-  ]
+  ],
+  "doc": "Midea — nuevo sistema de códigos de error, soporte técnico (diciembre de 2019)",
+  "note": "Midea numera el mismo código de forma distinta según la serie, así que un código puede significar otra cosa en otro modelo. La serie viene en la placa de modelo de la unidad interior o en el manual: si la placa dice AB, le corresponde la tabla de la serie AB; si dice otra cosa, le corresponde la otra tabla."
  },
  "d3cc971969": {
   "sym": "Código E6 o Eb: Error de comunicación entre el tablero de la unidad interior y el tablero de visualización",
@@ -12609,7 +12623,9 @@
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve, utilice el cable de pantalla o la placa base: un técnico certificado."
-  ]
+  ],
+  "doc": "Midea — nuevo sistema de códigos de error, soporte técnico (diciembre de 2019)",
+  "note": "Midea numera el mismo código de forma distinta según la serie, así que un código puede significar otra cosa en otro modelo. La serie viene en la placa de modelo de la unidad interior o en el manual: si la placa dice AB, le corresponde la tabla de la serie AB; si dice otra cosa, le corresponde la otra tabla."
  },
  "1c72798988": {
   "sym": "Código F0: Protección contra sobrecorriente",
@@ -12618,7 +12634,9 @@
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve, un técnico certificado revisará el compresor y la placa externa."
-  ]
+  ],
+  "doc": "Midea — nuevo sistema de códigos de error, soporte técnico (diciembre de 2019)",
+  "note": "Midea numera el mismo código de forma distinta según la serie, así que un código puede significar otra cosa en otro modelo. La serie viene en la placa de modelo de la unidad interior o en el manual: si la placa dice AB, le corresponde la tabla de la serie AB; si dice otra cosa, le corresponde la otra tabla."
  },
  "39f7a75493": {
   "sym": "Código F1: El sensor de temperatura del aire exterior T4 está abierto o cerrado.",
@@ -12627,7 +12645,9 @@
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve a aparecer, es necesario reemplazar el sensor - técnico certificado."
-  ]
+  ],
+  "doc": "Midea — nuevo sistema de códigos de error, soporte técnico (diciembre de 2019)",
+  "note": "Midea numera el mismo código de forma distinta según la serie, así que un código puede significar otra cosa en otro modelo. La serie viene en la placa de modelo de la unidad interior o en el manual: si la placa dice AB, le corresponde la tabla de la serie AB; si dice otra cosa, le corresponde la otra tabla."
  },
  "9f7b8b9584": {
   "sym": "Código F2: El sensor de temperatura del serpentín de condensación T3 está abierto o cerrado",
@@ -12636,7 +12656,9 @@
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve a aparecer, es necesario reemplazar el sensor - técnico certificado."
-  ]
+  ],
+  "doc": "Midea — nuevo sistema de códigos de error, soporte técnico (diciembre de 2019)",
+  "note": "Midea numera el mismo código de forma distinta según la serie, así que un código puede significar otra cosa en otro modelo. La serie viene en la placa de modelo de la unidad interior o en el manual: si la placa dice AB, le corresponde la tabla de la serie AB; si dice otra cosa, le corresponde la otra tabla."
  },
  "a3b940cdf8": {
   "sym": "Código F3: El sensor de temperatura de escape del compresor T5 está abierto o cerrado",
@@ -12645,7 +12667,9 @@
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve a aparecer, es necesario reemplazar el sensor - técnico certificado."
-  ]
+  ],
+  "doc": "Midea — nuevo sistema de códigos de error, soporte técnico (diciembre de 2019)",
+  "note": "Midea numera el mismo código de forma distinta según la serie, así que un código puede significar otra cosa en otro modelo. La serie viene en la placa de modelo de la unidad interior o en el manual: si la placa dice AB, le corresponde la tabla de la serie AB; si dice otra cosa, le corresponde la otra tabla."
  },
  "0f38555417": {
   "sym": "Código F4: Mal funcionamiento en la configuración de EEPROM de la unidad externa",
@@ -12654,7 +12678,9 @@
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve, la placa externa es un técnico certificado."
-  ]
+  ],
+  "doc": "Midea — nuevo sistema de códigos de error, soporte técnico (diciembre de 2019)",
+  "note": "Midea numera el mismo código de forma distinta según la serie, así que un código puede significar otra cosa en otro modelo. La serie viene en la placa de modelo de la unidad interior o en el manual: si la placa dice AB, le corresponde la tabla de la serie AB; si dice otra cosa, le corresponde la otra tabla."
  },
  "7789ab2f8b": {
   "sym": "Código F5: La velocidad del ventilador de la unidad exterior está fuera de control",
@@ -12663,7 +12689,9 @@
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague el aire acondicionado y compruebe que la unidad exterior no esté cubierta y que el aire acondicionado esté abierto.",
    "Si el código vuelve, el ventilador o la placa, un técnico certificado."
-  ]
+  ],
+  "doc": "Midea — nuevo sistema de códigos de error, soporte técnico (diciembre de 2019)",
+  "note": "Midea numera el mismo código de forma distinta según la serie, así que un código puede significar otra cosa en otro modelo. La serie viene en la placa de modelo de la unidad interior o en el manual: si la placa dice AB, le corresponde la tabla de la serie AB; si dice otra cosa, le corresponde la otra tabla."
  },
  "bdaf6c733a": {
   "sym": "Código P0: Mal funcionamiento del módulo IPM o protección contra sobretensiones IGBT",
@@ -12672,7 +12700,9 @@
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve, utilice el módulo IPM o la placa externa: un técnico certificado."
-  ]
+  ],
+  "doc": "Midea — nuevo sistema de códigos de error, soporte técnico (diciembre de 2019)",
+  "note": "Midea numera el mismo código de forma distinta según la serie, así que un código puede significar otra cosa en otro modelo. La serie viene en la placa de modelo de la unidad interior o en el manual: si la placa dice AB, le corresponde la tabla de la serie AB; si dice otra cosa, le corresponde la otra tabla."
  },
  "b69eaf4675": {
   "sym": "Código P1: voltaje CC entre P y N fuera del rango",
@@ -12682,7 +12712,9 @@
    "Asegúrese de que la electricidad de la casa sea estable y que el disyuntor no esté desconectado.",
    "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve con electricidad adecuada, la fuente de alimentación externa está certificada por un técnico."
-  ]
+  ],
+  "doc": "Midea — nuevo sistema de códigos de error, soporte técnico (diciembre de 2019)",
+  "note": "Midea numera el mismo código de forma distinta según la serie, así que un código puede significar otra cosa en otro modelo. La serie viene en la placa de modelo de la unidad interior o en el manual: si la placa dice AB, le corresponde la tabla de la serie AB; si dice otra cosa, le corresponde la otra tabla."
  },
  "a1ab0d297b": {
   "sym": "Código P2: Protección contra sobrecalentamiento del cabezal del compresor o IPM",
@@ -12692,7 +12724,9 @@
    "Limpie el serpentín de la unidad exterior y asegúrese de que el aire a su alrededor esté abierto.",
    "Deje que el aire acondicionado se enfríe durante 20 minutos y vuelva a intentarlo.",
    "Si el código se repite, un técnico certificado comprobará la carga y la ventilación."
-  ]
+  ],
+  "doc": "Midea — nuevo sistema de códigos de error, soporte técnico (diciembre de 2019)",
+  "note": "Midea numera el mismo código de forma distinta según la serie, así que un código puede significar otra cosa en otro modelo. La serie viene en la placa de modelo de la unidad interior o en el manual: si la placa dice AB, le corresponde la tabla de la serie AB; si dice otra cosa, le corresponde la otra tabla."
  },
  "4994bc5701": {
   "sym": "Código P4: Mal funcionamiento en el accionamiento del compresor inversor",
@@ -12701,7 +12735,9 @@
    "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
    "Apague el interruptor automático un minuto y vuelva a encenderlo.",
    "Si el código vuelve, un técnico certificado revisará la transmisión y el compresor."
-  ]
+  ],
+  "doc": "Midea — nuevo sistema de códigos de error, soporte técnico (diciembre de 2019)",
+  "note": "Midea numera el mismo código de forma distinta según la serie, así que un código puede significar otra cosa en otro modelo. La serie viene en la placa de modelo de la unidad interior o en el manual: si la placa dice AB, le corresponde la tabla de la serie AB; si dice otra cosa, le corresponde la otra tabla."
  },
  "11d3749e4c": {
   "sym": "Código P1: Protección contra alto o bajo voltaje",
@@ -19084,5 +19120,108 @@
    "La máquina desaguará sola. Espere a que termine de vaciar.",
    "Cuando el agua haya salido: apague la máquina, desenchúfela, cierre el grifo y llame al servicio técnico autorizado más cercano."
   ]
+ },
+ "1a34272879": {
+  "sym": "Código E1 (serie AB): error de parámetros EEPROM de la unidad interior",
+  "cause": "El manual de servicio de la serie AB dice que el código significa que los parámetros EEPROM de la placa interior están dañados.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "El técnico revisa la placa interior y la cambia si los parámetros están dañados. Esto no se hace en casa."
+  ],
+  "doc": "Midea — manual de servicio de la serie AB (2020)",
+  "note": "Midea numera el mismo código de forma distinta según la serie, así que un código puede significar otra cosa en otro modelo. La serie viene en la placa de modelo de la unidad interior o en el manual: si la placa dice AB, le corresponde la tabla de la serie AB; si dice otra cosa, le corresponde la otra tabla."
+ },
+ "2a7b70b82b": {
+  "sym": "Código E2 (serie AB): error de detección de la señal de cruce por cero",
+  "cause": "El manual de servicio de la serie AB dice que el código significa que la placa no lee la señal de cruce por cero de la alimentación.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "El técnico revisa la alimentación de la unidad y la placa interior."
+  ],
+  "doc": "Midea — manual de servicio de la serie AB (2020)",
+  "note": "Midea numera el mismo código de forma distinta según la serie, así que un código puede significar otra cosa en otro modelo. La serie viene en la placa de modelo de la unidad interior o en el manual: si la placa dice AB, le corresponde la tabla de la serie AB; si dice otra cosa, le corresponde la otra tabla."
+ },
+ "c8743e2656": {
+  "sym": "Código E3 (serie AB): la velocidad del ventilador interior está fuera del rango normal",
+  "cause": "El manual de servicio de la serie AB dice que el código significa que el ventilador interior gira fuera de su rango normal.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Limpie primero el filtro interior; un filtro atascado carga el ventilador.",
+   "Si el código sigue, el técnico revisa el motor del ventilador interior."
+  ],
+  "doc": "Midea — manual de servicio de la serie AB (2020)",
+  "note": "Midea numera el mismo código de forma distinta según la serie, así que un código puede significar otra cosa en otro modelo. La serie viene en la placa de modelo de la unidad interior o en el manual: si la placa dice AB, le corresponde la tabla de la serie AB; si dice otra cosa, le corresponde la otra tabla."
+ },
+ "52da378b04": {
+  "sym": "Código E5 (serie AB): sensor de temperatura ambiente T1 abierto o en cortocircuito",
+  "cause": "El manual de servicio de la serie AB dice que el código significa que el sensor ambiente T1 de la unidad interior está abierto o en cortocircuito.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "El técnico mide el sensor T1 y lo cambia si su lectura es incorrecta."
+  ],
+  "doc": "Midea — manual de servicio de la serie AB (2020)",
+  "note": "Midea numera el mismo código de forma distinta según la serie, así que un código puede significar otra cosa en otro modelo. La serie viene en la placa de modelo de la unidad interior o en el manual: si la placa dice AB, le corresponde la tabla de la serie AB; si dice otra cosa, le corresponde la otra tabla."
+ },
+ "40586e77cb": {
+  "sym": "Código E6 (serie AB): sensor de la batería evaporadora T2 abierto o en cortocircuito",
+  "cause": "El manual de servicio de la serie AB dice que el código significa que el sensor T2 de la batería evaporadora está abierto o en cortocircuito.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "El técnico mide el sensor T2 en la batería y lo cambia si su lectura es incorrecta."
+  ],
+  "doc": "Midea — manual de servicio de la serie AB (2020)",
+  "note": "Midea numera el mismo código de forma distinta según la serie, así que un código puede significar otra cosa en otro modelo. La serie viene en la placa de modelo de la unidad interior o en el manual: si la placa dice AB, le corresponde la tabla de la serie AB; si dice otra cosa, le corresponde la otra tabla."
+ },
+ "da4db70a09": {
+  "sym": "Código E7 (serie AB): sensor T3 o sensor exterior T4 abierto o en cortocircuito",
+  "cause": "El manual de servicio de la serie AB dice que el código significa que el sensor T3 de la batería condensadora o el sensor exterior T4 está abierto o en cortocircuito, en algunos modelos.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "El técnico mide ambos sensores en la unidad exterior y cambia el que falla."
+  ],
+  "doc": "Midea — manual de servicio de la serie AB (2020)",
+  "note": "Midea numera el mismo código de forma distinta según la serie, así que un código puede significar otra cosa en otro modelo. La serie viene en la placa de modelo de la unidad interior o en el manual: si la placa dice AB, le corresponde la tabla de la serie AB; si dice otra cosa, le corresponde la otra tabla."
+ },
+ "7cc85a0304": {
+  "sym": "Código E8 (serie AB): la velocidad del ventilador exterior está fuera del rango normal",
+  "cause": "El manual de servicio de la serie AB dice que el código significa que el ventilador exterior gira fuera de su rango normal, en algunos modelos.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "El técnico revisa el motor del ventilador exterior y su condensador de arranque."
+  ],
+  "doc": "Midea — manual de servicio de la serie AB (2020)",
+  "note": "Midea numera el mismo código de forma distinta según la serie, así que un código puede significar otra cosa en otro modelo. La serie viene en la placa de modelo de la unidad interior o en el manual: si la placa dice AB, le corresponde la tabla de la serie AB; si dice otra cosa, le corresponde la otra tabla."
+ },
+ "f04110b073": {
+  "sym": "Código E9 (serie AB): error de comunicación entre la unidad interior y la exterior",
+  "cause": "El manual de servicio de la serie AB dice que el código significa que ha fallado la comunicación entre la unidad interior y la exterior, en algunos modelos.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "El técnico revisa el cable entre las dos unidades y sus bornes, y después la placa de comunicación."
+  ],
+  "doc": "Midea — manual de servicio de la serie AB (2020)",
+  "note": "Midea numera el mismo código de forma distinta según la serie, así que un código puede significar otra cosa en otro modelo. La serie viene en la placa de modelo de la unidad interior o en el manual: si la placa dice AB, le corresponde la tabla de la serie AB; si dice otra cosa, le corresponde la otra tabla."
+ },
+ "b8e88fb881": {
+  "sym": "Código EC (serie AB): fuga de refrigerante detectada",
+  "cause": "El manual de servicio de la serie AB dice que el código significa que el equipo ha detectado una fuga en el circuito de refrigerante.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "No se limite a recargar gas; el técnico localiza y repara la fuga primero y después recarga.",
+   "Cualquier trabajo en el circuito de refrigerante debe hacerlo un técnico de aire acondicionado autorizado."
+  ],
+  "doc": "Midea — manual de servicio de la serie AB (2020)",
+  "note": "Midea numera el mismo código de forma distinta según la serie, así que un código puede significar otra cosa en otro modelo. La serie viene en la placa de modelo de la unidad interior o en el manual: si la placa dice AB, le corresponde la tabla de la serie AB; si dice otra cosa, le corresponde la otra tabla."
+ },
+ "c0a1b1c073": {
+  "sym": "Código P6 (serie AB): protección por alta presión",
+  "cause": "El manual de servicio de la serie AB dice que el código significa que el equipo ha entrado en protección por alta presión, en algunos modelos.",
+  "steps": [
+   "Desenchufe el aire acondicionado y baje su diferencial antes de hacer cualquier cosa, no abra el panel usted mismo y, si huele a quemado o ve chispas, corte la corriente desde el interruptor general.",
+   "Limpie el filtro interior y el condensador exterior, y deje enfriar el equipo antes de volver a arrancarlo.",
+   "Si el código vuelve, el técnico mide la presión y busca la causa. No recargue gas a ciegas."
+  ],
+  "doc": "Midea — manual de servicio de la serie AB (2020)",
+  "note": "Midea numera el mismo código de forma distinta según la serie, así que un código puede significar otra cosa en otro modelo. La serie viene en la placa de modelo de la unidad interior o en el manual: si la placa dice AB, le corresponde la tabla de la serie AB; si dice otra cosa, le corresponde la otra tabla."
  }
 }

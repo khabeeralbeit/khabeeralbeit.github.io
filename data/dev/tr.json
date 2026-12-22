@@ -12545,7 +12545,9 @@
    "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Klimayı şalterden bir dakikalığına kapatıp tekrar açın ve kodun dönüp dönmediğine bakın.",
    "Kısa sürede eski haline dönerse, iç kartın sertifikalı teknisyen tarafından değiştirilmesi gerekir."
-  ]
+  ],
+  "doc": "Midea — yeni hata kodu sistemi, teknik destek (Aralık 2019)",
+  "note": "Midea aynı kodu seriye göre farklı numaralandırır; bir kod başka bir modelde başka anlama gelebilir. Seri, iç ünitenin model plakasında ya da cihazın kılavuzunda yazar: plakada AB yazıyorsa AB serisi tablosu sizin için geçerlidir; başka bir şey yazıyorsa diğer tablo geçerlidir."
  },
  "4db1794431": {
   "sym": "Kod E1: İç ve dış ünite arasındaki iletişim hatası",
@@ -12555,7 +12557,9 @@
    "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "İki ünite arasındaki kablonun sağlam olduğundan ve ezilmediğinden veya kesilmediğinden emin olun.",
    "Kod geri gelirse, iletişim kablosunu veya iki kartı - sertifikalı bir teknisyeni - kullanın."
-  ]
+  ],
+  "doc": "Midea — yeni hata kodu sistemi, teknik destek (Aralık 2019)",
+  "note": "Midea aynı kodu seriye göre farklı numaralandırır; bir kod başka bir modelde başka anlama gelebilir. Seri, iç ünitenin model plakasında ya da cihazın kılavuzunda yazar: plakada AB yazıyorsa AB serisi tablosu sizin için geçerlidir; başka bir şey yazıyorsa diğer tablo geçerlidir."
  },
  "2f79899d7e": {
   "sym": "Kod E2: Sıfır geçiş sinyalini algılamada hata",
@@ -12564,7 +12568,9 @@
    "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod geri gelirse, dahili kart sertifikalı teknisyendir."
-  ]
+  ],
+  "doc": "Midea — yeni hata kodu sistemi, teknik destek (Aralık 2019)",
+  "note": "Midea aynı kodu seriye göre farklı numaralandırır; bir kod başka bir modelde başka anlama gelebilir. Seri, iç ünitenin model plakasında ya da cihazın kılavuzunda yazar: plakada AB yazıyorsa AB serisi tablosu sizin için geçerlidir; başka bir şey yazıyorsa diğer tablo geçerlidir."
  },
  "6373f377cd": {
   "sym": "Kod E3: İç ünite fan hızı kontrolden çıktı",
@@ -12574,7 +12580,9 @@
    "Klimayı kapatın, elektriği kesin ve filtreleri temizleyin.",
    "Hava yolunu tıkayan veya raketle kafasında duran hiçbir şeyin olmadığından emin olun.",
    "Kod tekrar gelirse, fan motorunu veya kartını - sertifikalı bir teknisyen - kullanın."
-  ]
+  ],
+  "doc": "Midea — yeni hata kodu sistemi, teknik destek (Aralık 2019)",
+  "note": "Midea aynı kodu seriye göre farklı numaralandırır; bir kod başka bir modelde başka anlama gelebilir. Seri, iç ünitenin model plakasında ya da cihazın kılavuzunda yazar: plakada AB yazıyorsa AB serisi tablosu sizin için geçerlidir; başka bir şey yazıyorsa diğer tablo geçerlidir."
  },
  "ef477dc9ff": {
   "sym": "Kod E4: Oda sıcaklık sensörü T1 açık veya kapalı",
@@ -12583,7 +12591,9 @@
    "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod geri gelirse sensörün veya konnektörünün sertifikalı bir teknisyen tarafından kontrol edilmesi ve değiştirilmesi gerekir."
-  ]
+  ],
+  "doc": "Midea — yeni hata kodu sistemi, teknik destek (Aralık 2019)",
+  "note": "Midea aynı kodu seriye göre farklı numaralandırır; bir kod başka bir modelde başka anlama gelebilir. Seri, iç ünitenin model plakasında ya da cihazın kılavuzunda yazar: plakada AB yazıyorsa AB serisi tablosu sizin için geçerlidir; başka bir şey yazıyorsa diğer tablo geçerlidir."
  },
  "394665f165": {
   "sym": "Kod E5: Soğutma bobini sıcaklık sensörü T2 açık veya kapalı",
@@ -12592,7 +12602,9 @@
    "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod geri gelirse sensörün sertifikalı teknisyen tarafından değiştirilmesi gerekir."
-  ]
+  ],
+  "doc": "Midea — yeni hata kodu sistemi, teknik destek (Aralık 2019)",
+  "note": "Midea aynı kodu seriye göre farklı numaralandırır; bir kod başka bir modelde başka anlama gelebilir. Seri, iç ünitenin model plakasında ya da cihazın kılavuzunda yazar: plakada AB yazıyorsa AB serisi tablosu sizin için geçerlidir; başka bir şey yazıyorsa diğer tablo geçerlidir."
  },
  "37b2b65db7": {
   "sym": "EC kodu: Freon sızıntısı tespiti",
@@ -12602,7 +12614,9 @@
    "Klimayı kapatın.",
    "Freon'u kendiniz sağlamaya çalışmayın ve devredeki hiçbir bağlantıyı açmayın.",
    "Freon ve kaynak, sertifikalı soğutma teknisyeninin işidir ve sızıntının yerini tespit eden kişidir."
-  ]
+  ],
+  "doc": "Midea — yeni hata kodu sistemi, teknik destek (Aralık 2019)",
+  "note": "Midea aynı kodu seriye göre farklı numaralandırır; bir kod başka bir modelde başka anlama gelebilir. Seri, iç ünitenin model plakasında ya da cihazın kılavuzunda yazar: plakada AB yazıyorsa AB serisi tablosu sizin için geçerlidir; başka bir şey yazıyorsa diğer tablo geçerlidir."
  },
  "d3cc971969": {
   "sym": "Kod E6 veya Eb: İç ünite kartı ile ekran kartı arasında iletişim hatası",
@@ -12611,7 +12625,9 @@
    "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod geri gelirse, ekran kablosunu veya anakartı - sertifikalı bir teknisyeni - kullanın."
-  ]
+  ],
+  "doc": "Midea — yeni hata kodu sistemi, teknik destek (Aralık 2019)",
+  "note": "Midea aynı kodu seriye göre farklı numaralandırır; bir kod başka bir modelde başka anlama gelebilir. Seri, iç ünitenin model plakasında ya da cihazın kılavuzunda yazar: plakada AB yazıyorsa AB serisi tablosu sizin için geçerlidir; başka bir şey yazıyorsa diğer tablo geçerlidir."
  },
  "1c72798988": {
   "sym": "Kod F0: Aşırı akım koruması",
@@ -12620,7 +12636,9 @@
    "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod geri gelirse sertifikalı bir teknisyen kompresörü ve harici kartı kontrol edecektir."
-  ]
+  ],
+  "doc": "Midea — yeni hata kodu sistemi, teknik destek (Aralık 2019)",
+  "note": "Midea aynı kodu seriye göre farklı numaralandırır; bir kod başka bir modelde başka anlama gelebilir. Seri, iç ünitenin model plakasında ya da cihazın kılavuzunda yazar: plakada AB yazıyorsa AB serisi tablosu sizin için geçerlidir; başka bir şey yazıyorsa diğer tablo geçerlidir."
  },
  "39f7a75493": {
   "sym": "Kod F1: Dış hava sıcaklık sensörü T4 açık veya kapalı.",
@@ -12629,7 +12647,9 @@
    "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod geri gelirse sensörün sertifikalı teknisyen tarafından değiştirilmesi gerekir."
-  ]
+  ],
+  "doc": "Midea — yeni hata kodu sistemi, teknik destek (Aralık 2019)",
+  "note": "Midea aynı kodu seriye göre farklı numaralandırır; bir kod başka bir modelde başka anlama gelebilir. Seri, iç ünitenin model plakasında ya da cihazın kılavuzunda yazar: plakada AB yazıyorsa AB serisi tablosu sizin için geçerlidir; başka bir şey yazıyorsa diğer tablo geçerlidir."
  },
  "9f7b8b9584": {
   "sym": "Kod F2: Yoğuşma bobini sıcaklık sensörü T3 açık veya kapalı",
@@ -12638,7 +12658,9 @@
    "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod geri gelirse sensörün sertifikalı teknisyen tarafından değiştirilmesi gerekir."
-  ]
+  ],
+  "doc": "Midea — yeni hata kodu sistemi, teknik destek (Aralık 2019)",
+  "note": "Midea aynı kodu seriye göre farklı numaralandırır; bir kod başka bir modelde başka anlama gelebilir. Seri, iç ünitenin model plakasında ya da cihazın kılavuzunda yazar: plakada AB yazıyorsa AB serisi tablosu sizin için geçerlidir; başka bir şey yazıyorsa diğer tablo geçerlidir."
  },
  "a3b940cdf8": {
   "sym": "Kod F3: Kompresör egzoz sıcaklık sensörü T5 açık veya kapalı",
@@ -12647,7 +12669,9 @@
    "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod geri gelirse sensörün sertifikalı teknisyen tarafından değiştirilmesi gerekir."
-  ]
+  ],
+  "doc": "Midea — yeni hata kodu sistemi, teknik destek (Aralık 2019)",
+  "note": "Midea aynı kodu seriye göre farklı numaralandırır; bir kod başka bir modelde başka anlama gelebilir. Seri, iç ünitenin model plakasında ya da cihazın kılavuzunda yazar: plakada AB yazıyorsa AB serisi tablosu sizin için geçerlidir; başka bir şey yazıyorsa diğer tablo geçerlidir."
  },
  "0f38555417": {
   "sym": "Kod F4: Dış ünitenin EEPROM ayarlarında arıza",
@@ -12656,7 +12680,9 @@
    "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod geri gelirse harici kart sertifikalı teknisyen."
-  ]
+  ],
+  "doc": "Midea — yeni hata kodu sistemi, teknik destek (Aralık 2019)",
+  "note": "Midea aynı kodu seriye göre farklı numaralandırır; bir kod başka bir modelde başka anlama gelebilir. Seri, iç ünitenin model plakasında ya da cihazın kılavuzunda yazar: plakada AB yazıyorsa AB serisi tablosu sizin için geçerlidir; başka bir şey yazıyorsa diğer tablo geçerlidir."
  },
  "7789ab2f8b": {
   "sym": "Kod F5: Dış ünite fan hızı kontrolden çıktı",
@@ -12665,7 +12691,9 @@
    "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Klimayı kapatın ve dış ünitenin üzerinin örtülmediğini ve klimanın açık olduğunu görün.",
    "Kod geri gelirse, fan veya kart - sertifikalı bir teknisyene başvurun."
-  ]
+  ],
+  "doc": "Midea — yeni hata kodu sistemi, teknik destek (Aralık 2019)",
+  "note": "Midea aynı kodu seriye göre farklı numaralandırır; bir kod başka bir modelde başka anlama gelebilir. Seri, iç ünitenin model plakasında ya da cihazın kılavuzunda yazar: plakada AB yazıyorsa AB serisi tablosu sizin için geçerlidir; başka bir şey yazıyorsa diğer tablo geçerlidir."
  },
  "bdaf6c733a": {
   "sym": "Kod P0: IPM modülü veya IGBT aşırı gerilim koruması arızası",
@@ -12674,7 +12702,9 @@
    "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod geri gelirse, sertifikalı bir teknisyen olan IPM modülünü veya harici kartı kullanın."
-  ]
+  ],
+  "doc": "Midea — yeni hata kodu sistemi, teknik destek (Aralık 2019)",
+  "note": "Midea aynı kodu seriye göre farklı numaralandırır; bir kod başka bir modelde başka anlama gelebilir. Seri, iç ünitenin model plakasında ya da cihazın kılavuzunda yazar: plakada AB yazıyorsa AB serisi tablosu sizin için geçerlidir; başka bir şey yazıyorsa diğer tablo geçerlidir."
  },
  "b69eaf4675": {
   "sym": "Kod P1: P ve N arasındaki DC voltajı aralığın dışında",
@@ -12684,7 +12714,9 @@
    "Evin elektriğinin sabit olduğundan ve kesicinin kesik olmadığından emin olun.",
    "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod uygun elektrikle geri gelirse, harici güç kaynağı bir teknisyen tarafından onaylanır."
-  ]
+  ],
+  "doc": "Midea — yeni hata kodu sistemi, teknik destek (Aralık 2019)",
+  "note": "Midea aynı kodu seriye göre farklı numaralandırır; bir kod başka bir modelde başka anlama gelebilir. Seri, iç ünitenin model plakasında ya da cihazın kılavuzunda yazar: plakada AB yazıyorsa AB serisi tablosu sizin için geçerlidir; başka bir şey yazıyorsa diğer tablo geçerlidir."
  },
  "a1ab0d297b": {
   "sym": "Kod P2: Kompresör kafasının veya IPM'nin aşırı ısınmasına karşı koruma",
@@ -12694,7 +12726,9 @@
    "Dış ünitenin bataryasını temizleyin ve etrafındaki havanın açık olduğundan emin olun.",
    "Klimayı 20 dakika soğumaya bırakın ve tekrar deneyin.",
    "Kodun tekrarlanması durumunda sertifikalı bir teknisyen şarjı ve havalandırmayı kontrol edecektir."
-  ]
+  ],
+  "doc": "Midea — yeni hata kodu sistemi, teknik destek (Aralık 2019)",
+  "note": "Midea aynı kodu seriye göre farklı numaralandırır; bir kod başka bir modelde başka anlama gelebilir. Seri, iç ünitenin model plakasında ya da cihazın kılavuzunda yazar: plakada AB yazıyorsa AB serisi tablosu sizin için geçerlidir; başka bir şey yazıyorsa diğer tablo geçerlidir."
  },
  "4994bc5701": {
   "sym": "Kod P4: İnvertör kompresör tahrikinde arıza",
@@ -12703,7 +12737,9 @@
    "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
    "Şalteri bir dakika kapatın, sonra tekrar açın.",
    "Kod geri gelirse sertifikalı bir teknisyen sürücüyü ve kompresörü kontrol edecektir."
-  ]
+  ],
+  "doc": "Midea — yeni hata kodu sistemi, teknik destek (Aralık 2019)",
+  "note": "Midea aynı kodu seriye göre farklı numaralandırır; bir kod başka bir modelde başka anlama gelebilir. Seri, iç ünitenin model plakasında ya da cihazın kılavuzunda yazar: plakada AB yazıyorsa AB serisi tablosu sizin için geçerlidir; başka bir şey yazıyorsa diğer tablo geçerlidir."
  },
  "11d3749e4c": {
   "sym": "Kod P1: Yüksek veya düşük voltaja karşı koruma",
@@ -19086,5 +19122,108 @@
    "Makine suyu kendi tahliye eder. Tahliye bitene kadar bekleyin.",
    "Su çıktıktan sonra: makineyi kapatın, fişini çekin, musluğu kapatın ve en yakın yetkili servisi arayın."
   ]
+ },
+ "1a34272879": {
+  "sym": "E1 kodu (AB serisi): iç ünite EEPROM parametre hatası",
+  "cause": "AB serisi servis kılavuzuna göre kod, iç ünite kartındaki EEPROM parametrelerinin bozuk olduğunu gösterir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Teknisyen iç kartı kontrol eder, parametreler bozuksa kartı değiştirir. Bu evde yapılacak bir iş değildir."
+  ],
+  "doc": "Midea — AB serisi servis kılavuzu (2020)",
+  "note": "Midea aynı kodu seriye göre farklı numaralandırır; bir kod başka bir modelde başka anlama gelebilir. Seri, iç ünitenin model plakasında ya da cihazın kılavuzunda yazar: plakada AB yazıyorsa AB serisi tablosu sizin için geçerlidir; başka bir şey yazıyorsa diğer tablo geçerlidir."
+ },
+ "2a7b70b82b": {
+  "sym": "E2 kodu (AB serisi): sıfır geçiş sinyali algılama hatası",
+  "cause": "AB serisi servis kılavuzuna göre kod, kartın beslemedeki sıfır geçiş sinyalini okuyamadığını gösterir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Teknisyen ünitenin elektrik beslemesini ve iç kartı kontrol eder."
+  ],
+  "doc": "Midea — AB serisi servis kılavuzu (2020)",
+  "note": "Midea aynı kodu seriye göre farklı numaralandırır; bir kod başka bir modelde başka anlama gelebilir. Seri, iç ünitenin model plakasında ya da cihazın kılavuzunda yazar: plakada AB yazıyorsa AB serisi tablosu sizin için geçerlidir; başka bir şey yazıyorsa diğer tablo geçerlidir."
+ },
+ "c8743e2656": {
+  "sym": "E3 kodu (AB serisi): iç fan hızı normal aralığın dışında",
+  "cause": "AB serisi servis kılavuzuna göre kod, iç ünite fanının normal hız aralığının dışında çalıştığını gösterir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Önce iç ünite filtresini temizleyin; tıkalı filtre fanı zorlar.",
+   "Kod devam ederse teknisyen iç fan motorunu kontrol eder."
+  ],
+  "doc": "Midea — AB serisi servis kılavuzu (2020)",
+  "note": "Midea aynı kodu seriye göre farklı numaralandırır; bir kod başka bir modelde başka anlama gelebilir. Seri, iç ünitenin model plakasında ya da cihazın kılavuzunda yazar: plakada AB yazıyorsa AB serisi tablosu sizin için geçerlidir; başka bir şey yazıyorsa diğer tablo geçerlidir."
+ },
+ "52da378b04": {
+  "sym": "E5 kodu (AB serisi): oda sıcaklık sensörü T1 açık devre veya kısa devre",
+  "cause": "AB serisi servis kılavuzuna göre kod, iç ünitedeki oda sensörü T1'in açık devre veya kısa devre olduğunu gösterir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Teknisyen T1 sensörünü ölçer, okuma yanlışsa değiştirir."
+  ],
+  "doc": "Midea — AB serisi servis kılavuzu (2020)",
+  "note": "Midea aynı kodu seriye göre farklı numaralandırır; bir kod başka bir modelde başka anlama gelebilir. Seri, iç ünitenin model plakasında ya da cihazın kılavuzunda yazar: plakada AB yazıyorsa AB serisi tablosu sizin için geçerlidir; başka bir şey yazıyorsa diğer tablo geçerlidir."
+ },
+ "40586e77cb": {
+  "sym": "E6 kodu (AB serisi): evaporatör serpantin sensörü T2 açık devre veya kısa devre",
+  "cause": "AB serisi servis kılavuzuna göre kod, evaporatör serpantin sensörü T2'nin açık devre veya kısa devre olduğunu gösterir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Teknisyen serpantindeki T2 sensörünü ölçer, okuma yanlışsa değiştirir."
+  ],
+  "doc": "Midea — AB serisi servis kılavuzu (2020)",
+  "note": "Midea aynı kodu seriye göre farklı numaralandırır; bir kod başka bir modelde başka anlama gelebilir. Seri, iç ünitenin model plakasında ya da cihazın kılavuzunda yazar: plakada AB yazıyorsa AB serisi tablosu sizin için geçerlidir; başka bir şey yazıyorsa diğer tablo geçerlidir."
+ },
+ "da4db70a09": {
+  "sym": "E7 kodu (AB serisi): kondenser sensörü T3 veya dış ortam sensörü T4 açık ya da kısa devre",
+  "cause": "AB serisi servis kılavuzuna göre kod, bazı modellerde kondenser serpantin sensörü T3 veya dış ortam sıcaklık sensörü T4'ün açık devre ya da kısa devre olduğunu gösterir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Teknisyen dış ünitedeki iki sensörü de ölçer ve arızalı olanı değiştirir."
+  ],
+  "doc": "Midea — AB serisi servis kılavuzu (2020)",
+  "note": "Midea aynı kodu seriye göre farklı numaralandırır; bir kod başka bir modelde başka anlama gelebilir. Seri, iç ünitenin model plakasında ya da cihazın kılavuzunda yazar: plakada AB yazıyorsa AB serisi tablosu sizin için geçerlidir; başka bir şey yazıyorsa diğer tablo geçerlidir."
+ },
+ "7cc85a0304": {
+  "sym": "E8 kodu (AB serisi): dış fan hızı normal aralığın dışında",
+  "cause": "AB serisi servis kılavuzuna göre kod, bazı modellerde dış ünite fanının normal hız aralığının dışında çalıştığını gösterir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Teknisyen dış fan motorunu ve yol verme kondansatörünü kontrol eder."
+  ],
+  "doc": "Midea — AB serisi servis kılavuzu (2020)",
+  "note": "Midea aynı kodu seriye göre farklı numaralandırır; bir kod başka bir modelde başka anlama gelebilir. Seri, iç ünitenin model plakasında ya da cihazın kılavuzunda yazar: plakada AB yazıyorsa AB serisi tablosu sizin için geçerlidir; başka bir şey yazıyorsa diğer tablo geçerlidir."
+ },
+ "f04110b073": {
+  "sym": "E9 kodu (AB serisi): iç ve dış ünite arasında iletişim hatası",
+  "cause": "AB serisi servis kılavuzuna göre kod, bazı modellerde iç ve dış ünite arasındaki iletişimin kesildiğini gösterir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Teknisyen iki ünite arasındaki kabloyu ve uçlarını, sonra iletişim kartını kontrol eder."
+  ],
+  "doc": "Midea — AB serisi servis kılavuzu (2020)",
+  "note": "Midea aynı kodu seriye göre farklı numaralandırır; bir kod başka bir modelde başka anlama gelebilir. Seri, iç ünitenin model plakasında ya da cihazın kılavuzunda yazar: plakada AB yazıyorsa AB serisi tablosu sizin için geçerlidir; başka bir şey yazıyorsa diğer tablo geçerlidir."
+ },
+ "b8e88fb881": {
+  "sym": "EC kodu (AB serisi): soğutucu akışkan kaçağı algılandı",
+  "cause": "AB serisi servis kılavuzuna göre kod, cihazın soğutucu akışkan devresinde kaçak algıladığını gösterir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "Sadece gaz basmayın; teknisyen önce kaçağı bulup onarır, sonra gazı doldurur.",
+   "Soğutucu devrede yapılan her işi yetkili klima teknisyeni yapmalıdır."
+  ],
+  "doc": "Midea — AB serisi servis kılavuzu (2020)",
+  "note": "Midea aynı kodu seriye göre farklı numaralandırır; bir kod başka bir modelde başka anlama gelebilir. Seri, iç ünitenin model plakasında ya da cihazın kılavuzunda yazar: plakada AB yazıyorsa AB serisi tablosu sizin için geçerlidir; başka bir şey yazıyorsa diğer tablo geçerlidir."
+ },
+ "c0a1b1c073": {
+  "sym": "P6 kodu (AB serisi): yüksek basınç koruması",
+  "cause": "AB serisi servis kılavuzuna göre kod, bazı modellerde cihazın yüksek basınç korumasına girdiğini gösterir.",
+  "steps": [
+   "Herhangi bir işlem yapmadan önce klimanın fişini çekin ve şalterini indirin, paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+   "İç ünite filtresini ve dış kondenseri temizleyin, yeniden çalıştırmadan önce cihazı biraz soğutun.",
+   "Kod tekrar gelirse teknisyen basıncı ölçer ve nedenini bulur. Körlemesine gaz basmayın."
+  ],
+  "doc": "Midea — AB serisi servis kılavuzu (2020)",
+  "note": "Midea aynı kodu seriye göre farklı numaralandırır; bir kod başka bir modelde başka anlama gelebilir. Seri, iç ünitenin model plakasında ya da cihazın kılavuzunda yazar: plakada AB yazıyorsa AB serisi tablosu sizin için geçerlidir; başka bir şey yazıyorsa diğer tablo geçerlidir."
  }
 }
