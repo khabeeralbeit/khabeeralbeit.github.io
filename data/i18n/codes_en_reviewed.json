@@ -10771,6 +10771,196 @@
    "m": "The user interface board protocol is not compatible.",
    "k": "The interface board.",
    "f": "Check the board."
+  },
+  "Electrolux|مجفف ملابس|Ex93": {
+   "m": "A checksum error in the configuration file (MCF).",
+   "k": "The board or the configuration file.",
+   "f": "Reprogram the configuration."
+  },
+  "Electrolux|مجفف ملابس|Ex94": {
+   "m": "A checksum error in the configuration file (CCF).",
+   "k": "The board or the configuration file.",
+   "f": "Reprogram the configuration."
+  },
+  "Electrolux|مجفف ملابس|Ex97": {
+   "m": "A missing programme in the CTF.",
+   "k": "The programme file.",
+   "f": "Reprogram it."
+  },
+  "Electrolux|مجفف ملابس|Ex98": {
+   "m": "The inverter board protocol is not compatible.",
+   "k": "The inverter board.",
+   "f": "Check the board."
+  },
+  "Electrolux|مجفف ملابس|Ex9C": {
+   "m": "A checksum error in the user interface.",
+   "k": "The interface board.",
+   "f": "Check the board."
+  },
+  "Electrolux|مجفف ملابس|Ex9E": {
+   "m": "One or more touch buttons on the interface are not working.",
+   "k": "The interface board.",
+   "f": "Check the interface."
+  },
+  "Electrolux|مجفف ملابس|E21": {
+   "m": "A fault in the tank fill pump triac.",
+   "k": "The harness or the main board.",
+   "f": "Check the harness, and if it is fine, replace the main board."
+  },
+  "Electrolux|مجفف ملابس|E22": {
+   "m": "A fault in the tank fill pump triac sensing circuit.",
+   "k": "The main board.",
+   "f": "Replace the main board."
+  },
+  "Electrolux|مجفف ملابس|E31": {
+   "m": "The conductivity sensor signal frequency is too high.",
+   "k": "The main board.",
+   "f": "Replace the main board."
+  },
+  "Electrolux|مجفف ملابس|E32": {
+   "m": "The conductivity sensor signal frequency is too low.",
+   "k": "The harness, worn brushes, or the board.",
+   "f": "Check the harness and the brushes, and if both are fine, replace the board."
+  },
+  "Electrolux|مجفف ملابس|E33": {
+   "m": "It shows when the last code was displayed, and says state 8 is not OK.",
+   "k": "The harness, the brushes, or the board.",
+   "f": "Check the harness and the brushes, and if both are fine, replace the board."
+  },
+  "Electrolux|مجفف ملابس|E45": {
+   "m": "The door lock sensor.",
+   "k": "The door lock, the harness, or the board.",
+   "f": "Check the door lock and the harness, and if both are fine, replace the board."
+  },
+  "Electrolux|مجفف ملابس|E51": {
+   "m": "A short in the motor power triac.",
+   "k": "The motor, the harness, or the board.",
+   "f": "Check the motor and the harness, and if both are fine, replace the board."
+  },
+  "Electrolux|مجفف ملابس|E52": {
+   "m": "The motor protection cut-out has tripped.",
+   "k": "The motor, the cut-out, the harness, or the board.",
+   "f": "Check the motor, the cut-out and the harness; the appliance tries to recover by itself, and if the fault stays it shows E51."
+  },
+  "Electrolux|مجفف ملابس|E53": {
+   "m": "A fault in the motor triac sensing circuit.",
+   "k": "The main board.",
+   "f": "Replace the main board."
+  },
+  "Electrolux|مجفف ملابس|E54": {
+   "m": "The motor has stopped.",
+   "k": "Too big a load, low voltage, or a jammed motor or drive.",
+   "f": "Reduce the load, and check the voltage, the motor and the drive."
+  },
+  "Electrolux|مجفف ملابس|E61": {
+   "m": "Not enough heating (the maximum time was passed).",
+   "k": "The heating unit, the harness, an NTC sensor that is not calibrated or not fitted properly, or the board.",
+   "f": "Check the heating unit, the harness and that the NTC sensor is secure."
+  },
+  "Electrolux|مجفف ملابس|E62": {
+   "m": "A fault in the power relay of the heating unit.",
+   "k": "The heating unit, the harness, or the board.",
+   "f": "Check the unit and the harness, and if both are fine, replace the board."
+  },
+  "Electrolux|مجفف ملابس|E63": {
+   "m": "The automatic reset thermostat on the heating unit has tripped.",
+   "k": "The thermostat, the heating unit, the harness, or the board.",
+   "f": "Disconnect the heating unit from the power; if the fault goes away it is the thermostat, and if it stays, replace the heating assembly."
+  },
+  "Electrolux|مجفف ملابس|E64": {
+   "m": "The heating element thermostat.",
+   "k": "The heating element thermostat, the harness, or the board.",
+   "f": "Check the thermostat and the harness, and if both are fine, replace the board."
+  },
+  "Electrolux|مجفف ملابس|E65": {
+   "m": "A fault in the cooling fan triac.",
+   "k": "The fan wiring, the motor, or the triac.",
+   "f": "Check the fan wiring, the motor and the triac."
+  },
+  "Electrolux|مجفف ملابس|E66": {
+   "m": "The cooling fan protection cut-out has tripped.",
+   "k": "The fan wiring, the motor, or the triac.",
+   "f": "Check the fan wiring, the motor and the triac."
+  },
+  "Electrolux|مجفف ملابس|E67": {
+   "m": "A fault in the triac control.",
+   "k": "The cooling fan harness or the CRM board.",
+   "f": "Check the fan harness and the board."
+  },
+  "Electrolux|مجفف ملابس|E71": {
+   "m": "A fault in NTC sensor 1.",
+   "k": "The sensor, the harness, or the board.",
+   "f": "Check the sensor and the harness, and if both are fine, replace the board."
+  },
+  "Electrolux|مجفف ملابس|E72": {
+   "m": "A fault in NTC sensor 2.",
+   "k": "The sensor, the harness, or the board.",
+   "f": "Check the sensor and the harness, and if both are fine, replace the board."
+  },
+  "Electrolux|مجفف ملابس|E82": {
+   "m": "A fault in the selector switch in the off position.",
+   "k": "The board harness or the board.",
+   "f": "Check the board harness, and if it is fine, replace the board."
+  },
+  "Electrolux|مجفف ملابس|E83": {
+   "m": "The selector switch positions are wrong.",
+   "k": "The board harness or the board.",
+   "f": "Check the board harness, and if it is fine, replace the board."
+  },
+  "Electrolux|مجفف ملابس|E93": {
+   "m": "The dryer settings in the EEPROM are wrong.",
+   "k": "The EEPROM settings or the board.",
+   "f": "Replace the main board."
+  },
+  "Electrolux|مجفف ملابس|E94": {
+   "m": "The drying cycle settings in the EEPROM are wrong.",
+   "k": "The EEPROM settings or the board.",
+   "f": "Replace the main board."
+  },
+  "Electrolux|مجفف ملابس|E97": {
+   "m": "A mismatch between the programme selector and the cycles.",
+   "k": "A configuration error.",
+   "f": "Correct the programme or board configuration."
+  },
+  "Electrolux|مجفف ملابس|EA3": {
+   "m": "A fault in the selector switch on the board.",
+   "k": "The main board.",
+   "f": "Replace the main board."
+  },
+  "Electrolux|مجفف ملابس|EA4": {
+   "m": "The selector switch protocol is wrong.",
+   "k": "The main board.",
+   "f": "Replace the main board."
+  },
+  "Electrolux|مجفف ملابس|EH1": {
+   "m": "The mains frequency is out of limits.",
+   "k": "A supply problem, interference, or the board.",
+   "f": "Check the supply and the voltage; if the supply is back to normal before the time limit runs out, the cycle carries on."
+  },
+  "Electrolux|مجفف ملابس|EH2": {
+   "m": "The mains voltage is too high.",
+   "k": "A supply problem or the board.",
+   "f": "Measure the voltage and check the supply."
+  },
+  "Electrolux|مجفف ملابس|EH3": {
+   "m": "The mains voltage is too low.",
+   "k": "A supply problem or the board.",
+   "f": "Measure the voltage and check the supply."
+  },
+  "Electrolux|مجفف ملابس|E55": {
+   "m": "A safety alarm on the inverter board.",
+   "k": "The motor is drawing too much current, the motor connections to the inverter, or a faulty inverter board.",
+   "f": "If the alarm shows before the cycle starts, it will not start. Check the motor and inverter connections and the inverter board."
+  },
+  "Electrolux|مجفف ملابس|E73": {
+   "m": "A fault in the NTC sensor of the steam generator.",
+   "k": "The wiring, the sensor itself, or the reading circuit.",
+   "f": "It stops the cycle. Check the wiring, the sensor and the reading circuit."
+  },
+  "Electrolux|مجفف ملابس|E86": {
+   "m": "The selector (programme switch) configuration is wrong.",
+   "k": "The selector mode code is unknown, or the selector is faulty (a fault in the main board).",
+   "f": "There is nothing for the user to do; check the selector configuration on the main board."
   }
  }
 }
