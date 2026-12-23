@@ -20094,5 +20094,36 @@
 "Desenchufa la secadora 30 segundos, vuelve a enchufarla y pon un programa.",
 "Si el código vuelve, contacta con un servicio técnico autorizado."
 ]
+},
+"96527187a7": {
+"sym": "C9 o F9: la lavadora se ha parado y necesita un reinicio",
+"cause": "El código aparece cuando la lavadora deja de funcionar por un problema de control; en modelos antiguos un reinicio lo borra y, si sigue, los rodamientos del motor pueden estar averiados.",
+"steps": [
+"Desenchufa la lavadora antes de hacer nada, no abras el panel trasero tú mismo y, si hueles a quemado o ves chispas, corta la corriente desde el cuadro general primero.",
+"Cierra la puerta y pon el selector de programas en cero.",
+"Pulsa a la vez los dos botones de arriba (remojo y prelavado).",
+"Sin soltarlos, gira el selector en sentido antihorario hasta el programa de centrifugado suave.",
+"Suelta los dos botones y sigue girando el selector en sentido antihorario hasta apagado (casi una vuelta completa).",
+"Prueba un lavado normal. Si el código sigue, los rodamientos del motor pueden estar averiados y eso lo tiene que ver un servicio técnico autorizado."
+]
+},
+"536adcfd27": {
+"sym": "E80 (o cualquier código que empiece por E81, E82): problema en la bomba de recirculación o en la interfaz",
+"cause": "El código apunta a la bomba de recirculación o a la placa de interfaz, y necesita la revisión de un técnico.",
+"steps": [
+"Desenchufa la lavadora antes de hacer nada, no abras el panel trasero tú mismo y, si hueles a quemado o ves chispas, corta la corriente desde el cuadro general primero.",
+"No uses la lavadora hasta que la revisen.",
+"Contacta con un servicio técnico autorizado y menciona E80."
+]
+},
+"c3ac21180c": {
+"sym": "E90, E91, E92, E93 o E94: problema de comunicación en el sistema de control electrónico",
+"cause": "Estos códigos indican un problema de comunicación o de configuración en el sistema de control electrónico, y también aparecen cuando la lavadora no inicia un programa o se para a mitad.",
+"steps": [
+"Desenchufa la lavadora antes de hacer nada, no abras el panel trasero tú mismo y, si hueles a quemado o ves chispas, corta la corriente desde el cuadro general primero.",
+"Desconecta la lavadora de la corriente (enchufe o cuadro) y espera un minuto.",
+"Vuelve a conectarla y comprueba si el código ha desaparecido y la máquina funciona con normalidad.",
+"Si el código vuelve, contacta con un servicio técnico autorizado y menciónalo; no desmontes ninguna pieza electrónica tú mismo."
+]
 }
 }

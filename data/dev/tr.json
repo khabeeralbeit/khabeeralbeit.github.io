@@ -20096,5 +20096,36 @@
 "Fişi 30 saniye çekin, tekrar takın ve bir program başlatın.",
 "Kod tekrar gelirse yetkili servise başvurun."
 ]
+},
+"96527187a7": {
+"sym": "C9 veya F9: makine durdu ve sıfırlanması gerekiyor",
+"cause": "Kod, kontrol sorunu yüzünden makine çalışmayı bıraktığında görünür; eski modellerde sıfırlama sorunu giderir, kod kalırsa motor rulmanları arızalı olabilir.",
+"steps": [
+"Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+"Kapağı kapatın ve program düğmesini sıfıra alın.",
+"Üstteki iki düğmeye (bekletme ve ön yıkama) aynı anda basın.",
+"Basılı tutarken program düğmesini saat yönünün tersine, hassas sıkma programına kadar çevirin.",
+"İki düğmeyi bırakın ve düğmeyi saat yönünün tersine kapalı konuma kadar çevirmeye devam edin (neredeyse tam tur).",
+"Normal bir yıkama deneyin. Kod devam ederse motor rulmanları arızalı olabilir; bu yetkili servis işidir."
+]
+},
+"536adcfd27": {
+"sym": "E80 (veya E81, E82 ile başlayan kodlar): sirkülasyon pompası veya kullanıcı arayüzü sorunu",
+"cause": "Kod, sirkülasyon pompasına ya da kullanıcı arayüzü kartına işaret eder; teknisyen kontrolü gerekir.",
+"steps": [
+"Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+"Kontrol edilene kadar makineyi kullanmayın.",
+"Yetkili servisi arayın ve E80 kodunu söyleyin."
+]
+},
+"c3ac21180c": {
+"sym": "E90, E91, E92, E93 veya E94: elektronik kontrol sisteminde iletişim sorunu",
+"cause": "Bu kodlar elektronik kontrol sistemindeki iletişim veya yapılandırma sorununa işaret eder; makine programı başlatmadığında ya da yarıda durduğunda da görünür.",
+"steps": [
+"Herhangi bir işlem yapmadan önce çamaşır makinesinin fişini çekin, arka paneli kendiniz açmayın; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+"Makinenin elektriğini kesin (fiş veya şalter) ve yaklaşık bir dakika bekleyin.",
+"Tekrar bağlayın ve kodun kaybolup kaybolmadığını, makinenin normal çalışıp çalışmadığını kontrol edin.",
+"Kod tekrar gelirse yetkili servisi arayın ve kodu söyleyin; hiçbir elektronik parçayı kendiniz sökmeyin."
+]
 }
 }

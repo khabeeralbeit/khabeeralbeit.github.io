@@ -20094,5 +20094,36 @@
 "Unplug the dryer for 30 seconds, plug it back in and start a programme.",
 "If the code comes back, contact an authorised service centre."
 ]
+},
+"96527187a7": {
+"sym": "C9 or F9: the machine has stopped and needs a reset",
+"cause": "The code appears when the machine stops because of a control problem; on older models a reset clears it, and if it stays the motor bearings may be faulty.",
+"steps": [
+"Unplug the washing machine before doing anything, do not open the back panel yourself, and if you smell burning or see sparks cut the power from the main breaker first.",
+"Close the door and set the programme selector to zero.",
+"Press the two buttons at the top (soak and pre-wash) together.",
+"While holding them, turn the selector anticlockwise to the delicate spin programme.",
+"Release both buttons and keep turning the selector anticlockwise all the way to off (almost one full turn).",
+"Try a normal wash. If the code stays, the motor bearings may be faulty and that is an authorised service centre job."
+]
+},
+"536adcfd27": {
+"sym": "E80 (or any code starting E81, E82): a recirculation pump or user interface problem",
+"cause": "The code points to the recirculation pump or the user interface board, and needs an engineer to check it.",
+"steps": [
+"Unplug the washing machine before doing anything, do not open the back panel yourself, and if you smell burning or see sparks cut the power from the main breaker first.",
+"Do not use the machine until it has been checked.",
+"Contact an authorised service centre and quote E80."
+]
+},
+"c3ac21180c": {
+"sym": "E90, E91, E92, E93 or E94: a communication problem in the electronic control system",
+"cause": "These codes point to a communication or configuration problem in the electronic control system, and also appear when the machine will not start a programme or stops mid-cycle.",
+"steps": [
+"Unplug the washing machine before doing anything, do not open the back panel yourself, and if you smell burning or see sparks cut the power from the main breaker first.",
+"Disconnect the machine from the power (plug or circuit breaker) and wait about a minute.",
+"Reconnect and check whether the code has gone and the machine runs normally.",
+"If the code returns, contact an authorised service centre and quote it; do not take any electronic part apart yourself."
+]
 }
 }
