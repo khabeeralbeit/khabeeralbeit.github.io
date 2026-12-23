@@ -1,4 +1,4 @@
-var CACHE = 'electricity-v2';
+var CACHE = 'electricity-v3';
 var FILES = ['./', 'index.html', 'styles.css', 'catalog.js', 'app.js', 'manifest.webmanifest',
              'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 

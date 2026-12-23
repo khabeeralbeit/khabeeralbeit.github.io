@@ -106,6 +106,7 @@
         '<div class="h2" id="tot">0 ج.م</div>' +
         '<div class="h3" id="sub"></div>' +
       '</div>' +
+      '<div class="save" id="save"></div>' +
       '<div class="hint">اختار الأجهزة اللي عندك واكتب ساعات التشغيل في اليوم</div>' +
       '<div class="list" id="list"></div>' +
       '<button class="add" id="add">+ ضيف جهاز تاني</button>' +
@@ -204,6 +205,60 @@
         tipsBox.innerHTML = html;
       }
     }
+    renderSavings(total, bill, total > 0 ? bill / total : 0);
+  }
+
+  /* ---------- بلوك إزاي تقلّل الفاتورة ---------- */
+  function renderSavings(total, bill, rate) {
+    var box = document.getElementById('save');
+    if (!box) return;
+
+    if (!items.length) {
+      box.innerHTML =
+        '<div class="saveh">إزاي تقلّل الفاتورة</div>' +
+        '<div class="saveact" style="margin-bottom:8px">ضيف أجهزتك الأول، وهنحسب لك أكبر ٣ بنود في فاتورتك وأكبر توفير في كل واحد.</div>' +
+        '<div class="saverow"><div class="row"><div class="savename">تكييف</div><div class="savenum">حوالي 40%</div></div>' +
+          '<div class="saveact">ضبط الترمومتر على 25 درجة بدل 18 يوفّر حوالى 20% من كهرباء التكييف</div></div>' +
+        '<div class="saverow"><div class="row"><div class="savename">ثلاجة</div><div class="savenum">حوالي 20%</div></div>' +
+          '<div class="saveact">تنظيف الوش الخلفي من التراب مرة كل شهر بيقلل ساعات تشغيل الموتور</div></div>' +
+        '<div class="saverow"><div class="row"><div class="savename">سخان كهرباء</div><div class="savenum">حوالي 15%</div></div>' +
+          '<div class="saveact">افصل السخان وشغله قبل الاستخدام بنص ساعة بدل ما يفضل شغال</div></div>';
+      return;
+    }
+
+    var rows = [];
+    for (var i = 0; i < items.length; i++) {
+      var it = items[i], d = byId(it.id), k = kwh(it);
+      var cost = total > 0 ? bill * k / total : 0;
+      var best = null;
+      for (var t = 0; t < d.tips.length; t++) {
+        var sv = k * d.tips[t].pct * rate;
+        if (sv > 0.05 && (!best || sv > best.save)) best = { save: sv, act: d.tips[t].text };
+      }
+      if (d.eff && it.watts > d.eff.watts) {
+        var se = (it.watts - d.eff.watts) * it.hours * 30 / 1000 * rate;
+        if (se > 0.05 && (!best || se > best.save)) {
+          best = { save: se, act: 'غيّره لـ' + d.eff.name + ': نفس الشغل بكهرباء أقل' };
+        }
+      }
+      rows.push({ name: d.name, cost: cost, pct: bill > 0 ? Math.round(cost * 100 / bill) : 0, best: best });
+    }
+    rows.sort(function (a, b) { return b.cost - a.cost; });
+    var top = rows.slice(0, 3), sum = 0, html = '<div class="saveh">إزاي تقلّل الفاتورة</div>';
+    for (var j = 0; j < top.length; j++) {
+      var r = top[j];
+      if (r.best) sum += r.best.save;
+      html += '<div class="saverow"><div class="row"><div class="savename">' + r.name +
+        '</div><div class="savenum">' + money(r.cost) + ' ج.م • ' + r.pct + '%</div></div>' +
+        '<div class="saveact">' + (r.best
+          ? r.best.act + ' <b>توفير ' + money(r.best.save) + ' ج.م في الشهر</b>'
+          : 'استهلاكه صغير، مفيش توفير كبير فيه') + '</div></div>';
+    }
+    if (sum > 0) {
+      html += '<div class="savetot">لو عملت التلاتة دول، توفر ' + money(sum) + ' ج.م في الشهر = ' +
+        money(sum * 12) + ' ج.م في السنة</div>';
+    }
+    box.innerHTML = html;
   }
 
   /* ---------- أحداث القايمة ---------- */

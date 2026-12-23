@@ -66,3 +66,13 @@ body{
 .cathead{font-size:12px;font-weight:700;color:#0F5132;padding:14px 4px 6px;border-bottom:1px solid #E7EDE9}
 .pick{display:flex;justify-content:space-between;align-items:center}
 .pw{font-size:12px;color:#66756C}
+.save{background:#fff;border-radius:16px;padding:14px;margin-bottom:10px}
+.saveh{font-size:16px;font-weight:700;color:#0F5132;margin-bottom:6px}
+.saverow{padding:9px 0;border-bottom:1px solid #EEF2F0}
+.saverow:last-of-type{border-bottom:0}
+.savename{font-size:14px;font-weight:700;flex:1}
+.savenum{font-size:13px;color:#0F5132;font-weight:700;white-space:nowrap}
+.saveact{font-size:12px;color:#3D4A42;line-height:1.8;margin-top:3px}
+.saveact b{color:#0F5132}
+.savetot{background:#0F5132;color:#fff;border-radius:12px;padding:12px;margin-top:10px;
+  font-size:14px;font-weight:700;line-height:1.8}
