@@ -2960,6 +2960,436 @@
    "m": "Communication fault between the indoor and outdoor units.",
    "k": "The connecting cable, or a loose terminal.",
    "f": "The user switches the breaker off for five minutes and tries. If the code returns, a technician is needed."
+  },
+  "Samsung|غسالة ملابس|AE": {
+   "m": "Board-to-board communication fault.",
+   "k": "A loose or damaged wire harness, or a faulty board.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|AE6": {
+   "m": "Board-to-board communication fault.",
+   "k": "A loose or damaged wire harness, or a faulty board.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|AEb": {
+   "m": "Board-to-board communication fault.",
+   "k": "A loose or damaged wire harness, or a faulty board.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|AC6": {
+   "m": "Board-to-board communication fault.",
+   "k": "A loose or damaged wire harness, or a faulty board.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|ACb": {
+   "m": "Board-to-board communication fault.",
+   "k": "A loose or damaged wire harness, or a faulty board.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|AC": {
+   "m": "Board-to-board communication fault.",
+   "k": "A loose or damaged wire harness, or a faulty board.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|AC4": {
+   "m": "Board-to-board communication fault.",
+   "k": "A loose or damaged wire harness, or a faulty board.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|AC3": {
+   "m": "Board-to-board communication fault.",
+   "k": "A loose or damaged wire harness, or a faulty board.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|AC5": {
+   "m": "Board-to-board communication fault.",
+   "k": "A loose or damaged wire harness, or a faulty board.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|AE8": {
+   "m": "Board-to-board communication fault.",
+   "k": "A loose or damaged wire harness, or a faulty board.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|AE4": {
+   "m": "Board-to-board communication fault.",
+   "k": "A loose or damaged wire harness, or a faulty board.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|AE5": {
+   "m": "Board-to-board communication fault.",
+   "k": "A loose or damaged wire harness, or a faulty board.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|1AC6": {
+   "m": "Board-to-board communication fault.",
+   "k": "A loose or damaged wire harness, or a faulty board.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|1 AC": {
+   "m": "Board-to-board communication fault.",
+   "k": "A loose or damaged wire harness, or a faulty board.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|AC7": {
+   "m": "Board-to-board communication fault.",
+   "k": "A loose or damaged wire harness, or a faulty board.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|AEB": {
+   "m": "Board-to-board communication fault.",
+   "k": "A loose or damaged wire harness, or a faulty board.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|8E": {
+   "m": "MEMS sensor fault; on some models 8E and BE mean a vibration sensor fault.",
+   "k": "A fault in the vibration sensor or its harness.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|8E1": {
+   "m": "MEMS sensor fault; on some models 8E and BE mean a vibration sensor fault.",
+   "k": "A fault in the vibration sensor or its harness.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|BE": {
+   "m": "MEMS sensor fault; on some models 8E and BE mean a vibration sensor fault.",
+   "k": "A fault in the vibration sensor or its harness.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|BE1": {
+   "m": "MEMS sensor fault; on some models 8E and BE mean a vibration sensor fault.",
+   "k": "A fault in the vibration sensor or its harness.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|8C": {
+   "m": "MEMS sensor fault; on some models 8E and BE mean a vibration sensor fault.",
+   "k": "A fault in the vibration sensor or its harness.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|BC": {
+   "m": "MEMS sensor fault; on some models 8E and BE mean a vibration sensor fault.",
+   "k": "A fault in the vibration sensor or its harness.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|8C1": {
+   "m": "MEMS sensor fault; on some models 8E and BE mean a vibration sensor fault.",
+   "k": "A fault in the vibration sensor or its harness.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|8C2": {
+   "m": "MEMS sensor fault; on some models 8E and BE mean a vibration sensor fault.",
+   "k": "A fault in the vibration sensor or its harness.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|BC1": {
+   "m": "MEMS sensor fault; on some models 8E and BE mean a vibration sensor fault.",
+   "k": "A fault in the vibration sensor or its harness.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|BC2": {
+   "m": "MEMS sensor fault; on some models 8E and BE mean a vibration sensor fault.",
+   "k": "A fault in the vibration sensor or its harness.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|1 8C": {
+   "m": "MEMS sensor fault; on some models 8E and BE mean a vibration sensor fault.",
+   "k": "A fault in the vibration sensor or its harness.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|1 BC": {
+   "m": "MEMS sensor fault; on some models 8E and BE mean a vibration sensor fault.",
+   "k": "A fault in the vibration sensor or its harness.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|18C1": {
+   "m": "MEMS sensor fault; on some models 8E and BE mean a vibration sensor fault.",
+   "k": "A fault in the vibration sensor or its harness.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|1BC1": {
+   "m": "MEMS sensor fault; on some models 8E and BE mean a vibration sensor fault.",
+   "k": "A fault in the vibration sensor or its harness.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|18C2": {
+   "m": "MEMS sensor fault; on some models 8E and BE mean a vibration sensor fault.",
+   "k": "A fault in the vibration sensor or its harness.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|1BC2": {
+   "m": "MEMS sensor fault; on some models 8E and BE mean a vibration sensor fault.",
+   "k": "A fault in the vibration sensor or its harness.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|dS": {
+   "m": "Door fault: the washer does not see the door closed and latched.",
+   "k": "The latch is not seated properly, laundry is trapped in the door, the door is not fully closed, or the latch is faulty.",
+   "f": "Check that the latch is firm, nothing is trapped and the door is closed properly. If it cannot be set, or the door or latch is broken, it needs service."
+  },
+  "Samsung|غسالة ملابس|d5": {
+   "m": "Door fault: the washer does not see the door closed and latched.",
+   "k": "The latch is not seated properly, laundry is trapped in the door, the door is not fully closed, or the latch is faulty.",
+   "f": "Check that the latch is firm, nothing is trapped and the door is closed properly. If it cannot be set, or the door or latch is broken, it needs service."
+  },
+  "Samsung|غسالة ملابس|FL": {
+   "m": "Door fault: the washer does not see the door closed and latched.",
+   "k": "The latch is not seated properly, laundry is trapped in the door, the door is not fully closed, or the latch is faulty.",
+   "f": "Check that the latch is firm, nothing is trapped and the door is closed properly. If it cannot be set, or the door or latch is broken, it needs service."
+  },
+  "Samsung|غسالة ملابس|LO": {
+   "m": "Door fault: the washer does not see the door closed and latched.",
+   "k": "The latch is not seated properly, laundry is trapped in the door, the door is not fully closed, or the latch is faulty.",
+   "f": "Check that the latch is firm, nothing is trapped and the door is closed properly. If it cannot be set, or the door or latch is broken, it needs service."
+  },
+  "Samsung|غسالة ملابس|L0": {
+   "m": "Door fault: the washer does not see the door closed and latched.",
+   "k": "The latch is not seated properly, laundry is trapped in the door, the door is not fully closed, or the latch is faulty.",
+   "f": "Check that the latch is firm, nothing is trapped and the door is closed properly. If it cannot be set, or the door or latch is broken, it needs service."
+  },
+  "Samsung|غسالة ملابس|dE": {
+   "m": "Door fault: the washer does not see the door closed and latched.",
+   "k": "The latch is not seated properly, laundry is trapped in the door, the door is not fully closed, or the latch is faulty.",
+   "f": "Check that the latch is firm, nothing is trapped and the door is closed properly. If it cannot be set, or the door or latch is broken, it needs service."
+  },
+  "Samsung|غسالة ملابس|dE1": {
+   "m": "Door fault: the washer does not see the door closed and latched.",
+   "k": "The latch is not seated properly, laundry is trapped in the door, the door is not fully closed, or the latch is faulty.",
+   "f": "Check that the latch is firm, nothing is trapped and the door is closed properly. If it cannot be set, or the door or latch is broken, it needs service."
+  },
+  "Samsung|غسالة ملابس|dE2": {
+   "m": "Door fault: the washer does not see the door closed and latched.",
+   "k": "The latch is not seated properly, laundry is trapped in the door, the door is not fully closed, or the latch is faulty.",
+   "f": "Check that the latch is firm, nothing is trapped and the door is closed properly. If it cannot be set, or the door or latch is broken, it needs service."
+  },
+  "Samsung|غسالة ملابس|dC": {
+   "m": "Door fault: the washer does not see the door closed and latched.",
+   "k": "The latch is not seated properly, laundry is trapped in the door, the door is not fully closed, or the latch is faulty.",
+   "f": "Check that the latch is firm, nothing is trapped and the door is closed properly. If it cannot be set, or the door or latch is broken, it needs service."
+  },
+  "Samsung|غسالة ملابس|dC1": {
+   "m": "Door fault: the washer does not see the door closed and latched.",
+   "k": "The latch is not seated properly, laundry is trapped in the door, the door is not fully closed, or the latch is faulty.",
+   "f": "Check that the latch is firm, nothing is trapped and the door is closed properly. If it cannot be set, or the door or latch is broken, it needs service."
+  },
+  "Samsung|غسالة ملابس|dL": {
+   "m": "Door fault: the washer does not see the door closed and latched.",
+   "k": "The latch is not seated properly, laundry is trapped in the door, the door is not fully closed, or the latch is faulty.",
+   "f": "Check that the latch is firm, nothing is trapped and the door is closed properly. If it cannot be set, or the door or latch is broken, it needs service."
+  },
+  "Samsung|غسالة ملابس|1 dC": {
+   "m": "Door fault: the washer does not see the door closed and latched.",
+   "k": "The latch is not seated properly, laundry is trapped in the door, the door is not fully closed, or the latch is faulty.",
+   "f": "Check that the latch is firm, nothing is trapped and the door is closed properly. If it cannot be set, or the door or latch is broken, it needs service."
+  },
+  "Samsung|غسالة ملابس|1dC4": {
+   "m": "Door fault: the washer does not see the door closed and latched.",
+   "k": "The latch is not seated properly, laundry is trapped in the door, the door is not fully closed, or the latch is faulty.",
+   "f": "Check that the latch is firm, nothing is trapped and the door is closed properly. If it cannot be set, or the door or latch is broken, it needs service."
+  },
+  "Samsung|غسالة ملابس|1dC1": {
+   "m": "Door fault: the washer does not see the door closed and latched.",
+   "k": "The latch is not seated properly, laundry is trapped in the door, the door is not fully closed, or the latch is faulty.",
+   "f": "Check that the latch is firm, nothing is trapped and the door is closed properly. If it cannot be set, or the door or latch is broken, it needs service."
+  },
+  "Samsung|غسالة ملابس|9C1": {
+   "m": "Voltage fault: the supply to the washer is unstable. PF means a power cut, the plug was pulled, or the breaker tripped.",
+   "k": "Unstable voltage, a shared line, an extension lead, or a power component.",
+   "f": "Make sure the washer is on its own circuit and not on an extension lead. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|9C2": {
+   "m": "Voltage fault: the supply to the washer is unstable. PF means a power cut, the plug was pulled, or the breaker tripped.",
+   "k": "Unstable voltage, a shared line, an extension lead, or a power component.",
+   "f": "Make sure the washer is on its own circuit and not on an extension lead. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|PF": {
+   "m": "Voltage fault: the supply to the washer is unstable. PF means a power cut, the plug was pulled, or the breaker tripped.",
+   "k": "Unstable voltage, a shared line, an extension lead, or a power component.",
+   "f": "Make sure the washer is on its own circuit and not on an extension lead. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|3E": {
+   "m": "Voltage fault: the supply to the washer is unstable. PF means a power cut, the plug was pulled, or the breaker tripped.",
+   "k": "Unstable voltage, a shared line, an extension lead, or a power component.",
+   "f": "Make sure the washer is on its own circuit and not on an extension lead. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|2E": {
+   "m": "Voltage fault: the supply to the washer is unstable. PF means a power cut, the plug was pulled, or the breaker tripped.",
+   "k": "Unstable voltage, a shared line, an extension lead, or a power component.",
+   "f": "Make sure the washer is on its own circuit and not on an extension lead. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|9E1": {
+   "m": "Voltage fault: the supply to the washer is unstable. PF means a power cut, the plug was pulled, or the breaker tripped.",
+   "k": "Unstable voltage, a shared line, an extension lead, or a power component.",
+   "f": "Make sure the washer is on its own circuit and not on an extension lead. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|9E2": {
+   "m": "Voltage fault: the supply to the washer is unstable. PF means a power cut, the plug was pulled, or the breaker tripped.",
+   "k": "Unstable voltage, a shared line, an extension lead, or a power component.",
+   "f": "Make sure the washer is on its own circuit and not on an extension lead. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|UC": {
+   "m": "Voltage fault: the supply to the washer is unstable. PF means a power cut, the plug was pulled, or the breaker tripped.",
+   "k": "Unstable voltage, a shared line, an extension lead, or a power component.",
+   "f": "Make sure the washer is on its own circuit and not on an extension lead. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|19C1": {
+   "m": "Voltage fault: the supply to the washer is unstable. PF means a power cut, the plug was pulled, or the breaker tripped.",
+   "k": "Unstable voltage, a shared line, an extension lead, or a power component.",
+   "f": "Make sure the washer is on its own circuit and not on an extension lead. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|19C2": {
+   "m": "Voltage fault: the supply to the washer is unstable. PF means a power cut, the plug was pulled, or the breaker tripped.",
+   "k": "Unstable voltage, a shared line, an extension lead, or a power component.",
+   "f": "Make sure the washer is on its own circuit and not on an extension lead. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|IE": {
+   "m": "System fault.",
+   "k": "A fault in the control board.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|SF": {
+   "m": "System fault.",
+   "k": "A fault in the control board.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|5F": {
+   "m": "System fault.",
+   "k": "A fault in the control board.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|SF1": {
+   "m": "System fault.",
+   "k": "A fault in the control board.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|SF2": {
+   "m": "System fault.",
+   "k": "A fault in the control board.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|SF3": {
+   "m": "System fault.",
+   "k": "A fault in the control board.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|5F1": {
+   "m": "System fault.",
+   "k": "A fault in the control board.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|5F2": {
+   "m": "System fault.",
+   "k": "A fault in the control board.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|5F3": {
+   "m": "System fault.",
+   "k": "A fault in the control board.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|1 SF": {
+   "m": "System fault.",
+   "k": "A fault in the control board.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|1E": {
+   "m": "Water level fault or leak: the sensor sees moisture where it should not be, or the sensor itself has a problem.",
+   "k": "A small unseen leak, a kinked inlet or drain hose, or excess foam from too much detergent or non-HE detergent.",
+   "f": "Look for any sign of a leak and fix it. Check that the inlet and drain hoses are not kinked. Run an empty cycle with no detergent and see whether foam appears; repeat until it clears, then check whether the code returns. If it returns with no foam, it needs service."
+  },
+  "Samsung|غسالة ملابس|LE": {
+   "m": "Water level fault or leak: the sensor sees moisture where it should not be, or the sensor itself has a problem.",
+   "k": "A small unseen leak, a kinked inlet or drain hose, or excess foam from too much detergent or non-HE detergent.",
+   "f": "Look for any sign of a leak and fix it. Check that the inlet and drain hoses are not kinked. Run an empty cycle with no detergent and see whether foam appears; repeat until it clears, then check whether the code returns. If it returns with no foam, it needs service."
+  },
+  "Samsung|غسالة ملابس|1C": {
+   "m": "Water level fault or leak: the sensor sees moisture where it should not be, or the sensor itself has a problem.",
+   "k": "A small unseen leak, a kinked inlet or drain hose, or excess foam from too much detergent or non-HE detergent.",
+   "f": "Look for any sign of a leak and fix it. Check that the inlet and drain hoses are not kinked. Run an empty cycle with no detergent and see whether foam appears; repeat until it clears, then check whether the code returns. If it returns with no foam, it needs service."
+  },
+  "Samsung|غسالة ملابس|LC": {
+   "m": "Water level fault or leak: the sensor sees moisture where it should not be, or the sensor itself has a problem.",
+   "k": "A small unseen leak, a kinked inlet or drain hose, or excess foam from too much detergent or non-HE detergent.",
+   "f": "Look for any sign of a leak and fix it. Check that the inlet and drain hoses are not kinked. Run an empty cycle with no detergent and see whether foam appears; repeat until it clears, then check whether the code returns. If it returns with no foam, it needs service."
+  },
+  "Samsung|غسالة ملابس|LC1": {
+   "m": "Water level fault or leak: the sensor sees moisture where it should not be, or the sensor itself has a problem.",
+   "k": "A small unseen leak, a kinked inlet or drain hose, or excess foam from too much detergent or non-HE detergent.",
+   "f": "Look for any sign of a leak and fix it. Check that the inlet and drain hoses are not kinked. Run an empty cycle with no detergent and see whether foam appears; repeat until it clears, then check whether the code returns. If it returns with no foam, it needs service."
+  },
+  "Samsung|غسالة ملابس|1 1C": {
+   "m": "Water level fault or leak: the sensor sees moisture where it should not be, or the sensor itself has a problem.",
+   "k": "A small unseen leak, a kinked inlet or drain hose, or excess foam from too much detergent or non-HE detergent.",
+   "f": "Look for any sign of a leak and fix it. Check that the inlet and drain hoses are not kinked. Run an empty cycle with no detergent and see whether foam appears; repeat until it clears, then check whether the code returns. If it returns with no foam, it needs service."
+  },
+  "Samsung|غسالة ملابس|1 LC": {
+   "m": "Water level fault or leak: the sensor sees moisture where it should not be, or the sensor itself has a problem.",
+   "k": "A small unseen leak, a kinked inlet or drain hose, or excess foam from too much detergent or non-HE detergent.",
+   "f": "Look for any sign of a leak and fix it. Check that the inlet and drain hoses are not kinked. Run an empty cycle with no detergent and see whether foam appears; repeat until it clears, then check whether the code returns. If it returns with no foam, it needs service."
+  },
+  "Samsung|غسالة ملابس|dc": {
+   "m": "Unbalanced load: the laundry is not spread in the drum. Ur means the washer will add water, redistribute and try to spin again, so the cycle takes longer.",
+   "k": "A clumped, tangled or very small load, or a mix of heavy and light items.",
+   "f": "Untangle the laundry and spread it evenly, close the door and start the cycle again. If it keeps happening, check the maker's guidance on the washer not spinning."
+  },
+  "Samsung|غسالة ملابس|Ub": {
+   "m": "Unbalanced load: the laundry is not spread in the drum. Ur means the washer will add water, redistribute and try to spin again, so the cycle takes longer.",
+   "k": "A clumped, tangled or very small load, or a mix of heavy and light items.",
+   "f": "Untangle the laundry and spread it evenly, close the door and start the cycle again. If it keeps happening, check the maker's guidance on the washer not spinning."
+  },
+  "Samsung|غسالة ملابس|U6": {
+   "m": "Unbalanced load: the laundry is not spread in the drum. Ur means the washer will add water, redistribute and try to spin again, so the cycle takes longer.",
+   "k": "A clumped, tangled or very small load, or a mix of heavy and light items.",
+   "f": "Untangle the laundry and spread it evenly, close the door and start the cycle again. If it keeps happening, check the maker's guidance on the washer not spinning."
+  },
+  "Samsung|غسالة ملابس|Ur": {
+   "m": "Unbalanced load: the laundry is not spread in the drum. Ur means the washer will add water, redistribute and try to spin again, so the cycle takes longer.",
+   "k": "A clumped, tangled or very small load, or a mix of heavy and light items.",
+   "f": "Untangle the laundry and spread it evenly, close the door and start the cycle again. If it keeps happening, check the maker's guidance on the washer not spinning."
+  },
+  "Samsung|غسالة ملابس|UE": {
+   "m": "Unbalanced load: the laundry is not spread in the drum. Ur means the washer will add water, redistribute and try to spin again, so the cycle takes longer.",
+   "k": "A clumped, tangled or very small load, or a mix of heavy and light items.",
+   "f": "Untangle the laundry and spread it evenly, close the door and start the cycle again. If it keeps happening, check the maker's guidance on the washer not spinning."
+  },
+  "Samsung|غسالة ملابس|1 Ub": {
+   "m": "Unbalanced load: the laundry is not spread in the drum. Ur means the washer will add water, redistribute and try to spin again, so the cycle takes longer.",
+   "k": "A clumped, tangled or very small load, or a mix of heavy and light items.",
+   "f": "Untangle the laundry and spread it evenly, close the door and start the cycle again. If it keeps happening, check the maker's guidance on the washer not spinning."
+  },
+  "Samsung|غسالة ملابس|1U6": {
+   "m": "Unbalanced load: the laundry is not spread in the drum. Ur means the washer will add water, redistribute and try to spin again, so the cycle takes longer.",
+   "k": "A clumped, tangled or very small load, or a mix of heavy and light items.",
+   "f": "Untangle the laundry and spread it evenly, close the door and start the cycle again. If it keeps happening, check the maker's guidance on the washer not spinning."
+  },
+  "Samsung|غسالة ملابس|nd": {
+   "m": "Drain fault: the washer does not drain fast enough or does not drain at all.",
+   "k": "A blocked drain filter, a kinked or blocked drain hose, or a failed drain pump.",
+   "f": "Clean the drain filter and check that the hose is not kinked or blocked. If water still stands, it needs service."
+  },
+  "Samsung|غسالة ملابس|5E": {
+   "m": "Drain fault: the washer does not drain fast enough or does not drain at all.",
+   "k": "A blocked drain filter, a kinked or blocked drain hose, or a failed drain pump.",
+   "f": "Clean the drain filter and check that the hose is not kinked or blocked. If water still stands, it needs service."
+  },
+  "Samsung|غسالة ملابس|SE": {
+   "m": "Drain fault: the washer does not drain fast enough or does not drain at all.",
+   "k": "A blocked drain filter, a kinked or blocked drain hose, or a failed drain pump.",
+   "f": "Clean the drain filter and check that the hose is not kinked or blocked. If water still stands, it needs service."
+  },
+  "Samsung|غسالة ملابس|5C": {
+   "m": "Drain fault: the washer does not drain fast enough or does not drain at all.",
+   "k": "A blocked drain filter, a kinked or blocked drain hose, or a failed drain pump.",
+   "f": "Clean the drain filter and check that the hose is not kinked or blocked. If water still stands, it needs service."
+  },
+  "Samsung|غسالة ملابس|SC": {
+   "m": "Drain fault: the washer does not drain fast enough or does not drain at all.",
+   "k": "A blocked drain filter, a kinked or blocked drain hose, or a failed drain pump.",
+   "f": "Clean the drain filter and check that the hose is not kinked or blocked. If water still stands, it needs service."
+  },
+  "Samsung|غسالة ملابس|1 5C": {
+   "m": "Drain fault: the washer does not drain fast enough or does not drain at all.",
+   "k": "A blocked drain filter, a kinked or blocked drain hose, or a failed drain pump.",
+   "f": "Clean the drain filter and check that the hose is not kinked or blocked. If water still stands, it needs service."
   }
  }
 }
