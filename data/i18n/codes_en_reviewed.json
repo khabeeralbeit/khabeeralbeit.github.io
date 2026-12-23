@@ -11931,6 +11931,686 @@
    "m": "The result of the vent blockage test: more than 90% of the vent is blocked.",
    "k": "A blocked lint filter, or a blocked air outlet.",
    "f": "Clean the lint filter and the air outlet, then run the test again."
+  },
+  "Samsung|مجفف|tE": {
+   "m": "The thermistor resistance is far too low or far too high.",
+   "k": "A blocked lint filter, a blocked exhaust vent, or the thermistor.",
+   "f": "Clean the lint filter and check the exhaust hose, then measure the thermistor."
+  },
+  "Samsung|مجفف|HE": {
+   "m": "Abnormal heating temperature while running.",
+   "k": "A blocked exhaust vent or the thermistor.",
+   "f": "Check the exhaust vent and the thermistor."
+  },
+  "Samsung|مجفف|dE": {
+   "m": "The appliance is running with the door open.",
+   "k": "The door or the door sensor circuit.",
+   "f": "Close the door, and if the code stays, check the sensor plug."
+  },
+  "Samsung|مجفف|dF": {
+   "m": "An invalid door state for more than 256 milliseconds.",
+   "k": "The door sensor circuit or its wiring.",
+   "f": "Check the door sensor circuit wiring."
+  },
+  "Samsung|مجفف|bE2": {
+   "m": "A short in the button circuit for 30 seconds.",
+   "k": "The display board.",
+   "f": "Check the display board."
+  },
+  "Samsung|مجفف|FE": {
+   "m": "The incoming mains frequency is abnormal.",
+   "k": "The power supply, or the frequency sensing circuit.",
+   "f": "Check the power supply."
+  },
+  "Samsung|مجفف|AE": {
+   "m": "A fault in the electronic control (a communication error).",
+   "k": "The board or the harness.",
+   "f": "Check the board and the harness, and replace the board if needed."
+  },
+  "Samsung|مجفف|Et": {
+   "m": "An EEPROM memory communication error.",
+   "k": "The EEPROM board.",
+   "f": "Check the board."
+  },
+  "Samsung|مجفف|2E": {
+   "m": "A fault in the electronic control (overvoltage).",
+   "k": "The power supply or the board.",
+   "f": "Check the power supply, and if it is fine, replace the board."
+  },
+  "Samsung|مجفف|9E1": {
+   "m": "The supply voltage is too high (overvoltage).",
+   "k": "The electronics circuit or the power supply.",
+   "f": "Check the board and the harness, and measure the supply voltage."
+  },
+  "Samsung|مجفف|EEE": {
+   "m": "The EEPROM communication is not sound.",
+   "k": "The EEPROM circuit on the board.",
+   "f": "Check the board; usually the board is replaced."
+  },
+  "Samsung|مجفف|tS": {
+   "m": "The thermistor resistance is too low or too high (a temperature sensor problem), which is what shows on the LED display.",
+   "k": "A blocked lint filter, a blocked air path, or the thermistor itself.",
+   "f": "Clean the lint filter, check the air path, and measure the thermistor resistance."
+  },
+  "Samsung|مجفف|tO": {
+   "m": "The thermistor resistance is too low or too high (a temperature sensor problem), which is what shows on the LCD display.",
+   "k": "A blocked lint filter, a blocked air path, or the thermistor itself.",
+   "f": "Clean the lint filter, check the air path, and measure the thermistor resistance."
+  },
+  "Samsung|مجفف|dO": {
+   "m": "The dryer is running with the door open.",
+   "k": "The door is open, or the door sensor plug or harness has a loose or cut wire.",
+   "f": "Make sure the door is closed, and check the door sensor harness."
+  },
+  "Samsung|مجفف|od": {
+   "m": "The drying time that was set is longer than allowed.",
+   "k": "The sensor bar is open, or the user increased the time too far with Adjust Time.",
+   "f": "Check the sensor bar, and make sure the time setting is right."
+  },
+  "Samsung|مجفف|bE": {
+   "m": "A button on the display board is held down or shorted for 75 seconds.",
+   "k": "The display board or its harness.",
+   "f": "Check the display board button circuit."
+  },
+  "Samsung|مجفف|dC": {
+   "m": "The dryer is running with the door open.",
+   "k": "The door is open, or the door sensor is loose or shorted.",
+   "f": "Close the door and start again, and check the door sensor."
+  },
+  "Samsung|مجفف|bC2": {
+   "m": "An invalid button state.",
+   "k": "The display board is loose or shorted.",
+   "f": "Check the display board and the wiring."
+  },
+  "Samsung|مجفف|FC": {
+   "m": "The supply frequency is not right.",
+   "k": "A supply at a different frequency, or the frequency sensing circuit.",
+   "f": "Make sure the power is at the right frequency, and check the sensing circuit."
+  },
+  "Samsung|مجفف|9C1": {
+   "m": "An electronics problem: incorrect voltage.",
+   "k": "The board or the harness, or the output is not set right.",
+   "f": "Check the board and the harness, and make sure the output is working properly."
+  },
+  "Samsung|مجفف|AC": {
+   "m": "An electronics problem: incorrect communication.",
+   "k": "The board or the harness.",
+   "f": "Check the board and the harness first, and replace the board if the fault stays."
+  },
+  "Samsung|مجفف|CLg": {
+   "m": "The ventilation is blocked.",
+   "k": "A blocked lint filter or a blocked vent pipe.",
+   "f": "Clean the lint filter and check the ventilation; deep cleaning is done by a technician."
+  },
+  "Samsung|مجفف|tC7": {
+   "m": "A problem with the temperature sensor at the evaporator inlet (Eva In).",
+   "k": "The evaporator inlet sensor reading.",
+   "f": "Start the dryer again. If the code returns, call the service."
+  },
+  "Samsung|مجفف|AC6": {
+   "m": "A communication problem between the main board and the inverter board.",
+   "k": "The communication between the two boards needs checking.",
+   "f": "Try starting the cycle again. If the code returns, call the service."
+  },
+  "Samsung|مجفف|HCL": {
+   "m": "A refrigerant leak.",
+   "k": "A leak in the cooling circuit, and the manual does not say where.",
+   "f": "Stop using the dryer and call the service. Do not start a cycle until the technician comes."
+  },
+  "Samsung|مجفف|10": {
+   "m": "The sprayed water is not visible during steam cycles: it is hard to see under the light.",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|مجفف|11": {
+   "m": "Longer drying time: sensor drying adjusts to the humidity, and large loads need more time.",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|مجفف|2": {
+   "m": "It does not heat: check the home breakers or fuses, and note that some cycles do not use heating.",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|مجفف|4": {
+   "m": "It makes a noise: check the load for coins, loose buttons or screws.",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|مجفف|6": {
+   "m": "It has smells: paint, varnish or detergent smells can get into the dryer.",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|مجفف|7": {
+   "m": "Lint on the clothes: clean the lint filter before every load and check the drum baffles.",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|مجفف|8": {
+   "m": "The clothes are still creased after the anti-crease cycle: smaller loads respond better.",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|مجفف|9": {
+   "m": "Water drips from the nozzle during the steam cycle: this is normal steam condensation.",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|مجفف|CL9": {
+   "m": "CL9 on a Samsung dryer is the result of a duct blockage test, not a damaged part. Samsung lists CL9 with CLg, Cg, C9, C80, C8 and C90 and says they mean the duct system cannot exhaust properly.",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|مجفف|FIA": {
+   "m": "A lint filter alarm: clean the lint filter and check the filter housing.",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|مجفف|II": {
+   "m": "A key input error on the control panel: check the control panel wiring.",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|مجفف|IN": {
+   "m": "The drying time is wrong or too long: check the sensor bar wiring.",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|مجفف|NC2": {
+   "m": "The heat exchanger cover is not fitted: make sure the cover is secure.",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|مجفف|tE5": {
+   "m": "The compressor (heat pump) temperature sensor is not working properly.",
+   "k": "A blocked lint filter, a blocked air path, or a hot compressor.",
+   "f": "Wait two minutes and start again, clean the lint filter, check the air path, and run a cycle."
+  },
+  "Samsung|مجفف|NC": {
+   "m": "Lint filter: a cleaning reminder.",
+   "k": "A blocked lint filter, or a blocked heat exchanger.",
+   "f": "Clean the lint filter assembly and fit it back properly."
+  },
+  "Samsung|مجفف|NC1": {
+   "m": "Lint filter: a cleaning reminder.",
+   "k": "",
+   "f": "Clean the lint filter assembly and fit it back properly."
+  },
+  "Samsung|مجفف|AE6": {
+   "m": "A communication fault between the main board and the inverter board.",
+   "k": "",
+   "f": "Restart the cycle; if the code stays, it needs a service centre."
+  },
+  "Samsung|مجفف|d0": {
+   "m": "A problem with the door or its lock: the door is not properly secured.",
+   "k": "The door is not closed, the latch tongue is not aligned, or the door sensor is faulty.",
+   "f": "Close the door and start again, and take any laundry out of the door path. If it is still there, call the Samsung service centre."
+  },
+  "Samsung|مجفف|5C": {
+   "m": "A draining problem: the drain pump or the exhaust hose.",
+   "k": "A kinked or damaged exhaust hose, a frozen hose, a full water tank, or a faulty drain pump.",
+   "f": "Make sure the hose is not kinked or damaged. If it is frozen, wrap it in a towel soaked in hot water for 10 minutes. Empty the water tank and start again. If it is still there, call the service centre."
+  },
+  "Samsung|مجفف|3E": {
+   "m": "The inverter motor needs checking.",
+   "k": "",
+   "f": "Cut the power for 30 seconds, restore it and run a cycle. If it returns, call the Samsung service centre."
+  },
+  "Samsung|مجفف|9C2": {
+   "m": "The electronic control board needs checking: the power supply is not sound.",
+   "k": "The power is not reaching it properly; the power cord is not seated.",
+   "f": "Make sure the power is on and the plug is in. If it stays, call the service centre."
+  },
+  "Samsung|مجفف|9E2": {
+   "m": "The electronic control board needs checking: the power supply is not sound.",
+   "k": "The power is not reaching it properly; the power cord is not seated.",
+   "f": "Make sure the power is on and the plug is in. If it stays, call the service centre."
+  },
+  "Samsung|مجفف|t5": {
+   "m": "A problem with the temperature or the sensors that measure it.",
+   "k": "A blocked lint filter, or a blocked air path trapping the heat.",
+   "f": "Clean the lint filter and the air path, then run a cycle. If it returns, call the service centre."
+  },
+  "Samsung|مجفف|t0": {
+   "m": "A problem with the temperature or the sensors that measure it.",
+   "k": "A blocked lint filter, or a blocked air path.",
+   "f": "Clean the lint filter and the air path, then run a cycle. If it returns, call the service centre."
+  },
+  "Samsung|مجفف|tE3": {
+   "m": "A problem with the temperature or the sensors that measure it.",
+   "k": "A blocked lint filter, or a blocked air path.",
+   "f": "Clean the lint filter and the air path, then run a cycle. If it returns, call the service centre."
+  },
+  "Samsung|مجفف|tCS": {
+   "m": "A problem with the temperature or the sensors that measure it.",
+   "k": "A blocked lint filter, or a blocked air path.",
+   "f": "Clean the lint filter and the air path, then run a cycle. If it returns, call the service centre."
+  },
+  "Samsung|مجفف|HC4": {
+   "m": "The dryer is overheating.",
+   "k": "A blocked lint filter, a blocked air path trapping the heat, or low voltage on electric dryers.",
+   "f": "Clean the lint filter and the air path. Make sure the home breakers are not tripped; if the voltage is low, an electrician checks it. If it returns, call the service centre."
+  },
+  "Samsung|مجفف|AE3": {
+   "m": "The internal parts of the dryer are not communicating with each other.",
+   "k": "",
+   "f": "Cut the power for 60 seconds, restore it and switch it on. If it returns, call the service centre."
+  },
+  "Samsung|مجفف|AE4": {
+   "m": "The internal parts of the dryer are not communicating with each other.",
+   "k": "",
+   "f": "Cut the power for 60 seconds, restore it and switch it on. If it returns, call the service centre."
+  },
+  "Samsung|مجفف|AE5": {
+   "m": "The internal parts of the dryer are not communicating with each other.",
+   "k": "",
+   "f": "Cut the power for 60 seconds, restore it and switch it on. If it returns, call the service centre."
+  },
+  "Samsung|مجفف|E3": {
+   "m": "The internal parts of the dryer are not communicating with each other.",
+   "k": "",
+   "f": "Cut the power for 60 seconds, restore it and switch it on. If it returns, call the service centre."
+  },
+  "Samsung|مجفف|6E": {
+   "m": "A button on the control panel is stuck or held down.",
+   "k": "",
+   "f": "Switch the power off, press each button and release it one at a time. If a button is faulty or the code returns, call the service centre."
+  },
+  "Samsung|مجفف|6E2": {
+   "m": "A button on the control panel is stuck or held down.",
+   "k": "",
+   "f": "Switch the power off, press each button and release it one at a time. If a button is faulty or the code returns, call the service centre."
+  },
+  "Samsung|مجفف|6C2": {
+   "m": "A button on the control panel is stuck or held down.",
+   "k": "",
+   "f": "Switch the power off, press each button and release it one at a time. If a button is faulty or the code returns, call the service centre."
+  },
+  "Samsung|مجفف|C1": {
+   "m": "There is laundry inside the drum and the test senses it.",
+   "k": "Laundry in the drum at test time.",
+   "f": "Take the laundry out and run the test again. If it shows with an empty drum, call the service centre."
+  },
+  "Samsung|مجفف|CL1": {
+   "m": "There is laundry inside the drum and the test senses it.",
+   "k": "Laundry in the drum at test time.",
+   "f": "Take the laundry out and run the test again. If it shows with an empty drum, call the service centre."
+  },
+  "Samsung|مجفف|Ct": {
+   "m": "The dryer temperature is below zero or above 40 degrees Celsius.",
+   "k": "The dryer is in too cold or too hot a place.",
+   "f": "Leave the dryer for an hour at room temperature and start again. If it returns, call the service centre."
+  },
+  "Samsung|مجفف|dn": {
+   "m": "A software update is downloading: not a fault.",
+   "k": "",
+   "f": "Do not cut the power while the dryer is updating; the dryer restarts by itself. If it stays 24 hours, call the service centre."
+  },
+  "Samsung|مجفف|CL": {
+   "m": "Child lock is on.",
+   "k": "",
+   "f": "Switch child lock off with the lock button as the model's manual says."
+  },
+  "Samsung|مجفف|Cg": {
+   "m": "The result of the vent blockage test: the vent is blocked.",
+   "k": "A blocked lint filter, or a blocked air outlet.",
+   "f": "Clean the lint filter and the air outlet, then run the test again."
+  },
+  "Samsung|مجفف|C80": {
+   "m": "The result of the vent blockage test: about 80% of the vent is blocked.",
+   "k": "A blocked lint filter, or a partly blocked air outlet.",
+   "f": "Clean the lint filter and the air outlet, then run the test again."
+  },
+  "Samsung|مجفف|C90": {
+   "m": "The result of the vent blockage test: more than 90% of the vent is blocked.",
+   "k": "A blocked lint filter, or a blocked air outlet.",
+   "f": "Clean the lint filter and the air outlet, then run the test again."
+  },
+  "Whirlpool|مجفف|E1": {
+   "m": "The thermistor is open.",
+   "k": "The thermistor or its lead.",
+   "f": "Measure the thermistor (test 3C) and check the lead."
+  },
+  "Whirlpool|مجفف|E2": {
+   "m": "The thermistor is shorted.",
+   "k": "The thermistor or its lead.",
+   "f": "Measure the thermistor (test 3C) and check the lead."
+  },
+  "Whirlpool|مجفف|E3": {
+   "m": "The button board and the software do not match, and the code only appears in test mode.",
+   "k": "The button board or the main board.",
+   "f": "Check the part numbers of the board and the button board, and test the buttons."
+  },
+  "Samsung|ميكروويف|C-10": {
+   "m": "A fault in the gas/Easy/PH sensor.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|C-11": {
+   "m": "A fault in the gas/Easy/PH sensor.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|C-12": {
+   "m": "A fault in the gas/Easy/PH sensor.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|C-20": {
+   "m": "A fault in the temperature sensor.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|C-21": {
+   "m": "A fault in the temperature sensor.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|C-22": {
+   "m": "A fault in the temperature sensor.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|C-70": {
+   "m": "A fault in the steam sensor.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|C-71": {
+   "m": "A fault in the steam sensor.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|C-72": {
+   "m": "A fault in the steam sensor.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|C-A0": {
+   "m": "A functional fault.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|C-A1": {
+   "m": "A functional fault.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|C-A2": {
+   "m": "A functional fault.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|C-d0": {
+   "m": "A door or button fault.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|C-d1": {
+   "m": "A door or button fault.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|C-d2": {
+   "m": "A door or button fault.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|C-F0": {
+   "m": "A communication fault.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|C-F1": {
+   "m": "A communication fault.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|C-F2": {
+   "m": "A communication fault.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-01": {
+   "m": "An open circuit fault.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-06": {
+   "m": "A fault in the swing heater.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-11": {
+   "m": "The gas sensor is open.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-12": {
+   "m": "The gas sensor is shorted.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-13": {
+   "m": "The gas sensor went over the allowed time (T1).",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-14": {
+   "m": "The gas sensor is dry or there is no load.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-21": {
+   "m": "The temperature sensor is open.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-22": {
+   "m": "The temperature sensor is shorted.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-23": {
+   "m": "It went over the allowed time (T1).",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-24": {
+   "m": "Overheating.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-25": {
+   "m": "An abnormal temperature during microwave cooking.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-26": {
+   "m": "The temperature reading is not rising as it should.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-31": {
+   "m": "The gas sensor is open.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-32": {
+   "m": "The gas sensor is shorted.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-33": {
+   "m": "The weight is below the allowed minimum.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-34": {
+   "m": "The weight is above the allowed maximum.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-35": {
+   "m": "An incorrect weight reading.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-36": {
+   "m": "The door is open.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-41": {
+   "m": "The Easy/PH sensor is open.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-42": {
+   "m": "The Easy/PH sensor is shorted.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-43": {
+   "m": "The Easy/PH sensor went over the allowed time (T1).",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-44": {
+   "m": "The Easy/PH sensor is dry.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-45": {
+   "m": "A cooling fault.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-46": {
+   "m": "The primary circuit is open.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-47": {
+   "m": "The door is open.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-51": {
+   "m": "A calculation failure.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-52": {
+   "m": "An EEPROM short.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-53": {
+   "m": "A read/write fault.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-54": {
+   "m": "A zero fault.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-61": {
+   "m": "The humidity sensor is open.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-62": {
+   "m": "The humidity sensor is shorted.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-63": {
+   "m": "The humidity sensor went over the allowed time (T1).",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-71": {
+   "m": "The steam sensor is open.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-72": {
+   "m": "The steam sensor is shorted.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-81": {
+   "m": "The communication line is open.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-82": {
+   "m": "The communication line is shorted.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-83": {
+   "m": "A communication fault.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-X1": {
+   "m": "An additional circuit is open.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-X2": {
+   "m": "An additional circuit is shorted, also listed as a button short fault.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|TE": {
+   "m": "A communication fault in the touch panel.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-02": {
+   "m": "The requested cooking time is longer than allowed (microwave).",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-03": {
+   "m": "The requested cooking time is longer than allowed (grill).",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-04": {
+   "m": "The requested cooking time is longer than allowed (convection).",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E-05": {
+   "m": "The requested cooking time is longer than allowed (combination).",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E21": {
+   "m": "The temperature sensor (thermistor) is faulty or open.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E22": {
+   "m": "The temperature sensor (thermistor) is shorted.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E41": {
+   "m": "A fault in the board relay or the power relay, or in the safety switches (Primary / Monitor).",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Samsung|ميكروويف|E42": {
+   "m": "A fault in the power relay (RY5), the safety switches, or the 10 amp fuse in the power filter.",
+   "k": "A fault in the sensor or its circuit, or in the board.",
+   "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
   }
  }
 }
