@@ -152,3 +152,7 @@ main{max-width:var(--page);margin:0 auto;padding:16px var(--gutter)}
 /* the search field has to fill its row: it was shrinking to the width of its own text */
 .search{width:100%}
 .field{flex:1 1 auto;min-width:0}
+
+/* مساحة إعلان بارتفاع ثابت — تمنع القفز في التصميم (CLS). بتتطبق على وحدات أدسنس اليدوية بس */
+ins.adsbygoogle, .adsbygoogle { display: block; min-height: 280px; }
+@media (max-width: 420px) { ins.adsbygoogle, .adsbygoogle { min-height: 250px; } }
