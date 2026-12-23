@@ -7941,6 +7941,151 @@
    "m": "The touch buttons are not responding (usually moisture on the button board).",
    "k": "Moisture or water on the board; stains on the buttons; the board needs a restart.",
    "f": "Switch off the oven breaker for 10 seconds, dry the control panel with a dry cloth, put the breaker back and see whether the buttons respond. Do not use water on the panel."
+  },
+  "LG|ثلاجة|CF": {
+   "m": "Condenser fan fault: the fan that cools the condenser has a problem. If the fan stops, the compressor works harder and cooling drops.",
+   "k": "The condenser fan is blocked or faulty.",
+   "f": "It needs service."
+  },
+  "LG|ثلاجة|CO": {
+   "m": "A communication fault between the main board and the display.",
+   "k": "A harness or board fault.",
+   "f": "It needs service."
+  },
+  "LG|ثلاجة|FF": {
+   "m": "Freezer fan fault: the fan that moves the cold air around the freezer. If it stops, the compressor works harder and cooling drops.",
+   "k": "The freezer fan is blocked or faulty, or ice has built up on it.",
+   "f": "Defrost it and clear whatever is blocking the fan; if it continues, it needs service."
+  },
+  "LG|ثلاجة|FS": {
+   "m": "A fault in the freezer temperature sensor.",
+   "k": "The sensor is shorted or the connection is cut.",
+   "f": "It needs service, and the technician checks the sensor connections."
+  },
+  "LG|ثلاجة|FU": {
+   "m": "A cycle fault: 10 minutes after starting, the freezer has not dropped below 3.5 degrees, or during running the temperature went above 3.5.",
+   "k": "A cooling problem.",
+   "f": "Unplug the fridge, wait 60 seconds, plug it into a direct socket with no extension lead, and make sure the compressor is running and both compartments are cooling. If it continues, it needs service."
+  },
+  "LG|ثلاجة|IF": {
+   "m": "Ice maker fan fault: the fan that carries cold air from the freezer to the ice maker, and a blockage affects the ice.",
+   "k": "The ice maker fan is blocked.",
+   "f": "It needs service."
+  },
+  "LG|ثلاجة|IS": {
+   "m": "A fault in the ice maker temperature sensor, which may stop ice production.",
+   "k": "A fault in the ice maker sensor.",
+   "f": "It needs service."
+  },
+  "LG|ثلاجة|It": {
+   "m": "Ice maker motor fault.",
+   "k": "A fault in the ice maker motor.",
+   "f": "It needs service."
+  },
+  "LG|ثلاجة|rS": {
+   "m": "A fault in the fridge compartment temperature sensor (R1, the upper part).",
+   "k": "A short or a cut connection in the sensor.",
+   "f": "It needs service, and the technician checks the sensor connections."
+  },
+  "LG|ثلاجة|r2": {
+   "m": "A fault in the fridge compartment temperature reading (R2, the lower part).",
+   "k": "A fault in the sensor.",
+   "f": "It needs service."
+  },
+  "LG|ثلاجة|dS": {
+   "m": "A fault in the defrost sensor, and the evaporator may clog with ice.",
+   "k": "A short or a cut connection in the defrost sensor.",
+   "f": "It needs service."
+  },
+  "LG|ثلاجة|rT": {
+   "m": "A fault in the ambient temperature sensor.",
+   "k": "A short or a cut connection.",
+   "f": "It needs service."
+  },
+  "LG|ثلاجة|dH": {
+   "m": "A problem with the defrost heater resistance (it also shows as FdH or dHF): the defrost sensor temperature did not rise more than 5 degrees within 80 minutes of defrost starting, so the evaporator may ice up.",
+   "k": "The defrost heater or its fuse is open, the heating relay is faulty, or the drain is blocked.",
+   "f": "It needs service."
+  },
+  "LG|ثلاجة|SS": {
+   "m": "A problem with the water tank temperature sensor.",
+   "k": "A fault in the tank sensor.",
+   "f": "It needs service."
+  },
+  "LG|ثلاجة|rF": {
+   "m": "Fridge fan fault: the fan that moves the cold air inside the fridge, and a blockage makes the compressor work harder.",
+   "k": "The fridge fan is blocked or faulty.",
+   "f": "It needs service."
+  },
+  "LG|ثلاجة|tt": {
+   "m": "Water tank fault: the tank is missing or not fitted properly, or the detection sensor is faulty.",
+   "k": "The tank is not fitted properly, or the sensor is faulty.",
+   "f": "Take the tank out and fit it again; if the code returns, it needs service."
+  },
+  "LG|ثلاجة|C1": {
+   "m": "A communication fault between the dispenser and the display.",
+   "k": "A harness or board fault.",
+   "f": "It needs service."
+  },
+  "LG|ثلاجة|gF": {
+   "m": "A fault in the water drain sensor: the tap is closed, the hose is kinked, or the pressure is wrong.",
+   "k": "A closed tap, a kinked hose, or low pressure.",
+   "f": "Open the tap fully and make sure the hose is not kinked. If the code stays, unplug the fridge for 60 seconds and plug it into a direct socket; if it continues, it needs service."
+  },
+  "LG|ثلاجة|CH": {
+   "m": "A refrigerant leak on the high pressure side of the circuit, possibly from a faulty valve; it shows when the temperature and compressor readings are abnormal.",
+   "k": "A refrigerant leak on the high pressure side.",
+   "f": "It needs service."
+  },
+  "LG|ثلاجة|CL": {
+   "m": "A refrigerant leak on the low pressure side of the circuit, possibly from a faulty valve; it shows when the temperature and compressor readings are abnormal.",
+   "k": "A refrigerant leak on the low pressure side.",
+   "f": "It needs service."
+  },
+  "LG|ثلاجة|Lo": {
+   "m": "Low ambient temperature warning: the room dropped below -10 degrees. Not a fault, but the fridge will not work at its best.",
+   "k": "The room is below -10.",
+   "f": "Move the fridge somewhere warmer or raise the room temperature."
+  },
+  "LG|ثلاجة|HI": {
+   "m": "High ambient temperature warning: the room went above +50 degrees. Not a fault, but the fridge will not work at its best.",
+   "k": "The room is above +50.",
+   "f": "Lower the room temperature or move the fridge."
+  },
+  "LG|ثلاجة|Demo Mode": {
+   "m": "Demo mode switches all cooling off to save power while the appliance is on display in a shop.",
+   "k": "Demo mode has been left on, which is common on appliances that were on display.",
+   "f": "Open the fridge door, press and hold FRIDGE and press Express FRZ three times (on some models: press and hold FRIDGE and Express FRZ together for 3 seconds) until you hear the confirmation."
+  },
+  "LG|ثلاجة|Od": {
+   "m": "The fridge Wi-Fi modem is not working or not connected to the display board (not a cooling fault).",
+   "k": "The Wi-Fi module or the harness between it and the display board is loose, or the module is damaged.",
+   "f": "The user unplugs the fridge and checks that the harness between the modem and the display board is seated. If the code stays, the technician replaces the Wi-Fi modem, and if it is still there, the display board."
+  },
+  "LG|ثلاجة|Sd": {
+   "m": "A communication problem between the main MICOM and the sub MICOM (the boards are not talking).",
+   "k": "The harness between the main board and the sub board is loose, cut, or damp.",
+   "f": "The technician unplugs the fridge, checks the harness and plugs and replaces what is damaged. The user does a reset (unplug for 3 minutes) before the visit."
+  },
+  "LG|ثلاجة|Id": {
+   "m": "The freezer ice maker sensor is cut or damaged.",
+   "k": "The maker sensor, or its harness from the maker to the main board.",
+   "f": "The technician checks the maker harness and replaces the maker (the sensor is not sold on its own). If the harness is fine, the main board needs checking."
+  },
+  "LG|ثلاجة|IU": {
+   "m": "A fault in the freezer ice maker system as a unit (not the sensor alone).",
+   "k": "The maker motor, its harness, or its supply from the main board.",
+   "f": "The technician checks the harness and replaces the complete ice maker. If the fault stays, it is the main board."
+  },
+  "LG|ثلاجة|EUC": {
+   "m": "A fault in the UV Nano light unit (on models that have it).",
+   "k": "A damaged UV LED unit, or a weak connection to the display board.",
+   "f": "The technician replaces the UV Nano unit and checks the display harness. Not a fault that affects cooling."
+  },
+  "LG|ثلاجة|Ead": {
+   "m": "A fault in the automatic door system (the unit that opens the door).",
+   "k": "The Hall sensor, the door opening motor, or the unit harness.",
+   "f": "A technician's job: measure the Hall sensor and the motor and replace the faulty unit. The user can switch the automatic function off and use the door by hand."
   }
  }
 }
