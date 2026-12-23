@@ -11841,6 +11841,96 @@
    "m": "A problem with the temperature or the sensors that measure it.",
    "k": "A blocked lint filter, or a blocked air path.",
    "f": "Clean the lint filter and the air path, then run a cycle. If it returns, call the service centre."
+  },
+  "Samsung|مجفف ملابس|tE3": {
+   "m": "A problem with the temperature or the sensors that measure it.",
+   "k": "A blocked lint filter, or a blocked air path.",
+   "f": "Clean the lint filter and the air path, then run a cycle. If it returns, call the service centre."
+  },
+  "Samsung|مجفف ملابس|tCS": {
+   "m": "A problem with the temperature or the sensors that measure it.",
+   "k": "A blocked lint filter, or a blocked air path.",
+   "f": "Clean the lint filter and the air path, then run a cycle. If it returns, call the service centre."
+  },
+  "Samsung|مجفف ملابس|HC4": {
+   "m": "The dryer is overheating.",
+   "k": "A blocked lint filter, a blocked air path trapping the heat, or low voltage on electric dryers.",
+   "f": "Clean the lint filter and the air path. Make sure the home breakers are not tripped; if the voltage is low, an electrician checks it. If it returns, call the service centre."
+  },
+  "Samsung|مجفف ملابس|AE3": {
+   "m": "The internal parts of the dryer are not communicating with each other.",
+   "k": "",
+   "f": "Cut the power for 60 seconds, restore it and switch it on. If it returns, call the service centre."
+  },
+  "Samsung|مجفف ملابس|AE4": {
+   "m": "The internal parts of the dryer are not communicating with each other.",
+   "k": "",
+   "f": "Cut the power for 60 seconds, restore it and switch it on. If it returns, call the service centre."
+  },
+  "Samsung|مجفف ملابس|AE5": {
+   "m": "The internal parts of the dryer are not communicating with each other.",
+   "k": "",
+   "f": "Cut the power for 60 seconds, restore it and switch it on. If it returns, call the service centre."
+  },
+  "Samsung|مجفف ملابس|E3": {
+   "m": "The internal parts of the dryer are not communicating with each other.",
+   "k": "",
+   "f": "Cut the power for 60 seconds, restore it and switch it on. If it returns, call the service centre."
+  },
+  "Samsung|مجفف ملابس|6E": {
+   "m": "A button on the control panel is stuck or held down.",
+   "k": "",
+   "f": "Switch the power off, press each button and release it one at a time. If a button is faulty or the code returns, call the service centre."
+  },
+  "Samsung|مجفف ملابس|6E2": {
+   "m": "A button on the control panel is stuck or held down.",
+   "k": "",
+   "f": "Switch the power off, press each button and release it one at a time. If a button is faulty or the code returns, call the service centre."
+  },
+  "Samsung|مجفف ملابس|6C2": {
+   "m": "A button on the control panel is stuck or held down.",
+   "k": "",
+   "f": "Switch the power off, press each button and release it one at a time. If a button is faulty or the code returns, call the service centre."
+  },
+  "Samsung|مجفف ملابس|C1": {
+   "m": "There is laundry inside the drum and the test senses it.",
+   "k": "Laundry in the drum at test time.",
+   "f": "Take the laundry out and run the test again. If it shows with an empty drum, call the service centre."
+  },
+  "Samsung|مجفف ملابس|CL1": {
+   "m": "There is laundry inside the drum and the test senses it.",
+   "k": "Laundry in the drum at test time.",
+   "f": "Take the laundry out and run the test again. If it shows with an empty drum, call the service centre."
+  },
+  "Samsung|مجفف ملابس|Ct": {
+   "m": "The dryer temperature is below zero or above 40 degrees Celsius.",
+   "k": "The dryer is in too cold or too hot a place.",
+   "f": "Leave the dryer for an hour at room temperature and start again. If it returns, call the service centre."
+  },
+  "Samsung|مجفف ملابس|dn": {
+   "m": "A software update is downloading: not a fault.",
+   "k": "",
+   "f": "Do not cut the power while the dryer is updating; the dryer restarts by itself. If it stays 24 hours, call the service centre."
+  },
+  "Samsung|مجفف ملابس|CL": {
+   "m": "Child lock is on.",
+   "k": "",
+   "f": "Switch child lock off with the lock button as the model's manual says."
+  },
+  "Samsung|مجفف ملابس|Cg": {
+   "m": "The result of the vent blockage test: the vent is blocked.",
+   "k": "A blocked lint filter, or a blocked air outlet.",
+   "f": "Clean the lint filter and the air outlet, then run the test again."
+  },
+  "Samsung|مجفف ملابس|C80": {
+   "m": "The result of the vent blockage test: about 80% of the vent is blocked.",
+   "k": "A blocked lint filter, or a partly blocked air outlet.",
+   "f": "Clean the lint filter and the air outlet, then run the test again."
+  },
+  "Samsung|مجفف ملابس|C90": {
+   "m": "The result of the vent blockage test: more than 90% of the vent is blocked.",
+   "k": "A blocked lint filter, or a blocked air outlet.",
+   "f": "Clean the lint filter and the air outlet, then run the test again."
   }
  }
 }
