@@ -3700,6 +3700,56 @@
    "m": "Sudsing overflow detected.",
    "k": "The inlet valve does not close fully, the level sensor reads lower than the real level, or there is too much detergent.",
    "f": "Close the tap after each wash, check the valve and sensor, and reduce the detergent dose."
+  },
+  "Samsung|غسالة ملابس|1SUD": {
+   "m": "Excess foam detected.",
+   "k": "Too much detergent, or a detergent not meant for automatic machines.",
+   "f": "Reduce the dose, use automatic-machine detergent, and run a rinse cycle."
+  },
+  "Samsung|غسالة ملابس|1TC4": {
+   "m": "Motor driver temperature sensor error.",
+   "k": "The heater, the relay or the temperature sensor (NTC) are not working properly.",
+   "f": "The heater, sensor and relay need measuring by a technician; do not use heating programmes before the repair."
+  },
+  "Samsung|غسالة ملابس|3C7": {
+   "m": "Wash motor overcurrent.",
+   "k": "The motor, the driver board or the tacho, an overloaded drum, or something caught between the drum and the tub.",
+   "f": "Reduce the load and try a spin cycle on its own; if the code returns, the motor, tacho and driver need checking."
+  },
+  "Samsung|غسالة ملابس|3C8": {
+   "m": "Motor IPM over-temperature.",
+   "k": "The heater, the relay or the temperature sensor (NTC) are not working properly.",
+   "f": "The heater, sensor and relay need measuring by a technician; do not use heating programmes before the repair."
+  },
+  "Samsung|غسالة ملابس|4ED": {
+   "m": "Water supply error: the hot and cold hoses are connected the wrong way round.",
+   "k": "The tap is not fully open, the water pressure is low, the inlet hose is kinked, the valve filter is blocked, or the inlet valve is faulty.",
+   "f": "Open the tap fully, straighten the hose, clean the mesh filter at the valve inlet; if water is reaching the washer and the code stays, it is the valve or the level sensor."
+  },
+  "Samsung|غسالة ملابس|6C": {
+   "m": "Detergent distribution motor restricted.",
+   "k": "The motor, the driver board or the tacho, an overloaded drum, or something caught between the drum and the tub.",
+   "f": "Reduce the load and try a spin cycle on its own; if the code returns, the motor, tacho and driver need checking."
+  },
+  "Samsung|غسالة ملابس|AC2-AC5": {
+   "m": "I/O, DR, Wi-Fi or LCD board communication errors.",
+   "k": "A cable or connector between the control boards, or the board itself.",
+   "f": "Check the connections first; if they are sound, the board needs testing or programming by a technician."
+  },
+  "Samsung|غسالة ملابس|AE2": {
+   "m": "I/O board communication check diagnosis.",
+   "k": "A cable or connector between the control boards, or the board itself.",
+   "f": "Check the connections first; if they are sound, the board needs testing or programming by a technician."
+  },
+  "Samsung|غسالة ملابس|CC": {
+   "m": "Cooling error: the water temperature is 55 C or more.",
+   "k": "The heater, the relay or the temperature sensor (NTC) are not working properly.",
+   "f": "The heater, sensor and relay need measuring by a technician; do not use heating programmes before the repair."
+  },
+  "Samsung|غسالة ملابس|DC/DCI": {
+   "m": "Door switch contact error caused by a deformed hook.",
+   "k": "The door or lid is not fully closed or laundry is caught, or the lock or door switch is faulty.",
+   "f": "Close the door with a firm push until you hear the click and remove any laundry from the seal; if the code returns with the door closed, the lock or switch needs replacing."
   }
  }
 }
