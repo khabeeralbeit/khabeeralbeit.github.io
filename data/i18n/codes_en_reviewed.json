@@ -3390,6 +3390,186 @@
    "m": "Drain fault: the washer does not drain fast enough or does not drain at all.",
    "k": "A blocked drain filter, a kinked or blocked drain hose, or a failed drain pump.",
    "f": "Clean the drain filter and check that the hose is not kinked or blocked. If water still stands, it needs service."
+  },
+  "Samsung|غسالة ملابس|OE": {
+   "m": "Overflow: there is too much water in the washer.",
+   "k": "Overfilling from a faulty inlet valve or from the water level reading.",
+   "f": "Stop the cycle and drain the washer. If the code returns, it needs service."
+  },
+  "Samsung|غسالة ملابس|0E": {
+   "m": "Overflow: there is too much water in the washer.",
+   "k": "Overfilling from a faulty inlet valve or from the water level reading.",
+   "f": "Stop the cycle and drain the washer. If the code returns, it needs service."
+  },
+  "Samsung|غسالة ملابس|OC": {
+   "m": "Overflow: there is too much water in the washer.",
+   "k": "Overfilling from a faulty inlet valve or from the water level reading.",
+   "f": "Stop the cycle and drain the washer. If the code returns, it needs service."
+  },
+  "Samsung|غسالة ملابس|0C": {
+   "m": "Overflow: there is too much water in the washer.",
+   "k": "Overfilling from a faulty inlet valve or from the water level reading.",
+   "f": "Stop the cycle and drain the washer. If the code returns, it needs service."
+  },
+  "Samsung|غسالة ملابس|1 OC": {
+   "m": "Overflow: there is too much water in the washer.",
+   "k": "Overfilling from a faulty inlet valve or from the water level reading.",
+   "f": "Stop the cycle and drain the washer. If the code returns, it needs service."
+  },
+  "Samsung|غسالة ملابس|1 0C": {
+   "m": "Overflow: there is too much water in the washer.",
+   "k": "Overfilling from a faulty inlet valve or from the water level reading.",
+   "f": "Stop the cycle and drain the washer. If the code returns, it needs service."
+  },
+  "Samsung|غسالة ملابس|SUd": {
+   "m": "Excess suds: the washer sensed too much foam, paused until it settled, then carried on. The code may light again at the end of the cycle as a reminder.",
+   "k": "Wrong detergent: too much of it, or a non-HE detergent.",
+   "f": "Use HE detergent in the right amount and repeat the cycle. The maker says this code does not mean the washer needs service."
+  },
+  "Samsung|غسالة ملابس|5UD": {
+   "m": "Excess suds: the washer sensed too much foam, paused until it settled, then carried on. The code may light again at the end of the cycle as a reminder.",
+   "k": "Wrong detergent: too much of it, or a non-HE detergent.",
+   "f": "Use HE detergent in the right amount and repeat the cycle. The maker says this code does not mean the washer needs service."
+  },
+  "Samsung|غسالة ملابس|Sd": {
+   "m": "Excess suds: the washer sensed too much foam, paused until it settled, then carried on. The code may light again at the end of the cycle as a reminder.",
+   "k": "Wrong detergent: too much of it, or a non-HE detergent.",
+   "f": "Use HE detergent in the right amount and repeat the cycle. The maker says this code does not mean the washer needs service."
+  },
+  "Samsung|غسالة ملابس|5d": {
+   "m": "Excess suds: the washer sensed too much foam, paused until it settled, then carried on. The code may light again at the end of the cycle as a reminder.",
+   "k": "Wrong detergent: too much of it, or a non-HE detergent.",
+   "f": "Use HE detergent in the right amount and repeat the cycle. The maker says this code does not mean the washer needs service."
+  },
+  "Samsung|غسالة ملابس|SUdS": {
+   "m": "Excess suds: the washer sensed too much foam, paused until it settled, then carried on. The code may light again at the end of the cycle as a reminder.",
+   "k": "Wrong detergent: too much of it, or a non-HE detergent.",
+   "f": "Use HE detergent in the right amount and repeat the cycle. The maker says this code does not mean the washer needs service."
+  },
+  "Samsung|غسالة ملابس|5Ud5": {
+   "m": "Excess suds: the washer sensed too much foam, paused until it settled, then carried on. The code may light again at the end of the cycle as a reminder.",
+   "k": "Wrong detergent: too much of it, or a non-HE detergent.",
+   "f": "Use HE detergent in the right amount and repeat the cycle. The maker says this code does not mean the washer needs service."
+  },
+  "Samsung|غسالة ملابس|4C2": {
+   "m": "Hot/cold fault: the water coming from the cold line is very hot.",
+   "k": "The hoses are swapped: cold is on the hot inlet and hot on the cold.",
+   "f": "Connect cold to the cold inlet and hot to the hot inlet (blue to blue, red to red). The maker says this code does not mean the washer needs service."
+  },
+  "Samsung|غسالة ملابس|4E2": {
+   "m": "Hot/cold fault: the water coming from the cold line is very hot.",
+   "k": "The hoses are swapped: cold is on the hot inlet and hot on the cold.",
+   "f": "Connect cold to the cold inlet and hot to the hot inlet (blue to blue, red to red). The maker says this code does not mean the washer needs service."
+  },
+  "Samsung|غسالة ملابس|CE": {
+   "m": "Hot/cold fault: the water coming from the cold line is very hot.",
+   "k": "The hoses are swapped: cold is on the hot inlet and hot on the cold.",
+   "f": "Connect cold to the cold inlet and hot to the hot inlet (blue to blue, red to red). The maker says this code does not mean the washer needs service."
+  },
+  "Samsung|غسالة ملابس|14C2": {
+   "m": "Hot/cold fault: the water coming from the cold line is very hot.",
+   "k": "The hoses are swapped: cold is on the hot inlet and hot on the cold.",
+   "f": "Connect cold to the cold inlet and hot to the hot inlet (blue to blue, red to red). The maker says this code does not mean the washer needs service."
+  },
+  "Samsung|غسالة ملابس|nF1": {
+   "m": "Hot/cold fault: the water coming from the cold line is very hot.",
+   "k": "The hoses are swapped: cold is on the hot inlet and hot on the cold.",
+   "f": "Connect cold to the cold inlet and hot to the hot inlet (blue to blue, red to red). The maker says this code does not mean the washer needs service."
+  },
+  "Samsung|غسالة ملابس|HC": {
+   "m": "Heater fault.",
+   "k": "The heater, the heater relay, or the harness.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|HE": {
+   "m": "Heater fault.",
+   "k": "The heater, the heater relay, or the harness.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|HE1": {
+   "m": "Heater fault.",
+   "k": "The heater, the heater relay, or the harness.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|Hr": {
+   "m": "Heater fault.",
+   "k": "The heater, the heater relay, or the harness.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|1 HC": {
+   "m": "Heater fault.",
+   "k": "The heater, the heater relay, or the harness.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|4C": {
+   "m": "Fill fault: water is not entering the washer properly.",
+   "k": "Hot and cold swapped or a kinked hose, taps not fully open, the drain hose pushed in at the wrong depth, or debris blocking the inlet filter.",
+   "f": "Check that hot is on hot and cold on cold and that the hoses are not kinked, open the taps fully, keep the drain hose 15-20 cm inside the standpipe and not kinked, then unplug the washer for a minute and start it again. If there is debris in the supply, close the tap, remove the hose and clean the filter. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|1 4C": {
+   "m": "Fill fault: water is not entering the washer properly.",
+   "k": "Hot and cold swapped or a kinked hose, taps not fully open, the drain hose pushed in at the wrong depth, or debris blocking the inlet filter.",
+   "f": "Check that hot is on hot and cold on cold and that the hoses are not kinked, open the taps fully, keep the drain hose 15-20 cm inside the standpipe and not kinked, then unplug the washer for a minute and start it again. If there is debris in the supply, close the tap, remove the hose and clean the filter. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|nF": {
+   "m": "Fill fault: water is not entering the washer properly.",
+   "k": "Hot and cold swapped or a kinked hose, taps not fully open, the drain hose pushed in at the wrong depth, or debris blocking the inlet filter.",
+   "f": "Check that hot is on hot and cold on cold and that the hoses are not kinked, open the taps fully, keep the drain hose 15-20 cm inside the standpipe and not kinked, then unplug the washer for a minute and start it again. If there is debris in the supply, close the tap, remove the hose and clean the filter. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|4E": {
+   "m": "Fill fault: water is not entering the washer properly.",
+   "k": "Hot and cold swapped or a kinked hose, taps not fully open, the drain hose pushed in at the wrong depth, or debris blocking the inlet filter.",
+   "f": "Check that hot is on hot and cold on cold and that the hoses are not kinked, open the taps fully, keep the drain hose 15-20 cm inside the standpipe and not kinked, then unplug the washer for a minute and start it again. If there is debris in the supply, close the tap, remove the hose and clean the filter. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|bE2": {
+   "m": "Stuck button fault: the button panel senses a button held down.",
+   "k": "A stuck or faulty button, or water or dirt on the panel.",
+   "f": "Unplug the washer, then press each button on its own and work it from every side. If a button is faulty or the code returns, it needs service."
+  },
+  "Samsung|غسالة ملابس|6E2": {
+   "m": "Stuck button fault: the button panel senses a button held down.",
+   "k": "A stuck or faulty button, or water or dirt on the panel.",
+   "f": "Unplug the washer, then press each button on its own and work it from every side. If a button is faulty or the code returns, it needs service."
+  },
+  "Samsung|غسالة ملابس|8E2": {
+   "m": "Stuck button fault: the button panel senses a button held down.",
+   "k": "A stuck or faulty button, or water or dirt on the panel.",
+   "f": "Unplug the washer, then press each button on its own and work it from every side. If a button is faulty or the code returns, it needs service."
+  },
+  "Samsung|غسالة ملابس|BE2": {
+   "m": "Stuck button fault: the button panel senses a button held down.",
+   "k": "A stuck or faulty button, or water or dirt on the panel.",
+   "f": "Unplug the washer, then press each button on its own and work it from every side. If a button is faulty or the code returns, it needs service."
+  },
+  "Samsung|غسالة ملابس|9C6": {
+   "m": "9C6 is a high temperature circuit fault, 9C7 a hardware overcurrent and 9C8 a software overcurrent.",
+   "k": "An electronic fault in the control board.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|9C7": {
+   "m": "9C6 is a high temperature circuit fault, 9C7 a hardware overcurrent and 9C8 a software overcurrent.",
+   "k": "An electronic fault in the control board.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|9C8": {
+   "m": "9C6 is a high temperature circuit fault, 9C7 a hardware overcurrent and 9C8 a software overcurrent.",
+   "k": "An electronic fault in the control board.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|tE": {
+   "m": "Temperature sensor fault.",
+   "k": "The water temperature sensor or its harness.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|tE1": {
+   "m": "Temperature sensor fault.",
+   "k": "The water temperature sensor or its harness.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|tC": {
+   "m": "Temperature sensor fault.",
+   "k": "The water temperature sensor or its harness.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
   }
  }
 }
