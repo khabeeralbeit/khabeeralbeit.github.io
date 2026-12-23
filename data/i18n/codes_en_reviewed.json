@@ -6906,6 +6906,246 @@
    "m": "A hardware fault on the inrush circuit output.",
    "k": "",
    "f": "A hardware fault. Disconnect the power from the appliance so the code clears, and replace the drive board if the code stays."
+  },
+  "Speed Queen|غسالة ملابس|52": {
+   "m": "A hardware fault on the voltage doubler output.",
+   "k": "",
+   "f": "A hardware fault. Disconnect the power from the appliance so the code clears, and replace the drive board if the code stays."
+  },
+  "Speed Queen|غسالة ملابس|53": {
+   "m": "A hardware fault on the door lock voltage selection output.",
+   "k": "",
+   "f": "A hardware fault. Disconnect the power from the appliance so the code clears, and replace the drive board if the code stays."
+  },
+  "Speed Queen|غسالة ملابس|54": {
+   "m": "A hardware fault on the pump output.",
+   "k": "",
+   "f": "A hardware fault. Disconnect the power from the appliance so the code clears, and replace the drive board if the code stays."
+  },
+  "Speed Queen|غسالة ملابس|55": {
+   "m": "The temperature sensor (NTC) is shorted.",
+   "k": "",
+   "f": "Check the heater thermistor and its connections for damage. Disconnect the power so the code clears, and replace the drive board if it stays."
+  },
+  "Speed Queen|غسالة ملابس|56": {
+   "m": "The temperature sensor (NTC) is open.",
+   "k": "",
+   "f": "Check the heater thermistor and its connections for damage. Disconnect the power so the code clears, and replace the drive board if it stays."
+  },
+  "Speed Queen|غسالة ملابس|63": {
+   "m": "The IPM temperature sensor is shorted.",
+   "k": "",
+   "f": "A hardware fault. Disconnect the power from the appliance so the code clears, and replace the drive board if the code stays."
+  },
+  "Speed Queen|غسالة ملابس|64": {
+   "m": "The IPM temperature sensor is open.",
+   "k": "",
+   "f": "A hardware fault. Disconnect the power from the appliance so the code clears, and replace the drive board if the code stays."
+  },
+  "Speed Queen|غسالة ملابس|Er, ub": {
+   "m": "The final spin speed was not reached.",
+   "k": "",
+   "f": ""
+  },
+  "Speed Queen|غسالة ملابس|Er, dS": {
+   "m": "The voltage setting on the control board is wrong.",
+   "k": "The control board is set to the wrong voltage on the dip switches, or there is a power-cut signal on the H2 connector on the output board.",
+   "f": "Set the dip switches to the correct voltage and fix any wiring problem. Disconnect the power from the appliance so the code clears."
+  },
+  "Speed Queen|غسالة ملابس|Er, d1": {
+   "m": "The door lock does not lock within 20 seconds of the motor starting (door lock mode).",
+   "k": "",
+   "f": "Make sure the door is fully closed and nothing is jammed, and reduce the load if the appliance is overloaded. If the code stays, it is a technician's job. The code clears when the door is opened or closed. If it still will not lock: too big a load or worn shocks stop the door closing properly. Check the door lock and the latch for damage, and check the door lock harness for damage or disconnection."
+  },
+  "Speed Queen|غسالة ملابس|Er, vb": {
+   "m": "The drum cannot balance the load.",
+   "k": "",
+   "f": "Stop the cycle, spread the laundry in the drum and start again. If the load is small or a single large item, add more items. Rubber or water-absorbing laundry is hard to balance and may never reach spin speed. If the code stays, it is a technician's job. Make sure the appliance is level on the floor, and check the shocks for damage. Open the door or press Power/Cancel so the code clears."
+  },
+  "Speed Queen|غسالة ملابس|Er, nr": {
+   "m": "The drive board is not ready.",
+   "k": "",
+   "f": "A hardware fault. Disconnect the power and switch the appliance on again before replacing the drive board."
+  },
+  "Speed Queen|غسالة ملابس|Er, bS": {
+   "m": "The drive board is locked out (a short).",
+   "k": "",
+   "f": "A hardware fault. Disconnect the power and switch the appliance on again before replacing the drive board."
+  },
+  "Speed Queen|غسالة ملابس|Er, Co": {
+   "m": "The drive board is not talking to the front board.",
+   "k": "",
+   "f": "A communication failure. Disconnect the power and switch it on again. If it returns, check the connection between the front board and the drive board, or replace one of them. A loose pin or wire is often the cause."
+  },
+  "Speed Queen|غسالة ملابس|Er, Sd": {
+   "m": "Draining is slower than expected in a stage that drains water.",
+   "k": "",
+   "f": "Press Power/Cancel to clear the code. If it returns, it is a technician's job. This code only shows when dipswitch 4 is on. Check the drain, for a blockage, and the hose height."
+  },
+  "Speed Queen|غسالة ملابس|Er, Ht": {
+   "m": "The water heater did not reach the set temperature within two hours (on machines with a heater).",
+   "k": "",
+   "f": "Open the door or press Power/Cancel so the code clears. If it returns and the water is not heating, the heater or its harness needs a technician's check. The heater output is cut and the cycle carries on to the end. Causes include: a damaged heater element harness, damaged heater elements, or corrosion in the wires and connections."
+  },
+  "Speed Queen|غسالة ملابس|Er, tE": {
+   "m": "The water temperature went past the maximum limit.",
+   "k": "",
+   "f": "The control monitors the appliance state all the time. The code shows at the end of the cycle for a minute after the door is opened or Power/Cancel is pressed. Check that the heater relay or contactor is not stuck closed."
+  },
+  "Speed Queen|غسالة ملابس|Er, SH": {
+   "m": "The temperature sensor is shorted: the drive board saw a temperature above 100 C (212 F).",
+   "k": "",
+   "f": "The heater output is cut for the rest of the cycle, and the code shows at the end of the cycle and clears after a minute or with Power/Cancel. Check the heater element and thermistor connections for damage."
+  },
+  "Speed Queen|غسالة ملابس|Er, Hd": {
+   "m": "The water is too hot for safe draining.",
+   "k": "",
+   "f": "One cause is a stuck heater contactor or relay. If the machine allows it, run the cooling feature by setting switch 6 to ON. The code shows after the door is opened at the end of the cycle and clears after a minute or with Power/Cancel."
+  },
+  "Speed Queen|غسالة ملابس|Er, LE": {
+   "m": "A water leak was detected in the leak test.",
+   "k": "",
+   "f": "The code only shows when switch 4 is on. If the water level dropped more than allowed in the test, the control stores the fault state and carries on the cycle, and the code shows after the door is opened for a minute and clears after a minute or with a button press. The cause may be a leaking drain hose, pump or inlet valve, or a gravity drain valve stuck on gravity drain machines."
+  },
+  "Speed Queen|غسالة ملابس|Er, bb": {
+   "m": "The belt is broken.",
+   "k": "",
+   "f": "Disconnect the power and check the belt and the pulleys."
+  },
+  "Speed Queen|غسالة ملابس|Er, LF": {
+   "m": "A water leak during the fill stage of the leak test.",
+   "k": "",
+   "f": "The code shows after the door is opened at the end of the cycle for a minute. The right decimal point lights when the code is stored, and goes off by pressing START 3 times in 5 seconds or by disconnecting the power. Check the inlet valve (it may be stuck open or faulty from debris), and the pins and wires in the harness between the user board and the drive board."
+  },
+  "Speed Queen|غسالة ملابس|Er, id": {
+   "m": "The drive board is not compatible with the front board.",
+   "k": "",
+   "f": "The control checks compatibility and shows the code if they do not match. Replace the front board with one for a front load washer. Disconnect the power so the code clears."
+  },
+  "Speed Queen|غسالة ملابس|Ed, 10": {
+   "m": "The input voltage the drive board sees is wrong (120 against 240 volts).",
+   "k": "",
+   "f": "The number 1 switch on the front board is set wrongly, or there is water on the drive board (let it dry and find where the water came from). Disconnect the power so the code clears, and replace the drive board if the code stays."
+  },
+  "Speed Queen|غسالة ملابس|Ed, 12": {
+   "m": "The supply voltage is too high.",
+   "k": "",
+   "f": "Measure the supply voltage and make sure it is within the machine's specification. Disconnect the power so the code clears, and replace the drive board if it stays."
+  },
+  "Speed Queen|غسالة ملابس|Ed, 13": {
+   "m": "The neutral input was out of range.",
+   "k": "",
+   "f": "Disconnect the power so the code clears. Check the supply harness for damage, and replace the harness or the drive board if the code stays."
+  },
+  "Speed Queen|غسالة ملابس|Ed, 21": {
+   "m": "The DC bus voltage is high.",
+   "k": "",
+   "f": "Disconnect the power so the code clears. Measure the appliance input voltage. If it only happens at the start of a spin, replace the motor. And replace the drive board if the code stays."
+  },
+  "Speed Queen|غسالة ملابس|Ed, 22": {
+   "m": "The motor is overheating.",
+   "k": "",
+   "f": "Make sure the drum turns freely when empty, check for an overload, and check the motor harness for damage. Reduce the run time or add rest time if the programming allows. Disconnect the power so the code clears, and replace the drive board if it stays."
+  },
+  "Speed Queen|غسالة ملابس|Ed, 23": {
+   "m": "Overcurrent in the IPM (a cycle-killing fault).",
+   "k": "",
+   "f": "Make sure the drum and motor turn freely. Check the motor phase windings: resistance must be equal between L1-L2, L2-L3 and L1-L3; if it is not equal, replace the motor. Disconnect the power so the code clears, and replace the drive board if it stays."
+  },
+  "Speed Queen|غسالة ملابس|Ed, 24": {
+   "m": "A hardware overcurrent (I2T): the rotor may be locked.",
+   "k": "",
+   "f": "Make sure the drum and motor turn freely; the rotor may be locked. Check the motor phase windings: resistance must be equal between L1-L2, L2-L3 and L1-L3; if it is not equal, replace the motor. Disconnect the power so the code clears, and replace the drive board if it stays."
+  },
+  "Speed Queen|غسالة ملابس|Ed, 25": {
+   "m": "The IPM is overheating.",
+   "k": "",
+   "f": "Make sure the drum turns freely when empty, check for an overload, and reduce the run time if the programming allows. Clean the lint off the heatsink on the drive board. Disconnect the power so the code clears, and replace the board if it stays."
+  },
+  "Speed Queen|غسالة ملابس|Ed, 29": {
+   "m": "The motor, or one of its phases, is not connected.",
+   "k": "",
+   "f": "Make sure the motor harness is pushed fully into the drive board at both ends and is not damaged; push it fully in if it is loose. If the harness is fine and the code stays, try replacing the drive board or the harness. Disconnect the power so the code clears."
+  },
+  "Speed Queen|غسالة ملابس|Ed, 44": {
+   "m": "A fault in the overcurrent detection circuit.",
+   "k": "",
+   "f": "A hardware fault. Disconnect the power from the appliance so the code clears, and replace the drive board if the code stays."
+  },
+  "Speed Queen|غسالة ملابس|Ed, 45": {
+   "m": "A hardware fault on the door lock output.",
+   "k": "",
+   "f": "A hardware fault. Disconnect the power from the appliance so the code clears, and replace the drive board if the code stays."
+  },
+  "Speed Queen|غسالة ملابس|Ed, 46": {
+   "m": "A hardware fault on the heater output.",
+   "k": "",
+   "f": "A hardware fault. Disconnect the power from the appliance so the code clears, and replace the drive board if the code stays."
+  },
+  "Speed Queen|غسالة ملابس|Ed, 47": {
+   "m": "A hardware fault on the hot valve output.",
+   "k": "",
+   "f": "A hardware fault. Disconnect the power from the appliance so the code clears, and replace the drive board if the code stays."
+  },
+  "Speed Queen|غسالة ملابس|Ed, 48": {
+   "m": "A hardware fault on the cold valve output.",
+   "k": "",
+   "f": "A hardware fault. Disconnect the power from the appliance so the code clears, and replace the drive board if the code stays."
+  },
+  "Speed Queen|غسالة ملابس|Ed, 49": {
+   "m": "A hardware fault on the detergent valve output.",
+   "k": "",
+   "f": "A hardware fault. Disconnect the power from the appliance so the code clears, and replace the drive board if the code stays."
+  },
+  "Speed Queen|غسالة ملابس|Ed, 50": {
+   "m": "A hardware fault on the rinse aid valve output.",
+   "k": "",
+   "f": "A hardware fault. Disconnect the power from the appliance so the code clears, and replace the drive board if the code stays."
+  },
+  "Speed Queen|غسالة ملابس|Ed, 51": {
+   "m": "A hardware fault on the inrush circuit output.",
+   "k": "",
+   "f": "A hardware fault. Disconnect the power from the appliance so the code clears, and replace the drive board if the code stays."
+  },
+  "Speed Queen|غسالة ملابس|Ed, 52": {
+   "m": "A hardware fault on the voltage doubler output.",
+   "k": "",
+   "f": "A hardware fault. Disconnect the power from the appliance so the code clears, and replace the drive board if the code stays."
+  },
+  "Speed Queen|غسالة ملابس|Ed, 53": {
+   "m": "A hardware fault on the door lock voltage selection output.",
+   "k": "",
+   "f": "A hardware fault. Disconnect the power from the appliance so the code clears, and replace the drive board if the code stays."
+  },
+  "Speed Queen|غسالة ملابس|Ed, 54": {
+   "m": "A hardware fault on the pump output.",
+   "k": "",
+   "f": "A hardware fault. Disconnect the power from the appliance so the code clears, and replace the drive board if the code stays."
+  },
+  "Speed Queen|غسالة ملابس|Ed, 55": {
+   "m": "The temperature sensor (NTC) is shorted.",
+   "k": "",
+   "f": "Check the heater thermistor and its connections for damage. Disconnect the power so the code clears, and replace the drive board if it stays."
+  },
+  "Speed Queen|غسالة ملابس|Ed, 56": {
+   "m": "The temperature sensor (NTC) is open.",
+   "k": "",
+   "f": "Check the heater thermistor and its connections for damage. Disconnect the power so the code clears, and replace the drive board if it stays."
+  },
+  "Speed Queen|غسالة ملابس|Ed, 63": {
+   "m": "The IPM temperature sensor is shorted.",
+   "k": "",
+   "f": "A hardware fault. Disconnect the power from the appliance so the code clears, and replace the drive board if the code stays."
+  },
+  "Speed Queen|غسالة ملابس|Ed, 64": {
+   "m": "The IPM temperature sensor is open.",
+   "k": "",
+   "f": "A hardware fault. Disconnect the power from the appliance so the code clears, and replace the drive board if the code stays."
+  },
+  "Speed Queen|غسالة ملابس|Er, oF": {
+   "m": "The water rose and the control could not bring the level down within 5 minutes.",
+   "k": "The inlet valve is leaking, a blockage in the pressure hose, or air leaking into the pressure hose.",
+   "f": ""
   }
  }
 }
