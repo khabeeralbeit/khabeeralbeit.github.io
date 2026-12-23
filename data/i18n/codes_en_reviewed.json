@@ -5736,6 +5736,166 @@
    "m": "No communication between the user interface and the touch electronics.",
    "k": "The wiring, or the connection between the interface and the panel glass.",
    "f": "Switch the power off and on again, and check the connection between the interface and the glass."
+  },
+  "Electrolux|فرن|F494": {
+   "m": "A real time clock (RTC) fault.",
+   "k": "An internal fault in the interface.",
+   "f": "Switch the power off and on again, and check the interface (PCIII)."
+  },
+  "Electrolux|فرن|F497": {
+   "m": "The humidity sensor is not working or is out of range.",
+   "k": "The sensor or its wiring.",
+   "f": "Check the wiring and the humidity sensor."
+  },
+  "Electrolux|فرن|F501": {
+   "m": "An unknown microswitch state in the Push to Operate system.",
+   "k": "The Push to Operate switch.",
+   "f": "Check the Push to Operate switch."
+  },
+  "Electrolux|فرن|F502": {
+   "m": "An unknown microswitch state in the Push to Operate system (a warning).",
+   "k": "The Push to Operate switch.",
+   "f": "Check the Push to Operate switch."
+  },
+  "Electrolux|فرن|F503": {
+   "m": "A checksum fault in the Push to Operate configuration.",
+   "k": "The Push to Operate system settings.",
+   "f": "Check the Push to Operate system."
+  },
+  "Electrolux|فرن|F508": {
+   "m": "A Push to Operate configuration fault between the interface and the system.",
+   "k": "The link between the interface and the Push to Operate system.",
+   "f": "Check the user interface."
+  },
+  "Electrolux|فرن|F513": {
+   "m": "A checksum fault in the Pixie configuration.",
+   "k": "The wiring, the Pixie board, or the OVC unit.",
+   "f": "Check the wiring, the Pixie board and the OVC."
+  },
+  "Electrolux|فرن|F539": {
+   "m": "A button fault in the Push to Operate system.",
+   "k": "The Push to Operate switch.",
+   "f": "Check the Push to Operate switch."
+  },
+  "Electrolux|فرن|F547": {
+   "m": "An FMEA fault in the Push to Operate system library.",
+   "k": "The Push to Operate software or electronics.",
+   "f": "Check the Push to Operate system."
+  },
+  "Electrolux|فرن|F601": {
+   "m": "The Wi-Fi signal is lost.",
+   "k": "The connection procedure failed.",
+   "f": "Try again, and if it stays, switch the power off and on again."
+  },
+  "Electrolux|فرن|F602": {
+   "m": "A communication fault in the network module NETVM / GTM3.",
+   "k": "The network module or the electronics.",
+   "f": "Switch the power off and on again, and if it returns, replace the electronics."
+  },
+  "Electrolux|فرن|F603": {
+   "m": "A communication fault in the NIU module.",
+   "k": "The NIU module, the connection, or the 5 volt supply on the interface.",
+   "f": "Switch the power off and on again, make sure the interface is getting 5 volts, check the wire, and replace the electronics if needed."
+  },
+  "Electrolux|فرن|F604": {
+   "m": "A fault registering the NIUX module.",
+   "k": "The registration procedure failed.",
+   "f": "Try again."
+  },
+  "Electrolux|فرن|F605": {
+   "m": "The over-the-air (OTA) software update failed.",
+   "k": "The update procedure failed.",
+   "f": "Try again."
+  },
+  "Electrolux|فرن|F606": {
+   "m": "Serialization failed.",
+   "k": "This fault should not reach a customer, because serialization is confirmed at the end of the production line.",
+   "f": "Re-serialize, and if that is not possible, replace the electronics."
+  },
+  "Electrolux|فرن|F718": {
+   "m": "No communication between the oven interface and the hob interface.",
+   "k": "The wiring between the two interfaces.",
+   "f": "Check the wiring."
+  },
+  "Electrolux|فرن|F917": {
+   "m": "A problem setting the maximum power between the oven and the hob.",
+   "k": "A difference between the two software versions, or the wiring.",
+   "f": "Compare the software version, check the wiring, and if it stays, contact quality."
+  },
+  "Electrolux|فرن|F928": {
+   "m": "No communication between the smart board and the oven interface.",
+   "k": "The wiring or the smart board.",
+   "f": "Check the wiring and the smart board."
+  },
+  "Electrolux|فرن|F208": {
+   "m": "An internal communication fault between the interface board (Bridge) and the main interface board (Core).",
+   "k": "Communication between the two boards has failed: the Core board switches off after 90 seconds and shows F208, and the Bridge board switches off after two minutes.",
+   "f": "Check the wiring between the two boards."
+  },
+  "Electrolux|فرن|F02": {
+   "m": "A fault in the door lock system (pyrolytic ovens only).",
+   "k": "The door lock system on the high temperature cleaning models.",
+   "f": "Check the lock mechanism and its circuit, and replace it if it does not lock or does not open."
+  },
+  "Electrolux|فرن|F03": {
+   "m": "A fault in the EEPROM memory on the control board.",
+   "k": "The control board memory.",
+   "f": "Replace the control board."
+  },
+  "Electrolux|فرن|F04": {
+   "m": "The oven sensor temperature went out of range for more than 5 seconds.",
+   "k": "The sensor, its wiring, or the board.",
+   "f": "Check the sensor and its wiring, measure it, and replace it if it is out of range."
+  },
+  "Electrolux|فرن|F05": {
+   "m": "The thermal safety limit was passed: above 350 degrees in a normal oven and above 530 in pyrolytic, and it lasted more than 10 seconds.",
+   "k": "Too much heat inside the cavity, a sensor reading wrong, or the thermostat.",
+   "f": "Check the sensor, the thermostat and the heater circuit."
+  },
+  "Electrolux|فرن|F08": {
+   "m": "Communication is cut between the control board and the power board.",
+   "k": "The cable or the connection between the two boards.",
+   "f": "Check the cable and the plug between the control board and the power board, and reconnect it."
+  },
+  "Electrolux|فرن|F09": {
+   "m": "The software is not compatible between the control board and the power board.",
+   "k": "Incompatible software versions on the two boards.",
+   "f": "Check the software versions, update them, or replace the board that is not compatible."
+  },
+  "Electrolux|فرن|08": {
+   "m": "The oven sensor is shorted.",
+   "k": "A short in the temperature sensor or its wiring.",
+   "f": "Measure the sensor and check the wiring, and replace the sensor if it is shorted."
+  },
+  "Electrolux|فرن|20": {
+   "m": "The thermal safety level was passed.",
+   "k": "The cavity temperature went above the safety limit, or the sensor is reading wrong.",
+   "f": "Check the sensor, the thermostat and the heater circuit."
+  },
+  "Electrolux|فرن|40": {
+   "m": "Overheating detected (the code is starred in the document table).",
+   "k": "Too much heat inside the cavity.",
+   "f": "Check the sensor and the heater circuit, and look at the cooling fan."
+  },
+  "Electrolux|فرن|60": {
+   "m": "Overheating that passed the thermal safety level.",
+   "k": "The overheating continued until it passed the safety limit.",
+   "f": "Check the sensor and the thermostat, and cut the supply before any check."
+  },
+  "Electrolux|فرن|65": {
+   "m": "The oven sensor connection is cut.",
+   "k": "The sensor wire is cut or the plug is loose.",
+   "f": "Check the sensor wire and the plug, and measure the sensor."
+  },
+  "Electrolux|فرن|80": {
+   "m": "The temperature is not rising.",
+   "k": "The heating element or the heating circuit is not working.",
+   "f": "Check the heating element, the relay and the wiring."
+  },
+  "Electrolux|فرن|F30": {
+   "m": "The oven RTD sensor circuit is open: the sensor circuit is cut.",
+   "k": "",
+   "f": ""
   }
  }
 }
