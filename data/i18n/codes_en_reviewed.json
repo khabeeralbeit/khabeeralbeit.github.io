@@ -12611,6 +12611,181 @@
    "m": "A fault in the power relay (RY5), the safety switches, or the 10 amp fuse in the power filter.",
    "k": "A fault in the sensor or its circuit, or in the board.",
    "f": "Unplug the microwave from the power or switch it off at the breaker. If the electronics got damp from a spill or steam, let them dry; otherwise wait 60 seconds and switch it on again. If the code returns, it needs service."
+  },
+  "Zanussi|تكييف|E2": {
+   "m": "Frost protection.",
+   "k": "",
+   "f": "Switch the unit off and on again, and if the problem stays, call an authorised service centre."
+  },
+  "Zanussi|تكييف|E3": {
+   "m": "A blockage in the system or a refrigerant leak.",
+   "k": "",
+   "f": "Switch the unit off and on again, and if the problem stays, call an authorised service centre."
+  },
+  "Zanussi|تكييف|E4": {
+   "m": "Protection against high compressor discharge temperature.",
+   "k": "",
+   "f": "Switch the unit off and on again, and if the problem stays, call an authorised service centre."
+  },
+  "Zanussi|تكييف|E5": {
+   "m": "Protection against overcurrent in the air conditioner.",
+   "k": "",
+   "f": "Switch the unit off and on again, and if the problem stays, call an authorised service centre."
+  },
+  "Zanussi|تكييف|E8": {
+   "m": "Protection against excessive high temperature.",
+   "k": "",
+   "f": "Switch the unit off and on again, and if the problem stays, call an authorised service centre."
+  },
+  "Zanussi|تكييف|H6": {
+   "m": "No feedback signal from the indoor unit fan motor.",
+   "k": "",
+   "f": "Switch the unit off and on again, and if the problem stays, call an authorised service centre."
+  },
+  "Zanussi|تكييف|C5": {
+   "m": "A fault in the jumper cap.",
+   "k": "",
+   "f": "Switch the unit off and on again, and if the problem stays, call an authorised service centre."
+  },
+  "Zanussi|تكييف|L3": {
+   "m": "A fault in the outdoor unit DC fan motor.",
+   "k": "",
+   "f": "Switch the unit off and on again, and if the problem stays, call an authorised service centre."
+  },
+  "Zanussi|تكييف|L9": {
+   "m": "Current protection.",
+   "k": "",
+   "f": "Switch the unit off and on again, and if the problem stays, call an authorised service centre."
+  },
+  "Zanussi|تكييف|Fo": {
+   "m": "Refrigerant accumulation in the system.",
+   "k": "",
+   "f": "Switch the unit off and on again, and if the problem stays, call an authorised service centre."
+  },
+  "Zanussi|تكييف|F1": {
+   "m": "The indoor unit room temperature sensor is open or shorted.",
+   "k": "",
+   "f": "Switch the unit off and on again, and if the problem stays, call an authorised service centre."
+  },
+  "Zanussi|تكييف|F2": {
+   "m": "The indoor unit pipe temperature sensor is open or shorted.",
+   "k": "",
+   "f": "Switch the unit off and on again, and if the problem stays, call an authorised service centre."
+  },
+  "Zanussi|تكييف|F3": {
+   "m": "The outdoor unit room temperature sensor is open or shorted.",
+   "k": "",
+   "f": "Switch the unit off and on again, and if the problem stays, call an authorised service centre."
+  },
+  "Zanussi|تكييف|F4": {
+   "m": "The outdoor unit pipe temperature sensor is open or shorted.",
+   "k": "",
+   "f": "Switch the unit off and on again, and if the problem stays, call an authorised service centre."
+  },
+  "Zanussi|تكييف|F5": {
+   "m": "The discharge sensor is open or shorted.",
+   "k": "",
+   "f": "Switch the unit off and on again, and if the problem stays, call an authorised service centre."
+  },
+  "Zanussi|تكييف|F6": {
+   "m": "Overload limit / frequency reduction.",
+   "k": "",
+   "f": "Switch the unit off and on again, and if the problem stays, call an authorised service centre."
+  },
+  "Zanussi|تكييف|F8": {
+   "m": "Overcurrent limit / frequency reduction.",
+   "k": "",
+   "f": "Switch the unit off and on again, and if the problem stays, call an authorised service centre."
+  },
+  "Zanussi|تكييف|F9": {
+   "m": "High discharge temperature limit / frequency reduction.",
+   "k": "",
+   "f": "Switch the unit off and on again, and if the problem stays, call an authorised service centre."
+  },
+  "Zanussi|تكييف|FH": {
+   "m": "Frost limit / frequency reduction.",
+   "k": "",
+   "f": "Switch the unit off and on again, and if the problem stays, call an authorised service centre."
+  },
+  "Zanussi|تكييف|H3": {
+   "m": "Protection against compressor overload.",
+   "k": "",
+   "f": "Switch the unit off and on again, and if the problem stays, call an authorised service centre."
+  },
+  "Zanussi|تكييف|HC": {
+   "m": "PFC protection.",
+   "k": "",
+   "f": "Switch the unit off and on again, and if the problem stays, call an authorised service centre."
+  },
+  "Zanussi|تكييف|PH": {
+   "m": "Protection against high PN voltage.",
+   "k": "",
+   "f": "Switch the unit off and on again, and if the problem stays, call an authorised service centre."
+  },
+  "Zanussi|تكييف|PL": {
+   "m": "Protection against low PN voltage.",
+   "k": "",
+   "f": "Switch the unit off and on again, and if the problem stays, call an authorised service centre."
+  },
+  "Zanussi|تكييف|U7": {
+   "m": "An abnormal change in the 4-way valve.",
+   "k": "",
+   "f": "Switch the unit off and on again, and if the problem stays, call an authorised service centre."
+  },
+  "Zanussi|تكييف|Po": {
+   "m": "Lowest compressor frequency in test mode.",
+   "k": "",
+   "f": "Switch the unit off and on again, and if the problem stays, call an authorised service centre."
+  },
+  "Zanussi|تكييف|P1": {
+   "m": "Rated compressor frequency in test mode.",
+   "k": "",
+   "f": "Switch the unit off and on again, and if the problem stays, call an authorised service centre."
+  },
+  "Zanussi|تكييف|P2": {
+   "m": "Maximum compressor frequency in test mode.",
+   "k": "",
+   "f": "Switch the unit off and on again, and if the problem stays, call an authorised service centre."
+  },
+  "Zanussi|تكييف|P3": {
+   "m": "Medium compressor frequency in test mode.",
+   "k": "",
+   "f": "Switch the unit off and on again, and if the problem stays, call an authorised service centre."
+  },
+  "Zanussi|تكييف|LU": {
+   "m": "Frequency (power) limit.",
+   "k": "",
+   "f": "Switch the unit off and on again, and if the problem stays, call an authorised service centre."
+  },
+  "Zanussi|تكييف|EU": {
+   "m": "Frequency limit (module temperature).",
+   "k": "",
+   "f": "Switch the unit off and on again, and if the problem stays, call an authorised service centre."
+  },
+  "Zanussi|تكييف|E6": {
+   "m": "Communication failure between the indoor and outdoor unit.",
+   "k": "",
+   "f": "Call an authorised service centre."
+  },
+  "Zanussi|تكييف|LP": {
+   "m": "The indoor and outdoor units do not match.",
+   "k": "",
+   "f": "Contact the dealer you bought the unit from."
+  },
+  "Zanussi|تكييف|H1": {
+   "m": "Normal defrost - a routine indicator.",
+   "k": "",
+   "f": "No fault - the unit is defrosting."
+  },
+  "Zanussi|تكييف|H5": {
+   "m": "IPM protection.",
+   "k": "",
+   "f": "Switch it off and on again, and if it stays, book a visit from an installation technician."
+  },
+  "Zanussi|تكييف|EE": {
+   "m": "A fault reading the EEPROM.",
+   "k": "",
+   "f": "Switch it off and on again, and if it stays, book a visit from an installation technician."
   }
  }
 }
