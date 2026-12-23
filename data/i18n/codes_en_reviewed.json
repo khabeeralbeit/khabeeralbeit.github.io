@@ -5226,6 +5226,166 @@
    "m": "A communication fault with the accessory device.",
    "k": "The communication cable is loose or cut; a plug not seated; a wrong address or setting; a faulty communication board.",
    "f": "Technician job: there is no safe step for the user here; the code points to a component inside the unit."
+  },
+  "Electrolux|فرن|F95": {
+   "m": "A temperature alarm in the power electronics (it changes to F6).",
+   "k": "Ventilation or the cooling fan.",
+   "f": "Check the installation spot and the cooling fan."
+  },
+  "Electrolux|فرن|F96": {
+   "m": "A temperature alarm in the power electronics (it changes to F6).",
+   "k": "Ventilation or the cooling fan.",
+   "f": "Check the installation spot and the cooling fan."
+  },
+  "Electrolux|فرن|F10": {
+   "m": "A fault in the triac on the power electronics.",
+   "k": "The power electronics.",
+   "f": "Run the hot air mode and wait for the cooling fan; if the fault returns, replace the power electronics."
+  },
+  "Electrolux|فرن|F191": {
+   "m": "The oven temperature sensor (PT500) is out of range (a warning).",
+   "k": "The sensor or the board.",
+   "f": "Check the sensor and the board."
+  },
+  "Electrolux|فرن|F194": {
+   "m": "The oven temperature sensor (PT500) is out of range (a warning).",
+   "k": "The sensor or the board.",
+   "f": "Check the sensor and the board."
+  },
+  "Electrolux|فرن|F239": {
+   "m": "No communication between the user interface and the board.",
+   "k": "The user interface or the connection cable.",
+   "f": "Check the user interface and the cable."
+  },
+  "Electrolux|فرن|F716": {
+   "m": "The pyrolytic cleaning function is active and the cooker is in operating mode.",
+   "k": "The sequence or the software.",
+   "f": "Check the software version and the wiring."
+  },
+  "Electrolux|فرن|F0": {
+   "m": "Internal error.",
+   "k": "The power electronics.",
+   "f": "Replace the power electronics."
+  },
+  "Electrolux|فرن|F94": {
+   "m": "A temperature sensor alarm (it changes to F4).",
+   "k": "The temperature sensor.",
+   "f": "Check the sensor and replace it if needed."
+  },
+  "Electrolux|فرن|F4": {
+   "m": "The temperature sensor is open or shorted.",
+   "k": "The temperature sensor or its wiring.",
+   "f": "Check the sensor and replace it if needed."
+  },
+  "Electrolux|فرن|F6": {
+   "m": "The power electronics are too hot.",
+   "k": "Ventilation or the cooling fan.",
+   "f": "Check the installation spot and the cooling fan."
+  },
+  "Electrolux|فرن|F7": {
+   "m": "Wrong power connection (on appliances with Prisma electronics).",
+   "k": "The power connection.",
+   "f": "Connect the appliance correctly and switch it on again."
+  },
+  "Electrolux|فرن|F8": {
+   "m": "No communication between the power electronics and the input electronics.",
+   "k": "The connection cable or the boards.",
+   "f": "Check the connection cable and replace the boards if needed."
+  },
+  "Electrolux|فرن|F9": {
+   "m": "The processor is restarting itself (a reset).",
+   "k": "The board or the power supply.",
+   "f": "Do a reset by switching the power off and on."
+  },
+  "Electrolux|فرن|F11": {
+   "m": "The grill element sensor is open or shorted.",
+   "k": "The probe, the sleeve or the wires.",
+   "f": "Check the probe, the sleeve and the wires."
+  },
+  "Electrolux|فرن|F91": {
+   "m": "A steam generator temperature sensor alarm (it changes to F12).",
+   "k": "The temperature sensor.",
+   "f": "Check the sensor and replace it if needed."
+  },
+  "Electrolux|فرن|F12": {
+   "m": "The steam generator temperature sensor is open or shorted.",
+   "k": "The temperature sensor.",
+   "f": "Check the sensor and replace it if needed."
+  },
+  "Electrolux|فرن|F13": {
+   "m": "An internal fault in the electronics.",
+   "k": "The power electronics.",
+   "f": "Replace the power electronics."
+  },
+  "Electrolux|فرن|F14": {
+   "m": "A software fault.",
+   "k": "The input electronics.",
+   "f": "Replace the input electronics."
+  },
+  "Electrolux|فرن|F16": {
+   "m": "A combined alarm for pyrolytic cleaning and the cooking zone.",
+   "k": "The input electronics.",
+   "f": "Replace the input electronics."
+  },
+  "Electrolux|فرن|C1": {
+   "m": "The telescopic runner shelf is inside the oven during pyrolytic cleaning.",
+   "k": "The shelf is fitted during the programme.",
+   "f": "Take the side racks out before pyrolytic cleaning."
+  },
+  "Electrolux|فرن|C2": {
+   "m": "The meat probe is inside the oven during pyrolytic cleaning.",
+   "k": "The probe is fitted during the programme.",
+   "f": "Take the probe out before pyrolytic cleaning."
+  },
+  "Electrolux|فرن|C3": {
+   "m": "The door is open during pyrolytic cleaning.",
+   "k": "The door is open.",
+   "f": "Close the door."
+  },
+  "Electrolux|فرن|F101": {
+   "m": "A problem with the door lock sensor.",
+   "k": "The sensor, the wires or the board.",
+   "f": "Check the wires, the lock system and the board."
+  },
+  "Electrolux|فرن|F102": {
+   "m": "A fault in the door lock.",
+   "k": "The lock, the wires or the board.",
+   "f": "Check the wires, the lock system and the board."
+  },
+  "Electrolux|فرن|F104": {
+   "m": "The oven temperature sensor (PT500) is out of range.",
+   "k": "The sensor, the wires or the board.",
+   "f": "Check the sensor and the board."
+  },
+  "Electrolux|فرن|F105": {
+   "m": "The oven temperature sensor (PT500) is too hot.",
+   "k": "The sensor or the wires.",
+   "f": "Check the sensor and the wires."
+  },
+  "Electrolux|فرن|F106": {
+   "m": "The electronic temperature sensor is out of range.",
+   "k": "The board.",
+   "f": "Check the board and the wires."
+  },
+  "Electrolux|فرن|F109": {
+   "m": "The user interface software and the power board software are not compatible.",
+   "k": "The software version.",
+   "f": "Compare the software version with the spare part's software."
+  },
+  "Electrolux|فرن|F111": {
+   "m": "The meat probe sensor is out of range.",
+   "k": "The probe, the wires or the probe module.",
+   "f": "Check the probe and the module."
+  },
+  "Electrolux|فرن|F112": {
+   "m": "The steam sensor is out of range.",
+   "k": "The board or the wires.",
+   "f": "Check the board and the wires."
+  },
+  "Electrolux|فرن|F113": {
+   "m": "A fault in the OVC2000 oscillator.",
+   "k": "The board.",
+   "f": "Check the board."
   }
  }
 }
