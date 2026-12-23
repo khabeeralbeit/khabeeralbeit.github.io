@@ -9176,6 +9176,151 @@
    "m": "Difficulty draining during the wash (after two attempts).",
    "k": "The drain hose is kinked or blocked, the drain filter is dirty, the drain pump is faulty, or the pressure switch, the wires or the board are faulty.",
    "f": "Clean the filter and check the hose and the pump."
+  },
+  "Electrolux|غسالة ملابس|E22": {
+   "m": "Difficulty draining during the drying stage.",
+   "k": "The same causes as E21.",
+   "f": "Clean the filter and check the hose and the pump."
+  },
+  "Electrolux|غسالة ملابس|E23": {
+   "m": "A fault in the drain pump triac.",
+   "k": "The drain pump, the wires, or the board.",
+   "f": "Check the pump and the wires."
+  },
+  "Electrolux|غسالة ملابس|E24": {
+   "m": "A wrong signal to the processor from the drain pump triac sensing circuit.",
+   "k": "The board.",
+   "f": "Call the service."
+  },
+  "Electrolux|غسالة ملابس|E35": {
+   "m": "Water overflow.",
+   "k": "The pump runs continuously, or the pressure switch.",
+   "f": "Check the pump and the pressure switch."
+  },
+  "Electrolux|غسالة ملابس|E41": {
+   "m": "The door is open (after 15 seconds).",
+   "k": "The door lock, the wires, or the board.",
+   "f": "Check the door lock."
+  },
+  "Electrolux|غسالة ملابس|E42": {
+   "m": "A problem with the door lock.",
+   "k": "The door lock, the wires, or the board.",
+   "f": "Check the door lock and the wires."
+  },
+  "Electrolux|غسالة ملابس|E43": {
+   "m": "A fault in the triac that feeds the door lock.",
+   "k": "The door lock, the wires, or the board.",
+   "f": "Check the door lock."
+  },
+  "Electrolux|غسالة ملابس|E44": {
+   "m": "A fault in the triac of the door lock sensing circuit.",
+   "k": "The board.",
+   "f": "Call the service."
+  },
+  "Electrolux|غسالة ملابس|E45": {
+   "m": "A fault in the triac of the door lock sensing circuit (a wrong signal to the processor).",
+   "k": "The board.",
+   "f": "Call the service."
+  },
+  "Electrolux|غسالة ملابس|E51": {
+   "m": "A short in the triac that feeds the motor.",
+   "k": "The board, or a current leak from the motor or the wires.",
+   "f": "Check the motor and the wires, then the board."
+  },
+  "Electrolux|غسالة ملابس|E52": {
+   "m": "No signal from the motor speed generator (tacho).",
+   "k": "The motor, the wires, or the board.",
+   "f": "Check the tacho and the motor."
+  },
+  "Electrolux|غسالة ملابس|E53": {
+   "m": "A fault in the motor triac sensing circuit (a wrong signal to the processor).",
+   "k": "The board.",
+   "f": "Call the service."
+  },
+  "Electrolux|غسالة ملابس|E54": {
+   "m": "The motor relay contacts are stuck (high voltage when the relay opens).",
+   "k": "The board, or a current leak from the motor or the wires.",
+   "f": "Check the motor and the wires, then the board."
+  },
+  "Electrolux|غسالة ملابس|E61": {
+   "m": "Not enough heating during the wash.",
+   "k": "The NTC temperature sensor, the heater, the wires, or the board.",
+   "f": "Check the heater and the temperature sensor."
+  },
+  "Electrolux|غسالة ملابس|E62": {
+   "m": "Overheating during the wash (above 88 degrees for longer than 5 minutes).",
+   "k": "The NTC temperature sensor, the heater, the wires, or the board.",
+   "f": "Check the heater and the temperature sensor."
+  },
+  "Electrolux|غسالة ملابس|E66": {
+   "m": "A fault in the heater supply relay (a mismatch between the sensing and the relay).",
+   "k": "The board.",
+   "f": "Call the service."
+  },
+  "Electrolux|غسالة ملابس|E69": {
+   "m": "The heater is open.",
+   "k": "The heater or the wires.",
+   "f": "Check the heater and the wires."
+  },
+  "Electrolux|غسالة ملابس|E82": {
+   "m": "An error in the programme selector reset state.",
+   "k": "The board (wrong configuration data).",
+   "f": "Call the service."
+  },
+  "Electrolux|غسالة ملابس|E83": {
+   "m": "An error reading the programme selector.",
+   "k": "The board (wrong configuration data).",
+   "f": "Call the service."
+  },
+  "Electrolux|غسالة ملابس|E92": {
+   "m": "A mismatch between the main board and the display board (incompatible versions).",
+   "k": "A wrong display board, or a board that does not match the model.",
+   "f": "Check that the boards match the model."
+  },
+  "Electrolux|غسالة ملابس|E93": {
+   "m": "The appliance configuration is wrong.",
+   "k": "The board (wrong configuration data).",
+   "f": "Call the service."
+  },
+  "Electrolux|غسالة ملابس|E94": {
+   "m": "The wash cycle configuration is wrong.",
+   "k": "The board (wrong configuration data).",
+   "f": "Call the service."
+  },
+  "Electrolux|غسالة ملابس|E95": {
+   "m": "A communication fault between the processor and the EEPROM.",
+   "k": "The board.",
+   "f": "Call the service."
+  },
+  "Electrolux|غسالة ملابس|E97": {
+   "m": "A mismatch between the programme selector and the cycle configuration.",
+   "k": "The board (wrong configuration data).",
+   "f": "Call the service."
+  },
+  "Electrolux|غسالة ملابس|EA1": {
+   "m": "A fault in drum position detection (DSP).",
+   "k": "A broken motor belt, the wires, the board, or the DSP sensor.",
+   "f": "Check the belt and the sensor."
+  },
+  "Electrolux|غسالة ملابس|EA6": {
+   "m": "A fault in opening the DSP door.",
+   "k": "A broken motor belt, the wires, an open drum cover, the motor, or the board.",
+   "f": "Check the belt and the drum cover."
+  },
+  "Electrolux|غسالة ملابس|EF3": {
+   "m": "The Aqua Control protection has tripped (a water leak on the base).",
+   "k": "A water leak on the base, or a faulty water control system.",
+   "f": "Check for the leak and the appliance base."
+  },
+  "Electrolux|غسالة ملابس|EF5": {
+   "m": "An unbalanced load.",
+   "k": "The laundry is not spread out.",
+   "f": "Spread the laundry in the drum."
+  },
+  "Electrolux|غسالة ملابس|Ed2": {
+   "m": "A fault in relay 1 of the drying heater.",
+   "k": "The board or the drying board.",
+   "f": "Call the service."
   }
  }
 }
