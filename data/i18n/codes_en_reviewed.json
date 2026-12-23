@@ -5546,6 +5546,196 @@
    "m": "No communication between the power board and the user interface.",
    "k": "The harness or the two boards.",
    "f": "Check the harness and the interface."
+  },
+  "Electrolux|فرن|F107": {
+   "m": "A fault in the door switch sensor.",
+   "k": "The wiring, the door lock system or the power board.",
+   "f": "Check the wiring, the door lock and the power board."
+  },
+  "Electrolux|فرن|F139": {
+   "m": "An inverter communication error, or a close-the-door message showing with the door closed.",
+   "k": "Something in the way of the door, interlocks not in place, the wires, the 10A fuse, or the power board.",
+   "f": "Check the door and the interlocks (you should hear a click on both), the wires and the fuse, and replace the power board if needed."
+  },
+  "Electrolux|فرن|F141": {
+   "m": "Abnormal control fault in the microwave inverter (a dedicated IC).",
+   "k": "Inverter electronics damaged by poor cooling, or the power board.",
+   "f": "Check the cooling, the fan and the air inlets, and replace the inverter or the power board."
+  },
+  "Electrolux|فرن|F144": {
+   "m": "The water level sensor in the steam tank drawer is out of range.",
+   "k": "The water level sensor or its wiring.",
+   "f": "Check the water level sensor."
+  },
+  "Electrolux|فرن|F145": {
+   "m": "A control fault in the microwave inverter.",
+   "k": "The magnetron, the inverter electronics, the 10A fuse, or the power board.",
+   "f": "Check the magnetron resistance and filament continuity, the connections, the fuse and the cooling, and replace whatever turns out faulty."
+  },
+  "Electrolux|فرن|F146": {
+   "m": "A no-oscillation fault in the microwave inverter.",
+   "k": "The HV wires, the magnetron or the inverter.",
+   "f": "Check the HV wires (4 kV), the magnetron and the inverter."
+  },
+  "Electrolux|فرن|F147": {
+   "m": "A pulse fault in the microwave inverter.",
+   "k": "The fuse, the inverter, or the 47 ohm resistor on the power board.",
+   "f": "Check the fuse, the inverter, the 47 ohm resistor and the connections."
+  },
+  "Electrolux|فرن|F148": {
+   "m": "The microwave inverter is overheating (state 1).",
+   "k": "A long cooking time at high heat with poor cooling.",
+   "f": "Clean the cooling system, the fan and the inlets, make sure the vents are open, and replace the fan if it is faulty."
+  },
+  "Electrolux|فرن|F149": {
+   "m": "The microwave inverter is overheating (state 2).",
+   "k": "A long cooking time at high heat with poor cooling.",
+   "f": "Clean the cooling system, the fan and the inlets, and make sure the vents are open."
+  },
+  "Electrolux|فرن|F150": {
+   "m": "A fault in the Pixie settings checksum.",
+   "k": "The wiring, the Pixie board, or the OVC unit.",
+   "f": "Check the wiring, the Pixie board and the OVC."
+  },
+  "Electrolux|فرن|F151": {
+   "m": "A Pixie communication fault.",
+   "k": "The wiring, the Pixie board, or the OVC unit.",
+   "f": "Check the wiring, the Pixie board and the OVC."
+  },
+  "Electrolux|فرن|F152": {
+   "m": "The power PWM update failed.",
+   "k": "The power board.",
+   "f": "Check the power board."
+  },
+  "Electrolux|فرن|F153": {
+   "m": "The humidity sensor table update failed.",
+   "k": "The power board.",
+   "f": "Check the power board."
+  },
+  "Electrolux|فرن|F233": {
+   "m": "A fault in the data flash.",
+   "k": "Initialising, writing or reading the flash failed.",
+   "f": "Switch the power off and switch the oven on again."
+  },
+  "Electrolux|فرن|F236": {
+   "m": "A fault caused by a software bug, fixed in an update.",
+   "k": "A bug in the software version.",
+   "f": "Follow the F136 steps: compare the software version and update it."
+  },
+  "Electrolux|فرن|F237": {
+   "m": "An FMEA fault in the touch board.",
+   "k": "The touch board or its wiring.",
+   "f": "Check the user interface."
+  },
+  "Electrolux|فرن|F238": {
+   "m": "A fault in the touch display driver.",
+   "k": "The user interface.",
+   "f": "Check the user interface."
+  },
+  "Electrolux|فرن|F240": {
+   "m": "A touch button fault.",
+   "k": "The touch button or the user interface.",
+   "f": "Check the user interface."
+  },
+  "Electrolux|فرن|F242": {
+   "m": "A fault in the rotary touch control.",
+   "k": "The user interface.",
+   "f": "Check the user interface."
+  },
+  "Electrolux|فرن|F243": {
+   "m": "A fault in the rotary touch encoder.",
+   "k": "The user interface.",
+   "f": "Check the user interface."
+  },
+  "Electrolux|فرن|F247": {
+   "m": "A fault in the Itex100 rotary control.",
+   "k": "The rotary control or its wiring.",
+   "f": "Switch the power off and on again, and if it returns, replace the rotary control."
+  },
+  "Electrolux|فرن|F249": {
+   "m": "A fault in the rotary control's serial communication.",
+   "k": "The rotary control wiring.",
+   "f": "Check the wiring."
+  },
+  "Electrolux|فرن|F250": {
+   "m": "A board temperature fault.",
+   "k": "The user interface.",
+   "f": "Check the user interface."
+  },
+  "Electrolux|فرن|F251": {
+   "m": "A power fault.",
+   "k": "The user interface.",
+   "f": "Check the user interface."
+  },
+  "Electrolux|فرن|F252": {
+   "m": "A backlight fault.",
+   "k": "The user interface.",
+   "f": "Check the user interface."
+  },
+  "Electrolux|فرن|F253": {
+   "m": "A real time clock (RTC) fault.",
+   "k": "The user interface.",
+   "f": "Check the user interface."
+  },
+  "Electrolux|فرن|F254": {
+   "m": "The USB camera is disconnected.",
+   "k": "The camera wiring.",
+   "f": "Check the wiring."
+  },
+  "Electrolux|فرن|F255": {
+   "m": "A value out of limits.",
+   "k": "A wrong setting value in the cooking process.",
+   "f": "Choose another cooking programme and continue."
+  },
+  "Electrolux|فرن|F256": {
+   "m": "Unsupported cooking modes.",
+   "k": "A difference between the interface software and the spare part software.",
+   "f": "Compare the software version with the spare part's software."
+  },
+  "Electrolux|فرن|F257": {
+   "m": "A fault in the message queue.",
+   "k": "An internal fault in the order of the interface messages.",
+   "f": "Contact quality and send the PNC, the ELC, the serial number and the software versions."
+  },
+  "Electrolux|فرن|F258": {
+   "m": "A fault in the stage queue.",
+   "k": "An internal fault in the order of the cooking stages.",
+   "f": "Contact quality and send the PNC, the ELC, the serial number and the software versions."
+  },
+  "Electrolux|فرن|F259": {
+   "m": "A fault in the oven process.",
+   "k": "An internal fault in running the cooking process.",
+   "f": "Contact quality and send the PNC, the ELC, the serial number and the software versions."
+  },
+  "Electrolux|فرن|F260": {
+   "m": "Loading the oven process data failed.",
+   "k": "An internal fault in loading the data.",
+   "f": "Switch the power off and switch the oven on again."
+  },
+  "Electrolux|فرن|F261": {
+   "m": "The power board configuration data is damaged.",
+   "k": "A difference between the board configuration and the spare part software.",
+   "f": "Compare the software version with the spare part's software."
+  },
+  "Electrolux|فرن|F262": {
+   "m": "An internal fault.",
+   "k": "An unspecified internal fault.",
+   "f": "Compare the software version, and if it stays, send the PNC, the ELC and the serial number to quality."
+  },
+  "Electrolux|فرن|F323": {
+   "m": "The Smart board configuration failed.",
+   "k": "A difference between the smart board software and the spare part software.",
+   "f": "Compare the software version, and check the user interface and the smart board."
+  },
+  "Electrolux|فرن|F329": {
+   "m": "A fault in the analogue-to-digital converter on the smart board.",
+   "k": "The smart board.",
+   "f": "Check the smart board."
+  },
+  "Electrolux|فرن|F439": {
+   "m": "No communication between the user interface and the touch electronics.",
+   "k": "The wiring, or the connection between the interface and the panel glass.",
+   "f": "Switch the power off and on again, and check the connection between the interface and the glass."
   }
  }
 }
