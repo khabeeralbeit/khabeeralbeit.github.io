@@ -11441,6 +11441,136 @@
    "m": "A communication error between the inverter board and the main board.",
    "k": "Faulty wiring between the main board and the inverter, a damaged inverter board, or a damaged main board.",
    "f": "Check the harness between the main board and the inverter, and if it is fine, replace the inverter board and then the main board."
+  },
+  "Electrolux|مجفف|E90": {
+   "m": "A control board error: a fault in the main control unit.",
+   "k": "",
+   "f": ""
+  },
+  "Electrolux|مجفف ملابس|E90": {
+   "m": "A control board error: a fault in the main control unit.",
+   "k": "",
+   "f": ""
+  },
+  "Electrolux|مجفف|E50": {
+   "m": "The drum is overloaded, or there is a problem in the motor system.",
+   "k": "",
+   "f": "Reduce the load, make sure nothing is jamming the drum, and if the code stays it needs a technician's check."
+  },
+  "Electrolux|مجفف ملابس|E50": {
+   "m": "The drum is overloaded, or there is a problem in the motor system.",
+   "k": "",
+   "f": "Reduce the load, make sure nothing is jamming the drum, and if the code stays it needs a technician's check."
+  },
+  "Electrolux|مجفف|E60": {
+   "m": "The dryer is not heating: a problem with the heat source.",
+   "k": "",
+   "f": "Check the ventilation and that the filter and condenser are clean, and if the dryer stays cold on a timed programme it needs a technician's check."
+  },
+  "Electrolux|مجفف ملابس|E60": {
+   "m": "The dryer is not heating: a problem with the heat source.",
+   "k": "",
+   "f": "Check the ventilation and that the filter and condenser are clean, and if the dryer stays cold on a timed programme it needs a technician's check."
+  },
+  "Electrolux|مجفف|E70": {
+   "m": "A problem in the control electronics.",
+   "k": "",
+   "f": "Unplug the appliance for two hours, then plug it in and switch it on; if the code returns, it needs a technician's check."
+  },
+  "Electrolux|مجفف ملابس|E70": {
+   "m": "A problem in the control electronics.",
+   "k": "",
+   "f": "Unplug the appliance for two hours, then plug it in and switch it on; if the code returns, it needs a technician's check."
+  },
+  "Electrolux|مجفف|E42": {
+   "m": "The dryer door is open or not fully closed.",
+   "k": "",
+   "f": "Make sure the door is fully closed and press start."
+  },
+  "Electrolux|مجفف ملابس|E42": {
+   "m": "The dryer door is open or not fully closed.",
+   "k": "",
+   "f": "Make sure the door is fully closed and press start."
+  },
+  "Electrolux|مجفف|EF1": {
+   "m": "A blockage in the ventilation.",
+   "k": "",
+   "f": "Clean the lint filter, and look at the vent hose, the bends and the outlet."
+  },
+  "Electrolux|مجفف ملابس|EF1": {
+   "m": "A blockage in the ventilation.",
+   "k": "",
+   "f": "Clean the lint filter, and look at the vent hose, the bends and the outlet."
+  },
+  "Electrolux|مجفف|E4": {
+   "m": "The humidity sensor has failed; manual drying may still be available depending on the support page.",
+   "k": "",
+   "f": "If the code repeats, the humidity sensor electrodes and their wiring need checking. Parts: the humidity sensor strips, its harness, the control board."
+  },
+  "Electrolux|مجفف ملابس|E4": {
+   "m": "The humidity sensor has failed; manual drying may still be available depending on the support page.",
+   "k": "",
+   "f": "If the code repeats, the humidity sensor electrodes and their wiring need checking. Parts: the humidity sensor strips, its harness, the control board."
+  },
+  "Electrolux|مجفف|H4": {
+   "m": "The power connection is wrong at installation: this is not a fault in the appliance.",
+   "k": "The installation connection does not match the installation manual.",
+   "f": "Make sure the connection matches the installation manual and speak to whoever installed the appliance."
+  },
+  "Electrolux|مجفف ملابس|H4": {
+   "m": "The power connection is wrong at installation: this is not a fault in the appliance.",
+   "k": "The installation connection does not match the installation manual.",
+   "f": "Make sure the connection matches the installation manual and speak to whoever installed the appliance."
+  },
+  "Electrolux|مجفف|B4": {
+   "m": "The power connection is wrong at installation: this is not a fault in the appliance.",
+   "k": "The installation connection does not match the installation manual.",
+   "f": "Make sure the connection matches the installation manual and speak to whoever installed the appliance."
+  },
+  "Electrolux|مجفف ملابس|B4": {
+   "m": "The power connection is wrong at installation: this is not a fault in the appliance.",
+   "k": "The installation connection does not match the installation manual.",
+   "f": "Make sure the connection matches the installation manual and speak to whoever installed the appliance."
+  },
+  "Electrolux|مجفف|H2": {
+   "m": "A problem with the power supply reaching the appliance.",
+   "k": "A problem with the supply or the voltage.",
+   "f": "Check the voltage and the breaker, and speak to the electricity company."
+  },
+  "Electrolux|مجفف ملابس|H2": {
+   "m": "A problem with the power supply reaching the appliance.",
+   "k": "A problem with the supply or the voltage.",
+   "f": "Check the voltage and the breaker, and speak to the electricity company."
+  },
+  "Electrolux|مجفف|B2": {
+   "m": "A problem with the power supply reaching the appliance.",
+   "k": "A problem with the supply or the voltage.",
+   "f": "Check the voltage and the breaker, and speak to the electricity company."
+  },
+  "Electrolux|مجفف ملابس|B2": {
+   "m": "A problem with the power supply reaching the appliance.",
+   "k": "A problem with the supply or the voltage.",
+   "f": "Check the voltage and the breaker, and speak to the electricity company."
+  },
+  "Electrolux|مجفف|H4 / B4": {
+   "m": "The power connection is wrong at installation: this is not a fault in the appliance.",
+   "k": "The installation connection does not match the installation manual.",
+   "f": "Make sure the connection matches the installation manual and speak to whoever installed the appliance."
+  },
+  "Electrolux|مجفف ملابس|H4 / B4": {
+   "m": "The power connection is wrong at installation: this is not a fault in the appliance.",
+   "k": "The installation connection does not match the installation manual.",
+   "f": "Make sure the connection matches the installation manual and speak to whoever installed the appliance."
+  },
+  "Electrolux|مجفف|H2 / B2": {
+   "m": "A problem with the power supply reaching the appliance.",
+   "k": "A problem with the supply or the voltage.",
+   "f": "Check the voltage and the breaker, and speak to the electricity company."
+  },
+  "Electrolux|مجفف ملابس|H2 / B2": {
+   "m": "A problem with the power supply reaching the appliance.",
+   "k": "A problem with the supply or the voltage.",
+   "f": "Check the voltage and the breaker, and speak to the electricity company."
   }
  }
 }
