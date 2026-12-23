@@ -4001,6 +4001,51 @@
    "m": "Clutch error: a mechanical fault in the clutch.",
    "k": "The motor or the drive board or the tacho, or an overload, or something between the drum and the tub.",
    "f": "Reduce the load and try a spin cycle on its own; if the code returns, have the motor, tacho and drive checked."
+  },
+  "LG|غسالة ملابس|SUD": {
+   "m": "Too much foam.",
+   "k": "Too much detergent, or a detergent that is not made for automatic washers.",
+   "f": "Use less detergent, use an automatic-washer detergent, and run a rinse cycle."
+  },
+  "LG|غسالة ملابس|E0": {
+   "m": "A fault in the washer's drain pump.",
+   "k": "The pump filter is blocked, the drain hose is kinked or raised too high, or the pump or its wiring is faulty.",
+   "f": "Unplug the machine, clean the pump filter, check the hose and its height, and measure the pump; if you hear the pump running but nothing drains, it is the pump or its impeller."
+  },
+  "LG|غسالة ملابس|CE": {
+   "m": "A fault in the electrical supply.",
+   "k": "The mains voltage is too low, too high, or intermittent.",
+   "f": "Wait until the power is steady; if it keeps happening, fit a voltage stabiliser."
+  },
+  "LG|غسالة ملابس|EE": {
+   "m": "A fault in the control board.",
+   "k": "The control board, its wiring, or the programme settings.",
+   "f": "Switch off the power for a minute and restart, and check the wiring; if it returns, the board needs programming or replacing by a technician."
+  },
+  "LG|غسالة ملابس|SE": {
+   "m": "A fault in the operating board.",
+   "k": "The control board, its wiring, or the programme settings.",
+   "f": "Switch off the power for a minute and restart, and check the wiring; if it returns, the board needs programming or replacing by a technician."
+  },
+  "LG|غسالة ملابس|GAS": {
+   "m": "The gas supply or the service is shut off (gas models only): make sure the main gas valve is open.",
+   "k": "",
+   "f": ""
+  },
+  "LG|غسالة ملابس|ODOR": {
+   "m": "A smell from the rubber gasket parts.",
+   "k": "",
+   "f": ""
+  },
+  "LG|غسالة ملابس|uB": {
+   "m": "The load is not balanced and the machine is trying to balance it by itself.",
+   "k": "A very small load; laundry bunched on one side; a heavy blanket on its own.",
+   "f": "Wait for the machine to finish its own attempts. If the code stays, open the door, spread the laundry evenly, close it and continue."
+  },
+  "LG|غسالة ملابس|dE4": {
+   "m": "The drawer is closed but the lock is not working properly.",
+   "k": "Something is trapped between the drawer and the body of the unit; the lock is not catching.",
+   "f": "Remove anything trapped between the drawer and the body, push the drawer all the way in, and press start. If the code stays, it needs a technician's check."
   }
  }
 }
