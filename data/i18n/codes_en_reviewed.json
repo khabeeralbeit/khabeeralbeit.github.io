@@ -5036,6 +5036,96 @@
    "m": "A fault in the compressor protection thermistor.",
    "k": "The sensor plug is loose or damp; the sensor wire is cut or shorted; the sensor itself is damaged; a fault in the unit board.",
    "f": "Technician job: there is no safe step for the user here; the code points to a component inside the unit."
+  },
+  "Daikin|تكييف|HA": {
+   "m": "A fault in the discharge air temperature sensor.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "Daikin|تكييف|HC": {
+   "m": "A fault in the (hot) water temperature sensor.",
+   "k": "The sensor plug is loose or damp; the sensor wire is cut or shorted; the sensor itself is damaged; a fault in the unit board.",
+   "f": "Switch the unit off at the breaker, check the visible sensor plug and clean any moisture off it, switch on and see whether the code returns, and photograph the code."
+  },
+  "Daikin|تكييف|HE": {
+   "m": "A fault in the drain water level sensor.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "Daikin|تكييف|HF": {
+   "m": "An alarm in the heat storage unit or the controller.",
+   "k": "A fault in the unit board or the power circuit; unstable power supply; a damaged component on the board.",
+   "f": "Switch off at the breaker for two full minutes, put it back and switch on. If it returns, try once more only, then record the code."
+  },
+  "Daikin|تكييف|HH": {
+   "m": "High room temperature alarm.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "Daikin|تكييف|HJ": {
+   "m": "A fault in the storage tank water level sensor.",
+   "k": "The sensor plug is loose or damp; the sensor wire is cut or shorted; the sensor itself is damaged; a fault in the unit board.",
+   "f": "Technician job: there is no safe step for the user here; the code points to a component inside the unit."
+  },
+  "Daikin|تكييف|J0": {
+   "m": "The sensors are wired wrongly.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "Daikin|تكييف|J4": {
+   "m": "A fault in the low pressure saturation temperature sensor system.",
+   "k": "The thermistor wiring is faulty, the thermistor is damaged, or the outdoor board is damaged.",
+   "f": "Switch the unit off at the breaker, check the visible sensor plug and clean any moisture off it, switch on and see whether the code returns, and photograph the code."
+  },
+  "Daikin|تكييف|JE": {
+   "m": "A fault in the oil pressure sensor or the sub tank sensor.",
+   "k": "The sensor plug is loose or damp; the sensor wire is cut or shorted; the sensor itself is damaged; a fault in the unit board.",
+   "f": "Switch the unit off at the breaker, check the visible sensor plug and clean any moisture off it, switch on and see whether the code returns, and photograph the code."
+  },
+  "Daikin|تكييف|JF": {
+   "m": "A fault in the oil level sensor or the heating exchanger sensor.",
+   "k": "The sensor plug is loose or damp; the sensor wire is cut or shorted; the sensor itself is damaged; a fault in the unit board.",
+   "f": "Switch the unit off at the breaker, check the visible sensor plug and clean any moisture off it, switch on and see whether the code returns, and photograph the code."
+  },
+  "Daikin|تكييف|JH": {
+   "m": "A fault in the oil temperature sensor.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "Daikin|تكييف|JJ": {
+   "m": "A fault in the motor room temperature sensor or the exhaust temperature sensor.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "Daikin|تكييف|L6": {
+   "m": "A momentary overcurrent at the AC inverter output.",
+   "k": "Too much refrigerant charge, low power supply capacity, a damaged compressor, or a damaged inverter unit.",
+   "f": "Switch off at the breaker for two full minutes, put it back and switch on. If it returns, try once more only, then record the code."
+  },
+  "Daikin|تكييف|L7": {
+   "m": "Total input current too high.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "Daikin|تكييف|LA": {
+   "m": "A fault in the power transistor.",
+   "k": "A fault in the unit board or the power circuit; unstable power supply; a damaged component on the board.",
+   "f": "Switch off at the breaker for two full minutes, put it back and switch on. If it returns, try once more only, then record the code."
+  },
+  "Daikin|تكييف|LE": {
+   "m": "A fault in the ignition system.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "Daikin|تكييف|LF": {
+   "m": "The motor is not turning.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "Daikin|تكييف|LH": {
+   "m": "A fault in the generator converter.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
   }
  }
 }
