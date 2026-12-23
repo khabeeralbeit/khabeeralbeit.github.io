@@ -6271,6 +6271,166 @@
    "m": "Low supply voltage: the board stops all loads and cuts the cycle when the voltage drops below 180 volts, and resumes when it goes back above 186 volts.",
    "k": "The supply voltage is low.",
    "f": "Check the power supply. This code is not stored and is not read in service mode."
+  },
+  "Electrolux|غسالة أطباق|i10 / i11": {
+   "m": "The dishwasher is not taking in water.",
+   "k": "The tap is closed, the water pressure is low, the tap is blocked, the inlet hose filter is blocked, or the hose is kinked.",
+   "f": "Open the tap, check the water pressure, clean the hose filter, and straighten the hose so it has no kinks."
+  },
+  "Electrolux|غسالة أطباق|i41": {
+   "m": "The analogue pressure sensor does not send a signal for more than a second, or its signal is out of range.",
+   "k": "The sensor or its wiring.",
+   "f": "Check the sensor and the wiring."
+  },
+  "Electrolux|غسالة أطباق|i42": {
+   "m": "The pressure sensor signal is unstable or out of range in an empty appliance (a calibration problem).",
+   "k": "The sensor or the non-return valve.",
+   "f": "Check the sensor and the non-return valve."
+  },
+  "Electrolux|غسالة أطباق|i51": {
+   "m": "The wash pump is running without a command from the software (a short) on a non-synchronous motor.",
+   "k": "A short in the pump circuit.",
+   "f": "Check the pump and the board."
+  },
+  "Electrolux|غسالة أطباق|i52": {
+   "m": "Abnormal overcurrent of 1.3 amps on a synchronous motor.",
+   "k": "An overload or a fault in the motor.",
+   "f": "Check the motor and the load."
+  },
+  "Electrolux|غسالة أطباق|i53": {
+   "m": "Current above the 1.3 amp limit on a non-synchronous motor.",
+   "k": "An overload or a fault in the motor.",
+   "f": "Check the motor and the load."
+  },
+  "Electrolux|غسالة أطباق|i54": {
+   "m": "The inverter motor is rotor locked at start or during running.",
+   "k": "Dirt, a heavy load, or a mechanical fault in the impeller.",
+   "f": "Clean and check the impeller and the load."
+  },
+  "Electrolux|غسالة أطباق|i55": {
+   "m": "The motor control board voltage is above 400 volts.",
+   "k": "The motor control board.",
+   "f": "Check the board and the supply."
+  },
+  "Electrolux|غسالة أطباق|i56": {
+   "m": "The motor control board voltage is below 255 volts.",
+   "k": "The motor control board or the supply.",
+   "f": "Check the board and the supply."
+  },
+  "Electrolux|غسالة أطباق|i57": {
+   "m": "Voltage above 440 volts or below 215 volts.",
+   "k": "Unstable supply.",
+   "f": "Check the power supply."
+  },
+  "Electrolux|غسالة أطباق|i58": {
+   "m": "A fault in the wash pump connection.",
+   "k": "The pump connection.",
+   "f": "Check the pump connection."
+  },
+  "Electrolux|غسالة أطباق|i5A": {
+   "m": "The wash pump is overheating (above an estimated 178 degrees).",
+   "k": "An overload or poor cooling.",
+   "f": "Check the load and the pump."
+  },
+  "Electrolux|غسالة أطباق|i60": {
+   "m": "The heater is not raising the temperature: it must rise at least one degree every 3 minutes.",
+   "k": "The heater or the heating circuit.",
+   "f": "Check the heater."
+  },
+  "Electrolux|غسالة أطباق|i61": {
+   "m": "The water temperature is above 78 degrees, so the cycle stops.",
+   "k": "A temperature sensor or the heater.",
+   "f": "Check the temperature sensor and the heater."
+  },
+  "Electrolux|غسالة أطباق|i70": {
+   "m": "A fault in the NTC temperature sensor: the measured voltage must be between 0.04 and 4.7 volts.",
+   "k": "The sensor or its wiring.",
+   "f": "Check the sensor."
+  },
+  "Electrolux|غسالة أطباق|i91": {
+   "m": "The display board is not responding to the main board's identification requests.",
+   "k": "The display board connection.",
+   "f": "Switch the appliance off and on again, and if it returns, check the board."
+  },
+  "Electrolux|غسالة أطباق|i92": {
+   "m": "Setting the wash programme settings produced a wrong result.",
+   "k": "The settings or the board.",
+   "f": "Call the service."
+  },
+  "Electrolux|غسالة أطباق|iB0": {
+   "m": "Turbidity sensor: calibration did not finish within 15 seconds, and the programme carries on as if the load were very dirty.",
+   "k": "The turbidity sensor.",
+   "f": "Check the sensor."
+  },
+  "Electrolux|غسالة أطباق|iC0": {
+   "m": "The display board is not recognised on the communication system.",
+   "k": "The display board connection.",
+   "f": "Check the connection cable."
+  },
+  "Electrolux|غسالة أطباق|iC1": {
+   "m": "After 3 attempts to open communication, a hardware control fault signal.",
+   "k": "The board connection.",
+   "f": "Check the connection cables."
+  },
+  "Electrolux|غسالة أطباق|iC2": {
+   "m": "The cycle stops and may resume if the cause of the fault goes away.",
+   "k": "A temporary communication fault.",
+   "f": "Check the connections."
+  },
+  "Electrolux|غسالة أطباق|iC3": {
+   "m": "Communication between the main board and the motor control board does not start.",
+   "k": "A cable or a board.",
+   "f": "Check the connection cable between the two boards."
+  },
+  "Electrolux|غسالة أطباق|iD0": {
+   "m": "No tacho signal from the wash pump for 30 seconds, so the speed goes to maximum and the heater does not work.",
+   "k": "The tacho sensor or the pump.",
+   "f": "Check the tacho and the pump."
+  },
+  "Electrolux|غسالة أطباق|iD1": {
+   "m": "No tacho signal for 5 seconds, so the heater stops temporarily; if it lasts 30 seconds, iD0 appears.",
+   "k": "The tacho sensor.",
+   "f": "Check the tacho."
+  },
+  "Electrolux|غسالة أطباق|iE0": {
+   "m": "The flow meter position was not reached after 120 seconds and the heater stops.",
+   "k": "The flow meter or the motor.",
+   "f": "Check the flow meter."
+  },
+  "Electrolux|غسالة أطباق|iF0": {
+   "m": "Overfilling: the total filling time went over the limits, the heater does not work and the next fill is ignored.",
+   "k": "The inlet valve or the level sensor.",
+   "f": "Check the valve and the level sensor."
+  },
+  "Electrolux|غسالة أطباق|i40": {
+   "m": "A fault in the analogue pressure sensor.",
+   "k": "The sensor or its wiring.",
+   "f": "Check the sensor."
+  },
+  "Electrolux|غسالة أطباق|i43": {
+   "m": "The pressure sensor signal is too high.",
+   "k": "The sensor.",
+   "f": "Check the sensor."
+  },
+  "Electrolux|غسالة أطباق|i44": {
+   "m": "The pressure sensor signal is too low.",
+   "k": "The sensor.",
+   "f": "Check the sensor."
+  },
+  "Electrolux|غسالة أطباق|i45": {
+   "m": "Wrong calibration: the pressure signal is low.",
+   "k": "The sensor.",
+   "f": "Recalibrate it."
+  },
+  "Electrolux|غسالة أطباق|i46": {
+   "m": "Wrong calibration: the pressure signal is high.",
+   "k": "The sensor.",
+   "f": "Recalibrate it."
+  },
+  "Electrolux|غسالة أطباق|i50": {
+   "m": "A problem with the wash motor.",
+   "k": "The motor or the board.",
+   "f": "Check the motor and its wiring."
   }
  }
 }
