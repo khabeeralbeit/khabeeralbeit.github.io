@@ -8546,6 +8546,151 @@
    "m": "The dishwasher lights up but does not start, or stops after pressing Start.",
    "k": "The door is not closed properly or something is in the way.",
    "f": "Open the door and close it firmly without banging, take out any protruding utensils, clean the latch, and make sure nothing is blocking the door; then disconnect the power for 30 seconds."
+  },
+  "Samsung|غسالة أطباق|FC": {
+   "m": "The dishwasher finishes washing and stops, or shows FC, at the drying stage, and the dishes stay wet.",
+   "k": "A problem with the drying fan or its wiring.",
+   "f": "Check the drying fan connection, and turn the fan by hand to make sure nothing is blocking it."
+  },
+  "Samsung|غسالة أطباق|FC2": {
+   "m": "The dishwasher finishes washing and stops at drying, the dishes are wet and there is no warm air.",
+   "k": "The vent is blocked or the fan is not running.",
+   "f": "Run a cycle with drying and listen for the fan at the vent, make sure the vent is not blocked, and disconnect the power for 5 minutes and try again."
+  },
+  "Samsung|غسالة أطباق|FC3": {
+   "m": "The dishwasher finishes washing and stops at drying, the dishes are wet and there is no warm air.",
+   "k": "The vent is blocked or the fan is not running.",
+   "f": "Run a cycle with drying and listen for the fan at the vent, make sure the vent is not blocked, and disconnect the power for 5 minutes and try again."
+  },
+  "Samsung|غسالة أطباق|FC4": {
+   "m": "The dishwasher finishes washing and stops at drying, the dishes are wet and there is no warm air.",
+   "k": "The vent is blocked or the fan is not running.",
+   "f": "Run a cycle with drying and listen for the fan at the vent, make sure the vent is not blocked, and disconnect the power for 5 minutes and try again."
+  },
+  "Samsung|غسالة أطباق|HC1": {
+   "m": "The dishwasher stops mid cycle or does not finish the cycle.",
+   "k": "Inlet water too hot, or a blocked filter.",
+   "f": "Make sure the inlet water is not too hot, and clean the filters."
+  },
+  "Samsung|غسالة أطباق|HC2": {
+   "m": "The dishwasher finishes washing and fails at drying: wet dishes, no warm air, or drying runs for a moment.",
+   "k": "The vent is blocked.",
+   "f": "Make sure nothing is covering the outside vent, and do not leave long plastic film stuck over the inside vent."
+  },
+  "Samsung|غسالة أطباق|HC4": {
+   "m": "The dishwasher finishes washing and fails at drying, HC4 shows, and there is abnormal hot air at the door vent.",
+   "k": "The vent is blocked, or the load is sitting against it.",
+   "f": "Make sure nothing is covering the vent and the load is not pressed against the vent outlet."
+  },
+  "Samsung|غسالة أطباق|tC": {
+   "m": "The dishwasher lights up but does not start a programme, or stops after a while, and may try to wash for a moment and stop.",
+   "k": "A sensor or control fault.",
+   "f": "Disconnect the power for at least 5 minutes, switch it on and try one normal cycle."
+  },
+  "Samsung|غسالة أطباق|tE1": {
+   "m": "The dishwasher lights up but does not start a programme, or stops after a while, and may try to wash for a moment and stop.",
+   "k": "A sensor or control fault.",
+   "f": "Disconnect the power for at least 5 minutes, switch it on and try one normal cycle."
+  },
+  "Samsung|غسالة أطباق|tC1": {
+   "m": "The dishwasher finishes washing and fails at drying, or stops early.",
+   "k": "The vent is blocked.",
+   "f": "Make sure nothing is covering the vent and no long plastic film is stuck over the outlet, so the air can pass."
+  },
+  "Samsung|غسالة أطباق|tC2": {
+   "m": "The dishwasher finishes washing and fails at drying, or stops early.",
+   "k": "The vent is blocked.",
+   "f": "Make sure nothing is covering the vent and no long plastic film is stuck over the outlet, so the air can pass."
+  },
+  "Samsung|غسالة أطباق|1E / IE": {
+   "m": "A blocked filter on Waterwall models, or a high temperature heater fault on rotary models.",
+   "k": "The filter or the heater.",
+   "f": "Clean the filter first; if the code stays, it needs a technician."
+  },
+  "Samsung|غسالة أطباق|4C / 4E": {
+   "m": "A water inlet problem: the machine is not taking water at the pressure or temperature it needs.",
+   "k": "The inlet water pressure or temperature.",
+   "f": "Check the inlet water requirements (pressure and temperature)."
+  },
+  "Samsung|غسالة أطباق|5C / 5E": {
+   "m": "A drain fault: the machine cannot drain.",
+   "k": "The filter, the hose or the pump.",
+   "f": "Clean the filter and check the drain hose."
+  },
+  "Samsung|غسالة أطباق|bE / 6E": {
+   "m": "A button on the panel is stuck.",
+   "k": "The button panel.",
+   "f": "It needs a technician."
+  },
+  "Samsung|غسالة أطباق|LC / LE": {
+   "m": "A leak: the leak sensor found moisture.",
+   "k": "A water leak.",
+   "f": "Close the water and check where the leak is coming from."
+  },
+  "Samsung|غسالة أطباق|OC / 0C / oE": {
+   "m": "Water above the required level.",
+   "k": "The inlet valve or the level sensor.",
+   "f": "Close the water and run a drain programme."
+  },
+  "Samsung|غسالة أطباق|20G": {
+   "m": "Automatic/normal cycle: 10 grams (a water consumption reference).",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|غسالة أطباق|30G": {
+   "m": "Heavy/quick 60 cycle: 15 grams (a water consumption reference).",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|غسالة أطباق|60": {
+   "m": "No water: the tap is not open, the pressure switch is faulty, or there is a problem with the wash pump.",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|غسالة أطباق|Appliance Type": {
+   "m": "Dishwasher.",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|غسالة أطباق|GAL": {
+   "m": "Water consumption: 2.9 to 5.9 gallons (11 to 22.4 litres) depending on the cycle.",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|غسالة أطباق|N5": {
+   "m": "Dispenser motor error.",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|غسالة أطباق|N6": {
+   "m": "Secondary dispenser error.",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|غسالة أطباق|N8": {
+   "m": "Inlet valve flood protection.",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|غسالة أطباق|Power Supply": {
+   "m": "220-240 volts, 50 Hz.",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|غسالة أطباق|UUUU": {
+   "m": "Cycle sequence error.",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|غسالة أطباق|VLD": {
+   "m": "Smart diagnosis activation.",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|غسالة أطباق|5C-5E": {
+   "m": "A drain fault: the machine cannot drain.",
+   "k": "",
+   "f": ""
   }
  }
 }
