@@ -11571,6 +11571,96 @@
    "m": "A problem with the power supply reaching the appliance.",
    "k": "A problem with the supply or the voltage.",
    "f": "Check the voltage and the breaker, and speak to the electricity company."
+  },
+  "Samsung|مجفف ملابس|tE": {
+   "m": "The thermistor resistance is far too low or far too high.",
+   "k": "A blocked lint filter, a blocked exhaust vent, or the thermistor.",
+   "f": "Clean the lint filter and check the exhaust hose, then measure the thermistor."
+  },
+  "Samsung|مجفف ملابس|HE": {
+   "m": "Abnormal heating temperature while running.",
+   "k": "A blocked exhaust vent or the thermistor.",
+   "f": "Check the exhaust vent and the thermistor."
+  },
+  "Samsung|مجفف ملابس|dE": {
+   "m": "The appliance is running with the door open.",
+   "k": "The door or the door sensor circuit.",
+   "f": "Close the door, and if the code stays, check the sensor plug."
+  },
+  "Samsung|مجفف ملابس|dF": {
+   "m": "An invalid door state for more than 256 milliseconds.",
+   "k": "The door sensor circuit or its wiring.",
+   "f": "Check the door sensor circuit wiring."
+  },
+  "Samsung|مجفف ملابس|bE2": {
+   "m": "A short in the button circuit for 30 seconds.",
+   "k": "The display board.",
+   "f": "Check the display board."
+  },
+  "Samsung|مجفف ملابس|FE": {
+   "m": "The incoming mains frequency is abnormal.",
+   "k": "The power supply, or the frequency sensing circuit.",
+   "f": "Check the power supply."
+  },
+  "Samsung|مجفف ملابس|AE": {
+   "m": "A fault in the electronic control (a communication error).",
+   "k": "The board or the harness.",
+   "f": "Check the board and the harness, and replace the board if needed."
+  },
+  "Samsung|مجفف ملابس|Et": {
+   "m": "An EEPROM memory communication error.",
+   "k": "The EEPROM board.",
+   "f": "Check the board."
+  },
+  "Samsung|مجفف ملابس|2E": {
+   "m": "A fault in the electronic control (overvoltage).",
+   "k": "The power supply or the board.",
+   "f": "Check the power supply, and if it is fine, replace the board."
+  },
+  "Samsung|مجفف ملابس|9E1": {
+   "m": "The supply voltage is too high (overvoltage).",
+   "k": "The electronics circuit or the power supply.",
+   "f": "Check the board and the harness, and measure the supply voltage."
+  },
+  "Samsung|مجفف ملابس|EEE": {
+   "m": "The EEPROM communication is not sound.",
+   "k": "The EEPROM circuit on the board.",
+   "f": "Check the board; usually the board is replaced."
+  },
+  "Samsung|مجفف ملابس|tS": {
+   "m": "The thermistor resistance is too low or too high (a temperature sensor problem), which is what shows on the LED display.",
+   "k": "A blocked lint filter, a blocked air path, or the thermistor itself.",
+   "f": "Clean the lint filter, check the air path, and measure the thermistor resistance."
+  },
+  "Samsung|مجفف ملابس|tO": {
+   "m": "The thermistor resistance is too low or too high (a temperature sensor problem), which is what shows on the LCD display.",
+   "k": "A blocked lint filter, a blocked air path, or the thermistor itself.",
+   "f": "Clean the lint filter, check the air path, and measure the thermistor resistance."
+  },
+  "Samsung|مجفف ملابس|dO": {
+   "m": "The dryer is running with the door open.",
+   "k": "The door is open, or the door sensor plug or harness has a loose or cut wire.",
+   "f": "Make sure the door is closed, and check the door sensor harness."
+  },
+  "Samsung|مجفف ملابس|od": {
+   "m": "The drying time that was set is longer than allowed.",
+   "k": "The sensor bar is open, or the user increased the time too far with Adjust Time.",
+   "f": "Check the sensor bar, and make sure the time setting is right."
+  },
+  "Samsung|مجفف ملابس|hE": {
+   "m": "Abnormal heating temperature while running.",
+   "k": "A blocked exhaust vent or the thermistor.",
+   "f": "Check the exhaust vent and the thermistor."
+  },
+  "Samsung|مجفف ملابس|bE": {
+   "m": "A button on the display board is held down or shorted for 75 seconds.",
+   "k": "The display board or its harness.",
+   "f": "Check the display board button circuit."
+  },
+  "Samsung|مجفف ملابس|tC": {
+   "m": "A problem with the air temperature sensor.",
+   "k": "The air temperature sensor; the manual asks you to check that the filter or the heat exchanger is clean.",
+   "f": "Clean the lint filter or the heat exchanger as the manual says. If the code stays, call the service."
   }
  }
 }
