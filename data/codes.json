@@ -14,7 +14,6 @@
   "إل جي",
   "Haier",
   "Siemens",
-  "سيمنس",
   "Sharp",
   "GE Appliances",
   "Hisense",
@@ -248021,7 +248020,7 @@
    "own": "افصل الكهربا والمية قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "سطح طبخ",
    "c": "W0",
    "m": "فولت الدخل أعلى من ٢٨٠ فولت.",
@@ -248029,10 +248028,11 @@
    "f": "",
    "l": "",
    "s": "",
-   "u": "https://khabeeralbeit.com/c/siemens/cooktop/w0/"
+   "u": "https://khabeeralbeit.com/c/siemens/cooktop/w0/",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "سطح طبخ",
    "c": "W1",
    "m": "فولت الدخل أقل من ١٦٠ فولت.",
@@ -248040,10 +248040,11 @@
    "f": "",
    "l": "",
    "s": "",
-   "u": "https://khabeeralbeit.com/c/siemens/cooktop/w1/"
+   "u": "https://khabeeralbeit.com/c/siemens/cooktop/w1/",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "سطح طبخ",
    "c": "W2",
    "m": "سخونة زيادة في الإندكتور (ملف التسخين).",
@@ -248051,10 +248052,11 @@
    "f": "",
    "l": "",
    "s": "",
-   "u": "https://khabeeralbeit.com/c/siemens/cooktop/w2/"
+   "u": "https://khabeeralbeit.com/c/siemens/cooktop/w2/",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "سطح طبخ",
    "c": "W3",
    "m": "سخونة زيادة في إلكترونيات الحث.",
@@ -248062,10 +248064,11 @@
    "f": "",
    "l": "",
    "s": "",
-   "u": "https://khabeeralbeit.com/c/siemens/cooktop/w3/"
+   "u": "https://khabeeralbeit.com/c/siemens/cooktop/w3/",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "سطح طبخ",
    "c": "W4",
    "m": "سخونة زيادة في واجهة الاستخدام (التاتش).",
@@ -248073,10 +248076,11 @@
    "f": "",
    "l": "",
    "s": "",
-   "u": "https://khabeeralbeit.com/c/siemens/cooktop/w4/"
+   "u": "https://khabeeralbeit.com/c/siemens/cooktop/w4/",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "سطح طبخ",
    "c": "W5",
    "m": "الفولت المقيس على واجهة الاستخدام عدى الحد المسموح.",
@@ -248084,10 +248088,11 @@
    "f": "",
    "l": "",
    "s": "",
-   "u": "https://khabeeralbeit.com/c/siemens/cooktop/w5/"
+   "u": "https://khabeeralbeit.com/c/siemens/cooktop/w5/",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "سطح طبخ",
    "c": "W6",
    "m": "تفعيل متعدد لحساسات الشاشة.",
@@ -248095,10 +248100,11 @@
    "f": "",
    "l": "",
    "s": "",
-   "u": "https://khabeeralbeit.com/c/siemens/cooktop/w6/"
+   "u": "https://khabeeralbeit.com/c/siemens/cooktop/w6/",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "سطح طبخ",
    "c": "C0",
    "m": "عطل تواصل مع وحدة التحكم باللمس (Touch Control).",
@@ -248106,10 +248112,11 @@
    "f": "",
    "l": "",
    "s": "",
-   "u": "https://khabeeralbeit.com/c/siemens/cooktop/c0/"
+   "u": "https://khabeeralbeit.com/c/siemens/cooktop/c0/",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "سطح طبخ",
    "c": "C1",
    "m": "عطل تواصل بين بوردتي MB.",
@@ -248117,10 +248124,11 @@
    "f": "",
    "l": "",
    "s": "",
-   "u": "https://khabeeralbeit.com/c/siemens/cooktop/c1/"
+   "u": "https://khabeeralbeit.com/c/siemens/cooktop/c1/",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "سطح طبخ",
    "c": "C2",
    "m": "عطل تواصل بين MB وADB.",
@@ -248128,10 +248136,11 @@
    "f": "",
    "l": "",
    "s": "",
-   "u": "https://khabeeralbeit.com/c/siemens/cooktop/c2/"
+   "u": "https://khabeeralbeit.com/c/siemens/cooktop/c2/",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "سطح طبخ",
    "c": "C3",
    "m": "المروحة تالفة.",
@@ -248139,10 +248148,11 @@
    "f": "",
    "l": "",
    "s": "",
-   "u": "https://khabeeralbeit.com/c/siemens/cooktop/c3/"
+   "u": "https://khabeeralbeit.com/c/siemens/cooktop/c3/",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "سطح طبخ",
    "c": "CI4",
    "m": "حساس حرارة الإندكتور (NTC) تالف.",
@@ -248158,10 +248168,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/cooktop/ci9/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "سطح طبخ",
    "c": "C8",
    "m": "باص التواصل الداخلي تالف.",
@@ -248169,10 +248180,11 @@
    "f": "",
    "l": "",
    "s": "",
-   "u": "https://khabeeralbeit.com/c/siemens/cooktop/c8/"
+   "u": "https://khabeeralbeit.com/c/siemens/cooktop/c8/",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "سطح طبخ",
    "c": "CI9",
    "m": "الإندكتور موصول غلط.",
@@ -248188,10 +248200,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/cooktop/ci4/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "سطح طبخ",
    "c": "E0",
    "m": "ريلاي الدخل تالف.",
@@ -248199,10 +248212,11 @@
    "f": "",
    "l": "",
    "s": "",
-   "u": "https://khabeeralbeit.com/c/siemens/cooktop/e0/"
+   "u": "https://khabeeralbeit.com/c/siemens/cooktop/e0/",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "سطح طبخ",
    "c": "E1",
    "m": "قياس الفولت غلط — البوردة الرئيسية (MB) بايظة.",
@@ -248210,10 +248224,11 @@
    "f": "",
    "l": "",
    "s": "",
-   "u": "https://khabeeralbeit.com/c/siemens/cooktop/e1/"
+   "u": "https://khabeeralbeit.com/c/siemens/cooktop/e1/",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "سطح طبخ",
    "c": "E2",
    "m": "خطأ في مزامنة فولت الشبكة — البوردة الرئيسية (MB) بايظة.",
@@ -248221,10 +248236,11 @@
    "f": "",
    "l": "",
    "s": "",
-   "u": "https://khabeeralbeit.com/c/siemens/cooktop/e2/"
+   "u": "https://khabeeralbeit.com/c/siemens/cooktop/e2/",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "سطح طبخ",
    "c": "E3",
    "m": "خطأ أمان في السوفتوير.",
@@ -248232,10 +248248,11 @@
    "f": "",
    "l": "",
    "s": "",
-   "u": "https://khabeeralbeit.com/c/siemens/cooktop/e3/"
+   "u": "https://khabeeralbeit.com/c/siemens/cooktop/e3/",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "سطح طبخ",
    "c": "E4",
    "m": "خطأ تواصل ASIC — البوردة الرئيسية (MB) بايظة.",
@@ -248243,10 +248260,11 @@
    "f": "",
    "l": "",
    "s": "",
-   "u": "https://khabeeralbeit.com/c/siemens/cooktop/e4/"
+   "u": "https://khabeeralbeit.com/c/siemens/cooktop/e4/",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "سطح طبخ",
    "c": "E5",
    "m": "عطل ريلاي المنطقة.",
@@ -248254,10 +248272,11 @@
    "f": "",
    "l": "",
    "s": "",
-   "u": "https://khabeeralbeit.com/c/siemens/cooktop/e5/"
+   "u": "https://khabeeralbeit.com/c/siemens/cooktop/e5/",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "سطح طبخ",
    "c": "E6",
    "m": "عطل في مستوى القدرة.",
@@ -248265,10 +248284,11 @@
    "f": "",
    "l": "",
    "s": "",
-   "u": "https://khabeeralbeit.com/c/siemens/cooktop/e6/"
+   "u": "https://khabeeralbeit.com/c/siemens/cooktop/e6/",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "سطح طبخ",
    "c": "E7",
    "m": "خطأ في مقاومة NTC المشتت في بوردة MB.",
@@ -248276,10 +248296,11 @@
    "f": "",
    "l": "",
    "s": "",
-   "u": "https://khabeeralbeit.com/c/siemens/cooktop/e7/"
+   "u": "https://khabeeralbeit.com/c/siemens/cooktop/e7/",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "سطح طبخ",
    "c": "E8",
    "m": "قياس التيار غلط.",
@@ -248287,10 +248308,11 @@
    "f": "",
    "l": "",
    "s": "",
-   "u": "https://khabeeralbeit.com/c/siemens/cooktop/e8/"
+   "u": "https://khabeeralbeit.com/c/siemens/cooktop/e8/",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "سطح طبخ",
    "c": "E9",
    "m": "خطأ في مقاومة NTC حرارة الجو.",
@@ -248298,10 +248320,11 @@
    "f": "",
    "l": "",
    "s": "",
-   "u": "https://khabeeralbeit.com/c/siemens/cooktop/e9/"
+   "u": "https://khabeeralbeit.com/c/siemens/cooktop/e9/",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "سطح طبخ",
    "c": "E10",
    "m": "توصيلات الإندكتورات متعاكسة (crosswise).",
@@ -248347,10 +248370,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/cooktop/e16/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "سطح طبخ",
    "c": "E11",
    "m": "عطل ريلاي الإندكتور.",
@@ -248396,10 +248420,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/cooktop/e16/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "سطح طبخ",
    "c": "E12",
    "m": "قياس تيار الإندكتور غلط.",
@@ -248445,10 +248470,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/cooktop/e16/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "سطح طبخ",
    "c": "E13",
    "m": "عطل في نظام كشف الحلة.",
@@ -248494,10 +248520,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/cooktop/e16/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "سطح طبخ",
    "c": "E14",
    "m": "خطأ أمان في السوفتوير.",
@@ -248543,10 +248570,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/cooktop/e16/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "سطح طبخ",
    "c": "E15",
    "m": "عطل في ذاكرة البرنامج.",
@@ -248592,10 +248620,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/cooktop/e16/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "سطح طبخ",
    "c": "E16",
    "m": "عطل في واجهة الاستخدام (UI).",
@@ -248641,10 +248670,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/cooktop/e15/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E11",
    "m": "خطأ حساس الحرارة: قراءة الثرمستور NTC خارج النطاق",
@@ -248708,10 +248738,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e17/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E14",
    "m": "خطأ دخول الماء: الجهاز لا يملأ في الوقت المتوقع",
@@ -248775,10 +248806,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e17/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E15",
    "m": "اكتشاف فيضان AquaStop: ماء في صينية القاعدة",
@@ -248842,10 +248874,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e17/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E22",
    "m": "الفلتر مسدود: الفلتر الداخلي مسدود بشدة ببقايا الطعام",
@@ -248897,10 +248930,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e25/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E24",
    "m": "خطأ تصريف: الجهاز لم يُفرّغ الماء في الوقت المتوقع",
@@ -248952,10 +248986,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e25/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E-01",
    "m": "عطل داخلي في بوردة القدرة (وحدة الباور).",
@@ -249151,10 +249186,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e-32/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E-02",
    "m": "عطل داخلي في بوردة القدرة: تسريب أرضي في دايرة السخان.",
@@ -249350,10 +249386,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e-32/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E-03",
    "m": "سخونة زيادة عند نقطة التوصيل الرئيسية.",
@@ -249549,10 +249586,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e-32/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E-04",
    "m": "الجهاز شغال بس من غير تسخين.",
@@ -249748,10 +249786,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e-32/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E-05",
    "m": "موزّع المية شغال باستمرار والبرنامج بيقف بالتصريف.",
@@ -249947,10 +249986,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e-32/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E-06",
    "m": "عطل في حساس هول بتاع الباب.",
@@ -250146,10 +250186,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e-32/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E-07",
    "m": "عطل تسخين: نظام الزيوليث مش شغال.",
@@ -250345,10 +250386,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e-32/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E-08",
    "m": "الجهاز شغال من غير تسخين: منسوب المية في الحوض واطي.",
@@ -250544,10 +250586,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e-32/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E-09",
    "m": "عطل تسخين.",
@@ -250743,10 +250786,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e-32/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E-10",
    "m": "نظام الزيوليث مش شغال.",
@@ -250942,10 +250986,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e-32/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E-11",
    "m": "عطل تسخين: قراية حساس الحرارة بره المدى.",
@@ -251142,10 +251187,11 @@
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e-32/"
     }
    ],
-   "mod": "حسب الموديل"
+   "mod": "حسب الموديل",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E-12",
    "m": "عطل تسخين: عنصر التسخين متكلّس.",
@@ -251341,10 +251387,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e-32/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E-13",
    "m": "حرارة مية السخان أعلى من ٨٣ درجة.",
@@ -251540,10 +251587,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e-32/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E-14",
    "m": "عطل تعبئة: الجهاز اتنقل من التعبئة النبضية للتعبئة بالوقت.",
@@ -251740,10 +251788,11 @@
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e-32/"
     }
    ],
-   "mod": "حسب الموديل"
+   "mod": "حسب الموديل",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E-15",
    "m": "البرنامج بيقف وبيرشح على فترات.",
@@ -251940,10 +251989,11 @@
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e-32/"
     }
    ],
-   "mod": "حسب الموديل"
+   "mod": "حسب الموديل",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E-16",
    "m": "عطل تعبئة: مية داخلة من غير ما بلف التعبئة يشتغل.",
@@ -252139,10 +252189,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e-32/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E-17",
    "m": "معدل دخول المية عالي والبرنامج بيقف بالتصريف.",
@@ -252338,10 +252389,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e-32/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E-18",
    "m": "مفيش مية داخلة، أو معدل الدخول واطي جدًا.",
@@ -252537,10 +252589,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e-32/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E-19",
    "m": "عطل في نظام الجرعات (الديسبنزر) أو في بلف المبادل الحراري.",
@@ -252736,10 +252789,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e-32/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E-20",
    "m": "عطل في طلمبة التدوير.",
@@ -252935,10 +252989,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e-32/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E-21",
    "m": "طلمبة التدوير واقفة.",
@@ -253134,10 +253189,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e-32/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E-22",
    "m": "عطل في طلمبة التصريف: مية فاضلة في الحوض.",
@@ -253334,10 +253390,11 @@
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e-32/"
     }
    ],
-   "mod": "حسب الموديل"
+   "mod": "حسب الموديل",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E-23",
    "m": "عطل في طلمبة التصريف: دايرة الطلمبة مفتوحة.",
@@ -253533,10 +253590,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e-32/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E-24",
    "m": "عطل في طلمبة التصريف: الجهاز مش قادر يصرّف.",
@@ -253733,10 +253791,11 @@
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e-32/"
     }
    ],
-   "mod": "حسب الموديل"
+   "mod": "حسب الموديل",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E-25",
    "m": "طلمبة التصريف مسدودة.",
@@ -253932,10 +253991,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e-32/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E-26",
    "m": "عطل في موزّع المية: شغال باستمرار.",
@@ -254131,10 +254191,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e-32/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E-27",
    "m": "جهد كهربا واطي بشكل مستمر.",
@@ -254330,10 +254391,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e-32/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E-28",
    "m": "عطل في حساس عكارة المية (AquaSensor).",
@@ -254529,10 +254591,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e-32/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E-29",
    "m": "عطل جهد: الكهربا واطية أو عالية.",
@@ -254728,10 +254791,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e-32/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E-30",
    "m": "جهد كهربا عالي (أكتر من ٢٩٠ فولت) والجهاز بيفصل.",
@@ -254927,10 +254991,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e-32/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E-31",
    "m": "حساس المية في سخان الزيوليث بيبلّغ عطل.",
@@ -255126,10 +255191,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e-32/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E-32",
    "m": "كود عطل داخلي محجوز.",
@@ -255325,10 +255391,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e-31/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E01",
    "m": "عطل داخلي في إلكترونيات التحكم.",
@@ -255387,10 +255454,11 @@
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e09/"
     }
    ],
-   "mod": "حسب الموديل"
+   "mod": "حسب الموديل",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E02",
    "m": "ريلاي السخان على اللوحة الرئيسية فشل في الاختبار الذاتي.",
@@ -255449,10 +255517,11 @@
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e09/"
     }
    ],
-   "mod": "حسب الموديل"
+   "mod": "حسب الموديل",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E03",
    "m": "المياه مش واصلة للكمية المطلوبة في الوقت المتوقع.",
@@ -255511,10 +255580,11 @@
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e09/"
     }
    ],
-   "mod": "حسب الموديل"
+   "mod": "حسب الموديل",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E04",
    "m": "عطل في إلكترونيات الغسالة: خطأ فني أو البرنامج اتقطع في النص.",
@@ -255573,10 +255643,11 @@
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e09/"
     }
    ],
-   "mod": "حسب الموديل"
+   "mod": "حسب الموديل",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E05",
    "m": "الجهاز حاسس إن فيه مياه أكتر من اللازم.",
@@ -255635,10 +255706,11 @@
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e09/"
     }
    ],
-   "mod": "حسب الموديل"
+   "mod": "حسب الموديل",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E06",
    "m": "حسّاس الباب أو إلكترونيات الغسالة فيها عطل.",
@@ -255697,10 +255769,11 @@
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e09/"
     }
    ],
-   "mod": "حسب الموديل"
+   "mod": "حسب الموديل",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E07",
    "m": "عطل في منظومة التجفيف (المروحة اللي بتحرك الهوا السخن).",
@@ -255759,10 +255832,11 @@
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e09/"
     }
    ],
-   "mod": "حسب الموديل"
+   "mod": "حسب الموديل",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E08",
    "m": "كود E08: مستوى المية في الحوض واطي.",
@@ -255821,10 +255895,11 @@
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e09/"
     }
    ],
-   "mod": "حسب الموديل"
+   "mod": "حسب الموديل",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E09",
    "m": "عطل في منظومة التسخين (السخان اللي بيسخّن المياه).",
@@ -255883,10 +255958,11 @@
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e08/"
     }
    ],
-   "mod": "حسب الموديل"
+   "mod": "حسب الموديل",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E10",
    "m": "عطل في منظومة التجفيف.",
@@ -255951,10 +256027,11 @@
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e17/"
     }
    ],
-   "mod": "حسب الموديل"
+   "mod": "حسب الموديل",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E12",
    "m": "سخان المية متكلس أو متوسّخ.",
@@ -256019,10 +256096,11 @@
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e17/"
     }
    ],
-   "mod": "حسب الموديل"
+   "mod": "حسب الموديل",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E16",
    "m": "عطل في نظام الملء أو دخول المية.",
@@ -256087,10 +256165,11 @@
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e17/"
     }
    ],
-   "mod": "حسب الموديل"
+   "mod": "حسب الموديل",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E18",
    "m": "عطل في دخول المية.",
@@ -256155,10 +256234,11 @@
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e17/"
     }
    ],
-   "mod": "حسب الموديل"
+   "mod": "حسب الموديل",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E19",
    "m": "عطل في دايرة موزّع المسحوق (الغطا أو الدايرة).",
@@ -256223,10 +256303,11 @@
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e17/"
     }
    ],
-   "mod": "حسب الموديل"
+   "mod": "حسب الموديل",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E20",
    "m": "عطل في دايرة الشطف: غالباً طلمبة التدوير.",
@@ -256279,10 +256360,11 @@
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e25/"
     }
    ],
-   "mod": "حسب الموديل"
+   "mod": "حسب الموديل",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E21",
    "m": "طلمبة الغسيل محبوسة (حاجة واقفة في الريش).",
@@ -256335,10 +256417,11 @@
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e25/"
     }
    ],
-   "mod": "حسب الموديل"
+   "mod": "حسب الموديل",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E23",
    "m": "عطل في طلمبة الطرد (مياه الصرف).",
@@ -256391,10 +256474,11 @@
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e25/"
     }
    ],
-   "mod": "حسب الموديل"
+   "mod": "حسب الموديل",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E26",
    "m": "كود E26: مشكلة في دايرة المية بسبب مكوّن بايظ.",
@@ -256447,10 +256531,11 @@
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e25/"
     }
    ],
-   "mod": "حسب الموديل"
+   "mod": "حسب الموديل",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E27",
    "m": "كود E27: مشكلة في الكهربا: جهد الشبكة واطي.",
@@ -256503,10 +256588,11 @@
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e25/"
     }
    ],
-   "mod": "حسب الموديل"
+   "mod": "حسب الموديل",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E31",
    "m": "عطل في منظومة التجفيف — المياه مش بتسخن والجهاز مش بينشف.",
@@ -256515,10 +256601,11 @@
    "l": "",
    "s": "",
    "u": "https://khabeeralbeit.com/c/siemens/dishwasher/e31/",
-   "mod": "حسب الموديل"
+   "mod": "حسب الموديل",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E13",
    "m": "مياه الدخول أسخن من المسموح للجهاز.",
@@ -256583,10 +256670,11 @@
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e17/"
     }
    ],
-   "mod": "حسب الموديل"
+   "mod": "حسب الموديل",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E17",
    "m": "المياه داخلة بسرعة زيادة أو منسوب المياه عالي.",
@@ -256651,10 +256739,11 @@
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e13/"
     }
    ],
-   "mod": "حسب الموديل"
+   "mod": "حسب الموديل",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة أطباق",
    "c": "E25",
    "m": "طلمبة الطرد محبوسة أو غطاها مش مركّب صح.",
@@ -256707,10 +256796,11 @@
      "p": "https://khabeeralbeit.com/c/siemens/dishwasher/e27/"
     }
    ],
-   "mod": "حسب الموديل"
+   "mod": "حسب الموديل",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "مجفف",
    "c": "F02",
    "m": "خطأ موتور مروحة النفخ: مروحة المكثّف أو النفخ لا تعمل",
@@ -256738,10 +256828,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dryer/f09/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "مجفف",
    "c": "F05",
    "m": "خطأ قفل الباب: الباب لا يُغلق أو لا يُقفل جيدًا",
@@ -256769,10 +256860,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dryer/f09/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "مجفف",
    "c": "F06",
    "m": "خطأ اتصال: لوحة التحكم الرئيسية فقدت الاتصال بلوحة الموتور",
@@ -256800,10 +256892,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dryer/f09/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "مجفف",
    "c": "F09",
    "m": "خطأ ارتفاع حرارة: حرارة الحلة تجاوزت الحد الآمن",
@@ -256831,10 +256924,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/dryer/f06/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "مجفف",
    "c": "F11",
    "m": "خطأ لوحة التحكم: خطأ في ذاكرة أو منطق اللوحة الرئيسية",
@@ -256842,10 +256936,11 @@
    "f": "",
    "l": "3",
    "s": "ملف أحمد — ApplianceCodebase",
-   "u": "https://appliancecodebase.com/siemens/dryer/wt46e395us/\nhttps://appliancecodebase.com/siemens/dryer/wt46e300us/\nhttps://appliancecodebase.com/siemens/dryer/wt44w190uc/"
+   "u": "https://appliancecodebase.com/siemens/dryer/wt46e395us/\nhttps://appliancecodebase.com/siemens/dryer/wt46e300us/\nhttps://appliancecodebase.com/siemens/dryer/wt44w190uc/",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "مجفف",
    "c": "F63",
    "m": "خطأ اتصال وحدة الموتور: اللوحة فقدت الاتصال بوحدة الموتور بعد إعادة الضبط",
@@ -256853,10 +256948,11 @@
    "f": "",
    "l": "3",
    "s": "ملف أحمد — ApplianceCodebase",
-   "u": "https://appliancecodebase.com/siemens/dryer/wt46e395us/\nhttps://appliancecodebase.com/siemens/dryer/wt46e300us/\nhttps://appliancecodebase.com/siemens/dryer/wt44w190uc/"
+   "u": "https://appliancecodebase.com/siemens/dryer/wt46e395us/\nhttps://appliancecodebase.com/siemens/dryer/wt46e300us/\nhttps://appliancecodebase.com/siemens/dryer/wt44w190uc/",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "E 136",
    "m": "حرارة الإنفرتر (IGBT) عالية زيادة، والثرموستور قرأ أكتر من 75 مئوي.",
@@ -257061,10 +257157,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "E 137",
    "m": "حرارة الإنفرتر (IGBT) عالية جدا، والثرموستور قرأ أكتر من 90 مئوي.",
@@ -257269,10 +257366,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "E 138",
    "m": "عطل في توصيل الإنفرتر (H95).",
@@ -257477,10 +257575,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "E 139",
    "m": "عطل في دائرة التحكم في الإنفرتر (H96-1).",
@@ -257685,10 +257784,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "E 140",
    "m": "عطل في دائرة التحكم في الإنفرتر (H96-2).",
@@ -257893,10 +257993,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "E 141",
    "m": "عطل إنفرتر (H97).",
@@ -258101,10 +258202,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "E 142",
    "m": "عطل إنفرتر (H98).",
@@ -258309,10 +258411,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "E 143",
    "m": "عطل في نبضات الإنفرتر (H99).",
@@ -258517,10 +258620,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "E 144",
    "m": "عطل في إعدادات بوردة التحكم.",
@@ -258725,10 +258829,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "E 244",
    "m": "عطل في إعدادات بوردة التحكم.",
@@ -258933,10 +259038,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "E 300",
    "m": "تركيبة بوردات غلط أو ترميز الموديل (variant) غلط.",
@@ -259141,10 +259247,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "E 344",
    "m": "تركيبة بوردات غلط.",
@@ -259349,10 +259456,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "E 395",
    "m": "فشل في الكتابة على الـEEPROM.",
@@ -259557,10 +259665,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "E 396",
    "m": "فشل في القراية من الـEEPROM.",
@@ -259765,10 +259874,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "E 397",
    "m": "مشكلة اتصال DBUS2.",
@@ -259973,10 +260083,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "E 398",
    "m": "مشكلة اتصال DBUS2.",
@@ -260181,10 +260292,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "E 399",
    "m": "مشكلة اتصال DBUS2.",
@@ -260389,10 +260501,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "E 516",
    "m": "عطل في مسبار حرارة القلب (مسبار اللحم): المسبار مفصول أو الكابل مقطوع أو المسبار أو موديوله تالف.",
@@ -260597,10 +260710,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "F8",
    "m": "وصلنا لحد الفصل الأوتوماتيكي (قاطع الأمان).",
@@ -260611,10 +260725,11 @@
    "u": "https://www.commentreparer.com/doc/7606/Tableau-codes-erreur-Siemens.pdf",
    "own": "افصل الكهربا قبل أي حاجة. اقفل الجهاز وسيبه يبرد، وافحص التهوية قبل التشغيل تاني.",
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "E 000",
    "m": "مفيش عطل: الشاشة مش بتعرض كود.",
@@ -260819,10 +260934,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "E 005",
    "m": "عطل في الاتصال مع بوردة العرض.",
@@ -261027,10 +261143,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "E 009",
    "m": "عطل في اختبار الـROM.",
@@ -261235,10 +261352,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "E 010",
    "m": "عطل في ذاكرة البيانات.",
@@ -261443,10 +261561,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "E 011",
    "m": "زرار شغّال باستمرار.",
@@ -261651,10 +261770,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "E 101",
    "m": "قطع في مسبار الفرن PT500.",
@@ -261859,10 +261979,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "E 104",
    "m": "قصر في مسبار حرارة الفرن PT500.",
@@ -262067,10 +262188,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "E 106",
    "m": "الباب مش بيتقفل ومش بيتأمّن.",
@@ -262275,10 +262397,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "E 107",
    "m": "الباب مش بيفتح.",
@@ -262483,10 +262606,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "E 115",
    "m": "حرارة عالية في الفرن والباب مش متأمّن.",
@@ -262691,10 +262815,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "E 303",
    "m": "حرارة بوردة التحكم عالية زيادة.",
@@ -262899,10 +263024,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "E 305",
    "m": "عطل في الاتصال، وبيظهر كمان كلمبة الفرن بتعمل وميض ثانية بنور وثانية بلا، أو صفارة طويلة.",
@@ -263107,10 +263233,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "E 309",
    "m": "عطل في اختبار الـROM.",
@@ -263315,10 +263442,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "E 310",
    "m": "عطل في ذاكرة البيانات.",
@@ -263523,10 +263651,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "E 312",
    "m": "عطل في مسبار الحرارة.",
@@ -263731,10 +263860,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "Er1",
    "m": "خطأ حساس حرارة الفرن: حساس PT5000 مفصول أو دائرته مفتوحة",
@@ -263774,10 +263904,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/oven/er9/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "Er15",
    "m": "ارتفاع حرارة زائد في التنظيف الحراري: تجاوزت حرارة التجويف 380 مئوية أثناء التنظيف الذاتي",
@@ -263785,10 +263916,11 @@
    "f": "",
    "l": "3",
    "s": "ملف أحمد — ApplianceCodebase",
-   "u": "https://appliancecodebase.com/siemens/range/hb578a0s/\nhttps://appliancecodebase.com/siemens/range/hn678g4s1/\nhttps://appliancecodebase.com/siemens/range/hb578a0s0b/"
+   "u": "https://appliancecodebase.com/siemens/range/hb578a0s/\nhttps://appliancecodebase.com/siemens/range/hn678g4s1/\nhttps://appliancecodebase.com/siemens/range/hb578a0s0b/",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "Er2",
    "m": "خطأ توصيل الكهرباء: أسلاك غير صحيحة أو خارج المواصفات",
@@ -263828,10 +263960,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/oven/er9/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "Er3",
    "m": "خطأ تبريد الإلكترونيات: مروحة التبريد لا تعمل جيدًا",
@@ -263871,10 +264004,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/oven/er9/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "Er4",
    "m": "قِصر في حساس الحرارة: حساس PT5000 مقصور مع الأرضي",
@@ -263914,10 +264048,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/oven/er9/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "Er6",
    "m": "خطأ قفل الباب: قفل باب التنظيف الذاتي الحراري لا يعمل",
@@ -263957,10 +264092,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/oven/er9/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "فرن",
    "c": "Er9",
    "m": "خطأ انقطاع التيار: انقطع التيار أثناء دورة نشطة",
@@ -264000,10 +264136,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/oven/er6/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "ثلاجة",
    "c": "E01",
    "m": "خطأ حساس قسم التبريد: حساس NTC مفتوح أو مقصور",
@@ -264025,10 +264162,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/refrigerator/e06/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "ثلاجة",
    "c": "E02",
    "m": "خطأ حساس قسم الفريزر: حساس NTC مفتوح أو مقصور",
@@ -264050,10 +264188,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/refrigerator/e06/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "ثلاجة",
    "c": "E06",
    "m": "خطأ تشخيصي في حساس مبخر الثلاجة: فشل الفحص الذاتي",
@@ -264075,10 +264214,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/refrigerator/e02/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "ثلاجة",
    "c": "E1",
    "m": "قسم التبريد دافي والفريزر شغال عادي، مع إنذار حرارة على الشاشة — حساس حرارة قسم التبريد بايظ.",
@@ -264086,10 +264226,11 @@
    "f": "",
    "l": "",
    "s": "",
-   "u": "https://khabeeralbeit.com/c/siemens/refrigerator/e1/"
+   "u": "https://khabeeralbeit.com/c/siemens/refrigerator/e1/",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "ثلاجة",
    "c": "E2",
    "m": "الفريزر مش واصل لدرجة الحرارة المطلوبة — حساس حرارة الفريزر بايظ.",
@@ -264097,10 +264238,11 @@
    "f": "",
    "l": "",
    "s": "",
-   "u": "https://khabeeralbeit.com/c/siemens/refrigerator/e2/"
+   "u": "https://khabeeralbeit.com/c/siemens/refrigerator/e2/",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "ثلاجة",
    "c": "E3",
    "m": "الثلاجة شغالة باستمرار أو بتفصل وتشتغل بغرابة والحرارة مش مضبوطة — حساس حرارة الجو المحيط بايظ.",
@@ -264108,10 +264250,11 @@
    "f": "",
    "l": "",
    "s": "",
-   "u": "https://khabeeralbeit.com/c/siemens/refrigerator/e3/"
+   "u": "https://khabeeralbeit.com/c/siemens/refrigerator/e3/",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "ثلاجة",
    "c": "E4",
    "m": "حرارة الثلاجة أو الفريزر متقلبة والديفروست مش منتظم — حساس حرارة الإيفابوريتور بايظ.",
@@ -264119,10 +264262,11 @@
    "f": "",
    "l": "",
    "s": "",
-   "u": "https://khabeeralbeit.com/c/siemens/refrigerator/e4/"
+   "u": "https://khabeeralbeit.com/c/siemens/refrigerator/e4/",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "ثلاجة",
    "c": "E5",
    "m": "الديفروست مش شغال والتلج بيتراكم على الإيفابوريتور والهوا بيقل — عطل في دايرة سخان الديفروست.",
@@ -264130,10 +264274,11 @@
    "f": "",
    "l": "",
    "s": "",
-   "u": "https://khabeeralbeit.com/c/siemens/refrigerator/e5/"
+   "u": "https://khabeeralbeit.com/c/siemens/refrigerator/e5/",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "ثلاجة",
    "c": "E6",
    "m": "لوحة التحكم الرئيسية فيها عطل داخلي أو مشكلة اتصال، فالجهاز مش بيستجيب لتغير الحرارة.",
@@ -264141,10 +264286,11 @@
    "f": "",
    "l": "",
    "s": "",
-   "u": "https://khabeeralbeit.com/c/siemens/refrigerator/e6/"
+   "u": "https://khabeeralbeit.com/c/siemens/refrigerator/e6/",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "ثلاجة",
    "c": "E7",
    "m": "مشكلة اتصال بين لوحة العرض ولوحة التحكم — الشاشة ممكن تبقى فاضية أو بتلمع.",
@@ -264152,10 +264298,11 @@
    "f": "",
    "l": "",
    "s": "",
-   "u": "https://khabeeralbeit.com/c/siemens/refrigerator/e7/"
+   "u": "https://khabeeralbeit.com/c/siemens/refrigerator/e7/",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "ثلاجة",
    "c": "E8",
    "m": "الكومبريسور مش بيبدأ أو بيبدأ ويقف بسرعة والجو بيسخن — عطل في وحدة بدء التشغيل/الإنفرتر.",
@@ -264163,10 +264310,11 @@
    "f": "",
    "l": "",
    "s": "",
-   "u": "https://khabeeralbeit.com/c/siemens/refrigerator/e8/"
+   "u": "https://khabeeralbeit.com/c/siemens/refrigerator/e8/",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "ثلاجة",
    "c": "E9",
    "m": "تلج على الإيفابوريتور وصوت مروحة عالي أو هوا ضعيف — عطل في حساس الديفروست أو سخانته (سخونة زيادة/قصر).",
@@ -264174,10 +264322,11 @@
    "f": "",
    "l": "",
    "s": "",
-   "u": "https://khabeeralbeit.com/c/siemens/refrigerator/e9/"
+   "u": "https://khabeeralbeit.com/c/siemens/refrigerator/e9/",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "ثلاجة",
    "c": "E10",
    "m": "المروحة اللي بتبرّد الكوندنسر واقفة والكومبريسور سخن — عطل في موتور مروحة الكوندنسر.",
@@ -264241,10 +264390,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/refrigerator/e19/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "ثلاجة",
    "c": "E11",
    "m": "مروحة الإيفابوريتور واقفة، فالحرارة مش متوزعة والتلج بيظهر في مناطق.",
@@ -264308,10 +264458,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/refrigerator/e19/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "ثلاجة",
    "c": "E12",
    "m": "الجهاز مش بيدخل أو يخرج من SuperCool/SuperFreeze صح والحرارة بتتزحلق — عطل ريلاي/تحكم في اللوحة الرئيسية.",
@@ -264375,10 +264526,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/refrigerator/e19/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "ثلاجة",
    "c": "E13",
    "m": "الموزّع (مياه/تلج) مش شغال صح وممكن دوالر الباب تفصل — عطل في ضفيرة الباب أو المفصلة.",
@@ -264442,10 +264594,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/refrigerator/e19/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "ثلاجة",
    "c": "E14",
    "m": "الموزّع مش بينزل مياه أو بينزل ببطء وماكينة التلج مش بتتملى — عطل في صمام دخول المياه أو حساس التصريف.",
@@ -264509,10 +264662,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/refrigerator/e19/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "ثلاجة",
    "c": "E15",
    "m": "ماكينة التلج مش بتعمل تلج أو الصينية واقفة — عطل في موتور الماكينة أو حساس الموضع.",
@@ -264576,10 +264730,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/refrigerator/e19/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "ثلاجة",
    "c": "E16",
    "m": "لمبة الداخلية بتفضل شغالة أو بتطفي غلط وإنذار الباب مش شغال — عطل في مفتاح الباب أو حساس الريد.",
@@ -264643,10 +264798,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/refrigerator/e19/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "ثلاجة",
    "c": "E17",
    "m": "الجهاز مش بيبرّد والكومبريسور مش بيبدأ، وممكن تسمع كليكات — عطل في ريلاي البدء (PTC) في الموديلات غير الإنفرتر.",
@@ -264710,10 +264866,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/refrigerator/e19/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "ثلاجة",
    "c": "E18",
    "m": "قراءات الحرارة على الشاشة عالية أو واطية بشكل مش منطقي — عطل معايرة/مدى في الحساسات.",
@@ -264777,10 +264934,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/refrigerator/e19/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "ثلاجة",
    "c": "E19",
    "m": "إنذار صوتي والجهاز مش بيبرّد كويس، وغالبًا بعد انقطاع كهربا — مشكلة في التغذية/اكتشاف جهد واطي.",
@@ -264844,10 +265002,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/refrigerator/e18/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:07",
    "m": "حساس مخرج المكثف (NTC) بايظ. الكود خطأ جسيم: البرنامج بيتوقف، والشاشة بتتجمد، والباب ممكن يقفل، والزرار مش بتستجيب، والمضخة ممكن تشتغل.",
@@ -265070,10 +265229,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:08",
    "m": "حساس مدخل المكثف (NTC) بايظ. خطأ جسيم بنفس تأثيرات E:07.",
@@ -265296,10 +265456,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:09",
    "m": "حساس مخرج نفق التجفيف (NTC) بايظ. خطأ جسيم: البرنامج بيتوقف والشاشة بتتجمد.",
@@ -265522,10 +265683,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:16",
    "m": "الباب مش مقفول. البرنامج بيتوقف، وممكن تعيد التشغيل، والكود مش بيتخزن في الذاكرة.",
@@ -265748,10 +265910,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:17",
    "m": "وقت دخول المية عدى المسموح (قياس تقليدي). البرنامج بيتوقف، والمضخة بتشتغل بعد ٥ دقايق، وممكن تعيد التشغيل.",
@@ -265974,10 +266137,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:18",
    "m": "وقت الطرد عدى المسموح. خطأ جسيم: البرنامج بيتوقف والشاشة بتتجمد.",
@@ -266200,10 +266364,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:19",
    "m": "وقت التسخين عدى المسموح؛ البرنامج هيكمل من غير تسخين.",
@@ -266426,10 +266591,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:20",
    "m": "تسخين غير متوقع. خطأ باقي (REMANENT): لازم يتمسح من الذاكرة.",
@@ -266652,10 +266818,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:23",
    "m": "الأكوا ستوب اشتغل. البرنامج اتلغى، والمضخة اشتغلت.",
@@ -266878,10 +267045,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:26",
    "m": "حساس الضغط التماثلي بيبعت فولت خطأ. خطأ جسيم.",
@@ -267104,10 +267272,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:28",
    "m": "حساس التدفق بيبعت قراءات مش منطقية؛ سحب المية اتحوّل من قياس بالحجم لقياس بالوقت.",
@@ -267330,10 +267499,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:29",
    "m": "حساس التدفق مش شايف مية داخلة (قياس سريع). البرنامج بيتوقف وممكن تعيد التشغيل.",
@@ -267556,10 +267726,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:31",
    "m": "المية عدّت مستوى الطفح. المضخة بتشتغل لحد ما المستوى ينزل (٣ دقايق على الأقل) والبرنامج بيكمل.",
@@ -267782,10 +267953,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:34",
    "m": "قفل الباب مش عارف يقفل. البرنامج اتلغى، والباب ممكن يكون مفتوح، والزرار مش بتستجيب.",
@@ -268008,10 +268180,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:35",
    "m": "قفل الباب مش عارف يفتح. خطأ جسيم: الباب ممكن يقفل والشاشة تتجمد.",
@@ -268234,10 +268407,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:37",
    "m": "حساس الحرارة مقطوع؛ البرنامج هيكمل من غير تسخين.",
@@ -268460,10 +268634,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:38",
    "m": "حساس الحرارة في قصر؛ البرنامج هيكمل من غير تسخين.",
@@ -268686,10 +268861,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:40",
    "m": "مزامنة تردد الكهرباء فشلت؛ البرنامج اتلغى.",
@@ -268912,10 +269088,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:43",
    "m": "الحلة مش بتلف (الموتور محبوس). المستند بيقول إنه بيتسجل في سجل الأخطاء وLast Error بس.",
@@ -269138,10 +269315,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:47",
    "m": "حساس حرارة المشتت في وحدة الموتور مقطوع أو في قصر. خطأ جسيم.",
@@ -269364,10 +269542,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:48",
    "m": "فولت الدخل أقل من ١٥٠ فولت؛ البرنامج بيكمل من غير ما الموتور يلف.",
@@ -269590,10 +269769,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:49",
    "m": "فولت الدخل أعلى من ١٥٠ فولت؛ البرنامج بيكمل من غير ما الموتور يلف. المستند كاتب الحد ١٥٠ فولت في الحالتين، فراجع القيمة عندك.",
@@ -269816,10 +269996,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:50",
    "m": "تيار موتور DC عدى حد الحماية؛ البرنامج بيكمل بلفة محدودة.",
@@ -270042,10 +270223,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:51",
    "m": "IGBT في وحدة الموتور في قصر. خطأ جسيم.",
@@ -270268,10 +270450,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:52",
    "m": "IGBT في وحدة الموتور مكسور. خطأ جسيم.",
@@ -270494,10 +270677,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:57",
    "m": "مفيش تواصل بين PU وMU؛ الوقت المتبقي في البرنامج بيتجمد من غير رسالة على الشاشة.",
@@ -270720,10 +270904,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:59",
    "m": "حساس 3D/3G بيقيس غلط أو قراءته مش منطقية؛ سرعة العصر بتقل.",
@@ -270946,10 +271131,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:61",
    "m": "حالة قفل الباب مش منطقية. خطأ جسيم.",
@@ -271172,10 +271358,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:63",
    "m": "خطأ نظام. خطأ جسيم.",
@@ -271398,10 +271585,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:67",
    "m": "ترميز الموديل (variant coding) غلط أو مش موجود. خطأ جسيم.",
@@ -271624,10 +271812,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:71",
    "m": "ريلاي الشحن المسبق في وحدة الموتور بايظ أو في قصر. خطأ جسيم.",
@@ -271850,10 +272039,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:72",
    "m": "ملفات الموتور غير متماثلة. خطأ جسيم.",
@@ -272076,10 +272266,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:73",
    "m": "تواصل PU-DU غلط. خطأ جسيم.",
@@ -272302,10 +272493,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:75",
    "m": "الموتور وصل لأقصى عزم؛ البرنامج بيكمل بلفة محدودة.",
@@ -272528,10 +272720,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:77",
    "m": "تردد الكهرباء أقل من ٣٥ هرتز أو أعلى من ٧٥ هرتز. خطأ جسيم.",
@@ -272754,10 +272947,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E:78",
    "m": "خطأ هاردوير في وحدة الموتور. خطأ جسيم.",
@@ -272980,10 +273174,11 @@
     }
    ],
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة بمجفف",
    "c": "E21",
    "m": "دايرة تشغيل الموتور غير المنتظم فشلت والموتور مش بيلف. خطأ جسيم وباقي، والبرنامج بيتلغى. المستند بيقول إنه خاص بموتور UMAC.",
@@ -272994,10 +273189,11 @@
    "u": "https://www.commentreparer.com/doc/47343/WD14H460FF-01-codes-2-pdf.pdf",
    "own": "افصل الكهربا والمية قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك.",
    "aud": 1,
-   "pas": "fetch"
+   "pas": "fetch",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة ملابس",
    "c": "E16",
    "m": "باب الغسالة مش مقفول بإحكام.",
@@ -273029,10 +273225,11 @@
    ],
    "aud": 1,
    "pas": "fetch",
-   "src_kind": "official_support_page"
+   "src_kind": "official_support_page",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة ملابس",
    "c": "F16",
    "m": "باب الغسالة مش مقفول بإحكام.",
@@ -273064,10 +273261,11 @@
    ],
    "aud": 1,
    "pas": "fetch",
-   "src_kind": "official_support_page"
+   "src_kind": "official_support_page",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة ملابس",
    "c": "E17",
    "m": "وقت سحب المية خلص قبل ما تدخل المية الكفاية.",
@@ -273099,10 +273297,11 @@
    ],
    "aud": 1,
    "pas": "fetch",
-   "src_kind": "official_support_page"
+   "src_kind": "official_support_page",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة ملابس",
    "c": "F17",
    "m": "وقت سحب المية خلص قبل ما تدخل المية الكفاية.",
@@ -273134,10 +273333,11 @@
    ],
    "aud": 1,
    "pas": "fetch",
-   "src_kind": "official_support_page"
+   "src_kind": "official_support_page",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة ملابس",
    "c": "E18",
    "m": "مشكلة في تصريف المية.",
@@ -273169,10 +273369,11 @@
    ],
    "aud": 1,
    "pas": "fetch",
-   "src_kind": "official_support_page"
+   "src_kind": "official_support_page",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة ملابس",
    "c": "F18",
    "m": "مشكلة في تصريف المية.",
@@ -273204,10 +273405,11 @@
    ],
    "aud": 1,
    "pas": "fetch",
-   "src_kind": "official_support_page"
+   "src_kind": "official_support_page",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة ملابس",
    "c": "E19",
    "m": "تسخين المية خد وقت أطول من المسموح.",
@@ -273239,10 +273441,11 @@
    ],
    "aud": 1,
    "pas": "fetch",
-   "src_kind": "official_support_page"
+   "src_kind": "official_support_page",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة ملابس",
    "c": "F19",
    "m": "تسخين المية خد وقت أطول من المسموح.",
@@ -273274,10 +273477,11 @@
    ],
    "aud": 1,
    "pas": "fetch",
-   "src_kind": "official_support_page"
+   "src_kind": "official_support_page",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة ملابس",
    "c": "E20",
    "m": "المية سخنت في وقت ماكانش المفروض تسخن فيه.",
@@ -273321,10 +273525,11 @@
    ],
    "aud": 1,
    "pas": "fetch",
-   "src_kind": "official_support_page"
+   "src_kind": "official_support_page",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة ملابس",
    "c": "F20",
    "m": "المية سخنت في وقت ماكانش المفروض تسخن فيه.",
@@ -273386,10 +273591,11 @@
    ],
    "aud": 1,
    "pas": "fetch",
-   "src_kind": "official_support_page"
+   "src_kind": "official_support_page",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة ملابس",
    "c": "E23",
    "m": "تسريب مية أو مية متجمعة في قاعدة الغسالة.",
@@ -273433,10 +273639,11 @@
    ],
    "aud": 1,
    "pas": "fetch",
-   "src_kind": "official_support_page"
+   "src_kind": "official_support_page",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة ملابس",
    "c": "E25",
    "m": "عطل في حساس عكارة المية.",
@@ -273480,10 +273687,11 @@
    ],
    "aud": 1,
    "pas": "fetch",
-   "src_kind": "official_support_page"
+   "src_kind": "official_support_page",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة ملابس",
    "c": "F25",
    "m": "عطل في حساس عكارة المية.",
@@ -273545,10 +273753,11 @@
    ],
    "aud": 1,
    "pas": "fetch",
-   "src_kind": "official_support_page"
+   "src_kind": "official_support_page",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة ملابس",
    "c": "E26",
    "m": "عطل في حساس الضغط التناظري.",
@@ -273592,10 +273801,11 @@
    ],
    "aud": 1,
    "pas": "fetch",
-   "src_kind": "official_support_page"
+   "src_kind": "official_support_page",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة ملابس",
    "c": "F26",
    "m": "عطل في حساس الضغط التناظري.",
@@ -273657,10 +273867,11 @@
    ],
    "aud": 1,
    "pas": "fetch",
-   "src_kind": "official_support_page"
+   "src_kind": "official_support_page",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة ملابس",
    "c": "E27",
    "m": "عطل في حساس الضغط.",
@@ -273704,10 +273915,11 @@
    ],
    "aud": 1,
    "pas": "fetch",
-   "src_kind": "official_support_page"
+   "src_kind": "official_support_page",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة ملابس",
    "c": "F27",
    "m": "عطل في حساس الضغط.",
@@ -273769,10 +273981,11 @@
    ],
    "aud": 1,
    "pas": "fetch",
-   "src_kind": "official_support_page"
+   "src_kind": "official_support_page",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة ملابس",
    "c": "E29",
    "m": "مشكلة في دخول المية للغسالة.",
@@ -273816,10 +274029,11 @@
    ],
    "aud": 1,
    "pas": "fetch",
-   "src_kind": "official_support_page"
+   "src_kind": "official_support_page",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة ملابس",
    "c": "E32",
    "m": "العصر اتوقف بسبب حمل مش متوازن، مش بالضرورة عطل.",
@@ -273845,10 +274059,11 @@
    ],
    "aud": 1,
    "pas": "fetch",
-   "src_kind": "official_support_page"
+   "src_kind": "official_support_page",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة ملابس",
    "c": "E33",
    "m": "الغسالة رصدت رغوة زيادة.",
@@ -273874,10 +274089,11 @@
    ],
    "aud": 1,
    "pas": "fetch",
-   "src_kind": "official_support_page"
+   "src_kind": "official_support_page",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة ملابس",
    "c": "E34",
    "m": "باب الغسالة مش متقفل بإحكام.",
@@ -273903,10 +274119,11 @@
    ],
    "aud": 1,
    "pas": "fetch",
-   "src_kind": "official_support_page"
+   "src_kind": "official_support_page",
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة ملابس",
    "c": "F01",
    "m": "خطأ قفل الباب: الباب لم يُقفل أو يُحكم إغلاقه",
@@ -273928,10 +274145,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/washing-machine/f03/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة ملابس",
    "c": "F21",
    "m": "خطأ الموتور: موتور الحلة لم يبلغ أو لم يحافظ على السرعة المبرمجة",
@@ -273989,10 +274207,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/washing-machine/f22/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة ملابس",
    "c": "F23",
    "m": "اكتشاف فيضان Aquastop: ماء في صينية القاعدة",
@@ -274050,10 +274269,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/washing-machine/f22/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة ملابس",
    "c": "F28",
    "m": "خطأ حساس التدفق: قراءة عداد الماء غير منطقية أو خارج النطاق",
@@ -274111,10 +274331,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/washing-machine/f22/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة ملابس",
    "c": "F29",
    "m": "لا إشارة من حساس التدفق: حجم ماء منخفض جدًا أو منعدم",
@@ -274172,10 +274393,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/washing-machine/f22/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة ملابس",
    "c": "F02",
    "m": "المياه الواصلة للغسالة اقل من المطلوب، ويجب فحص مصدر المياه وصمام المياه و الطلمبه.",
@@ -274197,10 +274419,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/washing-machine/f03/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة ملابس",
    "c": "F03",
    "m": "خطأ في تصريف المياه من الغساله، ويجب فحص مصدر خروج المياه، بدأ من الطلمبة.",
@@ -274222,10 +274445,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/washing-machine/f02/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة ملابس",
    "c": "F22",
    "m": "أفحص سينسور السخان.",
@@ -274283,10 +274507,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/washing-machine/f29/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة ملابس",
    "c": "F31",
    "m": "تأكد من مصدر المياه الواصل الى غسالة ومن عمل الطلمبه.",
@@ -274308,10 +274533,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/washing-machine/f37/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة ملابس",
    "c": "F36",
    "m": "تأكد من اغلاق باب غسالة بشكل جيد، وان استمر ظهور الخطأ، قم بفحص لوك الباب وتوصيلاته.",
@@ -274333,10 +274559,11 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/washing-machine/f37/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
-   "b": "سيمنس",
+   "b": "Siemens",
    "a": "غسالة ملابس",
    "c": "F37",
    "m": "تاكد من توصيل سينسور سخان غسالة",
@@ -274358,7 +274585,8 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/siemens/washing-machine/f36/"
     }
-   ]
+   ],
+   "ba": "سيمنس"
   },
   {
    "b": "Smeg",
