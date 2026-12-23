@@ -3650,6 +3650,56 @@
    "m": "Motor speed sensor fault.",
    "k": "The motor speed sensor or its harness.",
    "f": "Needs service."
+  },
+  "Samsung|غسالة ملابس|3C2": {
+   "m": "Motor run error from the PBA board (unstable relay operation).",
+   "k": "The motor, the driver board or the tacho, an overloaded drum, or something caught between the drum and the tub.",
+   "f": "Reduce the load and try a spin cycle on its own; if the code returns, the motor, tacho and driver need checking."
+  },
+  "Samsung|غسالة ملابس|3C3": {
+   "m": "Motor run error from the PBA board (unstable relay operation).",
+   "k": "The motor, the driver board or the tacho, an overloaded drum, or something caught between the drum and the tub.",
+   "f": "Reduce the load and try a spin cycle on its own; if the code returns, the motor, tacho and driver need checking."
+  },
+  "Samsung|غسالة ملابس|dn": {
+   "m": "Update download: the washer is installing a software update. The buttons and dial do not respond during the update.",
+   "k": "A software update is running.",
+   "f": "Leave the washer powered and wait; the update takes about fifteen minutes and the message clears. If it stays longer than half an hour with the power on and no Wi-Fi problem, it needs service."
+  },
+  "Samsung|غسالة ملابس|CL": {
+   "m": "Child lock: on newer models this appears when child lock drains the water from the drum, which happens if the lock is on, the water level is unsafe and the door is opened.",
+   "k": "Child lock is on, there is water in the drum and the door was opened.",
+   "f": "Switch the washer off and on again, or turn off child lock."
+  },
+  "Samsung|غسالة ملابس|18:8J": {
+   "m": "Model selection fault.",
+   "k": "The model setting on the board does not match the model.",
+   "f": "Needs service."
+  },
+  "Samsung|غسالة ملابس|7E": {
+   "m": "SilverCare fault (on models with that feature).",
+   "k": "A fault in the SilverCare unit.",
+   "f": "Needs service."
+  },
+  "Samsung|غسالة ملابس|1": {
+   "m": "Water supply error: a foreign body in the valve.",
+   "k": "The tap is not fully open, the water pressure is low, the inlet hose is kinked, the valve filter is blocked, or the inlet valve is faulty.",
+   "f": "Open the tap fully, straighten the hose, clean the mesh filter at the valve inlet; if water is reaching the washer and the code stays, it is the valve or the level sensor."
+  },
+  "Samsung|غسالة ملابس|1AC4": {
+   "m": "WiFi module communication error.",
+   "k": "A cable or connector between the control boards, or the board itself.",
+   "f": "Check the connections first; if they are sound, the board needs testing or programming by a technician."
+  },
+  "Samsung|غسالة ملابس|1AC7": {
+   "m": "Upper washer board communication problem.",
+   "k": "A cable or connector between the control boards, or the board itself.",
+   "f": "Check the connections first; if they are sound, the board needs testing or programming by a technician."
+  },
+  "Samsung|غسالة ملابس|1LC1": {
+   "m": "Sudsing overflow detected.",
+   "k": "The inlet valve does not close fully, the level sensor reads lower than the real level, or there is too much detergent.",
+   "f": "Close the tap after each wash, check the valve and sensor, and reduce the detergent dose."
   }
  }
 }
