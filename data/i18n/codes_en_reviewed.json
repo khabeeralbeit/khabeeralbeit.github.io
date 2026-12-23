@@ -11751,6 +11751,96 @@
    "m": "Lint on the clothes: clean the lint filter before every load and check the drum baffles.",
    "k": "",
    "f": ""
+  },
+  "Samsung|مجفف ملابس|8": {
+   "m": "The clothes are still creased after the anti-crease cycle: smaller loads respond better.",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|مجفف ملابس|9": {
+   "m": "Water drips from the nozzle during the steam cycle: this is normal steam condensation.",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|مجفف ملابس|CL9": {
+   "m": "CL9 on a Samsung dryer is the result of a duct blockage test, not a damaged part. Samsung lists CL9 with CLg, Cg, C9, C80, C8 and C90 and says they mean the duct system cannot exhaust properly.",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|مجفف ملابس|FIA": {
+   "m": "A lint filter alarm: clean the lint filter and check the filter housing.",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|مجفف ملابس|II": {
+   "m": "A key input error on the control panel: check the control panel wiring.",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|مجفف ملابس|IN": {
+   "m": "The drying time is wrong or too long: check the sensor bar wiring.",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|مجفف ملابس|NC2": {
+   "m": "The heat exchanger cover is not fitted: make sure the cover is secure.",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|مجفف ملابس|tE5": {
+   "m": "The compressor (heat pump) temperature sensor is not working properly.",
+   "k": "A blocked lint filter, a blocked air path, or a hot compressor.",
+   "f": "Wait two minutes and start again, clean the lint filter, check the air path, and run a cycle."
+  },
+  "Samsung|مجفف ملابس|NC": {
+   "m": "Lint filter: a cleaning reminder.",
+   "k": "A blocked lint filter, or a blocked heat exchanger.",
+   "f": "Clean the lint filter assembly and fit it back properly."
+  },
+  "Samsung|مجفف ملابس|NC1": {
+   "m": "Lint filter: a cleaning reminder.",
+   "k": "",
+   "f": "Clean the lint filter assembly and fit it back properly."
+  },
+  "Samsung|مجفف ملابس|AE6": {
+   "m": "A communication fault between the main board and the inverter board.",
+   "k": "",
+   "f": "Restart the cycle; if the code stays, it needs a service centre."
+  },
+  "Samsung|مجفف ملابس|d0": {
+   "m": "A problem with the door or its lock: the door is not properly secured.",
+   "k": "The door is not closed, the latch tongue is not aligned, or the door sensor is faulty.",
+   "f": "Close the door and start again, and take any laundry out of the door path. If it is still there, call the Samsung service centre."
+  },
+  "Samsung|مجفف ملابس|5C": {
+   "m": "A draining problem: the drain pump or the exhaust hose.",
+   "k": "A kinked or damaged exhaust hose, a frozen hose, a full water tank, or a faulty drain pump.",
+   "f": "Make sure the hose is not kinked or damaged. If it is frozen, wrap it in a towel soaked in hot water for 10 minutes. Empty the water tank and start again. If it is still there, call the service centre."
+  },
+  "Samsung|مجفف ملابس|3E": {
+   "m": "The inverter motor needs checking.",
+   "k": "",
+   "f": "Cut the power for 30 seconds, restore it and run a cycle. If it returns, call the Samsung service centre."
+  },
+  "Samsung|مجفف ملابس|9C2": {
+   "m": "The electronic control board needs checking: the power supply is not sound.",
+   "k": "The power is not reaching it properly; the power cord is not seated.",
+   "f": "Make sure the power is on and the plug is in. If it stays, call the service centre."
+  },
+  "Samsung|مجفف ملابس|9E2": {
+   "m": "The electronic control board needs checking: the power supply is not sound.",
+   "k": "The power is not reaching it properly; the power cord is not seated.",
+   "f": "Make sure the power is on and the plug is in. If it stays, call the service centre."
+  },
+  "Samsung|مجفف ملابس|t5": {
+   "m": "A problem with the temperature or the sensors that measure it.",
+   "k": "A blocked lint filter, or a blocked air path trapping the heat.",
+   "f": "Clean the lint filter and the air path, then run a cycle. If it returns, call the service centre."
+  },
+  "Samsung|مجفف ملابس|t0": {
+   "m": "A problem with the temperature or the sensors that measure it.",
+   "k": "A blocked lint filter, or a blocked air path.",
+   "f": "Clean the lint filter and the air path, then run a cycle. If it returns, call the service centre."
   }
  }
 }
