@@ -5386,6 +5386,166 @@
    "m": "A fault in the OVC2000 oscillator.",
    "k": "The board.",
    "f": "Check the board."
+  },
+  "Electrolux|فرن|F130": {
+   "m": "A fault in the triac.",
+   "k": "The motors or the board.",
+   "f": "Check the motors and the board."
+  },
+  "Electrolux|فرن|F131": {
+   "m": "The steam generator temperature sensor is out of range.",
+   "k": "The sensor, the wires or the board.",
+   "f": "Check the sensor and the board."
+  },
+  "Electrolux|فرن|F132": {
+   "m": "The software expects an oven with a door lock, or the wrong software is loaded.",
+   "k": "The user interface programming.",
+   "f": "Check the user interface programming."
+  },
+  "Electrolux|فرن|F133": {
+   "m": "Initialising or reading/writing the flash failed.",
+   "k": "The board.",
+   "f": "Check the board."
+  },
+  "Electrolux|فرن|F134": {
+   "m": "The analogue-to-digital converter reference voltage is out of range.",
+   "k": "The board.",
+   "f": "Check the board."
+  },
+  "Electrolux|فرن|F135": {
+   "m": "The wrong voltage on the door lock relay with the oven above 380 degrees.",
+   "k": "The board.",
+   "f": "Check the board."
+  },
+  "Electrolux|فرن|F136": {
+   "m": "The meat probe module is missing or faulty.",
+   "k": "The module.",
+   "f": "Check the module and compare the software version."
+  },
+  "Electrolux|فرن|F138": {
+   "m": "The oven temperature sensor is stuck on one resistance value.",
+   "k": "The board or the sensor.",
+   "f": "Check the board and the sensor."
+  },
+  "Electrolux|فرن|F140": {
+   "m": "The cooking fan is configured wrongly.",
+   "k": "The software.",
+   "f": "Compare the software version with the spare part's software."
+  },
+  "Electrolux|فرن|F142": {
+   "m": "The water level sensor (NTC) in the steam unit is out of range, or the steam generator is too hot because filling stopped.",
+   "k": "Blocked hoses, the descale action switched off, the inlet valve, or a low room temperature.",
+   "f": "Check the hoses, the descale action, the inlet valve and the room temperature."
+  },
+  "Electrolux|فرن|F143": {
+   "m": "The humidity sensor is out of range.",
+   "k": "The sensor, its supply or the wires.",
+   "f": "Check the sensor's supply and the wires."
+  },
+  "Electrolux|فرن|F192": {
+   "m": "The meat probe temperature value is too high.",
+   "k": "The probe, its wiring or the module.",
+   "f": "Check the probe and the module."
+  },
+  "Electrolux|فرن|F193": {
+   "m": "The humidity sensor is out of range (a warning).",
+   "k": "The sensor, its supply or the wires.",
+   "f": "Check the sensor's supply and the wires."
+  },
+  "Electrolux|فرن|F195": {
+   "m": "The electronic temperature value is too high.",
+   "k": "The board.",
+   "f": "Check the board."
+  },
+  "Electrolux|فرن|F196": {
+   "m": "The electronic temperature value is out of range (a warning).",
+   "k": "The board.",
+   "f": "Check the board."
+  },
+  "Electrolux|فرن|F197": {
+   "m": "The water level sensor (NTC) in the steam unit is out of range.",
+   "k": "Blocked hoses, the descale action, the inlet valve, or the room temperature.",
+   "f": "Check the hoses, the descale action and the inlet valve."
+  },
+  "Electrolux|فرن|F203": {
+   "m": "The programming is wrong.",
+   "k": "The software version or the user interface.",
+   "f": "Compare the software version with the spare part's software."
+  },
+  "Electrolux|فرن|F214": {
+   "m": "The settings are not compatible with the user interface software.",
+   "k": "The software version.",
+   "f": "Compare the software version with the spare part's software."
+  },
+  "Electrolux|فرن|F215": {
+   "m": "The content of the settings is unexpected.",
+   "k": "The software version.",
+   "f": "Compare the software version with the spare part's software."
+  },
+  "Electrolux|فرن|F137": {
+   "m": "Missing or wrong connection between the power board and the food probe module.",
+   "k": "The harness or the module.",
+   "f": "Check the harness and the probe module."
+  },
+  "Electrolux|فرن|F241": {
+   "m": "The function selector switch is not connected.",
+   "k": "The switch or the harness.",
+   "f": "Check the switch connection."
+  },
+  "Electrolux|فرن|F321": {
+   "m": "The oven is too hot to start the Smart function.",
+   "k": "The sensor or the temperature.",
+   "f": "Check the sensor and the board."
+  },
+  "Electrolux|فرن|F322": {
+   "m": "A wrong temperature reading between the power board and the smart electronics.",
+   "k": "The harness or the two boards.",
+   "f": "Check the harness and the electronics."
+  },
+  "Electrolux|فرن|F324": {
+   "m": "An unknown state of the smart electronics.",
+   "k": "The smart electronics.",
+   "f": "Check the electronics."
+  },
+  "Electrolux|فرن|F325": {
+   "m": "A fault in the flash memory.",
+   "k": "The smart electronics.",
+   "f": "Check the electronics."
+  },
+  "Electrolux|فرن|F326": {
+   "m": "The smart electronics calibration was not completed.",
+   "k": "The smart electronics.",
+   "f": "Complete the calibration."
+  },
+  "Electrolux|فرن|F327": {
+   "m": "A fault in the smart electronics controller.",
+   "k": "The smart electronics.",
+   "f": "Check the electronics."
+  },
+  "Electrolux|فرن|F406": {
+   "m": "The electronic temperature sensor is out of range.",
+   "k": "The sensor or the board.",
+   "f": "Check the sensor."
+  },
+  "Electrolux|فرن|F408": {
+   "m": "No communication between the power board and the user interface.",
+   "k": "The harness or the two boards.",
+   "f": "Check the harness."
+  },
+  "Electrolux|فرن|F493": {
+   "m": "A fault in the display backlight drive module.",
+   "k": "The module or the board.",
+   "f": "Check the module."
+  },
+  "Electrolux|فرن|F495": {
+   "m": "A power interruption in the harness.",
+   "k": "The harness or the power supply.",
+   "f": "Check the harness and the power supply."
+  },
+  "Electrolux|فرن|F908": {
+   "m": "No communication between the power board and the user interface.",
+   "k": "The harness or the two boards.",
+   "f": "Check the harness and the interface."
   }
  }
 }
