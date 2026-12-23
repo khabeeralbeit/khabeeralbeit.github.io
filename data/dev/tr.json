@@ -20047,5 +20047,54 @@
 "Makineyi kapatıp yeniden açın, sonra istediğiniz programı ve ayarları seçin.",
 "Programı başlatmadan önce kapağın tam kapalı olduğundan emin olun."
 ]
+},
+"724b63746a": {
+"sym": "E70: kontrol elektroniğinde sorun",
+"cause": "Kod, kurutma makinesinin kontrol elektroniğinde bir arıza olduğunu gösterir; önce sıfırlamak gerekir, tekrarlarsa servis gerekir.",
+"steps": [
+"Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her programdan önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+"Kurutma makinesinin fişini iki saat boyunca çekili tutun, sonra takıp çalıştırın.",
+"Kod tekrar gelirse yetkili servisi arayın ve E70 kodunu söyleyin.",
+"Arıza tamamen giderilene kadar makineyi kullanmayın."
+]
+},
+"d86fcca11b": {
+"sym": "EBD veya EHD: elektrik veya topraklama sorunu",
+"cause": "Kod, prizde ya da topraklama bağlantısında sorun olduğunda görünür; topraklamanın olmaması yalnızca cihaz için değil, hayat için de tehlikedir.",
+"steps": [
+"Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her programdan önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+"Başka bir priz deneyin ve çalıştığından emin olun.",
+"Prizin sağlam bir topraklaması olduğunu kontrol edin; güvenli çalışma için topraklama şarttır.",
+"Priz sorunsuz ve topraklı olduğu hâlde kod devam ediyorsa yetkili servise başvurun.",
+"Elektrik arızasını yetkili bir elektrikçi olmadan kendiniz onarmaya çalışmayın."
+]
+},
+"ca80847403": {
+"sym": "C6: nem sensörü sorunu",
+"cause": "Nem sensörü ölçümü doğru yapamıyor, bu yüzden program normalden çok daha uzun sürüyor (4,5 saatten fazla).",
+"steps": [
+"Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her programdan önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+"Makinenin topraklı bir prize takılı olduğundan emin olun.",
+"Topraklama doğruysa ve kod devam ediyorsa yetkili servise başvurun; sensörün kontrol edilmesi gerekir."
+]
+},
+"d4f9d7276c": {
+"sym": "C8: sıcaklık sensörü sorunu",
+"cause": "Sıcaklık sensörü arızalı ya da yanlış okuyor; makinenin bir teknisyen tarafından kontrol edilmesi gerekir.",
+"steps": [
+"Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her programdan önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+"Kontrol edilene kadar makineyi kullanmayın.",
+"Yetkili servisi arayın ve C8 kodunu söyleyin."
+]
+},
+"898d1c8c7a": {
+"sym": "E80: program düğmesi iki konum arasında ya da yazılım sorunu",
+"cause": "Program seçici iki program arasında kalmış, ya da makinenin yazılımında bir sorun var.",
+"steps": [
+"Herhangi bir işlem yapmadan önce kurutma makinesinin fişini çekin, her programdan önce tüy filtresini temizleyin; yanık kokusu alırsanız veya kıvılcım görürseniz önce ana şalterden elektriği kesin.",
+"Seçicinin iki program arasında değil, tek bir programda olduğundan emin olun.",
+"Fişi 30 saniye çekin, tekrar takın ve bir program başlatın.",
+"Kod tekrar gelirse yetkili servise başvurun."
+]
 }
 }

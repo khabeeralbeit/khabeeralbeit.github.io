@@ -20045,5 +20045,54 @@
 "Switch the dryer off and on again, then select the programme and settings you want.",
 "Make sure the door is fully closed before you start the programme."
 ]
+},
+"724b63746a": {
+"sym": "E70: a problem in the control electronics",
+"cause": "The code points to a fault in the dryer's control electronics; reset it first, and if it comes back it needs an engineer.",
+"steps": [
+"Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+"Unplug the dryer for two full hours, then plug it back in and switch it on.",
+"If the code comes back, contact an authorised service centre and quote E70.",
+"Do not use the dryer until the fault is completely fixed."
+]
+},
+"d86fcca11b": {
+"sym": "EBD or EHD: a power or earthing problem",
+"cause": "The code appears when there is a problem with the socket or with the earth connection; missing earthing is a danger to life, not only to the appliance.",
+"steps": [
+"Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+"Try another socket and make sure it is working.",
+"Check that the socket has a proper earth connection; earthing is essential for safe operation.",
+"If the socket is fine and earthed but the code stays, contact an authorised service centre.",
+"Do not attempt the electrical repair yourself without a qualified electrician."
+]
+},
+"ca80847403": {
+"sym": "C6: a moisture sensor problem",
+"cause": "The moisture sensor cannot measure humidity correctly, so the cycle runs much longer than normal (over 4.5 hours).",
+"steps": [
+"Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+"Make sure the dryer is plugged into a socket with a proper earth connection.",
+"If earthing is fine and the code stays, contact an authorised service centre: the sensor needs checking."
+]
+},
+"d4f9d7276c": {
+"sym": "C8: a temperature sensor problem",
+"cause": "The temperature sensor is faulty or reading wrong, and the dryer needs an engineer to check it.",
+"steps": [
+"Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+"Do not use the dryer until it has been checked.",
+"Contact an authorised service centre and quote C8."
+]
+},
+"898d1c8c7a": {
+"sym": "E80: the programme selector sits between two positions, or a software problem",
+"cause": "The programme selector is between two programmes, or there is a problem with the machine software.",
+"steps": [
+"Unplug the dryer before doing anything, clean the lint filter before every cycle, and if you smell burning or see sparks, cut the power from the main breaker first.",
+"Make sure the selector is set on one programme, not between two.",
+"Unplug the dryer for 30 seconds, plug it back in and start a programme.",
+"If the code comes back, contact an authorised service centre."
+]
 }
 }

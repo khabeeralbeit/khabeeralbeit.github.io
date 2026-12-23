@@ -20045,5 +20045,54 @@
 "Apaga y vuelve a encender la secadora, y después elige el programa y los ajustes que quieras.",
 "Comprueba que la puerta esté bien cerrada antes de empezar el programa."
 ]
+},
+"724b63746a": {
+"sym": "E70: problema en la electrónica de control",
+"cause": "El código indica un fallo en la electrónica de control de la secadora; primero hay que reiniciarla y, si vuelve, necesita un técnico.",
+"steps": [
+"Desenchufa la secadora antes de hacer nada, limpia el filtro de pelusas antes de cada ciclo y, si hueles a quemado o ves chispas, corta la corriente desde el cuadro general primero.",
+"Desenchufa la secadora durante dos horas completas, vuelve a enchufarla y enciéndela.",
+"Si el código vuelve, contacta con un servicio técnico autorizado y menciona E70.",
+"No uses la secadora hasta que el fallo esté completamente reparado."
+]
+},
+"d86fcca11b": {
+"sym": "EBD o EHD: problema de corriente o de toma de tierra",
+"cause": "El código aparece cuando hay un problema con la toma de corriente o con la conexión de tierra; la falta de tierra es un peligro para la vida, no solo para el aparato.",
+"steps": [
+"Desenchufa la secadora antes de hacer nada, limpia el filtro de pelusas antes de cada ciclo y, si hueles a quemado o ves chispas, corta la corriente desde el cuadro general primero.",
+"Prueba otra toma de corriente y comprueba que funciona.",
+"Comprueba que la toma tenga una conexión de tierra correcta; la tierra es imprescindible para un uso seguro.",
+"Si la toma funciona y tiene tierra pero el código sigue, contacta con un servicio técnico autorizado.",
+"No intentes reparar la instalación eléctrica tú mismo sin un electricista cualificado."
+]
+},
+"ca80847403": {
+"sym": "C6: problema en el sensor de humedad",
+"cause": "El sensor de humedad no mide bien, así que el ciclo dura mucho más de lo normal (más de 4,5 horas).",
+"steps": [
+"Desenchufa la secadora antes de hacer nada, limpia el filtro de pelusas antes de cada ciclo y, si hueles a quemado o ves chispas, corta la corriente desde el cuadro general primero.",
+"Comprueba que la secadora esté enchufada a una toma con buena conexión de tierra.",
+"Si la tierra es correcta y el código sigue, contacta con un servicio técnico autorizado: hay que revisar el sensor."
+]
+},
+"d4f9d7276c": {
+"sym": "C8: problema en el sensor de temperatura",
+"cause": "El sensor de temperatura está averiado o mide mal, y la secadora necesita la revisión de un técnico.",
+"steps": [
+"Desenchufa la secadora antes de hacer nada, limpia el filtro de pelusas antes de cada ciclo y, si hueles a quemado o ves chispas, corta la corriente desde el cuadro general primero.",
+"No uses la secadora hasta que la revisen.",
+"Contacta con un servicio técnico autorizado y menciona C8."
+]
+},
+"898d1c8c7a": {
+"sym": "E80: el selector está entre dos programas o hay un problema de software",
+"cause": "El selector de programas está entre dos programas, o hay un problema con el software de la máquina.",
+"steps": [
+"Desenchufa la secadora antes de hacer nada, limpia el filtro de pelusas antes de cada ciclo y, si hueles a quemado o ves chispas, corta la corriente desde el cuadro general primero.",
+"Comprueba que el selector esté en un programa, no entre dos.",
+"Desenchufa la secadora 30 segundos, vuelve a enchufarla y pon un programa.",
+"Si el código vuelve, contacta con un servicio técnico autorizado."
+]
 }
 }
