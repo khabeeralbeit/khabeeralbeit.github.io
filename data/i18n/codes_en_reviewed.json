@@ -3906,6 +3906,56 @@
    "m": "Not enough water is coming in.",
    "k": "The tap is not fully open, the inlet hose is kinked, the inlet filter is blocked, or the water pressure is low.",
    "f": "Open the tap fully, straighten the hose, remove and clean the inlet filter, and check the water pressure. If it stays, it needs service."
+  },
+  "LG|غسالة ملابس|UE": {
+   "m": "The laundry is not balanced.",
+   "k": "A very small load, a tangled load, or a mix of heavy and light items.",
+   "f": "Add a piece or two to balance the load or rearrange the laundry, close the door and start."
+  },
+  "LG|غسالة ملابس|LE": {
+   "m": "The motor is overloaded and locked.",
+   "k": "Too much load on the motor.",
+   "f": "Let the washer rest for half an hour to cool down, then start the cycle again."
+  },
+  "LG|غسالة ملابس|FF": {
+   "m": "The washer is frozen.",
+   "k": "The inlet or drain hoses, the drain filter or the drain pump are frozen.",
+   "f": "Check the hoses and filter, pour warm water into the drum and wrap a warm wet towel around the inlet hose to thaw it."
+  },
+  "LG|غسالة ملابس|PF": {
+   "m": "There was a power cut during the cycle.",
+   "k": "A power component, or the supply was cut.",
+   "f": "Start the wash cycle again."
+  },
+  "LG|غسالة ملابس|CL": {
+   "m": "Control lock (child lock) is on and the panel is locked. This is not a fault.",
+   "k": "Child lock was switched on.",
+   "f": "Hold the child lock button (or the two marked buttons) for 3 seconds to release it."
+  },
+  "LG|غسالة ملابس|tCL": {
+   "m": "Tub clean reminder: the washer is telling you it is time for a tub clean cycle.",
+   "k": "The number of washes since the last clean.",
+   "f": "Run a tub clean cycle with cleaner, and the reminder clears afterwards."
+  },
+  "LG|غسالة ملابس|dE": {
+   "m": "The washer cannot lock its door.",
+   "k": "The door is not fully closed, the door is misaligned, or the door latch is faulty.",
+   "f": "Switch the washer off, hold Start/Pause for five seconds, push the door in firmly, then pick a cycle and start. Do not pack the drum so full that it pushes the door. If it stays, it needs service."
+  },
+  "LG|غسالة ملابس|dE1": {
+   "m": "The washer door is open and not latched (may show as dEl or dEL).",
+   "k": "The door is not closed.",
+   "f": "Close the door fully and start the cycle again."
+  },
+  "LG|غسالة ملابس|dE2": {
+   "m": "The drawer is closed but not latched properly.",
+   "k": "The drawer is not seated in place.",
+   "f": "Switch the washer off, leave the drawer open, start the cycle and close the drawer firmly."
+  },
+  "LG|غسالة ملابس|dE3": {
+   "m": "The lid is not latched properly.",
+   "k": "Something is blocking the latch or the lid is not closed.",
+   "f": "Switch the washer off, open the drawer, clear the laundry from the latch area, close the lid and drawer, and start."
   }
  }
 }
