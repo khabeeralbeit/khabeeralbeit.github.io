@@ -1,4 +1,4 @@
-var CACHE = 'electricity-v3';
+var CACHE = 'electricity-v4';
 var FILES = ['./', 'index.html', 'styles.css', 'catalog.js', 'app.js', 'manifest.webmanifest',
              'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 
@@ -15,7 +15,7 @@ self.addEventListener('activate', function (e) {
 
 self.addEventListener('fetch', function (e) {
   if (e.request.method !== 'GET') return;
-  e.respondWith(caches.match(e.request).then(function (hit) {
+  e.respondWith(caches.match(e.request, {ignoreSearch: true}).then(function (hit) {
     if (hit) return hit;
     return fetch(e.request).then(function (res) {
       var copy = res.clone();
