@@ -50,9 +50,13 @@
     var p = function (k) { try { var i = new Image(); i.src = base + encodeURIComponent(k) + '?t=' + Date.now(); } catch (e) {} };
     // الصفحة: أول ٣ أجزاء من المسار كفاية (ماركة/جهاز/كود)
     var parts = location.pathname.split('/').filter(function (x) { return x; }).slice(0, 3);
-    var page = parts.length ? parts.join('-').slice(0, 90) : 'home';
-    p('p-' + day + '-' + page);
-    p('p-' + page);
+    var page = parts.length ? decodeURIComponent(parts.join('-')) : 'home';
+    // عدّاد abacus بيقبل حروف إنجليزي وأرقام و - _ . بس، فالمسارات العربي بتترفض
+    var okKey = /^[A-Za-z0-9_.\-]{1,40}$/.test(page);
+    if (okKey) {
+      p('p-' + day + '-' + page);
+      p('p-' + page);
+    }
     // المصدر: جوجل، بينج، سوشيال، مباشر، غيرها
     var r = document.referrer || '';
     var src = 'direct';
