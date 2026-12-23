@@ -8086,6 +8086,161 @@
    "m": "A fault in the automatic door system (the unit that opens the door).",
    "k": "The Hall sensor, the door opening motor, or the unit harness.",
    "f": "A technician's job: measure the Hall sensor and the motor and replace the faulty unit. The user can switch the automatic function off and use the door by hand."
+  },
+  "LG|ثلاجة|EAS": {
+   "m": "A problem with the automatic door reed switch.",
+   "k": "The reed switch plug is loose, or the switch is damaged.",
+   "f": "The technician checks the reed switch plug and replaces it. Symptom: the appliance does not sense that the door is closed."
+  },
+  "LG|ثلاجة|EdL": {
+   "m": "A fault in the left automatic drawer system.",
+   "k": "The Hall sensor, the left drawer motor, or its harness.",
+   "f": "A technician's job: measure the motor and the sensor and replace the faulty unit."
+  },
+  "LG|ثلاجة|LAS": {
+   "m": "A problem with the left automatic drawer reed switch.",
+   "k": "The switch plug or the switch itself.",
+   "f": "The technician checks and replaces the switch."
+  },
+  "LG|ثلاجة|Edr": {
+   "m": "A fault in the right automatic drawer system.",
+   "k": "The Hall sensor, the right drawer motor, or its harness.",
+   "f": "A technician's job: measure and replace the faulty unit."
+  },
+  "LG|ثلاجة|rAS": {
+   "m": "A problem with the right automatic drawer reed switch.",
+   "k": "The switch plug or the switch itself.",
+   "f": "The technician checks and replaces the switch."
+  },
+  "LG|ثلاجة|EC1": {
+   "m": "A communication problem between the LCD display and the dispenser.",
+   "k": "The harness or transmission line between the display board and the dispenser board.",
+   "f": "The technician checks the harness between the display and the dispenser and replaces what is damaged."
+  },
+  "LG|ثلاجة|ErC1": {
+   "m": "A communication problem between the upper display board and the dispenser.",
+   "k": "The communication harness, or one of the two boards.",
+   "f": "The same as EC1: check the harness and replace the faulty board."
+  },
+  "LG|ثلاجة|dSF": {
+   "m": "The freezer defrost sensor is cut, or its harness has a problem.",
+   "k": "The sensor (built into the controller unit with the defrost fuse) or its harness.",
+   "f": "The technician measures the sensor and replaces the controller unit. Symptoms: ice on the freezer evaporator and weak cooling."
+  },
+  "LG|ثلاجة|rdS": {
+   "m": "The fridge compartment defrost sensor is cut, or its harness has a problem.",
+   "k": "The sensor or its harness.",
+   "f": "The technician measures and replaces the controller unit."
+  },
+  "LG|ثلاجة|HS": {
+   "m": "The humidity sensor is cut or damaged.",
+   "k": "The humidity sensor or its harness.",
+   "f": "The technician measures and replaces the sensor. Not a fault that stops cooling."
+  },
+  "LG|ثلاجة|22": {
+   "m": "The control board cannot start the compressor (a relay or compressor start circuit fault).",
+   "k": "The start relay, the inverter unit, or the compressor itself.",
+   "f": "A technician's job: measure the compressor windings and the start circuit and replace what is faulty. Do not wire the compressor directly."
+  },
+  "LG|ثلاجة|Sb": {
+   "m": "Sabbath mode is on: alarms, lights and the dispenser are off (not a fault).",
+   "k": "The mode was switched on from the buttons or the appliance settings.",
+   "f": "The user comes out of it from the appliance settings (press the Sabbath/mode button, or unplug and plug back in, depending on the model)."
+  },
+  "LG|ثلاجة|O FF": {
+   "m": "Display/demo mode is on: cooling is completely stopped (not a fault).",
+   "k": "The appliance was set to showroom mode.",
+   "f": "The user unplugs it for 5 minutes and switches it on again, or comes out of demo mode from the settings."
+  },
+  "LG|ثلاجة|Er CF": {
+   "m": "Condenser fan / machine compartment fan.",
+   "k": "",
+   "f": ""
+  },
+  "LG|ثلاجة|Er dH": {
+   "m": "Defrost failure.",
+   "k": "",
+   "f": ""
+  },
+  "LG|ثلاجة|Er FF": {
+   "m": "Er FF on an LG fridge (also shown as E FF or FF): the freezer fan motor is not running normally. LG's numeric code list says no signal is sensed from the fan motor.",
+   "k": "",
+   "f": ""
+  },
+  "LG|ثلاجة|Er FS": {
+   "m": "The freezer temperature sensor.",
+   "k": "",
+   "f": ""
+  },
+  "LG|ثلاجة|Er gF": {
+   "m": "The water flow meter, or low pressure.",
+   "k": "",
+   "f": ""
+  },
+  "LG|ثلاجة|ER IF": {
+   "m": "Er IF on an LG fridge (also shown as IF, E IF or F1 in one LG manual): an ice maker fan error, meaning the fan that carries cold air from the freezer to the ice maker.",
+   "k": "",
+   "f": ""
+  },
+  "LG|ثلاجة|Er RF": {
+   "m": "The fridge fan has a problem.",
+   "k": "Ice; the fan motor.",
+   "f": "Clean it and photograph the code."
+  },
+  "LG|ثلاجة|Er dS": {
+   "m": "The defrost sensor has a problem.",
+   "k": "The sensor is disconnected or damaged.",
+   "f": "Leave the door closed and unplug the appliance for at least two hours with the door closed, then switch it on and see the code. If it comes back after a full day, stop."
+  },
+  "LG|ثلاجة|Er rS": {
+   "m": "The fridge sensor has a problem.",
+   "k": "The sensor or its wire.",
+   "f": "Switch the appliance off at the breaker, make sure the sensor plug is seated properly, and look at the wire around the plug: cut, stripped, or touching something hot. Restore the power, switch on and see whether the code is still there."
+  },
+  "LG|ثلاجة|Er IS": {
+   "m": "The ice maker sensor has a problem.",
+   "k": "The sensor or the ice circuit.",
+   "f": "Switch the appliance off at the breaker, make sure the sensor plug is seated properly, and look at the wire around the plug: cut, stripped, or touching something hot. Restore the power, switch on and see whether the code is still there."
+  },
+  "LG|ثلاجة|Demo": {
+   "m": "The fridge is in display mode and is not cooling.",
+   "k": "The appliance is in showroom mode.",
+   "f": "Read the manual and switch the display mode off."
+  },
+  "LG|ثلاجة|L0": {
+   "m": "The room temperature is low (below minus 10): a warning, not a fault.",
+   "k": "It is very cold; the fridge is in an unheated place.",
+   "f": "Warm the room up and watch the temperature; when it is back to normal the code clears."
+  },
+  "LG|ثلاجة|FdH": {
+   "m": "A fault in the defrost circuit: the same as code dH (the defrost sensor temperature does not rise 5 degrees in the first 80 minutes).",
+   "k": "The defrost heater or the thermal fuse is open; the heating relay is faulty; the drain is blocked.",
+   "f": "No safe step here: it needs a technician."
+  },
+  "LG|ثلاجة|dHF": {
+   "m": "A fault in the defrost circuit: the same as code dH (the defrost sensor temperature does not rise 5 degrees in the first 80 minutes).",
+   "k": "The defrost heater or the thermal fuse is open; the heating relay is faulty; the drain is blocked.",
+   "f": "No safe step here: it needs a technician."
+  },
+  "LG|ثلاجة|F1": {
+   "m": "F1 to F9 and Fr/Eh are a sensor-related group classified as error codes (the official page does not give the function of each individual code). Diagnosis: get the model number, then check the sensors and the harness as the service manual says. Do not attribute a function to a code that is not documented.",
+   "k": "",
+   "f": ""
+  },
+  "LG|ثلاجة|Er CO": {
+   "m": "A communication fault between the main board and the display.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "LG|ثلاجة|Er Od": {
+   "m": "The fridge shows this code when it senses a problem in its internal system: a damaged component, a control circuit, or a disconnected wire.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "LG|ثلاجة|Er Sd": {
+   "m": "The fridge shows this code when it senses a problem in its internal system: a damaged component, a control circuit, or a disconnected wire.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
   }
  }
 }
