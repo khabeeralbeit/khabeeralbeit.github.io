@@ -35,30 +35,11 @@
   function serviceFee(k) { return k <= 0 ? 0 : FEES[slabIndex(k)]; }
   function totalBill(k) { return energyCost(k) + serviceFee(k); }
 
-  /* ---------- الأجهزة ---------- */
+  /* ---------- الأجهزة (من catalog.js) ---------- */
   var V_METER = '7xR0dA_zxJY';
-  var APPLIANCES = [
-    { id: 'fridge', name: 'ثلاجة', watts: 150, hours: 8, note: 'الموتور بيشتغل حوالى 8 ساعات في اليوم. اكتب عدد الساعات الفعلية', video: 'ja7cf8dk3LY' },
-    { id: 'freezer', name: 'ديب فريزر', watts: 200, hours: 8, note: 'الموتور بيشتغل حوالى 8 ساعات في اليوم', video: 'g0XRfRnH07Y' },
-    { id: 'washer', name: 'غسالة ملابس أوتوماتيك', watts: 500, hours: 1, note: 'من غير تسخين المية. لو بتستخدم برنامج سخن، ارفع القدرة لـ 2000', video: 'M0T7Kl3pq-c' },
-    { id: 'topload', name: 'غسالة فوق أوتوماتيك', watts: 400, hours: 1, note: '', video: 'M0T7Kl3pq-c' },
-    { id: 'ac15', name: 'تكييف 1.5 حصان', watts: 1300, hours: 8, note: 'على وضع التبريد', video: 'ZzEe03YPSv4' },
-    { id: 'ac225', name: 'تكييف 2.25 حصان', watts: 1900, hours: 8, note: 'على وضع التبريد', video: 'ZzEe03YPSv4' },
-    { id: 'ac3', name: 'تكييف 3 حصان', watts: 2600, hours: 8, note: 'على وضع التبريد', video: 'ZzEe03YPSv4' },
-    { id: 'heater', name: 'سخان كهرباء', watts: 2000, hours: 2, note: 'ساعتين تشغيل فعلى في اليوم', video: '9qQ4rxfAEXY' },
-    { id: 'roomheater', name: 'دفاية كهربائية', watts: 2000, hours: 4, note: '', video: 'L5z_bQX7NLA' },
-    { id: 'microwave', name: 'ميكروويف', watts: 1200, hours: 0.3, note: 'حوالى 20 دقيقة في اليوم', video: 'XtbznYlPT3g' },
-    { id: 'oven', name: 'فرن كهربائي', watts: 2000, hours: 1, note: '', video: '8i9OoXyNkmE' },
-    { id: 'dishwasher', name: 'غسالة أطباق', watts: 1500, hours: 1, note: 'برنامج واحد في اليوم', video: '9M7wP52yskU' },
-    { id: 'iron', name: 'مكواة', watts: 1200, hours: 0.5, note: 'حوالى نص ساعة في اليوم', video: 'UbUdh9zl3Pg' },
-    { id: 'kettle', name: 'غلاية مية', watts: 1500, hours: 0.3, note: 'حوالى 20 دقيقة في اليوم', video: 'D3bA7KgmuDw' },
-    { id: 'dryer', name: 'مجفف ملابس', watts: 2500, hours: 1, note: '', video: '7eQSdyAigD0' },
-    { id: 'vacuum', name: 'مكنسة كهربائية', watts: 1200, hours: 0.5, note: '', video: 'MBj5O3tP3T4' },
-    { id: 'pump', name: 'موتور مياه', watts: 750, hours: 1, note: '', video: 'hn1VDTeAAYQ' },
-    { id: 'tv', name: 'تلفزيون', watts: 100, hours: 5, note: '', video: 'sLYsYKUPs8I' },
-    { id: 'fan', name: 'مروحة', watts: 60, hours: 8, note: '', video: 'JTJ-aY8Nu70' },
-    { id: 'lamps', name: 'لمبات ليد', watts: 10, hours: 6, note: 'القدرة بتاعة اللمبة الواحدة. ضيف عدد اللمبات اللي عندك', video: V_METER }
-  ];
+  var CATALOG = window.CATALOG || { items: [], categories: [] };
+  var APPLIANCES = CATALOG.items;
+
 
   function byId(id) {
     for (var i = 0; i < APPLIANCES.length; i++) if (APPLIANCES[i].id === id) return APPLIANCES[i];
@@ -85,10 +66,13 @@
         }
       }
     } catch (e) {}
-    return ['fridge', 'washer', 'tv', 'ac15'].map(function (id) {
-      var d = byId(id);
-      return { id: id, watts: d.watts, hours: d.hours };
-    });
+    var base = ['fridge_16ft', 'washer_8', 'tv_32', 'ac_1_5_c'];
+    var res = [];
+    for (var j = 0; j < base.length; j++) {
+      var dd = byId(base[j]);
+      if (dd) res.push({ id: dd.id, watts: dd.watts, hours: dd.hours });
+    }
+    return res;
   }
 
   function save() {
@@ -157,11 +141,14 @@
               'value="' + trim(it.watts) + '" data-i="' + i + '" data-f="watts" aria-label="قدرة الجهاز بالواط">' +
           '</div>' +
           (d.note ? '<div class="note">' + d.note + '</div>' : '') +
+          '<div class="eff" data-eff="' + i + '"></div>' +
           '<div class="acts">' +
             '<a class="play" href="https://www.youtube.com/watch?v=' + d.video +
               '" target="_blank" rel="noopener">شوف فيديو عن الجهاز</a>' +
+            '<button class="tipsbtn" data-tips="' + i + '">إزاي تقلّل الفاتورة</button>' +
             '<button class="del" data-del="' + i + '">امسح</button>' +
           '</div>' +
+          '<div class="tips" data-tipsbox="' + i + '" hidden></div>' +
         '</div>';
     }
     list.innerHTML = html;
@@ -193,6 +180,29 @@
       card.querySelector('.cost').textContent = money(share) + ' ج.م';
       card.querySelector('.kwh').textContent = fixed(k, 1) + ' ك.و.س في الشهر' +
         (bill > 0 ? ' • ' + Math.round(share * 100 / bill) + '% من الفاتورة' : '');
+
+      var rate = total > 0 ? bill / total : 0;
+      var effBox = card.querySelector('.eff');
+      var d2 = byId(items[j].id);
+      if (effBox) {
+        if (d2.eff && items[j].watts > d2.eff.watts) {
+          var saveM = (items[j].watts - d2.eff.watts) * items[j].hours * 30 / 1000 * rate;
+          effBox.textContent = 'لو غيّرته لـ' + d2.eff.name + ': توفير حوالى ' +
+            money(saveM) + ' ج.م في الشهر (' + money(saveM * 12) + ' ج.م في السنة)';
+        } else {
+          effBox.textContent = '';
+        }
+      }
+      var tipsBox = card.querySelector('.tips');
+      if (tipsBox && !tipsBox.hidden) {
+        var html = '';
+        for (var t = 0; t < d2.tips.length; t++) {
+          var sv = k * d2.tips[t].pct * rate;
+          html += '<div class="tip">' + d2.tips[t].text +
+            (sv > 0.05 ? ' <b>حوالى ' + money(sv) + ' ج.م في الشهر</b>' : '') + '</div>';
+        }
+        tipsBox.innerHTML = html;
+      }
     }
   }
 
@@ -209,6 +219,13 @@
   });
 
   document.addEventListener('click', function (e) {
+    var tipsBtn = e.target.closest ? e.target.closest('[data-tips]') : null;
+    if (tipsBtn) {
+      var ti = parseInt(tipsBtn.getAttribute('data-tips'), 10);
+      var box = document.querySelector('.tips[data-tipsbox="' + ti + '"]');
+      if (box) { box.hidden = !box.hidden; update(); }
+      return;
+    }
     var del = e.target.closest ? e.target.closest('[data-del]') : null;
     if (del) {
       var i = parseInt(del.getAttribute('data-del'), 10);
@@ -223,8 +240,13 @@
   function pickAppliance() {
     var html = '<div class="panel" role="dialog" aria-modal="true">' +
       '<div class="ptitle">ضيف جهاز</div>';
-    for (var i = 0; i < APPLIANCES.length; i++) {
-      html += '<button class="pick" data-add="' + APPLIANCES[i].id + '">' + APPLIANCES[i].name + '</button>';
+    for (var c = 0; c < CATALOG.categories.length; c++) {
+      html += '<div class="cathead">' + CATALOG.categories[c] + '</div>';
+      for (var i = 0; i < APPLIANCES.length; i++) {
+        if (APPLIANCES[i].cat !== CATALOG.categories[c]) continue;
+        html += '<button class="pick" data-add="' + APPLIANCES[i].id + '">' +
+          APPLIANCES[i].name + '<span class="pw">' + APPLIANCES[i].watts + ' واط</span></button>';
+      }
     }
     html += '<button class="close" data-close="1">إلغاء</button></div>';
     var ov = overlay(html, false);
