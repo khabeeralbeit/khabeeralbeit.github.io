@@ -5896,6 +5896,186 @@
    "m": "The oven RTD sensor circuit is open: the sensor circuit is cut.",
    "k": "",
    "f": ""
+  },
+  "Siemens|غسالة أطباق|E03": {
+   "m": "A fault in the dishwasher electronics: a technical error, or the programme was interrupted in the middle.",
+   "k": "A fault in the control board, or the programme was interrupted.",
+   "f": "The same step: restart it, and if the code returns, it needs service."
+  },
+  "Siemens|غسالة أطباق|E04": {
+   "m": "A fault in the dishwasher electronics: a technical error, or the programme was interrupted in the middle.",
+   "k": "A fault in the control board, or the programme was interrupted.",
+   "f": "The same step: restart it, and if the code returns, it needs service."
+  },
+  "Siemens|غسالة أطباق|E05": {
+   "m": "A fault in the dishwasher electronics: a technical error, or the programme was interrupted in the middle.",
+   "k": "A fault in the control board, or the programme was interrupted.",
+   "f": "The same step: restart it, and if the code returns, it needs service."
+  },
+  "Siemens|غسالة أطباق|E09": {
+   "m": "A fault in the heating system.",
+   "k": "The heater or the heating circuit has a fault.",
+   "f": "Call Siemens service and tell them the code that shows."
+  },
+  "Siemens|غسالة أطباق|E11": {
+   "m": "A fault in the heating system.",
+   "k": "The heater or the heating circuit has a fault.",
+   "f": "Call Siemens service and tell them the code that shows."
+  },
+  "Siemens|غسالة أطباق|E20": {
+   "m": "A fault in the rinse circuit: usually the circulation pump.",
+   "k": "The circulation pump or its circuit has a fault.",
+   "f": "Call Siemens service and tell them the code."
+  },
+  "Siemens|غسالة أطباق|E21": {
+   "m": "A fault in the rinse circuit: usually the circulation pump.",
+   "k": "The circulation pump or its circuit has a fault.",
+   "f": "Call Siemens service and tell them the code."
+  },
+  "Siemens|غسالة أطباق|E:01": {
+   "m": "An internal fault in the power board.",
+   "k": "The pump wiring is cut, the supply voltage is low or intermittent, or there is a fault in the pump control unit inside the board.",
+   "f": "Check the wires and plugs, check the voltage at the appliance socket and the rear connection terminal, and run the test programme. If E:01 returns, replace the power board."
+  },
+  "Siemens|غسالة أطباق|E:02": {
+   "m": "An internal fault in the power board: an earth leak in the heater circuit.",
+   "k": "An earth leak in the water heater or the zeolite heater, or a faulty heater relay.",
+   "f": "Replace the heater/heat pump, the zeolite heater, or the power board, depending on what the check finds."
+  },
+  "Siemens|غسالة أطباق|E:03": {
+   "m": "Overheating at the main connection point.",
+   "k": "The temperature monitoring found overheating at the mains input.",
+   "f": "Replace the power board and the mains cable."
+  },
+  "Siemens|غسالة أطباق|E:04": {
+   "m": "The appliance runs but does not heat.",
+   "k": "An earth leak in the zeolite heater or the water heater, or a faulty heater safety relay.",
+   "f": "Replace the zeolite heater or the heater/heat pump, and the power board."
+  },
+  "Siemens|غسالة أطباق|E:05": {
+   "m": "The water distributor runs continuously and the programme stops at draining.",
+   "k": "The triac that drives the water distributor motor is faulty on the power board.",
+   "f": "Replace the power board."
+  },
+  "Siemens|غسالة أطباق|E:06": {
+   "m": "A fault in the door hall sensor.",
+   "k": "The door sensor wire is cut, the power board is faulty, or the sensor itself is damaged.",
+   "f": "Check the wire and the plug and measure the voltage at the sensor, and if the voltage is good, replace the sensor."
+  },
+  "Siemens|غسالة أطباق|E:07": {
+   "m": "A heating fault: the zeolite system is not working.",
+   "k": "A blocked or damaged fan, an open zeolite fan circuit, or the wrong fan resistance.",
+   "f": "See whether the fan is blocked, check the wires and the plug, and measure the fan windings."
+  },
+  "Siemens|غسالة أطباق|E:08": {
+   "m": "The appliance runs without heating: the water level in the sump is low.",
+   "k": "The heat pump senses too little water in the sump (a leak from the heat exchanger valve, or tilted pots and pans).",
+   "f": "Check the heat exchanger valve and the pots and pans stacked inside the appliance."
+  },
+  "Siemens|غسالة أطباق|E:09": {
+   "m": "A heating fault.",
+   "k": "The heater circuit is open: the heater resistance, the supply wires, or a stuck safety relay on the power board.",
+   "f": "Measure the heater resistance, check the wires and plugs, and check the water hardness setting and the salt container."
+  },
+  "Siemens|غسالة أطباق|E:10": {
+   "m": "The zeolite system is not working.",
+   "k": "The zeolite heater circuit is open: the resistance or the supply wires are cut.",
+   "f": "Measure the zeolite heater resistance and check the wires."
+  },
+  "Siemens|غسالة أطباق|E:11": {
+   "m": "A heating fault: the temperature sensor reading is out of range.",
+   "k": "The NTC sensor resistance is outside the allowed range, or a wire or plug is cut.",
+   "f": "Measure the sensors and check the wires and plugs."
+  },
+  "Siemens|غسالة أطباق|E:12": {
+   "m": "A heating fault: the heating element is scaled up.",
+   "k": "Limescale deposits on the heating element.",
+   "f": "Clean and descale the appliance (spare part 00311506), and check the water hardness setting and the salt container."
+  },
+  "Siemens|غسالة أطباق|E:13": {
+   "m": "The heater water temperature is above 83 degrees.",
+   "k": "This is the appliance protecting itself, not a fault in it.",
+   "f": "Check the supply water temperature. There is no fault in the appliance."
+  },
+  "Siemens|غسالة أطباق|E:14": {
+   "m": "A filling fault: the appliance switched from pulsed filling to timed filling.",
+   "k": "No pulses from the flow sensor even though the heat pump senses water.",
+   "f": "Check the wires and plugs, test the flow sensor (reed switch), and see whether the sensor wheel turns."
+  },
+  "Siemens|غسالة أطباق|E:15": {
+   "m": "The programme stops and drains at intervals.",
+   "k": "The safety switch in the appliance base has tripped, which means there is water in the base.",
+   "f": "Look for water in the base, dry it and fix where it comes from, and if there is no water, check the wires and plugs."
+  },
+  "Siemens|غسالة أطباق|E:16": {
+   "m": "A filling fault: water is coming in without the inlet valve working.",
+   "k": "Flow sensor pulses arrive while the valve is not driven.",
+   "f": "Check the inlet valve and how it is driven."
+  },
+  "Siemens|غسالة أطباق|E:17": {
+   "m": "The water inflow rate is too high and the programme stops at draining.",
+   "k": "The flow regulator inside the inlet valve.",
+   "f": "Check the flow regulator in the inlet valve."
+  },
+  "Siemens|غسالة أطباق|E:18": {
+   "m": "No water is coming in, or the inflow rate is very low.",
+   "k": "The tap is closed, or the filter or hose is blocked or kinked.",
+   "f": "Open the tap and check the hose and the filter."
+  },
+  "Siemens|غسالة أطباق|E:19": {
+   "m": "A fault in the dosing system, or in the heat exchanger valve.",
+   "k": "The dispenser or the heat exchanger valve is damaged, or their wires are cut.",
+   "f": "Check the component itself and the wires."
+  },
+  "Siemens|غسالة أطباق|E:20": {
+   "m": "A fault in the circulation pump.",
+   "k": "The circulation pump circuit is open, or its winding resistance is wrong.",
+   "f": "Check the wires and plugs, and measure the winding resistance."
+  },
+  "Siemens|غسالة أطباق|E:21": {
+   "m": "The circulation pump has stopped.",
+   "k": "A foreign object has stopped the circulation pump.",
+   "f": "Take the pump out and clean out the foreign objects, and replace it if needed."
+  },
+  "Siemens|غسالة أطباق|E:22": {
+   "m": "A fault in the drain pump: water left in the sump.",
+   "k": "Dirty filters, or a non-return valve that is passing.",
+   "f": "Clean the filters and check the non-return valve."
+  },
+  "Siemens|غسالة أطباق|E:23": {
+   "m": "A fault in the drain pump: the pump circuit is open.",
+   "k": "A cut wire, or the wrong drain pump winding resistance.",
+   "f": "Check the wires and plugs, and measure the winding resistance."
+  },
+  "Siemens|غسالة أطباق|E:24": {
+   "m": "A fault in the drain pump: the appliance cannot drain.",
+   "k": "The non-return valve is passing, or the pump cover is missing or loose.",
+   "f": "Check the non-return valve and the drain line, and fit the pump cover."
+  },
+  "Siemens|غسالة أطباق|E:25": {
+   "m": "The drain pump is blocked.",
+   "k": "A foreign object in the pump, or the cover not closed.",
+   "f": "Clean the foreign objects out of the pump and fit the cover."
+  },
+  "Siemens|غسالة أطباق|E:26": {
+   "m": "A fault in the water distributor: it runs continuously.",
+   "k": "No pulses from the water distributor even though it is driven.",
+   "f": "Check the wires, measure the motor voltage, and test the distributor."
+  },
+  "Siemens|غسالة أطباق|E:27": {
+   "m": "The supply voltage is continuously low.",
+   "k": "The power reaching the appliance is low all the time.",
+   "f": "Check the power supply. There is no fault in the appliance."
+  },
+  "Siemens|غسالة أطباق|E:28": {
+   "m": "A fault in the water turbidity sensor (AquaSensor).",
+   "k": "The appliance does not recognise the sensor, or this model does not have it.",
+   "f": "Make sure the model has an AquaSensor."
+  },
+  "Siemens|غسالة أطباق|E:29": {
+   "m": "A voltage fault: the supply is low or high.",
+   "k": "Low voltage, or a dirty AquaSensor.",
+   "f": "Check the wires and clean the sensor. There is no fault in the appliance."
   }
  }
 }
