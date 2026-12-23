@@ -4866,6 +4866,176 @@
    "m": "A fault in the heat exchanger thermistor.",
    "k": "The thermistor wiring is faulty, the thermistor is damaged, or the outdoor board is damaged.",
    "f": "Technician job: there is no safe step for the user here; the code points to a component inside the unit."
+  },
+  "Daikin|تكييف|J8": {
+   "m": "A fault in the refrigerant circuit thermistor.",
+   "k": "The thermistor wiring is faulty, the liquid pipe thermistor is damaged, or the outdoor board is damaged.",
+   "f": "Technician job: there is no safe step for the user here; the code points to a component inside the unit."
+  },
+  "Daikin|تكييف|AF": {
+   "m": "A fault in the humidifier unit.",
+   "k": "A fault in the unit board or the power circuit; unstable power supply; a damaged component on the board.",
+   "f": "Switch off at the breaker for two full minutes, put it back and switch on. If it returns, try once more only, then record the code."
+  },
+  "Daikin|تكييف|AH": {
+   "m": "A fault in the air purifier unit (the electronic filter).",
+   "k": "A damaged board or coil; unstable voltage; interference.",
+   "f": "Technician job: there is no safe step for the user here; the code points to a component inside the unit."
+  },
+  "Daikin|تكييف|AJ": {
+   "m": "An error in the indoor unit capacity setting.",
+   "k": "A wrong setting or installation; the wrong combination; the connections.",
+   "f": "Switch off at the breaker, record the code and the model, do not change any settings yourself, and call the technician."
+  },
+  "Daikin|تكييف|CJ": {
+   "m": "A fault in the remote/thermostat temperature sensor.",
+   "k": "The sensor plug is loose or damp; a cut or shorted wire; the sensor is damaged.",
+   "f": "Technician job: there is no safe step for the user here; the code points to a component inside the unit."
+  },
+  "Daikin|تكييف|H7": {
+   "m": "A fault in the outdoor unit fan motor signal.",
+   "k": "An abnormal signal from the motor, an open or short in its wires or plug, or a damaged inverter board.",
+   "f": "Switch off at the breaker, turn the fan by hand, clean around it, switch on and see whether it turns."
+  },
+  "Daikin|تكييف|J1": {
+   "m": "A fault in the pressure sensor.",
+   "k": "The sensor plug is faulty, the sensor is damaged, or the outdoor unit board is damaged.",
+   "f": "Switch the unit off at the breaker, check the sensor plug, look at the wire, switch on and see the code."
+  },
+  "Daikin|تكييف|J2": {
+   "m": "A fault in the compressor current sensor.",
+   "k": "The sensor is damaged, the compressor is damaged, or the outdoor unit board is damaged.",
+   "f": "Technician job: there is no safe step for the user here; the code points to a component inside the unit."
+  },
+  "Daikin|تكييف|J5": {
+   "m": "A fault in the suction pipe thermistor.",
+   "k": "Faulty wiring, a damaged thermistor, or a damaged outdoor board.",
+   "f": "Switch the unit off at the breaker, check the sensor plug, look at the wire, switch on and see the code."
+  },
+  "Daikin|تكييف|J7": {
+   "m": "A fault in the refrigerant circuit thermistor.",
+   "k": "The thermistor wiring is faulty, the liquid pipe thermistor is damaged, or the outdoor board is damaged.",
+   "f": "Switch the unit off at the breaker, check the visible sensor plug and clean any moisture off it, switch on and see whether the code returns, and photograph the code."
+  },
+  "Daikin|تكييف|J9": {
+   "m": "A fault in the refrigerant circuit thermistor.",
+   "k": "The thermistor wiring is faulty, the gas pipe thermistor is damaged, or the outdoor board is damaged.",
+   "f": "Technician job: there is no safe step for the user here; the code points to a component inside the unit."
+  },
+  "Daikin|تكييف|JA": {
+   "m": "A fault in the high pressure sensor.",
+   "k": "The sensor plug is loose or damp; a cut or shorted wire; the sensor is damaged.",
+   "f": "Switch the unit off at the breaker, check the sensor plug, look at the wire, switch on and see the code."
+  },
+  "Daikin|تكييف|JC": {
+   "m": "A fault in the low pressure sensor.",
+   "k": "The sensor plug is loose or damp; a cut or shorted wire; the sensor is damaged.",
+   "f": "Switch the unit off at the breaker, check the sensor plug, look at the wire, switch on and see the code."
+  },
+  "Daikin|تكييف|PJ": {
+   "m": "The wrong combination of inverter and fan drive.",
+   "k": "A wrong capacity or address setting; an incompatible combination of units; wrong central control settings.",
+   "f": "Switch off at the breaker for a minute, record the unit models from the label, photograph the code, and call a technician or the agent."
+  },
+  "Daikin|تكييف|U3": {
+   "m": "The test run was not carried out, or a communication error.",
+   "k": "A wrong setting or installation; the wrong combination; the connections.",
+   "f": "Technician job: there is no safe step for the user here; the code points to a component inside the unit."
+  },
+  "Daikin|تكييف|U6": {
+   "m": "A communication fault between the indoor units.",
+   "k": "Wrong wiring, an outside factor such as interference, or a damaged indoor board.",
+   "f": "Switch off at the breaker for a minute, check the communication wire, make sure the plug is seated, switch on and see the code."
+  },
+  "Daikin|تكييف|AA": {
+   "m": "The heater is overheating.",
+   "k": "A dirty or blocked heat exchanger; the unit airflow is blocked; too much or too little refrigerant charge; a fault in the protection switch itself.",
+   "f": "Switch the unit off at the breaker, clean the filters and the condenser from the outside, make sure the airflow of both units is not blocked, switch on and watch."
+  },
+  "Daikin|تكييف|AC": {
+   "m": "It stopped because the water level dropped.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "Daikin|تكييف|AE": {
+   "m": "Low water level, or no water supply.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "Daikin|تكييف|CF": {
+   "m": "A fault in the high pressure switch.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "Daikin|تكييف|EC": {
+   "m": "A fault in the inlet water temperature sensor.",
+   "k": "The sensor plug is loose or damp; the sensor wire is cut or shorted; the sensor itself is damaged; a fault in the unit board.",
+   "f": "Switch the unit off at the breaker, check the visible sensor plug and clean any moisture off it, switch on and see whether the code returns, and photograph the code."
+  },
+  "Daikin|تكييف|EF": {
+   "m": "A fault in the heat storage unit.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "Daikin|تكييف|EH": {
+   "m": "A fault in the cooling water pump.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "Daikin|تكييف|EJ": {
+   "m": "An optional protection device has tripped.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "Daikin|تكييف|F4": {
+   "m": "Water alarm: a leak sensor, or water where it should not be.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "Daikin|تكييف|FA": {
+   "m": "Abnormal high pressure: the high pressure switch has tripped.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "Daikin|تكييف|FC": {
+   "m": "Abnormal high pressure: the high pressure switch has tripped.",
+   "k": "A dirty or blocked heat exchanger; the unit airflow is blocked; too much or too little refrigerant charge; a fault in the protection switch itself.",
+   "f": "Switch the unit off at the breaker, clean the filters and the condenser from the outside, make sure the airflow of both units is not blocked, switch on and watch."
+  },
+  "Daikin|تكييف|FE": {
+   "m": "Abnormal oil pressure.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "Daikin|تكييف|FF": {
+   "m": "Abnormal oil level, or low oil.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "Daikin|تكييف|FH": {
+   "m": "The refrigerant oil is too hot.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "Daikin|تكييف|FJ": {
+   "m": "The motor exhaust is too hot.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "Daikin|تكييف|H1": {
+   "m": "A fault in the room temperature sensor, or the humidifier damper.",
+   "k": "The sensor plug is loose or damp; the sensor wire is cut or shorted; the sensor itself is damaged; a fault in the unit board.",
+   "f": "Technician job: there is no safe step for the user here; the code points to a component inside the unit."
+  },
+  "Daikin|تكييف|H2": {
+   "m": "A fault in the power supply sensor.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "Daikin|تكييف|H5": {
+   "m": "A fault in the compressor protection thermistor.",
+   "k": "The sensor plug is loose or damp; the sensor wire is cut or shorted; the sensor itself is damaged; a fault in the unit board.",
+   "f": "Technician job: there is no safe step for the user here; the code points to a component inside the unit."
   }
  }
 }
