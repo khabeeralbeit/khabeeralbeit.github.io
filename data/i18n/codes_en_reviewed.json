@@ -3836,6 +3836,76 @@
   },
   "Samsung|غسالة ملابس|OF": {
    "m": "Continuous water supply because level detection failed."
+  },
+  "LG|غسالة ملابس|Ed": {
+   "m": "Automatic dosing system fault (Easy Dispense).",
+   "k": "A fault in the automatic dosing system.",
+   "f": "Check that the detergent and softener tanks are full and fitted properly. If it stays, it needs service."
+  },
+  "LG|غسالة ملابس|OP": {
+   "m": "Automatic dosing system fault (Easy Dispense).",
+   "k": "A fault in the automatic dosing system.",
+   "f": "Check that the detergent and softener tanks are full and fitted properly. If it stays, it needs service."
+  },
+  "LG|غسالة ملابس|E03": {
+   "m": "The washer cannot drain the water. The same fault shows on LG screens as: OE / E03 / E21.",
+   "k": "A kinked or blocked drain hose, or a blocked drain filter.",
+   "f": "Straighten the hose and clean the drain pump filter. If the water still stands, it needs service."
+  },
+  "LG|غسالة ملابس|E21": {
+   "m": "The washer cannot drain the water. The same fault shows on LG screens as: OE / E03 / E21.",
+   "k": "A kinked or blocked drain hose, or a blocked drain filter.",
+   "f": "Straighten the hose and clean the drain pump filter. If the water still stands, it needs service."
+  },
+  "LG|غسالة ملابس|E02": {
+   "m": "Not enough water is coming in. The same fault shows on LG screens as: IE / E02 / E10.",
+   "k": "The tap is not fully open, the inlet hose is kinked, the inlet filter is blocked, or the water pressure is low.",
+   "f": "Open the tap fully, straighten the hose, remove and clean the inlet filter, and check the water pressure. If it stays, it needs service."
+  },
+  "LG|غسالة ملابس|E10": {
+   "m": "Not enough water is coming in. The same fault shows on LG screens as: IE / E02 / E10.",
+   "k": "The tap is not fully open, the inlet hose is kinked, the inlet filter is blocked, or the water pressure is low.",
+   "f": "Open the tap fully, straighten the hose, remove and clean the inlet filter, and check the water pressure. If it stays, it needs service."
+  },
+  "LG|غسالة ملابس|E01": {
+   "m": "The washer cannot lock its door. The same fault shows on LG screens as: DE / E01 / E30.",
+   "k": "The door is not fully closed, the door is misaligned, or the door latch is faulty.",
+   "f": "Switch the washer off, hold Start/Pause for five seconds, push the door in firmly, then pick a cycle and start. Do not pack the drum so full that it pushes the door. If it stays, it needs service."
+  },
+  "LG|غسالة ملابس|E30": {
+   "m": "The washer cannot lock its door. The same fault shows on LG screens as: DE / E01 / E30.",
+   "k": "The door is not fully closed, the door is misaligned, or the door latch is faulty.",
+   "f": "Switch the washer off, hold Start/Pause for five seconds, push the door in firmly, then pick a cycle and start. Do not pack the drum so full that it pushes the door. If it stays, it needs service."
+  },
+  "LG|غسالة ملابس|E04": {
+   "m": "Overflow: too much water inside the washer. The same fault shows on LG screens as: FE / E04 / E12.",
+   "k": "The inlet valve, or the water level reading.",
+   "f": "Check the inlet valve and the water level."
+  },
+  "LG|غسالة ملابس|E12": {
+   "m": "Overflow: too much water inside the washer. The same fault shows on LG screens as: FE / E04 / E12.",
+   "k": "The inlet valve, or the water level reading.",
+   "f": "Check the inlet valve and the water level."
+  },
+  "LG|غسالة ملابس|TE": {
+   "m": "The temperature sensor has a problem.",
+   "k": "The sensor wire; the board.",
+   "f": "Switch the machine off at the breaker, check that the sensor connector is seated properly, and look at the wire around the connector: cut, stripped, or touching something hot. Restore the power, run it, and see whether the code returns."
+  },
+  "LG|غسالة ملابس|tE": {
+   "m": "The temperature sensor has a problem.",
+   "k": "The sensor wire; the board.",
+   "f": "Switch the machine off at the breaker, check that the sensor connector is seated properly, and look at the wire around the connector: cut, stripped, or touching something hot. Restore the power, run it, and see whether the code returns."
+  },
+  "LG|غسالة ملابس|OE": {
+   "m": "The washer cannot drain the water.",
+   "k": "A kinked or blocked drain hose, or a blocked drain filter.",
+   "f": "Straighten the hose and clean the drain pump filter. If the water still stands, it needs service."
+  },
+  "LG|غسالة ملابس|IE": {
+   "m": "Not enough water is coming in.",
+   "k": "The tap is not fully open, the inlet hose is kinked, the inlet filter is blocked, or the water pressure is low.",
+   "f": "Open the tap fully, straighten the hose, remove and clean the inlet filter, and check the water pressure. If it stays, it needs service."
   }
  }
 }
