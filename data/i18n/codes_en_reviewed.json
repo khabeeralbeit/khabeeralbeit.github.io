@@ -3570,6 +3570,86 @@
    "m": "Temperature sensor fault.",
    "k": "The water temperature sensor or its harness.",
    "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|SDC": {
+   "m": "Detergent drawer fault: the drawer is not fully closed.",
+   "k": "The drawer is left partly open.",
+   "f": "Push the detergent drawer all the way in; it clicks when it is fully closed."
+  },
+  "Samsung|غسالة ملابس|5DC": {
+   "m": "Detergent drawer fault: the drawer is not fully closed.",
+   "k": "The drawer is left partly open.",
+   "f": "Push the detergent drawer all the way in; it clicks when it is fully closed."
+  },
+  "Samsung|غسالة ملابس|ddC": {
+   "m": "Add Door fault: the small add door is not closed and latched.",
+   "k": "Laundry trapped in the add door, the latch not seated, or a faulty latch.",
+   "f": "Check the add door latch, remove anything trapped and close it properly. If it cannot be set, or something is broken, it needs service."
+  },
+  "Samsung|غسالة ملابس|dC3": {
+   "m": "Add Door fault: the small add door is not closed and latched.",
+   "k": "Laundry trapped in the add door, the latch not seated, or a faulty latch.",
+   "f": "Check the add door latch, remove anything trapped and close it properly. If it cannot be set, or something is broken, it needs service."
+  },
+  "Samsung|غسالة ملابس|Cb": {
+   "m": "Calibration mode: the washer is recalibrating the weight sensor that sets the water amount for each cycle. The drum turns left and right for one to three minutes and stops by itself.",
+   "k": "Calibration was started, usually after installation.",
+   "f": "Let it finish with the drum empty. If there is laundry inside, take it out and run the calibration again with the drum empty."
+  },
+  "Samsung|غسالة ملابس|C6": {
+   "m": "Calibration mode: the washer is recalibrating the weight sensor that sets the water amount for each cycle. The drum turns left and right for one to three minutes and stops by itself.",
+   "k": "Calibration was started, usually after installation.",
+   "f": "Let it finish with the drum empty. If there is laundry inside, take it out and run the calibration again with the drum empty."
+  },
+  "Samsung|غسالة ملابس|3C": {
+   "m": "Motor fault.",
+   "k": "A fault in the motor or the motor driver.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|1 3C": {
+   "m": "Motor fault.",
+   "k": "A fault in the motor or the motor driver.",
+   "f": "Switch off for 2-3 minutes, power on and start the cycle. If the code stays, it needs service."
+  },
+  "Samsung|غسالة ملابس|PC": {
+   "m": "Clutch position fault.",
+   "k": "A fault in the clutch or the clutch motor.",
+   "f": "Needs service."
+  },
+  "Samsung|غسالة ملابس|PE": {
+   "m": "Clutch position fault.",
+   "k": "A fault in the clutch or the clutch motor.",
+   "f": "Needs service."
+  },
+  "Samsung|غسالة ملابس|PC1": {
+   "m": "Clutch hall signal fault.",
+   "k": "A fault in the clutch position sensor.",
+   "f": "Needs service."
+  },
+  "Samsung|غسالة ملابس|PE1": {
+   "m": "Clutch hall signal fault.",
+   "k": "A fault in the clutch position sensor.",
+   "f": "Needs service."
+  },
+  "Samsung|غسالة ملابس|Sr": {
+   "m": "System relay fault.",
+   "k": "The power relay on the board.",
+   "f": "Needs service."
+  },
+  "Samsung|غسالة ملابس|5r": {
+   "m": "System relay fault.",
+   "k": "The power relay on the board.",
+   "f": "Needs service."
+  },
+  "Samsung|غسالة ملابس|bE": {
+   "m": "Motor speed sensor fault.",
+   "k": "The motor speed sensor or its harness.",
+   "f": "Needs service."
+  },
+  "Samsung|غسالة ملابس|6E": {
+   "m": "Motor speed sensor fault.",
+   "k": "The motor speed sensor or its harness.",
+   "f": "Needs service."
   }
  }
 }
