@@ -6431,6 +6431,176 @@
    "m": "A problem with the wash motor.",
    "k": "The motor or the board.",
    "f": "Check the motor and its wiring."
+  },
+  "Electrolux|غسالة أطباق|i59": {
+   "m": "The motor current reading (ADC) has a fault.",
+   "k": "The board or the sensor.",
+   "f": "Check the board."
+  },
+  "Electrolux|غسالة أطباق|i5B": {
+   "m": "The motor current reading or the drain pump current reading does not make sense.",
+   "k": "The motor or the board.",
+   "f": "Check the circuit."
+  },
+  "Electrolux|غسالة أطباق|i5C": {
+   "m": "The drain pump motor is drawing abnormally high current.",
+   "k": "The pump or the board.",
+   "f": "Check the pump."
+  },
+  "Electrolux|غسالة أطباق|i5D": {
+   "m": "The drain pump motor has drawn high current.",
+   "k": "The pump.",
+   "f": "Check the pump."
+  },
+  "Electrolux|غسالة أطباق|i5E": {
+   "m": "The drain pump is not turning: the rotor is locked.",
+   "k": "The pump is blocked or faulty.",
+   "f": "Check the pump."
+  },
+  "Electrolux|غسالة أطباق|i5F": {
+   "m": "A fault in the drain pump motor plug connection.",
+   "k": "The plug or the wire.",
+   "f": "Check the plug."
+  },
+  "Electrolux|غسالة أطباق|i62": {
+   "m": "The heater relay is stuck.",
+   "k": "The board.",
+   "f": "Replace the relay or the board."
+  },
+  "Electrolux|غسالة أطباق|i63": {
+   "m": "A fault in heating system 1.",
+   "k": "The heater or the board.",
+   "f": "Check the heating system."
+  },
+  "Electrolux|غسالة أطباق|i64": {
+   "m": "The heater can be restored.",
+   "k": "The heater.",
+   "f": "Check the heater."
+  },
+  "Electrolux|غسالة أطباق|i65": {
+   "m": "The heater is open.",
+   "k": "The heater.",
+   "f": "Replace the heater."
+  },
+  "Electrolux|غسالة أطباق|i66": {
+   "m": "A fault in heating system 2.",
+   "k": "The heater or the board.",
+   "f": "Check the heating system."
+  },
+  "Electrolux|غسالة أطباق|i67": {
+   "m": "A fault in heating system 3.",
+   "k": "The heater or the board.",
+   "f": "Check the heating system."
+  },
+  "Electrolux|غسالة أطباق|i69": {
+   "m": "The water temperature is too high.",
+   "k": "The thermistor or the heater.",
+   "f": "Check the sensor."
+  },
+  "Electrolux|غسالة أطباق|i6A": {
+   "m": "The reading of the thermistor on the heater is out of range.",
+   "k": "The thermistor.",
+   "f": "Replace the thermistor."
+  },
+  "Electrolux|غسالة أطباق|i6B": {
+   "m": "The heating time finished without the temperature being reached.",
+   "k": "The heater or the sensor.",
+   "f": "Check the heater."
+  },
+  "Electrolux|غسالة أطباق|i6C": {
+   "m": "The heat exchange efficiency is low.",
+   "k": "The heater or the cycle.",
+   "f": "Check the heater and the cycle."
+  },
+  "Electrolux|غسالة أطباق|i80": {
+   "m": "A fault in the automatic door opening.",
+   "k": "The motor or the sensor.",
+   "f": "Check the door opening unit."
+  },
+  "Electrolux|غسالة أطباق|i81": {
+   "m": "A warning from the automatic door opening.",
+   "k": "The door opening unit.",
+   "f": "Check the unit."
+  },
+  "Electrolux|غسالة أطباق|i82": {
+   "m": "A warning from the water reuse valve.",
+   "k": "The valve.",
+   "f": "Check the valve."
+  },
+  "Electrolux|غسالة أطباق|i90": {
+   "m": "A problem with the machine configuration.",
+   "k": "The board or the settings.",
+   "f": "Re-enter the settings."
+  },
+  "Electrolux|غسالة أطباق|i93": {
+   "m": "A checksum error in UIDATA.",
+   "k": "The board.",
+   "f": "Replace or reprogram the board."
+  },
+  "Electrolux|غسالة أطباق|i94": {
+   "m": "The UIDATA version is not compatible.",
+   "k": "The board.",
+   "f": "Check the software version."
+  },
+  "Electrolux|غسالة أطباق|i95": {
+   "m": "The UIDATA checksum does not match.",
+   "k": "The board.",
+   "f": "Check the software."
+  },
+  "Electrolux|غسالة أطباق|iB1": {
+   "m": "The turbidity sensor has lost communication: the sensor is faulty or the connection is cut.",
+   "k": "The sensor.",
+   "f": "Check the sensor."
+  },
+  "Electrolux|غسالة أطباق|iB2": {
+   "m": "Turbidity sensor calibration failed: the signal is weak.",
+   "k": "The sensor.",
+   "f": "Recalibrate it."
+  },
+  "Electrolux|غسالة أطباق|iB3": {
+   "m": "Turbidity sensor calibration failed: the reading is out of range.",
+   "k": "The sensor.",
+   "f": "Recalibrate it."
+  },
+  "Electrolux|غسالة أطباق|iB4": {
+   "m": "Turbidity sensor calibration failed: the signal is noisy.",
+   "k": "The sensor.",
+   "f": "Recalibrate it."
+  },
+  "Electrolux|غسالة أطباق|i51 - i59": {
+   "m": "A fault in the wash pump or the drain pump.",
+   "k": "The pump itself.",
+   "f": "Switch the dishwasher off and on again; if the code returns, call the service."
+  },
+  "Electrolux|غسالة أطباق|i5A - i5F": {
+   "m": "A fault in the wash pump or the drain pump.",
+   "k": "The pump itself.",
+   "f": "Switch the dishwasher off and on again; if the code returns, call the service."
+  },
+  "Electrolux|غسالة أطباق|HO": {
+   "m": "The appliance may be in the water heating stage and this is not a fault code.",
+   "k": "",
+   "f": "Go back to the model's manual and do not replace any part just because this code shows."
+  },
+  "Electrolux|غسالة أطباق|I10-I11": {
+   "m": "The dishwasher is not taking in water.",
+   "k": "",
+   "f": ""
+  },
+  "Electrolux|غسالة أطباق|I51-I59-I5A-I5F": {
+   "m": "A fault in the wash pump or the drain pump.",
+   "k": "",
+   "f": ""
+  },
+  "Electrolux|غسالة أطباق|I61-I69": {
+   "m": "The water temperature inside the dishwasher is high, or the temperature sensor is faulty.",
+   "k": "",
+   "f": ""
+  },
+  "Electrolux|غسالة أطباق|IC0-IC3": {
+   "m": "A technical fault in the appliance.",
+   "k": "",
+   "f": ""
   }
  }
 }
