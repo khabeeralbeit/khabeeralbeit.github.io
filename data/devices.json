@@ -37409,7 +37409,8 @@
 "url": "https://cdn.cloud.grohe.com/tpi/1000/1300/1370/1375/1375851/original/1375851.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "MX-01"
+"code": "MX-01",
+"hazard": "water"
 },
 {
 "id": "0d02f05db2",
@@ -37428,7 +37429,8 @@
 "url": "https://cdn.cloud.grohe.com/tpi/1000/1300/1370/1375/1375851/original/1375851.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "MX-02"
+"code": "MX-02",
+"hazard": "water"
 },
 {
 "id": "c983f30263",
@@ -37447,7 +37449,8 @@
 "url": "https://cdn.cloud.grohe.com/tpi/1000/1300/1370/1375/1375851/original/1375851.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "MX-03"
+"code": "MX-03",
+"hazard": "water"
 },
 {
 "id": "28530dc6b6",
@@ -37466,7 +37469,8 @@
 "url": "https://cdn.cloud.grohe.com/tpi/1000/1300/1370/1375/1375851/original/1375851.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "MX-04"
+"code": "MX-04",
+"hazard": "water"
 },
 {
 "id": "b5a964f60b",
@@ -37484,7 +37488,8 @@
 "url": "https://cdn.cloud.grohe.com/tpi/1000/1300/1370/1375/1375851/original/1375851.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "MX-05"
+"code": "MX-05",
+"hazard": "water"
 },
 {
 "id": "efb478ce01",
@@ -37504,7 +37509,8 @@
 "url": "https://cdn.cloud.grohe.com/tpi/1000/1300/1370/1375/1375851/original/1375851.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "MX-06"
+"code": "MX-06",
+"hazard": "water"
 },
 {
 "id": "d9ab4da473",
@@ -37522,7 +37528,8 @@
 "url": "https://cdn.cloud.grohe.com/tpi/1000/1300/1370/1375/1375851/original/1375851.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "MX-07"
+"code": "MX-07",
+"hazard": "water"
 },
 {
 "id": "b355053571",
@@ -37542,7 +37549,8 @@
 "url": "https://cdn.cloud.grohe.com/tpi/1000/1300/1370/1375/1375851/original/1375851.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "MX-08"
+"code": "MX-08",
+"hazard": "water"
 },
 {
 "id": "574282d239",
@@ -37561,7 +37569,8 @@
 "url": "https://cdn.cloud.grohe.com/tpi/1000/1300/1370/1375/1375851/original/1375851.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "MX-09"
+"code": "MX-09",
+"hazard": "water"
 },
 {
 "id": "a6423d1ef7",
@@ -37580,7 +37589,8 @@
 "url": "https://cdn.cloud.grohe.com/tpi/1000/1300/1370/1375/1375851/original/1375851.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "MX-10"
+"code": "MX-10",
+"hazard": "water"
 },
 {
 "id": "5b5e81d433",
@@ -37599,7 +37609,8 @@
 "url": "https://www.geberitnorthamerica.com/_assets/local-media/instructions/966-798-00-0-sinktrap-install.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "TR-01"
+"code": "TR-01",
+"hazard": "water"
 },
 {
 "id": "ec19378720",
@@ -37618,7 +37629,8 @@
 "url": "https://www.geberitnorthamerica.com/_assets/local-media/instructions/966-798-00-0-sinktrap-install.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "TR-02"
+"code": "TR-02",
+"hazard": "water"
 },
 {
 "id": "d63a3f1b4b",
@@ -37636,7 +37648,8 @@
 "url": "https://www.geberit.co.uk/bathroom-products/inspiration/tips-tricks/clean-the-trap/",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "TR-03"
+"code": "TR-03",
+"hazard": "water"
 },
 {
 "id": "67a29efb53",
@@ -37654,7 +37667,8 @@
 "url": "https://www.geberit.co.uk/bathroom-products/inspiration/tips-tricks/clean-the-trap/",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "TR-04"
+"code": "TR-04",
+"hazard": "water"
 },
 {
 "id": "7072bc3f99",
@@ -37673,7 +37687,8 @@
 "url": "https://www.geberit.co.uk/bathroom-products/inspiration/tips-tricks/clean-the-trap/",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "TR-05"
+"code": "TR-05",
+"hazard": "water"
 },
 {
 "id": "97ab18a1bb",
@@ -37692,7 +37707,8 @@
 "url": "https://www.rovanco.com/sites/default/files/downloads/INS-UPP_Uponor%20ProPEX%20Connections.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "BP-01"
+"code": "BP-01",
+"hazard": "water"
 },
 {
 "id": "44976f4c30",
@@ -37711,7 +37727,8 @@
 "url": "https://www.rovanco.com/sites/default/files/downloads/INS-UPP_Uponor%20ProPEX%20Connections.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "BP-02"
+"code": "BP-02",
+"hazard": "water"
 },
 {
 "id": "05a6fb136f",
@@ -37729,7 +37746,8 @@
 "url": "https://www.rovanco.com/sites/default/files/downloads/INS-UPP_Uponor%20ProPEX%20Connections.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "BP-03"
+"code": "BP-03",
+"hazard": "water"
 },
 {
 "id": "d2f9e5e875",
@@ -37748,7 +37766,8 @@
 "url": "https://www.rovanco.com/sites/default/files/downloads/INS-UPP_Uponor%20ProPEX%20Connections.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "BP-04"
+"code": "BP-04",
+"hazard": "water"
 },
 {
 "id": "c92dbca7e0",
@@ -37767,7 +37786,8 @@
 "url": "https://www.rovanco.com/sites/default/files/downloads/INS-UPP_Uponor%20ProPEX%20Connections.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "BP-05"
+"code": "BP-05",
+"hazard": "water"
 },
 {
 "id": "0fabc5ef61",
@@ -37786,7 +37806,8 @@
 "url": "https://www.rovanco.com/sites/default/files/downloads/INS-UPP_Uponor%20ProPEX%20Connections.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "BP-06"
+"code": "BP-06",
+"hazard": "water"
 },
 {
 "id": "268cc9bf37",
@@ -37804,7 +37825,8 @@
 "url": "https://www.rovanco.com/sites/default/files/downloads/INS-UPP_Uponor%20ProPEX%20Connections.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "BP-07"
+"code": "BP-07",
+"hazard": "water"
 },
 {
 "id": "7768fb5b33",
@@ -37823,7 +37845,8 @@
 "url": "https://www.rovanco.com/sites/default/files/downloads/INS-UPP_Uponor%20ProPEX%20Connections.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "BP-08"
+"code": "BP-08",
+"hazard": "water"
 },
 {
 "id": "d20b0f20c5",
@@ -37842,7 +37865,8 @@
 "url": "https://www.anjou-connectique.com/media/wysiwyg/UseRecommendationsENG2022.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "VL-01"
+"code": "VL-01",
+"hazard": "water"
 },
 {
 "id": "ecbf244090",
@@ -37861,7 +37885,8 @@
 "url": "https://cdn.cloud.grohe.com/tpi/2000/2200/2260/2268/2268062/original/2268062.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "MX-11"
+"code": "MX-11",
+"hazard": "water"
 },
 {
 "id": "9a0f21a5b0",
@@ -37880,7 +37905,8 @@
 "url": "https://cdn.cloud.grohe.com/tpi/2000/2200/2260/2268/2268062/original/2268062.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "MX-13"
+"code": "MX-13",
+"hazard": "water"
 },
 {
 "id": "6c2ad2e531",
@@ -37899,7 +37925,8 @@
 "url": "https://www.rovanco.com/sites/default/files/downloads/INS-UPP_Uponor%20ProPEX%20Connections.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "BP-09"
+"code": "BP-09",
+"hazard": "water"
 },
 {
 "id": "080bbb3115",
@@ -37917,7 +37944,8 @@
 "url": "https://www.anjou-connectique.com/media/wysiwyg/UseRecommendationsENG2022.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "VL-02"
+"code": "VL-02",
+"hazard": "water"
 },
 {
 "id": "2388699816",
@@ -37937,7 +37965,8 @@
 "url": "https://www.worcester-bosch.co.uk/heating-advice/boiler-pressure",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "HB-01"
+"code": "HB-01",
+"hazard": "water"
 },
 {
 "id": "f2662d1b9c",
@@ -37958,7 +37987,8 @@
 "url": "https://www.worcester-bosch.co.uk/heating-advice/boiler-pressure",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "HB-02"
+"code": "HB-02",
+"hazard": "water"
 },
 {
 "id": "f9c9b8c07b",
@@ -37978,7 +38008,8 @@
 "url": "https://www.worcester-bosch.co.uk/heating-advice/boiler-pressure",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "HB-03"
+"code": "HB-03",
+"hazard": "water"
 },
 {
 "id": "4d9b126a8b",
@@ -37996,7 +38027,8 @@
 "url": "https://www.worcester-bosch.co.uk/heating-advice/boiler-pressure",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "HB-04"
+"code": "HB-04",
+"hazard": "water"
 },
 {
 "id": "7ad986e8d2",
@@ -38015,7 +38047,8 @@
 "url": "https://www.vaillant.com/en/advice/help-center/how-to-bleed-a-radiator/",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "HB-07"
+"code": "HB-07",
+"hazard": "water"
 },
 {
 "id": "e15cfb2bd3",
@@ -38037,7 +38070,8 @@
 "url": "https://www.vaillant.com/en/advice/help-center/how-to-bleed-a-radiator/",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "HB-08"
+"code": "HB-08",
+"hazard": "water"
 },
 {
 "id": "79f9067296",
@@ -38056,7 +38090,8 @@
 "url": "https://www.vaillant.com/en/advice/help-center/how-to-bleed-a-radiator/",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "HB-09"
+"code": "HB-09",
+"hazard": "water"
 },
 {
 "id": "e33bef7ce2",
@@ -38075,7 +38110,8 @@
 "url": "https://www.stelrad.com/news-events/blog/how-to-fix-a-stuck-radiator-valve/",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "HB-10"
+"code": "HB-10",
+"hazard": "water"
 },
 {
 "id": "093794ead0",
@@ -38097,7 +38133,8 @@
 "url": "https://www.stelrad.com/news-events/blog/how-to-fix-a-stuck-radiator-valve/",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "HB-11"
+"code": "HB-11",
+"hazard": "water"
 },
 {
 "id": "590d1e7b37",
@@ -38116,7 +38153,8 @@
 "url": "https://www.stelrad.com/news-events/blog/how-to-fix-a-stuck-radiator-valve/",
 "level": "1 - وثيقة معتمدة",
 "who": "فني غاز",
-"code": "HB-12"
+"code": "HB-12",
+"hazard": "water"
 },
 {
 "id": "0f91893887",
@@ -38135,7 +38173,8 @@
 "url": "https://havells.com/media/wysiwyg/Manuals/Instanio_Prime_6L_IM_Black_Color.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "GY-03"
+"code": "GY-03",
+"hazard": "electric"
 },
 {
 "id": "97b7c44b27",
@@ -38153,7 +38192,8 @@
 "url": "https://havells.com/media/wysiwyg/Manuals/Instanio_Prime_6L_IM_Black_Color.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "GY-05"
+"code": "GY-05",
+"hazard": "electric"
 },
 {
 "id": "bc19a1d724",
@@ -38173,7 +38213,8 @@
 "url": "https://havells.com/media/wysiwyg/Manuals/Instanio_Prime_6L_IM_Black_Color.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "فني",
-"code": "GY-06"
+"code": "GY-06",
+"hazard": "electric"
 },
 {
 "id": "734a05467e",
@@ -38192,7 +38233,8 @@
 "url": "https://havells.com/media/wysiwyg/Manuals/Instanio_Prime_6L_IM_Black_Color.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "GY-07"
+"code": "GY-07",
+"hazard": "electric"
 },
 {
 "id": "e8f803bb58",
@@ -38211,7 +38253,8 @@
 "url": "https://havells.com/media/wysiwyg/Manuals/Instanio_Prime_6L_IM_Black_Color.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "GY-08"
+"code": "GY-08",
+"hazard": "electric"
 },
 {
 "id": "4ab40e2e04",
@@ -38229,7 +38272,8 @@
 "url": "https://www.rhs.org.uk/lawns/autumn-care",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "GD-19"
+"code": "GD-19",
+"hazard": "none"
 },
 {
 "id": "b548cbda9a",
@@ -38248,7 +38292,8 @@
 "url": "https://www.rhs.org.uk/lawns/autumn-care",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "GD-20"
+"code": "GD-20",
+"hazard": "none"
 },
 {
 "id": "6a47c9fe3e",
@@ -38266,7 +38311,8 @@
 "url": "https://www.rhs.org.uk/lawns/autumn-care",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "GD-21"
+"code": "GD-21",
+"hazard": "none"
 },
 {
 "id": "62dc20382e",
@@ -38284,7 +38330,8 @@
 "url": "https://www.rhs.org.uk/lawns/autumn-care",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "GD-22"
+"code": "GD-22",
+"hazard": "none"
 },
 {
 "id": "5dbce9b249",
@@ -38302,7 +38349,8 @@
 "url": "https://www.rhs.org.uk/soil-composts-mulches/composting",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "GD-23"
+"code": "GD-23",
+"hazard": "none"
 },
 {
 "id": "e5879fa37a",
@@ -38319,7 +38367,8 @@
 "url": "https://www.rhs.org.uk/soil-composts-mulches/composting",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "GD-24"
+"code": "GD-24",
+"hazard": "none"
 },
 {
 "id": "85883ed71b",
@@ -38337,7 +38386,8 @@
 "url": "https://www.rhs.org.uk/soil-composts-mulches/composting",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "GD-25"
+"code": "GD-25",
+"hazard": "none"
 },
 {
 "id": "e163137276",
@@ -38355,7 +38405,8 @@
 "url": "https://www.corian.com/bin/corianweb/pdf-inline?path=%2Fcontent%2Fdam%2Fcorian%2Fassets%2Fpdf%2Fdocuments%2Fen-us%2Fk-27486-caring-for-corian-quartz.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "CL-07"
+"code": "CL-07",
+"hazard": "none"
 },
 {
 "id": "40ec5cd733",
@@ -38374,7 +38425,8 @@
 "url": "https://producthelp.whirlpool.com/Refrigeration/Full-Size_Refrigerators/Product_Info/Cleaning_and_Care/How_and_When_to_Safely_Clean_the_Condenser_Coils",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "CL-08"
+"code": "CL-08",
+"hazard": "none"
 },
 {
 "id": "3593de592f",
@@ -38394,7 +38446,8 @@
 "url": "https://assets.hansgrohe.com/mam/celum/celum_assets/16__hruh1110_pdf.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "PL-48"
+"code": "PL-48",
+"hazard": "water"
 },
 {
 "id": "e75cf3a21b",
@@ -38413,7 +38466,8 @@
 "url": "https://assets.hansgrohe.com/mam/celum/celum_assets/16__hruh1110_pdf.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "PL-49"
+"code": "PL-49",
+"hazard": "water"
 },
 {
 "id": "4cd4098c8b",
@@ -38432,7 +38486,8 @@
 "url": "https://assets.hansgrohe.com/mam/celum/celum_assets/16__hruh1110_pdf.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "PL-50"
+"code": "PL-50",
+"hazard": "water"
 },
 {
 "id": "1f3f04a627",
@@ -38451,7 +38506,8 @@
 "url": "https://assets.hansgrohe.com/mam/celum/celum_assets/16__hruh1110_pdf.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "PL-51"
+"code": "PL-51",
+"hazard": "water"
 },
 {
 "id": "b68ca65982",
@@ -38472,7 +38528,8 @@
 "url": "https://fluidmaster.com/wp-content/uploads/2017/01/747uk.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "PL-52"
+"code": "PL-52",
+"hazard": "water"
 },
 {
 "id": "d2638dc5cb",
@@ -38491,7 +38548,8 @@
 "url": "https://fluidmaster.com/wp-content/uploads/2017/01/747uk.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "PL-53"
+"code": "PL-53",
+"hazard": "water"
 },
 {
 "id": "11fe66e818",
@@ -38510,7 +38568,8 @@
 "url": "https://www.geberit.co.uk/bathroom-products/inspiration/tips-tricks/clean-the-trap/",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "PL-54"
+"code": "PL-54",
+"hazard": "water"
 },
 {
 "id": "629849848a",
@@ -38528,7 +38587,8 @@
 "url": "https://www.geberit.co.uk/bathroom-products/inspiration/tips-tricks/clean-the-trap/",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "PL-55"
+"code": "PL-55",
+"hazard": "water"
 },
 {
 "id": "2d11602655",
@@ -38547,7 +38607,8 @@
 "url": "https://assets.hansgrohe.com/mam/celum/celum_assets/16__hruh1110_pdf.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "PL-56"
+"code": "PL-56",
+"hazard": "water"
 },
 {
 "id": "4c1d191c7c",
@@ -38569,7 +38630,8 @@
 "url": "https://faq.grohe.us/article/696",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "PL-57"
+"code": "PL-57",
+"hazard": "water"
 },
 {
 "id": "fc9ad0a172",
@@ -38587,7 +38649,8 @@
 "url": "https://www.rhs.org.uk/lawns/mowing",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "GD-09"
+"code": "GD-09",
+"hazard": "none"
 },
 {
 "id": "20e6efef65",
@@ -38605,7 +38668,8 @@
 "url": "https://www.rhs.org.uk/lawns/mowing",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "GD-10"
+"code": "GD-10",
+"hazard": "none"
 },
 {
 "id": "b813e9b090",
@@ -38624,7 +38688,8 @@
 "url": "https://www.rhs.org.uk/lawns/mowing",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "GD-11"
+"code": "GD-11",
+"hazard": "none"
 },
 {
 "id": "4d52f9b263",
@@ -38642,7 +38707,8 @@
 "url": "https://www.rhs.org.uk/lawns/mowing",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "GD-12"
+"code": "GD-12",
+"hazard": "none"
 },
 {
 "id": "bcc82f8ca2",
@@ -38660,7 +38726,8 @@
 "url": "https://www.rhs.org.uk/lawns/mowing",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "GD-13"
+"code": "GD-13",
+"hazard": "none"
 },
 {
 "id": "d0a19a5066",
@@ -38678,7 +38745,8 @@
 "url": "https://www.rhs.org.uk/garden-jobs/watering",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "GD-14"
+"code": "GD-14",
+"hazard": "none"
 },
 {
 "id": "9724d4b837",
@@ -38696,7 +38764,8 @@
 "url": "https://www.rhs.org.uk/garden-jobs/watering",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "GD-15"
+"code": "GD-15",
+"hazard": "none"
 },
 {
 "id": "36ae4358d4",
@@ -38715,7 +38784,8 @@
 "url": "https://www.rhs.org.uk/garden-jobs/watering",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "GD-16"
+"code": "GD-16",
+"hazard": "none"
 },
 {
 "id": "70e52a574e",
@@ -38733,7 +38803,8 @@
 "url": "https://www.rhs.org.uk/garden-jobs/watering",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "GD-17"
+"code": "GD-17",
+"hazard": "none"
 },
 {
 "id": "4f61fa4e20",
@@ -38751,7 +38822,8 @@
 "url": "https://www.rhs.org.uk/garden-jobs/watering",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "GD-18"
+"code": "GD-18",
+"hazard": "none"
 },
 {
 "id": "8c44814e4b",
@@ -38770,7 +38842,8 @@
 "url": "https://faq.grohe.us/article/537",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت أو سباك",
-"code": "PL-01"
+"code": "PL-01",
+"hazard": "water"
 },
 {
 "id": "017a293cf1",
@@ -38790,7 +38863,8 @@
 "url": "https://faq.grohe.us/portal/app/portlets/results/viewsolution.jsp?solutionid=250318162904793",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت أو سباك",
-"code": "PL-02"
+"code": "PL-02",
+"hazard": "water"
 },
 {
 "id": "8bcc07fdc6",
@@ -38810,7 +38884,8 @@
 "url": "https://solutions.moen.com/Article_Library/Faucet_Aerator_Cleaning",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "PL-03"
+"code": "PL-03",
+"hazard": "water"
 },
 {
 "id": "8e41e9b823",
@@ -38829,7 +38904,8 @@
 "url": "https://assets.hansgrohe.com/mam/celum/celum_assets/16__hruh1110_pdf.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت للفلاتر، وسباك للضغط",
-"code": "PL-04"
+"code": "PL-04",
+"hazard": "water"
 },
 {
 "id": "ecf595d581",
@@ -38849,7 +38925,8 @@
 "url": "https://assets.hansgrohe.com/mam/celum/celum_assets/16__hruh1110_pdf.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "PL-05"
+"code": "PL-05",
+"hazard": "water"
 },
 {
 "id": "92afecab54",
@@ -38868,7 +38945,8 @@
 "url": "https://assets.hansgrohe.com/mam/celum/celum_assets/16__hruh1110_pdf.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "PL-06"
+"code": "PL-06",
+"hazard": "water"
 },
 {
 "id": "993f4fedc1",
@@ -38887,7 +38965,8 @@
 "url": "https://assets.hansgrohe.com/mam/celum/celum_assets/16__hruh1110_pdf.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "PL-07"
+"code": "PL-07",
+"hazard": "water"
 },
 {
 "id": "1480548b49",
@@ -38907,7 +38986,8 @@
 "url": "https://assets.hansgrohe.com/mam/celum/celum_assets/16__hruh1110_pdf.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "PL-08"
+"code": "PL-08",
+"hazard": "water"
 },
 {
 "id": "b3d1673b02",
@@ -38926,7 +39006,8 @@
 "url": "https://assets.hansgrohe.com/mam/celum/celum_assets/16__hruh1110_pdf.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "PL-09"
+"code": "PL-09",
+"hazard": "water"
 },
 {
 "id": "c0be6e7074",
@@ -38945,7 +39026,8 @@
 "url": "https://assets.hansgrohe.com/mam/celum/celum_assets/16__hruh1110_pdf.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "PL-10"
+"code": "PL-10",
+"hazard": "water"
 },
 {
 "id": "dbb33049b6",
@@ -38965,7 +39047,8 @@
 "url": "https://faq.grohe.us/article/569",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "PL-11"
+"code": "PL-11",
+"hazard": "water"
 },
 {
 "id": "69e422e937",
@@ -38984,7 +39067,8 @@
 "url": "https://faq.grohe.us/article/516",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "PL-12"
+"code": "PL-12",
+"hazard": "water"
 },
 {
 "id": "2990bb20be",
@@ -39004,7 +39088,8 @@
 "url": "https://faq.grohe.us/article/511",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "PL-13"
+"code": "PL-13",
+"hazard": "water"
 },
 {
 "id": "e4ef5f6517",
@@ -39023,7 +39108,8 @@
 "url": "https://geberit.zendesk.com/hc/es/articles/360022771511",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "PL-14"
+"code": "PL-14",
+"hazard": "water"
 },
 {
 "id": "e0fb54b992",
@@ -39042,7 +39128,8 @@
 "url": "https://www.geberit.co.uk/bathroom-products/inspiration/tips-tricks/clean-the-trap/",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت للشفط، وسباك للمصيدة",
-"code": "PL-15"
+"code": "PL-15",
+"hazard": "water"
 },
 {
 "id": "e68665c299",
@@ -39061,7 +39148,8 @@
 "url": "https://www.geberit.co.uk/bathroom-products/inspiration/tips-tricks/clean-the-trap/",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "PL-16"
+"code": "PL-16",
+"hazard": "water"
 },
 {
 "id": "71383be240",
@@ -39081,7 +39169,8 @@
 "url": "https://www.geberit.co.uk/bathroom-products/inspiration/tips-tricks/clean-the-trap/",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "PL-17"
+"code": "PL-17",
+"hazard": "water"
 },
 {
 "id": "199d8e33a8",
@@ -39102,7 +39191,8 @@
 "url": "https://www.branz.co.nz/design-build/articles/water-hammers-and-air-locks-in-water-supply-pipework",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "PL-18"
+"code": "PL-18",
+"hazard": "water"
 },
 {
 "id": "1cbc50274e",
@@ -39121,7 +39211,8 @@
 "url": "https://www.branz.co.nz/design-build/articles/water-hammers-and-air-locks-in-water-supply-pipework",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "PL-19"
+"code": "PL-19",
+"hazard": "water"
 },
 {
 "id": "59e484cae1",
@@ -39141,7 +39232,8 @@
 "url": "https://cdn.cloud.grohe.com/Literature/Brochures/brochures_cz/G/GRO/GROHE_To_Know_How_EN/original/GROHE_To_Know_How_EN.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "PL-20"
+"code": "PL-20",
+"hazard": "water"
 },
 {
 "id": "6b458f9b71",
@@ -39163,7 +39255,8 @@
 "url": "https://faq.grohe.us/article/518",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "PL-21"
+"code": "PL-21",
+"hazard": "water"
 },
 {
 "id": "b6be1fa5ab",
@@ -39182,7 +39275,8 @@
 "url": "https://faq.grohe.us/article/537",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت أو سباك",
-"code": "PL-22"
+"code": "PL-22",
+"hazard": "water"
 },
 {
 "id": "5fe802e9ba",
@@ -39202,7 +39296,8 @@
 "url": "https://www.thameswater.co.uk/help/water-and-waste-help/blockages",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت أو سباك",
-"code": "PL-23"
+"code": "PL-23",
+"hazard": "water"
 },
 {
 "id": "4579c4ecf6",
@@ -39221,7 +39316,8 @@
 "url": "https://www.thameswater.co.uk/help/water-and-waste-help/blockages/bin-it",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "PL-24"
+"code": "PL-24",
+"hazard": "water"
 },
 {
 "id": "f40e37f5e2",
@@ -39242,7 +39338,8 @@
 "url": "https://www.thameswater.co.uk/help/water-and-waste-help/blockages/fats-oils-grease",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "PL-25"
+"code": "PL-25",
+"hazard": "water"
 },
 {
 "id": "454712ad76",
@@ -39266,7 +39363,8 @@
 "url": "https://www.rovanco.com/sites/default/files/downloads/INS-UPP_Uponor%20ProPEX%20Connections.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "PL-26"
+"code": "PL-26",
+"hazard": "water"
 },
 {
 "id": "89c02f43f1",
@@ -39286,7 +39384,8 @@
 "url": "https://cdn.cloud.grohe.com/Literature/Brochures/brochures_cz/G/GRO/GROHE_To_Know_How_EN/original/GROHE_To_Know_How_EN.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "PL-27"
+"code": "PL-27",
+"hazard": "water"
 },
 {
 "id": "82a4107f4d",
@@ -39309,7 +39408,8 @@
 "url": "https://faq.grohe.us/portal/app/portlets/results/viewsolution.jsp?solutionid=241204104426347",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "PL-28"
+"code": "PL-28",
+"hazard": "water"
 },
 {
 "id": "08ec2dfdce",
@@ -39330,7 +39430,8 @@
 "url": "https://www.bosch-home.co.uk/en/c/spotlight/blt2c879aeb049061f3/customer-service/get-support/installation-hub/how-to-install-a-washing-machine",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك أو صاحب البيت",
-"code": "PL-29"
+"code": "PL-29",
+"hazard": "electric"
 },
 {
 "id": "4e6a5f9c0f",
@@ -39351,7 +39452,8 @@
 "url": "https://www.bosch-home.co.uk/en/c/spotlight/blt2c879aeb049061f3/customer-service/get-support/installation-hub/how-to-install-a-washing-machine",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "PL-30"
+"code": "PL-30",
+"hazard": "electric"
 },
 {
 "id": "6a3d313966",
@@ -39370,7 +39472,8 @@
 "url": "https://api.grundfos.com/literature/Grundfosliterature-6910090.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "PL-31"
+"code": "PL-31",
+"hazard": "electric"
 },
 {
 "id": "83f16f5795",
@@ -39389,7 +39492,8 @@
 "url": "https://api.grundfos.com/literature/Grundfosliterature-6910090.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "PL-32"
+"code": "PL-32",
+"hazard": "electric"
 },
 {
 "id": "1addc0616c",
@@ -39408,7 +39512,8 @@
 "url": "https://api.grundfos.com/literature/Grundfosliterature-6910090.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "PL-33"
+"code": "PL-33",
+"hazard": "electric"
 },
 {
 "id": "7fca29c7f7",
@@ -39427,7 +39532,8 @@
 "url": "https://api.grundfos.com/literature/Grundfosliterature-6910090.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "PL-34"
+"code": "PL-34",
+"hazard": "electric"
 },
 {
 "id": "1fda1f5b69",
@@ -39446,7 +39552,8 @@
 "url": "https://api.grundfos.com/literature/Grundfosliterature-6910090.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "PL-35"
+"code": "PL-35",
+"hazard": "electric"
 },
 {
 "id": "43ae01df77",
@@ -39464,7 +39571,8 @@
 "url": "https://api.grundfos.com/literature/Grundfosliterature-6910090.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "PL-36"
+"code": "PL-36",
+"hazard": "electric"
 },
 {
 "id": "b175cc7a1d",
@@ -39482,7 +39590,8 @@
 "url": "https://www.epa.gov/pesticides/smart-pest-control-protect-your-health",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "PS-01"
+"code": "PS-01",
+"hazard": "none"
 },
 {
 "id": "15dc468585",
@@ -39501,7 +39610,8 @@
 "url": "https://www.epa.gov/pesticides/smart-pest-control-protect-your-health",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "PS-02"
+"code": "PS-02",
+"hazard": "none"
 },
 {
 "id": "42b87fca46",
@@ -39519,7 +39629,8 @@
 "url": "https://www.epa.gov/pesticides/smart-pest-control-protect-your-health",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "PS-03"
+"code": "PS-03",
+"hazard": "none"
 },
 {
 "id": "027eb18f7b",
@@ -39536,7 +39647,8 @@
 "url": "https://www.epa.gov/sites/default/files/2014-01/documents/preventpest.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "PS-04"
+"code": "PS-04",
+"hazard": "none"
 },
 {
 "id": "214ab255c7",
@@ -39554,7 +39666,8 @@
 "url": "https://www.epa.gov/sites/default/files/2014-01/documents/preventpest.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "PS-05"
+"code": "PS-05",
+"hazard": "none"
 },
 {
 "id": "7cb60f81f4",
@@ -39574,7 +39687,8 @@
 "url": "https://www.epa.gov/sites/default/files/2014-01/documents/preventpest.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "PS-06"
+"code": "PS-06",
+"hazard": "none"
 },
 {
 "id": "abd55bb91e",
@@ -39593,7 +39707,8 @@
 "url": "https://www.epa.gov/pesticides/smart-pest-control-protect-your-health",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "PS-07"
+"code": "PS-07",
+"hazard": "none"
 },
 {
 "id": "ecce873e6b",
@@ -39613,7 +39728,8 @@
 "url": "https://www.epa.gov/pesticides/smart-pest-control-protect-your-health",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "PS-08"
+"code": "PS-08",
+"hazard": "none"
 },
 {
 "id": "20674b827c",
@@ -39631,7 +39747,8 @@
 "url": "https://www.epa.gov/pesticides/smart-pest-control-protect-your-health",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "PS-09"
+"code": "PS-09",
+"hazard": "none"
 },
 {
 "id": "d54cb9b270",
@@ -39648,7 +39765,8 @@
 "url": "https://www.epa.gov/pesticides/smart-pest-control-protect-your-health",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "PS-10"
+"code": "PS-10",
+"hazard": "none"
 },
 {
 "id": "174d8dc0dc",
@@ -39668,7 +39786,8 @@
 "url": "https://www.epa.gov/pesticides/smart-pest-control-protect-your-health",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "PS-11"
+"code": "PS-11",
+"hazard": "none"
 },
 {
 "id": "511f3d74a3",
@@ -39688,7 +39807,8 @@
 "url": "https://www.epa.gov/sites/default/files/2014-01/documents/preventpest.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت أو مختص مكافحة",
-"code": "PS-12"
+"code": "PS-12",
+"hazard": "none"
 },
 {
 "id": "70bd7d45c6",
@@ -39705,7 +39825,8 @@
 "url": "https://www.epa.gov/bedbugs/top-ten-tips-prevent-or-control-bed-bugs",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "PS-13"
+"code": "PS-13",
+"hazard": "none"
 },
 {
 "id": "c8125aa6be",
@@ -39724,7 +39845,8 @@
 "url": "https://www.epa.gov/bedbugs/top-ten-tips-prevent-or-control-bed-bugs",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "PS-14"
+"code": "PS-14",
+"hazard": "none"
 },
 {
 "id": "256752a355",
@@ -39744,7 +39866,8 @@
 "url": "https://www.epa.gov/bedbugs/top-ten-tips-prevent-or-control-bed-bugs",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "PS-15"
+"code": "PS-15",
+"hazard": "none"
 },
 {
 "id": "d09e7f2bc1",
@@ -39762,7 +39885,8 @@
 "url": "https://www.epa.gov/bedbugs/top-ten-tips-prevent-or-control-bed-bugs",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "PS-16"
+"code": "PS-16",
+"hazard": "none"
 },
 {
 "id": "3e08d8165e",
@@ -39782,7 +39906,8 @@
 "url": "https://bpca.org.uk/pest-aware/ant-control-how-to-get-rid-of-ants-bpca-a-z-of-pests-/188954",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت أو مختص",
-"code": "PS-17"
+"code": "PS-17",
+"hazard": "none"
 },
 {
 "id": "82af75fbe0",
@@ -39806,7 +39931,8 @@
 "url": "https://www.bosch-home.com/us/owner-support/get-support/cleaning-the-washing-machine-filter",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "CL-01"
+"code": "CL-01",
+"hazard": "none"
 },
 {
 "id": "2101e89a5c",
@@ -39827,7 +39953,8 @@
 "url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-dishwashers-cleaning-dishwasher-filter",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "CL-02"
+"code": "CL-02",
+"hazard": "none"
 },
 {
 "id": "d45e0f58b5",
@@ -39849,7 +39976,8 @@
 "url": "https://producthelp.whirlpool.com/Refrigeration/Full-Size_Refrigerators/Product_Info/Cleaning_and_Care/How_and_When_to_Safely_Clean_the_Condenser_Coils",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت أو فني",
-"code": "CL-03"
+"code": "CL-03",
+"hazard": "none"
 },
 {
 "id": "76d06923e0",
@@ -39870,7 +39998,8 @@
 "url": "https://www.corian.com/bin/corianweb/pdf-inline?path=%2Fcontent%2Fdam%2Fcorian%2Fassets%2Fpdf%2Fdocuments%2Fen-us%2Fk-27486-caring-for-corian-quartz.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "CL-04"
+"code": "CL-04",
+"hazard": "none"
 },
 {
 "id": "6f724d63cb",
@@ -39888,7 +40017,8 @@
 "url": "https://www.corian.com/bin/corianweb/pdf-inline?path=%2Fcontent%2Fdam%2Fcorian%2Fassets%2Fpdf%2Fdocuments%2Fen-us%2Fk-27486-caring-for-corian-quartz.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "CL-05"
+"code": "CL-05",
+"hazard": "none"
 },
 {
 "id": "592c53226f",
@@ -39906,7 +40036,8 @@
 "url": "https://www.corian.com/bin/corianweb/pdf-inline?path=%2Fcontent%2Fdam%2Fcorian%2Fassets%2Fpdf%2Fdocuments%2Fen-us%2Fk-27486-caring-for-corian-quartz.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "CL-06"
+"code": "CL-06",
+"hazard": "none"
 },
 {
 "id": "18c764534d",
@@ -39924,7 +40055,8 @@
 "url": "https://www.rhs.org.uk/lawns/mowing",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "GD-01"
+"code": "GD-01",
+"hazard": "none"
 },
 {
 "id": "d79b4b800b",
@@ -39941,7 +40073,8 @@
 "url": "https://www.rhs.org.uk/lawns/mowing",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "GD-02"
+"code": "GD-02",
+"hazard": "none"
 },
 {
 "id": "5df58b67b7",
@@ -39959,7 +40092,8 @@
 "url": "https://www.rhs.org.uk/lawns/mowing",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "GD-03"
+"code": "GD-03",
+"hazard": "none"
 },
 {
 "id": "dc5d5f4140",
@@ -39979,7 +40113,8 @@
 "url": "https://www.rhs.org.uk/lawns/autumn-care",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "GD-04"
+"code": "GD-04",
+"hazard": "none"
 },
 {
 "id": "e98989ab81",
@@ -39997,7 +40132,8 @@
 "url": "https://www.rhs.org.uk/lawns/autumn-care",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "GD-05"
+"code": "GD-05",
+"hazard": "none"
 },
 {
 "id": "628e6c40c2",
@@ -40017,7 +40153,8 @@
 "url": "https://www.rhs.org.uk/garden-jobs/watering",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "GD-06"
+"code": "GD-06",
+"hazard": "none"
 },
 {
 "id": "2012df37ed",
@@ -40034,7 +40171,8 @@
 "url": "https://www.rhs.org.uk/garden-jobs/watering",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "GD-07"
+"code": "GD-07",
+"hazard": "none"
 },
 {
 "id": "059e15b05f",
@@ -40054,7 +40192,8 @@
 "url": "https://www.rhs.org.uk/soil-composts-mulches/composting",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "GD-08"
+"code": "GD-08",
+"hazard": "none"
 },
 {
 "id": "9523228d83",
@@ -40076,7 +40215,8 @@
 "url": "https://fluidmaster.com/wp-content/uploads/2017/01/747uk.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "PL-37"
+"code": "PL-37",
+"hazard": "water"
 },
 {
 "id": "01fb370bfb",
@@ -40095,7 +40235,8 @@
 "url": "https://fluidmaster.com/wp-content/uploads/2017/01/747uk.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "PL-38"
+"code": "PL-38",
+"hazard": "water"
 },
 {
 "id": "48c2e40eee",
@@ -40116,7 +40257,8 @@
 "url": "https://assets.freshwatersystems.com/images/majcw99mynevzfxz63nc/Filter-Instruction-Guide.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "PL-39"
+"code": "PL-39",
+"hazard": "water"
 },
 {
 "id": "821910791d",
@@ -40136,7 +40278,8 @@
 "url": "https://assets.freshwatersystems.com/images/majcw99mynevzfxz63nc/Filter-Instruction-Guide.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "PL-40"
+"code": "PL-40",
+"hazard": "water"
 },
 {
 "id": "7000aa2497",
@@ -40157,7 +40300,8 @@
 "url": "https://www.lg.com/ca_en/support/product-support/troubleshoot/help-library/cs-CT52006110-1433991512898/",
 "level": "1 - وثيقة معتمدة",
 "who": "فني تكييف",
-"code": "PL-41"
+"code": "PL-41",
+"hazard": "electric"
 },
 {
 "id": "2cc1ad7df7",
@@ -40180,7 +40324,8 @@
 "url": "https://www.lg.com/ca_en/support/product-support/troubleshoot/help-library/cs-CT52006110-1433991512898/",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "PL-42"
+"code": "PL-42",
+"hazard": "electric"
 },
 {
 "id": "ae02828444",
@@ -40199,7 +40344,8 @@
 "url": "https://www.lg.com/ca_en/support/product-support/troubleshoot/help-library/cs-CT52006110-1433991512898/",
 "level": "1 - وثيقة معتمدة",
 "who": "فني تكييف",
-"code": "PL-43"
+"code": "PL-43",
+"hazard": "electric"
 },
 {
 "id": "dbbb187bd4",
@@ -40219,7 +40365,8 @@
 "url": "https://www.bosch-home.com.hk/en/service/get-support/connecting-dishwasher",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "PL-44"
+"code": "PL-44",
+"hazard": "electric"
 },
 {
 "id": "13508a3d29",
@@ -40239,7 +40386,8 @@
 "url": "https://www.bosch-home.com.hk/en/service/get-support/connecting-dishwasher",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "PL-45"
+"code": "PL-45",
+"hazard": "electric"
 },
 {
 "id": "9072cd7c25",
@@ -40260,7 +40408,8 @@
 "url": "https://www.bosch-home.com/ae/en/customer-service/get-support/water-is-not-running",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "PL-46"
+"code": "PL-46",
+"hazard": "electric"
 },
 {
 "id": "e4f489c301",
@@ -40279,7 +40428,8 @@
 "url": "https://www.bosch-home.com/ae/en/customer-service/get-support/water-is-not-running",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "PL-47"
+"code": "PL-47",
+"hazard": "electric"
 },
 {
 "id": "bab19cca7c",
@@ -40298,7 +40448,8 @@
 "url": "https://www.altecnic.co.uk/wp-content/uploads/downloads/Robokit%20Sealed%20System%20Guide%20IOM.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "WT-01"
+"code": "WT-01",
+"hazard": "water"
 },
 {
 "id": "3188bce723",
@@ -40317,7 +40468,8 @@
 "url": "https://www.altecnic.co.uk/wp-content/uploads/downloads/Robokit%20Sealed%20System%20Guide%20IOM.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "WT-02"
+"code": "WT-02",
+"hazard": "water"
 },
 {
 "id": "2d45b35147",
@@ -40335,7 +40487,8 @@
 "url": "https://www.altecnic.co.uk/wp-content/uploads/downloads/Robokit%20Sealed%20System%20Guide%20IOM.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "WT-03"
+"code": "WT-03",
+"hazard": "water"
 },
 {
 "id": "d80c13d60b",
@@ -40354,7 +40507,8 @@
 "url": "https://www.altecnic.co.uk/wp-content/uploads/downloads/Robokit%20Sealed%20System%20Guide%20IOM.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "WT-04"
+"code": "WT-04",
+"hazard": "water"
 },
 {
 "id": "2f11ef81e8",
@@ -40373,7 +40527,8 @@
 "url": "https://www.altecnic.co.uk/wp-content/uploads/downloads/Robokit%20Sealed%20System%20Guide%20IOM.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "WT-05"
+"code": "WT-05",
+"hazard": "water"
 },
 {
 "id": "332321526a",
@@ -40392,7 +40547,8 @@
 "url": "https://www.altecnic.co.uk/wp-content/uploads/downloads/Robokit%20Sealed%20System%20Guide%20IOM.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "WT-06"
+"code": "WT-06",
+"hazard": "water"
 },
 {
 "id": "0ba22ac7cb",
@@ -40411,7 +40567,8 @@
 "url": "https://www.altecnic.co.uk/wp-content/uploads/downloads/Robokit%20Sealed%20System%20Guide%20IOM.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "WT-07"
+"code": "WT-07",
+"hazard": "water"
 },
 {
 "id": "6a22c46471",
@@ -40430,7 +40587,8 @@
 "url": "https://www.harveywatersofteners.co.uk/maintenance/",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "WT-08"
+"code": "WT-08",
+"hazard": "water"
 },
 {
 "id": "4160a7f256",
@@ -40450,7 +40608,8 @@
 "url": "https://www.harveywatersofteners.co.uk/maintenance/",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "WT-09"
+"code": "WT-09",
+"hazard": "water"
 },
 {
 "id": "f935e36350",
@@ -40469,7 +40628,8 @@
 "url": "https://www.bwt.com/en-gb/-/media/bwt/uk/downloads---current-models/faqs/manual-regeneration-cabinet-overfilling-ws-series.pdf?rev=91271945b2144c3187b6911135650ae9",
 "level": "1 - وثيقة معتمدة",
 "who": "فني",
-"code": "WT-10"
+"code": "WT-10",
+"hazard": "water"
 },
 {
 "id": "4886fd1105",
@@ -40488,7 +40648,8 @@
 "url": "https://www.bwt.com/en-gb/-/media/bwt/uk/downloads---current-models/faqs/manual-regeneration-cabinet-overfilling-ws-series.pdf?rev=91271945b2144c3187b6911135650ae9",
 "level": "1 - وثيقة معتمدة",
 "who": "فني",
-"code": "WT-11"
+"code": "WT-11",
+"hazard": "water"
 },
 {
 "id": "7dba9e68f2",
@@ -40508,7 +40669,8 @@
 "url": "https://www.bwt.com/en-gb/-/media/bwt/uk/downloads---current-models/faqs/manual-regeneration-cabinet-overfilling-ws-series.pdf?rev=91271945b2144c3187b6911135650ae9",
 "level": "1 - وثيقة معتمدة",
 "who": "فني",
-"code": "WT-12"
+"code": "WT-12",
+"hazard": "water"
 },
 {
 "id": "cc33bd10ed",
@@ -40526,7 +40688,8 @@
 "url": "https://www.anjou-connectique.com/media/wysiwyg/UseRecommendationsENG2022.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "FX-01"
+"code": "FX-01",
+"hazard": "water"
 },
 {
 "id": "73197e9f16",
@@ -40544,7 +40707,8 @@
 "url": "https://www.anjou-connectique.com/media/wysiwyg/UseRecommendationsENG2022.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "FX-02"
+"code": "FX-02",
+"hazard": "water"
 },
 {
 "id": "5c50d444e1",
@@ -40563,7 +40727,8 @@
 "url": "https://www.anjou-connectique.com/media/wysiwyg/UseRecommendationsENG2022.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "FX-03"
+"code": "FX-03",
+"hazard": "water"
 },
 {
 "id": "6296389cdb",
@@ -40581,7 +40746,8 @@
 "url": "https://www.anjou-connectique.com/media/wysiwyg/UseRecommendationsENG2022.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "FX-04"
+"code": "FX-04",
+"hazard": "water"
 },
 {
 "id": "740c970905",
@@ -40600,7 +40766,8 @@
 "url": "https://www.anjou-connectique.com/media/wysiwyg/UseRecommendationsENG2022.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "FX-05"
+"code": "FX-05",
+"hazard": "water"
 },
 {
 "id": "7962a11c1c",
@@ -40618,7 +40785,8 @@
 "url": "https://www.anjou-connectique.com/media/wysiwyg/UseRecommendationsENG2022.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "FX-06"
+"code": "FX-06",
+"hazard": "water"
 },
 {
 "id": "9dfe2f8f51",
@@ -40637,7 +40805,8 @@
 "url": "https://www.anjou-connectique.com/media/wysiwyg/UseRecommendationsENG2022.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "FX-07"
+"code": "FX-07",
+"hazard": "water"
 },
 {
 "id": "e201fd3b6d",
@@ -40655,7 +40824,8 @@
 "url": "https://www.anjou-connectique.com/media/wysiwyg/UseRecommendationsENG2022.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "FX-08"
+"code": "FX-08",
+"hazard": "water"
 },
 {
 "id": "ea789402a1",
@@ -40674,7 +40844,8 @@
 "url": "https://www.anjou-connectique.com/media/wysiwyg/UseRecommendationsENG2022.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "FX-09"
+"code": "FX-09",
+"hazard": "water"
 },
 {
 "id": "b002b923d3",
@@ -40693,7 +40864,8 @@
 "url": "https://www.anjou-connectique.com/media/wysiwyg/UseRecommendationsENG2022.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "FX-10"
+"code": "FX-10",
+"hazard": "water"
 },
 {
 "id": "7cd8d8b2b3",
@@ -40712,7 +40884,8 @@
 "url": "https://www.anjou-connectique.com/media/wysiwyg/UseRecommendationsENG2022.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "FX-11"
+"code": "FX-11",
+"hazard": "water"
 },
 {
 "id": "95cfe4f7e3",
@@ -40730,7 +40903,8 @@
 "url": "https://www.anjou-connectique.com/media/wysiwyg/UseRecommendationsENG2022.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "FX-12"
+"code": "FX-12",
+"hazard": "water"
 },
 {
 "id": "6940b83af4",
@@ -40748,7 +40922,8 @@
 "url": "https://www.anjou-connectique.com/media/wysiwyg/UseRecommendationsENG2022.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "FX-13"
+"code": "FX-13",
+"hazard": "water"
 },
 {
 "id": "773a025d08",
@@ -40767,7 +40942,8 @@
 "url": "https://www.anjou-connectique.com/media/wysiwyg/UseRecommendationsENG2022.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "FX-14"
+"code": "FX-14",
+"hazard": "water"
 },
 {
 "id": "8b76269afc",
@@ -40786,7 +40962,8 @@
 "url": "https://www.anjou-connectique.com/media/wysiwyg/UseRecommendationsENG2022.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "FX-15"
+"code": "FX-15",
+"hazard": "water"
 },
 {
 "id": "4644c43e8d",
@@ -40805,7 +40982,8 @@
 "url": "https://www.altecnic.co.uk/wp-content/uploads/downloads/Robokit%20Sealed%20System%20Guide%20IOM.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "WT-13"
+"code": "WT-13",
+"hazard": "water"
 },
 {
 "id": "0e11c1dbe0",
@@ -40823,7 +41001,8 @@
 "url": "https://www.altecnic.co.uk/wp-content/uploads/downloads/Robokit%20Sealed%20System%20Guide%20IOM.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "WT-14"
+"code": "WT-14",
+"hazard": "water"
 },
 {
 "id": "362662ee31",
@@ -40845,7 +41024,8 @@
 "url": "https://hager.com/au/support/faq/modular-circuit-protection",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء للفحص، وصاحب البيت يقدر يفصل الأجهزة",
-"code": "EL-01"
+"code": "EL-01",
+"hazard": "electric"
 },
 {
 "id": "38c35e5743",
@@ -40864,7 +41044,8 @@
 "url": "https://hager.com/au/support/faq/modular-circuit-protection",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-02"
+"code": "EL-02",
+"hazard": "electric"
 },
 {
 "id": "c73d6d57f5",
@@ -40883,7 +41064,8 @@
 "url": "https://hager.com/au/support/faq/modular-circuit-protection",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-03"
+"code": "EL-03",
+"hazard": "electric"
 },
 {
 "id": "5d16a847ea",
@@ -40902,7 +41084,8 @@
 "url": "https://assets.legrand.com/pim/NP-FT-GT/F01559EN-03.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-04"
+"code": "EL-04",
+"hazard": "electric"
 },
 {
 "id": "72a8e5a20e",
@@ -40921,7 +41104,8 @@
 "url": "https://hager.com/au/support/faq/modular-circuit-protection",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-05"
+"code": "EL-05",
+"hazard": "electric"
 },
 {
 "id": "66958c8b3e",
@@ -40940,7 +41124,8 @@
 "url": "https://hager.com/au/support/faq/modular-circuit-protection",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-06"
+"code": "EL-06",
+"hazard": "electric"
 },
 {
 "id": "0f012b0032",
@@ -40960,7 +41145,8 @@
 "url": "https://hager.com/au/support/faq/modular-circuit-protection",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-07"
+"code": "EL-07",
+"hazard": "electric"
 },
 {
 "id": "f1466f811f",
@@ -40979,7 +41165,8 @@
 "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:fd8f796d-9e24-4eba-a56b-69b868024970/SENTRON-5SY-MCB-overview.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-08"
+"code": "EL-08",
+"hazard": "electric"
 },
 {
 "id": "efd161d42d",
@@ -40998,7 +41185,8 @@
 "url": "https://hager.com/au/support/faq/modular-circuit-protection",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء أو استشاري",
-"code": "EL-09"
+"code": "EL-09",
+"hazard": "electric"
 },
 {
 "id": "9c2629b917",
@@ -41018,7 +41206,8 @@
 "url": "https://assets.legrand.com/pim/NP-FT-GT/F01559EN-03.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-10"
+"code": "EL-10",
+"hazard": "electric"
 },
 {
 "id": "71d9e8014e",
@@ -41038,7 +41227,8 @@
 "url": "https://www.se.com/eg/en/faqs/FA277483/",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-11"
+"code": "EL-11",
+"hazard": "electric"
 },
 {
 "id": "55ee5d4220",
@@ -41057,7 +41247,8 @@
 "url": "https://hager.com/au/support/faq/modular-circuit-protection",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-12"
+"code": "EL-12",
+"hazard": "electric"
 },
 {
 "id": "66484ee042",
@@ -41082,7 +41273,8 @@
 "url": "https://hager.com/au/support/faq/modular-circuit-protection",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-13"
+"code": "EL-13",
+"hazard": "electric"
 },
 {
 "id": "9fdc0223f2",
@@ -41101,7 +41293,8 @@
 "url": "https://hager.com/au/support/faq/modular-circuit-protection",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-14"
+"code": "EL-14",
+"hazard": "electric"
 },
 {
 "id": "f9336ca33d",
@@ -41119,7 +41312,8 @@
 "url": "https://hager.com/au/support/faq/modular-circuit-protection",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-15"
+"code": "EL-15",
+"hazard": "electric"
 },
 {
 "id": "38e8637908",
@@ -41140,7 +41334,8 @@
 "url": "https://www.beama.org.uk/static/ae8fee0a-3c8c-4751-a91cad970f4133f4/BEAMA-Guide-Selection-and-Application-of-RCDs.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-16"
+"code": "EL-16",
+"hazard": "electric"
 },
 {
 "id": "e6baad3f3d",
@@ -41160,7 +41355,8 @@
 "url": "https://www.beama.org.uk/static/ae8fee0a-3c8c-4751-a91cad970f4133f4/BEAMA-Guide-Selection-and-Application-of-RCDs.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-17"
+"code": "EL-17",
+"hazard": "electric"
 },
 {
 "id": "94c8649437",
@@ -41178,7 +41374,8 @@
 "url": "https://www.beama.org.uk/static/ae8fee0a-3c8c-4751-a91cad970f4133f4/BEAMA-Guide-Selection-and-Application-of-RCDs.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت للزرار، وفني للفحص الكامل",
-"code": "EL-18"
+"code": "EL-18",
+"hazard": "electric"
 },
 {
 "id": "46b09f0ea3",
@@ -41197,7 +41394,8 @@
 "url": "https://www.beama.org.uk/static/ae8fee0a-3c8c-4751-a91cad970f4133f4/BEAMA-Guide-Selection-and-Application-of-RCDs.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-19"
+"code": "EL-19",
+"hazard": "electric"
 },
 {
 "id": "05d46e1e51",
@@ -41216,7 +41414,8 @@
 "url": "https://www.beama.org.uk/static/ae8fee0a-3c8c-4751-a91cad970f4133f4/BEAMA-Guide-Selection-and-Application-of-RCDs.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-20"
+"code": "EL-20",
+"hazard": "electric"
 },
 {
 "id": "de1c4e8d49",
@@ -41235,7 +41434,8 @@
 "url": "https://hager.com/au/support/faq/modular-circuit-protection",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-21"
+"code": "EL-21",
+"hazard": "electric"
 },
 {
 "id": "87c0937c50",
@@ -41255,7 +41455,8 @@
 "url": "https://hager.com/au/support/faq/modular-circuit-protection",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-22"
+"code": "EL-22",
+"hazard": "electric"
 },
 {
 "id": "216f6c1f69",
@@ -41274,7 +41475,8 @@
 "url": "https://hager.com/au/support/faq/modular-circuit-protection",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-23"
+"code": "EL-23",
+"hazard": "electric"
 },
 {
 "id": "d15b0e2674",
@@ -41293,7 +41495,8 @@
 "url": "https://hager.com/au/support/faq/modular-circuit-protection",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-24"
+"code": "EL-24",
+"hazard": "electric"
 },
 {
 "id": "d393d7b821",
@@ -41313,7 +41516,8 @@
 "url": "https://www.electrical-installation.org/enwiki/TT_system_-_Principle",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-25"
+"code": "EL-25",
+"hazard": "electric"
 },
 {
 "id": "42de2bfb65",
@@ -41333,7 +41537,8 @@
 "url": "https://www.electrical-installation.org/enwiki/TT_system_-_Principle",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-26"
+"code": "EL-26",
+"hazard": "electric"
 },
 {
 "id": "dd58e85591",
@@ -41353,7 +41558,8 @@
 "url": "https://thehea.org.uk/hea-content/uploads/2023/05/Bouygues-Bulletin-Electrical-Termination-Tightness.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-27"
+"code": "EL-27",
+"hazard": "electric"
 },
 {
 "id": "8f9cd6d634",
@@ -41373,7 +41579,8 @@
 "url": "https://thehea.org.uk/hea-content/uploads/2023/05/Bouygues-Bulletin-Electrical-Termination-Tightness.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-28"
+"code": "EL-28",
+"hazard": "electric"
 },
 {
 "id": "4152b500c6",
@@ -41393,7 +41600,8 @@
 "url": "https://www.beama.org.uk/static/ae8fee0a-3c8c-4751-a91cad970f4133f4/BEAMA-Guide-Selection-and-Application-of-RCDs.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-29"
+"code": "EL-29",
+"hazard": "electric"
 },
 {
 "id": "e72aeff9e4",
@@ -41412,7 +41620,8 @@
 "url": "https://download.se.com/files?p_Doc_Ref=IS18039&p_enDocType=Instruction+sheet",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "SW-01"
+"code": "SW-01",
+"hazard": "electric"
 },
 {
 "id": "591586db5d",
@@ -41430,7 +41639,8 @@
 "url": "https://download.se.com/files?p_Doc_Ref=IS18039&p_enDocType=Instruction+sheet",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "SW-02"
+"code": "SW-02",
+"hazard": "electric"
 },
 {
 "id": "3c48fedb2a",
@@ -41448,7 +41658,8 @@
 "url": "https://download.se.com/files?p_Doc_Ref=IS18039&p_enDocType=Instruction+sheet",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "SW-03"
+"code": "SW-03",
+"hazard": "electric"
 },
 {
 "id": "66a65779f8",
@@ -41467,7 +41678,8 @@
 "url": "https://download.se.com/files?p_Doc_Ref=IS18039&p_enDocType=Instruction+sheet",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "SW-04"
+"code": "SW-04",
+"hazard": "electric"
 },
 {
 "id": "6727bcacd9",
@@ -41486,7 +41698,8 @@
 "url": "https://download.se.com/files?p_Doc_Ref=IS18039&p_enDocType=Instruction+sheet",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "SW-05"
+"code": "SW-05",
+"hazard": "electric"
 },
 {
 "id": "0ce9936a24",
@@ -41505,7 +41718,8 @@
 "url": "https://download.se.com/files?p_Doc_Ref=IS18039&p_enDocType=Instruction+sheet",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "SW-06"
+"code": "SW-06",
+"hazard": "electric"
 },
 {
 "id": "b7e58d6d0a",
@@ -41524,7 +41738,8 @@
 "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/house-maintenance/plugs-and-fuses/",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "SW-07"
+"code": "SW-07",
+"hazard": "electric"
 },
 {
 "id": "eeef213316",
@@ -41535,6 +41750,7 @@
 "sym": "كود F22 في غلاية Vaillant",
 "cause": "المعنى الرسمي: مياه غير كافية أو الضغط واطي. الأسباب المحتملة: مفيش مياه أو ضغط واطي، عطل في توصيل حساس الضغط، كابل الطلمبة أو الحساس سايب أو تالف، حساس ضغط تالف، الطلمبة متوقفة، صمام تعبئة أوتوماتيكي تالف، أو وعاء تمدد داخلي تالف.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "الكود ده إصلاحه لفني مؤهل",
 "متحاولش تصلحه بنفسك واتصل بالفني",
 "اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص."
@@ -41563,7 +41779,8 @@
 "url": "https://havells.com/media/wysiwyg/Manuals/Instanio_Prime_6L_IM_Black_Color.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "GY-01"
+"code": "GY-01",
+"hazard": "electric"
 },
 {
 "id": "e3c5a5f972",
@@ -41582,7 +41799,8 @@
 "url": "https://havells.com/media/wysiwyg/Manuals/Instanio_Prime_6L_IM_Black_Color.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "GY-02"
+"code": "GY-02",
+"hazard": "electric"
 },
 {
 "id": "5116f23edd",
@@ -41601,7 +41819,8 @@
 "url": "https://havells.com/media/wysiwyg/Manuals/Instanio_Prime_6L_IM_Black_Color.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "فني",
-"code": "GY-04"
+"code": "GY-04",
+"hazard": "electric"
 },
 {
 "id": "a731e551d9",
@@ -41619,7 +41838,8 @@
 "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/house-maintenance/fire-prevention-tips/",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "FS-01"
+"code": "FS-01",
+"hazard": "electric"
 },
 {
 "id": "6a31c3bfdb",
@@ -41637,7 +41857,8 @@
 "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/house-maintenance/fire-prevention-tips/",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "FS-02"
+"code": "FS-02",
+"hazard": "electric"
 },
 {
 "id": "c4735e4bfc",
@@ -41655,7 +41876,8 @@
 "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/house-maintenance/fire-prevention-tips/",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "FS-03"
+"code": "FS-03",
+"hazard": "electric"
 },
 {
 "id": "559e3a6f17",
@@ -41673,7 +41895,8 @@
 "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/house-maintenance/fire-prevention-tips/",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "FS-04"
+"code": "FS-04",
+"hazard": "electric"
 },
 {
 "id": "9eda92de25",
@@ -41691,7 +41914,8 @@
 "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/house-maintenance/fire-prevention-tips/",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "FS-05"
+"code": "FS-05",
+"hazard": "electric"
 },
 {
 "id": "114ea553af",
@@ -41709,7 +41933,8 @@
 "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/house-maintenance/fire-prevention-tips/",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "FS-06"
+"code": "FS-06",
+"hazard": "electric"
 },
 {
 "id": "9e626fffc3",
@@ -41727,7 +41952,8 @@
 "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/house-maintenance/fire-prevention-tips/",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "FS-07"
+"code": "FS-07",
+"hazard": "electric"
 },
 {
 "id": "e9a0d1e4a9",
@@ -41745,7 +41971,8 @@
 "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/house-maintenance/fire-prevention-tips/",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "FS-08"
+"code": "FS-08",
+"hazard": "electric"
 },
 {
 "id": "9458c4d339",
@@ -41765,7 +41992,8 @@
 "url": "https://professional-electrician.com/technical/circuit-identification-details-why-information-is-key-napit/",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-46"
+"code": "EL-46",
+"hazard": "electric"
 },
 {
 "id": "55dc3b9620",
@@ -41784,7 +42012,8 @@
 "url": "https://professional-electrician.com/technical/circuit-identification-details-why-information-is-key-napit/",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-47"
+"code": "EL-47",
+"hazard": "electric"
 },
 {
 "id": "19ed923879",
@@ -41804,7 +42033,8 @@
 "url": "https://www.electrical-installation.org/enwiki/Conductor_sizing:_methodology_and_definition",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-48"
+"code": "EL-48",
+"hazard": "electric"
 },
 {
 "id": "8336f19a52",
@@ -41824,7 +42054,8 @@
 "url": "https://www.electrical-installation.org/enwiki/Conductor_sizing:_methodology_and_definition",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-49"
+"code": "EL-49",
+"hazard": "electric"
 },
 {
 "id": "33edb48263",
@@ -41842,7 +42073,8 @@
 "url": "https://www.electrical-installation.org/enwiki/Conductor_sizing:_methodology_and_definition",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-50"
+"code": "EL-50",
+"hazard": "electric"
 },
 {
 "id": "9673e5025e",
@@ -41861,7 +42093,8 @@
 "url": "https://www.electrical-installation.org/enwiki/TT_system_-_Principle",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-51"
+"code": "EL-51",
+"hazard": "electric"
 },
 {
 "id": "90b48d50f2",
@@ -41880,7 +42113,8 @@
 "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/bathroom/",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-52"
+"code": "EL-52",
+"hazard": "electric"
 },
 {
 "id": "600c59aa79",
@@ -41900,7 +42134,8 @@
 "url": "https://electrical.theiet.org/media/1450/section-701.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-53"
+"code": "EL-53",
+"hazard": "electric"
 },
 {
 "id": "f60b3d97e4",
@@ -41920,7 +42155,8 @@
 "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/bathroom/",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "EL-54"
+"code": "EL-54",
+"hazard": "electric"
 },
 {
 "id": "b60d8f5f6c",
@@ -41939,7 +42175,8 @@
 "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/bathroom/",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-55"
+"code": "EL-55",
+"hazard": "electric"
 },
 {
 "id": "d17821e2f6",
@@ -41958,7 +42195,8 @@
 "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/bathroom/",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-56"
+"code": "EL-56",
+"hazard": "electric"
 },
 {
 "id": "d2a6c3e96a",
@@ -41977,7 +42215,8 @@
 "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/bathroom/",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-57"
+"code": "EL-57",
+"hazard": "electric"
 },
 {
 "id": "73edbdcf47",
@@ -41996,7 +42235,8 @@
 "url": "https://electrical.theiet.org/media/1450/section-701.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-58"
+"code": "EL-58",
+"hazard": "electric"
 },
 {
 "id": "fa4cd8f000",
@@ -42015,7 +42255,8 @@
 "url": "https://electrical.theiet.org/media/1450/section-701.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-59"
+"code": "EL-59",
+"hazard": "electric"
 },
 {
 "id": "ce60be0880",
@@ -42034,7 +42275,8 @@
 "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/bathroom/",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "EL-60"
+"code": "EL-60",
+"hazard": "electric"
 },
 {
 "id": "e3b2d192d1",
@@ -42056,7 +42298,8 @@
 "url": "https://www.marlec.co.uk/wp-content/uploads/2018/08/SiB-Immersion-Common-Faults.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-30"
+"code": "EL-30",
+"hazard": "electric"
 },
 {
 "id": "34f79dc91c",
@@ -42080,7 +42323,8 @@
 "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/house-maintenance/plugs-and-fuses/",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-31"
+"code": "EL-31",
+"hazard": "electric"
 },
 {
 "id": "5b68bdedb7",
@@ -42100,7 +42344,8 @@
 "url": "https://www.ukpowernetworks.co.uk/voltage-changes-in-your-home-or-business",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء أو شركة التوزيع",
-"code": "EL-32"
+"code": "EL-32",
+"hazard": "electric"
 },
 {
 "id": "90a042c78b",
@@ -42120,7 +42365,8 @@
 "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/house-maintenance/extension-leads-cable-reels-and-block-adaptors",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "EL-33"
+"code": "EL-33",
+"hazard": "electric"
 },
 {
 "id": "077e25148f",
@@ -42139,7 +42385,8 @@
 "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/house-maintenance/fire-prevention-tips/",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-34"
+"code": "EL-34",
+"hazard": "electric"
 },
 {
 "id": "d782e14725",
@@ -42157,7 +42404,8 @@
 "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/house-maintenance/fire-prevention-tips/",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "EL-35"
+"code": "EL-35",
+"hazard": "electric"
 },
 {
 "id": "966f1cf943",
@@ -42176,7 +42424,8 @@
 "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/house-maintenance/plugs-and-fuses/",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "EL-36"
+"code": "EL-36",
+"hazard": "electric"
 },
 {
 "id": "4ec9bdded1",
@@ -42195,7 +42444,8 @@
 "url": "https://www.electrical-installation.org/enwiki/Earthing_connections",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-37"
+"code": "EL-37",
+"hazard": "electric"
 },
 {
 "id": "765606d24e",
@@ -42213,7 +42463,8 @@
 "url": "https://www.electrical-installation.org/enwiki/Connection_and_choice_for_protective_earthing_conductor",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-38"
+"code": "EL-38",
+"hazard": "electric"
 },
 {
 "id": "4de36fb050",
@@ -42233,7 +42484,8 @@
 "url": "https://www.electrical-installation.org/enwiki/Connection_and_choice_for_protective_earthing_conductor",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-39"
+"code": "EL-39",
+"hazard": "electric"
 },
 {
 "id": "17ece02a42",
@@ -42253,7 +42505,8 @@
 "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/garden/",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "EL-40"
+"code": "EL-40",
+"hazard": "electric"
 },
 {
 "id": "5a56e8d912",
@@ -42272,7 +42525,8 @@
 "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/garden/",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "EL-41"
+"code": "EL-41",
+"hazard": "electric"
 },
 {
 "id": "317620b446",
@@ -42290,7 +42544,8 @@
 "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/garden/",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "EL-42"
+"code": "EL-42",
+"hazard": "electric"
 },
 {
 "id": "99df79ecbd",
@@ -42309,7 +42564,8 @@
 "url": "https://www.electrical-installation.org/enwiki/Basic_motor_protection_scheme:_circuit-breaker_%2B_contactor_%2B_thermal_relay",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-43"
+"code": "EL-43",
+"hazard": "electric"
 },
 {
 "id": "6b77c9e322",
@@ -42330,7 +42586,8 @@
 "url": "https://www.se.com/us/en/faqs/FAQ000278064/",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-44"
+"code": "EL-44",
+"hazard": "electric"
 },
 {
 "id": "172140239f",
@@ -42353,7 +42610,8 @@
 "url": "https://www.eaton.com/content/dam/eaton/products/electrical-circuit-protection/fuses/solution-center/bus-ele-tech-lib-motor-single-phasing-voltage-unbalance.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "EL-45"
+"code": "EL-45",
+"hazard": "electric"
 },
 {
 "id": "2bc5ac983e",
@@ -42374,7 +42632,8 @@
 "url": "https://thermex.lv/wp-content/uploads/2025/06/eu-manual-text-thermex-eagle_en_upd_preview.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "WH-01"
+"code": "WH-01",
+"hazard": "electric"
 },
 {
 "id": "ac5440cdaf",
@@ -42394,7 +42653,8 @@
 "url": "https://thermex.lv/wp-content/uploads/2025/06/eu-manual-text-thermex-eagle_en_upd_preview.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "E2"
+"code": "E2",
+"hazard": "electric"
 },
 {
 "id": "b033795b3e",
@@ -42413,7 +42673,8 @@
 "url": "https://thermex.lv/wp-content/uploads/2025/06/eu-manual-text-thermex-eagle_en_upd_preview.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "فني",
-"code": "E3"
+"code": "E3",
+"hazard": "electric"
 },
 {
 "id": "33a80735b2",
@@ -42432,7 +42693,8 @@
 "url": "https://thermex.lv/wp-content/uploads/2025/06/eu-manual-text-thermex-eagle_en_upd_preview.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "فني",
-"code": "E4"
+"code": "E4",
+"hazard": "electric"
 },
 {
 "id": "a10318a576",
@@ -42453,7 +42715,8 @@
 "url": "https://thermex.lv/wp-content/uploads/2025/06/eu-manual-text-thermex-eagle_en_upd_preview.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "WH-05"
+"code": "WH-05",
+"hazard": "electric"
 },
 {
 "id": "bd9a672487",
@@ -42472,7 +42735,8 @@
 "url": "https://thermex.lv/wp-content/uploads/2025/06/eu-manual-text-thermex-eagle_en_upd_preview.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "فني",
-"code": "WH-06"
+"code": "WH-06",
+"hazard": "electric"
 },
 {
 "id": "e0ad293962",
@@ -42491,7 +42755,8 @@
 "url": "https://thermex.lv/wp-content/uploads/2025/06/eu-manual-text-thermex-eagle_en_upd_preview.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "فني",
-"code": "WH-07"
+"code": "WH-07",
+"hazard": "electric"
 },
 {
 "id": "149ad12d56",
@@ -42510,7 +42775,8 @@
 "url": "https://thermex.lv/wp-content/uploads/2025/06/eu-manual-text-thermex-eagle_en_upd_preview.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "WH-08"
+"code": "WH-08",
+"hazard": "electric"
 },
 {
 "id": "598ccbc7fd",
@@ -42528,7 +42794,8 @@
 "url": "https://thermex.lv/wp-content/uploads/2025/06/eu-manual-text-thermex-eagle_en_upd_preview.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "WH-09"
+"code": "WH-09",
+"hazard": "electric"
 },
 {
 "id": "4612d1e743",
@@ -42549,7 +42816,8 @@
 "url": "https://thermex.lv/wp-content/uploads/2025/06/eu-manual-text-thermex-eagle_en_upd_preview.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "WH-10"
+"code": "WH-10",
+"hazard": "electric"
 },
 {
 "id": "316355daf2",
@@ -42567,7 +42835,8 @@
 "url": "https://thermex.lv/wp-content/uploads/2025/06/eu-manual-text-thermex-eagle_en_upd_preview.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "WH-11"
+"code": "WH-11",
+"hazard": "electric"
 },
 {
 "id": "e3a79fd457",
@@ -42586,7 +42855,8 @@
 "url": "https://thermex.lv/wp-content/uploads/2025/06/eu-manual-text-thermex-eagle_en_upd_preview.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "فني",
-"code": "WH-12"
+"code": "WH-12",
+"hazard": "electric"
 },
 {
 "id": "60999983e6",
@@ -42606,7 +42876,8 @@
 "url": "https://brochure.ariston.com/wp-content/uploads/2021/05/ANDRIS-LUX-MANUAL.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "فني",
-"code": "WH-13"
+"code": "WH-13",
+"hazard": "electric"
 },
 {
 "id": "9da1f67749",
@@ -42624,7 +42895,8 @@
 "url": "https://brochure.ariston.com/wp-content/uploads/2021/05/ANDRIS-LUX-MANUAL.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "WH-14"
+"code": "WH-14",
+"hazard": "electric"
 },
 {
 "id": "3b6736e226",
@@ -42643,7 +42915,8 @@
 "url": "https://thermex.lv/wp-content/uploads/2025/06/eu-manual-text-thermex-eagle_en_upd_preview.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت ثم فني",
-"code": "WH-15"
+"code": "WH-15",
+"hazard": "electric"
 },
 {
 "id": "8c0bc390e4",
@@ -42661,7 +42934,8 @@
 "url": "https://brochure.ariston.com/wp-content/uploads/2021/05/ANDRIS-LUX-MANUAL.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "سباك",
-"code": "WH-16"
+"code": "WH-16",
+"hazard": "electric"
 },
 {
 "id": "8274f69b60",
@@ -42672,6 +42946,7 @@
 "sym": "أول أكسيد الكربون من أجهزة الاحتراق",
 "cause": "أول أكسيد الكربون غاز بلا لون ولا ريحة بينتج من الاحتراق الناقص في الأجهزة اللي بتشتغل بوقود، ومنها سخانات المياه والأفران والدفايات. الأجهزة المعطوبة بتقتل أكتر من 200 شخص سنويًا في أمريكا وحدها.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "اتأكد إن الأجهزة مركّبة ومشغّلة حسب تعليمات الشركة والكود المحلي.",
 "وافحص المداخن والمواسير سنويًا من الانسداد والتآكل والفك.",
 "ومتعملش صيانة لأجهزة الوقود من غير علم وأدوات.",
@@ -42721,7 +42996,8 @@
 "url": "https://brochure.ariston.com/wp-content/uploads/2021/05/ANDRIS-LUX-MANUAL.pdf",
 "level": "1 - وثيقة معتمدة",
 "who": "فني",
-"code": "WH-17"
+"code": "WH-17",
+"hazard": "electric"
 },
 {
 "id": "3abb2f38d6",
@@ -42740,7 +43016,8 @@
 "url": "https://download.se.com/files?p_Doc_Ref=Socket01c&p_enDocType=Instruction+sheet",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "SK-01"
+"code": "SK-01",
+"hazard": "electric"
 },
 {
 "id": "c27a9b4a52",
@@ -42759,7 +43036,8 @@
 "url": "https://download.se.com/files?p_Doc_Ref=Socket01c&p_enDocType=Instruction+sheet",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "SK-02"
+"code": "SK-02",
+"hazard": "electric"
 },
 {
 "id": "91c49d34ba",
@@ -42777,7 +43055,8 @@
 "url": "https://download.se.com/files?p_Doc_Ref=Socket01c&p_enDocType=Instruction+sheet",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "SK-03"
+"code": "SK-03",
+"hazard": "electric"
 },
 {
 "id": "5db94e87c1",
@@ -42796,7 +43075,8 @@
 "url": "https://download.se.com/files?p_Doc_Ref=Socket01c&p_enDocType=Instruction+sheet",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "SK-04"
+"code": "SK-04",
+"hazard": "electric"
 },
 {
 "id": "da9ed62634",
@@ -42814,7 +43094,8 @@
 "url": "https://download.se.com/files?p_Doc_Ref=Socket01c&p_enDocType=Instruction+sheet",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "SK-05"
+"code": "SK-05",
+"hazard": "electric"
 },
 {
 "id": "c39d3b0d64",
@@ -42833,7 +43114,8 @@
 "url": "https://download.se.com/files?p_Doc_Ref=Socket01c&p_enDocType=Instruction+sheet",
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
-"code": "SK-06"
+"code": "SK-06",
+"hazard": "electric"
 },
 {
 "id": "dec4f0de5a",
@@ -42852,7 +43134,8 @@
 "url": "https://download.se.com/files?p_Doc_Ref=Socket01c&p_enDocType=Instruction+sheet",
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
-"code": "SK-07"
+"code": "SK-07",
+"hazard": "electric"
 },
 {
 "sec": "gas",
@@ -42862,6 +43145,7 @@
 "sym": "ريحة غاز في البيت",
 "cause": "أي شمعة أو مفتاح كهربائي أو تليفون ممكن يولّع الغاز.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "متحاولش تشغّل أي جهاز",
 "متلمسش أي مفتاح كهربائي",
 "متستخدمش تليفون جوه البيت",
@@ -42886,6 +43170,7 @@
 "sym": "تركيب وصيانة سخان الغاز",
 "cause": "التركيب والخدمة لازم يكونوا بفني مؤهل أو وكيل خدمة أو مورد الغاز.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "متصلحش السخان بنفسك واستعن بفني مؤهل",
 "أي شغل في السخان أو المدخنة أو التنفيس يتعمل بفني غاز مرخّص."
 ],
@@ -42905,6 +43190,7 @@
 "sym": "مدخنة سخان الغاز",
 "cause": "التنفيس لازم يكون متوصل صح للخارج، وأي انسداد أو فصل بيخلي غازات الاحتراق ترجع للبيت.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "راجع مسار التنفيس، المروحة",
 "الوصلات ومتسدش مدخل هوا التخفيف",
 "أي شغل في السخان أو المدخنة أو التنفيس يتعمل بفني غاز مرخّص."
@@ -42925,6 +43211,7 @@
 "sym": "فحص المداخن سنويًا",
 "cause": "CPSC بتوصي بفحص نظام التدفئة سنويًا بفني، وفحص المداخن من الانسداد والتآكل والفك الجزئي أو الكامل والوصلات السايبة.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "اعمل فحص سنوي للمداخن، التنفيس، الوصلات",
 "أي شغل في السخان أو المدخنة أو التنفيس يتعمل بفني غاز مرخّص."
 ],
@@ -42944,6 +43231,7 @@
 "sym": "أعراض أول أكسيد الكربون",
 "cause": "الأعراض الأولية شبيهة بالبرد من غير حرارة، وبتتحسن لما تسيب المكان.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "اطلع للهوا الطلق فورًا",
 "اتصل بالطوارئ وافحص الأجهزة، المداخن",
 "أي شغل في السخان أو المدخنة أو التنفيس يتعمل بفني غاز مرخّص."
@@ -42964,6 +43252,7 @@
 "sym": "مواد قابلة للاشتعال جنب سخان الغاز",
 "cause": "دليل الشركة بيمنع تخزين بنزين أو سوائل وبخارات قابلة للاشتعال جنب السخان أو أي جهاز.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "شيل أي مواد قابلة للاشتعال من مكان السخان",
 "متخزنش بنزين أو بخارات قابلة للاشتعال جنبه",
 "أي شغل في السخان أو المدخنة أو التنفيس يتعمل بفني غاز مرخّص."
@@ -42984,6 +43273,7 @@
 "sym": "سخان الغاز في مكان مغلق",
 "cause": "نقص هوا الاحتراق والتخفيف بيزود خطر أول أكسيد الكربون.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "وفّر تهوية دائمة للمكان",
 "راجع اشتراطات هوا الاحتراق في دليل الشركة والكود",
 "أي شغل في السخان أو المدخنة أو التنفيس يتعمل بفني غاز مرخّص."
@@ -43004,6 +43294,7 @@
 "sym": "خدمة أجهزة الوقود بغير علم",
 "cause": "CPSC بتحذر من صيانة أجهزة الوقود من غير علم وأدوات، وبتطلب الرجوع لدليل المالك في أي تعديل بسيط.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "سيب الصيانة لفني مؤهل",
 "وارجع للدليل في التعديلات البسيطة",
 "أي شغل في السخان أو المدخنة أو التنفيس يتعمل بفني غاز مرخّص."
@@ -43038,7 +43329,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "495b7b1780",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "hvac",
@@ -43059,7 +43351,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "3f479e2d1e",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "hvac",
@@ -43083,7 +43376,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "b9792dfba6",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "hvac",
@@ -43101,7 +43395,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "eb4d9db364",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "hvac",
@@ -43119,7 +43414,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "bef6010ed8",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "hvac",
@@ -43137,7 +43433,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "e9e416cac9",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "hvac",
@@ -43155,7 +43452,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "f3a34b869b",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "hvac",
@@ -43173,7 +43471,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "cc812557ec",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "hvac",
@@ -43192,7 +43491,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "f63c19a35c",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "hvac",
@@ -43212,7 +43512,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "ac15c5f2ee",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "hvac",
@@ -43230,7 +43531,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "431f2c9cc2",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "hvac",
@@ -43249,7 +43551,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "فني تكييف",
 "id": "19cead7d93",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "hvac",
@@ -43267,7 +43570,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "فني تكييف",
 "id": "348367b8fb",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "hvac",
@@ -43285,7 +43589,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "فني تكييف",
 "id": "463733c943",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "hvac",
@@ -43303,7 +43608,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "فني تكييف",
 "id": "0c7c740150",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "hvac",
@@ -43322,7 +43628,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "فني أو صاحب البيت",
 "id": "dde8106df1",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "hvac",
@@ -43341,7 +43648,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "فني كهرباء",
 "id": "076d9147ab",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "hvac",
@@ -43360,7 +43668,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "60269c2265",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "hvac",
@@ -43377,7 +43686,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "696e5e9686",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "hvac",
@@ -43395,7 +43705,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "فني",
 "id": "a749c8118d",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "hvac",
@@ -43412,7 +43723,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "فني أو صاحب البيت",
 "id": "fbed124a57",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "cleaning",
@@ -43435,7 +43747,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "6dcf26571d",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "cleaning",
@@ -43453,7 +43766,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "781bb3e23a",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "cleaning",
@@ -43470,7 +43784,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "609d133633",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "cleaning",
@@ -43487,7 +43802,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "3785550a7b",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "cleaning",
@@ -43505,7 +43821,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "ff0ce72d11",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "pests",
@@ -43523,7 +43840,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "899a233223",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "pests",
@@ -43543,7 +43861,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "6f8a8f8201",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "pests",
@@ -43561,7 +43880,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "d280cf0a48",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "pests",
@@ -43579,7 +43899,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "faaf969b9a",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "pests",
@@ -43597,7 +43918,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "e650086b92",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "pests",
@@ -43615,7 +43937,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "180d12b833",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "pests",
@@ -43634,7 +43957,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "8902587d80",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "pests",
@@ -43652,7 +43976,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "d108f527e9",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "pests",
@@ -43670,7 +43995,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "a32a444910",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "pests",
@@ -43688,7 +44014,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "مختص مكافحة",
 "id": "fb1ba6b381",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "pests",
@@ -43705,7 +44032,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "5a4db80bae",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "pests",
@@ -43722,7 +44050,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "c033ffbbcd",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "pests",
@@ -43739,7 +44068,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "1fe87df27b",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "pests",
@@ -43757,7 +44087,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "d1daa2960a",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "pests",
@@ -43774,7 +44105,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "a4c474c9f4",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "pests",
@@ -43794,7 +44126,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "5b8b2fb8d9",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "pests",
@@ -43812,7 +44145,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "5d715782b9",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "pests",
@@ -43830,7 +44164,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "de83deda02",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "pests",
@@ -43848,7 +44183,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "a8826c36ed",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "pests",
@@ -43866,7 +44202,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "30c39f50ac",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "pests",
@@ -43884,7 +44221,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "3db2a1c85c",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "pests",
@@ -43902,7 +44240,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "ec7899faa6",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "pests",
@@ -43920,7 +44259,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "26f1562c4b",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "pests",
@@ -43938,7 +44278,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "35b3a42433",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "pests",
@@ -43959,7 +44300,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "49949414e0",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "pests",
@@ -43977,7 +44319,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "d2ec02b171",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "pests",
@@ -43995,7 +44338,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "d721ec901b",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "pests",
@@ -44013,7 +44357,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "8708f65d5c",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "pests",
@@ -44032,7 +44377,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "c1daf47bfa",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "pests",
@@ -44051,7 +44397,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "3be252c86d",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "pests",
@@ -44069,7 +44416,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "5390d36513",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "pests",
@@ -44087,7 +44435,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت أو مختص",
 "id": "2794542b54",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "pests",
@@ -44104,7 +44453,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "291b7ba4db",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "pests",
@@ -44122,7 +44472,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "f34eb2aaec",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "pests",
@@ -44140,7 +44491,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "0b80a9375f",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "pests",
@@ -44160,7 +44512,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت أو مختص",
 "id": "33be8f9004",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "cleaning",
@@ -44177,7 +44530,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "9fb9985bfd",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "cleaning",
@@ -44195,7 +44549,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "01b7c9f520",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "cleaning",
@@ -44214,7 +44569,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "37acd95b09",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "cleaning",
@@ -44234,7 +44590,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "c95dac5e18",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "cleaning",
@@ -44252,7 +44609,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "d80d88125d",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "cleaning",
@@ -44270,7 +44628,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "5e7ef22a61",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "cleaning",
@@ -44291,7 +44650,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "2f21a26f74",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "cleaning",
@@ -44312,7 +44672,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "8c187c450b",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "cleaning",
@@ -44348,7 +44709,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "a7d586e3aa",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "cleaning",
@@ -44367,7 +44729,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "c0067d1211",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "cleaning",
@@ -44384,7 +44747,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "5746f907db",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "cleaning",
@@ -44402,7 +44766,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "d476eb407b",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "cleaning",
@@ -44423,7 +44788,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "6ba8bc617d",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "cleaning",
@@ -44440,7 +44806,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "7a654a26a0",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "cleaning",
@@ -44458,7 +44825,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "57723a9d32",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "cleaning",
@@ -44478,7 +44846,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "7f285a9b87",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "cleaning",
@@ -44498,7 +44867,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "42cf39c9ab",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "cleaning",
@@ -44516,7 +44886,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "4b992d07ec",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "cleaning",
@@ -44534,7 +44905,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "77aa998bf2",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "cleaning",
@@ -44551,7 +44923,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "a0d2e72423",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "cleaning",
@@ -44572,7 +44945,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "230e2a89ff",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "cleaning",
@@ -44594,7 +44968,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "05e8b8b5da",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "cleaning",
@@ -44614,7 +44989,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "02d51f4fb2",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "cleaning",
@@ -44632,7 +45008,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "8e99b59160",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "cleaning",
@@ -44649,7 +45026,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "185cc99d0d",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "cleaning",
@@ -44666,7 +45044,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "cc1de7132e",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "cleaning",
@@ -44683,7 +45062,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "a50013eabc",
-"video": null
+"video": null,
+"hazard": "electric"
 },
 {
 "sec": "garden",
@@ -44702,7 +45082,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "076e038cb6",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "garden",
@@ -44722,7 +45103,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "fc271d981b",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "garden",
@@ -44740,7 +45122,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "8168e36e1f",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "garden",
@@ -44759,7 +45142,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "f3a94b754b",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "garden",
@@ -44778,7 +45162,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "1f8e9910a0",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "garden",
@@ -44796,7 +45181,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "43418b7519",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "garden",
@@ -44817,7 +45203,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "11ad843190",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "garden",
@@ -44835,7 +45222,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "6853f51e87",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "garden",
@@ -44855,7 +45243,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "f4f92e8295",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "garden",
@@ -44874,7 +45263,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "60d420b3d5",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "garden",
@@ -44892,7 +45282,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "326a980f44",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "garden",
@@ -44910,7 +45301,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "1c2caac381",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "garden",
@@ -44928,7 +45320,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "e917dd905c",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "garden",
@@ -44946,7 +45339,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "9137090d74",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "garden",
@@ -44966,7 +45360,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "64f09c117d",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "garden",
@@ -44984,7 +45379,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "0704254ae7",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "garden",
@@ -45004,7 +45400,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "76e9afb647",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "garden",
@@ -45022,7 +45419,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "9a6aeeeb38",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "garden",
@@ -45040,7 +45438,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "5b81637a8f",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "garden",
@@ -45059,7 +45458,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "5bc574fe00",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "garden",
@@ -45079,7 +45479,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "3e3239fe8b",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "garden",
@@ -45099,7 +45500,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "55a88ebbb0",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "garden",
@@ -45117,7 +45519,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "3682d78e29",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "garden",
@@ -45135,7 +45538,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "11e265485e",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "garden",
@@ -45152,7 +45556,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "44c8e31d35",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "garden",
@@ -45170,7 +45575,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "c5688a8e94",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "garden",
@@ -45189,7 +45595,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "a93b070e58",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "garden",
@@ -45207,7 +45614,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "1f44dffb1d",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "garden",
@@ -45227,7 +45635,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "bb508929f7",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "garden",
@@ -45247,7 +45656,8 @@
 "level": "1 - وثيقة معتمدة",
 "who": "صاحب البيت",
 "id": "2161696067",
-"video": null
+"video": null,
+"hazard": "none"
 },
 {
 "sec": "gas",
@@ -45257,6 +45667,7 @@
 "sym": "الشعلة بتطفي بعد ما تسيب زرار الغاز",
 "cause": "أسباب شائعة: توصيل الثرموكوبل مرتخي عند صمام الغاز، الثرموكوبل مش داخل في حامله، الشعلة مش مغطية الثرموكوبل، ثرموكوبل ضعيف، أو مفتاح حراري فصل.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "اتأكد إن الثرموكوبل مركّب بالكامل في حامل الشعلة",
 "افحص التوصيل عند الصمام",
 "نضّف فتحة الشعلة",
@@ -45280,6 +45691,7 @@
 "sym": "اختبار الثرموكوبل بالمليمتر",
 "cause": "الثرموكوبل بيتقاس بالفولت وهو شغال، والقيمة المتوقعة 13 ملي فولت أو أكتر.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "شغّل الشعلة",
 "سيبها 3 دقايق",
 "قيس بالمليمتر بين غلاف الثرموكوبل",
@@ -45303,6 +45715,7 @@
 "sym": "الثرموكوبل مش داخل في حامله",
 "cause": "لو الثرموكوبل مش مثبت بالكامل في حامل الشعلة، الحرارة مش بتوصله والمفتاح بيفصل.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "فك الثرموكوبل من الصمام",
 "ثبّته بالكامل في حامل الشعلة",
 "رجّعه للصمام",
@@ -45325,6 +45738,7 @@
 "sym": "ربط الثرموكوبل عند صمام الغاز",
 "cause": "التوصيل لازم يكون محكم بإيدك وربع لفة زيادة، مش مشدود زيادة ولا مرتخي.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "اربط صامولة الثرموكوبل بإيدك",
 "زوّد ربع لفة بمفتاح",
 "متشدش أكتر من كده",
@@ -45346,6 +45760,7 @@
 "sym": "الشعلة مش مغطية الثرموكوبل",
 "cause": "الشعلة لازم تكون زرقاء ومغطية لطرف الثرموكوبل بالكامل.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "نضّف فتحة الشعلة أو بدّلها",
 "ظبط الشعلة لحد ما تغطي طرف الثرموكوبل",
 "أي شغل في السخان أو المدخنة أو التنفيس أو ضغط الغاز يتعمل بفني غاز مرخّص."
@@ -45366,6 +45781,7 @@
 "sym": "الشعلة شغالة والبرنر الرئيسي مش بيولع",
 "cause": "أسباب: إعداد الحرارة واطي، الحرارة كافية فالصمام مقفول، غاز غير كافي، أو الصمام خارج المعايرة.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "ارفع إعداد الحرارة",
 "اتأكد إن الضغط كافي عند المدخل",
 "لو استمر اطلب فحص الصمام",
@@ -45387,6 +45803,7 @@
 "sym": "شعلة صفراء أو برتقالية",
 "cause": "الشعلة الصفراء معناها احتراق غير كامل بسبب نقص الهوا، وده بيعمل سخام وأول أكسيد كربون.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "أوقف السخان",
 "اطلب فحص فني",
 "اتأكد إن فتحات الهوا مش مسدودة",
@@ -45409,6 +45826,7 @@
 "sym": "سخام على السخان",
 "cause": "السخام من أعراض الاحتراق غير الكامل ونقص الهوا، وممكن يكون معاه أول أكسيد كربون.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "أوقف السخان",
 "اطلب فحص المدخنة والهوا وضغط الغاز",
 "متشغّلش السخان قبل الفحص",
@@ -45430,6 +45848,7 @@
 "sym": "كمية الهوا المطلوبة للاحتراق",
 "cause": "كل 1000 BTU محتاجة هوا يعادل 12.5 قدم مكعب. سخان 40 ألف BTU محتاج 500 قدم مكعب هوا نضيف.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "احسب الهوا المطلوب لسخانك حسب قدرته",
 "اتأكد إن المكان فيه هوا كافي",
 "راجع دليل التركيب",
@@ -45451,6 +45870,7 @@
 "sym": "اختبار كفاية الهوا في المكان",
 "cause": "الاختبار: تشغيل كل الأجهزة والمراوح الشافطة مع قفل الشبابيك والأبواب، ثم ملاحظة لون الشعلة.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "شغّل كل الأجهزة",
 "المراوح الشافطة",
 "اقفل الشبابيك، الأبواب",
@@ -45476,6 +45896,7 @@
 "sym": "فتحات الهوا مسدودة حول السخان",
 "cause": "الهوا لازم يدخل من قاعدة السخان ومن تحت درافت هود، وسد الفتحات بيسبب نقص أكسجين.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "شيل أي عزل أو أشياء حوالين قاعدة السخان",
 "سيب مسافة فاضية حواليه",
 "متسدش فتحة الهوا تحت الدرافت هود",
@@ -45497,6 +45918,7 @@
 "sym": "فحص سحب المدخنة",
 "cause": "السحب بيتفحص عند درافت هود بمصدر دخان أو عود كبريت.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "شغّل السخان",
 "قرّب مصدر دخان عند الدرافت هود",
 "اتأكد إن الدخان بيتسحب لجوه المدخنة مش بيرجع للغرفة",
@@ -45539,6 +45961,7 @@
 "sym": "تنظيف حساس اللهب",
 "cause": "الحساس بيتنضف بصوف ناعم، وأهم حتة فيه الكوع بزاوية 90 درجة.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "نضّف الحساس بصوف ناعم",
 "نضّف الكوع كويس",
 "اتأكد من توصيل السلك بعد التنضيف",
@@ -45560,6 +45983,7 @@
 "sym": "الشعلة بتطفي أثناء أو بعد استخدام المياه السخنة",
 "cause": "غالبًا مفتاح الحرارة العالية أو حساسات الأمان قطعت دايرة الشعلة، بسبب تهوية غلط أو كلس في المبادل أو مياه داخلة سخنة.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "راجع التهوية حسب دليل التركيب",
 "اتأكد إن المياه الداخلة باردة",
 "افحص الكلس في المبادل الحراري",
@@ -45581,6 +46005,7 @@
 "sym": "السخان مش بيولع مع فتح المياه",
 "cause": "السخان الفوري محتاج تدفق كافي عشان يولع: ربع جالون في 30 ثانية أو أقل يعني نصف جالون في الدقيقة.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "افتح الصنبور الساخن بالكامل",
 "املأ عبوة ربع جالون",
 "قيس الوقت",
@@ -45603,6 +46028,7 @@
 "sym": "ضغط المياه واطي وحرارة المياه بتتغير",
 "cause": "السخان الفوري بيعدّل الغاز حسب التدفق، فلما الضغط يكون متقلب الحرارة بتتقلب. أقل ضغط للمنزل 30 psi.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "قيس ضغط المياه عند مدخل السخان",
 "ركّب محبس تنظيم ضغط لو الضغط متقلب",
 "اتأكد إن الضغط 30 psi أو أكتر",
@@ -45624,6 +46050,7 @@
 "sym": "كلس في المبادل الحراري",
 "cause": "الكلس بيضيّق مسار المياه، والمياه بتسخن زيادة وتغلي وتعمل صوت، وممكن تقطع الشعلة.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "افحص المبادل الحراري للكلس",
 "نضّفه حسب تعليمات الشركة",
 "ركّب معالجة للمياه لو العسر عالي",
@@ -45645,6 +46072,7 @@
 "sym": "فلتر مدخل المياه مسدود",
 "cause": "الفلتر بيسد بالرواسب ومع الوقت بيقلل التدفق تحت حد التشغيل.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "افصل المياه عن السخان",
 "فك فلتر المدخل ونضّفه",
 "رجّعه واتأكد من التدفق قبل التشغيل",
@@ -45666,6 +46094,7 @@
 "sym": "هوا في خط الغاز بعد أعمال",
 "cause": "بعد تركيب أو أعمال في خط الغاز بيبقى فيه هوا في الخط، والسخان محتاج تفريغ الهوا.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "اضغط زرار الشعلة",
 "سيب زرار الغاز مضغوط",
 "اضغط الإشعال كل كام ثانية",
@@ -45710,6 +46139,7 @@
 "sym": "مكان جهاز إنذار أول أكسيد الكربون",
 "cause": "الإنذار لازم يكون بره غرف النوم وعلى كل دور في البيت، وبيتجرّب كل شهر.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "ركّب إنذار بره غرف النوم",
 "ركّب واحد على كل دور",
 "اضغط زرار الاختبار كل شهر",
@@ -45731,6 +46161,7 @@
 "sym": "مش كفاية مياه سخنة",
 "cause": "أسباب: إعداد حرارة واطي، مياه داخلة باردة جدًا، استخدام في أوقات الذروة، سخان أصغر من الاحتياج، أو الصمام خارج المعايرة.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "ارفع إعداد الحرارة تدريجيًا",
 "وزّع الاستخدام على أوقات مختلفة",
 "راجع حجم السخان مع الاحتياج",
@@ -46033,6 +46464,7 @@
 "sym": "مفيش شرارة في سخان الغاز الفوري",
 "cause": "دليل تورنيدو بيبدأ بفحص البطاريات وبعدها اللمبة في لوحة MP.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "افحص البطاريات",
 "بدّلها لو ضعيفة",
 "افحص لمبة LED في لوحة MP",
@@ -46056,6 +46488,7 @@
 "sym": "مصدر الطاقة في موديلات Multi Power",
 "cause": "الموديلات دي بتشتغل بشاحن أو باور بانك أو بطاريات بجهد 5 فولت وتيار 1 أمبير.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "استخدم شاحن أو باور بانك 5 فولت 1 أمبير",
 "تأكد إن الكابل سليم",
 "لو السخان موديل MP",
@@ -46079,6 +46512,7 @@
 "sym": "لمبة MP منورة والسخان مش بيولع",
 "cause": "الدليل بيوجّه إن اللمبة المنورة معناها إن المشكلة محتاجة خدمة، واللمبة المطفية معناها تجربة مصدر طاقة تاني.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "لو اللمبة منورة اتصل بخدمة العملاء",
 "لو مطفية جرّب شاحن أو كابل تاني",
 "متفتحش اللوحة بنفسك",
@@ -46146,6 +46580,7 @@
 "sym": "خرطوم المياه السخنة",
 "cause": "الدليل بيشترط إن خرطوم المياه السخنة يتحمل درجات الحرارة العالية.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "استخدم خرطوم مخصص للمياه السخنة",
 "متستخدمش خرطوم بارد مكانه",
 "افحصه بعد التركيب",
@@ -46190,6 +46625,7 @@
 "sym": "قابس الشاحن قريب من المياه",
 "cause": "الدليل بينصح بحماية القابس من رشاش المياه والبخار بعلبة بلاستيك واقية في موديلات Multi Power.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "بعّد القابس عن مصدر الرشاش",
 "ركّب علبة حماية بلاستيك",
 "افحص القابس كل فترة",
@@ -46212,6 +46648,7 @@
 "sym": "كود A1 في السخان الفوري",
 "cause": "كود A1 في أريستون معناه لا شعلة: عطل إشعال. الأسباب المتكررة: مفيش كهربا، محبس الغاز مقفول، أو السخان محتاج تشغيل تاني.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "اتأكد إن السخان",
 "اصل بالكهربا",
 "اتأكد إن محبس الغاز مفتوح",
@@ -46258,6 +46695,7 @@
 "sym": "تغيير نوع الغاز",
 "cause": "التحويل بين الغاز الطبيعي والمسال لازم يتم بمركز خدمة معتمد، ومش شغل صاحب البيت.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "اتصل بمركز خدمة معتمد",
 "متغيرش الفوهات أو الإعدادات بنفسك",
 "راجع نوع الغاز على لوحة السخان",
@@ -46280,6 +46718,7 @@
 "sym": "صيانة سنوية للسخان الفوري",
 "cause": "دليل أريستون بيطلب صيانة سنوية بفني مؤهل، وعدم الصيانة بيأثر على الضمان.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "احجز صيانة سنوية بفني مؤهل",
 "خلي الفني يفحص الاحتراق، التهوية",
 "سجّل تاريخ الزيارة",
@@ -46302,6 +46741,7 @@
 "sym": "خطر الحرق من مياه السخان الفوري",
 "cause": "دليل أريستون بيحذر إن المياه فوق 50 درجة مئوية ممكن تسبب حروق خطيرة.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "اضبط درجة الحرارة على 50 أو أقل",
 "اتأكد من الحرارة بإيدك قبل الاستخدام",
 "خلي الدرجة المنخفضة لو فيه أطفال",
@@ -46324,6 +46764,7 @@
 "sym": "فحص السحب بعد التركيب",
 "cause": "الدليل بيطلب فحص تسريب منتجات الاحتراق حوالين درافت هود بعد التركيب: لهب عود الكبريت لازم يتسحب لجوه.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "شغّل السخان كام دقيقة",
 "قرّب عود كبريت مشتعل عند درافت هود",
 "اتأكد إن اللهب بيتسحب لجوه",
@@ -46346,6 +46787,7 @@
 "sym": "وصلات المدخنة غير محكمة",
 "cause": "كل وصلة لازم تكون مربوطة بمسامير ومحكمة، والمدخنة تتفحص للصدأ والتلف.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "افحص كل",
 "صلة في المدخنة",
 "اربط الوصلات بمسامير",
@@ -46368,6 +46810,7 @@
 "sym": "المدخنة مش مبطنة",
 "cause": "السخان لازم يتوصل بمدخنة مبطنة أو نظام تهوية معتمد حسب الكود المحلي.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "راجع المدخنة مع فني معتمد",
 "بطن المدخنة لو مش مبطنة",
 "اتأكد من المقاس المناسب للسخان",
@@ -46389,6 +46832,7 @@
 "sym": "سخان في مكان مقفول بدون هوا",
 "cause": "المساحة المقفولة هي اللي فيها أقل من 50 قدم مكعب هوا لكل 1000 BTU في الساعة، ولازم فيها فتحتين دائمين للهوا.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "اتأكد من حساب الهوا المطلوب للسخان",
 "اعمل فتحتين دائمين للهوا حسب الدليل",
 "متقفلش الفتحات بأي عزل أو أثاث",
@@ -46433,6 +46877,7 @@
 "sym": "نظام مياه مقفول وسخان بدون تمدد",
 "cause": "النظام المقفول بيمنع تمدد المياه مع التسخين، وده بيرفع الضغط ويضر السخان وممكن يضر التوصيلات.",
 "steps": [
+"اقفل محبس الغاز وافتح الشبابيك قبل أي حاجة، ومتحاولش تشغّل الفرن تاني لو شمّيت ريحة غاز، واطلب فني غاز مرخّص.",
 "اتأكد إن فيه",
 "سيلة لتمدد المياه زي خزان تمدد",
 "راجع التركيب مع فني",
