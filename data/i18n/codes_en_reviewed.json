@@ -10441,6 +10441,156 @@
    "m": "The brew unit is not present at brewing time.",
    "k": "The unit.",
    "f": "Check that the unit is fitted."
+  },
+  "GE Appliances|ثلاجة|0526": {
+   "m": "High water flow at brewing time.",
+   "k": "The flow.",
+   "f": "Check the flow."
+  },
+  "GE Appliances|ثلاجة|0708": {
+   "m": "A fault in the dispenser board.",
+   "k": "The board.",
+   "f": "It needs a technician."
+  },
+  "GE Appliances|ثلاجة|0709": {
+   "m": "Check the paddle switch and its wiring.",
+   "k": "The switch or the wire.",
+   "f": "Check the switch."
+  },
+  "GE Appliances|ثلاجة|0713": {
+   "m": "The fresh food door has been open for 15 minutes continuously.",
+   "k": "The door.",
+   "f": "Close the door."
+  },
+  "GE Appliances|ثلاجة|0714": {
+   "m": "The fresh food door was open for 60 minutes in total in the last 24 hours.",
+   "k": "The door or the gasket.",
+   "f": "Check the door and the gasket."
+  },
+  "GE Appliances|ثلاجة|0715": {
+   "m": "The left fresh food door was opened 100 times in the last 24 hours.",
+   "k": "The door or the gasket.",
+   "f": "Check the door and the gasket."
+  },
+  "GE Appliances|ثلاجة|0716": {
+   "m": "The right fresh food door was opened 100 times in the last 24 hours.",
+   "k": "The drawer or the gasket.",
+   "f": "Check the drawer."
+  },
+  "GE Appliances|ثلاجة|0717": {
+   "m": "The freezer door has been open for 15 minutes continuously.",
+   "k": "The door or the gasket.",
+   "f": "Check the door."
+  },
+  "GE Appliances|ثلاجة|0719": {
+   "m": "The freezer door was opened 100 times in the last 24 hours.",
+   "k": "Nothing.",
+   "f": "Nothing to do."
+  },
+  "GE Appliances|ثلاجة|0720": {
+   "m": "N/A: the company wrote N/A in the fault table, so there is no definition.",
+   "k": "-",
+   "f": "-"
+  },
+  "GE Appliances|ثلاجة|0721": {
+   "m": "A fault in the upper automatic fill sensor (clean the sensors).",
+   "k": "The valve or the board.",
+   "f": "Check the valve."
+  },
+  "GE Appliances|ثلاجة|0722": {
+   "m": "A fault in the display board.",
+   "k": "The sensor.",
+   "f": "Clean the sensor."
+  },
+  "GE Appliances|ثلاجة|0724": {
+   "m": "A fault in the dispenser board.",
+   "k": "The board.",
+   "f": "It needs a technician."
+  },
+  "GE Appliances|ثلاجة|0725": {
+   "m": "The dispenser is not connected.",
+   "k": "The connection cable.",
+   "f": "Check the connection."
+  },
+  "GE Appliances|ثلاجة|0750": {
+   "m": "A stuck button on the dispenser board.",
+   "k": "The board.",
+   "f": "Check the panel."
+  },
+  "GE Appliances|ثلاجة|0751": {
+   "m": "A stuck button on the main board.",
+   "k": "The board.",
+   "f": "Check the panel."
+  },
+  "GE Appliances|ثلاجة|0752": {
+   "m": "A stuck button on the main board or the dispenser board.",
+   "k": "The board.",
+   "f": "Check the panel."
+  },
+  "GE Appliances|ثلاجة|0753": {
+   "m": "A button pressed on the main board with the door closed.",
+   "k": "The board.",
+   "f": "Check the panel."
+  },
+  "GE Appliances|ثلاجة|0754": {
+   "m": "A button pressed on the dispenser board.",
+   "k": "The board.",
+   "f": "Check the panel."
+  },
+  "GE Appliances|ثلاجة|0755": {
+   "m": "A fault in the dispenser board.",
+   "k": "The board.",
+   "f": "It needs a technician."
+  },
+  "GE Appliances|ثلاجة|0800": {
+   "m": "A hardware fault in the RFID board: check the filter and its orientation.",
+   "k": "The board or the harness.",
+   "f": "Check the filter and the harness."
+  },
+  "GE Appliances|ثلاجة|0801": {
+   "m": "The RFID board is not responding to the main board.",
+   "k": "The filter or the harness.",
+   "f": "Check the filter."
+  },
+  "GE Appliances|ثلاجة|0802": {
+   "m": "The RFID board cannot find the filter tag: check the filter and its orientation.",
+   "k": "The filter or the harness.",
+   "f": "Check the filter."
+  },
+  "GE Appliances|ثلاجة|CC": {
+   "m": "Compressor or temperature control error.",
+   "k": "",
+   "f": ""
+  },
+  "GE Appliances|ثلاجة|CI": {
+   "m": "Ice maker error.",
+   "k": "",
+   "f": ""
+  },
+  "GE Appliances|ثلاجة|FF": {
+   "m": "The freezer fan motor is damaged.",
+   "k": "",
+   "f": ""
+  },
+  "GE Appliances|ثلاجة|SY CE": {
+   "m": "System communication error.",
+   "k": "",
+   "f": ""
+  },
+  "GE Appliances|ثلاجة|SY EF": {
+   "m": "Evaporator fan communication failure.",
+   "k": "",
+   "f": ""
+  },
+  "GE Appliances|ثلاجة|PF": {
+   "m": "The fridge power was cut and came back.",
+   "k": "",
+   "f": "Make sure the power is back, and clear the code from the panel."
+  },
+  "GE Appliances|ثلاجة|DE": {
+   "m": "The fridge is in demo mode and cooling is switched off.",
+   "k": "",
+   "f": "Unplug the fridge for a minute or two and plug it back in; if the code stays, it needs a service centre."
   }
  }
 }
