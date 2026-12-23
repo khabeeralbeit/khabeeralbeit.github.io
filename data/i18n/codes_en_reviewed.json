@@ -8321,6 +8321,156 @@
    "m": "The fridge shows this code when it senses a problem in its internal system: a damaged component, a control circuit, or a disconnected wire.",
    "k": "",
    "f": "No safe step here: it needs a technician."
+  },
+  "Samsung|غسالة أطباق|1E": {
+   "m": "A blocked filter on Waterwall models; on rotary models it means the heater temperature is high.",
+   "k": "Waterwall: the water is not passing through the fine filter. Rotary: the temperature inside the dishwasher is too hot.",
+   "f": "Waterwall: clean the fine filter at the bottom of the dishwasher, and if the code returns after cleaning, it needs service. Rotary: cut the power at the breaker for half a minute, empty the dishwasher, add detergent and run a normal cycle, and if it returns, it needs service."
+  },
+  "Samsung|غسالة أطباق|IE": {
+   "m": "A blocked filter on Waterwall models; on rotary models it means the heater temperature is high.",
+   "k": "Waterwall: the water is not passing through the fine filter. Rotary: the temperature inside the dishwasher is too hot.",
+   "f": "Waterwall: clean the fine filter at the bottom of the dishwasher, and if the code returns after cleaning, it needs service. Rotary: cut the power at the breaker for half a minute, empty the dishwasher, add detergent and run a normal cycle, and if it returns, it needs service."
+  },
+  "Samsung|غسالة أطباق|3C": {
+   "m": "A pump operating fault: the pump is faulty.",
+   "k": "A fault in the inlet or drain pump.",
+   "f": "Switch the dishwasher off and start the cycle again. If the code stays, it needs service."
+  },
+  "Samsung|غسالة أطباق|3E": {
+   "m": "Too hot water fault: the hot water coming in is hotter than it should be.",
+   "k": "The water heater is set above 80 degrees (176 F).",
+   "f": "Make sure the hot water is not set above 80 degrees. If it is set correctly and the code still shows, it needs service."
+  },
+  "Samsung|غسالة أطباق|5C": {
+   "m": "A drain fault: the dishwasher cannot drain.",
+   "k": "A blocked filter, a kinked drain hose, or a faulty drain pump.",
+   "f": "Check the filter and the drain hose. If it still will not drain, it needs service."
+  },
+  "Samsung|غسالة أطباق|SC": {
+   "m": "A drain fault: the dishwasher cannot drain.",
+   "k": "A blocked filter, a kinked drain hose, or a faulty drain pump.",
+   "f": "Check the filter and the drain hose. If it still will not drain, it needs service."
+  },
+  "Samsung|غسالة أطباق|5E": {
+   "m": "A drain fault: the dishwasher cannot drain.",
+   "k": "A blocked filter, a kinked drain hose, or a faulty drain pump.",
+   "f": "Check the filter and the drain hose. If it still will not drain, it needs service."
+  },
+  "Samsung|غسالة أطباق|SE": {
+   "m": "A drain fault: the dishwasher cannot drain.",
+   "k": "A blocked filter, a kinked drain hose, or a faulty drain pump.",
+   "f": "Check the filter and the drain hose. If it still will not drain, it needs service."
+  },
+  "Samsung|غسالة أطباق|7E": {
+   "m": "A Waterwall inverter fault: the inverter is not moving correctly.",
+   "k": "The inverter mechanism is blocked or faulty.",
+   "f": "It needs service."
+  },
+  "Samsung|غسالة أطباق|9E": {
+   "m": "A low water level fault: there is not enough water in the dishwasher.",
+   "k": "A fault in the water fill.",
+   "f": "Empty the dishwasher, add detergent and run a normal cycle. If the code stays, cut the power at the breaker and it needs service."
+  },
+  "Samsung|غسالة أطباق|AP": {
+   "m": "Access Point mode: the dishwasher is in the mode for pairing with the phone.",
+   "k": "AP mode was switched on to pair with the app.",
+   "f": "If you are not trying to pair it, switch the dishwasher off and on again."
+  },
+  "Samsung|غسالة أطباق|bE": {
+   "m": "A button fault: the panel senses a button held down.",
+   "k": "A stuck or faulty button on the panel.",
+   "f": "Switch the dishwasher off and touch each button on the panel. If a button does not work, or the code returns after switching on, it needs service."
+  },
+  "Samsung|غسالة أطباق|6E": {
+   "m": "A button fault: the panel senses a button held down.",
+   "k": "A stuck or faulty button on the panel.",
+   "f": "Switch the dishwasher off and touch each button on the panel. If a button does not work, or the code returns after switching on, it needs service."
+  },
+  "Samsung|غسالة أطباق|CE": {
+   "m": "A communication fault: the control board cannot talk to the rest of the dishwasher.",
+   "k": "A fault in the harness or the control board.",
+   "f": "Switch the dishwasher off and try switching it on again. If the code stays, it needs service."
+  },
+  "Samsung|غسالة أطباق|HC": {
+   "m": "A high temperature heater fault: the temperature inside the dishwasher is too hot.",
+   "k": "The heater is heating more than it should.",
+   "f": "Cut the power at the breaker for half a minute, empty the dishwasher, add detergent and start a normal cycle."
+  },
+  "Samsung|غسالة أطباق|HE": {
+   "m": "A heater fault: the dishwasher temperature is being read wrongly.",
+   "k": "A fault in the heater or in the temperature reading.",
+   "f": "Empty the dishwasher, add detergent and run a normal cycle. If the code stays, cut the power at the breaker and it needs service."
+  },
+  "Samsung|غسالة أطباق|LC": {
+   "m": "A leak fault: the leak sensor senses moisture. The dishwasher runs by itself and will not switch off while it tries to drain the water.",
+   "k": "Water in the dishwasher base, usually from a leak; on Waterwall models the inverter may be blocked.",
+   "f": "It needs service; on Waterwall models also make sure the water inverter is not blocked."
+  },
+  "Samsung|غسالة أطباق|LE": {
+   "m": "A leak fault: the leak sensor senses moisture. The dishwasher runs by itself and will not switch off while it tries to drain the water.",
+   "k": "Water in the dishwasher base, usually from a leak; on Waterwall models the inverter may be blocked.",
+   "f": "It needs service; on Waterwall models also make sure the water inverter is not blocked."
+  },
+  "Samsung|غسالة أطباق|OC": {
+   "m": "Too much water: there is more water than there should be in the dishwasher.",
+   "k": "Overfilling from a valve or from the water level reading.",
+   "f": "Drain the dishwasher and check the drain path. If it returns, it needs service."
+  },
+  "Samsung|غسالة أطباق|0C": {
+   "m": "Too much water: there is more water than there should be in the dishwasher.",
+   "k": "Overfilling from a valve or from the water level reading.",
+   "f": "Drain the dishwasher and check the drain path. If it returns, it needs service."
+  },
+  "Samsung|غسالة أطباق|oE": {
+   "m": "Too much water: there is more water than there should be in the dishwasher.",
+   "k": "Overfilling from a valve or from the water level reading.",
+   "f": "Drain the dishwasher and check the drain path. If it returns, it needs service."
+  },
+  "Samsung|غسالة أطباق|PC": {
+   "m": "A Zone Wash fault: the intensive washing feature is not working properly.",
+   "k": "A fault in the Zone Wash mechanism.",
+   "f": "Switch the dishwasher off and start the cycle again. If the code stays, it needs service."
+  },
+  "Samsung|غسالة أطباق|PE": {
+   "m": "A half load fault: the feature is not working properly.",
+   "k": "A fault in the half load function.",
+   "f": "Empty the dishwasher, add detergent and run a half load cycle. If the code stays, cut the power at the breaker and it needs service."
+  },
+  "Samsung|غسالة أطباق|tE": {
+   "m": "A temperature sensor fault: the temperature inside the dishwasher is being read wrongly.",
+   "k": "A fault in the temperature sensor.",
+   "f": "Empty the dishwasher, add detergent and run a normal cycle. If the code stays, cut the power at the breaker and it needs service."
+  },
+  "Samsung|غسالة أطباق|1C": {
+   "m": "The dishwasher does not start, or stops early (a 10 to 30 second fill sound) before 1C appears, and it keeps trying to drain with almost no water.",
+   "k": "A blocked filter or a low water level.",
+   "f": "Check the filter, use dishwasher detergent, arrange the dishes evenly, and switch the dishwasher off and on again after 5 minutes."
+  },
+  "Samsung|غسالة أطباق|4C": {
+   "m": "The cycle starts with a short drain, then no new water comes in, the sump stays dry and the dishwasher stops.",
+   "k": "The water tap is closed, the water is off, or the inlet valve or hose is frozen or blocked.",
+   "f": "Check the water tap and the hose for freezing or a blockage."
+  },
+  "Samsung|غسالة أطباق|4E": {
+   "m": "The cycle starts with a short drain, then no new water comes in, the sump stays dry and the dishwasher stops.",
+   "k": "The water tap is closed, the water is off, or the inlet valve or hose is frozen or blocked.",
+   "f": "Check the water tap and the hose for freezing or a blockage."
+  },
+  "Samsung|غسالة أطباق|4C5": {
+   "m": "The dishwasher tries to fill and stops early, and the sump is dry.",
+   "k": "Weak water pressure, a tap that is not open, or a kinked hose.",
+   "f": "Make sure the water is coming in with enough pressure, the tap is open, and the hose is not kinked."
+  },
+  "Samsung|غسالة أطباق|4E5": {
+   "m": "The dishwasher tries to fill and stops early, and the sump is dry.",
+   "k": "Weak water pressure, a tap that is not open, or a kinked hose.",
+   "f": "Make sure the water is coming in with enough pressure, the tap is open, and the hose is not kinked."
+  },
+  "Samsung|غسالة أطباق|5C2": {
+   "m": "The dishwasher tries to drain but the pump does not run, or runs for a moment and stops.",
+   "k": "An obstruction in the pump or the sump.",
+   "f": "Try a forced drain (cancel the cycle) and listen to the sound; disconnect the power, take out the lower rack and the filter, and check the sump for anything in the way such as bones or paper."
   }
  }
 }
