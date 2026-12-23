@@ -9896,6 +9896,166 @@
    "m": "The rinse aid has run out: refill it.",
    "k": "The rinse aid sensor did not see rinse aid for a set number of cycles in a row.",
    "f": "Make sure there is rinse aid in the bottle and that the cap and hose are fitted properly, and change the bottle if it is empty. Press ENTER to run the rinse aid pump, and repeat if needed."
+  },
+  "Hobart|غسالة أطباق|076": {
+   "m": "The sanitiser has run out: refill it.",
+   "k": "The sanitiser sensor did not see sanitiser for a set number of cycles in a row.",
+   "f": "Make sure there is sanitiser in the bottle and that the cap and hose are fitted properly, and change the bottle if it is empty. Press ENTER to run the sanitiser pump, and repeat if needed."
+  },
+  "Hobart|غسالة أطباق|077": {
+   "m": "The detergent has run out: the machine is locked.",
+   "k": "The detergent sensor did not see detergent for 3 cycles in a row, and the machine stays locked until the detergent is changed.",
+   "f": "Make sure there is detergent in the bottle and the cap and hose are fitted properly, and change the bottle if it is empty. Press ENTER to run the detergent pump, and repeat if needed."
+  },
+  "Hobart|غسالة أطباق|079": {
+   "m": "The sanitiser has run out: the machine is locked.",
+   "k": "The sanitiser sensor did not see sanitiser for 3 cycles in a row, and the machine stays locked until the sanitiser is changed.",
+   "f": "Make sure there is sanitiser in the bottle and the cap and hose are fitted properly, and change the bottle if it is empty. Press ENTER to run the sanitiser pump, and repeat if needed."
+  },
+  "Hobart|غسالة أطباق|080": {
+   "m": "Descaling is due: run a delime cycle.",
+   "k": "If the delime lock is on, the machine locks because the delime reminder was ignored 10 times.",
+   "f": "Press the DELIME button and run a descaling cycle to reset the reminder."
+  },
+  "Hobart|غسالة أطباق|081": {
+   "m": "A fault in the final rinse temperature sensor (QTM3).",
+   "k": "The final rinse temperature is 239 F or more, or the sensor is shorted.",
+   "f": "Check the final rinse thermistor and the part number. Check the connections and wires to the board. Check for water leaking onto the wires and connections."
+  },
+  "Hobart|غسالة أطباق|082": {
+   "m": "A fault in the final rinse temperature sensor (QTM3).",
+   "k": "The final rinse temperature is 32 F or less, or the sensor circuit is open.",
+   "f": "Check the final rinse thermistor and the part number. Check the connections and wires to the board. Check for water leaking onto the wires and connections."
+  },
+  "Hobart|غسالة أطباق|083": {
+   "m": "The final rinse temperature is low.",
+   "k": "In the high temperature mode: the final rinse temperature is 122 F or less after two minutes. The document gives a separate condition for the low temperature mode in the same table.",
+   "f": "Check that the high limit has not tripped and that the thermal paste is present. Check the boiler thermistor and the final rinse thermistor for damage, sealing and part number. Check the boiler heater, the wires and the contactor. Make sure there is thermal paste between the sensor and the boiler. Check the fill valve for being stuck open. Check the boiler hose connections for leaks."
+  },
+  "Hobart|غسالة أطباق|084": {
+   "m": "The final rinse temperature is low and the machine has locked.",
+   "k": "In the high temperature mode: the final rinse temperature is 122 F or less after two minutes. The document gives a separate condition for the low temperature mode in the same table.",
+   "f": "Check that the high limit has not tripped and that the thermal paste is present. Check the boiler thermistor and the final rinse thermistor for damage, sealing and part number. Check the boiler heater, the wires and the contactor. Make sure there is thermal paste between the sensor and the boiler. Check the fill valve for being stuck open. Check the boiler hose connections for leaks."
+  },
+  "Hobart|غسالة أطباق|085": {
+   "m": "The overheat protection on the wash tank has tripped.",
+   "k": "The overheat protection signal TAS2 (DI21) is low for at least 5 seconds.",
+   "f": "Check the wash tank heater and reset the protection. Check the contactor. Check the contactor wires. Check the high limit connection for being loose. Make sure there is thermal paste between the sensor and the tank."
+  },
+  "Hobart|غسالة أطباق|086": {
+   "m": "The overheat protection on the boiler has tripped.",
+   "k": "The signal TAS5 (DI22) or TAS6 (DI22) is low for at least 5 seconds.",
+   "f": "Check the boiler heater and reset the protection. Check the contactor. Check the contactor wires. Check the high limit connection for being loose. Make sure there is thermal paste between the sensor and the tank."
+  },
+  "Hobart|غسالة أطباق|087": {
+   "m": "The minimum final rinse temperature was not reached after the cycle repeated.",
+   "k": "The final rinse temperature is below the set point.",
+   "f": "Press the power button for 5 seconds to clear the code; the machine will drain and switch off. Call Hobart service if the code returns after these steps."
+  },
+  "Hobart|غسالة أطباق|088": {
+   "m": "A fault in the wash tank contactor: switch the breaker off and do not drain the machine.",
+   "k": "The contactor monitor CON2 (DI8) is low and the tank heater CON2 (DO9) is also low for more than 3 seconds.",
+   "f": "Switch the power breaker off first, then check the contactor CON2 (DI8) and the auxiliary contacts. Check the cable at connector J29."
+  },
+  "Hobart|غسالة أطباق|089": {
+   "m": "A fault in the boiler contactor: switch the breaker off and do not drain the machine.",
+   "k": "The monitor CON6 or CON7 (DI10) is low and the heater is also low for more than 3 seconds.",
+   "f": "Switch the power breaker off first, then check contactors CON6 and CON7 (DI10) and the auxiliary contacts. Check the cable at connector J29."
+  },
+  "Hobart|غسالة أطباق|090": {
+   "m": "The temperature was not reached: drain the machine and start it again.",
+   "k": "The wash temperature did not reach the minimum in the set time (SCB and SVLT models only).",
+   "f": "Press the power button for 5 seconds to clear the code; the machine will drain and switch off. Call Hobart service if the code returns after these steps."
+  },
+  "Hobart|غسالة أطباق|ADD DETERGENT": {
+   "m": "Detergent has run out on AM15 VL.",
+   "k": "",
+   "f": ""
+  },
+  "Hobart|غسالة أطباق|Door Open": {
+   "m": "The door is open on LXe or AM16X.",
+   "k": "",
+   "f": ""
+  },
+  "Hobart|غسالة أطباق|Door(s) Open": {
+   "m": "CLeN inspection doors are open.",
+   "k": "",
+   "f": ""
+  },
+  "Hobart|غسالة أطباق|DRAIN ERROR": {
+   "m": "A drain error: LXe against AM16X.",
+   "k": "",
+   "f": ""
+  },
+  "Hobart|غسالة أطباق|EA": {
+   "m": "The final rinse sanitising lock (AM15).",
+   "k": "",
+   "f": ""
+  },
+  "Hobart|غسالة أطباق|FILL ERROR": {
+   "m": "The fill time ran out (LXe / AM16X).",
+   "k": "",
+   "f": ""
+  },
+  "Hobart|غسالة أطباق|Probe Err": {
+   "m": "The lower tank float is not submerged.",
+   "k": "",
+   "f": ""
+  },
+  "Hobart|غسالة أطباق|Reset Required": {
+   "m": "Reset the CLeN standby mode: wait 60 seconds.",
+   "k": "",
+   "f": ""
+  },
+  "Hobart|غسالة أطباق|SUMP OVERTEMP": {
+   "m": "The sump overheat protection or the booster heater has tripped.",
+   "k": "",
+   "f": ""
+  },
+  "Hobart|غسالة أطباق|Unload Dishes": {
+   "m": "The rack is waiting for the unload limit switch.",
+   "k": "",
+   "f": ""
+  },
+  "Hobart|غسالة أطباق|050": {
+   "m": "Calibration of pressure sensor AI3 failed.",
+   "k": "After the drain programme, the boiler pressure sensor voltage (AI3) came out above 0.56 or below 0.44 volts.",
+   "f": "Check the rinse pump for being faulty. Check the spray arm jets for blockages. Check the final rinse restrictor for a blockage. Check for scale on the final rinse parts. Check the CU board relay. Check the rinse line for a blockage."
+  },
+  "Hobart|غسالة أطباق|051": {
+   "m": "Calibration of pressure sensor AI4 failed.",
+   "k": "After the drain programme, the tank pressure sensor voltage (AI4) is above 0.56 or below 0.44 volts.",
+   "f": "Make sure the drain lever was open long enough for the machine to empty. Check the drain lever for being stuck. Check the drain line for a blockage."
+  },
+  "Hobart|غسالة أطباق|094": {
+   "m": "A fault in the rinse tank pressure sensor (PRS3).",
+   "k": "The sensor voltage is 4.5 volts or more, or the sensor is shorted.",
+   "f": "Check the wire for damage, being pinched, or corrosion. Check the pressure sensor itself for being faulty. Check the sensor hose for a leak, a kink, or water inside it."
+  },
+  "Hobart|غسالة أطباق|095": {
+   "m": "A fault in the rinse tank pressure sensor (PRS3).",
+   "k": "The sensor voltage is 0.3 volts or less, or the sensor circuit is open.",
+   "f": "Check the wire for damage, being pinched, or corrosion. Check the pressure sensor itself for being faulty. Check the sensor hose for a leak, a kink, or water inside it."
+  },
+  "Hobart|غسالة أطباق|100": {
+   "m": "A fault in the rinse tank temperature sensor (QTM4).",
+   "k": "The tank temperature is 239 F or more, or the sensor is shorted.",
+   "f": "Check the rinse tank thermistor and the part number. Check the connections and wires to the board. Check for water leaking onto the wires and connections."
+  },
+  "Hobart|غسالة أطباق|101": {
+   "m": "A fault in the rinse tank temperature sensor (QTM4).",
+   "k": "The tank temperature is 32 F or less, or the sensor circuit is open.",
+   "f": "Check the rinse tank thermistor and the part number. Check the connections and wires to the board. Check for water leaking onto the wires and connections."
+  },
+  "Hobart|غسالة أطباق|102": {
+   "m": "A fault in the drain water cooling system temperature sensor (DWT / QTM5).",
+   "k": "The sensor temperature is 239 F or more, or the sensor is shorted.",
+   "f": "Make sure the drain water cooling kit is actually fitted (if it is not, the document says to switch it off in the menu). Check the kit thermistor and the part number. Check the connections and wires to the board. Check for water leaking onto the wires and connections."
+  },
+  "Hobart|غسالة أطباق|103": {
+   "m": "A fault in the drain water cooling system temperature sensor (DWT / QTM5).",
+   "k": "The sensor temperature is 32 F or less, or the sensor circuit is open.",
+   "f": "Make sure the drain water cooling kit is actually fitted (if it is not, the document says to switch it off in the menu). Check the kit thermistor and the part number. Check the connections and wires to the board. Check for water leaking onto the wires and connections."
   }
  }
 }
