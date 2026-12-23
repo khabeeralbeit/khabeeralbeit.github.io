@@ -9321,6 +9321,86 @@
    "m": "A fault in relay 1 of the drying heater.",
    "k": "The board or the drying board.",
    "f": "Call the service."
+  },
+  "Electrolux|غسالة ملابس|Ed3": {
+   "m": "A fault in relay 2 of the drying heater.",
+   "k": "The board or the drying board.",
+   "f": "Call the service."
+  },
+  "Electrolux|غسالة ملابس|Ed4": {
+   "m": "A fault in the relay that switches the power between the wash heater and the drying heater (on the drying board).",
+   "k": "The wires, the drying board, or the board.",
+   "f": "Check the drying board and the wires."
+  },
+  "Electrolux|غسالة ملابس|E31": {
+   "m": "A fault in the electronic pressure switch circuit (the pressure switch signal frequency is out of limits).",
+   "k": "The electronic pressure switch, the wires, or the board.",
+   "f": "Check the pressure switch and the wires."
+  },
+  "Electrolux|غسالة ملابس|E32": {
+   "m": "The electronic pressure switch calibration is wrong (the switch gives an unstable signal).",
+   "k": "A blocked filter or pump, a leak in the pressure circuit, or the pressure switch.",
+   "f": "Clean the filter and check the pressure switch."
+  },
+  "Electrolux|غسالة ملابس|E38": {
+   "m": "The water level does not change for at least 30 seconds while the drum is turning.",
+   "k": "A broken motor belt, or a blocked hydraulic pressure switch.",
+   "f": "Check the belt and the pressure switch."
+  },
+  "Electrolux|غسالة ملابس|E3A": {
+   "m": "The heater relay sensing circuit is faulty (the input signal to the processor is always 0 volts or 5 volts).",
+   "k": "The board.",
+   "f": "Call the service."
+  },
+  "Electrolux|غسالة ملابس|E68": {
+   "m": "An earth leakage (the voltage value differs from the base value).",
+   "k": "A leak between the heater and earth.",
+   "f": "Check the heater and the insulation."
+  },
+  "Electrolux|غسالة ملابس|E71": {
+   "m": "The wash temperature sensor is faulty (shorted or open).",
+   "k": "The wires, the sensor, or the board.",
+   "f": "Check the sensor and the wires."
+  },
+  "Electrolux|غسالة ملابس|E72": {
+   "m": "The drying condenser temperature sensor is faulty (voltage out of limits, sensor shorted or open).",
+   "k": "The sensor is fitted wrongly or is faulty, or the drying board.",
+   "f": "Check the sensor and where it is fitted."
+  },
+  "Electrolux|غسالة ملابس|E73": {
+   "m": "The drying duct temperature sensor is faulty (voltage out of limits, sensor shorted or open).",
+   "k": "The sensor is fitted wrongly or is faulty, or the drying board.",
+   "f": "Check the sensor and where it is fitted."
+  },
+  "Electrolux|غسالة ملابس|E74": {
+   "m": "The wash temperature sensor is fitted in the wrong place.",
+   "k": "The sensor is in the wrong place or faulty, or the board.",
+   "f": "Check where the sensor is fitted."
+  },
+  "Electrolux|غسالة ملابس|Eb1 / EH1": {
+   "m": "The mains frequency is out of limits.",
+   "k": "A problem with the power supply or the board.",
+   "f": "Wait until the frequency is back to normal, and check the power supply."
+  },
+  "Electrolux|غسالة ملابس|Eb2 / EH2": {
+   "m": "The mains voltage is too high.",
+   "k": "A problem with the power supply or the board.",
+   "f": "Check the power supply."
+  },
+  "Electrolux|غسالة ملابس|Eb3 / EH3": {
+   "m": "The mains voltage is too low.",
+   "k": "A problem with the power supply or the board.",
+   "f": "Check the power supply."
+  },
+  "Electrolux|غسالة ملابس|EF1": {
+   "m": "The drain filter is blocked (the drain stage is taking too long).",
+   "k": "The drain hose is blocked, kinked or raised too high, or the filter is dirty.",
+   "f": "Clean the filter and check the hose."
+  },
+  "Electrolux|غسالة ملابس|EF2": {
+   "m": "Too much detergent (a lot of foam during draining).",
+   "k": "Too much detergent, a blocked drain hose, or a dirty filter.",
+   "f": "Use less detergent and check the hose and the filter."
   }
  }
 }
