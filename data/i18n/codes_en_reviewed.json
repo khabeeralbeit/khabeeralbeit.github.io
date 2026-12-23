@@ -10056,6 +10056,121 @@
    "m": "A fault in the drain water cooling system temperature sensor (DWT / QTM5).",
    "k": "The sensor temperature is 32 F or less, or the sensor circuit is open.",
    "f": "Make sure the drain water cooling kit is actually fitted (if it is not, the document says to switch it off in the menu). Check the kit thermistor and the part number. Check the connections and wires to the board. Check for water leaking onto the wires and connections."
+  },
+  "Hobart|غسالة أطباق|104": {
+   "m": "There is no air extraction at the vent hood: check the hood.",
+   "k": "On gas heated machines: the APS switch cut-off relay (4B / DI3) reads 0 and is off.",
+   "f": "Check RELAY4. Check the customer's extraction system."
+  },
+  "Hobart|غسالة أطباق|106": {
+   "m": "The high pressure switch on the heat pump has tripped.",
+   "k": "While the heat pump is running (S36 greater than 1): the high pressure fault signal LD11 (DI11) reads 0 and is off.",
+   "f": "Check whether the room is too hot. Check whether the inlet water is too hot. Check whether the ventless fan (DO10) is not switching off. Check for a refrigerant leak."
+  },
+  "Hobart|غسالة أطباق|107": {
+   "m": "The low pressure switch on the heat pump has tripped.",
+   "k": "While the heat pump is running (S36 greater than 1): the low pressure fault signal LD12 (DI12) reads 1 and is active.",
+   "f": "Check whether the room is too cold. Check whether the inlet water is too cold. Check whether the ventless fan (DO10) is not running. Check for a refrigerant leak."
+  },
+  "Hobart|غسالة أطباق|111": {
+   "m": "The conveyor has stopped: a jam in the path.",
+   "k": "The conveyor speed is not zero, and the Hall 1 jam sensor frequency (DI2) is below the 1.35 Hz jam threshold.",
+   "f": "Check for dishes jammed in the machine. Check the Hall sensor wire (HALL1) for a short. Check the sensor itself for being faulty. Check the conveyor motor and its wiring. Check the cable to the CU board for being loose or cut."
+  },
+  "Hobart|غسالة أطباق|113": {
+   "m": "Unload the rack: the table limit switch was pressed.",
+   "k": "The table limit switch (TB6 / DI19) was triggered. The switch may be set normally open or normally closed.",
+   "f": "Check whether dishes are hitting the table limit switch. Make sure the switch is wired correctly and set the right way. Check that the switch mechanism works. Check the switch wire for damage."
+  },
+  "Hobart|غسالة أطباق|116": {
+   "m": "A fault in the pre-wash tank pressure sensor (PRS4).",
+   "k": "The sensor voltage is 4.5 volts or more, or the sensor is shorted.",
+   "f": "Check the wire for damage, being pinched, or corrosion. Check the pressure sensor itself for being faulty. Check the sensor hose for a leak, a kink, or water inside it."
+  },
+  "Hobart|غسالة أطباق|117": {
+   "m": "A fault in the pre-wash tank pressure sensor (PRS4).",
+   "k": "The sensor voltage is 0.3 volts or less, or the sensor circuit is open.",
+   "f": "Check the wire for damage, being pinched, or corrosion. Check the pressure sensor itself for being faulty. Check the sensor hose for a leak, a kink, or water inside it."
+  },
+  "Hobart|غسالة أطباق|138": {
+   "m": "The overheat protection on the rinse tank has tripped.",
+   "k": "The signal TAS8 (DI20) reads 0 and is off for at least 5 seconds.",
+   "f": "Check the rinse tank heater and reset the protection, and check continuity after resetting. Check the contactor. Check the contactor wires. Check the high limit connection for being loose. Make sure there is thermal paste between the sensor and the tank."
+  },
+  "Hobart|غسالة أطباق|140": {
+   "m": "The boiler fill time went over the limit: make sure the drain lever is closed and the water supply is on.",
+   "k": "The boiler fill valve (SOL1 / DO5) or the DWER valve (SOL10 / DO11) stayed open more than 10 minutes, and the boiler pressure sensor voltage (AI3) is below 0.8 volts.",
+   "f": "Check the drain lever for being stuck. Check the customer's water pressure if it is below 15 psi. Check the inlet valve strainer for a blockage. Check the copper line strainer for a blockage. Check the valve for being faulty. Make sure the rinse arm is fitted correctly. Make sure the rinse arm is not missing jets. Check whether the wrong flow restrictor is fitted."
+  },
+  "Hobart|غسالة أطباق|141": {
+   "m": "The boiler fill time went over the limit: make sure the drain lever is closed and the water supply is on.",
+   "k": "The boiler fill valve (SOL1 / DO5) or the DWER valve (SOL10 / DO11) stayed open more than 10 minutes, and the boiler pressure sensor voltage (AI3) is below 0.8 volts.",
+   "f": "Check the drain lever for being stuck. Check the customer's water pressure if it is below 15 psi. Check the inlet valve strainer for a blockage. Check the copper line strainer for a blockage. Check the valve for being faulty. Make sure the rinse arm is fitted correctly. Make sure the rinse arm is not missing jets. Check whether the wrong flow restrictor is fitted."
+  },
+  "Hobart|غسالة أطباق|156": {
+   "m": "Calibration of pressure sensor AI5 failed.",
+   "k": "After the drain programme, the pre-wash tank pressure sensor voltage (AI5) is above 0.56 or below 0.44 volts.",
+   "f": "Make sure the drain lever was open long enough for the machine to empty. Check the drain lever for being stuck. Check the drain line for a blockage."
+  },
+  "Hobart|غسالة أطباق|157": {
+   "m": "Calibration of pressure sensor AI6 failed.",
+   "k": "After the drain programme, the rinse tank pressure sensor voltage (AI6) is above 0.56 or below 0.44 volts.",
+   "f": "Make sure the drain lever was open long enough for the machine to empty. Check the drain lever for being stuck. Check the drain line for a blockage."
+  },
+  "Hobart|غسالة أطباق|160": {
+   "m": "The wash tank temperature did not reach the required level.",
+   "k": "The tank temperature is 18 degrees below the set point for two minutes.",
+   "f": "Check the high limit for being tripped or needing thermal paste. Check the tank thermistor for damage, sealing and part number. Check the tank heaters, the wires and the contactor. Make sure there is thermal paste between the sensor and the tank wall. Check the water level above the heater (the heater is exposed if the water is low). Check the tank fill valve for being stuck open."
+  },
+  "Hobart|غسالة أطباق|163": {
+   "m": "The wash tank temperature did not reach the required level.",
+   "k": "The tank temperature is 18 degrees below the set point for two minutes.",
+   "f": "Check the high limit for being tripped or needing thermal paste. Check the tank thermistor for damage, sealing and part number. Check the tank heaters, the wires and the contactor. Make sure there is thermal paste between the sensor and the tank wall. Check the water level above the heater (the heater is exposed if the water is low). Check the tank fill valve for being stuck open."
+  },
+  "Hobart|غسالة أطباق|166": {
+   "m": "The rinse temperature did not reach the required level.",
+   "k": "The boiler temperature is 18 degrees below the set point for two minutes.",
+   "f": "Check the high limit for being tripped or needing thermal paste. Check the boiler thermistor for damage, sealing and part number. Check the boiler heaters, the wires and the contactor. Make sure there is thermal paste between the sensor and the boiler. Check the fill valve for being stuck open. Check the boiler hose connections for leaks."
+  },
+  "Hobart|غسالة أطباق|169": {
+   "m": "The rinse tank temperature did not reach the required level.",
+   "k": "The rinse tank temperature is below 165 F minus the allowed difference (54 F) for two minutes.",
+   "f": "Check the high limit for being tripped or needing thermal paste. Check the tank thermistor for damage, sealing and part number. Check the tank heaters, the wires and the contactor. Make sure there is thermal paste between the sensor and the tank wall. Check the water level above the heater (the heater is exposed if the water is low). Check the tank fill valve for being stuck open."
+  },
+  "Hobart|غسالة أطباق|170": {
+   "m": "The rinse tank temperature did not reach the required level.",
+   "k": "The rinse tank temperature is below 165 F minus the allowed difference (54 F) for two minutes.",
+   "f": "Check the high limit for being tripped or needing thermal paste. Check the rinse tank thermistor response in Tech Connect, and check it for damage, sealing and part number. Check the rinse tank heaters, the wires and the contactor. Make sure there is thermal paste between the sensor and the tank wall. Check the water level above the heater. Check the tank fill valve for being stuck open."
+  },
+  "Hobart|غسالة أطباق|183": {
+   "m": "Dirty water alert: change the wash water.",
+   "k": "The running time with the wash pumps on went over the alert period (two hours).",
+   "f": "Check for extra water from an outside source (a spray hose, water from the table, an overturned tub, a detergent feeder). Check the drain if it needs cleaning. Check the drain pipe or line for debris."
+  },
+  "Hobart|غسالة أطباق|184": {
+   "m": "Dirty water alert: change the wash water.",
+   "k": "The running time with the wash pumps on went over the alert period (two hours).",
+   "f": "Check for extra water from an outside source (a spray hose, water from the table, an overturned tub, a detergent feeder). Check the drain if it needs cleaning. Check the drain pipe or line for debris."
+  },
+  "Hobart|غسالة أطباق|186": {
+   "m": "A fault in the rinse tank contactor: switch the breaker off and do not drain the machine.",
+   "k": "The contactor monitor CON4 (DI9) is low and the rinse tank heater CON4 (DO12) is also low for more than 3 seconds.",
+   "f": "Switch the power breaker off first, then check the contactor CON4 (DI9) and the auxiliary contacts. Check the cable at connector J29."
+  },
+  "Hobart|غسالة أطباق|191": {
+   "m": "A high pressure fault on the heat pump.",
+   "k": "While the heat pump is running: the high pressure signal counter (C182) reached 4 or more within time T107.",
+   "f": "Check whether the room is too hot. Check whether the inlet water is too hot. Check whether the ventless fan (DO10) is not switching off. Check for a refrigerant leak."
+  },
+  "Hobart|غسالة أطباق|192": {
+   "m": "A low pressure fault on the heat pump.",
+   "k": "While the heat pump is running: the low pressure signal counter (C184) reached 4 or more within time T107.",
+   "f": "Check whether the room is too cold. Check whether the inlet water is too cold. Check whether the ventless fan (DO10) is not running. Check for a refrigerant leak."
+  },
+  "Hobart|غسالة أطباق|234": {
+   "m": "The external conveyor is not ready: make sure it is running and ready.",
+   "k": "The run signal (DI13) is high and the stop signal (DI14) is low: the machine is sending a run command and the external conveyor is not in the ready state.",
+   "f": "Check the wire between the external conveyor and the machine. Check the cable at TB7 terminals 7 and 8. Check the cable at J21. Check relay 14."
   }
  }
 }
