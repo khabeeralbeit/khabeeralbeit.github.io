@@ -6601,6 +6601,151 @@
    "m": "A technical fault in the appliance.",
    "k": "",
    "f": ""
+  },
+  "Speed Queen|غسالة ملابس|Er, dL": {
+   "m": "The door lock was opened during a running cycle.",
+   "k": "The door or lid is not fully closed or laundry is caught, or the lock/door switch is faulty.",
+   "f": "Close the door with a firm push until you hear the click and take any laundry out of the edges; if the code returns with the door closed, the lock or the switch needs replacing."
+  },
+  "Speed Queen|غسالة ملابس|Er, do": {
+   "m": "The door is open during the cycle.",
+   "k": "The door or lid is not fully closed or laundry is caught, or the lock/door switch is faulty.",
+   "f": "Close the door with a firm push until you hear the click and take any laundry out of the edges; if the code returns with the door closed, the lock or the switch needs replacing."
+  },
+  "Speed Queen|غسالة ملابس|Er, dr": {
+   "m": "The drum has not emptied after draining.",
+   "k": "The pump filter is blocked, the drain hose is kinked or raised too high, or the pump is weak or faulty.",
+   "f": "Unplug the machine, open the pump filter and clean it, check the hose and its height, and if you hear the pump running but nothing drains, it is the impeller or the pump."
+  },
+  "Speed Queen|غسالة ملابس|Er, dU": {
+   "m": "The lid or door will not lock.",
+   "k": "The door or lid is not fully closed or laundry is caught, or the lock/door switch is faulty.",
+   "f": "Close the door with a firm push until you hear the click and take any laundry out of the edges; if the code returns with the door closed, the lock or the switch needs replacing."
+  },
+  "Speed Queen|غسالة ملابس|Er, FL": {
+   "m": "The fill level was not reached in the set time.",
+   "k": "The tap is not fully open, the water pressure is low, the inlet hose is kinked, the valve filter is blocked, or the inlet valve is faulty.",
+   "f": "Open the tap fully, straighten the hose, clean the mesh filter at the valve inlet, and if the water is reaching it and the code stays, it is the valve or the level sensor."
+  },
+  "Speed Queen|غسالة ملابس|Er, LL": {
+   "m": "The lid lock was opened during a running cycle.",
+   "k": "The door or lid is not fully closed or laundry is caught, or the lock/door switch is faulty.",
+   "f": "Close the door with a firm push until you hear the click and take any laundry out of the edges; if the code returns with the door closed, the lock or the switch needs replacing."
+  },
+  "Speed Queen|غسالة ملابس|Er, Lo": {
+   "m": "The lid is open during a running cycle.",
+   "k": "The door or lid is not fully closed or laundry is caught, or the lock/door switch is faulty.",
+   "f": "Close the door with a firm push until you hear the click and take any laundry out of the edges; if the code returns with the door closed, the lock or the switch needs replacing."
+  },
+  "Speed Queen|غسالة ملابس|Er, nF": {
+   "m": "No change in the water level within five minutes.",
+   "k": "The tap is not fully open, the water pressure is low, the inlet hose is kinked, the valve filter is blocked, or the inlet valve is faulty.",
+   "f": "Open the tap fully, straighten the hose, clean the mesh filter at the valve inlet, and if the water is reaching it and the code stays, it is the valve or the level sensor."
+  },
+  "Speed Queen|غسالة ملابس|Er, OF": {
+   "m": "Overflow water level.",
+   "k": "The water level sensor or its hose is blocked or cut, or the sensor itself is faulty.",
+   "f": "Check and clean the sensor hose, and if it is fine the sensor needs calibrating or replacing by a technician."
+  },
+  "Speed Queen|غسالة ملابس|Er, oP": {
+   "m": "The wash water heater thermistor is open.",
+   "k": "The heater, the relay or the temperature sensor (NTC) are not working correctly.",
+   "f": "Have a technician measure the heater, the sensor and the relay, and do not use heat programmes before the repair."
+  },
+  "Speed Queen|غسالة ملابس|Er, PS": {
+   "m": "The water level sensor reading is not correct.",
+   "k": "The door or lid is not fully closed or laundry is caught, or the lock/door switch is faulty.",
+   "f": "Close the door with a firm push until you hear the click and take any laundry out of the edges; if the code returns with the door closed, the lock or the switch needs replacing."
+  },
+  "Speed Queen|غسالة ملابس|Er, SL": {
+   "m": "Foam lock after the removal steps.",
+   "k": "Too much detergent, or a detergent that is not made for automatic washers.",
+   "f": "Use less detergent, use an automatic-washer detergent, and run a rinse cycle."
+  },
+  "Speed Queen|غسالة ملابس|tP": {
+   "m": "The motor overload protector has tripped.",
+   "k": "The motor or the drive board or the tacho, or an overload, or something between the drum and the tub.",
+   "f": "Reduce the load and try a spin cycle on its own; if the code returns, have the motor, tacho and drive checked."
+  },
+  "Speed Queen|غسالة ملابس|Er": {
+   "m": "The door lock was opened during a running cycle.",
+   "k": "",
+   "f": ""
+  },
+  "Speed Queen|غسالة ملابس|dL": {
+   "m": "The door lock was opened during a running cycle.",
+   "k": "",
+   "f": ""
+  },
+  "Speed Queen|غسالة ملابس|do": {
+   "m": "The door indicator shows open: the door must be closed for the cycle to start.",
+   "k": "",
+   "f": ""
+  },
+  "Speed Queen|غسالة ملابس|dr": {
+   "m": "The drum has not emptied after draining.",
+   "k": "",
+   "f": ""
+  },
+  "Speed Queen|غسالة ملابس|dU": {
+   "m": "The lid or door will not lock.",
+   "k": "",
+   "f": ""
+  },
+  "Speed Queen|غسالة ملابس|FL": {
+   "m": "The fill level was not reached in the set time.",
+   "k": "",
+   "f": ""
+  },
+  "Speed Queen|غسالة ملابس|LL": {
+   "m": "The lid lock was opened during a running cycle.",
+   "k": "",
+   "f": ""
+  },
+  "Speed Queen|غسالة ملابس|Lo": {
+   "m": "The lid is open during a running cycle.",
+   "k": "",
+   "f": ""
+  },
+  "Speed Queen|غسالة ملابس|nF": {
+   "m": "No change in the water level within five minutes.",
+   "k": "",
+   "f": ""
+  },
+  "Speed Queen|غسالة ملابس|OF": {
+   "m": "Overflow water level.",
+   "k": "",
+   "f": ""
+  },
+  "Speed Queen|غسالة ملابس|oP": {
+   "m": "The wash water heater thermistor is open.",
+   "k": "",
+   "f": ""
+  },
+  "Speed Queen|غسالة ملابس|PS": {
+   "m": "The water level sensor reading is not correct.",
+   "k": "",
+   "f": ""
+  },
+  "Speed Queen|غسالة ملابس|SL": {
+   "m": "Foam lock after the removal steps.",
+   "k": "",
+   "f": ""
+  },
+  "Speed Queen|غسالة ملابس|ub": {
+   "m": "The final spin speed was not reached.",
+   "k": "",
+   "f": ""
+  },
+  "Speed Queen|غسالة ملابس|PF": {
+   "m": "Power was cut during the delayed start, so the delay was cancelled.",
+   "k": "",
+   "f": "Press Power/Cancel so the code clears, and start the cycle again. The code shows when the power is cut while the appliance is in delayed start, and the delay is cancelled."
+  },
+  "Speed Queen|غسالة ملابس|dS": {
+   "m": "The voltage setting on the control board is wrong.",
+   "k": "The control board is set to the wrong voltage on the dip switches, or there is a power-cut signal on the H2 connector on the output board.",
+   "f": "Set the dip switches to the correct voltage and fix any wiring problem. Disconnect the power from the appliance so the code clears."
   }
  }
 }
