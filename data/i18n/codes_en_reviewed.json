@@ -10961,6 +10961,486 @@
    "m": "The selector (programme switch) configuration is wrong.",
    "k": "The selector mode code is unknown, or the selector is faulty (a fault in the main board).",
    "f": "There is nothing for the user to do; check the selector configuration on the main board."
+  },
+  "Electrolux|مجفف|Ex21": {
+   "m": "The condensation water fill pump: a pump alarm.",
+   "k": "The pump or its wiring.",
+   "f": "Check the pump."
+  },
+  "Electrolux|مجفف|Ex22": {
+   "m": "A detection alarm on the condensation water fill pump.",
+   "k": "The pump or the sensor.",
+   "f": "Check the pump and the sensor."
+  },
+  "Electrolux|مجفف|Ex31": {
+   "m": "The conductivity sensor frequency is too high.",
+   "k": "The sensor.",
+   "f": "Check the conductivity sensor."
+  },
+  "Electrolux|مجفف|Ex32": {
+   "m": "The conductivity sensor frequency is too low.",
+   "k": "The sensor.",
+   "f": "Check the conductivity sensor."
+  },
+  "Electrolux|مجفف|Ex45": {
+   "m": "A door lock sensing alarm.",
+   "k": "The door switch or its wiring.",
+   "f": "Check the door switch."
+  },
+  "Electrolux|مجفف|Ex51": {
+   "m": "A short in the triac that feeds the drum motor.",
+   "k": "The board (the triac).",
+   "f": "Check the board."
+  },
+  "Electrolux|مجفف|Ex52": {
+   "m": "The motor thermal cut-out has tripped.",
+   "k": "The motor, or an overload.",
+   "f": "Check the motor."
+  },
+  "Electrolux|مجفف|Ex53": {
+   "m": "The motor triac sensing circuit is faulty.",
+   "k": "The board.",
+   "f": "Check the board."
+  },
+  "Electrolux|مجفف|Ex54": {
+   "m": "The motor is locked.",
+   "k": "The motor or the load.",
+   "f": "Check the motor."
+  },
+  "Electrolux|مجفف|Ex55": {
+   "m": "A safety alarm on the inverter board.",
+   "k": "The inverter board.",
+   "f": "Check the board."
+  },
+  "Electrolux|مجفف|Ex56": {
+   "m": "The FCV motor plug is not connected.",
+   "k": "The plug or the wire.",
+   "f": "Plug it in."
+  },
+  "Electrolux|مجفف|E57": {
+   "m": "The inverter is drawing more than 15 amps.",
+   "k": "The motor or the board.",
+   "f": "Check the motor."
+  },
+  "Electrolux|مجفف|E58": {
+   "m": "The inverter is drawing more than 4.5 amps.",
+   "k": "The motor or the board.",
+   "f": "Check the motor."
+  },
+  "Electrolux|مجفف|E59": {
+   "m": "No signal from the speed generator (tacho) for 3 seconds.",
+   "k": "The tacho or its wiring.",
+   "f": "Check the tacho."
+  },
+  "Electrolux|مجفف|E5A": {
+   "m": "The inverter heatsink temperature is above 88 degrees.",
+   "k": "The ventilation or the heatsink.",
+   "f": "Check the ventilation."
+  },
+  "Electrolux|مجفف|E5B": {
+   "m": "The inverter voltage is low.",
+   "k": "The supply or the board.",
+   "f": "Check the power supply."
+  },
+  "Electrolux|مجفف|E5C": {
+   "m": "The incoming supply voltage is above 430 volts.",
+   "k": "The power supply.",
+   "f": "Check the power supply."
+  },
+  "Electrolux|مجفف|E5d": {
+   "m": "A data transfer error between the inverter and the main board.",
+   "k": "The connection cable.",
+   "f": "Check the connection."
+  },
+  "Electrolux|مجفف|E5F": {
+   "m": "The inverter board cannot start the motor.",
+   "k": "The board or the motor.",
+   "f": "Check the board."
+  },
+  "Electrolux|مجفف|E5H": {
+   "m": "The incoming supply voltage is below 175 volts.",
+   "k": "The power supply.",
+   "f": "Check the power supply."
+  },
+  "Electrolux|مجفف|Ex61": {
+   "m": "A hardware fault in the compressor.",
+   "k": "The compressor.",
+   "f": "Check the compressor."
+  },
+  "Electrolux|مجفف|Ex62": {
+   "m": "A short in the compressor.",
+   "k": "The compressor.",
+   "f": "Check the compressor."
+  },
+  "Electrolux|مجفف|Ex63": {
+   "m": "A compressor alarm.",
+   "k": "The compressor or the board.",
+   "f": "Check the compressor."
+  },
+  "Electrolux|مجفف|Ex64": {
+   "m": "The compressor sensing circuit is faulty.",
+   "k": "The board.",
+   "f": "Check the board."
+  },
+  "Electrolux|مجفف|Ex65": {
+   "m": "A safety alarm on the VSC.",
+   "k": "The VSC board.",
+   "f": "Check the board."
+  },
+  "Electrolux|مجفف|Ex66": {
+   "m": "The VSC motor plug is not connected.",
+   "k": "The plug or the wire.",
+   "f": "Plug it in."
+  },
+  "Electrolux|مجفف|Ex67": {
+   "m": "A current short in the VSC.",
+   "k": "The VSC board.",
+   "f": "Check the board."
+  },
+  "Electrolux|مجفف|Ex68": {
+   "m": "Overcurrent in the VSC.",
+   "k": "The VSC board or the motor.",
+   "f": "Check the board."
+  },
+  "Electrolux|مجفف|Ex69": {
+   "m": "The VSC motor is not following the command.",
+   "k": "The motor or the board.",
+   "f": "Check the motor."
+  },
+  "Electrolux|مجفف|Ex6A": {
+   "m": "The VSC board is overheating.",
+   "k": "The ventilation or the board.",
+   "f": "Check the ventilation."
+  },
+  "Electrolux|مجفف|Ex6B": {
+   "m": "The VSC voltage is low.",
+   "k": "The supply.",
+   "f": "Check the power supply."
+  },
+  "Electrolux|مجفف|Ex6C": {
+   "m": "The VSC voltage is high.",
+   "k": "The supply.",
+   "f": "Check the power supply."
+  },
+  "Electrolux|مجفف|Ex6D": {
+   "m": "A VSC fault (the document says there is no procedure).",
+   "k": "The VSC board.",
+   "f": "Check the board."
+  },
+  "Electrolux|مجفف|Ex6E": {
+   "m": "An unknown message from the VSC.",
+   "k": "The board.",
+   "f": "Check the board."
+  },
+  "Electrolux|مجفف|Ex6F": {
+   "m": "A VSC fault.",
+   "k": "The VSC board.",
+   "f": "Check the board."
+  },
+  "Electrolux|مجفف|Ex92": {
+   "m": "The user interface board protocol is not compatible.",
+   "k": "The interface board.",
+   "f": "Check the board."
+  },
+  "Electrolux|مجفف|Ex93": {
+   "m": "A checksum error in the configuration file (MCF).",
+   "k": "The board or the configuration file.",
+   "f": "Reprogram the configuration."
+  },
+  "Electrolux|مجفف|Ex94": {
+   "m": "A checksum error in the configuration file (CCF).",
+   "k": "The board or the configuration file.",
+   "f": "Reprogram the configuration."
+  },
+  "Electrolux|مجفف|Ex97": {
+   "m": "A missing programme in the CTF.",
+   "k": "The programme file.",
+   "f": "Reprogram it."
+  },
+  "Electrolux|مجفف|Ex98": {
+   "m": "The inverter board protocol is not compatible.",
+   "k": "The inverter board.",
+   "f": "Check the board."
+  },
+  "Electrolux|مجفف|Ex9C": {
+   "m": "A checksum error in the user interface.",
+   "k": "The interface board.",
+   "f": "Check the board."
+  },
+  "Electrolux|مجفف|Ex9E": {
+   "m": "One or more touch buttons on the interface are not working.",
+   "k": "The interface board.",
+   "f": "Check the interface."
+  },
+  "Electrolux|مجفف|E21": {
+   "m": "A fault in the tank fill pump triac.",
+   "k": "The harness or the main board.",
+   "f": "Check the harness, and if it is fine, replace the main board."
+  },
+  "Electrolux|مجفف|E22": {
+   "m": "A fault in the tank fill pump triac sensing circuit.",
+   "k": "The main board.",
+   "f": "Replace the main board."
+  },
+  "Electrolux|مجفف|E31": {
+   "m": "The conductivity sensor signal frequency is too high.",
+   "k": "The main board.",
+   "f": "Replace the main board."
+  },
+  "Electrolux|مجفف|E32": {
+   "m": "The conductivity sensor signal frequency is too low.",
+   "k": "The harness, worn brushes, or the board.",
+   "f": "Check the harness and the brushes, and if both are fine, replace the board."
+  },
+  "Electrolux|مجفف|E33": {
+   "m": "It shows when the last code was displayed, and says state 8 is not OK.",
+   "k": "The harness, the brushes, or the board.",
+   "f": "Check the harness and the brushes, and if both are fine, replace the board."
+  },
+  "Electrolux|مجفف|E45": {
+   "m": "The door lock sensor.",
+   "k": "The door lock, the harness, or the board.",
+   "f": "Check the door lock and the harness, and if both are fine, replace the board."
+  },
+  "Electrolux|مجفف|E51": {
+   "m": "A short in the motor power triac.",
+   "k": "The motor, the harness, or the board.",
+   "f": "Check the motor and the harness, and if both are fine, replace the board."
+  },
+  "Electrolux|مجفف|E52": {
+   "m": "The motor protection cut-out has tripped.",
+   "k": "The motor, the cut-out, the harness, or the board.",
+   "f": "Check the motor, the cut-out and the harness; the appliance tries to recover by itself, and if the fault stays it shows E51."
+  },
+  "Electrolux|مجفف|E53": {
+   "m": "A fault in the motor triac sensing circuit.",
+   "k": "The main board.",
+   "f": "Replace the main board."
+  },
+  "Electrolux|مجفف|E54": {
+   "m": "The motor has stopped.",
+   "k": "Too big a load, low voltage, or a jammed motor or drive.",
+   "f": "Reduce the load, and check the voltage, the motor and the drive."
+  },
+  "Electrolux|مجفف|E61": {
+   "m": "Not enough heating (the maximum time was passed).",
+   "k": "The heating unit, the harness, an NTC sensor that is not calibrated or not fitted properly, or the board.",
+   "f": "Check the heating unit, the harness and that the NTC sensor is secure."
+  },
+  "Electrolux|مجفف|E62": {
+   "m": "A fault in the power relay of the heating unit.",
+   "k": "The heating unit, the harness, or the board.",
+   "f": "Check the unit and the harness, and if both are fine, replace the board."
+  },
+  "Electrolux|مجفف|E63": {
+   "m": "The automatic reset thermostat on the heating unit has tripped.",
+   "k": "The thermostat, the heating unit, the harness, or the board.",
+   "f": "Disconnect the heating unit from the power; if the fault goes away it is the thermostat, and if it stays, replace the heating assembly."
+  },
+  "Electrolux|مجفف|E64": {
+   "m": "The heating element thermostat.",
+   "k": "The heating element thermostat, the harness, or the board.",
+   "f": "Check the thermostat and the harness, and if both are fine, replace the board."
+  },
+  "Electrolux|مجفف|E65": {
+   "m": "A fault in the cooling fan triac.",
+   "k": "The fan wiring, the motor, or the triac.",
+   "f": "Check the fan wiring, the motor and the triac."
+  },
+  "Electrolux|مجفف|E66": {
+   "m": "The cooling fan protection cut-out has tripped.",
+   "k": "The fan wiring, the motor, or the triac.",
+   "f": "Check the fan wiring, the motor and the triac."
+  },
+  "Electrolux|مجفف|E67": {
+   "m": "A fault in the triac control.",
+   "k": "The cooling fan harness or the CRM board.",
+   "f": "Check the fan harness and the board."
+  },
+  "Electrolux|مجفف|E71": {
+   "m": "A fault in NTC sensor 1.",
+   "k": "The sensor, the harness, or the board.",
+   "f": "Check the sensor and the harness, and if both are fine, replace the board."
+  },
+  "Electrolux|مجفف|E72": {
+   "m": "A fault in NTC sensor 2.",
+   "k": "The sensor, the harness, or the board.",
+   "f": "Check the sensor and the harness, and if both are fine, replace the board."
+  },
+  "Electrolux|مجفف|E82": {
+   "m": "A fault in the selector switch in the off position.",
+   "k": "The board harness or the board.",
+   "f": "Check the board harness, and if it is fine, replace the board."
+  },
+  "Electrolux|مجفف|E83": {
+   "m": "The selector switch positions are wrong.",
+   "k": "The board harness or the board.",
+   "f": "Check the board harness, and if it is fine, replace the board."
+  },
+  "Electrolux|مجفف|E93": {
+   "m": "The dryer settings in the EEPROM are wrong.",
+   "k": "The EEPROM settings or the board.",
+   "f": "Replace the main board."
+  },
+  "Electrolux|مجفف|E94": {
+   "m": "The drying cycle settings in the EEPROM are wrong.",
+   "k": "The EEPROM settings or the board.",
+   "f": "Replace the main board."
+  },
+  "Electrolux|مجفف|E97": {
+   "m": "A mismatch between the programme selector and the cycles.",
+   "k": "A configuration error.",
+   "f": "Correct the programme or board configuration."
+  },
+  "Electrolux|مجفف|EA3": {
+   "m": "A fault in the selector switch on the board.",
+   "k": "The main board.",
+   "f": "Replace the main board."
+  },
+  "Electrolux|مجفف|EA4": {
+   "m": "The selector switch protocol is wrong.",
+   "k": "The main board.",
+   "f": "Replace the main board."
+  },
+  "Electrolux|مجفف|EH1": {
+   "m": "The mains frequency is out of limits.",
+   "k": "A supply problem, interference, or the board.",
+   "f": "Check the supply and the voltage; if the supply is back to normal before the time limit runs out, the cycle carries on."
+  },
+  "Electrolux|مجفف|EH2": {
+   "m": "The mains voltage is too high.",
+   "k": "A supply problem or the board.",
+   "f": "Measure the voltage and check the supply."
+  },
+  "Electrolux|مجفف|EH3": {
+   "m": "The mains voltage is too low.",
+   "k": "A supply problem or the board.",
+   "f": "Measure the voltage and check the supply."
+  },
+  "Electrolux|مجفف|E55": {
+   "m": "A safety alarm on the inverter board.",
+   "k": "The motor is drawing too much current, the motor connections to the inverter, or a faulty inverter board.",
+   "f": "If the alarm shows before the cycle starts, it will not start. Check the motor and inverter connections and the inverter board."
+  },
+  "Electrolux|مجفف|E73": {
+   "m": "A fault in the NTC sensor of the steam generator.",
+   "k": "The wiring, the sensor itself, or the reading circuit.",
+   "f": "It stops the cycle. Check the wiring, the sensor and the reading circuit."
+  },
+  "Electrolux|مجفف|E86": {
+   "m": "The selector (programme switch) configuration is wrong.",
+   "k": "The selector mode code is unknown, or the selector is faulty (a fault in the main board).",
+   "f": "There is nothing for the user to do; check the selector configuration on the main board."
+  },
+  "Electrolux|مجفف ملابس|E87": {
+   "m": "The control board self test says it is faulty.",
+   "k": "The main control board.",
+   "f": "Nothing to do; replace the control board."
+  },
+  "Electrolux|مجفف|E87": {
+   "m": "The control board self test says it is faulty.",
+   "k": "The main control board.",
+   "f": "Nothing to do; replace the control board."
+  },
+  "Electrolux|مجفف ملابس|E91": {
+   "m": "A communication fault on the user interface board.",
+   "k": "The wiring, the interface board, or the main board.",
+   "f": "Check the wiring, the interface board and the main board."
+  },
+  "Electrolux|مجفف|E91": {
+   "m": "A communication fault on the user interface board.",
+   "k": "The wiring, the interface board, or the main board.",
+   "f": "Check the wiring, the interface board and the main board."
+  },
+  "Electrolux|مجفف ملابس|E92": {
+   "m": "The interface board protocol is not compatible with the main board.",
+   "k": "An interface board that does not match the main board.",
+   "f": "Replace the interface board with a compatible one."
+  },
+  "Electrolux|مجفف|E92": {
+   "m": "The interface board protocol is not compatible with the main board.",
+   "k": "An interface board that does not match the main board.",
+   "f": "Replace the interface board with a compatible one."
+  },
+  "Electrolux|مجفف ملابس|E68": {
+   "m": "The current reading is too high.",
+   "k": "The motor is drawing more current than normal, or the current reading circuit on the board.",
+   "f": "It stops the cycle. Check the motor and its wiring and the current reading circuit."
+  },
+  "Electrolux|مجفف|E68": {
+   "m": "The current reading is too high.",
+   "k": "The motor is drawing more current than normal, or the current reading circuit on the board.",
+   "f": "It stops the cycle. Check the motor and its wiring and the current reading circuit."
+  },
+  "Electrolux|مجفف ملابس|E98": {
+   "m": "The inverter board protocol is not compatible.",
+   "k": "An inverter board that does not match the main board.",
+   "f": "Replace the inverter board with a compatible one."
+  },
+  "Electrolux|مجفف|E98": {
+   "m": "The inverter board protocol is not compatible.",
+   "k": "An inverter board that does not match the main board.",
+   "f": "Replace the inverter board with a compatible one."
+  },
+  "Electrolux|مجفف ملابس|EH4": {
+   "m": "The zero watt relay is abnormal: the appliance is running but the relay circuit is not working.",
+   "k": "The main board (the zero watt relay circuit).",
+   "f": "Check the relay circuit on the main board and replace it if it is not working."
+  },
+  "Electrolux|مجفف|EH4": {
+   "m": "The zero watt relay is abnormal: the appliance is running but the relay circuit is not working.",
+   "k": "The main board (the zero watt relay circuit).",
+   "f": "Check the relay circuit on the main board and replace it if it is not working."
+  },
+  "Electrolux|مجفف ملابس|EHD": {
+   "m": "A current leakage alarm.",
+   "k": "A leak from a load (the motor, the compressor or the heater), a faulty harness, or the main board.",
+   "f": "Check the loads and the harness for leakage, and replace the board if the leak comes from it."
+  },
+  "Electrolux|مجفف|EHD": {
+   "m": "A current leakage alarm.",
+   "k": "A leak from a load (the motor, the compressor or the heater), a faulty harness, or the main board.",
+   "f": "Check the loads and the harness for leakage, and replace the board if the leak comes from it."
+  },
+  "Electrolux|مجفف ملابس|EHE": {
+   "m": "A safety line alarm.",
+   "k": "The main control board.",
+   "f": "Check the safety line on the board and replace it."
+  },
+  "Electrolux|مجفف|EHE": {
+   "m": "A safety line alarm.",
+   "k": "The main control board.",
+   "f": "Check the safety line on the board and replace it."
+  },
+  "Electrolux|مجفف ملابس|EHF": {
+   "m": "A safety line detection alarm.",
+   "k": "The main control board.",
+   "f": "Check the safety line detection circuit and replace the board."
+  },
+  "Electrolux|مجفف|EHF": {
+   "m": "A safety line detection alarm.",
+   "k": "The main control board.",
+   "f": "Check the safety line detection circuit and replace the board."
+  },
+  "Electrolux|مجفف ملابس|EF6": {
+   "m": "A safety reset of the processor.",
+   "k": "The main board.",
+   "f": "Replace the main board."
+  },
+  "Electrolux|مجفف|EF6": {
+   "m": "A safety reset of the processor.",
+   "k": "The main board.",
+   "f": "Replace the main board."
+  },
+  "Electrolux|مجفف ملابس|E5E": {
+   "m": "A communication error between the inverter board and the main board.",
+   "k": "The connection harness between the two boards, the inverter board, or the main board.",
+   "f": "Check the connection harness and both ends, and replace the board that is not responding."
+  },
+  "Electrolux|مجفف|E5E": {
+   "m": "A communication error between the inverter board and the main board.",
+   "k": "Faulty wiring between the main board and the inverter, a damaged inverter board, or a damaged main board.",
+   "f": "Check the harness between the main board and the inverter, and if it is fine, replace the inverter board and then the main board."
   }
  }
 }
