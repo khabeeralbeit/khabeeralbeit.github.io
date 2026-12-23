@@ -11661,6 +11661,96 @@
    "m": "A problem with the air temperature sensor.",
    "k": "The air temperature sensor; the manual asks you to check that the filter or the heat exchanger is clean.",
    "f": "Clean the lint filter or the heat exchanger as the manual says. If the code stays, call the service."
+  },
+  "Samsung|مجفف ملابس|tC5": {
+   "m": "A problem with the compressor temperature sensor.",
+   "k": "The compressor temperature sensor reading.",
+   "f": "Wait two to three minutes and start the dryer again. If the message repeats, call the service."
+  },
+  "Samsung|مجفف ملابس|dC": {
+   "m": "The dryer is running with the door open.",
+   "k": "The door is open, or the door sensor is loose or shorted.",
+   "f": "Close the door and start again, and check the door sensor."
+  },
+  "Samsung|مجفف ملابس|bC2": {
+   "m": "An invalid button state.",
+   "k": "The display board is loose or shorted.",
+   "f": "Check the display board and the wiring."
+  },
+  "Samsung|مجفف ملابس|FC": {
+   "m": "The supply frequency is not right.",
+   "k": "A supply at a different frequency, or the frequency sensing circuit.",
+   "f": "Make sure the power is at the right frequency, and check the sensing circuit."
+  },
+  "Samsung|مجفف ملابس|9C1": {
+   "m": "An electronics problem: incorrect voltage.",
+   "k": "The board or the harness, or the output is not set right.",
+   "f": "Check the board and the harness, and make sure the output is working properly."
+  },
+  "Samsung|مجفف ملابس|AC": {
+   "m": "An electronics problem: incorrect communication.",
+   "k": "The board or the harness.",
+   "f": "Check the board and the harness first, and replace the board if the fault stays."
+  },
+  "Samsung|مجفف ملابس|HC": {
+   "m": "The compressor temperature is too high.",
+   "k": "The manual asks you to check that the heat exchanger and the lint filter are clean.",
+   "f": "Check that the heat exchanger and the filter are clean as the manual says. If the code stays, call the service."
+  },
+  "Samsung|مجفف ملابس|3C": {
+   "m": "The dryer is asking for a motor operation check.",
+   "k": "The motor is not running as it should; the manual does not say which part is faulty.",
+   "f": "Try starting the cycle again. If the code returns, call the service."
+  },
+  "Samsung|مجفف ملابس|CLg": {
+   "m": "The ventilation is blocked.",
+   "k": "A blocked lint filter or a blocked vent pipe.",
+   "f": "Clean the lint filter and check the ventilation; deep cleaning is done by a technician."
+  },
+  "Samsung|مجفف ملابس|tC7": {
+   "m": "A problem with the temperature sensor at the evaporator inlet (Eva In).",
+   "k": "The evaporator inlet sensor reading.",
+   "f": "Start the dryer again. If the code returns, call the service."
+  },
+  "Samsung|مجفف ملابس|AC6": {
+   "m": "A communication problem between the main board and the inverter board.",
+   "k": "The communication between the two boards needs checking.",
+   "f": "Try starting the cycle again. If the code returns, call the service."
+  },
+  "Samsung|مجفف ملابس|HCL": {
+   "m": "A refrigerant leak.",
+   "k": "A leak in the cooling circuit, and the manual does not say where.",
+   "f": "Stop using the dryer and call the service. Do not start a cycle until the technician comes."
+  },
+  "Samsung|مجفف ملابس|10": {
+   "m": "The sprayed water is not visible during steam cycles: it is hard to see under the light.",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|مجفف ملابس|11": {
+   "m": "Longer drying time: sensor drying adjusts to the humidity, and large loads need more time.",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|مجفف ملابس|2": {
+   "m": "It does not heat: check the home breakers or fuses, and note that some cycles do not use heating.",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|مجفف ملابس|4": {
+   "m": "It makes a noise: check the load for coins, loose buttons or screws.",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|مجفف ملابس|6": {
+   "m": "It has smells: paint, varnish or detergent smells can get into the dryer.",
+   "k": "",
+   "f": ""
+  },
+  "Samsung|مجفف ملابس|7": {
+   "m": "Lint on the clothes: clean the lint filter before every load and check the drum baffles.",
+   "k": "",
+   "f": ""
   }
  }
 }
