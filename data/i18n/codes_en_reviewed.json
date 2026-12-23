@@ -10591,6 +10591,186 @@
    "m": "The fridge is in demo mode and cooling is switched off.",
    "k": "",
    "f": "Unplug the fridge for a minute or two and plug it back in; if the code stays, it needs a service centre."
+  },
+  "Electrolux|مجفف ملابس|Ex21": {
+   "m": "The condensation water fill pump: a pump alarm.",
+   "k": "The pump or its wiring.",
+   "f": "Check the pump."
+  },
+  "Electrolux|مجفف ملابس|Ex22": {
+   "m": "A detection alarm on the condensation water fill pump.",
+   "k": "The pump or the sensor.",
+   "f": "Check the pump and the sensor."
+  },
+  "Electrolux|مجفف ملابس|Ex31": {
+   "m": "The conductivity sensor frequency is too high.",
+   "k": "The sensor.",
+   "f": "Check the conductivity sensor."
+  },
+  "Electrolux|مجفف ملابس|Ex32": {
+   "m": "The conductivity sensor frequency is too low.",
+   "k": "The sensor.",
+   "f": "Check the conductivity sensor."
+  },
+  "Electrolux|مجفف ملابس|Ex45": {
+   "m": "A door lock sensing alarm.",
+   "k": "The door switch or its wiring.",
+   "f": "Check the door switch."
+  },
+  "Electrolux|مجفف ملابس|Ex51": {
+   "m": "A short in the triac that feeds the drum motor.",
+   "k": "The board (the triac).",
+   "f": "Check the board."
+  },
+  "Electrolux|مجفف ملابس|Ex52": {
+   "m": "The motor thermal cut-out has tripped.",
+   "k": "The motor, or an overload.",
+   "f": "Check the motor."
+  },
+  "Electrolux|مجفف ملابس|Ex53": {
+   "m": "The motor triac sensing circuit is faulty.",
+   "k": "The board.",
+   "f": "Check the board."
+  },
+  "Electrolux|مجفف ملابس|Ex54": {
+   "m": "The motor is locked.",
+   "k": "The motor or the load.",
+   "f": "Check the motor."
+  },
+  "Electrolux|مجفف ملابس|Ex55": {
+   "m": "A safety alarm on the inverter board.",
+   "k": "The inverter board.",
+   "f": "Check the board."
+  },
+  "Electrolux|مجفف ملابس|Ex56": {
+   "m": "The FCV motor plug is not connected.",
+   "k": "The plug or the wire.",
+   "f": "Plug it in."
+  },
+  "Electrolux|مجفف ملابس|E57": {
+   "m": "The inverter is drawing more than 15 amps.",
+   "k": "The motor or the board.",
+   "f": "Check the motor."
+  },
+  "Electrolux|مجفف ملابس|E58": {
+   "m": "The inverter is drawing more than 4.5 amps.",
+   "k": "The motor or the board.",
+   "f": "Check the motor."
+  },
+  "Electrolux|مجفف ملابس|E59": {
+   "m": "No signal from the speed generator (tacho) for 3 seconds.",
+   "k": "The tacho or its wiring.",
+   "f": "Check the tacho."
+  },
+  "Electrolux|مجفف ملابس|E5A": {
+   "m": "The inverter heatsink temperature is above 88 degrees.",
+   "k": "The ventilation or the heatsink.",
+   "f": "Check the ventilation."
+  },
+  "Electrolux|مجفف ملابس|E5B": {
+   "m": "The inverter voltage is low.",
+   "k": "The supply or the board.",
+   "f": "Check the power supply."
+  },
+  "Electrolux|مجفف ملابس|E5C": {
+   "m": "The incoming supply voltage is above 430 volts.",
+   "k": "The power supply.",
+   "f": "Check the power supply."
+  },
+  "Electrolux|مجفف ملابس|E5d": {
+   "m": "A data transfer error between the inverter and the main board.",
+   "k": "The connection cable.",
+   "f": "Check the connection."
+  },
+  "Electrolux|مجفف ملابس|E5F": {
+   "m": "The inverter board cannot start the motor.",
+   "k": "The board or the motor.",
+   "f": "Check the board."
+  },
+  "Electrolux|مجفف ملابس|E5H": {
+   "m": "The incoming supply voltage is below 175 volts.",
+   "k": "The power supply.",
+   "f": "Check the power supply."
+  },
+  "Electrolux|مجفف ملابس|Ex61": {
+   "m": "A hardware fault in the compressor.",
+   "k": "The compressor.",
+   "f": "Check the compressor."
+  },
+  "Electrolux|مجفف ملابس|Ex62": {
+   "m": "A short in the compressor.",
+   "k": "The compressor.",
+   "f": "Check the compressor."
+  },
+  "Electrolux|مجفف ملابس|Ex63": {
+   "m": "A compressor alarm.",
+   "k": "The compressor or the board.",
+   "f": "Check the compressor."
+  },
+  "Electrolux|مجفف ملابس|Ex64": {
+   "m": "The compressor sensing circuit is faulty.",
+   "k": "The board.",
+   "f": "Check the board."
+  },
+  "Electrolux|مجفف ملابس|Ex65": {
+   "m": "A safety alarm on the VSC.",
+   "k": "The VSC board.",
+   "f": "Check the board."
+  },
+  "Electrolux|مجفف ملابس|Ex66": {
+   "m": "The VSC motor plug is not connected.",
+   "k": "The plug or the wire.",
+   "f": "Plug it in."
+  },
+  "Electrolux|مجفف ملابس|Ex67": {
+   "m": "A current short in the VSC.",
+   "k": "The VSC board.",
+   "f": "Check the board."
+  },
+  "Electrolux|مجفف ملابس|Ex68": {
+   "m": "Overcurrent in the VSC.",
+   "k": "The VSC board or the motor.",
+   "f": "Check the board."
+  },
+  "Electrolux|مجفف ملابس|Ex69": {
+   "m": "The VSC motor is not following the command.",
+   "k": "The motor or the board.",
+   "f": "Check the motor."
+  },
+  "Electrolux|مجفف ملابس|Ex6A": {
+   "m": "The VSC board is overheating.",
+   "k": "The ventilation or the board.",
+   "f": "Check the ventilation."
+  },
+  "Electrolux|مجفف ملابس|Ex6B": {
+   "m": "The VSC voltage is low.",
+   "k": "The supply.",
+   "f": "Check the power supply."
+  },
+  "Electrolux|مجفف ملابس|Ex6C": {
+   "m": "The VSC voltage is high.",
+   "k": "The supply.",
+   "f": "Check the power supply."
+  },
+  "Electrolux|مجفف ملابس|Ex6D": {
+   "m": "A VSC fault (the document says there is no procedure).",
+   "k": "The VSC board.",
+   "f": "Check the board."
+  },
+  "Electrolux|مجفف ملابس|Ex6E": {
+   "m": "An unknown message from the VSC.",
+   "k": "The board.",
+   "f": "Check the board."
+  },
+  "Electrolux|مجفف ملابس|Ex6F": {
+   "m": "A VSC fault.",
+   "k": "The VSC board.",
+   "f": "Check the board."
+  },
+  "Electrolux|مجفف ملابس|Ex92": {
+   "m": "The user interface board protocol is not compatible.",
+   "k": "The interface board.",
+   "f": "Check the board."
   }
  }
 }
