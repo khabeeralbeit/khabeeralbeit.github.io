@@ -7291,6 +7291,266 @@
    "m": "A fault in the heat pump motor circuit on the main board.",
    "k": "The main board.",
    "f": "Cut the power for 30 seconds and switch it on again; if the fault stays, it needs a Bosch technician."
+  },
+  "Bosch|غسالة أطباق|E02": {
+   "m": "A fault in a relay on the main board.",
+   "k": "The main board.",
+   "f": "Cut the power for 30 seconds and switch it on again; if it stays, it needs a technician."
+  },
+  "Bosch|غسالة أطباق|E03": {
+   "m": "A fault in a relay on the main board.",
+   "k": "The main board.",
+   "f": "Cut the power for 30 seconds and switch it on again; if it stays, it needs a technician."
+  },
+  "Bosch|غسالة أطباق|E04": {
+   "m": "The heater electronics failed the self test.",
+   "k": "The heater electronics.",
+   "f": "It needs a Bosch technician."
+  },
+  "Bosch|غسالة أطباق|E05": {
+   "m": "A fault in the spray arm distributor circuit on the main board.",
+   "k": "The main board.",
+   "f": "Cut the power for 30 seconds; if it stays, it needs a technician."
+  },
+  "Bosch|غسالة أطباق|E06": {
+   "m": "A fault in the door sensor circuit.",
+   "k": "The door sensor or the board.",
+   "f": "Cut the power for 30 seconds; if it stays, it needs a technician."
+  },
+  "Bosch|غسالة أطباق|E07": {
+   "m": "The zeolite fan motor (Crystal Dry) is faulty.",
+   "k": "The fan.",
+   "f": "It needs a technician."
+  },
+  "Bosch|غسالة أطباق|E09": {
+   "m": "A fault in the internal heater of the heat pump.",
+   "k": "The internal heater.",
+   "f": "Cut the power for 30 seconds; if it stays, it needs a technician."
+  },
+  "Bosch|غسالة أطباق|E10": {
+   "m": "A fault in the zeolite compartment heater (Crystal Dry).",
+   "k": "The zeolite heater.",
+   "f": "Cut the power for 30 seconds; if it stays, it needs a technician."
+  },
+  "Bosch|غسالة أطباق|E12": {
+   "m": "Limescale deposits in the heat pump: the machine needs descaling.",
+   "k": "Limescale deposits.",
+   "f": "Run a descaling cycle with a Bosch cleaner, and use softening salt if the machine has it."
+  },
+  "Bosch|غسالة أطباق|E14": {
+   "m": "A fault in the water meter, the water inlet or the fill system.",
+   "k": "The meter or the inlet.",
+   "f": "Check the water inlet; if it is fine, it needs a technician."
+  },
+  "Bosch|غسالة أطباق|E15": {
+   "m": "The safety switch found water in the machine base: the leak protection system has tripped.",
+   "k": "A water leak.",
+   "f": "Close the inlet water immediately and call the technician."
+  },
+  "Bosch|غسالة أطباق|E16": {
+   "m": "A problem with the water inlet: the water cannot get in.",
+   "k": "The inlet hose or the tap.",
+   "f": "Check the hose is not kinked or damaged, and open the tap."
+  },
+  "Bosch|غسالة أطباق|E17": {
+   "m": "A problem with the water inlet: the water cannot get in.",
+   "k": "The inlet hose or the tap.",
+   "f": "Check the hose is not kinked or damaged, and open the tap."
+  },
+  "Bosch|غسالة أطباق|E18": {
+   "m": "A problem with the water flow: the level is low or the water is not being pumped in properly.",
+   "k": "The inlet or the pump.",
+   "f": "Check the inlet hose and open the tap (the required flow is 10 litres a minute)."
+  },
+  "Bosch|غسالة أطباق|E19": {
+   "m": "A fault in the detergent dispenser solenoid circuit.",
+   "k": "The solenoid or the board.",
+   "f": "Cut the power for 30 seconds; if it stays, it needs a technician."
+  },
+  "Bosch|غسالة أطباق|E20": {
+   "m": "A fault in the internal heater of the heat pump.",
+   "k": "The internal heater.",
+   "f": "Cut the power for 30 seconds; if it stays, it needs a technician."
+  },
+  "Bosch|غسالة أطباق|E21": {
+   "m": "The heat pump is blocked.",
+   "k": "A blockage.",
+   "f": "Cut the power for 30 seconds; if it stays, it needs a technician."
+  },
+  "Bosch|غسالة أطباق|E22": {
+   "m": "The filter is blocked, or a problem draining the water.",
+   "k": "The filter, the pump or the hose.",
+   "f": "Take the filter out and clean it, and check the drain pump cover and the hose."
+  },
+  "Bosch|غسالة أطباق|E23": {
+   "m": "A problem with the drain pump: blocked or faulty.",
+   "k": "The pump.",
+   "f": "It needs a technician."
+  },
+  "Bosch|غسالة أطباق|E27": {
+   "m": "The incoming supply voltage is too low.",
+   "k": "The supply voltage.",
+   "f": "Cut the power for 30 seconds; if it returns, call an electrician to measure the voltage."
+  },
+  "Bosch|غسالة أطباق|E61": {
+   "m": "A fault in the drain pump, or in the position of the moving lower spray arm.",
+   "k": "The pump or the spray arm.",
+   "f": "It needs a technician."
+  },
+  "Bosch|غسالة أطباق|E92": {
+   "m": "The filter is blocked, or a problem draining the water.",
+   "k": "The filter or the pump.",
+   "f": "Take the filter out and clean it, and check the pump and the hose."
+  },
+  "Bosch|غسالة أطباق|E0110": {
+   "m": "An electronics failure causing poor communication between the parts (an extended system code).",
+   "k": "The board.",
+   "f": "It needs a technician."
+  },
+  "Bosch|غسالة أطباق|E6160": {
+   "m": "The moving lower spray arm (PowerControl) cannot find its starting point.",
+   "k": "The lower spray arm.",
+   "f": "It needs a technician."
+  },
+  "Bosch|غسالة أطباق|E0100": {
+   "m": "A fault in the heat pump motor circuit on the control board.",
+   "k": "An electrical fault in the heat pump motor circuit.",
+   "f": "Cut the power at the breaker for 30 seconds and switch it on again. If the code stays, Bosch service."
+  },
+  "Bosch|غسالة أطباق|E:08": {
+   "m": "The appliance runs without heating: the water level in the sump is low.",
+   "k": "The heat pump senses too little water in the sump (a leak from the heat exchanger valve, or tilted pots and pans).",
+   "f": "Check the heat exchanger valve and the pots and pans stacked inside the appliance."
+  },
+  "Bosch|غسالة أطباق|E:11": {
+   "m": "A heating fault: the temperature sensor reading is out of range.",
+   "k": "The NTC sensor resistance is outside the allowed range, or a wire or plug is cut.",
+   "f": "Measure the sensors and check the wires and plugs."
+  },
+  "Bosch|غسالة أطباق|E:13": {
+   "m": "The heater water temperature is above 83 degrees.",
+   "k": "This is the appliance protecting itself, not a fault in it.",
+   "f": "Check the supply water temperature. There is no fault in the appliance."
+  },
+  "Bosch|غسالة أطباق|E:26": {
+   "m": "A fault in the water distributor: it runs continuously.",
+   "k": "No pulses from the water distributor even though it is driven.",
+   "f": "Check the wires, measure the motor voltage, and test the distributor."
+  },
+  "Bosch|غسالة أطباق|E:28": {
+   "m": "A fault in the water turbidity sensor (AquaSensor).",
+   "k": "The appliance does not recognise the sensor, or this model does not have it.",
+   "f": "Make sure the model has an AquaSensor."
+  },
+  "Bosch|غسالة أطباق|E:29": {
+   "m": "A voltage fault: the supply is low or high.",
+   "k": "Low voltage, or a dirty AquaSensor.",
+   "f": "Check the wires and clean the sensor. There is no fault in the appliance."
+  },
+  "Bosch|غسالة أطباق|E0103": {
+   "m": "A fault in a control board relay.",
+   "k": "A relay on the board is not opening or closing correctly.",
+   "f": "Cut the power at the breaker for 30 seconds and switch it on again; if it returns, it needs service."
+  },
+  "Bosch|غسالة أطباق|E0105": {
+   "m": "The heater electronics look fine, but the self test found a fault in them.",
+   "k": "The self test found a fault in the heater electronics.",
+   "f": "Bosch service: check the control board and the heater."
+  },
+  "Bosch|غسالة أطباق|E0106": {
+   "m": "A fault in the wash arm diverter circuit on the board.",
+   "k": "A fault in the diverter circuit on the control board.",
+   "f": "Cut the power for 30 seconds and switch it on again; if it returns, it needs service."
+  },
+  "Bosch|غسالة أطباق|E0107": {
+   "m": "A fault in a control board relay.",
+   "k": "A faulty relay on the board.",
+   "f": "Cut the power at the breaker for 30 seconds and switch it on again; if it returns, it needs service."
+  },
+  "Bosch|غسالة أطباق|E200": {
+   "m": "Not enough water coming in: the level is low or the water is not being pumped in properly.",
+   "k": "The inlet hose is kinked or damaged, the tap is closed, or the flow rate is below 10 litres a minute.",
+   "f": "Make sure the tap is open and the hose is not kinked, and measure the flow (about 10 litres a minute). If it is lower, the problem is in the supply or the filter."
+  },
+  "Bosch|غسالة أطباق|E2030": {
+   "m": "A fault in the internal heat pump heater.",
+   "k": "The heat pump heater is faulty.",
+   "f": "Cut the power for 30 seconds; if it returns, Bosch service."
+  },
+  "Bosch|غسالة أطباق|E2060": {
+   "m": "Limescale deposits in the heat pump.",
+   "k": "Hard water has left limescale on the heater.",
+   "f": "Run a descaling cycle with the Bosch product made for it, and use softening salt regularly if the appliance has a water hardness system."
+  },
+  "Bosch|غسالة أطباق|E2120": {
+   "m": "A fault in the zeolite compartment heater (Crystal Dry).",
+   "k": "The zeolite drying system heater is faulty.",
+   "f": "Cut the power for 30 seconds; if it returns, it needs service."
+  },
+  "Bosch|غسالة أطباق|E2130": {
+   "m": "The zeolite fan (Crystal Dry) is faulty.",
+   "k": "The drying fan motor is not running.",
+   "f": "Bosch service: check or replace the fan."
+  },
+  "Bosch|غسالة أطباق|E3000": {
+   "m": "A fault in the flow meter or the water inlet.",
+   "k": "The flow meter is not reading the incoming water correctly.",
+   "f": "Check the tap, the hose and the filter; if the code stays, it needs service."
+  },
+  "Bosch|غسالة أطباق|E3100": {
+   "m": "The safety switch found water in the appliance base: the leak protection system has tripped.",
+   "k": "A leak has collected in the base.",
+   "f": "Close the tap immediately and call the service. Do not run the appliance."
+  },
+  "Bosch|غسالة أطباق|E3300": {
+   "m": "A fault in the water inlet or the fill system.",
+   "k": "The water cannot get into the appliance.",
+   "f": "Make sure the hose is not kinked or damaged, and the tap is open."
+  },
+  "Bosch|غسالة أطباق|E3400": {
+   "m": "A fault in the water inlet or the fill system.",
+   "k": "The water cannot get into the appliance.",
+   "f": "Make sure the hose is not kinked or damaged, and the tap is open."
+  },
+  "Bosch|غسالة أطباق|E6001": {
+   "m": "A fault in the internal heat pump heater.",
+   "k": "The heat pump heater is faulty.",
+   "f": "Bosch service."
+  },
+  "Bosch|غسالة أطباق|E6002": {
+   "m": "The heat pump is blocked.",
+   "k": "An obstruction inside the heat pump path.",
+   "f": "Service: take the pump path apart and clean it."
+  },
+  "Bosch|غسالة أطباق|E6101": {
+   "m": "A fault in the drain pump.",
+   "k": "The pump is blocked or faulty.",
+   "f": "Remove the standing water, open the pump cover and clear anything in the way, and close the cover firmly; if the code stays, it needs service."
+  },
+  "Bosch|غسالة أطباق|E6103": {
+   "m": "A draining problem: a blocked pump, a kinked hose, or a blocked filter.",
+   "k": "An obstruction in the pump, the hose, or the air vent filter.",
+   "f": "Clean the pump and the filter, and check the drain hose and the air gap."
+  },
+  "Bosch|غسالة أطباق|E6900": {
+   "m": "A fault in the detergent dispenser circuit.",
+   "k": "The dispenser coil or motor is faulty.",
+   "f": "Bosch service: check the dispenser."
+  },
+  "Bosch|غسالة أطباق|E8000": {
+   "m": "A fault in the door sensor circuit.",
+   "k": "The door lock sensor is not reading correctly.",
+   "f": "Make sure the door closes properly; if the code stays, it needs service."
+  },
+  "Bosch|غسالة أطباق|E9001": {
+   "m": "The supply voltage reaching the appliance is low.",
+   "k": "This is not a fault in the appliance: the mains voltage is low.",
+   "f": "Cut the power for 30 seconds and switch it on again; if it keeps happening, an electrician checks the voltage."
+  },
+  "Bosch|غسالة أطباق|E9240": {
+   "m": "A draining problem: a blocked filter, pump or hose.",
+   "k": "An obstruction in the filter, the pump, the drain hose or the air gap.",
+   "f": "Clean the filter and the pump, and check the hose and the air gap; if it returns, it needs service."
   }
  }
 }
