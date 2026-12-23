@@ -9536,6 +9536,206 @@
    "m": "Too much foam.",
    "k": "Too much detergent, or a detergent that is not made for automatic washers.",
    "f": "Use less detergent, use an automatic-washer detergent, and run a rinse cycle."
+  },
+  "Miele|غسالة أطباق|F00": {
+   "m": "No fault is stored (the code shows in diagnostic mode).",
+   "k": "No fault.",
+   "f": "Nothing to do: the code is for testing."
+  },
+  "Miele|غسالة أطباق|F01": {
+   "m": "The water/heater temperature sensor or its wires is shorted.",
+   "k": "The NTC sensor or its harness.",
+   "f": "The technician measures the sensor and replaces it."
+  },
+  "Miele|غسالة أطباق|F02": {
+   "m": "The water/heater temperature sensor or its wires is open.",
+   "k": "The NTC sensor or its harness.",
+   "f": "The technician measures the sensor and replaces it."
+  },
+  "Miele|غسالة أطباق|F11": {
+   "m": "A drain fault: the water is not being pumped out.",
+   "k": "A blocked or damaged filter, hose or drain pump.",
+   "f": "The user cleans the filter and the drain hose. If the code returns, the technician checks the pump."
+  },
+  "Miele|غسالة أطباق|F12": {
+   "m": "A water inlet fault at the start of the stage.",
+   "k": "A closed tap, a blocked inlet filter, or the valve.",
+   "f": "The user opens the tap, cleans the inlet filter and tries again."
+  },
+  "Miele|غسالة أطباق|F13": {
+   "m": "A water inlet fault at the end of the stage.",
+   "k": "Unstable water pressure, or the inlet valve.",
+   "f": "The user checks the water pressure and tries again. If the code returns, it needs a technician."
+  },
+  "Miele|غسالة أطباق|F14": {
+   "m": "A water inlet fault linked to the heater pressure switch.",
+   "k": "The heater pressure switch or the fill circuit.",
+   "f": "A technician's job: check the pressure switch and the circuit."
+  },
+  "Miele|غسالة أطباق|F18": {
+   "m": "The flow meter is not registering movement (static state monitoring).",
+   "k": "The flow meter, or a blockage before the inlet filter.",
+   "f": "The technician checks the flow meter and cleans the water path."
+  },
+  "Miele|غسالة أطباق|F19": {
+   "m": "The flow meter is seized and does not turn freely.",
+   "k": "Limescale deposits in the flow meter.",
+   "f": "The technician takes the flow meter out and cleans or replaces it, and clears the scale from the water path."
+  },
+  "Miele|غسالة أطباق|F24": {
+   "m": "A fault in the heater relay contact.",
+   "k": "The heater relay on the board.",
+   "f": "A technician's job: replace the relay or the board."
+  },
+  "Miele|غسالة أطباق|F25": {
+   "m": "A fault reaching the target temperature.",
+   "k": "The temperature sensor, the heater, or the board.",
+   "f": "A technician's job: measure the sensor and the heater."
+  },
+  "Miele|غسالة أطباق|F26": {
+   "m": "Boil protection: the water heated more than it should.",
+   "k": "The thermostat or temperature sensor, or a stuck heater relay.",
+   "f": "Do not run the appliance again before it is checked: this is a danger. The technician checks the heater and the thermostat."
+  },
+  "Miele|غسالة أطباق|F32": {
+   "m": "The door lock does not lock.",
+   "k": "The door lock, its spring, or trapped laundry.",
+   "f": "The user takes anything out of the door and closes it firmly. If the code stays, the technician replaces the lock."
+  },
+  "Miele|غسالة أطباق|F33": {
+   "m": "The door lock does not open.",
+   "k": "The door lock or its control circuit.",
+   "f": "The technician checks the lock and opens it safely. Do not force the door."
+  },
+  "Miele|غسالة أطباق|F36": {
+   "m": "The door lock switch is faulty.",
+   "k": "The lock switch or sensor.",
+   "f": "The technician replaces the switch."
+  },
+  "Miele|غسالة أطباق|F40": {
+   "m": "A fault in the electronics.",
+   "k": "The control board.",
+   "f": "A technician's job: check the board and replace it if it is faulty."
+  },
+  "Miele|غسالة أطباق|F42": {
+   "m": "A fault recording the mains frequency.",
+   "k": "The control board, or an unstable power supply.",
+   "f": "The technician checks the board and the supply."
+  },
+  "Miele|غسالة أطباق|F47": {
+   "m": "A fault in the communication interface between the units (BAE and SLT).",
+   "k": "The communication harness or the units.",
+   "f": "A technician's job: check the interface and the harnesses."
+  },
+  "Miele|غسالة أطباق|F51": {
+   "m": "A fault in the heater pressure switch.",
+   "k": "The pressure switch, or a blocked air path.",
+   "f": "The technician checks the switch and the air path and replaces what is faulty."
+  },
+  "Miele|غسالة أطباق|F52": {
+   "m": "The heater pressure switch came back during heating.",
+   "k": "The pressure switch, or scale or a blockage.",
+   "f": "A technician's job: check the switch and the circuit."
+  },
+  "Miele|غسالة أطباق|F53": {
+   "m": "A fault in the speed sensor.",
+   "k": "The speed sensor or its harness.",
+   "f": "The technician checks and replaces the sensor."
+  },
+  "Miele|غسالة أطباق|F63": {
+   "m": "A fault in the slide shutter.",
+   "k": "The shutter motor or its position.",
+   "f": "A technician's job: check the shutter and its position."
+  },
+  "Miele|غسالة أطباق|F67": {
+   "m": "The circulation pump speed is low.",
+   "k": "A blockage in the pump, or damaged impeller blades.",
+   "f": "The technician cleans the pump and replaces it if it is damaged."
+  },
+  "Miele|غسالة أطباق|F68": {
+   "m": "The circulation pump is still running after the appliance is switched off.",
+   "k": "The pump relay or drive circuit.",
+   "f": "A technician's job: check the pump circuit."
+  },
+  "Miele|غسالة أطباق|F69": {
+   "m": "The circulation pump is jammed.",
+   "k": "A solid object in the pump.",
+   "f": "The technician takes the pump out and cleans it."
+  },
+  "Miele|غسالة أطباق|F70": {
+   "m": "A fault in the float switch: the leak protection system.",
+   "k": "The float, or water in the base.",
+   "f": "The user closes the tap, disconnects the power and calls the service. Do not run the appliance."
+  },
+  "Miele|غسالة أطباق|F78": {
+   "m": "A fault in the circulation pump.",
+   "k": "The pump windings or its circuit.",
+   "f": "A technician's job: measure and replace the pump."
+  },
+  "Miele|غسالة أطباق|F79": {
+   "m": "A fault in how the circulation pump interacts with the other circuits.",
+   "k": "The pump or the board.",
+   "f": "A technician's job: check the pump and the board."
+  },
+  "Miele|غسالة أطباق|F84": {
+   "m": "A fault in determining the slide shutter position.",
+   "k": "The shutter motor or position sensor.",
+   "f": "A technician's job: check the shutter."
+  },
+  "Miele|غسالة أطباق|F85": {
+   "m": "A fault in the slide shutter signal.",
+   "k": "The shutter sensor or its harness.",
+   "f": "A technician's job: check the shutter and its harness."
+  },
+  "Miele|غسالة أطباق|F86": {
+   "m": "A problem with the salt cap contact.",
+   "k": "The salt cap is not closed, or the contact is faulty.",
+   "f": "The user closes the salt cap firmly and cleans the salt from around it. If the code stays, it needs a technician."
+  },
+  "Miele|غسالة أطباق|F87": {
+   "m": "A fault in the water softening system sensor.",
+   "k": "The softening sensor or the circuit.",
+   "f": "A technician's job: check the softening system."
+  },
+  "Miele|غسالة أطباق|F88": {
+   "m": "A fault in the turbidity sensor.",
+   "k": "The turbidity sensor, or it is dirty.",
+   "f": "The technician cleans or replaces the turbidity sensor."
+  },
+  "Miele|غسالة أطباق|F91": {
+   "m": "Load size recording is not working.",
+   "k": "The load sensor or the board.",
+   "f": "A technician's job: check the sensor."
+  },
+  "Miele|غسالة أطباق|F601": {
+   "m": "A fault in the AutoDos automatic detergent outlet.",
+   "k": "The detergent outlet is blocked, or the PowerDisk is not fitted properly or has something stuck in it.",
+   "f": "Switch the dishwasher off and on again, make sure the PowerDisk is fitted properly, and run AutoDos again. If the code returns, you can carry on by switching AutoDos off and dosing detergent by hand in the drawer, and call the service if you want the automatic dosing back."
+  },
+  "Miele|غسالة أطباق|FXX": {
+   "m": "A fault number that is not in the list: the dishwasher shows F with a number.",
+   "k": "A technical fault: usually a sensor or an internal component.",
+   "f": "Switch the dishwasher off, wait a few seconds, switch it on again and pick the programme. If the code returns: switch the dishwasher off, close the tap and call Miele service with the exact number."
+  },
+  "Miele|غسالة أطباق|F600": {
+   "m": "A fault in the AutoDos dosing outlet.",
+   "k": "The detergent outlet is blocked, or the PowerDisk is not fitted properly.",
+   "f": "Switch the appliance off and on again, make sure the PowerDisk is fitted properly, and run AutoDos. If the code returns, switch AutoDos off and use manual detergent, and call the service to repair the dosing."
+  },
+  "Miele|غسالة أطباق|F173": {
+   "m": "Low inlet pressure at the hose.",
+   "k": "",
+   "f": ""
+  },
+  "Miele|غسالة أطباق|F38": {
+   "m": "Electronic unit error.",
+   "k": "",
+   "f": ""
+  },
+  "Miele|غسالة أطباق|F607": {
+   "m": "The lower spray arm or the AutoDos outlet is blocked.",
+   "k": "",
+   "f": ""
   }
  }
 }
