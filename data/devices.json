@@ -46854,6 +46854,224 @@
 "hazard": "electric",
 "sa": "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
 "id": "c3ac21180c"
+},
+{
+"id": "c48d1ebb62",
+"sec": "cleaning",
+"dev": "غسالة أطباق",
+"dev_en": "dishwasher",
+"brand": "",
+"sym": "ملح تليين المياه في غسالة الأطباق",
+"cause": "بعض موديلات غسالات الأطباق بتستخدم ملح تليين المياه (softening salt) لتحسين جودة المياه الداخلة، وده بيقلل الترسبات الجيرية على الأجزاء.",
+"steps": [
+"راجع دليل الموديل بتاعك",
+"استخدم ملح التليين لو الموديل بيدعمه"
+],
+"src": "دليل الشركة: Bosch: dishwasher cleaning and maintenance (softening salt)",
+"url": "https://www.bosch-home.com/us/owner-support/dishwashers/cleaning-maintenance",
+"level": "1 - الشركة المصنعة",
+"who": "صاحب البيت",
+"hazard": "electric",
+"code": "DW-03"
+},
+{
+"id": "cc812ffdcf",
+"sec": "garden",
+"dev": "حديقة",
+"dev_en": "garden",
+"brand": "",
+"sym": "مقاس صندوق الكومبوست",
+"cause": "الصناديق أقل من 1 متر مكعب أقل كفاءة من الأكبر، لكنها بتشتغل برضه بشكل أبطأ.",
+"steps": [
+"اختار صندوق 1 متر مكعب أو أكبر",
+"لو المساحة صغيرة اختار الأكبر المتاح"
+],
+"src": "جهة رسمية: RHS: composting (bin size)",
+"url": "https://www.rhs.org.uk/soil-composts-mulches/composting",
+"level": "1 - الشركة المصنعة",
+"who": "صاحب البيت",
+"hazard": "none",
+"code": "GD-23"
+},
+{
+"id": "8220e44217",
+"sec": "garden",
+"dev": "حديقة",
+"dev_en": "garden",
+"brand": "",
+"sym": "مكان صندوق الكومبوست",
+"cause": "المكان الأمثل ظل جزئي أو كامل، والقاعدة ترابية بتسمح بدخول كائنات التربة والصرف.",
+"steps": [
+"حط الصندوق في ركن ظليل على التراب",
+"وسهل الوصول له"
+],
+"src": "جهة رسمية: RHS: composting (location)",
+"url": "https://www.rhs.org.uk/soil-composts-mulches/composting",
+"level": "1 - الشركة المصنعة",
+"who": "صاحب البيت",
+"hazard": "none",
+"code": "GD-24"
+},
+{
+"id": "b73b167036",
+"sec": "garden",
+"dev": "حديقة",
+"dev_en": "garden",
+"brand": "",
+"sym": "شروط صندوق الكومبوست",
+"cause": "الصندوق الناجح بيمنع المطر ويحتفظ بشوية حرارة ويسمح بالصرف ودخول الهوا.",
+"steps": [
+"اختار صندوق بغطاء",
+"فتحات تهوية",
+"وقلّب المحتوى كل فترة"
+],
+"src": "جهة رسمية: RHS: composting (successful bin)",
+"url": "https://www.rhs.org.uk/soil-composts-mulches/composting",
+"level": "1 - الشركة المصنعة",
+"who": "صاحب البيت",
+"hazard": "none",
+"code": "GD-25"
+},
+{
+"id": "4c7716a168",
+"sec": "garden",
+"dev": "حديقة",
+"dev_en": "garden",
+"brand": "",
+"sym": "ري الأصص والمعلقات",
+"cause": "الأصص والمعلقات بتحتاج مياه أكتر من الأرض، خصوصًا من الربيع للخريف.",
+"steps": [
+"افحص الأصص يوميًا من الربيع للخريف",
+"واروي لما تكون جافة 2 إلى 3 سم تحت السطح"
+],
+"src": "جهة رسمية: RHS: watering plants wisely",
+"url": "https://www.rhs.org.uk/garden-jobs/watering",
+"level": "1 - الشركة المصنعة",
+"who": "صاحب البيت",
+"hazard": "none",
+"code": "GD-14"
+},
+{
+"id": "28427958d9",
+"sec": "garden",
+"dev": "حديقة",
+"dev_en": "garden",
+"brand": "",
+"sym": "ري الأشجار الحديثة",
+"cause": "الأشجار والشجيرات الجديدة محتاجة ري منتظم في أول سنة، والكبيرة لحد 3 صيفات.",
+"steps": [
+"اروي ببطء لحد ما التربة تبتل على عمق 20 إلى 30 سم",
+"وراعي المناطق تحت الأشجار",
+"جنب الحوائط"
+],
+"src": "جهة رسمية: RHS: watering plants wisely",
+"url": "https://www.rhs.org.uk/garden-jobs/watering",
+"level": "1 - الشركة المصنعة",
+"who": "صاحب البيت",
+"hazard": "none",
+"code": "GD-15"
+},
+{
+"id": "98c9df8c63",
+"sec": "garden",
+"dev": "حديقة",
+"dev_en": "garden",
+"brand": "",
+"sym": "ري الخضروات",
+"cause": "الخضروات الورقية محتاجة رطوبة منتظمة، والجذرية أقل.",
+"steps": [
+"خلي تربة الورقيات رطبة بانتظام",
+"واروي الجذرية على فترات أقل"
+],
+"src": "جهة رسمية: RHS: watering plants wisely",
+"url": "https://www.rhs.org.uk/garden-jobs/watering",
+"level": "1 - الشركة المصنعة",
+"who": "صاحب البيت",
+"hazard": "none",
+"code": "GD-17"
+},
+{
+"id": "c641919db4",
+"sec": "garden",
+"dev": "حديقة",
+"dev_en": "garden",
+"brand": "",
+"sym": "ري البذور والشتلات",
+"cause": "البذور محتاجة رطوبة مستمرة على السطح لحد الإنبات.",
+"steps": [
+"اروي بالرشاش قبل الزرع",
+"بعده بانتظام",
+"وخلي سطح التربة رطب"
+],
+"src": "جهة رسمية: RHS: watering plants wisely",
+"url": "https://www.rhs.org.uk/garden-jobs/watering",
+"level": "1 - الشركة المصنعة",
+"who": "صاحب البيت",
+"hazard": "none",
+"code": "GD-18"
+},
+{
+"id": "573a435f78",
+"sec": "garden",
+"dev": "حديقة",
+"dev_en": "garden",
+"brand": "",
+"sym": "طريقة ري النباتات",
+"cause": "الري القليل المتكرر بيخلي الجذور سطحية، والنباتات محتاجة كميات مختلفة حسب الجو والتربة وحجم النبات.",
+"steps": [
+"اروي أقل مرات",
+"بعمق أكتر",
+"وسيب السطح يجف قبل الري التالي",
+"وتأكد إن التربة رطبة على عمق 15 سم",
+"ومتعملش جدول أسبوعي ثابت"
+],
+"src": "جهة رسمية: RHS: watering plants wisely",
+"url": "https://www.rhs.org.uk/garden-jobs/watering",
+"level": "1 - الشركة المصنعة",
+"who": "صاحب البيت",
+"hazard": "none",
+"code": "GD-06"
+},
+{
+"id": "80c2ec10f0",
+"sec": "garden",
+"dev": "حديقة",
+"dev_en": "garden",
+"brand": "",
+"sym": "المهاد لحفظ الرطوبة",
+"cause": "المهاد بيقلل فقد المياه ويحسن التربة ويكبت الحشائش.",
+"steps": [
+"حط طبقة مهاد 5 سم على الأقل من الكومبوست أو اللحاء المقطع في أواخر الخريف",
+"الشتاء"
+],
+"src": "جهة رسمية: RHS: watering plants wisely",
+"url": "https://www.rhs.org.uk/garden-jobs/watering",
+"level": "1 - الشركة المصنعة",
+"who": "صاحب البيت",
+"hazard": "none",
+"code": "GD-07"
+},
+{
+"id": "2b9f509c74",
+"sec": "garden",
+"dev": "حديقة",
+"dev_en": "garden",
+"brand": "",
+"sym": "عمل كومبوست من مخلفات الحديقة",
+"cause": "المخلفات الخضراء والبنية بتتحول لسماد لو اتحطت في مكان مناسب بنسبة صح.",
+"steps": [
+"اخلط مخلفات خضراء (حشائش",
+"قشور خضار",
+"أوراق) مع بنية (أفرع مقطعة",
+"كرتون)",
+"وحط الصندوق في مكان ظليل على التربة مباشرة"
+],
+"src": "جهة رسمية: RHS: composting",
+"url": "https://www.rhs.org.uk/soil-composts-mulches/composting",
+"level": "1 - الشركة المصنعة",
+"who": "صاحب البيت",
+"hazard": "none",
+"code": "GD-08"
 }
 ]
 }
