@@ -8691,6 +8691,421 @@
    "m": "A drain fault: the machine cannot drain.",
    "k": "",
    "f": ""
+  },
+  "Sharp|تكييف|1-0": {
+   "m": "A short circuit in the heat exchanger sensor.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off at the breaker, make sure the sensor plug is seated properly, and look at the wire around the plug: cut, stripped, or touching something hot. Restore the power, switch on and see whether the code is still there."
+  },
+  "Sharp|تكييف|1-1": {
+   "m": "A short circuit in the outdoor air temperature sensor.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off at the breaker, make sure the sensor plug is seated properly, and look at the wire around the plug: cut, stripped, or touching something hot. Restore the power, switch on and see whether the code is still there."
+  },
+  "Sharp|تكييف|1-2": {
+   "m": "A short circuit in the suction sensor.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off at the breaker, make sure the sensor plug is seated properly, and look at the wire around the plug: cut, stripped, or touching something hot. Restore the power, switch on and see whether the code is still there."
+  },
+  "Sharp|تكييف|1-3": {
+   "m": "A short circuit in the two-way valve sensor.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off at the breaker, make sure the sensor plug is seated properly, and look at the wire around the plug: cut, stripped, or touching something hot. Restore the power, switch on and see whether the code is still there."
+  },
+  "Sharp|تكييف|1-4": {
+   "m": "A short circuit in the radiator sensor.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off at the breaker, make sure the sensor plug is seated properly, and look at the wire around the plug: cut, stripped, or touching something hot. Restore the power, switch on and see whether the code is still there."
+  },
+  "Sharp|تكييف|2-0": {
+   "m": "The compressor temperature is high.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off, clean the filters and airways, let it cool completely, switch on at the lowest setting and see."
+  },
+  "Sharp|تكييف|2-1": {
+   "m": "The discharge pipe temperature is too high.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off, clean the filters and airways, let it cool completely, switch on at the lowest setting and see."
+  },
+  "Sharp|تكييف|2-2": {
+   "m": "The outdoor unit heat exchanger is overheating.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off, clean the filters and airways, let it cool completely, switch on at the lowest setting and see."
+  },
+  "Sharp|تكييف|2-3": {
+   "m": "The indoor unit heat exchanger is overheating.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off, clean the filters and airways, let it cool completely, switch on at the lowest setting and see."
+  },
+  "Sharp|تكييف|2-4": {
+   "m": "High temperature in the inverter module.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off, clean the filters and airways, let it cool completely, switch on at the lowest setting and see."
+  },
+  "Sharp|تكييف|2-5": {
+   "m": "High temperature in the inverter module.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off, clean the filters and airways, let it cool completely, switch on at the lowest setting and see."
+  },
+  "Sharp|تكييف|3-0": {
+   "m": "A temporary stop because of the drying mode.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off at the breaker, check the plug and the wire from the outside, make sure there is no water or anything blocking the route, switch on and photograph the code."
+  },
+  "Sharp|تكييف|5-0": {
+   "m": "An open circuit in the heat exchanger sensor.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off at the breaker, make sure the sensor plug is seated properly, and look at the wire around the plug: cut, stripped, or touching something hot. Restore the power, switch on and see whether the code is still there."
+  },
+  "Sharp|تكييف|5-1": {
+   "m": "An open circuit in the outdoor air sensor.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off at the breaker, make sure the sensor plug is seated properly, and look at the wire around the plug: cut, stripped, or touching something hot. Restore the power, switch on and see whether the code is still there."
+  },
+  "Sharp|تكييف|5-2": {
+   "m": "An open circuit in the suction sensor.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off at the breaker, make sure the sensor plug is seated properly, and look at the wire around the plug: cut, stripped, or touching something hot. Restore the power, switch on and see whether the code is still there."
+  },
+  "Sharp|تكييف|5-3": {
+   "m": "An open circuit in the two-way valve sensor.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off at the breaker, make sure the sensor plug is seated properly, and look at the wire around the plug: cut, stripped, or touching something hot. Restore the power, switch on and see whether the code is still there."
+  },
+  "Sharp|تكييف|5-4": {
+   "m": "An open circuit in the discharge sensor.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off at the breaker, make sure the sensor plug is seated properly, and look at the wire around the plug: cut, stripped, or touching something hot. Restore the power, switch on and see whether the code is still there."
+  },
+  "Sharp|تكييف|5-5": {
+   "m": "An open circuit in the radiator sensor.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off at the breaker, make sure the sensor plug is seated properly, and look at the wire around the plug: cut, stripped, or touching something hot. Restore the power, switch on and see whether the code is still there."
+  },
+  "Sharp|تكييف|6-0": {
+   "m": "DC overcurrent.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch off at the breaker for a minute and put it back, then switch the unit off at the breaker, photograph the code and leave it as it is."
+  },
+  "Sharp|تكييف|6-1": {
+   "m": "A fault in the inverter module terminal level.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch off at the breaker for a minute and put it back, then switch the unit off at the breaker, photograph the code and leave it as it is."
+  },
+  "Sharp|تكييف|7-0": {
+   "m": "AC overcurrent.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch off at the breaker for a minute and put it back, then switch the unit off at the breaker, photograph the code and leave it as it is."
+  },
+  "Sharp|تكييف|7-1": {
+   "m": "AC current while stopped.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch off at the breaker for a minute and put it back, then switch the unit off at the breaker, photograph the code and leave it as it is."
+  },
+  "Sharp|تكييف|7-2": {
+   "m": "The maximum AC current.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch off at the breaker for a minute and put it back, then switch the unit off at the breaker, photograph the code and leave it as it is."
+  },
+  "Sharp|تكييف|7-3": {
+   "m": "Low AC current.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch off at the breaker for a minute and put it back, then switch the unit off at the breaker, photograph the code and leave it as it is."
+  },
+  "Sharp|تكييف|9-0": {
+   "m": "Wrong sensor fitting, or a fault in the four-way valve.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off at the breaker, make sure the sensor plug is seated properly, and look at the wire around the plug: cut, stripped, or touching something hot. Restore the power, switch on and see whether the code is still there."
+  },
+  "Sharp|تكييف|9-3": {
+   "m": "A fault in the compressor torque control.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off at the breaker, clean the filters and the airways around the unit, let it cool for a full hour, switch on and see the code."
+  },
+  "Sharp|تكييف|9-4": {
+   "m": "A four-way valve fault, or a gas leak.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off at the breaker, clean the filters and heat exchangers of dust, make sure nothing is blocking the airflow, switch on after an hour and see."
+  },
+  "Sharp|تكييف|9-5": {
+   "m": "The two-way and three-way valves are closed.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off at the breaker, clean the filters and heat exchangers of dust, make sure nothing is blocking the airflow, switch on after an hour and see."
+  },
+  "Sharp|تكييف|9-6": {
+   "m": "A fault in the solenoid valve.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off at the breaker, clean the filters and heat exchangers of dust, make sure nothing is blocking the airflow, switch on after an hour and see."
+  },
+  "Sharp|تكييف|10-0": {
+   "m": "A data error in the outdoor EEPROM.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch off at the breaker for a minute and put it back, switch the unit off at the breaker, photograph the code and leave it as it is."
+  },
+  "Sharp|تكييف|10-1": {
+   "m": "A data error in the outdoor EEPROM.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch off at the breaker for a minute and put it back, switch the unit off at the breaker, photograph the code and leave it as it is."
+  },
+  "Sharp|تكييف|10-2": {
+   "m": "An error in the outdoor processor RAM.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch off at the breaker for a minute and put it back, switch the unit off at the breaker, photograph the code and leave it as it is."
+  },
+  "Sharp|تكييف|11-0": {
+   "m": "The outdoor fan is not turning.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off at the breaker and look at the fan for something in the way: hair, grease or ice. Turn the fan by hand and see whether it turns easily. Switch on and see whether the code is still there."
+  },
+  "Sharp|تكييف|11-1": {
+   "m": "A fault in the outdoor fan drive circuit.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off at the breaker and look at the fan for something in the way: hair, grease or ice. Turn the fan by hand and see whether it turns easily. Switch on and see whether the code is still there."
+  },
+  "Sharp|تكييف|11-2": {
+   "m": "The outdoor fan is locked.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off at the breaker and look at the fan for something in the way: hair, grease or ice. Turn the fan by hand and see whether it turns easily. Switch on and see whether the code is still there."
+  },
+  "Sharp|تكييف|11-3": {
+   "m": "The fan turns backwards before the compressor starts.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off at the breaker and look at the fan for something in the way: hair, grease or ice. Turn the fan by hand and see whether it turns easily. Switch on and see whether the code is still there."
+  },
+  "Sharp|تكييف|11-4": {
+   "m": "The inverter current of the outdoor fan.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off at the breaker and look at the fan for something in the way: hair, grease or ice. Turn the fan by hand and see whether it turns easily. Switch on and see whether the code is still there."
+  },
+  "Sharp|تكييف|11-5": {
+   "m": "The outdoor fan plug is disconnected.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off at the breaker and look at the fan for something in the way: hair, grease or ice. Turn the fan by hand and see whether it turns easily. Switch on and see whether the code is still there."
+  },
+  "Sharp|تكييف|12-0": {
+   "m": "A thermal fuse in the terminal board.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch off at the breaker for a minute and put it back, then switch the unit off at the breaker, photograph the code and leave it as it is."
+  },
+  "Sharp|تكييف|13-0": {
+   "m": "The compressor does not start.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off at the breaker, clean the filters and the airways around the unit, let it cool for a full hour, switch on and see the code."
+  },
+  "Sharp|تكييف|13-1": {
+   "m": "Compressor rotation at 120 degrees.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off at the breaker, clean the filters and the airways around the unit, let it cool for a full hour, switch on and see the code."
+  },
+  "Sharp|تكييف|13-2": {
+   "m": "Compressor rotation at 180 degrees.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off at the breaker, clean the filters and the airways around the unit, let it cool for a full hour, switch on and see the code."
+  },
+  "Sharp|تكييف|13-3": {
+   "m": "Inverter current detection.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off at the breaker, clean the filters and the airways around the unit, let it cool for a full hour, switch on and see the code."
+  },
+  "Sharp|تكييف|14-0": {
+   "m": "Overvoltage in the PAM circuit.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch off at the breaker for a minute and put it back, then switch the unit off at the breaker, photograph the code and leave it as it is."
+  },
+  "Sharp|تكييف|14-1": {
+   "m": "A clock error in the PAM circuit.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch off at the breaker for a minute and put it back, then switch the unit off at the breaker, photograph the code and leave it as it is."
+  },
+  "Sharp|تكييف|14-2": {
+   "m": "Low voltage in the PAM circuit.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch off at the breaker for a minute and put it back, then switch the unit off at the breaker, photograph the code and leave it as it is."
+  },
+  "Sharp|تكييف|14-4": {
+   "m": "A fault in the power factor correction module.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch off at the breaker for a minute and put it back, switch the unit off at the breaker, photograph the code and leave it as it is."
+  },
+  "Sharp|تكييف|17-0": {
+   "m": "An open serial line.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch off at the breaker for a full minute and put it back, check the communication wire between the two units from the outside, make sure the plug is fully seated, switch on and see the code."
+  },
+  "Sharp|تكييف|18-0": {
+   "m": "A short in the serial line.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch off at the breaker for a full minute and put it back, check the communication wire between the two units from the outside, make sure the plug is fully seated, switch on and see the code."
+  },
+  "Sharp|تكييف|18-1": {
+   "m": "Wrong connection of the serial line.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch off at the breaker for a full minute and put it back, check the communication wire between the two units from the outside, make sure the plug is fully seated, switch on and see the code."
+  },
+  "Sharp|تكييف|18-2": {
+   "m": "A fast serial communication error.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch off at the breaker for a full minute and put it back, check the communication wire between the two units from the outside, make sure the plug is fully seated, switch on and see the code."
+  },
+  "Sharp|تكييف|19-0": {
+   "m": "A fault in the indoor fan.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off at the breaker and look at the fan for something in the way: hair, grease or ice. Turn the fan by hand and see whether it turns easily. Switch on and see whether the code is still there."
+  },
+  "Sharp|تكييف|19-1": {
+   "m": "The indoor fan runs too slowly.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off at the breaker and look at the fan for something in the way: hair, grease or ice. Turn the fan by hand and see whether it turns easily. Switch on and see whether the code is still there."
+  },
+  "Sharp|تكييف|19-2": {
+   "m": "The indoor fan turns while it is stopped.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off at the breaker and look at the fan for something in the way: hair, grease or ice. Turn the fan by hand and see whether it turns easily. Switch on and see whether the code is still there."
+  },
+  "Sharp|تكييف|19-3": {
+   "m": "The indoor fan runs too fast.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off at the breaker and look at the fan for something in the way: hair, grease or ice. Turn the fan by hand and see whether it turns easily. Switch on and see whether the code is still there."
+  },
+  "Sharp|تكييف|20-0": {
+   "m": "An error in the EEPROM data.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch off at the breaker for a minute and put it back, switch the unit off at the breaker, photograph the code and leave it as it is."
+  },
+  "Sharp|تكييف|20-1": {
+   "m": "An error reading the outdoor EEPROM.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch off at the breaker for a minute and put it back, switch the unit off at the breaker, photograph the code and leave it as it is."
+  },
+  "Sharp|تكييف|20-2": {
+   "m": "An EEPROM verification error.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch off at the breaker for a minute and put it back, switch the unit off at the breaker, photograph the code and leave it as it is."
+  },
+  "Sharp|تكييف|20-3": {
+   "m": "A communication error with the EEPROM.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch off at the breaker for a minute and put it back, switch the unit off at the breaker, photograph the code and leave it as it is."
+  },
+  "Sharp|تكييف|21-0": {
+   "m": "The louvre cover is not fully closed.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off at the breaker, check the plug and the wire from the outside, make sure there is no water or anything blocking the route, switch on and photograph the code."
+  },
+  "Sharp|تكييف|22-0": {
+   "m": "A connection error in the plasma unit.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off at the breaker, check the plug and the wire from the outside, make sure there is no water or anything blocking the route, switch on and photograph the code."
+  },
+  "Sharp|تكييف|22-1": {
+   "m": "A fault in the lock sensor.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off at the breaker, check the plug and the wire from the outside, make sure there is no water or anything blocking the route, switch on and photograph the code."
+  },
+  "Sharp|تكييف|22-2": {
+   "m": "The plasma run time went over the limit.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch the unit off at the breaker, check the plug and the wire from the outside, make sure there is no water or anything blocking the route, switch on and photograph the code."
+  },
+  "Sharp|تكييف|23-0": {
+   "m": "A wrong connection on 200 volts.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch off at the breaker for a minute and put it back, then switch the unit off at the breaker, photograph the code and leave it as it is."
+  },
+  "Sharp|تكييف|23-1": {
+   "m": "Wrong voltage during running.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch off at the breaker for a minute and put it back, then switch the unit off at the breaker, photograph the code and leave it as it is."
+  },
+  "Sharp|تكييف|24-0": {
+   "m": "A communication error in the Wi-Fi module.",
+   "k": "A sensor, a wire, or the board.",
+   "f": "Switch off at the breaker for a full minute and put it back, check the communication wire between the two units from the outside, make sure the plug is fully seated, switch on and see the code."
+  },
+  "Sharp|تكييف|24-1": {
+   "m": "An error connecting to the router (Wi-Fi).",
+   "k": "The unit's Wi-Fi module cannot reach the router.",
+   "f": "Switch the air conditioner off at the breaker for a minute and put it back. Make sure the router is working and the unit is within signal range, and try the Wi-Fi connection again from the app. If the code returns, the Wi-Fi module needs an approved technician."
+  },
+  "Sharp|تكييف|24-2": {
+   "m": "An internet status error.",
+   "k": "The unit is not connected to the internet even though the router is working.",
+   "f": "Make sure the home internet works on another device. Switch the air conditioner off at the breaker for a minute, put it back and try again. If the code returns, the network settings or the module need an approved technician."
+  },
+  "Sharp|تكييف|24-3": {
+   "m": "An error connecting to the Sharp server.",
+   "k": "The unit cannot reach the Sharp server.",
+   "f": "If the internet is fine and the code still shows, the problem is not in your unit. Wait a while and try again. If it stays, call Sharp service and give them code 24-3."
+  },
+  "Sharp|تكييف|25-1": {
+   "m": "A clock error in the unit.",
+   "k": "The indoor unit clock is not set or not working.",
+   "f": "Switch the air conditioner off at the breaker for a minute, put it back and set the clock again from the remote. If the code returns, the board needs an approved technician."
+  },
+  "Sharp|تكييف|26-1": {
+   "m": "The room air temperature sensor in the indoor unit.",
+   "k": "The room air temperature sensor reading is cut or wrong.",
+   "f": "Switch the air conditioner off at the breaker for a minute and put it back. If the code returns, the room temperature sensor or its plug needs an approved technician."
+  },
+  "Sharp|تكييف|26-2": {
+   "m": "The indoor unit pipe temperature sensor.",
+   "k": "The indoor unit pipe temperature sensor reading is cut or wrong.",
+   "f": "Switch the air conditioner off at the breaker for a minute and put it back. If the code returns, the sensor or its plug needs an approved technician."
+  },
+  "Sharp|تكييف|26-3": {
+   "m": "A fault in the gas sensor.",
+   "k": "The gas sensor reading is wrong, or the sensor is disconnected.",
+   "f": "Open the windows and go outside the room until you are sure there is no smell of gas. Do not switch anything on or off, and do not touch any electrical switch. If there is a smell, call the gas emergency number immediately. If there is no smell and the code stays, an approved technician checks the sensor."
+  },
+  "Sharp|تكييف|26-4": {
+   "m": "A fault in the dust sensor.",
+   "k": "The dust sensor reading is wrong, or the sensor is blocked.",
+   "f": "Switch the air conditioner off at the breaker and clean the filters. If the code returns after cleaning, the dust sensor needs an approved technician."
+  },
+  "Sharp|تكييف|28-0": {
+   "m": "An error at the start of the automatic filter cleaning.",
+   "k": "The automatic filter cleaning did not start properly.",
+   "f": "Switch the air conditioner off at the breaker for a minute and put it back. Make sure nothing is standing in the way of the filter opening. If the code returns, the cleaning mechanism needs an approved technician."
+  },
+  "Sharp|تكييف|28-1": {
+   "m": "An error during the filter cleaning.",
+   "k": "The filter cleaning stopped in the middle.",
+   "f": "Switch the air conditioner off at the breaker for a minute and put it back. If the code returns, the cleaning mechanism or the filter needs an approved technician."
+  },
+  "Sharp|تكييف|28-2": {
+   "m": "The front door or the filter door is not closed properly.",
+   "k": "The front door or the filter door is not fully closed, or the filter is not fitted properly.",
+   "f": "Switch the air conditioner off at the breaker. Open the front door, fit the filter properly and close the door fully. Restore the power and switch on. If the code stays, it needs an approved technician."
+  },
+  "Sharp|تكييف|28-3": {
+   "m": "The filter has come out of place.",
+   "k": "The filter is not fixed in place.",
+   "f": "Switch the air conditioner off at the breaker and fit the filter fully in place. Restore the power and switch on. If the code stays, it needs an approved technician."
+  },
+  "Sharp|تكييف|29-0": {
+   "m": "The front door does not open.",
+   "k": "The door opening motor is not working, or the door is jammed.",
+   "f": "Do not try to force the door open by hand. Switch the air conditioner off at the breaker for a minute and put it back. If the door still does not open, it needs an approved technician."
+  },
+  "Sharp|تكييف|29-1": {
+   "m": "The front door does not close.",
+   "k": "The door motor or the lock sensor is not working.",
+   "f": "Switch the air conditioner off at the breaker for a minute and put it back. Make sure nothing is standing in the way of the door. If the code returns, it needs an approved technician."
+  },
+  "Sharp|تكييف|31-0": {
+   "m": "A fault in the sub microcomputer.",
+   "k": "The sub board in the unit is not responding properly.",
+   "f": "Switch the air conditioner off at the breaker for a minute and put it back. If the code returns, the sub board needs an approved technician."
+  },
+  "Sharp|تكييف|31-6": {
+   "m": "A fault in the sub microcomputer.",
+   "k": "The sub board in the unit is not responding properly.",
+   "f": "Switch the air conditioner off at the breaker for a minute and put it back. If the code returns, the sub board needs an approved technician."
+  },
+  "Sharp|تكييف|31-7": {
+   "m": "A fault in the sub microcomputer.",
+   "k": "The sub board in the unit is not responding properly.",
+   "f": "Switch the air conditioner off at the breaker for a minute and put it back. If the code returns, the sub board needs an approved technician."
   }
  }
 }
