@@ -40,6 +40,15 @@
 <div class="key">التطبيق بيطلب صلاحية الإنترنت <strong>لمكتبة الإعلانات بس</strong>. الحسابات كلها بتتم على جهازك وبتشتغل من غير نت.</div>
 <p class="muted">The app asks for internet access <strong>for the ads library only</strong>. Every calculation happens on your device and works with no connection.</p>
 
+<h2>الأذونات اللي بيطلبها</h2>
+<ul>
+  <li><strong>INTERNET</strong> و<strong>ACCESS_NETWORK_STATE</strong> — عشان الإعلان يوصل، وعلشان التطبيق يعرف حالة الشبكة.</li>
+  <li><strong>AD_ID</strong> و<strong>ACCESS_ADSERVICES_AD_ID</strong> — معرّف الإعلان.</li>
+  <li><strong>ACCESS_ADSERVICES_ATTRIBUTION</strong> و<strong>ACCESS_ADSERVICES_TOPICS</strong> — قياس الإعلان والمواضيع.</li>
+  <li><strong>WAKE_LOCK</strong> — عشان المعالجة تكمّل وقت تحميل الإعلان.</li>
+</ul>
+<p class="muted">These permissions are <strong>all for ads only</strong>: INTERNET and ACCESS_NETWORK_STATE so the ad can load and the network state is known; AD_ID and ACCESS_ADSERVICES_AD_ID for the advertising identifier; ACCESS_ADSERVICES_ATTRIBUTION and ACCESS_ADSERVICES_TOPICS for ad measurement and topics; WAKE_LOCK so processing can finish while the ad loads. There is no other permission.</p>
+
 <h2>الإعلانات: بانر واحد من جوجل</h2>
 <p>التطبيق بيعرض <strong>بانر إعلاني واحد من Google AdMob</strong>. مفيش إعلانات تانية ولا شبكات إعلان غيرها.</p>
 <p class="muted">The app shows <strong>one banner ad from Google AdMob</strong>. There are no other ads and no other ad network.</p>
