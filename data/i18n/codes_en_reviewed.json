@@ -4186,6 +4186,381 @@
    "m": "The indoor unit capacity is not set.",
    "k": "A wrong setting.",
    "f": "Set the capacity."
+  },
+  "Toshiba|تكييف|L10": {
+   "m": "The service board model type of the outdoor unit is not set.",
+   "k": "A wrong setting.",
+   "f": "Set the model."
+  },
+  "Toshiba|تكييف|L20": {
+   "m": "Duplicate central addresses for the indoor units.",
+   "k": "A wrong setting.",
+   "f": "Set the addresses."
+  },
+  "Toshiba|تكييف|L29": {
+   "m": "A fault in the outdoor unit board (EEPROM or the radiator sensor), or the radiator is overheating, or a gas leak, or a fault in the 4-way valve.",
+   "k": "More than one possible cause.",
+   "f": "Check the sensors, the valve and the gas."
+  },
+  "Toshiba|تكييف|L30": {
+   "m": "An external interlock fault.",
+   "k": "The external interlock wiring.",
+   "f": "Check the interlock wiring."
+  },
+  "Toshiba|تكييف|04": {
+   "m": "A communication fault between the indoor and outdoor unit: the compressor thermostat signal is lost.",
+   "k": "",
+   "f": ""
+  },
+  "Toshiba|تكييف|0C": {
+   "m": "The TA sensor circuit is open or shorted: an indoor unit air temperature sensor fault.",
+   "k": "",
+   "f": ""
+  },
+  "Toshiba|تكييف|0D": {
+   "m": "The TC sensor circuit is open or shorted: an indoor unit heat exchanger temperature sensor fault.",
+   "k": "",
+   "f": ""
+  },
+  "Toshiba|تكييف|11": {
+   "m": "The indoor fan motor is damaged: it stopped or did not reach its speed.",
+   "k": "",
+   "f": ""
+  },
+  "Toshiba|تكييف|1A": {
+   "m": "The outdoor fan motor is damaged: the outdoor fan stopped or did not reach its speed.",
+   "k": "",
+   "f": ""
+  },
+  "Toshiba|تكييف|1C": {
+   "m": "A compressor drive circuit fault: the inverter circuit has failed.",
+   "k": "",
+   "f": ""
+  },
+  "Toshiba|تكييف|1E": {
+   "m": "The compressor discharge is overheating: the TD sensor reads above 120 C.",
+   "k": "",
+   "f": ""
+  },
+  "Toshiba|تكييف|08": {
+   "m": "A changeover mode fault.",
+   "k": "A sensor, the board, or a cable.",
+   "f": "Switch the unit off at the breaker, clean the filters and heat exchangers of dust, make sure nothing is blocking the airflow, switch it on after an hour and see."
+  },
+  "Toshiba|تكييف|09": {
+   "m": "No change in the indoor unit temperature, or icing.",
+   "k": "A sensor, the board, or a cable.",
+   "f": "Switch the unit off at the breaker, clean the filters and heat exchangers of dust, make sure nothing is blocking the airflow, switch it on after an hour and see."
+  },
+  "Toshiba|تكييف|0b": {
+   "m": "Water level in the indoor unit.",
+   "k": "A sensor, the board, or a cable.",
+   "f": "Switch off the power and close the tap, clean the drain filter and put a towel under it, check the drain hose: kinked or squeezed. Run a drain cycle and try."
+  },
+  "Toshiba|تكييف|99": {
+   "m": "No communication between the indoor unit and the remote.",
+   "k": "A sensor, the board, or a cable.",
+   "f": "Switch off at the breaker for a full minute and put it back, check the communication wire between the two units from the outside, make sure the plug is fully seated, switch on and see the code."
+  },
+  "Toshiba|تكييف|18": {
+   "m": "The TE sensor is open or shorted.",
+   "k": "A sensor, the board, or a cable.",
+   "f": "Switch the unit off at the breaker, make sure the sensor plug is seated properly, and look at the wire around the plug: cut, stripped, or touching something hot. Restore the power, switch on and see whether the code is still there."
+  },
+  "Toshiba|تكييف|19": {
+   "m": "The TL or TD sensor is open or shorted.",
+   "k": "A sensor, the board, or a cable.",
+   "f": "Switch the unit off at the breaker, make sure the sensor plug is seated properly, and look at the wire around the plug: cut, stripped, or touching something hot. Restore the power, switch on and see whether the code is still there."
+  },
+  "Toshiba|تكييف|21": {
+   "m": "The unit cut out on high pressure.",
+   "k": "A sensor, the board, or a cable.",
+   "f": "Switch the unit off, clean the filters and airways, let it cool completely, switch on at the lowest setting and see."
+  },
+  "Toshiba|تكييف|00": {
+   "m": "An internal fault in the unit.",
+   "k": "A sensor, the board, or a cable.",
+   "f": "Switch off at the breaker for a minute and put it back, then switch the unit off at the breaker, photograph the code and leave it as it is."
+  },
+  "Toshiba|تكييف|01": {
+   "m": "Inter-unit cable.",
+   "k": "A sensor, the board, or a cable.",
+   "f": "Switch off at the breaker for a full minute and put it back, check the communication wire between the two units from the outside, make sure the plug is fully seated, switch on and see the code."
+  },
+  "Toshiba|تكييف|03": {
+   "m": "Outdoor unit fault.",
+   "k": "A sensor, the board, or a cable.",
+   "f": "Switch the unit off at the breaker, clean the filters and the airways around the unit, let it cool for a full hour, switch on and see the code."
+  },
+  "Toshiba|تكييف|14": {
+   "m": "Low inverter voltage.",
+   "k": "A sensor, the board, or a cable.",
+   "f": "Switch off at the breaker for a minute and put it back, then switch the unit off at the breaker, photograph the code and leave it as it is."
+  },
+  "Toshiba|تكييف|1d": {
+   "m": "A fault in the compressor: the unit cut out and the compressor is not running.",
+   "k": "Compressor windings; drawing too much current; the compressor is seized.",
+   "f": "Switch off at the breaker for two minutes, switch on once and watch. Do not keep restarting if it cuts out again; record the code."
+  },
+  "Toshiba|تكييف|1F": {
+   "m": "High alternating inverter current.",
+   "k": "A sensor, the board, or a cable.",
+   "f": "Switch the unit off, clean the filters and airways, let it cool completely, switch on at the lowest setting and see."
+  },
+  "Toshiba|تكييف|80": {
+   "m": "Th(A) sensor fault.",
+   "k": "A sensor, the board, or a cable.",
+   "f": "Switch the unit off at the breaker, make sure the sensor plug is seated properly, and look at the wire around the plug: cut, stripped, or touching something hot. Restore the power, switch on and see whether the code is still there."
+  },
+  "Toshiba|تكييف|81": {
+   "m": "Th(B) sensor fault.",
+   "k": "A sensor, the board, or a cable.",
+   "f": "Switch the unit off at the breaker, make sure the sensor plug is seated properly, and look at the wire around the plug: cut, stripped, or touching something hot. Restore the power, switch on and see whether the code is still there."
+  },
+  "Toshiba|تكييف|82": {
+   "m": "Th(C) sensor fault.",
+   "k": "A sensor, the board, or a cable.",
+   "f": "Switch the unit off at the breaker, make sure the sensor plug is seated properly, and look at the wire around the plug: cut, stripped, or touching something hot. Restore the power, switch on and see whether the code is still there."
+  },
+  "Toshiba|تكييف|83": {
+   "m": "Th(D) sensor fault.",
+   "k": "A sensor, the board, or a cable.",
+   "f": "Switch the unit off at the breaker, make sure the sensor plug is seated properly, and look at the wire around the plug: cut, stripped, or touching something hot. Restore the power, switch on and see whether the code is still there."
+  },
+  "Toshiba|تكييف|88": {
+   "m": "The unit is not recognised.",
+   "k": "A sensor, the board, or a cable.",
+   "f": "Switch off at the breaker for a minute and put it back, then switch the unit off at the breaker, photograph the code and leave it as it is."
+  },
+  "Toshiba|تكييف|A0": {
+   "m": "ThD1 sensor fault.",
+   "k": "A sensor, the board, or a cable.",
+   "f": "Switch the unit off at the breaker, make sure the sensor plug is seated properly, and look at the wire around the plug: cut, stripped, or touching something hot. Restore the power, switch on and see whether the code is still there."
+  },
+  "Toshiba|تكييف|15": {
+   "m": "Check the multi system.",
+   "k": "A sensor, the board, or a cable.",
+   "f": "Switch off at the breaker for a full minute and put it back, check the communication wire between the two units from the outside, make sure the plug is fully seated, switch on and see the code."
+  },
+  "Toshiba|تكييف|E06": {
+   "m": "The indoor unit has dropped off the network.",
+   "k": "A wire or the supply.",
+   "f": "Switch off at the breaker for a full minute and put it back, check the communication wire between the two units from the outside, make sure the plug is fully seated, switch on and see the code."
+  },
+  "Toshiba|تكييف|E12": {
+   "m": "Automatic addressing did not start properly.",
+   "k": "The network setting.",
+   "f": "Switch the unit off at the breaker, check the plug and the wire from the outside, make sure there is no water or anything blocking the route, switch on and photograph the code."
+  },
+  "Toshiba|تكييف|E15": {
+   "m": "An indoor unit was missing at addressing.",
+   "k": "Missing wiring.",
+   "f": "Switch the unit off at the breaker, check the plug and the wire from the outside, make sure there is no water or anything blocking the route, switch on and photograph the code."
+  },
+  "Toshiba|تكييف|E16": {
+   "m": "More indoor units than allowed.",
+   "k": "The system design.",
+   "f": "Switch the unit off at the breaker, check the plug and the wire from the outside, make sure there is no water or anything blocking the route, switch on and photograph the code."
+  },
+  "Toshiba|تكييف|E19": {
+   "m": "Wrong number of main outdoor units.",
+   "k": "The system setting.",
+   "f": "Switch the unit off at the breaker, check the plug and the wire from the outside, make sure there is no water or anything blocking the route, switch on and photograph the code."
+  },
+  "Toshiba|تكييف|E20": {
+   "m": "There is a connection on another line at addressing.",
+   "k": "Wrong wiring.",
+   "f": "Switch the unit off at the breaker, check the plug and the wire from the outside, make sure there is no water or anything blocking the route, switch on and photograph the code."
+  },
+  "Toshiba|تكييف|E23": {
+   "m": "A transmission fault between the outdoor units.",
+   "k": "A wire or the board.",
+   "f": "Switch off at the breaker for a full minute and put it back, check the communication wire between the two units from the outside, make sure the plug is fully seated, switch on and see the code."
+  },
+  "Toshiba|تكييف|E25": {
+   "m": "Duplicate slave outdoor address.",
+   "k": "The address settings.",
+   "f": "Switch the unit off at the breaker, check the plug and the wire from the outside, make sure there is no water or anything blocking the route, switch on and photograph the code."
+  },
+  "Toshiba|تكييف|E26": {
+   "m": "The outdoor unit has dropped off the network.",
+   "k": "The supply or a wire.",
+   "f": "Switch off at the breaker for a full minute and put it back, check the communication wire between the two units from the outside, make sure the plug is fully seated, switch on and see the code."
+  },
+  "Toshiba|تكييف|E28": {
+   "m": "A fault in the slave outdoor unit.",
+   "k": "The unit board.",
+   "f": "Switch off at the breaker for a minute and put it back, then switch the unit off at the breaker, photograph the code and leave it as it is."
+  },
+  "Toshiba|تكييف|E31": {
+   "m": "A communication fault with the power module.",
+   "k": "A board or a wire.",
+   "f": "Switch off at the breaker for a full minute and put it back, check the communication wire between the two units from the outside, make sure the plug is fully seated, switch on and see the code."
+  },
+  "Toshiba|تكييف|F03": {
+   "m": "The indoor TC1 sensor.",
+   "k": "The sensor or its wire.",
+   "f": "Switch the unit off at the breaker, make sure the sensor plug is seated properly, and look at the wire around the plug: cut, stripped, or touching something hot. Restore the power, switch on and see whether the code is still there."
+  },
+  "Toshiba|تكييف|F05": {
+   "m": "TD2 sensor.",
+   "k": "The sensor or its wire.",
+   "f": "Switch the unit off at the breaker, make sure the sensor plug is seated properly, and look at the wire around the plug: cut, stripped, or touching something hot. Restore the power, switch on and see whether the code is still there."
+  },
+  "Toshiba|تكييف|F11": {
+   "m": "The indoor TF sensor.",
+   "k": "The sensor or its wire.",
+   "f": "Switch the unit off at the breaker, make sure the sensor plug is seated properly, and look at the wire around the plug: cut, stripped, or touching something hot. Restore the power, switch on and see whether the code is still there."
+  },
+  "Toshiba|تكييف|F16": {
+   "m": "Wrong wiring of the outdoor unit pressure sensors.",
+   "k": "Wiring or a wire.",
+   "f": "Switch the unit off at the breaker, check the plug and the wire from the outside, make sure there is no water or anything blocking the route, switch on and photograph the code."
+  },
+  "Toshiba|تكييف|F22": {
+   "m": "TD3 sensor.",
+   "k": "The sensor or its wire.",
+   "f": "Switch the unit off at the breaker, make sure the sensor plug is seated properly, and look at the wire around the plug: cut, stripped, or touching something hot. Restore the power, switch on and see whether the code is still there."
+  },
+  "Toshiba|تكييف|F23": {
+   "m": "Low pressure sensor Ps.",
+   "k": "The sensor or its wire.",
+   "f": "Switch the unit off at the breaker, make sure the sensor plug is seated properly, and look at the wire around the plug: cut, stripped, or touching something hot. Restore the power, switch on and see whether the code is still there."
+  },
+  "Toshiba|تكييف|F24": {
+   "m": "High pressure sensor Pd.",
+   "k": "The sensor or its wire.",
+   "f": "Switch the unit off at the breaker, make sure the sensor plug is seated properly, and look at the wire around the plug: cut, stripped, or touching something hot. Restore the power, switch on and see whether the code is still there."
+  },
+  "Toshiba|تكييف|H05": {
+   "m": "TD1 sensor not fitted.",
+   "k": "The sensor plug.",
+   "f": "Switch the unit off at the breaker, check the plug and the wire from the outside, make sure there is no water or anything blocking the route, switch on and photograph the code."
+  },
+  "Toshiba|تكييف|H06": {
+   "m": "Low pressure protection is active.",
+   "k": "Low refrigerant or a blockage.",
+   "f": "Switch the unit off, clean the filters and airways, let it cool completely, switch on at the lowest setting and see."
+  },
+  "Toshiba|تكييف|H07": {
+   "m": "Low oil level protection.",
+   "k": "Low oil or a circuit.",
+   "f": "Switch the unit off, clean the filters and airways, let it cool completely, switch on at the lowest setting and see."
+  },
+  "Toshiba|تكييف|H08": {
+   "m": "Oil level sensor.",
+   "k": "The sensor.",
+   "f": "Switch the unit off at the breaker, make sure the sensor plug is seated properly, and look at the wire around the plug: cut, stripped, or touching something hot. Restore the power, switch on and see whether the code is still there."
+  },
+  "Toshiba|تكييف|H15": {
+   "m": "TD2 sensor not fitted.",
+   "k": "The sensor plug.",
+   "f": "Switch the unit off at the breaker, check the plug and the wire from the outside, make sure there is no water or anything blocking the route, switch on and photograph the code."
+  },
+  "Toshiba|تكييف|H16": {
+   "m": "Oil level detection circuit.",
+   "k": "The board or the sensor.",
+   "f": "Switch off at the breaker for a minute and put it back, then switch the unit off at the breaker, photograph the code and leave it as it is."
+  },
+  "Toshiba|تكييف|H25": {
+   "m": "TD3 sensor not fitted.",
+   "k": "The sensor plug.",
+   "f": "Switch the unit off at the breaker, check the plug and the wire from the outside, make sure there is no water or anything blocking the route, switch on and photograph the code."
+  },
+  "Toshiba|تكييف|L04": {
+   "m": "Duplicate outdoor line address.",
+   "k": "The system setting.",
+   "f": "Switch the unit off at the breaker, check the plug and the wire from the outside, make sure there is no water or anything blocking the route, switch on and photograph the code."
+  },
+  "Toshiba|تكييف|L05": {
+   "m": "Duplicate indoor priority unit.",
+   "k": "The system setting.",
+   "f": "Switch the unit off at the breaker, check the plug and the wire from the outside, make sure there is no water or anything blocking the route, switch on and photograph the code."
+  },
+  "Toshiba|تكييف|L06": {
+   "m": "The priority is duplicated in another unit.",
+   "k": "The system setting.",
+   "f": "Switch the unit off at the breaker, check the plug and the wire from the outside, make sure there is no water or anything blocking the route, switch on and photograph the code."
+  },
+  "Toshiba|تكييف|L28": {
+   "m": "Too many outdoor units.",
+   "k": "The system design.",
+   "f": "Switch the unit off at the breaker, check the plug and the wire from the outside, make sure there is no water or anything blocking the route, switch on and photograph the code."
+  },
+  "Toshiba|تكييف|P01": {
+   "m": "Indoor unit fan fault.",
+   "k": "The motor or the board.",
+   "f": "Switch the unit off at the breaker and look at the fan for something in the way: hair, grease or ice. Turn the fan by hand and see whether it turns easily. Switch on and see whether the code is still there."
+  },
+  "Toshiba|تكييف|P03": {
+   "m": "TD1 discharge temperature high.",
+   "k": "Low refrigerant.",
+   "f": "Switch the unit off, clean the filters and airways, let it cool completely, switch on at the lowest setting and see."
+  },
+  "Toshiba|تكييف|P04": {
+   "m": "The high pressure switch has tripped.",
+   "k": "A blockage or the fan.",
+   "f": "Switch the unit off from the remote or the breaker and let it cool, then check the airway."
+  },
+  "Toshiba|تكييف|P07": {
+   "m": "The radiator is overheating.",
+   "k": "Poor ventilation around the board.",
+   "f": "Switch the unit off, clean the filters and airways, let it cool completely, switch on at the lowest setting and see."
+  },
+  "Toshiba|تكييف|P10": {
+   "m": "Water overflow in the indoor unit.",
+   "k": "A blocked drain.",
+   "f": "Switch off the power and close the tap, clean the drain filter and put a towel under it, check the drain hose: kinked or squeezed. Run a drain cycle and try."
+  },
+  "Toshiba|تكييف|P12": {
+   "m": "Indoor unit fan fault.",
+   "k": "The motor.",
+   "f": "Switch the unit off at the breaker and look at the fan for something in the way: hair, grease or ice. Turn the fan by hand and see whether it turns easily. Switch on and see whether the code is still there."
+  },
+  "Toshiba|تكييف|P13": {
+   "m": "Liquid return detected in the outdoor unit.",
+   "k": "The charge or a blockage.",
+   "f": "Switch the unit off at the breaker, clean the filters and heat exchangers of dust, make sure nothing is blocking the airflow, switch it on after an hour and see."
+  },
+  "Toshiba|تكييف|P17": {
+   "m": "TD2 discharge temperature high.",
+   "k": "Low refrigerant.",
+   "f": "Switch the unit off, clean the filters and airways, let it cool completely, switch on at the lowest setting and see."
+  },
+  "Toshiba|تكييف|P18": {
+   "m": "TD3 discharge temperature high.",
+   "k": "Low refrigerant.",
+   "f": "Switch the unit off, clean the filters and airways, let it cool completely, switch on at the lowest setting and see."
+  },
+  "Toshiba|تكييف|P19": {
+   "m": "The four-way valve does not reverse properly.",
+   "k": "The valve or the board.",
+   "f": "Switch the unit off at the breaker, clean the filters and heat exchangers of dust, make sure nothing is blocking the airflow, switch it on after an hour and see."
+  },
+  "Toshiba|تكييف|P20": {
+   "m": "High pressure protection is active.",
+   "k": "A blockage or the fan.",
+   "f": "Switch the unit off, clean the filters and airways, let it cool completely, switch on at the lowest setting and see."
+  },
+  "Toshiba|تكييف|P22": {
+   "m": "Outdoor unit fan module fault.",
+   "k": "The board.",
+   "f": "Switch off at the breaker for a minute and put it back, then switch the unit off at the breaker, photograph the code and leave it as it is."
+  },
+  "Toshiba|تكييف|P26": {
+   "m": "Short circuit protection in the power switch.",
+   "k": "The board.",
+   "f": "Switch off at the breaker for a minute and put it back, then switch the unit off at the breaker, photograph the code and leave it as it is."
+  },
+  "Toshiba|تكييف|P29": {
+   "m": "Compressor mode detection circuit.",
+   "k": "The board or the compressor.",
+   "f": "Switch the unit off at the breaker, clean the filters and the airways around the unit, let it cool for a full hour, switch on and see the code."
+  },
+  "Toshiba|تكييف|P31": {
+   "m": "An internal fault in a slave unit.",
+   "k": "The slave unit.",
+   "f": "Switch off at the breaker for a minute and put it back, then switch the unit off at the breaker, photograph the code and leave it as it is."
   }
  }
 }
