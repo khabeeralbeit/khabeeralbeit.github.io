@@ -6076,6 +6076,126 @@
    "m": "A voltage fault: the supply is low or high.",
    "k": "Low voltage, or a dirty AquaSensor.",
    "f": "Check the wires and clean the sensor. There is no fault in the appliance."
+  },
+  "Siemens|غسالة أطباق|E:30": {
+   "m": "The supply voltage is too high (above 290 volts) and the appliance switches off.",
+   "k": "The voltage reaching the appliance is high.",
+   "f": "Check the power supply. There is no fault in the appliance."
+  },
+  "Siemens|غسالة أطباق|E:31": {
+   "m": "The water sensor in the zeolite heater reports a fault.",
+   "k": "Water in the zeolite container, or a dirty water sensor.",
+   "f": "Replace the zeolite heater and container, and check the foam and the overfill in filling."
+  },
+  "Siemens|غسالة أطباق|E:32": {
+   "m": "A reserved internal fault code.",
+   "k": "Reserved for internal use.",
+   "f": "Not used in customer service."
+  },
+  "Siemens|غسالة أطباق|E01": {
+   "m": "A fault in the dishwasher electronics: a technical error, or the programme was interrupted in the middle.",
+   "k": "A fault in the control board, or the programme was interrupted.",
+   "f": "Switch the appliance off with the on button, wait a few minutes, and switch it on again. If the code stays: close the tap, unplug it and call Siemens service."
+  },
+  "Siemens|غسالة أطباق|E02": {
+   "m": "A fault in the dishwasher electronics: a technical error, or the programme was interrupted in the middle.",
+   "k": "A fault in the control board, or the programme was interrupted.",
+   "f": "Switch the appliance off, wait a few minutes and switch it on again; if the code returns, close the tap, unplug it and call the service."
+  },
+  "Siemens|غسالة أطباق|E06": {
+   "m": "A fault in the door sensor or the dishwasher electronics.",
+   "k": "The door lock sensor is not reading the lock correctly, or there is a fault in the board.",
+   "f": "Make sure the door closes properly and nothing is in the way, then call Siemens service and tell them E06."
+  },
+  "Siemens|غسالة أطباق|E07": {
+   "m": "A fault in the drying system.",
+   "k": "The drying circuit or its parts have a fault.",
+   "f": "Call Siemens service and tell them E07."
+  },
+  "Siemens|غسالة أطباق|E08": {
+   "m": "The water level in the sump is low.",
+   "k": "Tilted dishes or pots stop the water reaching the intake, so there is too little water.",
+   "f": "Arrange the dishes so nothing covers the water intake and no tilted pots collect water. If the code returns with the dishes arranged properly, it needs service."
+  },
+  "Siemens|غسالة أطباق|E10": {
+   "m": "A fault in the drying system.",
+   "k": "The drying circuit has a fault.",
+   "f": "Call Siemens service and tell them E10."
+  },
+  "Siemens|غسالة أطباق|E12": {
+   "m": "The water heater is scaled up or dirty.",
+   "k": "Limescale deposits on the heater from hard water.",
+   "f": "Run a descaling cycle with a product made for dishwashers, use softening salt if the appliance has a water hardness system, and repeat the descaling at intervals in hard water areas."
+  },
+  "Siemens|غسالة أطباق|E14": {
+   "m": "The water protection system has tripped: a fault in the fill system or the water supply.",
+   "k": "A fault in the fill system, or the water is not coming in properly.",
+   "f": "Make sure water is coming in, the corner tap is open enough and the hose is not kinked. If it keeps happening, it needs service."
+  },
+  "Siemens|غسالة أطباق|E15": {
+   "m": "There is water in the appliance base (the leak tray).",
+   "k": "A leak from the sump, the hoses or the seals has collected in the base.",
+   "f": "Close the tap immediately and call Siemens service and tell them E15. Do not run the appliance before it is checked."
+  },
+  "Siemens|غسالة أطباق|E16": {
+   "m": "A fault in the fill system or the water inlet.",
+   "k": "The water cannot get in: a kinked hose, a closed tap, or a fault in the fill system.",
+   "f": "Close the tap, check the water supply, the tap and the hose. If the problem keeps happening, it needs a technician's check."
+  },
+  "Siemens|غسالة أطباق|E18": {
+   "m": "A fault in the water inlet.",
+   "k": "The inlet hose is kinked, the tap is closed or scaled, or the inlet filter is blocked.",
+   "f": "Open the tap, straighten the hose, and clean the inlet filter at the tap end and at the appliance end."
+  },
+  "Siemens|غسالة أطباق|E19": {
+   "m": "A fault in the detergent dispenser.",
+   "k": "The dispenser motor or coil is not working.",
+   "f": "Call Siemens service and tell them E19."
+  },
+  "Siemens|غسالة أطباق|E22": {
+   "m": "The filter system is blocked or dirty.",
+   "k": "Food remains in the filter, or the filters are fitted wrongly.",
+   "f": "Take the filters out and clean them with running water, a little soap and a soft brush, fit them back correctly, and run a cycle. If the code returns, it needs service."
+  },
+  "Siemens|غسالة أطباق|E23": {
+   "m": "A fault in the water drain pump.",
+   "k": "The drain pump is blocked or faulty.",
+   "f": "Remove the standing water, open the pump cover and clear anything in the way (broken glass, food remains), and close the cover firmly. If the code stays, it needs service."
+  },
+  "Siemens|غسالة أطباق|E26": {
+   "m": "A problem in the water circuit caused by a faulty component.",
+   "k": "A component in the water circuit (a sensor or a valve) is faulty.",
+   "f": "Siemens service only: call them and give them the code."
+  },
+  "Siemens|غسالة أطباق|E27": {
+   "m": "A power problem: the mains voltage is low.",
+   "k": "This is not a fault in the appliance itself: the voltage reaching it is low.",
+   "f": "Check the voltage and the electrical installation (do not run it on an extension lead or a long cable), and consult an electrician if the voltage is low all the time."
+  },
+  "Siemens|غسالة أطباق|E31": {
+   "m": "A fault in the drying system: the water is not heating during the programme and the dishes are not drying.",
+   "k": "The heating or drying circuit has a fault.",
+   "f": "Siemens service: call them and give them the code."
+  },
+  "Siemens|غسالة أطباق|E13": {
+   "m": "The inlet water is hotter than the appliance allows.",
+   "k": "The water line is connected to a heater or hot water supply.",
+   "f": "Connect the appliance to cold water. If the code stays, the technician checks the sensor."
+  },
+  "Siemens|غسالة أطباق|E17": {
+   "m": "The water is coming in too fast, or the water level is too high.",
+   "k": "High water pressure, or an inlet valve that is not closing.",
+   "f": "Open the tap only part way if the pressure is high and try. If the code returns, the technician checks the valve."
+  },
+  "Siemens|غسالة أطباق|E24": {
+   "m": "A drain fault: the appliance cannot pump the water out.",
+   "k": "A blockage in the filter, the hose or the pump.",
+   "f": "Clean the filter and the drain hose and make sure the hose is not raised too high. If the code returns, it needs a technician."
+  },
+  "Siemens|غسالة أطباق|E25": {
+   "m": "The drain pump is jammed, or its cover is not fitted properly.",
+   "k": "A foreign object in the pump, or the cover is not closed.",
+   "f": "Close the pump cover firmly. If the code stays, the technician cleans the pump."
   }
  }
 }
