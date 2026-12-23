@@ -3800,6 +3800,42 @@
    "m": "Communication error: it restarts from the cycle that stopped because of a power problem.",
    "k": "A cable or connector between the control boards, or the board itself.",
    "f": "Check the connections first; if they are sound, the board needs testing or programming by a technician."
+  },
+  "Samsung|غسالة ملابس|PH1": {
+   "m": "Power error: fluctuation or instability in the supply.",
+   "k": "The mains voltage is low, high or fluctuating.",
+   "f": "Wait until the power settles; if it keeps happening, fit a voltage stabiliser rated for the washer."
+  },
+  "Samsung|غسالة ملابس|UV": {
+   "m": "Unbalanced load error: redistribute the laundry and check the motor hall sensor.",
+   "k": "The motor, the driver board or the tacho, an overloaded drum, or something caught between the drum and the tub.",
+   "f": "Reduce the load and try a spin cycle on its own; if the code returns, the motor, tacho and driver need checking."
+  },
+  "Samsung|غسالة ملابس|HOT": {
+   "m": "Unplug the washer: the motor is very hot.",
+   "k": "The motor, the tacho or the driver board, or an overloaded drum.",
+   "f": "Reduce the load and try again; if the code returns, the motor, tacho and driver need checking."
+  },
+  "Samsung|غسالة ملابس|BZ1": {
+   "m": "Buzzer alert: a sound signal for the end of the programme or a button press."
+  },
+  "Samsung|غسالة ملابس|CO": {
+   "m": "Cold water valve test mode."
+  },
+  "Samsung|غسالة ملابس|DCI": {
+   "m": "Door switch contact error caused by a deformed hook."
+  },
+  "Samsung|غسالة ملابس|DOC2": {
+   "m": "Door switch or start switch error."
+  },
+  "Samsung|غسالة ملابس|HC2": {
+   "m": "Water leak detected."
+  },
+  "Samsung|غسالة ملابس|HO": {
+   "m": "Hot water valve test mode."
+  },
+  "Samsung|غسالة ملابس|OF": {
+   "m": "Continuous water supply because level detection failed."
   }
  }
 }
