@@ -8471,6 +8471,81 @@
    "m": "The dishwasher tries to drain but the pump does not run, or runs for a moment and stops.",
    "k": "An obstruction in the pump or the sump.",
    "f": "Try a forced drain (cancel the cycle) and listen to the sound; disconnect the power, take out the lower rack and the filter, and check the sump for anything in the way such as bones or paper."
+  },
+  "Samsung|غسالة أطباق|6C": {
+   "m": "The dishwasher beeps, ignores commands, or refuses to start because the control senses a button held down.",
+   "k": "A stuck button or a wet panel.",
+   "f": "Check how the panel behaves: switch the dishwasher on and see whether a button is active without you touching it, and clean and dry the panel."
+  },
+  "Samsung|غسالة أطباق|BE": {
+   "m": "The dishwasher beeps, ignores commands, or refuses to start because the control senses a button held down.",
+   "k": "A stuck button or a wet panel.",
+   "f": "Check how the panel behaves: switch the dishwasher on and see whether a button is active without you touching it, and clean and dry the panel."
+  },
+  "Samsung|غسالة أطباق|6C1": {
+   "m": "The dishwasher tries to open the detergent dispenser but the motor is not running properly (no movement or wrong feedback).",
+   "k": "An obstruction in the dispenser, or a fault in its motor.",
+   "f": "Disconnect the power for 5 minutes, and make sure the detergent tablet is not jammed in the drawer."
+  },
+  "Samsung|غسالة أطباق|7C": {
+   "m": "The dishwasher tries to move the arm a little and stops, so there is no spraying and no cleaning.",
+   "k": "A fault in the arm mechanism.",
+   "f": "Contact Samsung support."
+  },
+  "Samsung|غسالة أطباق|9C1": {
+   "m": "Abnormal or high voltage: the dishwasher went into protection mode, usually after a power surge or a tripped breaker.",
+   "k": "A problem with the power supply.",
+   "f": "Check the power supply, the plug and the cable; and if there was a sudden surge, switch the breaker off and on."
+  },
+  "Samsung|غسالة أطباق|UC": {
+   "m": "Abnormal or high voltage: the dishwasher went into protection mode, usually after a power surge or a tripped breaker.",
+   "k": "A problem with the power supply.",
+   "f": "Check the power supply, the plug and the cable; and if there was a sudden surge, switch the breaker off and on."
+  },
+  "Samsung|غسالة أطباق|9E1": {
+   "m": "Abnormal or high voltage: the dishwasher went into protection mode, usually after a power surge or a tripped breaker.",
+   "k": "A problem with the power supply.",
+   "f": "Check the power supply, the plug and the cable; and if there was a sudden surge, switch the breaker off and on."
+  },
+  "Samsung|غسالة أطباق|9C2": {
+   "m": "The dishwasher does not start, or stops mid cycle after power problems (lights dimming, voltage dip, a breaker tripping, or an extension lead).",
+   "k": "An unstable power supply or connection.",
+   "f": "Disconnect the dishwasher for 5 minutes and switch it on; if it repeats, try it on a dedicated socket or circuit with no extension leads."
+  },
+  "Samsung|غسالة أطباق|AC": {
+   "m": "The dishwasher lights up but does not start, or stops mid cycle and becomes unresponsive, usually after opening the door mid cycle or after moving it.",
+   "k": "A temporary control fault.",
+   "f": "Do a restart: unplug it or switch the breaker, wait a minute, switch it on and try. If it goes away, it was a temporary fault."
+  },
+  "Samsung|غسالة أطباق|AC6": {
+   "m": "The dishwasher lights up but the cycle does not start (an electronic lock), and the panel lights up but the button does nothing.",
+   "k": "An electronic lock in the control.",
+   "f": "Cut the power at the breaker for 10 minutes to discharge it, then switch it on and try a cycle."
+  },
+  "Samsung|غسالة أطباق|bC2": {
+   "m": "The buttons do not work, the panel is stuck or beeps constantly, and the panel seems to press itself.",
+   "k": "A wet panel or a stuck button.",
+   "f": "Press quickly without holding a button down; and on touch panels dry the whole panel of any liquid or residue."
+  },
+  "Samsung|غسالة أطباق|bE2": {
+   "m": "The buttons do not work, the panel is stuck or beeps constantly, and the panel seems to press itself.",
+   "k": "A wet panel or a stuck button.",
+   "f": "Press quickly without holding a button down; and on touch panels dry the whole panel of any liquid or residue."
+  },
+  "Samsung|غسالة أطباق|bC3": {
+   "m": "The control panel does not respond or behaves wrongly: constant beeping or options lighting up by themselves, usually after wiping the panel, liquid or steam.",
+   "k": "Moisture on the touch panel.",
+   "f": "Dry the touch surface with a dry cloth, disconnect the power for at least 30 seconds, switch it on and press with short taps."
+  },
+  "Samsung|غسالة أطباق|bE3": {
+   "m": "The control panel does not respond or behaves wrongly: constant beeping or options lighting up by themselves, usually after wiping the panel, liquid or steam.",
+   "k": "Moisture on the touch panel.",
+   "f": "Dry the touch surface with a dry cloth, disconnect the power for at least 30 seconds, switch it on and press with short taps."
+  },
+  "Samsung|غسالة أطباق|DC": {
+   "m": "The dishwasher lights up but does not start, or stops after pressing Start.",
+   "k": "The door is not closed properly or something is in the way.",
+   "f": "Open the door and close it firmly without banging, take out any protruding utensils, clean the latch, and make sure nothing is blocking the door; then disconnect the power for 30 seconds."
   }
  }
 }
