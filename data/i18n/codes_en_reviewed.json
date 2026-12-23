@@ -3956,6 +3956,51 @@
    "m": "The lid is not latched properly.",
    "k": "Something is blocking the latch or the lid is not closed.",
    "f": "Switch the washer off, open the drawer, clear the laundry from the latch area, close the lid and drawer, and start."
+  },
+  "LG|غسالة ملابس|FE": {
+   "m": "Overflow: too much water inside the washer.",
+   "k": "The inlet valve, or the water level reading.",
+   "f": "Check the inlet valve and the water level."
+  },
+  "LG|غسالة ملابس|PE": {
+   "m": "A fault in the pressure sensor (water level).",
+   "k": "The sensor or its wiring.",
+   "f": "Check the pressure sensor and its wiring."
+  },
+  "LG|غسالة ملابس|LE1": {
+   "m": "Something is caught between the paddle and the inner drum (coins, pins, clips).",
+   "k": "Something is caught.",
+   "f": "Run a spin cycle, unload the laundry and remove the object that is caught."
+  },
+  "LG|غسالة ملابس|E33": {
+   "m": "A fault in the pressure sensor (water level). The same fault shows on LG screens as: PE / E33.",
+   "k": "The sensor or its wiring.",
+   "f": "Check the pressure sensor and its wiring."
+  },
+  "LG|غسالة ملابس|28K": {
+   "m": "High temperature warning at 221 F (105 C).",
+   "k": "The heater, the relay or the temperature sensor (NTC) are not working correctly.",
+   "f": "Have a technician measure the heater, the sensor and the relay, and do not use heat programmes before the repair."
+  },
+  "LG|غسالة ملابس|85K": {
+   "m": "High temperature alert at 158 F (70 C).",
+   "k": "The heater, the relay or the temperature sensor (NTC) are not working correctly.",
+   "f": "Have a technician measure the heater, the sensor and the relay, and do not use heat programmes before the repair."
+  },
+  "LG|غسالة ملابس|AE": {
+   "m": "The gears that turn the drum cannot work (spin fault).",
+   "k": "A coin or foreign object trapped between the wash plate and the drum; the motor is seized (it comes with LE and LE1).",
+   "f": "Switch off at the breaker and look between the wash plate and the drum for something trapped. If an object is visible, remove it; do not take the drum or the plate apart. If nothing is visible, it needs a technician's check."
+  },
+  "LG|غسالة ملابس|DL": {
+   "m": "1. Check the door lock switch by trying to lock it. 2. Check that the lid is level.",
+   "k": "The door or lid is not fully closed or laundry is caught, or the lock/door switch is faulty.",
+   "f": "Close the door with a firm push until you hear the click and take any laundry out of the edges; if the code returns with the door closed, the lock or the switch needs replacing."
+  },
+  "LG|غسالة ملابس|EB": {
+   "m": "Clutch error: a mechanical fault in the clutch.",
+   "k": "The motor or the drive board or the tacho, or an overload, or something between the drum and the tub.",
+   "f": "Reduce the load and try a spin cycle on its own; if the code returns, have the motor, tacho and drive checked."
   }
  }
 }
