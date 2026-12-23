@@ -24821,6 +24821,501 @@
    "m": "A communication error with the circulation pump motor.",
    "k": "",
    "f": ""
+  },
+  "Siemens|غسالة بمجفف|E:07": {
+   "m": "Condenser outlet sensor (NTC) faulty. Serious error: the programme stops, the display freezes, the door may lock, the buttons stop responding and the pump may run.",
+   "k": "Condenser outlet sensor open circuit or short circuit.",
+   "f": "Check the condenser outlet sensor and the drying unit harness."
+  },
+  "Siemens|غسالة بمجفف|E:08": {
+   "m": "Condenser inlet sensor (NTC) faulty. Serious error with the same effects as E:07.",
+   "k": "Condenser inlet sensor open circuit or short circuit.",
+   "f": "Check the condenser inlet sensor and the drying unit harness."
+  },
+  "Siemens|غسالة بمجفف|E:09": {
+   "m": "Drying tunnel outlet sensor (NTC) faulty. Serious error: the programme stops and the display freezes.",
+   "k": "Drying tunnel outlet sensor open circuit or short circuit.",
+   "f": "Check the drying tunnel sensor and the drying unit harness."
+  },
+  "Siemens|غسالة بمجفف|E:16": {
+   "m": "The door is not closed. The programme stops, you may be able to restart, and the code is not stored in memory.",
+   "k": "The door is open, or the door switch is not being actuated.",
+   "f": "Close the door, then check the door lock and the harness. The document says you can see this in normal mode if you start a programme with the door open."
+  },
+  "Siemens|غسالة بمجفف|E:17": {
+   "m": "Fill time exceeded (conventional measurement). The programme stops, the pump runs after 5 minutes, and you may be able to restart.",
+   "k": "Tap closed, pressure below 1 bar, blocked filter or supply, faulty water valve or AquaStop valve, or faulty pressure sensor.",
+   "f": "Open the tap, then check the filter, the pressure, the valves and the pressure sensor."
+  },
+  "Siemens|غسالة بمجفف|E:18": {
+   "m": "Drain time exceeded. Serious error: the programme stops and the display freezes.",
+   "k": "Pump blocked or faulty, faulty pressure sensor, blocked sensor hose, or blocked drain hose.",
+   "f": "Switch off and on to reset, then check the pump, the pressure sensor and the hoses."
+  },
+  "Siemens|غسالة بمجفف|E:19": {
+   "m": "Heating time exceeded; the programme continues without heating.",
+   "k": "Heating circuit open, the target temperature is not reached, low voltage, faulty heater, or a stuck heater relay.",
+   "f": "Check the heater, the harness and the control board (heater position 6)."
+  },
+  "Siemens|غسالة بمجفف|E:20": {
+   "m": "Unexpected heating. Remanent (stored) error: it has to be cleared from memory.",
+   "k": "NTC sensor out of range, stuck heater relay, or the heater came on when it should not have.",
+   "f": "Clear the stored error as the document describes, check the NTC and the heater, and replace the power module if needed."
+  },
+  "Siemens|غسالة بمجفف|E:23": {
+   "m": "AquaStop has tripped. The programme was cancelled and the pump ran.",
+   "k": "Water in the washer base, a leak in the water circuit, or a stuck or faulty AquaStop switch.",
+   "f": "Check the water circuit for leaks, then check the AquaStop switch and the harness."
+  },
+  "Siemens|غسالة بمجفف|E:26": {
+   "m": "The analogue pressure sensor is sending a wrong voltage. Serious error.",
+   "k": "Faulty pressure sensor, or a blocked hose to it.",
+   "f": "Reset, then check the pressure sensor and the harness (water level position 7)."
+  },
+  "Siemens|غسالة بمجفف|E:28": {
+   "m": "The flow sensor is sending implausible readings; water intake has switched from volume measurement to time measurement.",
+   "k": "Faulty flow sensor.",
+   "f": "Check the flow sensor and the harness (water level position 7)."
+  },
+  "Siemens|غسالة بمجفف|E:29": {
+   "m": "The flow sensor sees no water coming in (quick measurement). The programme stops and you may be able to restart.",
+   "k": "Tap closed, pressure below 1 bar, blocked filter or supply, or faulty valves or pressure sensor.",
+   "f": "Open the tap, then check the valves, the pressure sensor and the harness."
+  },
+  "Siemens|غسالة بمجفف|E:31": {
+   "m": "Water above the overflow level. The pump runs until the level drops (at least 3 minutes) and the programme continues.",
+   "k": "Pump or drain hose blocked or valve stuck, pressure sensor wrongly adjusted, or the sensor or its hose blocked.",
+   "f": "Check the pump, the valves, the pressure sensor and its hose."
+  },
+  "Siemens|غسالة بمجفف|E:34": {
+   "m": "The door lock cannot lock. The programme was cancelled, the door may be open and the buttons do not respond.",
+   "k": "Faulty door lock, door or latch tongue stuck, or a dry gasket.",
+   "f": "Reset, then check the door lock, the mechanism and the harness."
+  },
+  "Siemens|غسالة بمجفف|E:35": {
+   "m": "The door lock cannot unlock. Serious error: the door may lock and the display freeze.",
+   "k": "Faulty or stuck door lock, the window clip, or a dry gasket.",
+   "f": "Reset, then check the door lock, the mechanism and the harness."
+  },
+  "Siemens|غسالة بمجفف|E:37": {
+   "m": "Temperature sensor open circuit; the programme continues without heating.",
+   "k": "NTC sensor open circuit.",
+   "f": "Check the NTC and the harness (heater position 6)."
+  },
+  "Siemens|غسالة بمجفف|E:38": {
+   "m": "Temperature sensor short circuit; the programme continues without heating.",
+   "k": "NTC sensor short circuit.",
+   "f": "Check the NTC and the harness (heater position 6)."
+  },
+  "Siemens|غسالة بمجفف|E:40": {
+   "m": "Mains frequency synchronisation failed; the programme was cancelled.",
+   "k": "Weak power supply.",
+   "f": "Check the power supply."
+  },
+  "Siemens|غسالة بمجفف|E:43": {
+   "m": "The drum is not turning (motor jammed). The document says this is only recorded in the error log and Last Error.",
+   "k": "Drum jammed by the laundry, or the motor jammed.",
+   "f": "Reset with no load, then check the load and the motor (motor position 3)."
+  },
+  "Siemens|غسالة بمجفف|E:47": {
+   "m": "The heat sink temperature sensor in the motor unit is open or shorted. Serious error.",
+   "k": "The heat sink NTC in the motor unit is open or shorted.",
+   "f": "Reset, then check or replace the motor unit (motor position 3)."
+  },
+  "Siemens|غسالة بمجفف|E:48": {
+   "m": "Mains voltage below 150 V; the programme continues without the motor turning.",
+   "k": "Line voltage below 150 V.",
+   "f": "Reset, then check the power supply (motor position 3)."
+  },
+  "Siemens|غسالة بمجفف|E:49": {
+   "m": "Mains voltage above 150 V; the programme continues without the motor turning. The document gives 150 V as the limit in both cases, so check the value on your own machine.",
+   "k": "Line voltage above 150 V.",
+   "f": "Reset, then check the power supply (motor position 3)."
+  },
+  "Siemens|غسالة بمجفف|E:50": {
+   "m": "DC motor current exceeded the protection limit; the programme continues with limited spinning.",
+   "k": "Motor current above the hardware protection limit.",
+   "f": "Reset with no load, check the load, and replace the motor unit if needed."
+  },
+  "Siemens|غسالة بمجفف|E:51": {
+   "m": "IGBT in the motor unit shorted. Serious error.",
+   "k": "IGBT in the motor unit shorted, or the harness between the motor and the unit shorted.",
+   "f": "Reset, check the harness between the motor and the motor unit, and check or replace the unit."
+  },
+  "Siemens|غسالة بمجفف|E:52": {
+   "m": "IGBT in the motor unit broken. Serious error.",
+   "k": "IGBT in the motor unit broken, or the harness between the motor and the unit open.",
+   "f": "Reset, check the harness, and replace the motor or its unit."
+  },
+  "Siemens|غسالة بمجفف|E:57": {
+   "m": "No communication between PU and MU; the remaining programme time freezes with no message on the display.",
+   "k": "Power or D-Bus wires not connected between PU and MU.",
+   "f": "Reset, then check the harness between PU and MU (motor position 3)."
+  },
+  "Siemens|غسالة بمجفف|E:59": {
+   "m": "The 3D/3G sensor measures wrongly or its reading is implausible; the spin speed drops.",
+   "k": "Faulty 3D/3G harness, control or sensor, electromagnetic interference, magnet out of place, or incompatible sensor software.",
+   "f": "Check the harness, the sensor, the control and the magnet position."
+  },
+  "Siemens|غسالة بمجفف|E:61": {
+   "m": "The door lock state is implausible. Serious error.",
+   "k": "The door reads locked while it is open, or the emergency release was used by hand.",
+   "f": "Reset, then check the door lock, the mechanism and the harness."
+  },
+  "Siemens|غسالة بمجفف|E:63": {
+   "m": "System error. Serious error.",
+   "k": "No communication between PU and OU, or between PU and MU.",
+   "f": "Check the D-Bus harness, and replace the power module or the drying unit."
+  },
+  "Siemens|غسالة بمجفف|E:67": {
+   "m": "Variant coding wrong or missing. Serious error.",
+   "k": "Wrong or inconsistent coding on PU/OU, or incompatible control software.",
+   "f": "Reset, then re-code or replace the control."
+  },
+  "Siemens|غسالة بمجفف|E:71": {
+   "m": "The pre-charge relay in the motor unit is faulty or shorted. Serious error.",
+   "k": "The pre-charge relay in the motor unit is faulty or shorted.",
+   "f": "Reset, then replace the motor unit (motor position 3)."
+  },
+  "Siemens|غسالة بمجفف|E:72": {
+   "m": "Motor windings asymmetrical. Serious error.",
+   "k": "Motor windings not symmetrical.",
+   "f": "Reset, check or replace the motor, and check the harness between PU and MU."
+  },
+  "Siemens|غسالة بمجفف|E:73": {
+   "m": "PU-DU communication fault. Serious error.",
+   "k": "PU-DU communication fault.",
+   "f": "Replace the control, or re-flash it (development only)."
+  },
+  "Siemens|غسالة بمجفف|E:75": {
+   "m": "The motor reached maximum torque; the programme continues with limited spinning.",
+   "k": "Drum jammed or overloaded, or the motor stalls while running.",
+   "f": "Reset with no load (motor position 3)."
+  },
+  "Siemens|غسالة بمجفف|E:77": {
+   "m": "Mains frequency below 35 Hz or above 75 Hz. Serious error.",
+   "k": "Line frequency outside the 35-75 Hz range.",
+   "f": "Reset, then check the power supply."
+  },
+  "Siemens|غسالة بمجفف|E:78": {
+   "m": "Hardware error in the motor unit. Serious error.",
+   "k": "Hardware error in the motor unit (MU).",
+   "f": "Reset, then check or replace the motor unit."
+  },
+  "Siemens|غسالة بمجفف|E21": {
+   "m": "The motor's irregular drive circuit failed and the motor is not turning. Serious stored error and the programme is cancelled. The document says it applies to the UMAC motor.",
+   "k": "Shorted triac, faulty speed sensor, or hardware failure.",
+   "f": "Check the PU, the harness and the motor."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:07": {
+   "m": "Condenser outlet sensor (NTC) faulty. Serious error: the programme stops, the display freezes, the door may lock, the buttons stop responding and the pump may run.",
+   "k": "Condenser outlet sensor open circuit or short circuit.",
+   "f": "Check the condenser outlet sensor and the drying unit harness."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:08": {
+   "m": "Condenser inlet sensor (NTC) faulty. Serious error with the same effects as E:07.",
+   "k": "Condenser inlet sensor open circuit or short circuit.",
+   "f": "Check the condenser inlet sensor and the drying unit harness."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:09": {
+   "m": "Drying tunnel outlet sensor (NTC) faulty. Serious error: the programme stops and the display freezes.",
+   "k": "Drying tunnel outlet sensor open circuit or short circuit.",
+   "f": "Check the drying tunnel sensor and the drying unit harness."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:16": {
+   "m": "The door is not closed. The programme stops, you may be able to restart, and the code is not stored in memory.",
+   "k": "The door is open, or the door switch is not being actuated.",
+   "f": "Close the door, then check the door lock and the harness. The document says you can see this in normal mode if you start a programme with the door open."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:17": {
+   "m": "Fill time exceeded (conventional measurement). The programme stops, the pump runs after 5 minutes, and you may be able to restart.",
+   "k": "Tap closed, pressure below 1 bar, blocked filter or supply, faulty water valve or AquaStop valve, or faulty pressure sensor.",
+   "f": "Open the tap, then check the filter, the pressure, the valves and the pressure sensor."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:18": {
+   "m": "Drain time exceeded. Serious error: the programme stops and the display freezes.",
+   "k": "Pump blocked or faulty, faulty pressure sensor, blocked sensor hose, or blocked drain hose.",
+   "f": "Switch off and on to reset, then check the pump, the pressure sensor and the hoses."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:19": {
+   "m": "Heating time exceeded; the programme continues without heating.",
+   "k": "Heating circuit open, the target temperature is not reached, low voltage, faulty heater, or a stuck heater relay.",
+   "f": "Check the heater, the harness and the control board (heater position 6)."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:20": {
+   "m": "Unexpected heating. Remanent (stored) error: it has to be cleared from memory.",
+   "k": "NTC sensor out of range, stuck heater relay, or the heater came on when it should not have.",
+   "f": "Clear the stored error as the document describes, check the NTC and the heater, and replace the power module if needed."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:23": {
+   "m": "AquaStop has tripped. The programme was cancelled and the pump ran.",
+   "k": "Water in the washer base, a leak in the water circuit, or a stuck or faulty AquaStop switch.",
+   "f": "Check the water circuit for leaks, then check the AquaStop switch and the harness."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:26": {
+   "m": "The analogue pressure sensor is sending a wrong voltage. Serious error.",
+   "k": "Faulty pressure sensor, or a blocked hose to it.",
+   "f": "Reset, then check the pressure sensor and the harness (water level position 7)."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:28": {
+   "m": "The flow sensor is sending implausible readings; water intake has switched from volume measurement to time measurement.",
+   "k": "Faulty flow sensor.",
+   "f": "Check the flow sensor and the harness (water level position 7)."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:29": {
+   "m": "The flow sensor sees no water coming in (quick measurement). The programme stops and you may be able to restart.",
+   "k": "Tap closed, pressure below 1 bar, blocked filter or supply, or faulty valves or pressure sensor.",
+   "f": "Open the tap, then check the valves, the pressure sensor and the harness."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:31": {
+   "m": "Water above the overflow level. The pump runs until the level drops (at least 3 minutes) and the programme continues.",
+   "k": "Pump or drain hose blocked or valve stuck, pressure sensor wrongly adjusted, or the sensor or its hose blocked.",
+   "f": "Check the pump, the valves, the pressure sensor and its hose."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:34": {
+   "m": "The door lock cannot lock. The programme was cancelled, the door may be open and the buttons do not respond.",
+   "k": "Faulty door lock, door or latch tongue stuck, or a dry gasket.",
+   "f": "Reset, then check the door lock, the mechanism and the harness."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:35": {
+   "m": "The door lock cannot unlock. Serious error: the door may lock and the display freeze.",
+   "k": "Faulty or stuck door lock, the window clip, or a dry gasket.",
+   "f": "Reset, then check the door lock, the mechanism and the harness."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:37": {
+   "m": "Temperature sensor open circuit; the programme continues without heating.",
+   "k": "NTC sensor open circuit.",
+   "f": "Check the NTC and the harness (heater position 6)."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:38": {
+   "m": "Temperature sensor short circuit; the programme continues without heating.",
+   "k": "NTC sensor short circuit.",
+   "f": "Check the NTC and the harness (heater position 6)."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:40": {
+   "m": "Mains frequency synchronisation failed; the programme was cancelled.",
+   "k": "Weak power supply.",
+   "f": "Check the power supply."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:43": {
+   "m": "The drum is not turning (motor jammed). The document says this is only recorded in the error log and Last Error.",
+   "k": "Drum jammed by the laundry, or the motor jammed.",
+   "f": "Reset with no load, then check the load and the motor (motor position 3)."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:47": {
+   "m": "The heat sink temperature sensor in the motor unit is open or shorted. Serious error.",
+   "k": "The heat sink NTC in the motor unit is open or shorted.",
+   "f": "Reset, then check or replace the motor unit (motor position 3)."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:48": {
+   "m": "Mains voltage below 150 V; the programme continues without the motor turning.",
+   "k": "Line voltage below 150 V.",
+   "f": "Reset, then check the power supply (motor position 3)."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:49": {
+   "m": "Mains voltage above 150 V; the programme continues without the motor turning. The document gives 150 V as the limit in both cases, so check the value on your own machine.",
+   "k": "Line voltage above 150 V.",
+   "f": "Reset, then check the power supply (motor position 3)."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:50": {
+   "m": "DC motor current exceeded the protection limit; the programme continues with limited spinning.",
+   "k": "Motor current above the hardware protection limit.",
+   "f": "Reset with no load, check the load, and replace the motor unit if needed."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:51": {
+   "m": "IGBT in the motor unit shorted. Serious error.",
+   "k": "IGBT in the motor unit shorted, or the harness between the motor and the unit shorted.",
+   "f": "Reset, check the harness between the motor and the motor unit, and check or replace the unit."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:52": {
+   "m": "IGBT in the motor unit broken. Serious error.",
+   "k": "IGBT in the motor unit broken, or the harness between the motor and the unit open.",
+   "f": "Reset, check the harness, and replace the motor or its unit."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:57": {
+   "m": "No communication between PU and MU; the remaining programme time freezes with no message on the display.",
+   "k": "Power or D-Bus wires not connected between PU and MU.",
+   "f": "Reset, then check the harness between PU and MU (motor position 3)."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:59": {
+   "m": "The 3D/3G sensor measures wrongly or its reading is implausible; the spin speed drops.",
+   "k": "Faulty 3D/3G harness, control or sensor, electromagnetic interference, magnet out of place, or incompatible sensor software.",
+   "f": "Check the harness, the sensor, the control and the magnet position."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:61": {
+   "m": "The door lock state is implausible. Serious error.",
+   "k": "The door reads locked while it is open, or the emergency release was used by hand.",
+   "f": "Reset, then check the door lock, the mechanism and the harness."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:63": {
+   "m": "System error. Serious error.",
+   "k": "No communication between PU and OU, or between PU and MU.",
+   "f": "Check the D-Bus harness, and replace the power module or the drying unit."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:67": {
+   "m": "Variant coding wrong or missing. Serious error.",
+   "k": "Wrong or inconsistent coding on PU/OU, or incompatible control software.",
+   "f": "Reset, then re-code or replace the control."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:71": {
+   "m": "The pre-charge relay in the motor unit is faulty or shorted. Serious error.",
+   "k": "The pre-charge relay in the motor unit is faulty or shorted.",
+   "f": "Reset, then replace the motor unit (motor position 3)."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:72": {
+   "m": "Motor windings asymmetrical. Serious error.",
+   "k": "Motor windings not symmetrical.",
+   "f": "Reset, check or replace the motor, and check the harness between PU and MU."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:73": {
+   "m": "PU-DU communication fault. Serious error.",
+   "k": "PU-DU communication fault.",
+   "f": "Replace the control, or re-flash it (development only)."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:75": {
+   "m": "The motor reached maximum torque; the programme continues with limited spinning.",
+   "k": "Drum jammed or overloaded, or the motor stalls while running.",
+   "f": "Reset with no load (motor position 3)."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:77": {
+   "m": "Mains frequency below 35 Hz or above 75 Hz. Serious error.",
+   "k": "Line frequency outside the 35-75 Hz range.",
+   "f": "Reset, then check the power supply."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E:78": {
+   "m": "Hardware error in the motor unit. Serious error.",
+   "k": "Hardware error in the motor unit (MU).",
+   "f": "Reset, then check or replace the motor unit."
+  },
+  "Siemens|غسالة ومجفف مدمجة|E21": {
+   "m": "The motor's irregular drive circuit failed and the motor is not turning. Serious stored error and the programme is cancelled. The document says it applies to the UMAC motor.",
+   "k": "Shorted triac, faulty speed sensor, or hardware failure.",
+   "f": "Check the PU, the harness and the motor."
+  },
+  "Haier|تكييف|E14": {
+   "m": "Indoor unit fan motor fault.",
+   "k": "The motor or the indoor board.",
+   "f": "Check the motor and its supply on the board."
+  },
+  "Haier|تكييف|F12": {
+   "m": "EEPROM memory fault in the outdoor unit.",
+   "k": "The outdoor unit board.",
+   "f": "Replace the outdoor unit board."
+  },
+  "Haier|تكييف|F22": {
+   "m": "Overcurrent in the outdoor unit supply.",
+   "k": "High operating pressure or an electrical fault in the outdoor unit.",
+   "f": "Measure the current and check the compressor and the power circuit."
+  },
+  "Haier|تكييف|F19": {
+   "m": "Mains voltage too high or too low.",
+   "k": "Unstable power supply.",
+   "f": "Measure the voltage; if it is out of range, fit a voltage stabiliser."
+  },
+  "Haier|تكييف|F27": {
+   "m": "The compressor is seized or momentarily stopped.",
+   "k": "The compressor or its run circuit.",
+   "f": "Check the compressor windings and the starting current."
+  },
+  "Haier|تكييف|F4": {
+   "m": "Discharge temperature overheat protection.",
+   "k": "Low refrigerant, a blockage, or a weak outdoor fan.",
+   "f": "Check the pressure, the coil and the fan."
+  },
+  "Haier|تكييف|F8": {
+   "m": "Outdoor unit fan motor (DC) fault.",
+   "k": "The motor or the outdoor board.",
+   "f": "Measure the motor supply on the board as the manual says."
+  },
+  "Haier|تكييف|F21": {
+   "m": "Defrost temperature sensor fault.",
+   "k": "The sensor or its connection.",
+   "f": "Measure the sensor and replace it."
+  },
+  "Haier|تكييف|F7": {
+   "m": "Suction temperature sensor fault.",
+   "k": "The sensor or its connection.",
+   "f": "Measure the sensor and replace it."
+  },
+  "Haier|تكييف|F6": {
+   "m": "Ambient temperature sensor fault.",
+   "k": "The sensor or its connection.",
+   "f": "Measure the sensor and replace it."
+  },
+  "Haier|تكييف|F25": {
+   "m": "Discharge temperature sensor fault.",
+   "k": "The sensor or its connection.",
+   "f": "Measure the sensor and replace it."
+  },
+  "Haier|تكييف|F11": {
+   "m": "The compressor is running off normal.",
+   "k": "The compressor or the power circuit.",
+   "f": "Check the compressor and the current."
+  },
+  "Haier|تكييف|F28": {
+   "m": "System loop or station detection error.",
+   "k": "System settings or wiring.",
+   "f": "Check the system settings and the wiring."
+  },
+  "Haier|تكييف|FL": {
+   "m": "Water tank is full.",
+   "k": "",
+   "f": ""
+  },
+  "Haier|تكييف|E5": {
+   "m": "Internal anti-freeze protection.",
+   "k": "Sensor, board or the cooling circuit.",
+   "f": "Switch the unit off, clean the filters and ducts, let it cool completely, run it at the lowest setting and see."
+  },
+  "Haier|تكييف|E9": {
+   "m": "Overload on the indoor unit in heating mode.",
+   "k": "Sensor, board or the cooling circuit.",
+   "f": "Switch the unit off, clean the filters and ducts, let it cool completely, run it at the lowest setting and see."
+  },
+  "Haier|تكييف|F9": {
+   "m": "Module reset.",
+   "k": "Sensor, board or the cooling circuit.",
+   "f": "Switch the breaker off for a minute and back on. Switch the unit off at the breaker, photograph the code and leave it as it is."
+  },
+  "Haier|تكييف|F13": {
+   "m": "Low refrigerant gas.",
+   "k": "Sensor, board or the cooling circuit.",
+   "f": "Switch the unit off at the breaker, clean the filters and coils of dust, make sure nothing blocks the airflow, run it after an hour and see."
+  },
+  "Haier|تكييف|F14": {
+   "m": "Four-way valve reversal fault.",
+   "k": "Sensor, board or the cooling circuit.",
+   "f": "Switch the unit off at the breaker, clean the filters and coils of dust, make sure nothing blocks the airflow, run it after an hour and see."
+  },
+  "Haier|تكييف|F20": {
+   "m": "High pressure protection.",
+   "k": "Sensor, board or the cooling circuit.",
+   "f": "Switch the unit off, clean the filters and ducts, let it cool completely, run it at the lowest setting and see."
+  },
+  "Haier|تكييف|F23": {
+   "m": "Overcurrent in the compressor phases.",
+   "k": "Sensor, board or the cooling circuit.",
+   "f": "Switch the unit off at the breaker, clean the filters and coils of dust, make sure nothing blocks the airflow, run it after an hour and see."
+  },
+  "Haier|تكييف|F24": {
+   "m": "Abnormal current detection protection.",
+   "k": "Sensor, board or the cooling circuit.",
+   "f": "Switch the breaker off for a minute and back on. Switch the unit off at the breaker, photograph the code and leave it as it is."
+  },
+  "Haier|تكييف|F35": {
+   "m": "Compressor drive board fault.",
+   "k": "Sensor, board or the cooling circuit.",
+   "f": "Switch the breaker off for a minute and back on. Switch the unit off at the breaker, photograph the code and leave it as it is."
+  },
+  "Haier|تكييف|F43": {
+   "m": "Model mismatch.",
+   "k": "Sensor, board or the cooling circuit.",
+   "f": "Switch the unit off at the breaker, inspect the plug and cable, make sure there is no water and nothing blocking the route, run it and photograph the code."
+  },
+  "Haier|تكييف|FE": {
+   "m": "Gas leak detection fault.",
+   "k": "Sensor, board or the cooling circuit.",
+   "f": "Switch the unit off at the breaker, clean the filters and coils of dust, make sure nothing blocks the airflow, run it after an hour and see."
   }
  }
 }
