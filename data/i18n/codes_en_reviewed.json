@@ -4706,6 +4706,166 @@
    "m": "A fault in the electronic expansion valve coil.",
    "k": "The valve coil.",
    "f": "Check the coil."
+  },
+  "Daikin|تكييف|EA": {
+   "m": "A fault in the four-way valve (cooling/heating).",
+   "k": "The four-way valve.",
+   "f": "Check the valve."
+  },
+  "Daikin|تكييف|H0": {
+   "m": "A fault in the compressor sensor system.",
+   "k": "A sensor or its wiring.",
+   "f": "Check the sensors."
+  },
+  "Daikin|تكييف|H4": {
+   "m": "A fault in the low pressure switch.",
+   "k": "The pressure switch.",
+   "f": "Check the switch."
+  },
+  "Daikin|تكييف|H6": {
+   "m": "A fault in the position detection sensor.",
+   "k": "The position sensor.",
+   "f": "Check the sensor."
+  },
+  "Daikin|تكييف|H8": {
+   "m": "A fault in the compressor current input (CT) circuit.",
+   "k": "The current transformer.",
+   "f": "Check the CT."
+  },
+  "Daikin|تكييف|H9": {
+   "m": "A fault in the outdoor unit air thermistor.",
+   "k": "A sensor or its wiring.",
+   "f": "Check the sensor."
+  },
+  "Daikin|تكييف|U0": {
+   "m": "Low refrigerant gas.",
+   "k": "A short charge or a leak.",
+   "f": "Check for leaks and set the charge."
+  },
+  "Daikin|تكييف|U1": {
+   "m": "Reversed phase sequence or a missing phase.",
+   "k": "The power connection.",
+   "f": "Check the phase connection."
+  },
+  "Daikin|تكييف|U2": {
+   "m": "A fault in the power supply, or a momentary cut.",
+   "k": "Unstable voltage.",
+   "f": "Check the power supply."
+  },
+  "Daikin|تكييف|U4": {
+   "m": "A communication fault between the indoor and outdoor unit.",
+   "k": "The communication line.",
+   "f": "Check the communication wire and the connections."
+  },
+  "Daikin|تكييف|U5": {
+   "m": "A communication fault between the remote and the indoor unit.",
+   "k": "The remote line.",
+   "f": "Check the remote wire."
+  },
+  "Daikin|تكييف|U9": {
+   "m": "The wrong combination of indoor and outdoor unit.",
+   "k": "Model compatibility.",
+   "f": "Check that the units are compatible."
+  },
+  "Daikin|تكييف|L0": {
+   "m": "A fault in the inverter system.",
+   "k": "The inverter module.",
+   "f": "Service."
+  },
+  "Daikin|تكييف|L1": {
+   "m": "A fault in the inverter board.",
+   "k": "The inverter board.",
+   "f": "Service."
+  },
+  "Daikin|تكييف|L4": {
+   "m": "A DC voltage fault, or overheating.",
+   "k": "The power circuit.",
+   "f": "Service."
+  },
+  "Daikin|تكييف|L5": {
+   "m": "A momentary overcurrent in the inverter (DC output).",
+   "k": "The power circuit.",
+   "f": "Service."
+  },
+  "Daikin|تكييف|L8": {
+   "m": "The compressor is overheating.",
+   "k": "The load, the charge, or the ventilation.",
+   "f": "Service."
+  },
+  "Daikin|تكييف|L9": {
+   "m": "A fault in the inverter start-up.",
+   "k": "The power circuit.",
+   "f": "Service."
+  },
+  "Daikin|تكييف|LC": {
+   "m": "A communication fault between the control board and the inverter board.",
+   "k": "An internal communication line.",
+   "f": "Check the wire."
+  },
+  "Daikin|تكييف|P1": {
+   "m": "Unbalanced supply voltage, or a fault in the inverter board.",
+   "k": "The power supply or a board.",
+   "f": "Check the voltage and the board."
+  },
+  "Daikin|تكييف|P4": {
+   "m": "A fault in the radiator fin temperature sensor.",
+   "k": "A sensor or its wiring.",
+   "f": "Check the sensor."
+  },
+  "Daikin|تكييف|EE": {
+   "m": "An EEPROM memory error or a control board error.",
+   "k": "",
+   "f": ""
+  },
+  "Daikin|تكييف|F1": {
+   "m": "Fan motor error.",
+   "k": "",
+   "f": ""
+  },
+  "Daikin|تكييف|F3": {
+   "m": "Discharge temperature sensor error.",
+   "k": "",
+   "f": ""
+  },
+  "Daikin|تكييف|L3": {
+   "m": "The outdoor electrical box is overheating.",
+   "k": "",
+   "f": ""
+  },
+  "Daikin|تكييف|P3": {
+   "m": "The water tray is full.",
+   "k": "",
+   "f": ""
+  },
+  "Daikin|تكييف|UF": {
+   "m": "Compressor current error.",
+   "k": "",
+   "f": ""
+  },
+  "Daikin|تكييف|UA": {
+   "m": "The wrong combination of the two units.",
+   "k": "An incompatible installation.",
+   "f": "Switch off at the breaker for a full minute and put it back, check the communication wire between the two units from the outside, make sure the plug is fully seated, switch on and see the code."
+  },
+  "Daikin|تكييف|J3": {
+   "m": "A fault in the discharge pipe thermistor.",
+   "k": "The thermistor wiring is faulty, the thermistor is damaged, or the outdoor board is damaged.",
+   "f": "Technician job: there is no safe step for the user here; the code points to a component inside the unit."
+  },
+  "Daikin|تكييف|F6": {
+   "m": "Abnormal high pressure, or too much refrigerant charge.",
+   "k": "Too much refrigerant charge, an open defrost thermistor on the heat exchanger, an open outdoor air thermistor, an open liquid pipe thermistor, or a damaged outdoor board.",
+   "f": "Switch off at the breaker for two minutes and put it back, clean the indoor unit filter, clean the condenser from the outside with water without going near the wires, make sure nothing is blocking the outdoor unit airflow, switch on and watch, and photograph the code if it returns."
+  },
+  "Daikin|تكييف|F8": {
+   "m": "It stopped because of the compressor's internal temperature.",
+   "k": "A sensor, a board, or the cooling circuit.",
+   "f": "Switch the unit off at the breaker, clean the filters and the airways around the unit, let it cool for a full hour, switch on and see the code."
+  },
+  "Daikin|تكييف|J6": {
+   "m": "A fault in the heat exchanger thermistor.",
+   "k": "The thermistor wiring is faulty, the thermistor is damaged, or the outdoor board is damaged.",
+   "f": "Technician job: there is no safe step for the user here; the code points to a component inside the unit."
   }
  }
 }
