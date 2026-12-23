@@ -5126,6 +5126,106 @@
    "m": "A fault in the generator converter.",
    "k": "",
    "f": "No safe step here: it needs a technician."
+  },
+  "Daikin|تكييف|LJ": {
+   "m": "The motor stopped.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "Daikin|تكييف|M1": {
+   "m": "A fault in the central controller board.",
+   "k": "The central controller board is damaged.",
+   "f": "Technician job: there is no safe step for the user here; the code points to a component inside the unit."
+  },
+  "Daikin|تكييف|M8": {
+   "m": "A communication fault between the optional control units for central control.",
+   "k": "The central control power is off, the reset switch is active, the communication wire is faulty, or the central controller address has changed.",
+   "f": "Technician job: there is no safe step for the user here; the code points to a component inside the unit."
+  },
+  "Daikin|تكييف|MA": {
+   "m": "The wrong combination of central control units.",
+   "k": "A wrong capacity or address setting; an incompatible combination of units; wrong central control settings.",
+   "f": "Switch off at the breaker for a minute, record the unit models from the label, photograph the code, and call a technician or the agent."
+  },
+  "Daikin|تكييف|MC": {
+   "m": "A duplicate address or a wrong setting.",
+   "k": "A wrong capacity or address setting; an incompatible combination of units; wrong central control settings.",
+   "f": "Technician job: there is no safe step for the user here; the code points to a component inside the unit."
+  },
+  "Daikin|تكييف|P0": {
+   "m": "Low refrigerant charge in the heat storage unit.",
+   "k": "Low refrigerant, or a blockage in the refrigerant pipes.",
+   "f": "Switch the unit off at the breaker, clean the filters and the condenser from the outside, make sure the airflow of both units is not blocked, switch on and watch."
+  },
+  "Daikin|تكييف|P2": {
+   "m": "The automatic refrigerant charge stopped.",
+   "k": "The stop valve is not open, or the refrigerant tank valve is closed.",
+   "f": "This code shows while the technician is working. Do not do anything yourself; if it is still showing after the technician leaves, call them back."
+  },
+  "Daikin|تكييف|P5": {
+   "m": "A fault in the DC sensor.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "Daikin|تكييف|P6": {
+   "m": "A fault in the output current sensor (AC or DC).",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "Daikin|تكييف|P7": {
+   "m": "A fault in the total input current sensor.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "Daikin|تكييف|P8": {
+   "m": "Freeze protection for the heat exchanger during the automatic refrigerant charge.",
+   "k": "Close the refrigerant cylinder and start again from the first step.",
+   "f": "This code shows while the technician is working. Do not do anything yourself; if it is still showing after the technician leaves, call them back."
+  },
+  "Daikin|تكييف|P9": {
+   "m": "The automatic refrigerant charge has finished.",
+   "k": "-",
+   "f": "This code shows while the technician is working. Do not do anything yourself; if it is still showing after the technician leaves, call them back."
+  },
+  "Daikin|تكييف|PE": {
+   "m": "The automatic charge is nearly finished (a notice, not a fault).",
+   "k": "A service step the technician performs (charging refrigerant or a test run), not a fault in the unit.",
+   "f": "This code shows while the technician is working. Do not do anything yourself; if it is still showing after the technician leaves, call them back."
+  },
+  "Daikin|تكييف|PF": {
+   "m": "A fault in the starter operation.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "Daikin|تكييف|U7": {
+   "m": "A communication fault between the outdoor units or the outdoor storage unit.",
+   "k": "A wiring error in the communication wires between the outdoor unit and the outside control device, a wiring error between the outdoor units, or a damaged outdoor board.",
+   "f": "Technician job: there is no safe step for the user here; the code points to a component inside the unit."
+  },
+  "Daikin|تكييف|U8": {
+   "m": "A communication fault between the remotes.",
+   "k": "A communication error between the main and sub remote, the wiring between sub remotes, or a damaged remote board.",
+   "f": "Switch off at the breaker for two minutes, check the communication cable between the two units if it is visible, make sure the plug is fully seated, switch on and record the code."
+  },
+  "Daikin|تكييف|UC": {
+   "m": "The central control address setting is wrong.",
+   "k": "A wrong capacity or address setting; an incompatible combination of units; wrong central control settings.",
+   "f": "Switch off at the breaker for a minute, record the unit models from the label, photograph the code, and call a technician or the agent."
+  },
+  "Daikin|تكييف|UE": {
+   "m": "A communication fault between the indoor unit and the central controller.",
+   "k": "The communication cable is loose or cut; a plug not seated; a wrong address or setting; a faulty communication board.",
+   "f": "Switch off at the breaker for two minutes, check the communication cable between the two units if it is visible, make sure the plug is fully seated, switch on and record the code."
+  },
+  "Daikin|تكييف|UH": {
+   "m": "A fault in the system: check the other codes showing.",
+   "k": "A fault in the unit board or the power circuit; unstable power supply; a damaged component on the board.",
+   "f": "Technician job: there is no safe step for the user here; the code points to a component inside the unit."
+  },
+  "Daikin|تكييف|UJ": {
+   "m": "A communication fault with the accessory device.",
+   "k": "The communication cable is loose or cut; a plug not seated; a wrong address or setting; a faulty communication board.",
+   "f": "Technician job: there is no safe step for the user here; the code points to a component inside the unit."
   }
  }
 }
