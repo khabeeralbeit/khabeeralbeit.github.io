@@ -3750,6 +3750,56 @@
    "m": "Door switch contact error caused by a deformed hook.",
    "k": "The door or lid is not fully closed or laundry is caught, or the lock or door switch is faulty.",
    "f": "Close the door with a firm push until you hear the click and remove any laundry from the seal; if the code returns with the door closed, the lock or switch needs replacing."
+  },
+  "Samsung|غسالة ملابس|DC1/DOC2": {
+   "m": "Door switch or start switch error.",
+   "k": "The door or lid is not fully closed or laundry is caught, or the lock or door switch is faulty.",
+   "f": "Close the door with a firm push until you hear the click and remove any laundry from the seal; if the code returns with the door closed, the lock or switch needs replacing."
+  },
+  "Samsung|غسالة ملابس|DC6": {
+   "m": "Automatic door opening is not working.",
+   "k": "The door or lid is not fully closed or laundry is caught, or the lock or door switch is faulty.",
+   "f": "Close the door with a firm push until you hear the click and remove any laundry from the seal; if the code returns with the door closed, the lock or switch needs replacing."
+  },
+  "Samsung|غسالة ملابس|DOOR": {
+   "m": "Door lock mechanism error: check the latch alignment and the main board connections.",
+   "k": "The door or lid is not fully closed or laundry is caught, or the lock or door switch is faulty.",
+   "f": "Close the door with a firm push until you hear the click and remove any laundry from the seal; if the code returns with the door closed, the lock or switch needs replacing."
+  },
+  "Samsung|غسالة ملابس|E8": {
+   "m": "Water supply error: the water temperature went above the safe limit.",
+   "k": "The heater, the relay or the temperature sensor (NTC) are not working properly.",
+   "f": "The heater, sensor and relay need measuring by a technician; do not use heating programmes before the repair."
+  },
+  "Samsung|غسالة ملابس|HC2/LC/LC1": {
+   "m": "Water leak detected.",
+   "k": "A leaking hose or connection, the door seal, or the detergent drawer.",
+   "f": "Close the tap and unplug the power, dry the area, and find the leak before running the washer again."
+  },
+  "Samsung|غسالة ملابس|NC": {
+   "m": "Lint filter not fitted.",
+   "k": "The pump filter is blocked, the drain hose is kinked or raised too high, or the pump is weak or failed.",
+   "f": "Unplug the power, open and clean the pump filter, check the hose and its height; if the pump runs but does not drain, it is the impeller or the pump."
+  },
+  "Samsung|غسالة ملابس|OC/OF": {
+   "m": "Continuous water supply because level detection failed.",
+   "k": "The tap is not fully open, the water pressure is low, the inlet hose is kinked, the valve filter is blocked, or the inlet valve is faulty.",
+   "f": "Open the tap fully, straighten the hose, clean the mesh filter at the valve inlet; if water is reaching the washer and the code stays, it is the valve or the level sensor."
+  },
+  "Samsung|غسالة ملابس|OEOF": {
+   "m": "Overflow error: continuous water supply because of a valve fault.",
+   "k": "The inlet valve does not close fully, the level sensor reads lower than the real level, or there is too much detergent.",
+   "f": "Close the tap after each wash, check the valve and sensor, and reduce the detergent dose."
+  },
+  "Samsung|غسالة ملابس|OKOT": {
+   "m": "Wash heater test mode.",
+   "k": "The heater, the relay or the temperature sensor (NTC) are not working properly.",
+   "f": "The heater, sensor and relay need measuring by a technician; do not use heating programmes before the repair."
+  },
+  "Samsung|غسالة ملابس|PFAE": {
+   "m": "Communication error: it restarts from the cycle that stopped because of a power problem.",
+   "k": "A cable or connector between the control boards, or the board itself.",
+   "f": "Check the connections first; if they are sound, the board needs testing or programming by a technician."
   }
  }
 }
