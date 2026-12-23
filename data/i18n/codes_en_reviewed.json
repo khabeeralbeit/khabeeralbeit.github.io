@@ -9736,6 +9736,166 @@
    "m": "The lower spray arm or the AutoDos outlet is blocked.",
    "k": "",
    "f": ""
+  },
+  "Hobart|غسالة أطباق|001": {
+   "m": "A fault in the boiler temperature sensor (QTM1).",
+   "k": "The board read 239 F or more on the boiler sensor, or the sensor is shorted.",
+   "f": "Check the boiler thermistor and make sure the part number is correct. Check the connections and the wires back to the board. Check whether water is reaching the wires and connections."
+  },
+  "Hobart|غسالة أطباق|002": {
+   "m": "A fault in the boiler temperature sensor (QTM1).",
+   "k": "The boiler temperature is 32 F or less, or the sensor circuit is open (a cut wire or a disconnected sensor).",
+   "f": "Check the boiler thermistor and make sure the part number is correct. Check the connections and the wires back to the board. Check whether water is reaching the wires and connections."
+  },
+  "Hobart|غسالة أطباق|003": {
+   "m": "The boiler temperature did not reach the required level during the fill.",
+   "k": "During the fill cycle the boiler temperature did not reach the set point in the set time.",
+   "f": "Press ENTER to clear the code. Call Hobart service if the code returns after these steps."
+  },
+  "Hobart|غسالة أطباق|004": {
+   "m": "The rinse temperature did not reach the required level.",
+   "k": "The boiler sensor temperature is below the set point minus the allowed difference, after the temperature monitoring time ran out.",
+   "f": "Check that the high limit has not tripped and that the thermal paste is present. Check the boiler thermistor for damage, sealing and part number. Check the boiler heaters, the wires and the contactor. Make sure there is thermal paste between the sensor and the boiler. Check that the water level is above the heater. Check the fill valve for being stuck open. Check the boiler hose connections for leaks."
+  },
+  "Hobart|غسالة أطباق|006": {
+   "m": "A fault in the wash tank temperature sensor (QTM2).",
+   "k": "The tank temperature is 239 F or more, or the sensor is shorted.",
+   "f": "Check the tank thermistor and the part number. Check the connections and wires to the board. Check for water leaking onto the wires and connections."
+  },
+  "Hobart|غسالة أطباق|007": {
+   "m": "A fault in the wash tank temperature sensor (QTM2).",
+   "k": "The tank temperature is 32 F or less, or the sensor circuit is open (a cut wire or a disconnected sensor).",
+   "f": "Check the tank thermistor and the part number (the document says 'boiler thermistor' in this step, which looks like a typo by the company). Check the connections and wires to the board. Check for water leaking onto the wires and connections."
+  },
+  "Hobart|غسالة أطباق|008": {
+   "m": "The wash tank temperature did not reach the required level during the fill.",
+   "k": "During the fill cycle the tank temperature did not reach the set point in the set time.",
+   "f": "Press ENTER to clear the code. Call Hobart service if the code returns after these steps."
+  },
+  "Hobart|غسالة أطباق|009": {
+   "m": "The wash tank temperature did not reach the required level during the wash.",
+   "k": "During the wash cycle the tank temperature did not reach the set point in the set time.",
+   "f": "Press ENTER to clear the code. Call Hobart service if the code returns after these steps."
+  },
+  "Hobart|غسالة أطباق|014": {
+   "m": "A fault in the boiler pressure sensor (PRS1).",
+   "k": "The sensor voltage is 4.5 volts or more, or the sensor is shorted.",
+   "f": "Check the wire for damage, being pinched, or corrosion. Check the pressure sensor itself for being faulty. Check the sensor hose for a leak, a kink, or water inside it. Check the boiler vent for a blockage."
+  },
+  "Hobart|غسالة أطباق|015": {
+   "m": "A fault in the boiler pressure sensor (PRS1).",
+   "k": "The sensor voltage is 0.3 volts or less, or the sensor circuit is open.",
+   "f": "Check the wire for damage, being pinched, or corrosion. Check the pressure sensor itself for being faulty. Check the sensor hose for a leak, a kink, or water inside it. Check the boiler vent for a blockage."
+  },
+  "Hobart|غسالة أطباق|016": {
+   "m": "A fault in the wash tank pressure sensor (PRS2).",
+   "k": "The sensor voltage is 4.5 volts or more, or the sensor is shorted.",
+   "f": "Check the wire for damage, being pinched, or corrosion. Check the pressure sensor itself for being faulty. Check the sensor hose for a leak, a kink, or water inside it."
+  },
+  "Hobart|غسالة أطباق|017": {
+   "m": "A fault in the wash tank pressure sensor (PRS2).",
+   "k": "The sensor voltage is 0.3 volts or less, or the sensor circuit is open.",
+   "f": "Check the wire for damage, being pinched, or corrosion. Check the pressure sensor itself for being faulty. Check the sensor hose for a leak, a kink, or water inside it."
+  },
+  "Hobart|غسالة أطباق|018": {
+   "m": "The wash tank water is too high: check for a drain blockage.",
+   "k": "The tank pressure sensor voltage (PRS2 / AI4) reached A92 or more.",
+   "f": "Check for extra water from an outside source (a spray hose, water from the table, an overturned tub, a detergent feeder). Check the drain if it needs cleaning. Check the drain pipe or the drain line for debris."
+  },
+  "Hobart|غسالة أطباق|019": {
+   "m": "The tank strainer is blocked: take it out, clean it and put it back.",
+   "k": "The tank strainer pan is blocked.",
+   "f": "Take the tank strainer out, clean it and put it back in place, and press ENTER to clear the code. If the water level is low the machine will drain and switch off. If the code returns, it is a technician's job."
+  },
+  "Hobart|غسالة أطباق|020": {
+   "m": "The tank fill time went over the limit: make sure the drain lever is closed and the water supply is on.",
+   "k": "The tank did not reach the full level in the set time (T1).",
+   "f": "Check the drain lever for being stuck. Check the tank fill valve for being faulty. Make sure the building water is on. Check the line strainer for a blockage. Check the tank fill hose for leaking or being disconnected."
+  },
+  "Hobart|غسالة أطباق|021": {
+   "m": "The drain hose is blocked: clean it and drain the machine again.",
+   "k": "Too much water left in the wash tank after the drain cycle.",
+   "f": "Check the pipe and the tank floor for debris, clean the drain hose and drain the machine, and make sure the hose is not kinked and is fitted properly. If the code is still on the screen, press the power button for 5 seconds to clear it."
+  },
+  "Hobart|غسالة أطباق|022": {
+   "m": "The drain hose is blocked: clean it.",
+   "k": "During the wash the water level does not stay at the normal level.",
+   "f": "Check the pipe and the tank floor, clean the drain hose and drain the machine, and make sure it is not kinked and is fitted properly. If the code still shows, press ENTER."
+  },
+  "Hobart|غسالة أطباق|023": {
+   "m": "The tank fill time went over the limit: make sure the drain lever is closed and the water supply is on.",
+   "k": "During the fill the board recorded the pressure sensor voltage, and after 120 seconds it compared the old value plus 0.1 volts with the current value; the rise was not enough, meaning the water is not coming in fast enough.",
+   "f": "Check the drain lever for being stuck. Make sure the building water is on and the hose is not kinked. Make sure the water pressure is between 15 and 65 psi. Check the tank fill valve for being faulty. Check the pressure sensor connections. Check for water inside the sensor hose."
+  },
+  "Hobart|غسالة أطباق|029": {
+   "m": "The wash was interrupted: close the door (or doors).",
+   "k": "The programme was interrupted because one of the door switches LS1, LS2 or LS3 (DI1) opened.",
+   "f": "Check the door switches. Check where the magnets sit. Check the wires to the board and the connections (J16.1 and J16.2)."
+  },
+  "Hobart|غسالة أطباق|032": {
+   "m": "A fill error: check the incoming water line.",
+   "k": "The boiler water level did not reach the right level in the set time.",
+   "f": "Make sure the building water is on and the hose is not kinked, and that the pressure is between 15 and 65 psi. Press ENTER to clear the code, and if it returns it is a technician's job."
+  },
+  "Hobart|غسالة أطباق|033": {
+   "m": "The boiler fill time went over the limit: make sure the drain lever is closed and the water supply is on.",
+   "k": "The boiler fill valve (DO5) stayed open more than 30 minutes (45 minutes on 86 models).",
+   "f": "Check the drain lever for being stuck. Make sure the building water is on and the hose is not kinked. Make sure the water pressure is between 15 and 65 psi. Check the boiler fill valve for being faulty. Check the pressure sensor connections. Check for water inside the sensor hose."
+  },
+  "Hobart|غسالة أطباق|035": {
+   "m": "Make sure the tank strainer is locked in place.",
+   "k": "The inner debris basket is not fitted or is not in the locked position.",
+   "f": "Make sure the debris basket is fitted and locked; the arrow on the basket must line up with the arrow on the strainer pan. If it is fitted correctly the code clears by itself."
+  },
+  "Hobart|غسالة أطباق|038": {
+   "m": "The incoming power is too high: the machine switched off.",
+   "k": "The input voltage is above the maximum allowed for the machine.",
+   "f": "The input voltage must be at or below the machine's rated voltage (see the data plate). Switch the breaker off and make sure it is connected to the correct voltage."
+  },
+  "Hobart|غسالة أطباق|039": {
+   "m": "The fill was interrupted: close the door (or doors).",
+   "k": "The fill programme was interrupted by a door switch LS1, LS2 or LS3 (DI1) opening.",
+   "f": "Check the door switches. Check where the magnets sit. Check the wires to the board and the connections (J16.1 and J16.2)."
+  },
+  "Hobart|غسالة أطباق|049": {
+   "m": "Communication between the display board (HMI) and the control board is cut.",
+   "k": "A break in communication between the HMI and the CU board.",
+   "f": "Check the cable and the pin connections between the board and the HMI, and make sure the harness numbers match the numbers on the back of the HMI. Check MODBUS and the connections."
+  },
+  "Hobart|غسالة أطباق|052": {
+   "m": "The drain hose is blocked.",
+   "k": "The wash tank water level is above the upper limit.",
+   "f": "Check the pipe and the tank floor, clean the drain hose and drain the machine, and make sure it is not kinked and is fitted properly. If the code still shows, press the power button for 5 seconds."
+  },
+  "Hobart|غسالة أطباق|054": {
+   "m": "The ASR strainer basket is not recognised: put it in the ASR box.",
+   "k": "The ASR basket is not recognised.",
+   "f": "Make sure the ASR strainer basket is fitted properly; if it is, the code clears by itself. If you want to run without ASR, press ENTER to skip the code for one cycle. If it returns, it is a technician's job."
+  },
+  "Hobart|غسالة أطباق|059": {
+   "m": "The cloud connection is not available.",
+   "k": "Wi-Fi is connected but the data is not being sent to the cloud.",
+   "f": "Open HELP in the Smart Connect app and follow the troubleshooting steps in the FAQ."
+  },
+  "Hobart|غسالة أطباق|070": {
+   "m": "The minimum wash temperature was not reached.",
+   "k": "The wash temperature did not reach the required minimum.",
+   "f": "Press ENTER to clear the code. Call Hobart service if the code returns after these steps."
+  },
+  "Hobart|غسالة أطباق|071": {
+   "m": "The minimum rinse temperature was not reached.",
+   "k": "The rinse temperature did not reach the required minimum.",
+   "f": "Press ENTER to clear the code. Call Hobart service if the code returns after these steps."
+  },
+  "Hobart|غسالة أطباق|074": {
+   "m": "The detergent has run out: refill it.",
+   "k": "The detergent sensor did not see detergent for a set number of cycles in a row.",
+   "f": "Make sure there is detergent in the bottle and that the cap and hose are fitted properly, and change the bottle if it is empty. Press ENTER to run the detergent pump (prime), and repeat if needed."
+  },
+  "Hobart|غسالة أطباق|075": {
+   "m": "The rinse aid has run out: refill it.",
+   "k": "The rinse aid sensor did not see rinse aid for a set number of cycles in a row.",
+   "f": "Make sure there is rinse aid in the bottle and that the cap and hose are fitted properly, and change the bottle if it is empty. Press ENTER to run the rinse aid pump, and repeat if needed."
   }
  }
 }
