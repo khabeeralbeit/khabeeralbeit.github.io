@@ -7551,6 +7551,161 @@
    "m": "A draining problem: a blocked filter, pump or hose.",
    "k": "An obstruction in the filter, the pump, the drain hose or the air gap.",
    "f": "Clean the filter and the pump, and check the hose and the air gap; if it returns, it needs service."
+  },
+  "Bosch|فرن|E011": {
+   "m": "A button is pressed for a long time or stuck.",
+   "k": "The button panel.",
+   "f": "Press each button one at a time and make sure they are clean; if the fault stays, call the service."
+  },
+  "Bosch|فرن|E115": {
+   "m": "The temperature inside the cooking cavity is too high.",
+   "k": "The oven temperature.",
+   "f": "The oven door locks by itself; wait until the cavity cools, then close the message with the 0 button."
+  },
+  "Bosch|فرن|E000": {
+   "m": "Wrong module combination: the control board and the user interface do not match, and the oven does not work at all.",
+   "k": "The board or the interface was replaced without setting the option code.",
+   "f": "Enter service mode and set the correct option code for the model."
+  },
+  "Bosch|فرن|E302": {
+   "m": "The control board is overheating.",
+   "k": "The temperature sensor on the board read above the limit, so the board cut the heating and the fan went to full speed.",
+   "f": "Check the fan and its wiring, look for anything blocking the ventilation, and check the relays for sticking."
+  },
+  "Bosch|فرن|E005": {
+   "m": "A communication fault with the display board.",
+   "k": "A bad power connection (a rusty or loose terminal), a cut cable, or a faulty control board.",
+   "f": "Check the DBUS2 connection and the line, replace the DBUS2 line, and if it is still there, replace the control board."
+  },
+  "Bosch|فرن|E305": {
+   "m": "A communication error between the touch module (TCM) and the control board, or between the module and the user interface.",
+   "k": "The touch module or the harness.",
+   "f": "Check the module and board connections."
+  },
+  "Bosch|فرن|E009": {
+   "m": "A fault in the ROM test.",
+   "k": "A faulty display board.",
+   "f": "Replace the display board."
+  },
+  "Bosch|فرن|E309": {
+   "m": "The ROM test failed on the control board.",
+   "k": "The board.",
+   "f": "Replace the control board."
+  },
+  "Bosch|فرن|E010": {
+   "m": "A fault in the data memory.",
+   "k": "A faulty display board.",
+   "f": "Replace the display board."
+  },
+  "Bosch|فرن|E310": {
+   "m": "A fault in the data memory.",
+   "k": "An internal fault in the control board.",
+   "f": "Replace the control board."
+  },
+  "Bosch|فرن|E312": {
+   "m": "A fault in the temperature probe.",
+   "k": "A fault in the CTN on the control board.",
+   "f": "Replace the control board."
+  },
+  "Bosch|فرن|E314": {
+   "m": "The Cancel/Off button has a fault, and the oven stops.",
+   "k": "The button panel or the user interface.",
+   "f": "Check the button panel and the interface."
+  },
+  "Bosch|فرن|E414": {
+   "m": "The Cancel/Off button has a fault, and the oven stops.",
+   "k": "The button panel or the user interface.",
+   "f": "Check the button panel and the interface."
+  },
+  "Bosch|فرن|E032": {
+   "m": "More than one button pressed continuously for 10 seconds, or more than one faulty button on the button panel.",
+   "k": "The button panel, or moisture on the surface.",
+   "f": "Clean the panel, check the harness, check the door seal, and run the button test."
+  },
+  "Bosch|فرن|E044": {
+   "m": "The touch module (TCM) cannot take the option code at start-up.",
+   "k": "The touch module, the wiring, or the board.",
+   "f": "Check the wiring, set the option code from service mode, and if that does not work, replace the interface board."
+  },
+  "Bosch|فرن|E050": {
+   "m": "A short in the rotary encoder switch on the supply line (Vcc).",
+   "k": "The switch or the harness.",
+   "f": "Replace the rotary encoder switch."
+  },
+  "Bosch|فرن|E303": {
+   "m": "The electronics are hotter than allowed (a temperature difference growing over time).",
+   "k": "The fan, a heating element running when it should not, or blocked ventilation.",
+   "f": "Check the fan and its wiring, check the heating elements, look at the ventilation, and check the relays for sticking."
+  },
+  "Bosch|فرن|E116": {
+   "m": "The meat probe is not working in the upper cavity, and the oven carries on without it.",
+   "k": "The probe plug, the harness, or the probe itself.",
+   "f": "Check the probe plug and the wiring, clean the plug, and measure the probe."
+  },
+  "Bosch|فرن|E216": {
+   "m": "The meat probe is not working in the lower cavity, and the oven carries on without it.",
+   "k": "The probe plug, the harness, or the probe itself.",
+   "f": "Check the probe plug and the wiring, clean the plug, and measure the probe."
+  },
+  "Bosch|فرن|E126": {
+   "m": "The upper cavity door lock is not sending its state signal to the board (the switch signals are lost).",
+   "k": "The lock switch or the harness.",
+   "f": "Check the switch connections and the harness between the plug and the board, and check the switch works."
+  },
+  "Bosch|فرن|E226": {
+   "m": "The lower cavity door lock is not sending its state signal to the board (the switch signals are lost).",
+   "k": "The lock switch or the harness.",
+   "f": "Check the switch connections and the harness between the plug and the board, and check the switch works."
+  },
+  "Bosch|فرن|E003": {
+   "m": "The user interface electronics got hotter than 85 C.",
+   "k": "High temperature at the interface.",
+   "f": "Check the ventilation and the airflow path around the interface."
+  },
+  "Bosch|فرن|E012": {
+   "m": "The user interface board temperature sensor is faulty.",
+   "k": "The interface.",
+   "f": "Replace the interface."
+  },
+  "Bosch|فرن|E014": {
+   "m": "The ON/OFF button does not respond.",
+   "k": "The button panel or the interface.",
+   "f": "Check the button panel and the interface."
+  },
+  "Bosch|فرن|E118": {
+   "m": "Upper cavity cooling fan speed monitoring: the speed is too low or too high.",
+   "k": "The fan, the Hall sensor, or the harness.",
+   "f": "Make sure the harness is not touching the motor and is not cut, and that the plinth is not touching the fan cover, and check the Hall sensor plug."
+  },
+  "Bosch|فرن|E218": {
+   "m": "Lower cavity cooling fan speed monitoring: the speed is too low or too high.",
+   "k": "The fan, the Hall sensor, or the harness.",
+   "f": "Make sure the harness is not touching the motor and is not cut, and check the Hall sensor plug."
+  },
+  "Bosch|فرن|E124": {
+   "m": "The upper cavity door switch is in an unknown state (neither closed nor open).",
+   "k": "The switch or the harness.",
+   "f": "Check the door switch and the wiring."
+  },
+  "Bosch|فرن|E224": {
+   "m": "The lower cavity door switch is in an unknown state (neither closed nor open).",
+   "k": "The switch or the harness.",
+   "f": "Check the door switch and the wiring."
+  },
+  "Bosch|فرن|E101": {
+   "m": "The cavity temperature sensor is open.",
+   "k": "The sensor or its wiring.",
+   "f": "Check the sensor connections and measure its resistance; if it is fine, the fault is in the board."
+  },
+  "Bosch|فرن|E201": {
+   "m": "The cavity temperature sensor is open.",
+   "k": "The sensor or its wiring.",
+   "f": "Check the sensor connections and measure its resistance; if it is fine, the fault is in the board."
+  },
+  "Bosch|فرن|E104": {
+   "m": "The cavity temperature sensor is shorted (to earth).",
+   "k": "The sensor or the harness.",
+   "f": "Check the harness for a short or a cut, and measure the sensor."
   }
  }
 }
