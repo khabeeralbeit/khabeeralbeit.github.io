@@ -7706,6 +7706,241 @@
    "m": "The cavity temperature sensor is shorted (to earth).",
    "k": "The sensor or the harness.",
    "f": "Check the harness for a short or a cut, and measure the sensor."
+  },
+  "Bosch|فرن|E204": {
+   "m": "The cavity temperature sensor is shorted (to earth).",
+   "k": "The sensor or the harness.",
+   "f": "Check the harness for a short or a cut, and measure the sensor."
+  },
+  "Bosch|فرن|E106": {
+   "m": "The cavity door lock does not lock.",
+   "k": "The lock motor, the door switch, or the harness.",
+   "f": "Check the lock motor and switch connections, and check the lock for mechanical binding."
+  },
+  "Bosch|فرن|E206": {
+   "m": "The cavity door lock does not lock.",
+   "k": "The lock motor, the door switch, or the harness.",
+   "f": "Check the lock motor and switch connections, and check the lock for mechanical binding."
+  },
+  "Bosch|فرن|E107": {
+   "m": "The cavity door lock does not open.",
+   "k": "The lock motor, the door switch, or the harness.",
+   "f": "Check the lock motor and the door switch, and check the lock for binding."
+  },
+  "Bosch|فرن|E207": {
+   "m": "The cavity door lock does not open.",
+   "k": "The lock motor, the door switch, or the harness.",
+   "f": "Check the lock motor and the door switch, and check the lock for binding."
+  },
+  "Bosch|فرن|E215": {
+   "m": "The cavity is hot and the door is not locked.",
+   "k": "A heating element running at the wrong time, a temperature sensor, or a stuck relay.",
+   "f": "Check the heating elements, measure the sensor, and check the relays for sticking."
+  },
+  "Bosch|فرن|E122": {
+   "m": "The meat probe sensor read above the allowed limit.",
+   "k": "The probe or its plug.",
+   "f": "Check the probe and its resistance, and check the wiring. Also ask the customer whether the probe was in frozen food."
+  },
+  "Bosch|فرن|E222": {
+   "m": "The meat probe sensor read above the allowed limit.",
+   "k": "The probe or its plug.",
+   "f": "Check the probe and its resistance, and check the wiring. Also ask the customer whether the probe was in frozen food."
+  },
+  "Bosch|فرن|E123": {
+   "m": "The meat probe sensor read below the allowed limit.",
+   "k": "The probe or its plug.",
+   "f": "Check the probe and its resistance, and check the wiring."
+  },
+  "Bosch|فرن|E223": {
+   "m": "The meat probe sensor read below the allowed limit.",
+   "k": "The probe or its plug.",
+   "f": "Check the probe and its resistance, and check the wiring."
+  },
+  "Bosch|فرن|E 136": {
+   "m": "The inverter (IGBT) is overheating: the thermistor read above 75 C.",
+   "k": "Poor cooling of the appliance, the exhaust fan or the magnetron fan not running, a high room temperature, commercial use, or the board.",
+   "f": "Make sure the appliance is installed correctly and ventilated, and check the exhaust fan and the magnetron fan; if both are fine, check the board."
+  },
+  "Bosch|فرن|E 137": {
+   "m": "The inverter (IGBT) is very overheated: the thermistor read above 90 C.",
+   "k": "The same causes as E 136, with the inverter itself possibly damaged.",
+   "f": "Check the ventilation and the two fans, and if both are fine, check or replace the inverter and the board."
+  },
+  "Bosch|فرن|E 138": {
+   "m": "A fault in the inverter connection (H95).",
+   "k": "Fuse F18 or its wiring, the power connection, the door switch, the inverter, the magnetron, or the board.",
+   "f": "Check fuse F18 and the inverter connection, check the door switch, then check the inverter and the magnetron."
+  },
+  "Bosch|فرن|E 139": {
+   "m": "A fault in the inverter control circuit (H96-1).",
+   "k": "The cooling, the exhaust fan, the magnetron fan, the inverter, or the board.",
+   "f": "Make sure the appliance is installed correctly, check the two fans, then the inverter and the board."
+  },
+  "Bosch|فرن|E 140": {
+   "m": "A fault in the inverter control circuit (H96-2).",
+   "k": "The same causes as E 139.",
+   "f": "Make sure the appliance is installed correctly, check the two fans, then the inverter and the board."
+  },
+  "Bosch|فرن|E 141": {
+   "m": "An inverter fault (H97).",
+   "k": "The cooling, the two fans, the inverter, the magnetron, or the board.",
+   "f": "Check the ventilation and the two fans, then the inverter, the magnetron and the board."
+  },
+  "Bosch|فرن|E 142": {
+   "m": "An inverter fault (H98).",
+   "k": "The magnetron is not connected properly, the magnetron is damaged, or the two fans.",
+   "f": "Check the magnetron connection, and check the magnetron and the two fans."
+  },
+  "Bosch|فرن|E 143": {
+   "m": "A fault in the inverter pulses (H99).",
+   "k": "The inverter or the board.",
+   "f": "Check or replace the inverter, and check the board."
+  },
+  "Bosch|فرن|E 144": {
+   "m": "A fault in the control board settings.",
+   "k": "The control board.",
+   "f": "Replace the display and control board (on a double oven: the first cavity)."
+  },
+  "Bosch|فرن|E 244": {
+   "m": "A fault in the control board settings.",
+   "k": "The control board.",
+   "f": "Replace the display and control board (on a double oven: the second cavity)."
+  },
+  "Bosch|فرن|E 300": {
+   "m": "Wrong board combination, or the wrong model variant code.",
+   "k": "The display board with the control board.",
+   "f": "Fit the correct board, and set the model variant code."
+  },
+  "Bosch|فرن|E 344": {
+   "m": "Wrong board combination.",
+   "k": "The display board with the control board.",
+   "f": "Replace the display and control board."
+  },
+  "Bosch|فرن|E 395": {
+   "m": "Writing to the EEPROM failed.",
+   "k": "The control board.",
+   "f": "Replace the control board."
+  },
+  "Bosch|فرن|E 396": {
+   "m": "Reading from the EEPROM failed.",
+   "k": "The power connection or the control board.",
+   "f": "Check the power connection, and if it is fine, replace the control board."
+  },
+  "Bosch|فرن|E 397": {
+   "m": "A DBUS2 communication problem.",
+   "k": "A momentary EMC error, a bad power connection, or the display board.",
+   "f": "Press the clock button, check the power connection and the DBUS2 line, and if the fault stays, replace the display board."
+  },
+  "Bosch|فرن|E 398": {
+   "m": "A DBUS2 communication problem.",
+   "k": "A momentary EMC error.",
+   "f": "Press the clock button."
+  },
+  "Bosch|فرن|E 399": {
+   "m": "A DBUS2 communication problem.",
+   "k": "A momentary EMC error, the power connection, or the display board.",
+   "f": "Press the clock button, check the connection, and replace the display board if needed."
+  },
+  "Bosch|فرن|E 516": {
+   "m": "A fault in the core temperature probe (meat probe): the probe is disconnected, the cable is cut, or the probe or its module is damaged.",
+   "k": "The probe, the cable, or the module.",
+   "f": "Check the probe connection, and replace the cable, the probe or its module depending on what is faulty."
+  },
+  "Bosch|فرن|F8": {
+   "m": "The automatic cut-out (safety switch) has tripped.",
+   "k": "The appliance temperature went past the safety limit.",
+   "f": "Switch the appliance off and let it cool, and check the ventilation before running it again."
+  },
+  "Bosch|فرن|E 000": {
+   "m": "Wrong module combination: the control board and the user interface do not match, and the oven does not work at all.",
+   "k": "The board or the interface was replaced without setting the option code.",
+   "f": "Enter service mode and set the correct option code for the model."
+  },
+  "Bosch|فرن|E 005": {
+   "m": "A communication error between the user interface and the control board at run time.",
+   "k": "The harness, the wiring, or the board.",
+   "f": "Check the communication harness and the wiring (about 4.9 volts on the middle pin)."
+  },
+  "Bosch|فرن|E 009": {
+   "m": "The ROM test failed in the user interface, and all heating elements are cut.",
+   "k": "The interface is not getting all its data from the board.",
+   "f": "Check the harness, and if it is fine, replace the interface."
+  },
+  "Bosch|فرن|E 010": {
+   "m": "A data memory error in the user interface, and the heating is cut.",
+   "k": "The interface.",
+   "f": "Replace the interface."
+  },
+  "Bosch|فرن|E 011": {
+   "m": "A button is pressed for a long time or stuck.",
+   "k": "The button panel.",
+   "f": "Press each button one at a time and make sure they are clean; if the fault stays, call the service."
+  },
+  "Bosch|فرن|E 101": {
+   "m": "The cavity temperature sensor is open.",
+   "k": "The sensor or its wiring.",
+   "f": "Check the sensor connections and measure its resistance; if it is fine, the fault is in the board."
+  },
+  "Bosch|فرن|E 104": {
+   "m": "The cavity temperature sensor is shorted (to earth).",
+   "k": "The sensor or the harness.",
+   "f": "Check the harness for a short or a cut, and measure the sensor."
+  },
+  "Bosch|فرن|E 106": {
+   "m": "The cavity door lock does not lock.",
+   "k": "The lock motor, the door switch, or the harness.",
+   "f": "Check the lock motor and switch connections, and check the lock for mechanical binding."
+  },
+  "Bosch|فرن|E 107": {
+   "m": "The cavity door lock does not open.",
+   "k": "The lock motor, the door switch, or the harness.",
+   "f": "Check the lock motor and the door switch, and check the lock for binding."
+  },
+  "Bosch|فرن|E 115": {
+   "m": "The temperature inside the cooking cavity is too high.",
+   "k": "The oven temperature.",
+   "f": "The oven door locks by itself; wait until the cavity cools, then close the message with the 0 button."
+  },
+  "Bosch|فرن|E 303": {
+   "m": "The electronics are hotter than allowed (a temperature difference growing over time).",
+   "k": "The fan, a heating element running when it should not, or blocked ventilation.",
+   "f": "Check the fan and its wiring, check the heating elements, look at the ventilation, and check the relays for sticking."
+  },
+  "Bosch|فرن|E 305": {
+   "m": "A communication error between the touch module (TCM) and the control board, or between the module and the user interface.",
+   "k": "The touch module or the harness.",
+   "f": "Check the module and board connections."
+  },
+  "Bosch|فرن|E 309": {
+   "m": "The ROM test failed on the control board.",
+   "k": "The board.",
+   "f": "Replace the control board."
+  },
+  "Bosch|فرن|E 310": {
+   "m": "A data memory error in the control board.",
+   "k": "The board.",
+   "f": "Replace the control board."
+  },
+  "Bosch|فرن|E 312": {
+   "m": "The control board temperature sensor is faulty.",
+   "k": "The board.",
+   "f": "Replace the control board."
+  },
+  "Bosch|فرن|F31": {
+   "m": "There is a problem with the temperature sensor.",
+   "k": "The sensor or its wire.",
+   "f": "Switch the appliance off at the breaker, make sure the sensor plug is seated properly, and look at the wire around the plug: cut, stripped, or touching something hot. Restore the power, switch on and see whether the code is still there."
+  },
+  "Bosch|فرن|F41": {
+   "m": "There is a problem with the door lock.",
+   "k": "The lock motor or its sensor.",
+   "f": "Check the door and take anything out of the opening, make sure the door closes fully, check the lock from the outside, and run a full cycle."
+  },
+  "Bosch|فرن|E11": {
+   "m": "The touch buttons are not responding (usually moisture on the button board).",
+   "k": "Moisture or water on the board; stains on the buttons; the board needs a restart.",
+   "f": "Switch off the oven breaker for 10 seconds, dry the control panel with a dry cloth, put the breaker back and see whether the buttons respond. Do not use water on the panel."
   }
  }
 }
