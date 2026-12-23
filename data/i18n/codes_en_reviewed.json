@@ -6196,6 +6196,81 @@
    "m": "The drain pump is jammed, or its cover is not fitted properly.",
    "k": "A foreign object in the pump, or the cover is not closed.",
    "f": "Close the pump cover firmly. If the code stays, the technician cleans the pump."
+  },
+  "Electrolux|غسالة أطباق|FF": {
+   "m": "A failure in the water intake system.",
+   "k": "The tap is closed, the hose filter is blocked, or the water pressure is low.",
+   "f": "Make sure the tap is open and water is reaching the appliance, disconnect the inlet hose from the tap and clean its filter; if the alarm continues, call the service."
+  },
+  "Electrolux|غسالة أطباق|F6": {
+   "m": "A fault in the temperature sensor.",
+   "k": "The sensor is faulty.",
+   "f": "Call the service."
+  },
+  "Electrolux|غسالة أطباق|F7": {
+   "m": "Overheating.",
+   "k": "The heating circuit is not being controlled.",
+   "f": "Call the service."
+  },
+  "Electrolux|غسالة أطباق|F8": {
+   "m": "The heater is faulty.",
+   "k": "A fault in the heating element.",
+   "f": "Call the service."
+  },
+  "Electrolux|غسالة أطباق|Ed": {
+   "m": "Communication failed between the main board and the display board.",
+   "k": "An open circuit or a cut in the communication wire.",
+   "f": "Call the service."
+  },
+  "Electrolux|غسالة أطباق|i10": {
+   "m": "The dishwasher is not taking in water.",
+   "k": "The tap is closed, the water pressure is low, the tap is blocked, the inlet hose filter is blocked, or the hose is kinked.",
+   "f": "Open the tap, check the water pressure, clean the hose filter, and straighten the hose so it has no kinks."
+  },
+  "Electrolux|غسالة أطباق|i11": {
+   "m": "The dishwasher is not taking in water.",
+   "k": "The tap is closed, the water pressure is low, the tap is blocked, the inlet hose filter is blocked, or the hose is kinked.",
+   "f": "Open the tap, check the water pressure, clean the hose filter, and straighten the hose so it has no kinks."
+  },
+  "Electrolux|غسالة أطباق|i20": {
+   "m": "The dishwasher is not draining the water.",
+   "k": "The sump opening is blocked, the inner filters are blocked, or the drain hose is kinked.",
+   "f": "Clean the sump opening and the inner filters, and make sure the drain hose is not kinked."
+  },
+  "Electrolux|غسالة أطباق|i30": {
+   "m": "The overflow protection system has tripped.",
+   "k": "The appliance is installed wrongly, or the baskets are loaded wrongly.",
+   "f": "Close the water tap, make sure the appliance is installed correctly, and load the baskets as the manual says."
+  },
+  "Electrolux|غسالة أطباق|i41 - i44": {
+   "m": "A fault in the water level sensor.",
+   "k": "The sensor or the filters.",
+   "f": "Clean the filters, switch the dishwasher off and on again; if the code returns, call the service."
+  },
+  "Electrolux|غسالة أطباق|i51 - i59 / i5A - i5F": {
+   "m": "A fault in the wash pump or the drain pump.",
+   "k": "The pump itself.",
+   "f": "Switch the dishwasher off and on again; if the code returns, call the service."
+  },
+  "Electrolux|غسالة أطباق|i61 / i69": {
+   "m": "The water temperature inside the dishwasher is high, or the temperature sensor is faulty.",
+   "k": "Inlet water hotter than 60 C, or a fault in the sensor.",
+   "f": "Make sure the inlet water is not hotter than 60 degrees, switch the dishwasher off and on again; if it returns, call the service."
+  },
+  "Electrolux|غسالة أطباق|iC0 / iC3": {
+   "m": "A technical fault in the appliance.",
+   "k": "An internal fault in the board.",
+   "f": "Switch the dishwasher off and on again; if the code returns, call the service."
+  },
+  "Electrolux|غسالة أطباق|iF1": {
+   "m": "The water level inside the dishwasher is high.",
+   "k": "A blockage in the filters, or the drain hose is at the wrong height.",
+   "f": "Switch it off and on, clean the filters, and set the drain hose height as the installation instructions say."
+  },
+  "Electrolux|غسالة أطباق|i00": {
+   "m": "Low supply voltage: the board stops all loads and cuts the cycle when the voltage drops below 180 volts, and resumes when it goes back above 186 volts.",
+   "k": "The supply voltage is low.",
+   "f": "Check the power supply. This code is not stored and is not read in service mode."
   }
  }
 }
