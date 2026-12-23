@@ -4561,6 +4561,151 @@
    "m": "An internal fault in a slave unit.",
    "k": "The slave unit.",
    "f": "Switch off at the breaker for a minute and put it back, then switch the unit off at the breaker, photograph the code and leave it as it is."
+  },
+  "Daikin|تكييف|PA": {
+   "m": "Refrigerant cylinder: automatic charge.",
+   "k": "A service step the technician performs (charging refrigerant or a test run), not a fault in the unit.",
+   "f": "This code shows while the technician is working. Do not do anything yourself; if it is still showing after the technician leaves, call them back."
+  },
+  "Daikin|تكييف|PC": {
+   "m": "Refrigerant cylinder: automatic charge.",
+   "k": "A service step the technician performs (charging refrigerant or a test run), not a fault in the unit.",
+   "f": "This code shows while the technician is working. Do not do anything yourself; if it is still showing after the technician leaves, call them back."
+  },
+  "Daikin|تكييف|PH": {
+   "m": "Refrigerant cylinder: automatic charge.",
+   "k": "A service step the technician performs (charging refrigerant or a test run), not a fault in the unit.",
+   "f": "This code shows while the technician is working. Do not do anything yourself; if it is still showing after the technician leaves, call them back."
+  },
+  "Daikin|تكييف|CE": {
+   "m": "A fault in the high pressure switch.",
+   "k": "The pressure switch.",
+   "f": "Check the switch."
+  },
+  "Daikin|تكييف|H3": {
+   "m": "A fault in the high pressure switch.",
+   "k": "The pressure switch.",
+   "f": "Check the switch."
+  },
+  "Daikin|تكييف|A0": {
+   "m": "An external protection device has tripped.",
+   "k": "External protection (a breaker or a thermal cut-out) has tripped.",
+   "f": "Check the power supply and the protection devices, and see the diagnosis section of the service manual."
+  },
+  "Daikin|تكييف|A1": {
+   "m": "A fault in the indoor unit board.",
+   "k": "A board fault.",
+   "f": "Service: check the indoor board."
+  },
+  "Daikin|تكييف|A3": {
+   "m": "A fault in the drain level system.",
+   "k": "The drain pump or the drain level sensor.",
+   "f": "Check the drain route, the pump and the sensor."
+  },
+  "Daikin|تكييف|A4": {
+   "m": "A fault in the freeze protection.",
+   "k": "The evaporator temperature is too low (low refrigerant or a blockage).",
+   "f": "Check the charge and the airways."
+  },
+  "Daikin|تكييف|A5": {
+   "m": "High pressure protection, or anti-freeze during cooling.",
+   "k": "High pressure or poor ventilation at the outdoor unit.",
+   "f": "Clean the condenser and make sure there is ventilation around the outdoor unit."
+  },
+  "Daikin|تكييف|A6": {
+   "m": "A fault in the fan motor.",
+   "k": "The fan motor or its circuit.",
+   "f": "Check the fan, the motor and the wiring."
+  },
+  "Daikin|تكييف|A7": {
+   "m": "A fault in the swing louvre motor.",
+   "k": "The louvre motor.",
+   "f": "Check the louvre motor."
+  },
+  "Daikin|تكييف|A8": {
+   "m": "A fault in the power supply, or overcurrent.",
+   "k": "The wrong voltage or an overload.",
+   "f": "Check the power supply."
+  },
+  "Daikin|تكييف|A9": {
+   "m": "A fault in the electronic expansion valve.",
+   "k": "The expansion valve or its coil.",
+   "f": "Check the valve and its coil."
+  },
+  "Daikin|تكييف|C0": {
+   "m": "A fault in the sensor system (general).",
+   "k": "A sensor or its wiring.",
+   "f": "Check the sensors and the wiring."
+  },
+  "Daikin|تكييف|C1": {
+   "m": "Communication between the indoor unit board and the sub-board has failed.",
+   "k": "The internal communication line.",
+   "f": "Check the wire between the two boards."
+  },
+  "Daikin|تكييف|C3": {
+   "m": "A fault in the drain level sensor.",
+   "k": "The water level sensor.",
+   "f": "Check the sensor and the wiring."
+  },
+  "Daikin|تكييف|C4": {
+   "m": "A fault in the heat exchanger liquid pipe thermistor.",
+   "k": "A sensor or its wiring.",
+   "f": "Check the sensor and the wiring."
+  },
+  "Daikin|تكييف|C5": {
+   "m": "A fault in the gas pipe thermistor.",
+   "k": "A sensor or its wiring.",
+   "f": "Check the sensor and the wiring."
+  },
+  "Daikin|تكييف|C6": {
+   "m": "A fault in the fan motor or its driver.",
+   "k": "The motor or the driver.",
+   "f": "Check the motor and the driver."
+  },
+  "Daikin|تكييف|C7": {
+   "m": "A fault in the front panel motor.",
+   "k": "The panel motor.",
+   "f": "Check the motor."
+  },
+  "Daikin|تكييف|C8": {
+   "m": "A fault in the AC current sensor.",
+   "k": "The current sensor.",
+   "f": "Check the sensor."
+  },
+  "Daikin|تكييف|C9": {
+   "m": "A fault in the suction air thermistor.",
+   "k": "A sensor or its wiring.",
+   "f": "Check the sensor and the wiring."
+  },
+  "Daikin|تكييف|CA": {
+   "m": "A fault in the discharge pipe thermistor.",
+   "k": "A sensor or its wiring.",
+   "f": "Check the sensor and the wiring."
+  },
+  "Daikin|تكييف|CB": {
+   "m": "A fault in the humidity sensor.",
+   "k": "The humidity sensor.",
+   "f": "Check the sensor."
+  },
+  "Daikin|تكييف|CC": {
+   "m": "A fault in the limit switch.",
+   "k": "The limit switch.",
+   "f": "Check the switch."
+  },
+  "Daikin|تكييف|E0": {
+   "m": "The protection devices have tripped.",
+   "k": "Protection inside the unit.",
+   "f": "Service: check the protection devices."
+  },
+  "Daikin|تكييف|E8": {
+   "m": "Overcurrent in the inverter compressor.",
+   "k": "An overload or a module fault.",
+   "f": "Service."
+  },
+  "Daikin|تكييف|E9": {
+   "m": "A fault in the electronic expansion valve coil.",
+   "k": "The valve coil.",
+   "f": "Check the coil."
   }
  }
 }
