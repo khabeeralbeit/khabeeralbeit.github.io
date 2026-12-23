@@ -9401,6 +9401,141 @@
    "m": "Too much detergent (a lot of foam during draining).",
    "k": "Too much detergent, a blocked drain hose, or a dirty filter.",
    "f": "Use less detergent and check the hose and the filter."
+  },
+  "Electrolux|غسالة ملابس|Eb1": {
+   "m": "The mains frequency is out of limits.",
+   "k": "A problem with the power supply or the board.",
+   "f": "Wait until the frequency is back to normal, and check the power supply."
+  },
+  "Electrolux|غسالة ملابس|EH1": {
+   "m": "The mains frequency is out of limits.",
+   "k": "A problem with the power supply or the board.",
+   "f": "Wait until the frequency is back to normal, and check the power supply."
+  },
+  "Electrolux|غسالة ملابس|Eb2": {
+   "m": "The mains voltage is too high.",
+   "k": "A problem with the power supply or the board.",
+   "f": "Check the power supply."
+  },
+  "Electrolux|غسالة ملابس|EH2": {
+   "m": "The mains voltage is too high.",
+   "k": "A problem with the power supply or the board.",
+   "f": "Check the power supply."
+  },
+  "Electrolux|غسالة ملابس|Eb3": {
+   "m": "The mains voltage is too low.",
+   "k": "A problem with the power supply or the board.",
+   "f": "Check the power supply."
+  },
+  "Electrolux|غسالة ملابس|EH3": {
+   "m": "The mains voltage is too low.",
+   "k": "A problem with the power supply or the board.",
+   "f": "Check the power supply."
+  },
+  "Electrolux|غسالة ملابس|EF4": {
+   "m": "The inlet water pressure is low, there is no signal from the flow meter, and the valve is open.",
+   "k": "The tap is closed or the water pressure is low.",
+   "f": "Open the tap and check the pressure."
+  },
+  "Electrolux|غسالة ملابس|EC1": {
+   "m": "The inlet valve is blocked and the flow meter is running.",
+   "k": "The wires, a blocked or faulty valve, or the board.",
+   "f": "Check the valve and the flow meter."
+  },
+  "Electrolux|غسالة ملابس|Ed1": {
+   "m": "A fault in the data transfer between the drying board (WD) and the board.",
+   "k": "The wires between the two boards, the drying board, or the board.",
+   "f": "Check the connection cable between the two boards."
+  },
+  "Electrolux|غسالة ملابس|Ed6": {
+   "m": "No communication between the board and the programme display board (input).",
+   "k": "The wires between the board and the display board, or the board.",
+   "f": "Check the display board cable."
+  },
+  "Electrolux|غسالة ملابس|E40": {
+   "m": "The door is open.",
+   "k": "The door is open, or the door lock.",
+   "f": "Close the door and check the lock."
+  },
+  "Electrolux|غسالة ملابس|E57": {
+   "m": "The inverter is drawing too much current (above 15 amps).",
+   "k": "The inverter wires, the inverter board, or the motor.",
+   "f": "Check the motor and the inverter wires."
+  },
+  "Electrolux|غسالة ملابس|E58": {
+   "m": "The inverter is drawing too much current (above 4.5 amps).",
+   "k": "An overload on the motor, the wires, or the inverter board.",
+   "f": "Check the load and the motor."
+  },
+  "Electrolux|غسالة ملابس|E59": {
+   "m": "The motor is not turning.",
+   "k": "The inverter wires, the inverter board, or the motor.",
+   "f": "Check the motor and the inverter."
+  },
+  "Electrolux|غسالة ملابس|E5A": {
+   "m": "The inverter heatsink is overheating.",
+   "k": "Continuous running, a high room temperature, or the inverter board.",
+   "f": "Let it cool and check the ventilation."
+  },
+  "Electrolux|غسالة ملابس|E5C": {
+   "m": "The input voltage is too high.",
+   "k": "The mains voltage or the inverter board.",
+   "f": "Measure the mains voltage."
+  },
+  "Electrolux|غسالة ملابس|E5d": {
+   "m": "A fault in the data transfer between the inverter and the main board.",
+   "k": "Interference on the line, the wires, or the two boards.",
+   "f": "Check the wires and the supply."
+  },
+  "Electrolux|غسالة ملابس|E5E": {
+   "m": "A communication fault between the inverter and the main board.",
+   "k": "The wires, the inverter board, or the main board.",
+   "f": "Check the connection cable between the two boards."
+  },
+  "Electrolux|غسالة ملابس|E5F": {
+   "m": "The inverter board cannot start the motor.",
+   "k": "The wires, the inverter board, or the main board.",
+   "f": "Check the two boards."
+  },
+  "Electrolux|غسالة ملابس|E5H": {
+   "m": "The input voltage is below 175 volts.",
+   "k": "Low mains voltage, or the wires.",
+   "f": "Check the power supply."
+  },
+  "Electrolux|غسالة ملابس|E6A": {
+   "m": "The heating relay sensing circuit is faulty.",
+   "k": "The main board.",
+   "f": "Call the service."
+  },
+  "Electrolux|غسالة ملابس|E6H": {
+   "m": "A mismatch between the heating relay sensing and the relay itself.",
+   "k": "The main board.",
+   "f": "Call the service."
+  },
+  "Electrolux|غسالة ملابس|E86": {
+   "m": "An error in the programme selector configuration.",
+   "k": "The display board.",
+   "f": "Call the service."
+  },
+  "Electrolux|غسالة ملابس|E87": {
+   "m": "A fault in the display board processor.",
+   "k": "The display board.",
+   "f": "If it continues, replace the display board."
+  },
+  "Electrolux|غسالة ملابس|E98": {
+   "m": "The main board and the inverter are not compatible.",
+   "k": "The two boards are not compatible.",
+   "f": "Check that the boards match the model."
+  },
+  "Electrolux|غسالة ملابس|HO SE": {
+   "m": "The hot and cold water hoses are swapped.",
+   "k": "The tap is not fully open, the water pressure is low, the inlet hose is kinked, the valve filter is blocked, or the inlet valve is faulty.",
+   "f": "Open the tap fully, straighten the hose, clean the mesh filter at the valve inlet, and if the water is reaching it and the code stays, it is the valve or the level sensor."
+  },
+  "Electrolux|غسالة ملابس|SU dS": {
+   "m": "Too much foam.",
+   "k": "Too much detergent, or a detergent that is not made for automatic washers.",
+   "f": "Use less detergent, use an automatic-washer detergent, and run a rinse cycle."
   }
  }
 }
