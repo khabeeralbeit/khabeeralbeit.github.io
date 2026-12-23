@@ -8241,6 +8241,86 @@
    "m": "The fridge shows this code when it senses a problem in its internal system: a damaged component, a control circuit, or a disconnected wire.",
    "k": "",
    "f": "No safe step here: it needs a technician."
+  },
+  "LG|ثلاجة|Er CI": {
+   "m": "The fridge shows this code when it senses a problem in its internal system: a damaged component, a control circuit, or a disconnected wire.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "LG|ثلاجة|Er IU": {
+   "m": "The fridge shows this code when it senses a problem in its internal system: a damaged component, a control circuit, or a disconnected wire.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "LG|ثلاجة|Er d1": {
+   "m": "The fridge shows this code when it senses a problem in its internal system: a damaged component, a control circuit, or a disconnected wire.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "LG|ثلاجة|Er d2": {
+   "m": "The fridge shows this code when it senses a problem in its internal system: a damaged component, a control circuit, or a disconnected wire.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "LG|ثلاجة|Er d": {
+   "m": "The fridge shows this code when it senses a problem in its internal system: a damaged component, a control circuit, or a disconnected wire.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "LG|ثلاجة|Er H1": {
+   "m": "The fridge shows this code when it senses a problem in its internal system: a damaged component, a control circuit, or a disconnected wire.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "LG|ثلاجة|Er H2": {
+   "m": "The fridge shows this code when it senses a problem in its internal system: a damaged component, a control circuit, or a disconnected wire.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "LG|ثلاجة|Er F1": {
+   "m": "The fridge shows this code when it senses a problem in its internal system: a damaged component, a control circuit, or a disconnected wire.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "LG|ثلاجة|Er F2": {
+   "m": "The fridge shows this code when it senses a problem in its internal system: a damaged component, a control circuit, or a disconnected wire.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "LG|ثلاجة|Er US": {
+   "m": "The fridge shows this code when it senses a problem in its internal system: a damaged component, a control circuit, or a disconnected wire.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "LG|ثلاجة|Er LS": {
+   "m": "The fridge shows this code when it senses a problem in its internal system: a damaged component, a control circuit, or a disconnected wire.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "LG|ثلاجة|Er E1": {
+   "m": "The fridge shows this code when it senses a problem in its internal system: a damaged component, a control circuit, or a disconnected wire.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "LG|ثلاجة|Er E2": {
+   "m": "The fridge shows this code when it senses a problem in its internal system: a damaged component, a control circuit, or a disconnected wire.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "LG|ثلاجة|Er r": {
+   "m": "The fridge shows this code when it senses a problem in its internal system: a damaged component, a control circuit, or a disconnected wire.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "LG|ثلاجة|Er Id": {
+   "m": "The fridge shows this code when it senses a problem in its internal system: a damaged component, a control circuit, or a disconnected wire.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
+  },
+  "LG|ثلاجة|Er gS": {
+   "m": "The fridge shows this code when it senses a problem in its internal system: a damaged component, a control circuit, or a disconnected wire.",
+   "k": "",
+   "f": "No safe step here: it needs a technician."
   }
  }
 }
