@@ -10171,6 +10171,276 @@
    "m": "The external conveyor is not ready: make sure it is running and ready.",
    "k": "The run signal (DI13) is high and the stop signal (DI14) is low: the machine is sending a run command and the external conveyor is not in the ready state.",
    "f": "Check the wire between the external conveyor and the machine. Check the cable at TB7 terminals 7 and 8. Check the cable at J21. Check relay 14."
+  },
+  "GE Appliances|ثلاجة|0001": {
+   "m": "The fresh food (FF) compartment temperature sensor is reading out of range.",
+   "k": "The sensor or its wiring.",
+   "f": "Check the sensor and the wiring."
+  },
+  "GE Appliances|ثلاجة|0002": {
+   "m": "N/A: the company wrote N/A in the fault table, so there is no definition.",
+   "k": "-",
+   "f": "-"
+  },
+  "GE Appliances|ثلاجة|0003": {
+   "m": "The freezer (FZ) temperature sensor is reading out of range.",
+   "k": "The sensor or its wiring.",
+   "f": "Check the sensor and the wiring."
+  },
+  "GE Appliances|ثلاجة|0004": {
+   "m": "The freezer evaporator (FZ Evap) temperature sensor is reading out of range.",
+   "k": "The sensor or its wiring.",
+   "f": "Check the sensor and the wiring."
+  },
+  "GE Appliances|ثلاجة|0006": {
+   "m": "The fresh food evaporator (FF Evap) temperature sensor is reading out of range.",
+   "k": "The sensor or its wiring.",
+   "f": "Check the sensor and the wiring."
+  },
+  "GE Appliances|ثلاجة|0008": {
+   "m": "The ambient temperature sensor is reading out of range.",
+   "k": "The sensor or its wiring.",
+   "f": "Check the sensor and the wiring."
+  },
+  "GE Appliances|ثلاجة|0009": {
+   "m": "The ambient humidity sensor is reading out of range.",
+   "k": "The sensor or its wiring.",
+   "f": "Check the sensor and the wiring."
+  },
+  "GE Appliances|ثلاجة|0010": {
+   "m": "The freezer ice maker temperature sensor is reading out of range (on models with an ice maker).",
+   "k": "The sensor or its wiring.",
+   "f": "Check the sensor and the wiring."
+  },
+  "GE Appliances|ثلاجة|0012": {
+   "m": "N/A: the company wrote N/A in the fault table, so there is no definition.",
+   "k": "-",
+   "f": "-"
+  },
+  "GE Appliances|ثلاجة|0100": {
+   "m": "No feedback signal from the freezer fan while it is running.",
+   "k": "The fan or its supply.",
+   "f": "Check the fan."
+  },
+  "GE Appliances|ثلاجة|0101": {
+   "m": "There is a feedback signal from the freezer fan while it is stopped.",
+   "k": "The fan or the board.",
+   "f": "Check the fan."
+  },
+  "GE Appliances|ثلاجة|0102": {
+   "m": "The freezer fan does not reach the required speed.",
+   "k": "The fan.",
+   "f": "Check the fan."
+  },
+  "GE Appliances|ثلاجة|0103": {
+   "m": "No feedback signal from the condenser fan while it is running.",
+   "k": "The fan or its supply.",
+   "f": "Check the fan."
+  },
+  "GE Appliances|ثلاجة|0104": {
+   "m": "There is a feedback signal from the condenser fan while it is stopped.",
+   "k": "The fan or the board.",
+   "f": "Check the fan."
+  },
+  "GE Appliances|ثلاجة|0105": {
+   "m": "The condenser fan does not reach the required speed.",
+   "k": "The fan.",
+   "f": "Check the fan."
+  },
+  "GE Appliances|ثلاجة|0106": {
+   "m": "No feedback signal from the fresh food compartment fan while it is running.",
+   "k": "The fan or its supply.",
+   "f": "Check the fan."
+  },
+  "GE Appliances|ثلاجة|0107": {
+   "m": "There is a feedback signal from the fresh food compartment fan while it is stopped.",
+   "k": "The fan or the board.",
+   "f": "Check the fan."
+  },
+  "GE Appliances|ثلاجة|0108": {
+   "m": "The fresh food compartment fan does not reach the required speed.",
+   "k": "The fan.",
+   "f": "Check the fan."
+  },
+  "GE Appliances|ثلاجة|0109": {
+   "m": "No feedback signal from the ice compartment fan while it is running.",
+   "k": "The fan or its supply.",
+   "f": "Check the fan."
+  },
+  "GE Appliances|ثلاجة|0110": {
+   "m": "There is a feedback signal from the ice compartment fan while it is stopped.",
+   "k": "The fan or the board.",
+   "f": "Check the fan."
+  },
+  "GE Appliances|ثلاجة|0111": {
+   "m": "The ice compartment fan does not reach the required speed.",
+   "k": "The fan.",
+   "f": "Check the fan."
+  },
+  "GE Appliances|ثلاجة|0112": {
+   "m": "No feedback signal from the deli drawer fan while it is running.",
+   "k": "The fan or its supply.",
+   "f": "Check the fan."
+  },
+  "GE Appliances|ثلاجة|0113": {
+   "m": "There is a feedback signal from the deli drawer fan while it is stopped.",
+   "k": "The fan or the board.",
+   "f": "Check the fan."
+  },
+  "GE Appliances|ثلاجة|0114": {
+   "m": "The deli drawer fan does not reach the required speed.",
+   "k": "The fan.",
+   "f": "Check the fan."
+  },
+  "GE Appliances|ثلاجة|0200": {
+   "m": "The freezer defrost heater took longer than it should (see the freezer evaporator sensor fault, code 0004).",
+   "k": "The defrost heater or the evaporator sensor.",
+   "f": "Check the heater and the evaporator sensor."
+  },
+  "GE Appliances|ثلاجة|0201": {
+   "m": "The fresh food defrost heater took longer than it should (see the fresh food evaporator sensor fault, code 0006).",
+   "k": "The defrost heater or the evaporator sensor.",
+   "f": "Check the heater and the evaporator sensor."
+  },
+  "GE Appliances|ثلاجة|0202": {
+   "m": "Five long defrost cycles in a row in the freezer.",
+   "k": "The water valve or the hose.",
+   "f": "Check the water inlet."
+  },
+  "GE Appliances|ثلاجة|0203": {
+   "m": "Five long defrost cycles in a row in the fresh food compartment.",
+   "k": "The water valve or the hose.",
+   "f": "Check the water inlet."
+  },
+  "GE Appliances|ثلاجة|0204": {
+   "m": "The fresh food defrost heater is running when it should be off.",
+   "k": "The relay or the board.",
+   "f": "Check the relay."
+  },
+  "GE Appliances|ثلاجة|0300": {
+   "m": "N/A: the company wrote N/A in the fault table, so there is no definition.",
+   "k": "-",
+   "f": "-"
+  },
+  "GE Appliances|ثلاجة|0301": {
+   "m": "The temperature reached the target and it is more than 3 hours and the compressor is not running.",
+   "k": "The thermostat or the board.",
+   "f": "Check the run circuit."
+  },
+  "GE Appliances|ثلاجة|0302": {
+   "m": "N/A: the company wrote N/A in the fault table, so there is no definition.",
+   "k": "-",
+   "f": "-"
+  },
+  "GE Appliances|ثلاجة|0303": {
+   "m": "The fresh food compartment temperature went above 55 F.",
+   "k": "The cooling or the door.",
+   "f": "Check the door and the cooling."
+  },
+  "GE Appliances|ثلاجة|0401": {
+   "m": "N/A: the company wrote N/A in the fault table, so there is no definition.",
+   "k": "-",
+   "f": "-"
+  },
+  "GE Appliances|ثلاجة|0403": {
+   "m": "A software fault in the main board.",
+   "k": "The board.",
+   "f": "It needs a technician."
+  },
+  "GE Appliances|ثلاجة|0503": {
+   "m": "The paddle switch is pressed for more than 7 minutes.",
+   "k": "The switch or the wire.",
+   "f": "Check the switch."
+  },
+  "GE Appliances|ثلاجة|0504": {
+   "m": "The hot water tank is not full while it is heating.",
+   "k": "The inlet valve or the tank.",
+   "f": "Check the water inlet."
+  },
+  "GE Appliances|ثلاجة|0505": {
+   "m": "N/A: the company wrote N/A in the fault table, so there is no definition.",
+   "k": "-",
+   "f": "-"
+  },
+  "GE Appliances|ثلاجة|0506": {
+   "m": "N/A: the company wrote N/A in the fault table, so there is no definition.",
+   "k": "-",
+   "f": "-"
+  },
+  "GE Appliances|ثلاجة|0507": {
+   "m": "Check the paddle switch and its wiring.",
+   "k": "The switch is stuck.",
+   "f": "Check the switch."
+  },
+  "GE Appliances|ثلاجة|0508": {
+   "m": "Check the paddle switch and its wiring.",
+   "k": "The inlet valve or the tank.",
+   "f": "Check the water inlet."
+  },
+  "GE Appliances|ثلاجة|0509": {
+   "m": "Check the hot water T&P (temperature and pressure) switch and its wiring.",
+   "k": "The switch or the wire.",
+   "f": "Check the switch."
+  },
+  "GE Appliances|ثلاجة|0510": {
+   "m": "Check the hot water T&P (temperature and pressure) switch and its wiring.",
+   "k": "The switch.",
+   "f": "Check the switch."
+  },
+  "GE Appliances|ثلاجة|0511": {
+   "m": "The fresh food ice maker temperature sensor is reading out of range.",
+   "k": "The sensor.",
+   "f": "Check the sensor."
+  },
+  "GE Appliances|ثلاجة|0512": {
+   "m": "The ice compartment temperature sensor is reading out of range.",
+   "k": "The sensor.",
+   "f": "Check the sensor."
+  },
+  "GE Appliances|ثلاجة|0513": {
+   "m": "The hot water temperature sensor is reading out of range.",
+   "k": "The sensor.",
+   "f": "Check the sensor."
+  },
+  "GE Appliances|ثلاجة|0515": {
+   "m": "A hardware fault in the door board.",
+   "k": "The door board.",
+   "f": "It needs a technician."
+  },
+  "GE Appliances|ثلاجة|0517": {
+   "m": "A hardware fault in the door board.",
+   "k": "The door board.",
+   "f": "It needs a technician."
+  },
+  "GE Appliances|ثلاجة|0518": {
+   "m": "The water flow rate is low and the hot water was switched off.",
+   "k": "The filter, the valve, or the pressure.",
+   "f": "Check the filter and the pressure."
+  },
+  "GE Appliances|ثلاجة|0520": {
+   "m": "The hot water tank fill time ran out and the hot water was switched off.",
+   "k": "The water inlet.",
+   "f": "Check the water inlet."
+  },
+  "GE Appliances|ثلاجة|0522": {
+   "m": "The hot water sanitising time ran out and the hot water was switched off.",
+   "k": "The water inlet.",
+   "f": "Check the water inlet."
+  },
+  "GE Appliances|ثلاجة|0523": {
+   "m": "A communication error with the feature board.",
+   "k": "The connection cable.",
+   "f": "Check the connection."
+  },
+  "GE Appliances|ثلاجة|0524": {
+   "m": "A fault in the dispenser nozzle movement.",
+   "k": "The nozzle motor.",
+   "f": "Check the nozzle."
+  },
+  "GE Appliances|ثلاجة|0525": {
+   "m": "The brew unit is not present at brewing time.",
+   "k": "The unit.",
+   "f": "Check that the unit is fitted."
   }
  }
 }
