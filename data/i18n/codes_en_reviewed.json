@@ -4046,6 +4046,146 @@
    "m": "The drawer is closed but the lock is not working properly.",
    "k": "Something is trapped between the drawer and the body of the unit; the lock is not catching.",
    "f": "Remove anything trapped between the drawer and the body, push the drawer all the way in, and press start. If the code stays, it needs a technician's check."
+  },
+  "Toshiba|تكييف|E01": {
+   "m": "A problem receiving the signal at the receiver unit.",
+   "k": "Wrong wiring or a fault in the receiver unit.",
+   "f": "Check the receiver unit's wiring."
+  },
+  "Toshiba|تكييف|E02": {
+   "m": "A problem sending the signal from the receiver unit.",
+   "k": "Wrong wiring or a fault in the receiver unit.",
+   "f": "Check the receiver unit's wiring."
+  },
+  "Toshiba|تكييف|E03": {
+   "m": "Communication stopped.",
+   "k": "The link between the units is broken.",
+   "f": "Check the communication wires."
+  },
+  "Toshiba|تكييف|E04": {
+   "m": "Wrong wiring between the indoor and outdoor unit, or the link between them is broken.",
+   "k": "Wires or connection terminals.",
+   "f": "Check the indoor and outdoor unit connections."
+  },
+  "Toshiba|تكييف|E08": {
+   "m": "Duplicate indoor unit number.",
+   "k": "A duplicated address setting.",
+   "f": "Check the unit number settings."
+  },
+  "Toshiba|تكييف|E09": {
+   "m": "More than one remote is set as the main unit.",
+   "k": "A wrong setting.",
+   "f": "Check the remote control settings."
+  },
+  "Toshiba|تكييف|E10": {
+   "m": "A communication fault between the processors on the indoor unit board.",
+   "k": "The indoor unit board.",
+   "f": "Call the service."
+  },
+  "Toshiba|تكييف|E11": {
+   "m": "A communication fault between the control kit and the app and the indoor unit board.",
+   "k": "Wiring or the board.",
+   "f": "Check the kit's wiring."
+  },
+  "Toshiba|تكييف|E18": {
+   "m": "A wiring fault between the indoor units (the link between the main and the slave unit has stopped).",
+   "k": "Wires, or the power supply to an indoor unit.",
+   "f": "Check the wiring and the power to the units."
+  },
+  "Toshiba|تكييف|F01": {
+   "m": "A fault in the indoor unit heat exchanger sensor (TCJ).",
+   "k": "The sensor or its wiring.",
+   "f": "Check the sensor."
+  },
+  "Toshiba|تكييف|F02": {
+   "m": "A fault in the indoor unit heat exchanger sensor (TC).",
+   "k": "The sensor or its wiring.",
+   "f": "Check the sensor."
+  },
+  "Toshiba|تكييف|F04": {
+   "m": "A fault in the discharge temperature sensor (TD).",
+   "k": "The sensor or its wiring.",
+   "f": "Check the sensor."
+  },
+  "Toshiba|تكييف|F06": {
+   "m": "A fault in a temperature sensor (TE / TS / TL).",
+   "k": "The sensor or its wiring.",
+   "f": "Check the sensor."
+  },
+  "Toshiba|تكييف|F07": {
+   "m": "A fault in the heat exchanger temperature sensor (TL).",
+   "k": "The sensor or its wiring.",
+   "f": "Check the sensor."
+  },
+  "Toshiba|تكييف|F08": {
+   "m": "A fault in the outdoor air temperature sensor (TO).",
+   "k": "The sensor or its wiring.",
+   "f": "Check the sensor."
+  },
+  "Toshiba|تكييف|F10": {
+   "m": "A fault in the indoor unit heat exchanger sensor (TA).",
+   "k": "The sensor or its wiring.",
+   "f": "Check the sensor."
+  },
+  "Toshiba|تكييف|F12": {
+   "m": "A fault in the suction temperature sensor (TS).",
+   "k": "The sensor or its wiring.",
+   "f": "Check the sensor."
+  },
+  "Toshiba|تكييف|F13": {
+   "m": "A fault in the radiator temperature sensor (TH).",
+   "k": "The sensor or its wiring.",
+   "f": "Check the sensor."
+  },
+  "Toshiba|تكييف|F29": {
+   "m": "An EEPROM fault in the indoor unit.",
+   "k": "The indoor unit board.",
+   "f": "Call the service."
+  },
+  "Toshiba|تكييف|F31": {
+   "m": "An EEPROM fault in the outdoor unit.",
+   "k": "The outdoor unit board.",
+   "f": "Call the service."
+  },
+  "Toshiba|تكييف|H01": {
+   "m": "The compressor is damaged.",
+   "k": "A mechanical or electrical fault in the compressor.",
+   "f": "Check the compressor."
+  },
+  "Toshiba|تكييف|H02": {
+   "m": "The compressor is locked.",
+   "k": "The compressor has seized or is overloaded.",
+   "f": "Check the compressor and the pressures."
+  },
+  "Toshiba|تكييف|H03": {
+   "m": "A fault in the current detection circuit of the outdoor unit.",
+   "k": "The outdoor unit board.",
+   "f": "Call the service."
+  },
+  "Toshiba|تكييف|H04": {
+   "m": "The protection thermostat has tripped.",
+   "k": "Overheating or an overload.",
+   "f": "Check the load and the cooling."
+  },
+  "Toshiba|تكييف|L03": {
+   "m": "Duplicate indoor unit numbers inside one group.",
+   "k": "Wrong address settings.",
+   "f": "Set the addresses automatically."
+  },
+  "Toshiba|تكييف|L07": {
+   "m": "An indoor unit is wired into a group but is set as a stand-alone unit.",
+   "k": "A wrong setting.",
+   "f": "Set the addresses."
+  },
+  "Toshiba|تكييف|L08": {
+   "m": "The group address is not set.",
+   "k": "A wrong setting.",
+   "f": "Set the addresses."
+  },
+  "Toshiba|تكييف|L09": {
+   "m": "The indoor unit capacity is not set.",
+   "k": "A wrong setting.",
+   "f": "Set the capacity."
   }
  }
 }
