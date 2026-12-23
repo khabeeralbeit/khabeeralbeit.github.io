@@ -7146,6 +7146,151 @@
    "m": "The water rose and the control could not bring the level down within 5 minutes.",
    "k": "The inlet valve is leaking, a blockage in the pressure hose, or air leaking into the pressure hose.",
    "f": ""
+  },
+  "Bosch|غسالة أطباق|E24": {
+   "m": "Water left in the appliance at the end of the programme: the drain hose is blocked or kinked.",
+   "k": "A blocked or kinked drain hose.",
+   "f": "Straighten the hose and clear the blockage."
+  },
+  "Bosch|غسالة أطباق|E25": {
+   "m": "Water left in the appliance at the end of the programme: the drain pump is blocked or the pump cover is not fitted in place.",
+   "k": "A blocked drain pump, or a cover that is not closed.",
+   "f": "Disconnect the power, open the pump cover, clear the blockage, and fit the cover back in place."
+  },
+  "Bosch|غسالة أطباق|E:20": {
+   "m": "A fault in the internal heater of the heat pump.",
+   "k": "The internal heater.",
+   "f": "Cut the power for 30 seconds; if it stays, it needs a technician."
+  },
+  "Bosch|غسالة أطباق|E:30": {
+   "m": "The leak protection system has tripped.",
+   "k": "Water in the dishwasher base.",
+   "f": "Close the water tap and call the service."
+  },
+  "Bosch|غسالة أطباق|E:31": {
+   "m": "The leak protection system has tripped.",
+   "k": "Water in the dishwasher base.",
+   "f": "Close the water tap and call the service."
+  },
+  "Bosch|غسالة أطباق|E:32": {
+   "m": "A problem taking in water: the inlet hose is kinked, the tap is closed or scaled up, or the water inlet filter is blocked.",
+   "k": "A kinked hose, a closed or scaled tap, or a blocked filter.",
+   "f": "Straighten the hose, open the tap (the flow must be at least 10 litres a minute), then disconnect the power, close the tap, undo the water inlet filter, clean it and fit it back, and make sure nothing leaks afterwards."
+  },
+  "Bosch|غسالة أطباق|E:34": {
+   "m": "Water is coming into the dishwasher continuously.",
+   "k": "A fault in a valve or in the fill system.",
+   "f": "Close the water tap and call the service."
+  },
+  "Bosch|غسالة أطباق|E:61": {
+   "m": "A fault in the drain pump, or in the position of the moving lower spray arm.",
+   "k": "The pump or the spray arm.",
+   "f": "It needs a technician."
+  },
+  "Bosch|غسالة أطباق|E:90": {
+   "m": "The supply voltage is low.",
+   "k": "Low voltage at the power supply.",
+   "f": "This is not a fault in the dishwasher; check the power supply and the fuse."
+  },
+  "Bosch|غسالة أطباق|E:92": {
+   "m": "The filter is blocked, or a problem draining the water.",
+   "k": "The filter or the pump.",
+   "f": "Take the filter out and clean it, and check the pump and the hose."
+  },
+  "Bosch|غسالة أطباق|e12": {
+   "m": "Limescale deposits on the heat pump.",
+   "k": "Limescale, especially in very hard water areas.",
+   "f": "Descale the dishwasher with a Bosch cleaner, and use softening salt if the appliance has a softening function."
+  },
+  "Bosch|غسالة أطباق|e14": {
+   "m": "A fault in the flow meter, the water flow to the dishwasher, or the fill system.",
+   "k": "A problem with the flow meter or the fill path.",
+   "f": "Contact Bosch support."
+  },
+  "Bosch|غسالة أطباق|e15": {
+   "m": "The safety switch sensed water in the dishwasher base: the leak protection system has tripped.",
+   "k": "A water leak in the base.",
+   "f": "Close the water tap immediately and contact Bosch support."
+  },
+  "Bosch|غسالة أطباق|e16": {
+   "m": "A problem with the water flow to the dishwasher or the fill system: the water may not be getting in.",
+   "k": "A kinked or damaged inlet hose.",
+   "f": "Check the inlet hose and make sure it is not kinked or damaged."
+  },
+  "Bosch|غسالة أطباق|e17": {
+   "m": "A problem with the water flow to the dishwasher or the fill system: the water may not be getting in.",
+   "k": "A kinked or damaged inlet hose.",
+   "f": "Check the inlet hose and make sure it is not kinked or damaged."
+  },
+  "Bosch|غسالة أطباق|e18": {
+   "m": "A problem with the water flow: the water level is low, or the water is not being pumped in properly.",
+   "k": "A kinked hose, the water is closed, or the flow rate is below 10 litres a minute.",
+   "f": "Check the hose and make sure the water is open and the flow rate is at least 10 litres a minute."
+  },
+  "Bosch|غسالة أطباق|e22": {
+   "m": "The dishwasher filter is blocked.",
+   "k": "Food remains built up in the filter.",
+   "f": "Take the filter out and wash it under running water with a little soap and a soft brush, then fit it back."
+  },
+  "Bosch|غسالة أطباق|e23": {
+   "m": "A problem with the drain pump: blocked, jammed, or faulty.",
+   "k": "A blockage or a fault in the drain pump.",
+   "f": "Check the pump and clear anything jamming it; if it is faulty, it needs service."
+  },
+  "Bosch|غسالة أطباق|E:21-30": {
+   "m": "The intake opening of the zeolite container is blocked by dishes.",
+   "k": "Dishes standing in front of the intake opening.",
+   "f": "Arrange the dishes so the opening stays clear."
+  },
+  "Bosch|غسالة أطباق|E:21-60": {
+   "m": "The dishwasher has detected that the heating element is scaled up.",
+   "k": "Limescale deposits on the heating element.",
+   "f": "Run the descaling programme, and use the dishwasher with the water softening system on."
+  },
+  "Bosch|غسالة أطباق|E:30-00": {
+   "m": "The water protection system has tripped.",
+   "k": "Water getting into a place it should not.",
+   "f": "Close the water tap immediately and call the service."
+  },
+  "Bosch|غسالة أطباق|E:31-00": {
+   "m": "The water protection system has tripped.",
+   "k": "Water getting into a place it should not.",
+   "f": "Close the water tap immediately and call the service."
+  },
+  "Bosch|غسالة أطباق|E:34-00": {
+   "m": "Water is coming into the dishwasher continuously.",
+   "k": "A valve or the intake system is not closing.",
+   "f": "Close the water tap and call the service."
+  },
+  "Bosch|غسالة أطباق|E:32-00": {
+   "m": "The inlet hose is kinked, or the water inlet filter or the AquaStop hose is blocked.",
+   "k": "A blockage in the filter or a kink in the hose.",
+   "f": "Switch the dishwasher off and unplug it, close the tap, undo the water connection, take the filter out, clean it and put it back, refit the connection and make sure it does not leak, then restore the power and switch the dishwasher on. If the indicator stays on, check the hose itself."
+  },
+  "Bosch|غسالة أطباق|E:92-40": {
+   "m": "The filters are dirty or blocked.",
+   "k": "A blockage in the dishwasher filters.",
+   "f": "Clean the filters."
+  },
+  "Bosch|غسالة أطباق|E:61-03": {
+   "m": "The water is not draining: the drain hose is blocked or kinked, the siphon connection is closed, or the drain pump cover is not closed.",
+   "k": "A blockage or a kink in the drain path.",
+   "f": "Straighten the drain hose and clear the remains, check the siphon connection and open it if it is closed, and close the drain pump cover until it holds."
+  },
+  "Bosch|غسالة أطباق|E:61-02": {
+   "m": "The drain pump is blocked.",
+   "k": "Something stuck in the drain pump.",
+   "f": "Clean the drain pump."
+  },
+  "Bosch|غسالة أطباق|E:90-01": {
+   "m": "The supply voltage is low.",
+   "k": "The house power is low.",
+   "f": "The manual says this is not a fault in the dishwasher: check the fuse and the power, and when the voltage returns to normal the dishwasher will carry on."
+  },
+  "Bosch|غسالة أطباق|E01": {
+   "m": "A fault in the heat pump motor circuit on the main board.",
+   "k": "The main board.",
+   "f": "Cut the power for 30 seconds and switch it on again; if the fault stays, it needs a Bosch technician."
   }
  }
 }
