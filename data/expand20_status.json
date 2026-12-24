@@ -1,0 +1,26 @@
+{
+ "pass": [
+  "bosch|dishwasher|e15",
+  "samsung|washing-machine|3e",
+  "samsung|washing-machine|4c",
+  "samsung|washing-machine|4e",
+  "samsung|washing-machine|dc3",
+  "lg|washing-machine|de2"
+ ],
+ "needs_material": [
+  "sharp|dishwasher|f1",
+  "universal|washing-machine|e4",
+  "toshiba|washing-machine|e61",
+  "sharp|washing-machine|f2",
+  "hisense|washing-machine|e3",
+  "toshiba|washing-machine|e21",
+  "ariston|washing-machine|f13",
+  "toshiba|washing-machine|e5",
+  "toshiba|washing-machine|e71",
+  "universal|washing-machine|f8",
+  "toshiba|washing-machine|e95",
+  "bosch|washing-machine|e19",
+  "toshiba|washing-machine|e7",
+  "hisense|washing-machine|e1"
+ ]
+}
