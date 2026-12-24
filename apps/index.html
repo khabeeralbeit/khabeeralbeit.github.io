@@ -1,23 +1,147 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>تطبيقات خبير البيت — نسخ ويب تشتغل من المتصفح</title>
-<meta name="description" content="تطبيقات خبير البيت بنسخة ويب تشتغل من متصفح الموبايل أو الكمبيوتر من غير تحميل: حاسبة فاتورة الكهرباء وغيرها.">
+<title>تحميل تطبيقات خبير البيت — APK مباشر</title>
+<meta name="description" content="حمّل تطبيقات خبير البيت مباشرة بصيغة APK من غير متجر: دليل الفنيين، الأسعار، قطع الغيار، دكتور النبات، حاسبة الكهربا، وظائف وغيرها.">
 <link rel="canonical" href="https://khabeeralbeit.com/apps/">
-<meta property="og:type" content="website"><meta property="og:site_name" content="خبير البيت">
-<meta property="og:title" content="تطبيقات خبير البيت — نسخ ويب"><meta property="og:url" content="https://khabeeralbeit.com/apps/">
 <style>
-body{margin:0;background:#f6f7f9;color:#16202a;font-family:"Segoe UI",Tahoma,system-ui,sans-serif;line-height:1.8}
-.wrap{max-width:820px;margin:0 auto;padding:24px 18px 60px}
-h1{font-size:24px;margin:0 0 6px} .muted{color:#6b7a88;font-size:14px}
-.card{display:flex;gap:14px;align-items:center;background:#fff;border-radius:14px;padding:16px;margin:14px 0;text-decoration:none;color:inherit;box-shadow:0 1px 2px rgba(0,0,0,.06)}
-.card h2{font-size:18px;margin:0 0 4px;color:#0a5c4c} .card p{margin:0;color:#48586a;font-size:14px}
-img{border-radius:12px;flex:0 0 auto}
-</style></head><body><div class="wrap">
-<p class="muted"><a href="/">خبير البيت</a> › تطبيقات</p>
-<h1>تطبيقات خبير البيت — نسخ ويب</h1>
-<p>كل تطبيق هنا بيشتغل من متصفح الموبايل أو الكمبيوتر من غير تحميل، وبيشتغل أوفلاين بعد أول فتح.</p>
-<a class="card" href="/apps/calc/"><img src="/apps/calc/icons/icon-192.png" alt="" width="56" height="56" loading="lazy">
-<div><h2>حاسبة فاتورة الكهرباء</h2><p>احسب فاتورة الكهرباء الشهرية لأجهزة البيت على شرائح الكهرباء المنزلية في مصر</p></div></a><a class="card" href="/apps/jobs/"><img src="/apps/jobs/icons/icon-192.png" alt="" width="56" height="56" loading="lazy">
-<div><h2>وظائف — منصة التوظيف العربية</h2><p>تطبيق وظائف: ابحث عن وظيفة، ابني ملفك كباحث عن عمل، انشر وظيفة لشركتك، وكارت فريلانسر — كل حاجة على موبايلك من غير حساب.</p></div></a>
-<p class="muted">كل تطبيق له صفحة خصوصية مستقلة، ومفيش جمع بيانات إلا اللي مكتوب فيها.</p>
-</div></body></html>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6f5;color:#16202a;font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.8}
+header{background:linear-gradient(135deg,#0b3a24,#0F5132 60%,#17734a);color:#fff;padding:26px 18px 30px}
+.wrap{max-width:820px;margin:0 auto;padding:0 16px}
+header h1{font-size:24px;margin:0 0 6px}
+header p{margin:0;color:#d7e6dc;font-size:14px}
+main{max-width:820px;margin:0 auto;padding:18px 16px 70px}
+.note{background:#fff8e1;border:1px solid #f0d98a;border-radius:12px;padding:12px 14px;font-size:14px;margin:0 0 18px}
+.note b{color:#7a5a00}
+.app{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid #e2e8e4;border-radius:14px;padding:14px;margin-bottom:12px}
+.app img{border-radius:14px;flex:0 0 auto}
+.app .txt{flex:1;min-width:0}
+.app h2{font-size:16px;margin:0 0 2px}
+.app p{margin:0;font-size:13px;color:#5b6b7a}
+.app .meta{font-size:11px;color:#7a8899}
+.dl{flex:0 0 auto;background:#0F5132;color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:11px 16px;border-radius:11px;white-space:nowrap}
+.dl:active{background:#0b3a24}
+.dl.off{background:#e6ebe8;color:#8a97a3}
+.app.soon{opacity:.85}
+.ph{width:64px;height:64px;border-radius:14px;background:#eef2ef;color:#8a97a3;display:grid;place-items:center;font-size:11px;flex:0 0 auto}
+footer{max-width:820px;margin:0 auto;padding:0 16px 40px;color:#6b7a88;font-size:13px}
+h2.sec{font-size:17px;margin:26px 0 10px}
+a{color:#0e7c66}
+@media(max-width:520px){.app{flex-wrap:wrap} .dl{width:100%;text-align:center}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>تحميل تطبيقات خبير البيت</h1>
+  <p>تحميل مباشر بصيغة APK — من غير متجر ومن غير حساب.</p>
+</div></header>
+<main>
+  <p class="note"><b>قبل التحميل:</b> لو التحميل اتوقف، من الإعدادات اسمح بالتثبيت من «مصادر غير معروفة» للتطبيق اللي بتستخدمه في التحميل (المتصفح أو مدير الملفات). الملفات موقّعة رسميًا.</p>
+  <article class="app">
+  <img src="/apps/icons/com.khabeeralbeit.tech.png" alt="" width="64" height="64" loading="lazy">
+  <div class="txt">
+    <h2>خبير الأجهزة — دليل الفنيين</h2>
+    <p>دليل الفنيين: كل الأكواد وخطوات الفحص لكل ماركة، وأدوات الفني.</p>
+    <span class="meta">APK · 5.2 ميجا · إصدار 6</span>
+  </div>
+  <a class="dl" href="/apps/apk/com.khabeeralbeit.tech.apk" download>تحميل APK</a>
+</article><article class="app">
+  <img src="/apps/icons/com.khaeeralbeit.pricespro.png" alt="" width="64" height="64" loading="lazy">
+  <div class="txt">
+    <h2>خبير البيت برايس</h2>
+    <p>أسعار الأجهزة وقطع الغيار ومقارنتها قبل ما تشتري.</p>
+    <span class="meta">APK · 352 كيلو · إصدار 2</span>
+  </div>
+  <a class="dl" href="/apps/apk/com.khaeeralbeit.pricespro.apk" download>تحميل APK</a>
+</article><article class="app">
+  <img src="/apps/icons/com.khabeeralbeit.parts.png" alt="" width="64" height="64" loading="lazy">
+  <div class="txt">
+    <h2>أسعار قطع الغيار وأماكن البيع</h2>
+    <p>قطع الغيار: السعر ومكان البيع لكل محافظة.</p>
+    <span class="meta">APK · 4.6 ميجا · إصدار 1</span>
+  </div>
+  <a class="dl" href="/apps/apk/com.khabeeralbeit.parts.apk" download>تحميل APK</a>
+</article><article class="app">
+  <img src="/apps/icons/com.khabeeralbeit.beforeyoubuy.png" alt="" width="64" height="64" loading="lazy">
+  <div class="txt">
+    <h2>قبل ما تشتري</h2>
+    <p>قبل ما تشتري: مقارنة الأجهزة والمواصفات والأسعار.</p>
+    <span class="meta">APK · 6.2 ميجا · إصدار 2</span>
+  </div>
+  <a class="dl" href="/apps/apk/com.khabeeralbeit.beforeyoubuy.apk" download>تحميل APK</a>
+</article><article class="app">
+  <img src="/apps/icons/com.khabeeralbeit.fixorreplace.png" alt="" width="64" height="64" loading="lazy">
+  <div class="txt">
+    <h2>عطّل ولا أصلح؟</h2>
+    <p>احسبها: تصلّح الجهاز ولا تشتري جديد؟</p>
+    <span class="meta">APK · 5.8 ميجا · إصدار 3</span>
+  </div>
+  <a class="dl" href="/apps/apk/com.khabeeralbeit.fixorreplace.apk" download>تحميل APK</a>
+</article><article class="app">
+  <img src="/apps/icons/com.khabeeralbeit.plantdoctor.png" alt="" width="64" height="64" loading="lazy">
+  <div class="txt">
+    <h2>دكتور النبات</h2>
+    <p>شخّص مرض النبات من صورة واعرف العلاج.</p>
+    <span class="meta">APK · 19.5 ميجا · إصدار 6</span>
+  </div>
+  <a class="dl" href="/apps/apk/com.khabeeralbeit.plantdoctor.apk" download>تحميل APK</a>
+</article><article class="app">
+  <img src="/apps/icons/com.khabeeralbeit.videoguide.png" alt="" width="64" height="64" loading="lazy">
+  <div class="txt">
+    <h2>دليل فيديوهات خبير الأجهزة</h2>
+    <p>كل فيديوهات القناة مرتبة حسب الجهاز والعطل.</p>
+    <span class="meta">APK · 416 كيلو · إصدار 3</span>
+  </div>
+  <a class="dl" href="/apps/apk/com.khabeeralbeit.videoguide.apk" download>تحميل APK</a>
+</article><article class="app">
+  <img src="/apps/icons/com.khabeeralbeit.cv.png" alt="" width="64" height="64" loading="lazy">
+  <div class="txt">
+    <h2>سيرة ذاتية</h2>
+    <p>اعمل سيرة ذاتية عربية جاهزة وابعتھا PDF.</p>
+    <span class="meta">APK · 40 كيلو · إصدار 2</span>
+  </div>
+  <a class="dl" href="/apps/apk/com.khabeeralbeit.cv.apk" download>تحميل APK</a>
+</article><article class="app">
+  <img src="/apps/icons/com.khabeeralbeit.billcalc.png" alt="" width="64" height="64" loading="lazy">
+  <div class="txt">
+    <h2>حاسبة فاتورة الكهرباء</h2>
+    <p>احسب فاتورة الكهربا على شرائح مصر وشوف التوفير.</p>
+    <span class="meta">APK · 16 كيلو · إصدار 1</span>
+  </div>
+  <a class="dl" href="/apps/apk/com.khabeeralbeit.billcalc.apk" download>تحميل APK</a>
+</article><article class="app">
+  <img src="/apps/icons/com.khabeeralbeit.jobs.png" alt="" width="64" height="64" loading="lazy">
+  <div class="txt">
+    <h2>وظائف — منصة التوظيف</h2>
+    <p>ابحث عن وظيفة، ابني ملفك، وانشر وظيفة لشركتك.</p>
+    <span class="meta">APK · 28 كيلو · إصدار 1</span>
+  </div>
+  <a class="dl" href="/apps/apk/com.khabeeralbeit.jobs.apk" download>تحميل APK</a>
+</article><article class="app soon">
+  <div class="ph">قريب</div>
+  <div class="txt">
+    <h2>دفتر المحل</h2>
+    <p>دفتر حسابات المحل: مبيعات ومصروفات وتقارير.</p>
+    <span class="meta">الملف مش متاح للتحميل المباشر حاليًا</span>
+  </div>
+  <span class="dl off">قريبًا</span>
+</article><article class="app soon">
+  <div class="ph">قريب</div>
+  <div class="txt">
+    <h2>رفيق</h2>
+    <p>رفيق: متابعة تطعيمات ومواعيد الحيوانات الأليفة.</p>
+    <span class="meta">الملف مش متاح للتحميل المباشر حاليًا</span>
+  </div>
+  <span class="dl off">قريبًا</span>
+</article>
+  <h2 class="sec">نسخ ويب تشتغل من المتصفح</h2>
+  <p style="font-size:14px;color:#5b6b7a;margin-top:-4px">مش محتاجة تحميل: <a href="/apps/calc/">حاسبة فاتورة الكهرباء</a> · <a href="/apps/jobs/">وظائف — منصة التوظيف</a></p>
+</main>
+<footer>
+  <p><a href="/">خبير البيت</a> — أكواد أعطال الأجهزة وشرحها. التطبيقات بتشتغل على أندرويد ٧ وأحدث.</p>
+</footer>
+</body>
+</html>
