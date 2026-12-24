@@ -1,0 +1,2002 @@
+[
+ {
+  "brand": "Haier",
+  "appliance": "غسالة أطباق",
+  "code": "E4",
+  "meaning": "خرطوم الطرد متني أو مرتفع زيادة، فالمياه مش بتخرج.",
+  "demand": 5,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": true,
+  "url": "https://khabeeralbeit.com/c/haier/dishwasher/e4/"
+ },
+ {
+  "brand": "Carrier",
+  "appliance": "تكييف",
+  "code": "E4",
+  "meaning": "حساس حرارة الغرفة (T1) مفتوح أو مقفول.",
+  "demand": 4,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/carrier/air-conditioner/e4/"
+ },
+ {
+  "brand": "Elba",
+  "appliance": "غسالة ملابس",
+  "code": "E4",
+  "meaning": "حمل غير متوازن.",
+  "demand": 4,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/elba/washing-machine/e4/"
+ },
+ {
+  "brand": "Gree",
+  "appliance": "تكييف",
+  "code": "E4",
+  "meaning": "حماية من ارتفاع حرارة طرد الكباس (Compressor high discharge temperature).",
+  "demand": 4,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/gree/air-conditioner/e4/"
+ },
+ {
+  "brand": "Haier",
+  "appliance": "غسالة أطباق",
+  "code": "E2",
+  "meaning": "مشكلة في تصريف المياه (كود موديلات المطبخ/الكونتر).",
+  "demand": 4,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": true,
+  "url": "https://khabeeralbeit.com/c/haier/dishwasher/e2/"
+ },
+ {
+  "brand": "Hisense",
+  "appliance": "ثلاجة",
+  "code": "E2",
+  "meaning": "عطل في حساس حرارة الجو المحيط.",
+  "demand": 4,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/hisense/refrigerator/e2/"
+ },
+ {
+  "brand": "Voltas",
+  "appliance": "تكييف",
+  "code": "E2",
+  "meaning": "حساس حرارة كويل الوحدة الداخلية مقفول أو مفتوح.",
+  "demand": 4,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/voltas/air-conditioner/e2/"
+ },
+ {
+  "brand": "White Point",
+  "appliance": "غسالة ملابس",
+  "code": "E2",
+  "meaning": "زمن الطرد أطول من اللازم.",
+  "demand": 4,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/white-point/washing-machine/e2/"
+ },
+ {
+  "brand": "White Point",
+  "appliance": "غسالة ملابس",
+  "code": "E4",
+  "meaning": "عدم اتزان الغسالة.",
+  "demand": 4,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/white-point/washing-machine/e4/"
+ },
+ {
+  "brand": "York",
+  "appliance": "تكييف",
+  "code": "E4",
+  "meaning": "عطل في ذاكرة الوحدة الداخلية (EEPROM).",
+  "demand": 4,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/york/air-conditioner/e4/"
+ },
+ {
+  "brand": "ASKO",
+  "appliance": "غسالة ملابس",
+  "code": "E2",
+  "meaning": "خطأ قفل الباب",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/asko/washing-machine/e2/"
+ },
+ {
+  "brand": "ASKO",
+  "appliance": "مجفف ملابس",
+  "code": "E2",
+  "meaning": "عطل اتصال.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/asko/dryer/e2/"
+ },
+ {
+  "brand": "ASKO",
+  "appliance": "مجفف ملابس",
+  "code": "E4",
+  "meaning": "رسالة بتطلب تنظيف الفلاتر أو التواصل مع الصيانة.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/asko/dryer/e4/"
+ },
+ {
+  "brand": "Altus",
+  "appliance": "ثلاجة",
+  "code": "E2",
+  "meaning": "حساس الإيفابوريتور في قسم التبريد (الثلاجة) مش شغال، فدرجة حرارة الثلاجة مش مضبو",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/altus/refrigerator/e2/"
+ },
+ {
+  "brand": "Altus",
+  "appliance": "ثلاجة",
+  "code": "E4",
+  "meaning": "نظام إذابة التلج (الديفروست) في الفريزر مش شغال، فالتلج بيتراكم على الإيفابوريتو",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/altus/refrigerator/e4/"
+ },
+ {
+  "brand": "Amica",
+  "appliance": "غسالة أطباق",
+  "code": "E2",
+  "meaning": "عطل في دخول المية.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/amica/dishwasher/e2/"
+ },
+ {
+  "brand": "Amica",
+  "appliance": "غسالة أطباق",
+  "code": "E4",
+  "meaning": "عطل في صمام توزيع المية.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/amica/dishwasher/e4/"
+ },
+ {
+  "brand": "Arçelik",
+  "appliance": "ثلاجة",
+  "code": "E2",
+  "meaning": "عطل حساس مبخر الثلاجة (FF Eva Sensor).",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/ar-elik/refrigerator/e2/"
+ },
+ {
+  "brand": "Arçelik",
+  "appliance": "ثلاجة",
+  "code": "E4",
+  "meaning": "عطل سخان الإذابة.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/ar-elik/refrigerator/e4/"
+ },
+ {
+  "brand": "Ballu",
+  "appliance": "تكييف",
+  "code": "E2",
+  "meaning": "حساس حرارة الكوندنسر (المبادل الخارجي) مفتوح أو مقفول.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/ballu/air-conditioner/e2/"
+ },
+ {
+  "brand": "Ballu",
+  "appliance": "تكييف",
+  "code": "E4",
+  "meaning": "عطل في دايرة حساس الوحدة الداخلية أو في التصريف (بيختلف بالسيرية).",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/ballu/air-conditioner/e4/"
+ },
+ {
+  "brand": "Beko",
+  "appliance": "ثلاجة",
+  "code": "E2",
+  "meaning": "حساس الإيفابوريتور في قسم التبريد (الثلاجة) مش شغال، فدرجة حرارة الثلاجة مش مضبو",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/beko/refrigerator/e2/"
+ },
+ {
+  "brand": "Beko",
+  "appliance": "ثلاجة",
+  "code": "E4",
+  "meaning": "نظام إذابة التلج (الديفروست) في الفريزر مش شغال، فالتلج بيتراكم على الإيفابوريتو",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/beko/refrigerator/e4/"
+ },
+ {
+  "brand": "Beko",
+  "appliance": "غسالة ملابس",
+  "code": "E2",
+  "meaning": "الغطا العلوي مفتوح وقت العصر.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/beko/washing-machine/e2/"
+ },
+ {
+  "brand": "Beko",
+  "appliance": "غسالة ملابس",
+  "code": "E4",
+  "meaning": "بعد سحب مية ٢٠ دقيقة الغسالة لسه مش واصلة لمستوى المية المضبوط.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/beko/washing-machine/e4/"
+ },
+ {
+  "brand": "Blomberg",
+  "appliance": "ثلاجة",
+  "code": "E2",
+  "meaning": "حساس الإيفابوريتور في قسم التبريد (الثلاجة) مش شغال، فدرجة حرارة الثلاجة مش مضبو",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/blomberg/refrigerator/e2/"
+ },
+ {
+  "brand": "Blomberg",
+  "appliance": "ثلاجة",
+  "code": "E4",
+  "meaning": "نظام إذابة التلج (الديفروست) في الفريزر مش شغال، فالتلج بيتراكم على الإيفابوريتو",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/blomberg/refrigerator/e4/"
+ },
+ {
+  "brand": "Blue Star",
+  "appliance": "تكييف",
+  "code": "E2",
+  "meaning": "مفتاح الضغط العالي فصل للمرة التالتة في ساعة.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/blue-star/air-conditioner/e2/"
+ },
+ {
+  "brand": "Blue Star",
+  "appliance": "تكييف",
+  "code": "E4",
+  "meaning": "ضغط واطي للمرة التالتة.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/blue-star/air-conditioner/e4/"
+ },
+ {
+  "brand": "Bosch",
+  "appliance": "تكييف",
+  "code": "E4",
+  "meaning": "حساس حرارة الهواء الراجع (T1) مفتوح أو مقفول.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/bosch/air-conditioner/e4/"
+ },
+ {
+  "brand": "Bosch",
+  "appliance": "سطح طبخ",
+  "code": "E2",
+  "meaning": "خطأ في مزامنة فولت الشبكة — البوردة الرئيسية (MB) بايظة.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/bosch/cooktop/e2/"
+ },
+ {
+  "brand": "Bosch",
+  "appliance": "سطح طبخ",
+  "code": "E4",
+  "meaning": "خطأ تواصل ASIC — البوردة الرئيسية (MB) بايظة.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/bosch/cooktop/e4/"
+ },
+ {
+  "brand": "Bosch",
+  "appliance": "غسالة ملابس",
+  "code": "E2",
+  "meaning": "مخرج المية (التصريف) مسدود.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/bosch/washing-machine/e2/"
+ },
+ {
+  "brand": "Bosch",
+  "appliance": "غسالة ملابس",
+  "code": "E4",
+  "meaning": "حمل غير متوازن.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/bosch/washing-machine/e4/"
+ },
+ {
+  "brand": "Daikin",
+  "appliance": "تكييف",
+  "code": "E2",
+  "meaning": "كور كشف تسريب الأرضي مش موجود.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/daikin/air-conditioner/e2/"
+ },
+ {
+  "brand": "Daikin",
+  "appliance": "تكييف",
+  "code": "E4",
+  "meaning": "مفتاح الضغط الواطي (LPS) اشتغل.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/daikin/air-conditioner/e4/"
+ },
+ {
+  "brand": "Danby",
+  "appliance": "غسالة ملابس",
+  "code": "E2",
+  "meaning": "خطأ مستوى الماء في الغسالة المحمولة",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/danby/washing-machine/e2/"
+ },
+ {
+  "brand": "Danby",
+  "appliance": "غسالة ملابس",
+  "code": "E4",
+  "meaning": "عدم اتزان الحمل في الغسالة المحمولة",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/danby/washing-machine/e4/"
+ },
+ {
+  "brand": "Dawlance",
+  "appliance": "غسالة ملابس",
+  "code": "E2",
+  "meaning": "المية مش بتتصرف والحلة فاضلة مليانة.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/dawlance/washing-machine/e2/"
+ },
+ {
+  "brand": "Dawlance",
+  "appliance": "غسالة ملابس",
+  "code": "E4",
+  "meaning": "الغسالة بتقف في العصر والحلة بتهتز بعنف.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/dawlance/washing-machine/e4/"
+ },
+ {
+  "brand": "Elba",
+  "appliance": "غسالة أطباق",
+  "code": "E4",
+  "meaning": "طوفان: مية أكتر من المستوى.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/elba/dishwasher/e4/"
+ },
+ {
+  "brand": "Elba",
+  "appliance": "غسالة ملابس",
+  "code": "E2",
+  "meaning": "المية مش بتصرّف.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/elba/washing-machine/e2/"
+ },
+ {
+  "brand": "Electrolux",
+  "appliance": "ثلاجة",
+  "code": "E4",
+  "meaning": "مروحة الكوندنسر واقفة، والكومبريسور معرّض للسخونة الزيادة.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/electrolux/refrigerator/e4/"
+ },
+ {
+  "brand": "Electrolux",
+  "appliance": "غسالة أطباق",
+  "code": "E4",
+  "meaning": "طفح مية: فيه تسريب أو المية مش بتتصرف.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/electrolux/dishwasher/e4/"
+ },
+ {
+  "brand": "Fresh",
+  "appliance": "تكييف",
+  "code": "E2",
+  "meaning": "خطأ في تركيب التوصيلات.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/fresh/air-conditioner/e2/"
+ },
+ {
+  "brand": "Fresh",
+  "appliance": "تكييف",
+  "code": "E4",
+  "meaning": "تلف حساس الوحدة الداخلية.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/fresh/air-conditioner/e4/"
+ },
+ {
+  "brand": "Fresh",
+  "appliance": "غسالة ملابس",
+  "code": "E2",
+  "meaning": "مفتاح أمان الباب (الغطا) مش مدّي إشارة إن الغطا مقفول.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/fresh/washing-machine/e2/"
+ },
+ {
+  "brand": "Fresh",
+  "appliance": "غسالة ملابس",
+  "code": "E4",
+  "meaning": "الغسالة مش بتطرد المية.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/fresh/washing-machine/e4/"
+ },
+ {
+  "brand": "Frigidaire",
+  "appliance": "ثلاجة",
+  "code": "E2",
+  "meaning": "عطل في حساس حرارة الفريزر.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/frigidaire/refrigerator/e2/"
+ },
+ {
+  "brand": "Frigidaire",
+  "appliance": "غسالة ملابس",
+  "code": "E2",
+  "meaning": "التصريف بياخد وقت طويل أو مش بيصرّف صح",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/frigidaire/washing-machine/e2/"
+ },
+ {
+  "brand": "Frigidaire",
+  "appliance": "غسالة ملابس",
+  "code": "E4",
+  "meaning": "الغسالة غير متزنة أثناء العصر",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/frigidaire/washing-machine/e4/"
+ },
+ {
+  "brand": "Fujitsu",
+  "appliance": "تكييف",
+  "code": "E2",
+  "meaning": "حساس حرارة الهواء الراجع مفتوح.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/fujitsu/air-conditioner/e2/"
+ },
+ {
+  "brand": "Fujitsu",
+  "appliance": "تكييف",
+  "code": "E4",
+  "meaning": "حساس حرارة كويل الوحدة الداخلية مفتوح.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/fujitsu/air-conditioner/e4/"
+ },
+ {
+  "brand": "GE Appliances",
+  "appliance": "مجفف ملابس",
+  "code": "E2",
+  "meaning": "خطأ قراية أو كتابة في ذاكرة EEPROM على بوردة القدرة.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/ge-appliances/dryer/e2/"
+ },
+ {
+  "brand": "GE Appliances",
+  "appliance": "مجفف ملابس",
+  "code": "E4",
+  "meaning": "دايرة حساس حرارة الهوا الداخل مفتوحة.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/ge-appliances/dryer/e4/"
+ },
+ {
+  "brand": "Godrej",
+  "appliance": "تكييف",
+  "code": "E2",
+  "meaning": "قراءة عبور الصفر لمروحة الوحدة الداخلية غير طبيعية.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/godrej/air-conditioner/e2/"
+ },
+ {
+  "brand": "Godrej",
+  "appliance": "تكييف",
+  "code": "E4",
+  "meaning": "عطل في حساس حرارة الهواء المحيط بالوحدة الداخلية.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/godrej/air-conditioner/e4/"
+ },
+ {
+  "brand": "Godrej",
+  "appliance": "غسالة ملابس",
+  "code": "E2",
+  "meaning": "المية مش بتتصرف بعد ١٠ دقايق من بداية الصرف.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/godrej/washing-machine/e2/"
+ },
+ {
+  "brand": "Godrej",
+  "appliance": "غسالة ملابس",
+  "code": "E4",
+  "meaning": "عدم اتزان: الغسالة حاولت توزّع الهدوم مرتين وفشلت التالتة.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/godrej/washing-machine/e4/"
+ },
+ {
+  "brand": "Gorenje",
+  "appliance": "غسالة أطباق",
+  "code": "E2",
+  "meaning": "حد الأمان: نظام تحديد مستوى المية جوه الغسالة اشتغل.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/gorenje/dishwasher/e2/"
+ },
+ {
+  "brand": "Gorenje",
+  "appliance": "غسالة أطباق",
+  "code": "E4",
+  "meaning": "عطل في مراقبة حرارة المية.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/gorenje/dishwasher/e4/"
+ },
+ {
+  "brand": "Gree",
+  "appliance": "تكييف",
+  "code": "E2",
+  "meaning": "حماية من تجميد الكويل الداخلي في التبريد.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/gree/air-conditioner/e2/"
+ },
+ {
+  "brand": "Grundig",
+  "appliance": "ثلاجة",
+  "code": "E2",
+  "meaning": "حساس الإيفابوريتور في قسم التبريد (الثلاجة) مش شغال، فدرجة حرارة الثلاجة مش مضبو",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/grundig/refrigerator/e2/"
+ },
+ {
+  "brand": "Grundig",
+  "appliance": "ثلاجة",
+  "code": "E4",
+  "meaning": "نظام إذابة التلج (الديفروست) في الفريزر مش شغال، فالتلج بيتراكم على الإيفابوريتو",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/grundig/refrigerator/e4/"
+ },
+ {
+  "brand": "Haier",
+  "appliance": "تكييف",
+  "code": "E2",
+  "meaning": "عطل في حساس المبادل الحراري الداخلي.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/haier/air-conditioner/e2/"
+ },
+ {
+  "brand": "Haier",
+  "appliance": "تكييف",
+  "code": "E4",
+  "meaning": "عطل في ذاكرة EEPROM للوحدة الداخلية.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/haier/air-conditioner/e4/"
+ },
+ {
+  "brand": "Haier",
+  "appliance": "ثلاجة",
+  "code": "E2",
+  "meaning": "عطل موتور مروحة التبريد (مفيش إشارة أكتر من 30 ثانية).",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": true,
+  "url": "https://khabeeralbeit.com/c/haier/refrigerator/e2/"
+ },
+ {
+  "brand": "Haier",
+  "appliance": "غسالة ملابس",
+  "code": "E2",
+  "meaning": "قفل الباب مش مقفول صح.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": true,
+  "url": "https://khabeeralbeit.com/c/haier/washing-machine/e2/"
+ },
+ {
+  "brand": "Haier",
+  "appliance": "غسالة ملابس",
+  "code": "E4",
+  "meaning": "منسوب المية مش بيوصل في ١٢ دقيقة.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/haier/washing-machine/e4/"
+ },
+ {
+  "brand": "Haier",
+  "appliance": "ميكروويف",
+  "code": "E2",
+  "meaning": "عطل في حساس الحرارة (ثيرمستور) اللي جوه التجويف، فالجهاز بيسخّن غلط أو مش بيبدأ.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/haier/microwave/e2/"
+ },
+ {
+  "brand": "Haier",
+  "appliance": "ميكروويف",
+  "code": "E4",
+  "meaning": "عطل في حساس الرطوبة/البخار المستخدم في برامج الطهي الأوتوماتيك.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/haier/microwave/e4/"
+ },
+ {
+  "brand": "Hisense",
+  "appliance": "تكييف",
+  "code": "E2",
+  "meaning": "حرارة ماسورة الإيفابوريتور أعلى من ٦٣°م (حمل زيادة في التدفئة).",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/hisense/air-conditioner/e2/"
+ },
+ {
+  "brand": "Hisense",
+  "appliance": "تكييف",
+  "code": "E4",
+  "meaning": "سرعة مروحة الوحدة الداخلية أقل من ٢٠٠ لفة/دقيقة.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/hisense/air-conditioner/e4/"
+ },
+ {
+  "brand": "Hisense",
+  "appliance": "ثلاجة",
+  "code": "E4",
+  "meaning": "عطل في سخان الديفروست أو دايرته.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/hisense/refrigerator/e4/"
+ },
+ {
+  "brand": "Hisense",
+  "appliance": "غسالة أطباق",
+  "code": "E2",
+  "meaning": "مشكلة في دخول المية.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/hisense/dishwasher/e2/"
+ },
+ {
+  "brand": "Hisense",
+  "appliance": "غسالة أطباق",
+  "code": "E4",
+  "meaning": "حسّاس الحرارة بايظ.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/hisense/dishwasher/e4/"
+ },
+ {
+  "brand": "Hisense",
+  "appliance": "غسالة ملابس",
+  "code": "E2",
+  "meaning": "خطأ ملء الماء: الجهاز لم يصل لمستوى الماء المطلوب في الوقت المحدد",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/hisense/washing-machine/e2/"
+ },
+ {
+  "brand": "Hisense",
+  "appliance": "غسالة ملابس",
+  "code": "E4",
+  "meaning": "خطأ عدم اتزان: الحمل غير متوازن في الحلة",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/hisense/washing-machine/e4/"
+ },
+ {
+  "brand": "Hisense",
+  "appliance": "مجفف ملابس",
+  "code": "E2",
+  "meaning": "عطل اتصال.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/hisense/dryer/e2/"
+ },
+ {
+  "brand": "Hisense",
+  "appliance": "مجفف ملابس",
+  "code": "E4",
+  "meaning": "سخونة زيادة في النظام.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/hisense/dryer/e4/"
+ },
+ {
+  "brand": "Hitachi",
+  "appliance": "غسالة ملابس",
+  "code": "E2",
+  "meaning": "خطأ إمداد الماء: لم يصل الماء للمستوى المطلوب في الوقت المحدد",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/hitachi/washing-machine/e2/"
+ },
+ {
+  "brand": "Hitachi",
+  "appliance": "غسالة ملابس",
+  "code": "E4",
+  "meaning": "خطأ عدم اتزان: اكتشاف عدم توازن الحمل أثناء العصر",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/hitachi/washing-machine/e4/"
+ },
+ {
+  "brand": "Hotpoint",
+  "appliance": "غسالة أطباق",
+  "code": "F01",
+  "meaning": "طوفان: نظام الحماية من التسريب اشتغل.",
+  "demand": 3,
+  "signals": "استعلام جوجل",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/hotpoint/dishwasher/f01/"
+ },
+ {
+  "brand": "Hotpoint",
+  "appliance": "غسالة ملابس",
+  "code": "F01",
+  "meaning": "عطل في بوردة التحكم الإلكترونية: الغسالة مش شغالة، وبعض الوظائف أو كلها مش بتنفع",
+  "demand": 3,
+  "signals": "استعلام جوجل",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/hotpoint/washing-machine/f01/"
+ },
+ {
+  "brand": "Hotpoint",
+  "appliance": "فرن",
+  "code": "F01",
+  "meaning": "عطل في مسبار البوردة الرئيسية.",
+  "demand": 3,
+  "signals": "استعلام جوجل",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/hotpoint/oven/f01/"
+ },
+ {
+  "brand": "Hotpoint",
+  "appliance": "مجفف",
+  "code": "F01",
+  "meaning": "الموتور شغال وهو المفروض يكون واقف (ترياك الموتور في قصر أو ريليه الموتور ملتحم)",
+  "demand": 3,
+  "signals": "استعلام جوجل",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/hotpoint/dryer/f01/"
+ },
+ {
+  "brand": "Hotpoint",
+  "appliance": "مجفف ملابس",
+  "code": "F01",
+  "meaning": "الموتور شغال وهو المفروض يكون واقف (ترياك الموتور في قصر أو ريليه الموتور ملتحم)",
+  "demand": 3,
+  "signals": "استعلام جوجل",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/hotpoint/dryer/f01/"
+ },
+ {
+  "brand": "Kelvinator",
+  "appliance": "تكييف",
+  "code": "E2",
+  "meaning": "حماية من التجميد (كود حالة).",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/kelvinator/air-conditioner/e2/"
+ },
+ {
+  "brand": "Kelvinator",
+  "appliance": "تكييف",
+  "code": "E4",
+  "meaning": "حماية من سخونة طرد الكومبريسور.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/kelvinator/air-conditioner/e4/"
+ },
+ {
+  "brand": "LG",
+  "appliance": "ميكروويف",
+  "code": "E2",
+  "meaning": "قراية حساس الرطوبة غير طبيعية (خارج المدى).",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/lg/microwave/e2/"
+ },
+ {
+  "brand": "LG",
+  "appliance": "ميكروويف",
+  "code": "E4",
+  "meaning": "سخونة زيادة في الماجنترون أو قطع الحماية الحرارية.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/lg/microwave/e4/"
+ },
+ {
+  "brand": "Liebherr",
+  "appliance": "ثلاجة",
+  "code": "E2",
+  "meaning": "حساس حرارة بايظ.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/liebherr/refrigerator/e2/"
+ },
+ {
+  "brand": "Magic Chef",
+  "appliance": "غسالة ملابس",
+  "code": "E2",
+  "meaning": "الغطاء مفتوح (غسالة محمولة)",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/magic-chef/washing-machine/e2/"
+ },
+ {
+  "brand": "Magic Chef",
+  "appliance": "غسالة ملابس",
+  "code": "E4",
+  "meaning": "انتهاء وقت التصريف (محمولة)",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/magic-chef/washing-machine/e4/"
+ },
+ {
+  "brand": "Midea",
+  "appliance": "ثلاجة",
+  "code": "E2",
+  "meaning": "عطل حساس الحرارة في الفريزر.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/midea/refrigerator/e2/"
+ },
+ {
+  "brand": "Midea",
+  "appliance": "ثلاجة",
+  "code": "E4",
+  "meaning": "عطل حساس الإذابة في كابينة التبريد.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/midea/refrigerator/e4/"
+ },
+ {
+  "brand": "Midea",
+  "appliance": "غسالة أطباق",
+  "code": "E4",
+  "meaning": "فيضان.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/midea/dishwasher/e4/"
+ },
+ {
+  "brand": "Midea",
+  "appliance": "غسالة ملابس",
+  "code": "E2",
+  "meaning": "انتهاء وقت التصريف (موديل علوي)",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/midea/washing-machine/e2/"
+ },
+ {
+  "brand": "Midea",
+  "appliance": "غسالة ملابس",
+  "code": "E4",
+  "meaning": "الغسالة خرجت من الاتزان أكثر من ثلاث مرات أثناء العصر. راجع الدليل لتوزيع الحمل",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/midea/washing-machine/e4/"
+ },
+ {
+  "brand": "Midea",
+  "appliance": "ميكروويف",
+  "code": "E4",
+  "meaning": "عطل اتصال في كارتة التحكم أو ذاكرة EEPROM.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/midea/microwave/e4/"
+ },
+ {
+  "brand": "Mitsubishi Electric",
+  "appliance": "تكييف",
+  "code": "E2",
+  "meaning": "عطل في لوحة تحكم الريموت السلكي (نسخة تانية).",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/mitsubishi-electric/air-conditioner/e2/"
+ },
+ {
+  "brand": "Mitsubishi Electric",
+  "appliance": "تكييف",
+  "code": "E4",
+  "meaning": "خطأ استقبال في الوحدة الداخلية (الإشارة من الريموت مش واصلة).",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/mitsubishi-electric/air-conditioner/e4/"
+ },
+ {
+  "brand": "Onida",
+  "appliance": "غسالة ملابس",
+  "code": "E2",
+  "meaning": "الباب أو الغطا مش مقفول.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/onida/washing-machine/e2/"
+ },
+ {
+  "brand": "Onida",
+  "appliance": "غسالة ملابس",
+  "code": "E4",
+  "meaning": "طفح أو مستوى مية عالي.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/onida/washing-machine/e4/"
+ },
+ {
+  "brand": "Orient",
+  "appliance": "تكييف",
+  "code": "E2",
+  "meaning": "حساس كويل الوحدة الخارجية (الكوندنسر) بايظ.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/orient/air-conditioner/e2/"
+ },
+ {
+  "brand": "Orient",
+  "appliance": "تكييف",
+  "code": "E4",
+  "meaning": "عطل موتور AC أو DC.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/orient/air-conditioner/e4/"
+ },
+ {
+  "brand": "PEL",
+  "appliance": "تكييف",
+  "code": "E2",
+  "meaning": "حساس كويل الوحدة الخارجية بايظ.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/pel/air-conditioner/e2/"
+ },
+ {
+  "brand": "PEL",
+  "appliance": "تكييف",
+  "code": "E4",
+  "meaning": "عطل في مروحة الوحدة الداخلية.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/pel/air-conditioner/e4/"
+ },
+ {
+  "brand": "Samsung",
+  "appliance": "غسالة ملابس",
+  "code": "E2",
+  "meaning": "عطل زرار معلّق: لوحة الأزرار حاسة إن زرار مضغوط وثابت.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/samsung/washing-machine/e2/"
+ },
+ {
+  "brand": "Sanyo",
+  "appliance": "غسالة ملابس",
+  "code": "E2",
+  "meaning": "المياه مش بتتصرّف.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/sanyo/washing-machine/e2/"
+ },
+ {
+  "brand": "Sharp",
+  "appliance": "ثلاجة",
+  "code": "E2",
+  "meaning": "عطل في حساس حرارة الفريزر.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/sharp/refrigerator/e2/"
+ },
+ {
+  "brand": "Sharp",
+  "appliance": "ثلاجة",
+  "code": "E4",
+  "meaning": "عطل في موتور مروحة إيفابوريتور الفريزر.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/sharp/refrigerator/e4/"
+ },
+ {
+  "brand": "Sharp",
+  "appliance": "غسالة أطباق",
+  "code": "E4",
+  "meaning": "طفح مية.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/sharp/dishwasher/e4/"
+ },
+ {
+  "brand": "Sharp",
+  "appliance": "غسالة ملابس",
+  "code": "E2",
+  "meaning": "الغطا العلوي مفتوح وقت العصر.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/sharp/washing-machine/e2/"
+ },
+ {
+  "brand": "Sharp",
+  "appliance": "غسالة ملابس",
+  "code": "E4",
+  "meaning": "بعد ٢٠ دقيقة سحب مية، مستوى المية لسه ما وصلش للوضع المطلوب.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/sharp/washing-machine/e4/"
+ },
+ {
+  "brand": "Siemens",
+  "appliance": "ثلاجة",
+  "code": "E2",
+  "meaning": "الفريزر مش واصل لدرجة الحرارة المطلوبة — حساس حرارة الفريزر بايظ.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/siemens/refrigerator/e2/"
+ },
+ {
+  "brand": "Siemens",
+  "appliance": "ثلاجة",
+  "code": "E4",
+  "meaning": "حرارة الثلاجة أو الفريزر متقلبة والديفروست مش منتظم — حساس حرارة الإيفابوريتور ب",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/siemens/refrigerator/e4/"
+ },
+ {
+  "brand": "Siemens",
+  "appliance": "سطح طبخ",
+  "code": "E2",
+  "meaning": "خطأ في مزامنة فولت الشبكة — البوردة الرئيسية (MB) بايظة.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/siemens/cooktop/e2/"
+ },
+ {
+  "brand": "Siemens",
+  "appliance": "سطح طبخ",
+  "code": "E4",
+  "meaning": "خطأ تواصل ASIC — البوردة الرئيسية (MB) بايظة.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/siemens/cooktop/e4/"
+ },
+ {
+  "brand": "Smeg",
+  "appliance": "غسالة أطباق",
+  "code": "E2",
+  "meaning": "حد الأمان: نظام تحديد مستوى المية جوه الغسالة اشتغل.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/smeg/dishwasher/e2/"
+ },
+ {
+  "brand": "Smeg",
+  "appliance": "غسالة أطباق",
+  "code": "E4",
+  "meaning": "عطل في مراقبة حرارة المية.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/smeg/dishwasher/e4/"
+ },
+ {
+  "brand": "TCL",
+  "appliance": "ثلاجة",
+  "code": "E2",
+  "meaning": "عطل في حساس الكوندنسر.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/tcl/refrigerator/e2/"
+ },
+ {
+  "brand": "TCL",
+  "appliance": "ثلاجة",
+  "code": "E4",
+  "meaning": "حماية من انخفاض الجهد.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/tcl/refrigerator/e4/"
+ },
+ {
+  "brand": "Teka",
+  "appliance": "غسالة أطباق",
+  "code": "E2",
+  "meaning": "حد الأمان: نظام تحديد مستوى المية جوه الغسالة اشتغل.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/teka/dishwasher/e2/"
+ },
+ {
+  "brand": "Teka",
+  "appliance": "غسالة أطباق",
+  "code": "E4",
+  "meaning": "عطل في مراقبة حرارة المية.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/teka/dishwasher/e4/"
+ },
+ {
+  "brand": "Tornado",
+  "appliance": "غسالة ملابس",
+  "code": "E2",
+  "meaning": "الغطا اتفتح أثناء الغسيل أو الشطف أو العصر.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/tornado/washing-machine/e2/"
+ },
+ {
+  "brand": "Toshiba",
+  "appliance": "ثلاجة",
+  "code": "E2",
+  "meaning": "عطل حساس حرارة الفريزر.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/toshiba/refrigerator/e2/"
+ },
+ {
+  "brand": "Toshiba",
+  "appliance": "ثلاجة",
+  "code": "E4",
+  "meaning": "عطل في دايرة كشف إذابة صقيع التبريد.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/toshiba/refrigerator/e4/"
+ },
+ {
+  "brand": "Toshiba",
+  "appliance": "غسالة أطباق",
+  "code": "E4",
+  "meaning": "طوفان أو مشكلة في خزان المية.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/toshiba/dishwasher/e4/"
+ },
+ {
+  "brand": "Toshiba",
+  "appliance": "غسالة ملابس",
+  "code": "E2",
+  "meaning": "إنذار إن التصريف ما خلصش.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/toshiba/washing-machine/e2/"
+ },
+ {
+  "brand": "Toshiba",
+  "appliance": "غسالة ملابس",
+  "code": "E4",
+  "meaning": "حمل غير متوازن وقت العصر.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/toshiba/washing-machine/e4/"
+ },
+ {
+  "brand": "Unionaire",
+  "appliance": "غسالة ملابس",
+  "code": "E2",
+  "meaning": "مشكلة في تصريف المية.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/unionaire/washing-machine/e2/"
+ },
+ {
+  "brand": "Unionaire",
+  "appliance": "غسالة ملابس",
+  "code": "E4",
+  "meaning": "عطل في دخول المياه.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/unionaire/washing-machine/e4/"
+ },
+ {
+  "brand": "Videocon",
+  "appliance": "غسالة ملابس",
+  "code": "E2",
+  "meaning": "مشكلة في التصريف.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/videocon/washing-machine/e2/"
+ },
+ {
+  "brand": "Videocon",
+  "appliance": "غسالة ملابس",
+  "code": "E4",
+  "meaning": "طفح مية.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/videocon/washing-machine/e4/"
+ },
+ {
+  "brand": "Voltas Beko",
+  "appliance": "غسالة ملابس",
+  "code": "E2",
+  "meaning": "عطل في السخان أو دايرة التسخين.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/voltas-beko/washing-machine/e2/"
+ },
+ {
+  "brand": "Voltas Beko",
+  "appliance": "غسالة ملابس",
+  "code": "E4",
+  "meaning": "مشكلة في دخول المية.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/voltas-beko/washing-machine/e4/"
+ },
+ {
+  "brand": "Weissgauff",
+  "appliance": "غسالة ملابس",
+  "code": "E2",
+  "meaning": "الباب مش مقفول (في كتيب WMD 788 وWMD 888). في سيريات تانية E02 معناها مفيش دخول ",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/weissgauff/washing-machine/e2/"
+ },
+ {
+  "brand": "Weissgauff",
+  "appliance": "غسالة ملابس",
+  "code": "E4",
+  "meaning": "عطل في التصريف (في كتيب WMD 788 وWMD 888).",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/weissgauff/washing-machine/e4/"
+ },
+ {
+  "brand": "Whirlpool",
+  "appliance": "غسالة ملابس",
+  "code": "E2",
+  "meaning": "عطل في لوك الباب او توصيلاته، ويجب التأكد من غلق الباب غساله جيدا.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/whirlpool/washing-machine/e2/"
+ },
+ {
+  "brand": "Whirlpool",
+  "appliance": "مجفف ملابس",
+  "code": "E2",
+  "meaning": "الثرمستور مقفول (قصر).",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/whirlpool/dryer/e2/"
+ },
+ {
+  "brand": "White Whale",
+  "appliance": "غسالة ملابس",
+  "code": "E2",
+  "meaning": "الغسالة مش بتقدر تطرد المية بعد الدورة (تعارض على الرقم 2).",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/white-whale/washing-machine/e2/"
+ },
+ {
+  "brand": "White Whale",
+  "appliance": "غسالة ملابس",
+  "code": "E4",
+  "meaning": "تحميل زيادة أو عدم اتزان الحلة.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/white-whale/washing-machine/e4/"
+ },
+ {
+  "brand": "Zanussi",
+  "appliance": "غسالة ملابس",
+  "code": "E2",
+  "meaning": "إشارة مستوى مية غير طبيعية (مية أكتر من الحد).",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/zanussi/washing-machine/e2/"
+ },
+ {
+  "brand": "Zanussi",
+  "appliance": "غسالة ملابس",
+  "code": "E4",
+  "meaning": "الغسالة مش متزنة أو بتهتز جامد وقت العصر.",
+  "demand": 3,
+  "signals": "تعليق على القناة · ٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/zanussi/washing-machine/e4/"
+ },
+ {
+  "brand": "A.O. Smith",
+  "appliance": "سخان",
+  "code": "E01",
+  "meaning": "خروج اللهب / فشل الإشعال",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/a-o-smith/سخان/e01/"
+ },
+ {
+  "brand": "A.O. Smith",
+  "appliance": "سخان",
+  "code": "E02",
+  "meaning": "حساس الحرارة (الثرمستور) مفتوح أو مقصور",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/a-o-smith/سخان/e02/"
+ },
+ {
+  "brand": "A.O. Smith",
+  "appliance": "سخان",
+  "code": "E03",
+  "meaning": "عمل مفتاح الأمان الأعلى (ECO)",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/a-o-smith/سخان/e03/"
+ },
+ {
+  "brand": "A.O. Smith",
+  "appliance": "سخان",
+  "code": "E04",
+  "meaning": "تلف عنصر التسخين العلوي (موديلات كهرباء)",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/a-o-smith/سخان/e04/"
+ },
+ {
+  "brand": "A.O. Smith",
+  "appliance": "سخان",
+  "code": "E5",
+  "meaning": "تدفق ماء غير كافٍ أو خطأ في حساس التدفق",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/a-o-smith/سخان/e5/"
+ },
+ {
+  "brand": "A.O. Smith",
+  "appliance": "سخان",
+  "code": "E9",
+  "meaning": "تجاوز حد حرارة مخرج الماء",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/a-o-smith/سخان/e9/"
+ },
+ {
+  "brand": "A.O. Smith",
+  "appliance": "سخان مياه",
+  "code": "E01",
+  "meaning": "خروج اللهب / فشل الإشعال",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/a-o-smith/water-heater/e01/"
+ },
+ {
+  "brand": "A.O. Smith",
+  "appliance": "سخان مياه",
+  "code": "E02",
+  "meaning": "حساس الحرارة (الثرمستور) مفتوح أو مقصور",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/a-o-smith/water-heater/e02/"
+ },
+ {
+  "brand": "A.O. Smith",
+  "appliance": "سخان مياه",
+  "code": "E03",
+  "meaning": "عمل مفتاح الأمان الأعلى (ECO)",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/a-o-smith/water-heater/e03/"
+ },
+ {
+  "brand": "A.O. Smith",
+  "appliance": "سخان مياه",
+  "code": "E04",
+  "meaning": "تلف عنصر التسخين العلوي (موديلات كهرباء)",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/a-o-smith/water-heater/e04/"
+ },
+ {
+  "brand": "A.O. Smith",
+  "appliance": "سخان مياه",
+  "code": "E5",
+  "meaning": "تدفق ماء غير كافٍ أو خطأ في حساس التدفق",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/a-o-smith/water-heater/e5/"
+ },
+ {
+  "brand": "A.O. Smith",
+  "appliance": "سخان مياه",
+  "code": "E9",
+  "meaning": "تجاوز حد حرارة مخرج الماء",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/a-o-smith/water-heater/e9/"
+ },
+ {
+  "brand": "AEG",
+  "appliance": "غسالة أطباق",
+  "code": "F2",
+  "meaning": "مشكلة في التصريف (رمز بديل).",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/aeg/dishwasher/f2/"
+ },
+ {
+  "brand": "ASKO",
+  "appliance": "غسالة ملابس",
+  "code": "E3",
+  "meaning": "خطأ في ملء الماء",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/asko/washing-machine/e3/"
+ },
+ {
+  "brand": "ASKO",
+  "appliance": "مجفف",
+  "code": "E2",
+  "meaning": "عطل اتصال.",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/asko/dryer/e2/"
+ },
+ {
+  "brand": "ASKO",
+  "appliance": "مجفف",
+  "code": "E3",
+  "meaning": "عطل طلمبة مية التكثيف.",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/asko/dryer/e3/"
+ },
+ {
+  "brand": "ASKO",
+  "appliance": "مجفف",
+  "code": "E4",
+  "meaning": "رسالة بتطلب تنظيف الفلاتر أو التواصل مع الصيانة.",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/asko/dryer/e4/"
+ },
+ {
+  "brand": "ASKO",
+  "appliance": "مجفف",
+  "code": "E5",
+  "meaning": "برنامج التجفيف وصل للحد الأقصى للوقت.",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/asko/dryer/e5/"
+ },
+ {
+  "brand": "ASKO",
+  "appliance": "مجفف",
+  "code": "E8",
+  "meaning": "عطل في زرار التحكم.",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/asko/dryer/e8/"
+ },
+ {
+  "brand": "ASKO",
+  "appliance": "مجفف",
+  "code": "E9",
+  "meaning": "إصدارات السوفتوير بين بوردة القدرة والواجهة مش متوافقة.",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/asko/dryer/e9/"
+ },
+ {
+  "brand": "ASKO",
+  "appliance": "مجفف ملابس",
+  "code": "E3",
+  "meaning": "عطل طلمبة مية التكثيف.",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/asko/dryer/e3/"
+ },
+ {
+  "brand": "ASKO",
+  "appliance": "مجفف ملابس",
+  "code": "E5",
+  "meaning": "برنامج التجفيف وصل للحد الأقصى للوقت.",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/asko/dryer/e5/"
+ },
+ {
+  "brand": "ASKO",
+  "appliance": "مجفف ملابس",
+  "code": "E8",
+  "meaning": "عطل في زرار التحكم.",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/asko/dryer/e8/"
+ },
+ {
+  "brand": "ASKO",
+  "appliance": "مجفف ملابس",
+  "code": "E9",
+  "meaning": "إصدارات السوفتوير بين بوردة القدرة والواجهة مش متوافقة.",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/asko/dryer/e9/"
+ },
+ {
+  "brand": "Altus",
+  "appliance": "ثلاجة",
+  "code": "E20",
+  "meaning": "حساس هوا درج الخضار والفاكهة (Biofresh) مش شغال.",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/altus/refrigerator/e20/"
+ },
+ {
+  "brand": "Altus",
+  "appliance": "ثلاجة",
+  "code": "E3",
+  "meaning": "حساس هوا قسم التبريد مش شغال، فالتحكم في درجة حرارة الثلاجة باظ.",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/altus/refrigerator/e3/"
+ },
+ {
+  "brand": "Altus",
+  "appliance": "ثلاجة",
+  "code": "E5",
+  "meaning": "حساس حرارة الجو المحيط أو الرطوبة مش شغال، فالجهاز مش قادر يظبط نفسه على حرارة ا",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/altus/refrigerator/e5/"
+ },
+ {
+  "brand": "Altus",
+  "appliance": "ثلاجة",
+  "code": "E8",
+  "meaning": "حساس هوا ماكينة التلج (Buzmatik) مش شغال، فتكوين التلج بيقف أو بيبقى ضعيف.",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/altus/refrigerator/e8/"
+ },
+ {
+  "brand": "Altus",
+  "appliance": "ثلاجة",
+  "code": "E9",
+  "meaning": "موتور ماكينة التلج (Buzmatik) مش شغال.",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/altus/refrigerator/e9/"
+ },
+ {
+  "brand": "Amica",
+  "appliance": "غسالة أطباق",
+  "code": "E5",
+  "meaning": "عطل في المروحة (Fan).",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/amica/dishwasher/e5/"
+ },
+ {
+  "brand": "Ariston",
+  "appliance": "سخان مياه",
+  "code": "E01",
+  "meaning": "سخونة زيادة في ميّة السخان",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/ariston/water-heater/e01/"
+ },
+ {
+  "brand": "Ariston",
+  "appliance": "سخان مياه",
+  "code": "E02",
+  "meaning": "الميّة في السخان سخنت زيادة عن الحد",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/ariston/water-heater/e02/"
+ },
+ {
+  "brand": "Ariston",
+  "appliance": "سخان مياه",
+  "code": "E03",
+  "meaning": "سخونة زيادة في ميّة السخان",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/ariston/water-heater/e03/"
+ },
+ {
+  "brand": "Ariston",
+  "appliance": "سخان مياه",
+  "code": "E04",
+  "meaning": "عطل في الأنود بالتيار المستمر (Anodo a corrente impressa): الحماية من الصدأ مش م",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/ariston/water-heater/e04/"
+ },
+ {
+  "brand": "Ariston",
+  "appliance": "سخان مياه",
+  "code": "E2",
+  "meaning": "حرارة الميّة زيادة",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/ariston/water-heater/e2/"
+ },
+ {
+  "brand": "Ariston",
+  "appliance": "سخان مياه",
+  "code": "E4",
+  "meaning": "حساس التسخين فيه عطل",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/ariston/water-heater/e4/"
+ },
+ {
+  "brand": "Ariston",
+  "appliance": "سخان مياه",
+  "code": "E50",
+  "meaning": "طلب صيانة دورية",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/ariston/water-heater/e50/"
+ },
+ {
+  "brand": "Ariston",
+  "appliance": "سخان مية",
+  "code": "E04",
+  "meaning": "عطل في الأنود بالتيار المستمر (Anodo a corrente impressa): الحماية من الصدأ مش م",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/ariston/سخان-مية/e04/"
+ },
+ {
+  "brand": "Ariston",
+  "appliance": "غسالة أطباق",
+  "code": "F1",
+  "meaning": "",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/ariston/dishwasher/f1/"
+ },
+ {
+  "brand": "Ariston",
+  "appliance": "غسالة أطباق",
+  "code": "F9",
+  "meaning": "",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/ariston/dishwasher/f9/"
+ },
+ {
+  "brand": "Ariston",
+  "appliance": "غسالة ملابس",
+  "code": "F2",
+  "meaning": "",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/ariston/washing-machine/f2/"
+ },
+ {
+  "brand": "Ariston",
+  "appliance": "غسالة ملابس",
+  "code": "F3",
+  "meaning": "",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/ariston/washing-machine/f3/"
+ },
+ {
+  "brand": "Ariston",
+  "appliance": "غسالة ملابس",
+  "code": "F6",
+  "meaning": "",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/ariston/washing-machine/f6/"
+ },
+ {
+  "brand": "Ariston",
+  "appliance": "غسالة ملابس",
+  "code": "F7",
+  "meaning": "",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/ariston/washing-machine/f7/"
+ },
+ {
+  "brand": "Arçelik",
+  "appliance": "ثلاجة",
+  "code": "E20",
+  "meaning": "حساس هوا درج الخضار والفاكهة (Biofresh) مش شغال.",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/ar-elik/refrigerator/e20/"
+ },
+ {
+  "brand": "Arçelik",
+  "appliance": "ثلاجة",
+  "code": "E3",
+  "meaning": "عطل حساس هوا الثلاجة (FF Air Sensor).",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/ar-elik/refrigerator/e3/"
+ },
+ {
+  "brand": "Arçelik",
+  "appliance": "ثلاجة",
+  "code": "E5",
+  "meaning": "حساس حرارة الجو المحيط أو الرطوبة مش شغال، فالجهاز مش قادر يظبط نفسه على حرارة ا",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/ar-elik/refrigerator/e5/"
+ },
+ {
+  "brand": "Arçelik",
+  "appliance": "ثلاجة",
+  "code": "E8",
+  "meaning": "حساس هوا ماكينة التلج (Buzmatik) مش شغال، فتكوين التلج بيقف أو بيبقى ضعيف.",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/ar-elik/refrigerator/e8/"
+ },
+ {
+  "brand": "Arçelik",
+  "appliance": "ثلاجة",
+  "code": "E9",
+  "meaning": "موتور ماكينة التلج (Buzmatik) مش شغال.",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/ar-elik/refrigerator/e9/"
+ },
+ {
+  "brand": "Atlant",
+  "appliance": "ثلاجة",
+  "code": "F1",
+  "meaning": "عطل في حساس هوا الثلاجة.",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/atlant/refrigerator/f1/"
+ },
+ {
+  "brand": "Atlant",
+  "appliance": "ثلاجة",
+  "code": "F2",
+  "meaning": "مفيش إشارة من حساس الإيفابوريتور.",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/atlant/refrigerator/f2/"
+ },
+ {
+  "brand": "Atlant",
+  "appliance": "ثلاجة",
+  "code": "F3",
+  "meaning": "حساس الفريزر مش شغال.",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/atlant/refrigerator/f3/"
+ },
+ {
+  "brand": "Atlant",
+  "appliance": "ثلاجة",
+  "code": "F5",
+  "meaning": "جهد الكهربا عالي (أعلى من ٢٦٠ فولت).",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/atlant/refrigerator/f5/"
+ },
+ {
+  "brand": "Atlant",
+  "appliance": "ثلاجة",
+  "code": "F6",
+  "meaning": "عطل في موتور (مروحة) قسم التبريد.",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/atlant/refrigerator/f6/"
+ },
+ {
+  "brand": "Atlant",
+  "appliance": "ثلاجة",
+  "code": "F7",
+  "meaning": "عطل في كومبريسور الفريزر.",
+  "demand": 2,
+  "signals": "٣ ماركات+ في قايمة الطلب",
+  "has_diag_block": false,
+  "url": "https://khabeeralbeit.com/c/atlant/refrigerator/f7/"
+ }
+]
