@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
+<ShortName>خبير البيت</ShortName>
+<Description>بحث في أكواد أعطال الأجهزة المنزلية</Description>
+<InputEncoding>UTF-8</InputEncoding>
+<Url type="text/html" template="https://khabeeralbeit.com/search.html?q={searchTerms}"/>
+</OpenSearchDescription>
