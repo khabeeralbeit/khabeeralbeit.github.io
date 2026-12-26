@@ -1,0 +1,93 @@
+{
+ "note": "العناصر المشتركة (تنقّل/فوتر) — النص العربي بالحرف، والبديل المستخدم حاليًا في كل لغة. المطلوب من وكيل الترجمات: ترجمة مراجَعة لكل لغة (بدل القيم الحالية إن لزم).",
+ "items": [
+  {
+   "arabic": "خبير البيت",
+   "current": {
+    "de": "Khabeer Al-Bait",
+    "es": "Khabeer Al-Bait",
+    "tr": "Khabeer Al-Bait",
+    "en": "Khabeer Al-Bait",
+    "hi": "खबीर अल-बैत",
+    "ur": "خبیر البیت"
+   }
+  },
+  {
+   "arabic": "أفضل الأجهزة 2027",
+   "current": {
+    "de": "Beste Geräte 2027",
+    "es": "Mejores aparatos 2027",
+    "tr": "En iyi cihazlar 2027",
+    "en": "Best appliances 2027",
+    "hi": "सर्वश्रेष्ठ उपकरण 2027",
+    "ur": "بہترین آلات 2027"
+   }
+  },
+  {
+   "arabic": "اتصل بنا",
+   "current": {
+    "de": "Kontakt",
+    "es": "Contacto",
+    "tr": "İletişim",
+    "en": "Contact",
+    "hi": "संपर्क करें",
+    "ur": "رابطہ کریں"
+   }
+  },
+  {
+   "arabic": "شروط الاستخدام",
+   "current": {
+    "de": "Nutzungsbedingungen",
+    "es": "Condiciones de uso",
+    "tr": "Kullanım şartları",
+    "en": "Terms of use",
+    "hi": "उपयोग की शर्तें",
+    "ur": "استعمال کی شرائط"
+   }
+  },
+  {
+   "arabic": "من نحن",
+   "current": {
+    "de": "Über uns",
+    "es": "Sobre nosotros",
+    "tr": "Hakkımızda",
+    "en": "About us",
+    "hi": "हमारे बारे में",
+    "ur": "ہمارے بارے میں"
+   }
+  },
+  {
+   "arabic": "سياسة الخصوصية",
+   "current": {
+    "de": "Datenschutz",
+    "es": "Privacidad",
+    "tr": "Gizlilik",
+    "en": "Privacy policy",
+    "hi": "गोपनीयता नीति",
+    "ur": "رازداری کی پالیسی"
+   }
+  },
+  {
+   "arabic": "الكوكيز",
+   "current": {
+    "de": "Cookies",
+    "es": "Cookies",
+    "tr": "Çerezler",
+    "en": "Cookies",
+    "hi": "कुकीज़",
+    "ur": "کوکیز"
+   }
+  },
+  {
+   "arabic": "تطبيق أندرويد",
+   "current": {
+    "de": "Android-App",
+    "es": "App Android",
+    "tr": "Android uygulaması",
+    "en": "Android app",
+    "hi": "एंड्रॉइड ऐप",
+    "ur": "اینڈرائیڈ ایپ"
+   }
+  }
+ ]
+}
