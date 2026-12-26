@@ -83,12 +83,22 @@
  },
  "Samsung|تكييف": {
   "E460": {
-   "status": "needs_source",
-   "note": "not checked yet: needs the LG/Samsung service manual for the E46x block"
+   "status": "documented",
+   "m": "توصيل غلط بين كابل الاتصال وكابل الكهربا (بين الوحدة الداخلية والخارجية).",
+   "k": "سلك الاتصال موصّل على طرف الكهربا، أو ترتيب الأسلاك غلط.",
+   "f": "راجع توصيل أسلاك الاتصال والكهربا بين الوحدتين على المخطط، وظبط الترتيب.",
+   "s": "Samsung air conditioner error codes — Luce · mypros (Samsung Multi AC service manual)",
+   "u": "https://www.luce.sg/blog/samsung-air-conditioner-error-codes",
+   "l": "2 - الفنيون"
   },
   "E463": {
-   "status": "needs_source",
-   "note": "not checked yet: needs the LG/Samsung service manual for the E46x block"
+   "status": "conflicting",
+   "m": "قراءتين: كتيب أكواد سامسونج بيقول E463 = تيار زيادة في موديول الـIPM (IGBT). وقايمة تانية بتقول E463 = توقف الضاغط بحماية OLP أو تيار منخفض على CT3.",
+   "k": "موديول الـIPM أو دايرة الإنفرتر (كتيب سامسونج)؛ أو حماية الضاغط OLP/حساس التيار CT3 (القايمة التانية).",
+   "f": "افحص موديول الـIPM ودايرة الإنفرتر، وقيس حساس التيار؛ ولو سليمين راجع حماية الضاغط.",
+   "s": "Samsung Error Code Booklet (repair network) · Samsung air conditioner error codes — Luce",
+   "u": "https://www.electronica-pt.com/media/kunena/attachments/62/Samsung_fault_error_codes.pdf",
+   "l": "2 - الفنيون"
   }
  },
  "Hoover|غسالة ملابس": {
@@ -237,6 +247,26 @@
   "F16": {
    "status": "needs_source",
    "note": "نفس الجدول: F16 «Not Used» وعنده ملاحظة إن F13–F16 للموديلات الكومبو بس. مش كفاية لنشر معنى."
+  }
+ },
+ "Samsung|تكييف سبليت": {
+  "E460": {
+   "status": "documented",
+   "m": "توصيل غلط بين كابل الاتصال وكابل الكهربا (بين الوحدة الداخلية والخارجية).",
+   "k": "سلك الاتصال موصّل على طرف الكهربا، أو ترتيب الأسلاك غلط.",
+   "f": "راجع توصيل أسلاك الاتصال والكهربا بين الوحدتين على المخطط، وظبط الترتيب.",
+   "s": "Samsung air conditioner error codes — Luce · mypros (Samsung Multi AC service manual)",
+   "u": "https://www.luce.sg/blog/samsung-air-conditioner-error-codes",
+   "l": "2 - الفنيون"
+  },
+  "E463": {
+   "status": "conflicting",
+   "m": "قراءتين: كتيب أكواد سامسونج بيقول E463 = تيار زيادة في موديول الـIPM (IGBT). وقايمة تانية بتقول E463 = توقف الضاغط بحماية OLP أو تيار منخفض على CT3.",
+   "k": "موديول الـIPM أو دايرة الإنفرتر (كتيب سامسونج)؛ أو حماية الضاغط OLP/حساس التيار CT3 (القايمة التانية).",
+   "f": "افحص موديول الـIPM ودايرة الإنفرتر، وقيس حساس التيار؛ ولو سليمين راجع حماية الضاغط.",
+   "s": "Samsung Error Code Booklet (repair network) · Samsung air conditioner error codes — Luce",
+   "u": "https://www.electronica-pt.com/media/kunena/attachments/62/Samsung_fault_error_codes.pdf",
+   "l": "2 - الفنيون"
   }
  }
 }
