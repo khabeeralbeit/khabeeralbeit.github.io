@@ -1,713 +1,7280 @@
 [
  {
-  "app": "washing-machine",
-  "meaning": "أكواد محتاجة زيارة فني (زيارة مهندس).",
-  "keep": "/c/smeg/washing-machine/e01/",
+  "app": "dryer",
+  "meaning": "عطل في وحدة التحكم.",
+  "keep": "/c/hisense/dryer/e6/",
   "members": [
    {
-    "url": "/c/smeg/washing-machine/e02/",
-    "code": "e02",
-    "brand": "سميج",
-    "words": 239
+    "url": "/c/hisense/dryer/e7/",
+    "code": "e7",
+    "brand": "هايسنس"
    },
    {
-    "url": "/c/smeg/washing-machine/e03/",
-    "code": "e03",
-    "brand": "سميج",
-    "words": 239
+    "url": "/c/hisense/dryer/e8/",
+    "code": "e8",
+    "brand": "هايسنس"
    },
    {
-    "url": "/c/smeg/washing-machine/e120/",
-    "code": "e120",
-    "brand": "سميج",
-    "words": 238
+    "url": "/c/hisense/dryer/e0/",
+    "code": "e0",
+    "brand": "هايسنس"
    },
    {
-    "url": "/c/smeg/washing-machine/e04/",
-    "code": "e04",
-    "brand": "سميج",
-    "words": 225
+    "url": "/c/asko/dryer/e0/",
+    "code": "e0",
+    "brand": "أسكو"
    },
    {
-    "url": "/c/smeg/washing-machine/e07/",
+    "url": "/c/gorenje/dryer/e00/",
+    "code": "e00",
+    "brand": "جورينيه"
+   },
+   {
+    "url": "/c/gorenje/dryer/e07/",
     "code": "e07",
-    "brand": "سميج",
-    "words": 225
+    "brand": "جورينيه"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "عطل مستوى المياه أو تسريب: الحساس شايف رطوبة في مكان مش المفروض، أو في مشكلة في الحساس نفسه.",
+  "keep": "/c/samsung/washing-machine/1e/",
+  "members": [
+   {
+    "url": "/c/samsung/washing-machine/1c/",
+    "code": "1c",
+    "brand": "سامسونج"
    },
    {
-    "url": "/c/smeg/washing-machine/e08/",
-    "code": "e08",
-    "brand": "سميج",
-    "words": 225
+    "url": "/c/samsung/washing-machine/lc/",
+    "code": "lc",
+    "brand": "سامسونج"
    },
    {
-    "url": "/c/smeg/washing-machine/e09/",
-    "code": "e09",
-    "brand": "سميج",
-    "words": 225
+    "url": "/c/samsung/washing-machine/le/",
+    "code": "le",
+    "brand": "سامسونج"
    },
    {
-    "url": "/c/smeg/washing-machine/e10/",
-    "code": "e10",
-    "brand": "سميج",
-    "words": 225
+    "url": "/c/samsung/washing-machine/lc1/",
+    "code": "lc1",
+    "brand": "سامسونج"
    },
    {
-    "url": "/c/smeg/washing-machine/e11/",
-    "code": "e11",
-    "brand": "سميج",
-    "words": 225
+    "url": "/c/samsung/washing-machine/1-1c/",
+    "code": "1-1c",
+    "brand": "سامسونج"
    },
    {
-    "url": "/c/smeg/washing-machine/e13/",
-    "code": "e13",
-    "brand": "سميج",
-    "words": 225
+    "url": "/c/samsung/washing-machine/1-lc/",
+    "code": "1-lc",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "تحذير من عطل في أحد حساسات الحرارة.",
+  "keep": "/c/sharp/refrigerator/e01/",
+  "members": [
+   {
+    "url": "/c/vestel/refrigerator/e01/",
+    "code": "e01",
+    "brand": "فيستل"
    },
    {
-    "url": "/c/smeg/washing-machine/e14/",
+    "url": "/c/sharp/refrigerator/e07/",
+    "code": "e07",
+    "brand": "شارب"
+   },
+   {
+    "url": "/c/vestel/refrigerator/e02/",
+    "code": "e02",
+    "brand": "فيستل"
+   },
+   {
+    "url": "/c/vestel/refrigerator/e03/",
+    "code": "e03",
+    "brand": "فيستل"
+   },
+   {
+    "url": "/c/vestel/refrigerator/e06/",
+    "code": "e06",
+    "brand": "فيستل"
+   },
+   {
+    "url": "/c/vestel/refrigerator/e07/",
+    "code": "e07",
+    "brand": "فيستل"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "طفح مية.",
+  "keep": "/c/toshiba/washing-machine/e-12/",
+  "members": [
+   {
+    "url": "/c/videocon/washing-machine/e4/",
+    "code": "e4",
+    "brand": "فيديوكون"
+   },
+   {
+    "url": "/c/midea/washing-machine/e12/",
+    "code": "e12",
+    "brand": "ميديا"
+   },
+   {
+    "url": "/c/whirlpool/washing-machine/f8e3/",
+    "code": "f8e3",
+    "brand": "ويرلبول"
+   },
+   {
+    "url": "/c/godrej/washing-machine/e6/",
+    "code": "e6",
+    "brand": "جودريج"
+   },
+   {
+    "url": "/c/godrej/washing-machine/e12/",
+    "code": "e12",
+    "brand": "جودريج"
+   },
+   {
+    "url": "/c/lloyd/washing-machine/e12/",
+    "code": "e12",
+    "brand": "لويد"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "مشكلة في التصريف (رمز بديل).",
+  "keep": "/c/aeg/dishwasher/f2/",
+  "members": [
+   {
+    "url": "/c/zanussi/dishwasher/al6/",
+    "code": "al6",
+    "brand": "زانوسي"
+   },
+   {
+    "url": "/c/zanussi/dishwasher/c2/",
+    "code": "c2",
+    "brand": "زانوسي"
+   },
+   {
+    "url": "/c/zanussi/dishwasher/f2/",
+    "code": "f2",
+    "brand": "زانوسي"
+   },
+   {
+    "url": "/c/aeg/dishwasher/al6/",
+    "code": "al6",
+    "brand": "AEG"
+   },
+   {
+    "url": "/c/aeg/dishwasher/c2/",
+    "code": "c2",
+    "brand": "AEG"
+   }
+  ]
+ },
+ {
+  "app": "cooktop",
+  "meaning": "خطأ أمان في السوفتوير.",
+  "keep": "/c/bosch/cooktop/e3/",
+  "members": [
+   {
+    "url": "/c/siemens/cooktop/e14/",
     "code": "e14",
-    "brand": "سميج",
-    "words": 225
+    "brand": "سيمنز"
    },
    {
-    "url": "/c/smeg/washing-machine/e15/",
-    "code": "e15",
-    "brand": "سميج",
-    "words": 225
+    "url": "/c/siemens/cooktop/e3/",
+    "code": "e3",
+    "brand": "سيمنز"
    },
    {
-    "url": "/c/smeg/washing-machine/e16/",
-    "code": "e16",
-    "brand": "سميج",
-    "words": 225
+    "url": "/c/bosch/cooktop/e14/",
+    "code": "e14",
+    "brand": "بوش"
    },
    {
-    "url": "/c/smeg/washing-machine/e25/",
+    "url": "/c/bsh/cooktop/e14/",
+    "code": "e14",
+    "brand": "BSH"
+   },
+   {
+    "url": "/c/bsh/cooktop/e3/",
+    "code": "e3",
+    "brand": "BSH"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "عطل في دايرة التسخين عطل في الإلكترونيات.",
+  "keep": "/c/bosch/dryer/e08/",
+  "members": [
+   {
+    "url": "/c/bosch/dryer/e09/",
+    "code": "e09",
+    "brand": "بوش"
+   },
+   {
+    "url": "/c/bosch/dryer/e24/",
+    "code": "e24",
+    "brand": "بوش"
+   },
+   {
+    "url": "/c/bosch/dryer/e25/",
     "code": "e25",
-    "brand": "سميج",
-    "words": 225
+    "brand": "بوش"
    },
    {
-    "url": "/c/smeg/washing-machine/e26/",
-    "code": "e26",
-    "brand": "سميج",
-    "words": 225
-   },
-   {
-    "url": "/c/smeg/washing-machine/e28/",
+    "url": "/c/bosch/dryer/e28/",
     "code": "e28",
-    "brand": "سميج",
-    "words": 225
+    "brand": "بوش"
    },
    {
-    "url": "/c/smeg/washing-machine/e29/",
-    "code": "e29",
-    "brand": "سميج",
-    "words": 225
+    "url": "/c/bosch/dryer/e90/",
+    "code": "e90",
+    "brand": "بوش"
    }
   ]
  },
  {
-  "app": "washing-machine",
-  "meaning": "عطل حساس MEMS؛ وفي بعض الموديلات 8E و BE معناهم عطل حساس اهتزاز.",
-  "keep": "/c/samsung/washing-machine/bc/",
+  "app": "oven",
+  "meaning": "مشكلة اتصال DBUS2.",
+  "keep": "/c/bosch/oven/e-397/",
   "members": [
    {
-    "url": "/c/samsung/washing-machine/bc2/",
-    "code": "bc2",
-    "brand": "سامسونج",
-    "words": 570
+    "url": "/c/bosch/oven/e-399/",
+    "code": "e-399",
+    "brand": "بوش"
    },
    {
-    "url": "/c/samsung/washing-machine/1-8c/",
-    "code": "1-8c",
-    "brand": "سامسونج",
-    "words": 564
+    "url": "/c/bosch/oven/e-398/",
+    "code": "e-398",
+    "brand": "بوش"
    },
    {
-    "url": "/c/samsung/washing-machine/1-bc/",
-    "code": "1-bc",
-    "brand": "سامسونج",
-    "words": 564
+    "url": "/c/siemens/oven/e-397/",
+    "code": "e-397",
+    "brand": "سيمنز"
    },
    {
-    "url": "/c/samsung/washing-machine/8c/",
-    "code": "8c",
-    "brand": "سامسونج",
-    "words": 563
+    "url": "/c/siemens/oven/e-399/",
+    "code": "e-399",
+    "brand": "سيمنز"
    },
    {
-    "url": "/c/samsung/washing-machine/8c1/",
-    "code": "8c1",
-    "brand": "سامسونج",
-    "words": 563
-   },
-   {
-    "url": "/c/samsung/washing-machine/8c2/",
-    "code": "8c2",
-    "brand": "سامسونج",
-    "words": 563
-   },
-   {
-    "url": "/c/samsung/washing-machine/18c1/",
-    "code": "18c1",
-    "brand": "سامسونج",
-    "words": 562
-   },
-   {
-    "url": "/c/samsung/washing-machine/18c2/",
-    "code": "18c2",
-    "brand": "سامسونج",
-    "words": 562
-   },
-   {
-    "url": "/c/samsung/washing-machine/1bc1/",
-    "code": "1bc1",
-    "brand": "سامسونج",
-    "words": 562
-   },
-   {
-    "url": "/c/samsung/washing-machine/8e/",
-    "code": "8e",
-    "brand": "سامسونج",
-    "words": 548
-   },
-   {
-    "url": "/c/samsung/washing-machine/8e1/",
-    "code": "8e1",
-    "brand": "سامسونج",
-    "words": 548
-   },
-   {
-    "url": "/c/samsung/washing-machine/bc1/",
-    "code": "bc1",
-    "brand": "سامسونج",
-    "words": 548
-   },
-   {
-    "url": "/c/samsung/washing-machine/1bc2/",
-    "code": "1bc2",
-    "brand": "سامسونج",
-    "words": 547
-   },
-   {
-    "url": "/c/samsung/washing-machine/be1/",
-    "code": "be1",
-    "brand": "سامسونج",
-    "words": 316
-   }
-  ]
- },
- {
-  "app": "washing-machine",
-  "meaning": "عطل اتصال بين البوردات.",
-  "keep": "/c/samsung/washing-machine/ac/",
-  "members": [
-   {
-    "url": "/c/samsung/washing-machine/ae/",
-    "code": "ae",
-    "brand": "سامسونج",
-    "words": 496
-   },
-   {
-    "url": "/c/samsung/washing-machine/1-ac/",
-    "code": "1-ac",
-    "brand": "سامسونج",
-    "words": 481
-   },
-   {
-    "url": "/c/samsung/washing-machine/1ac6/",
-    "code": "1ac6",
-    "brand": "سامسونج",
-    "words": 479
-   },
-   {
-    "url": "/c/samsung/washing-machine/ac3/",
-    "code": "ac3",
-    "brand": "سامسونج",
-    "words": 479
-   },
-   {
-    "url": "/c/samsung/washing-machine/ac4/",
-    "code": "ac4",
-    "brand": "سامسونج",
-    "words": 479
-   },
-   {
-    "url": "/c/samsung/washing-machine/ac5/",
-    "code": "ac5",
-    "brand": "سامسونج",
-    "words": 479
-   },
-   {
-    "url": "/c/samsung/washing-machine/acb/",
-    "code": "acb",
-    "brand": "سامسونج",
-    "words": 479
-   },
-   {
-    "url": "/c/samsung/washing-machine/ae4/",
-    "code": "ae4",
-    "brand": "سامسونج",
-    "words": 479
-   },
-   {
-    "url": "/c/samsung/washing-machine/ae5/",
-    "code": "ae5",
-    "brand": "سامسونج",
-    "words": 479
-   },
-   {
-    "url": "/c/samsung/washing-machine/ae6/",
-    "code": "ae6",
-    "brand": "سامسونج",
-    "words": 479
-   },
-   {
-    "url": "/c/samsung/washing-machine/aeb/",
-    "code": "aeb",
-    "brand": "سامسونج",
-    "words": 479
-   },
-   {
-    "url": "/c/samsung/washing-machine/ac6/",
-    "code": "ac6",
-    "brand": "سامسونج",
-    "words": 465
-   },
-   {
-    "url": "/c/samsung/washing-machine/ac7/",
-    "code": "ac7",
-    "brand": "سامسونج",
-    "words": 465
-   },
-   {
-    "url": "/c/samsung/washing-machine/ae8/",
-    "code": "ae8",
-    "brand": "سامسونج",
-    "words": 465
-   }
-  ]
- },
- {
-  "app": "washing-machine",
-  "meaning": "عطل باب: الغسالة مش شايفة الباب مقفول ومتأمّن.",
-  "keep": "/c/samsung/washing-machine/dc1/",
-  "members": [
-   {
-    "url": "/c/samsung/washing-machine/de/",
-    "code": "de",
-    "brand": "سامسونج",
-    "words": 583
-   },
-   {
-    "url": "/c/samsung/washing-machine/de1/",
-    "code": "de1",
-    "brand": "سامسونج",
-    "words": 583
-   },
-   {
-    "url": "/c/samsung/washing-machine/de2/",
-    "code": "de2",
-    "brand": "سامسونج",
-    "words": 583
-   },
-   {
-    "url": "/c/samsung/washing-machine/1-dc/",
-    "code": "1-dc",
-    "brand": "سامسونج",
-    "words": 578
-   },
-   {
-    "url": "/c/samsung/washing-machine/1dc1/",
-    "code": "1dc1",
-    "brand": "سامسونج",
-    "words": 576
-   },
-   {
-    "url": "/c/samsung/washing-machine/1dc4/",
-    "code": "1dc4",
-    "brand": "سامسونج",
-    "words": 576
-   },
-   {
-    "url": "/c/samsung/washing-machine/d5/",
-    "code": "d5",
-    "brand": "سامسونج",
-    "words": 576
-   },
-   {
-    "url": "/c/samsung/washing-machine/dl/",
-    "code": "dl",
-    "brand": "سامسونج",
-    "words": 576
-   },
-   {
-    "url": "/c/samsung/washing-machine/ds/",
-    "code": "ds",
-    "brand": "سامسونج",
-    "words": 576
-   },
-   {
-    "url": "/c/samsung/washing-machine/fl/",
-    "code": "fl",
-    "brand": "سامسونج",
-    "words": 576
-   },
-   {
-    "url": "/c/samsung/washing-machine/l0/",
-    "code": "l0",
-    "brand": "سامسونج",
-    "words": 576
-   },
-   {
-    "url": "/c/samsung/washing-machine/lo/",
-    "code": "lo",
-    "brand": "سامسونج",
-    "words": 576
-   }
-  ]
- },
- {
-  "app": "washing-machine",
-  "meaning": "عطل في الموديول الإلكتروني.",
-  "keep": "/c/hisense/washing-machine/f04/",
-  "members": [
-   {
-    "url": "/c/gorenje/washing-machine/f04/",
-    "code": "f04",
-    "brand": "جورينيه",
-    "words": 204
-   },
-   {
-    "url": "/c/hisense/washing-machine/f05/",
-    "code": "f05",
-    "brand": "هايسنس",
-    "words": 199
-   },
-   {
-    "url": "/c/hisense/washing-machine/f06/",
-    "code": "f06",
-    "brand": "هايسنس",
-    "words": 199
-   },
-   {
-    "url": "/c/hisense/washing-machine/f07/",
-    "code": "f07",
-    "brand": "هايسنس",
-    "words": 199
-   },
-   {
-    "url": "/c/hisense/washing-machine/f23/",
-    "code": "f23",
-    "brand": "هايسنس",
-    "words": 199
-   },
-   {
-    "url": "/c/gorenje/washing-machine/f05/",
-    "code": "f05",
-    "brand": "جورينيه",
-    "words": 190
-   },
-   {
-    "url": "/c/gorenje/washing-machine/f06/",
-    "code": "f06",
-    "brand": "جورينيه",
-    "words": 190
-   },
-   {
-    "url": "/c/gorenje/washing-machine/f07/",
-    "code": "f07",
-    "brand": "جورينيه",
-    "words": 190
-   },
-   {
-    "url": "/c/gorenje/washing-machine/f23/",
-    "code": "f23",
-    "brand": "جورينيه",
-    "words": 190
-   }
-  ]
- },
- {
-  "app": "washing-machine",
-  "meaning": "عطل سيستم.",
-  "keep": "/c/samsung/washing-machine/5f/",
-  "members": [
-   {
-    "url": "/c/samsung/washing-machine/ie/",
-    "code": "ie",
-    "brand": "سامسونج",
-    "words": 462
-   },
-   {
-    "url": "/c/samsung/washing-machine/1-sf/",
-    "code": "1-sf",
-    "brand": "سامسونج",
-    "words": 457
-   },
-   {
-    "url": "/c/samsung/washing-machine/5f1/",
-    "code": "5f1",
-    "brand": "سامسونج",
-    "words": 455
-   },
-   {
-    "url": "/c/samsung/washing-machine/5f2/",
-    "code": "5f2",
-    "brand": "سامسونج",
-    "words": 455
-   },
-   {
-    "url": "/c/samsung/washing-machine/5f3/",
-    "code": "5f3",
-    "brand": "سامسونج",
-    "words": 455
-   },
-   {
-    "url": "/c/samsung/washing-machine/sf/",
-    "code": "sf",
-    "brand": "سامسونج",
-    "words": 455
-   },
-   {
-    "url": "/c/samsung/washing-machine/sf1/",
-    "code": "sf1",
-    "brand": "سامسونج",
-    "words": 455
-   },
-   {
-    "url": "/c/samsung/washing-machine/sf2/",
-    "code": "sf2",
-    "brand": "سامسونج",
-    "words": 455
-   },
-   {
-    "url": "/c/samsung/washing-machine/sf3/",
-    "code": "sf3",
-    "brand": "سامسونج",
-    "words": 455
-   }
-  ]
- },
- {
-  "app": "washing-machine",
-  "meaning": "عطل فولت: التيار الداخل للغسالة غير منتظم. و PF معناها انقطاع الكهرباء أو فصل الفيشة أو قطع القاطع.",
-  "keep": "/c/samsung/washing-machine/3e/",
-  "members": [
-   {
-    "url": "/c/samsung/washing-machine/pf/",
-    "code": "pf",
-    "brand": "سامسونج",
-    "words": 575
-   },
-   {
-    "url": "/c/samsung/washing-machine/uc/",
-    "code": "uc",
-    "brand": "سامسونج",
-    "words": 575
-   },
-   {
-    "url": "/c/samsung/washing-machine/19c1/",
-    "code": "19c1",
-    "brand": "سامسونج",
-    "words": 568
-   },
-   {
-    "url": "/c/samsung/washing-machine/19c2/",
-    "code": "19c2",
-    "brand": "سامسونج",
-    "words": 568
-   },
-   {
-    "url": "/c/samsung/washing-machine/2e/",
-    "code": "2e",
-    "brand": "سامسونج",
-    "words": 568
-   },
-   {
-    "url": "/c/samsung/washing-machine/9c1/",
-    "code": "9c1",
-    "brand": "سامسونج",
-    "words": 554
-   },
-   {
-    "url": "/c/samsung/washing-machine/9c2/",
-    "code": "9c2",
-    "brand": "سامسونج",
-    "words": 554
-   },
-   {
-    "url": "/c/samsung/washing-machine/9e1/",
-    "code": "9e1",
-    "brand": "سامسونج",
-    "words": 554
-   },
-   {
-    "url": "/c/samsung/washing-machine/9e2/",
-    "code": "9e2",
-    "brand": "سامسونج",
-    "words": 554
+    "url": "/c/siemens/oven/e-398/",
+    "code": "e-398",
+    "brand": "سيمنز"
    }
   ]
  },
  {
   "app": "air-conditioner",
+  "meaning": "عطل في موتور مروحة الوحدة الداخلية.",
+  "keep": "/c/gree/air-conditioner/e8/",
+  "members": [
+   {
+    "url": "/c/haier/air-conditioner/e14/",
+    "code": "e14",
+    "brand": "هاير"
+   },
+   {
+    "url": "/c/o-general/air-conditioner/51/",
+    "code": "51",
+    "brand": "O جنرال"
+   },
+   {
+    "url": "/c/mitsubishi-electric/air-conditioner/pb/",
+    "code": "pb",
+    "brand": "ميتسوبيشي إلكتريك"
+   },
+   {
+    "url": "/c/blue-star/air-conditioner/u8/",
+    "code": "u8",
+    "brand": "بلو ستار"
+   },
+   {
+    "url": "/c/york/air-conditioner/e14/",
+    "code": "e14",
+    "brand": "يورك"
+   }
+  ]
+ },
+ {
+  "app": "split-ac",
   "meaning": "عطل اتصال بين الوحدة الداخلية والخارجية.",
-  "keep": "/c/midea/air-conditioner/el-01/",
+  "keep": "/c/midea/split-ac/el-01/",
   "members": [
    {
-    "url": "/c/carrier/air-conditioner/e1/",
-    "code": "e1",
-    "brand": "كارير",
-    "words": 500
-   },
-   {
-    "url": "/c/samsung/air-conditioner/e101/",
-    "code": "e101",
-    "brand": "سامسونج",
-    "words": 269
-   },
-   {
-    "url": "/c/samsung/air-conditioner/e102/",
-    "code": "e102",
-    "brand": "سامسونج",
-    "words": 269
-   },
-   {
-    "url": "/c/lg/air-conditioner/ch05/",
-    "code": "ch05",
-    "brand": "إل جي",
-    "words": 258
-   },
-   {
-    "url": "/c/lg/air-conditioner/ch53/",
-    "code": "ch53",
-    "brand": "إل جي",
-    "words": 258
-   },
-   {
-    "url": "/c/lg/air-conditioner/e0/",
+    "url": "/c/lg/split-ac/e0/",
     "code": "e0",
-    "brand": "إل جي",
-    "words": 258
+    "brand": "إل جي"
    },
    {
-    "url": "/c/york/air-conditioner/e7/",
-    "code": "e7",
-    "brand": "يورك",
-    "words": 249
+    "url": "/c/lg/split-ac/ch05/",
+    "code": "ch05",
+    "brand": "إل جي"
    },
    {
-    "url": "/c/orient/air-conditioner/e5/",
+    "url": "/c/lg/split-ac/ch53/",
+    "code": "ch53",
+    "brand": "إل جي"
+   },
+   {
+    "url": "/c/samsung/split-ac/e101/",
+    "code": "e101",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/split-ac/e102/",
+    "code": "e102",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "طفح: فيه مية زيادة عن اللازم في الغسالة.",
+  "keep": "/c/samsung/washing-machine/0e/",
+  "members": [
+   {
+    "url": "/c/samsung/washing-machine/oc/",
+    "code": "oc",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/washing-machine/oe/",
+    "code": "oe",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/washing-machine/1-0c/",
+    "code": "1-0c",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/washing-machine/1-oc/",
+    "code": "1-oc",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/washing-machine/0c/",
+    "code": "0c",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "عطل تصريف: الغسالة مش بتصرّف بسرعة صح أو مش بتصرّف خالص.",
+  "keep": "/c/samsung/washing-machine/5c/",
+  "members": [
+   {
+    "url": "/c/samsung/washing-machine/5e/",
+    "code": "5e",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/washing-machine/sc/",
+    "code": "sc",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/washing-machine/se/",
+    "code": "se",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/washing-machine/1-5c/",
+    "code": "1-5c",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/washing-machine/nd/",
+    "code": "nd",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "رغاوي زيادة: الغسالة حسّت برغاوي كتير فوقفت شوية لحد ما تخف وبعدين كمّلت. الرمز ممكن ينوّر تاني آخر الدورة كتذكير.",
+  "keep": "/c/samsung/washing-machine/5d/",
+  "members": [
+   {
+    "url": "/c/samsung/washing-machine/5ud/",
+    "code": "5ud",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/washing-machine/sd/",
+    "code": "sd",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/washing-machine/sud/",
+    "code": "sud",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/washing-machine/5ud5/",
+    "code": "5ud5",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/washing-machine/suds/",
+    "code": "suds",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "حمل غير متوازن: الهدوم مش متوزعة في الحلة. و Ur معناها إن الغسالة هتزوّد مية وتعيد التوزيع وتجرّب العصر تاني، فالدورة تطول.",
+  "keep": "/c/samsung/washing-machine/ub/",
+  "members": [
+   {
+    "url": "/c/samsung/washing-machine/ue/",
+    "code": "ue",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/washing-machine/1-ub/",
+    "code": "1-ub",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/washing-machine/1u6/",
+    "code": "1u6",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/washing-machine/u6/",
+    "code": "u6",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/washing-machine/ur/",
+    "code": "ur",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "microwave",
+  "meaning": "عطل في لوحة التحكم الإلكترونية (اللوحة مش قادرة تشتغل صح).",
+  "keep": "/c/whirlpool/microwave/f1-e0/",
+  "members": [
+   {
+    "url": "/c/whirlpool/microwave/f1-e1/",
+    "code": "f1-e1",
+    "brand": "ويرلبول"
+   },
+   {
+    "url": "/c/whirlpool/microwave/f1-e2/",
+    "code": "f1-e2",
+    "brand": "ويرلبول"
+   },
+   {
+    "url": "/c/whirlpool/microwave/f1-e3/",
+    "code": "f1-e3",
+    "brand": "ويرلبول"
+   },
+   {
+    "url": "/c/whirlpool/microwave/f1-e4/",
+    "code": "f1-e4",
+    "brand": "ويرلبول"
+   },
+   {
+    "url": "/c/whirlpool/microwave/f1-e5/",
+    "code": "f1-e5",
+    "brand": "ويرلبول"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "اختبار الاتصال (Ping test) بين لوحات التحكم فشل — اللوحات مش شايفة بعض.",
+  "keep": "/c/altus/refrigerator/e22-e23/",
+  "members": [
+   {
+    "url": "/c/blomberg/refrigerator/e22-e23/",
+    "code": "e22-e23",
+    "brand": "بلومبرج"
+   },
+   {
+    "url": "/c/grundig/refrigerator/e22-e23/",
+    "code": "e22-e23",
+    "brand": "جرونديج"
+   },
+   {
+    "url": "/c/ar-elik/refrigerator/e22-e23/",
+    "code": "e22-e23",
+    "brand": "أرسيليك"
+   },
+   {
+    "url": "/c/beko/refrigerator/e22-e23/",
+    "code": "e22-e23",
+    "brand": "بيكو"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في دخول المية أو نظام الملء.",
+  "keep": "/c/bosch/dishwasher/e3300/",
+  "members": [
+   {
+    "url": "/c/bosch/dishwasher/e3400/",
+    "code": "e3400",
+    "brand": "بوش"
+   },
+   {
+    "url": "/c/thermador/dishwasher/e17/",
+    "code": "e17",
+    "brand": "ثيرمادور"
+   },
+   {
+    "url": "/c/thermador/dishwasher/e3300/",
+    "code": "e3300",
+    "brand": "ثيرمادور"
+   },
+   {
+    "url": "/c/thermador/dishwasher/e3400/",
+    "code": "e3400",
+    "brand": "ثيرمادور"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "تحذير من عطل في حساسات الجهاز — الكود بيدل إن فيه حساس مش شغال صح، والتبريد أو الديفروست ممكن يتأثر.",
+  "keep": "/c/electrolux/refrigerator/e01/",
+  "members": [
+   {
+    "url": "/c/electrolux/refrigerator/e02/",
+    "code": "e02",
+    "brand": "إلكترولوكس"
+   },
+   {
+    "url": "/c/electrolux/refrigerator/e03/",
+    "code": "e03",
+    "brand": "إلكترولوكس"
+   },
+   {
+    "url": "/c/electrolux/refrigerator/e06/",
+    "code": "e06",
+    "brand": "إلكترولوكس"
+   },
+   {
+    "url": "/c/electrolux/refrigerator/e07/",
+    "code": "e07",
+    "brand": "إلكترولوكس"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "عطل اتصال.",
+  "keep": "/c/hisense/dryer/e2/",
+  "members": [
+   {
+    "url": "/c/asko/dryer/e2/",
+    "code": "e2",
+    "brand": "أسكو"
+   },
+   {
+    "url": "/c/haier/dryer/fc0/",
+    "code": "fc0",
+    "brand": "هاير"
+   },
+   {
+    "url": "/c/haier/dryer/fcd/",
+    "code": "fcd",
+    "brand": "هاير"
+   },
+   {
+    "url": "/c/haier/dryer/fcu/",
+    "code": "fcu",
+    "brand": "هاير"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "مش أكواد أعطال: F تذكير تغيير الفلتر، FP تدفئة والغرفة أقل من ٨ درجات، FC تبريد قسري، AP وضع الاتصال بالواي فاي، CP إيقاف من الريموت.",
+  "keep": "/c/midea/air-conditioner/fp/",
+  "members": [
+   {
+    "url": "/c/midea/air-conditioner/f/",
+    "code": "f",
+    "brand": "ميديا"
+   },
+   {
+    "url": "/c/midea/air-conditioner/cp/",
+    "code": "cp",
+    "brand": "ميديا"
+   },
+   {
+    "url": "/c/midea/air-conditioner/ap/",
+    "code": "ap",
+    "brand": "ميديا"
+   },
+   {
+    "url": "/c/midea/air-conditioner/fc/",
+    "code": "fc",
+    "brand": "ميديا"
+   }
+  ]
+ },
+ {
+  "app": "split-ac",
+  "meaning": "مش أكواد أعطال: F تذكير تغيير الفلتر، FP تدفئة والغرفة أقل من ٨ درجات، FC تبريد قسري، AP وضع الاتصال بالواي فاي، CP إيقاف من الريموت.",
+  "keep": "/c/midea/split-ac/fp/",
+  "members": [
+   {
+    "url": "/c/midea/split-ac/f/",
+    "code": "f",
+    "brand": "ميديا"
+   },
+   {
+    "url": "/c/midea/split-ac/cp/",
+    "code": "cp",
+    "brand": "ميديا"
+   },
+   {
+    "url": "/c/midea/split-ac/ap/",
+    "code": "ap",
+    "brand": "ميديا"
+   },
+   {
+    "url": "/c/midea/split-ac/fc/",
+    "code": "fc",
+    "brand": "ميديا"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "عطل سخن/بارد: المية الجاية من خط البارد سخنة جدًا.",
+  "keep": "/c/samsung/washing-machine/4c2/",
+  "members": [
+   {
+    "url": "/c/samsung/washing-machine/ce/",
+    "code": "ce",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/washing-machine/4e2/",
+    "code": "4e2",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/washing-machine/nf1/",
+    "code": "nf1",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/washing-machine/14c2/",
+    "code": "14c2",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "عطل سخان.",
+  "keep": "/c/samsung/washing-machine/hc/",
+  "members": [
+   {
+    "url": "/c/samsung/washing-machine/he/",
+    "code": "he",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/washing-machine/he1/",
+    "code": "he1",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/washing-machine/1-hc/",
+    "code": "1-hc",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/washing-machine/hr/",
+    "code": "hr",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "عطل مروحة الوحدة الداخلية",
+  "keep": "/c/sharp/air-conditioner/19-0/",
+  "members": [
+   {
+    "url": "/c/toshiba/air-conditioner/p12/",
+    "code": "p12",
+    "brand": "توشيبا"
+   },
+   {
+    "url": "/c/godrej/air-conditioner/e1/",
+    "code": "e1",
+    "brand": "جودريج"
+   },
+   {
+    "url": "/c/samsung/air-conditioner/e154/",
+    "code": "e154",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/toshiba/air-conditioner/p01/",
+    "code": "p01",
+    "brand": "توشيبا"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "إنذار حساس (Sensor warning)",
+  "keep": "/c/zanussi/refrigerator/e01/",
+  "members": [
+   {
+    "url": "/c/zanussi/refrigerator/e02/",
+    "code": "e02",
+    "brand": "زانوسي"
+   },
+   {
+    "url": "/c/zanussi/refrigerator/e03/",
+    "code": "e03",
+    "brand": "زانوسي"
+   },
+   {
+    "url": "/c/zanussi/refrigerator/e06/",
+    "code": "e06",
+    "brand": "زانوسي"
+   },
+   {
+    "url": "/c/zanussi/refrigerator/e07/",
+    "code": "e07",
+    "brand": "زانوسي"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "حساس هوا الدرج الأوسط القابل للتحويل (الجوكر) مش شغال.",
+  "keep": "/c/altus/refrigerator/e10/",
+  "members": [
+   {
+    "url": "/c/ar-elik/refrigerator/e10/",
+    "code": "e10",
+    "brand": "أرسيليك"
+   },
+   {
+    "url": "/c/blomberg/refrigerator/e10/",
+    "code": "e10",
+    "brand": "بلومبرج"
+   },
+   {
+    "url": "/c/grundig/refrigerator/e10/",
+    "code": "e10",
+    "brand": "جرونديج"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "حساس الإيفابوريتور في الدرج الأوسط (الجوكر) مش شغال.",
+  "keep": "/c/altus/refrigerator/e11/",
+  "members": [
+   {
+    "url": "/c/ar-elik/refrigerator/e11/",
+    "code": "e11",
+    "brand": "أرسيليك"
+   },
+   {
+    "url": "/c/blomberg/refrigerator/e11/",
+    "code": "e11",
+    "brand": "بلومبرج"
+   },
+   {
+    "url": "/c/grundig/refrigerator/e11/",
+    "code": "e11",
+    "brand": "جرونديج"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "نظام إذابة التلج في الدرج الأوسط (الجوكر) مش شغال.",
+  "keep": "/c/altus/refrigerator/e12/",
+  "members": [
+   {
+    "url": "/c/ar-elik/refrigerator/e12/",
+    "code": "e12",
+    "brand": "أرسيليك"
+   },
+   {
+    "url": "/c/blomberg/refrigerator/e12/",
+    "code": "e12",
+    "brand": "بلومبرج"
+   },
+   {
+    "url": "/c/grundig/refrigerator/e12/",
+    "code": "e12",
+    "brand": "جرونديج"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "مروحة الفريزر واقفة أو محبوسة، فالهوا البارد مش بيتوزّع والتبريد بيقل.",
+  "keep": "/c/altus/refrigerator/e13/",
+  "members": [
+   {
+    "url": "/c/ar-elik/refrigerator/e13/",
+    "code": "e13",
+    "brand": "أرسيليك"
+   },
+   {
+    "url": "/c/blomberg/refrigerator/e13/",
+    "code": "e13",
+    "brand": "بلومبرج"
+   },
+   {
+    "url": "/c/grundig/refrigerator/e13/",
+    "code": "e13",
+    "brand": "جرونديج"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "مروحة الدرج الأوسط (الجوكر) واقفة أو محبوسة.",
+  "keep": "/c/altus/refrigerator/e14/",
+  "members": [
+   {
+    "url": "/c/ar-elik/refrigerator/e14/",
+    "code": "e14",
+    "brand": "أرسيليك"
+   },
+   {
+    "url": "/c/blomberg/refrigerator/e14/",
+    "code": "e14",
+    "brand": "بلومبرج"
+   },
+   {
+    "url": "/c/grundig/refrigerator/e14/",
+    "code": "e14",
+    "brand": "جرونديج"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "مروحة الكوندنسر (المروحة اللي بتبرّد المكثف من ورا/تحت الجهاز) واقفة، فالضغط والحرارة بيعلى والتبريد بيقل.",
+  "keep": "/c/altus/refrigerator/e15/",
+  "members": [
+   {
+    "url": "/c/ar-elik/refrigerator/e15/",
+    "code": "e15",
+    "brand": "أرسيليك"
+   },
+   {
+    "url": "/c/blomberg/refrigerator/e15/",
+    "code": "e15",
+    "brand": "بلومبرج"
+   },
+   {
+    "url": "/c/grundig/refrigerator/e15/",
+    "code": "e15",
+    "brand": "جرونديج"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "مروحة قسم التبريد واقفة أو محبوسة.",
+  "keep": "/c/altus/refrigerator/e16/",
+  "members": [
+   {
+    "url": "/c/ar-elik/refrigerator/e16/",
+    "code": "e16",
+    "brand": "أرسيليك"
+   },
+   {
+    "url": "/c/blomberg/refrigerator/e16/",
+    "code": "e16",
+    "brand": "بلومبرج"
+   },
+   {
+    "url": "/c/grundig/refrigerator/e16/",
+    "code": "e16",
+    "brand": "جرونديج"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "مروحة فتحة توزيع الهوا (Flap) واقفة، فالهوا مش بيوصل لبعض الأرفف.",
+  "keep": "/c/altus/refrigerator/e17/",
+  "members": [
+   {
+    "url": "/c/ar-elik/refrigerator/e17/",
+    "code": "e17",
+    "brand": "أرسيليك"
+   },
+   {
+    "url": "/c/blomberg/refrigerator/e17/",
+    "code": "e17",
+    "brand": "بلومبرج"
+   },
+   {
+    "url": "/c/grundig/refrigerator/e17/",
+    "code": "e17",
+    "brand": "جرونديج"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "مروحة درج الخضار والفاكهة (Biofresh) واقفة.",
+  "keep": "/c/altus/refrigerator/e18/",
+  "members": [
+   {
+    "url": "/c/ar-elik/refrigerator/e18/",
+    "code": "e18",
+    "brand": "أرسيليك"
+   },
+   {
+    "url": "/c/blomberg/refrigerator/e18/",
+    "code": "e18",
+    "brand": "بلومبرج"
+   },
+   {
+    "url": "/c/grundig/refrigerator/e18/",
+    "code": "e18",
+    "brand": "جرونديج"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "حساس هوا فتحة توزيع الهوا (Flap) مش شغال.",
+  "keep": "/c/altus/refrigerator/e19/",
+  "members": [
+   {
+    "url": "/c/ar-elik/refrigerator/e19/",
+    "code": "e19",
+    "brand": "أرسيليك"
+   },
+   {
+    "url": "/c/blomberg/refrigerator/e19/",
+    "code": "e19",
+    "brand": "بلومبرج"
+   },
+   {
+    "url": "/c/grundig/refrigerator/e19/",
+    "code": "e19",
+    "brand": "جرونديج"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "حساس هوا درج الخضار والفاكهة (Biofresh) مش شغال.",
+  "keep": "/c/altus/refrigerator/e20/",
+  "members": [
+   {
+    "url": "/c/ar-elik/refrigerator/e20/",
+    "code": "e20",
+    "brand": "أرسيليك"
+   },
+   {
+    "url": "/c/blomberg/refrigerator/e20/",
+    "code": "e20",
+    "brand": "بلومبرج"
+   },
+   {
+    "url": "/c/grundig/refrigerator/e20/",
+    "code": "e20",
+    "brand": "جرونديج"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "مروحة قسم التبريد متصلة بلوحة U-1 ومش شغالة (عطل في مسار اللوحة).",
+  "keep": "/c/altus/refrigerator/e24/",
+  "members": [
+   {
+    "url": "/c/ar-elik/refrigerator/e24/",
+    "code": "e24",
+    "brand": "أرسيليك"
+   },
+   {
+    "url": "/c/blomberg/refrigerator/e24/",
+    "code": "e24",
+    "brand": "بلومبرج"
+   },
+   {
+    "url": "/c/grundig/refrigerator/e24/",
+    "code": "e24",
+    "brand": "جرونديج"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "حساس حرارة الجو المحيط أو الرطوبة مش شغال، فالجهاز مش قادر يظبط نفسه على حرارة الغرفة.",
+  "keep": "/c/altus/refrigerator/e5/",
+  "members": [
+   {
+    "url": "/c/ar-elik/refrigerator/e5/",
     "code": "e5",
-    "brand": "أورينت",
-    "words": 240
+    "brand": "أرسيليك"
+   },
+   {
+    "url": "/c/blomberg/refrigerator/e5/",
+    "code": "e5",
+    "brand": "بلومبرج"
+   },
+   {
+    "url": "/c/grundig/refrigerator/e5/",
+    "code": "e5",
+    "brand": "جرونديج"
    }
   ]
  },
  {
   "app": "refrigerator",
-  "meaning": "حساس أو قراية حرارة خارج المدى في الوين كولر.",
-  "keep": "/c/haier/refrigerator/a1/",
+  "meaning": "حساس هوا ماكينة التلج (Buzmatik) مش شغال، فتكوين التلج بيقف أو بيبقى ضعيف.",
+  "keep": "/c/altus/refrigerator/e8/",
   "members": [
    {
-    "url": "/c/haier/refrigerator/a2/",
-    "code": "a2",
-    "brand": "هاير",
-    "words": 270
+    "url": "/c/ar-elik/refrigerator/e8/",
+    "code": "e8",
+    "brand": "أرسيليك"
    },
    {
-    "url": "/c/haier/refrigerator/ee/",
-    "code": "ee",
-    "brand": "هاير",
-    "words": 270
+    "url": "/c/blomberg/refrigerator/e8/",
+    "code": "e8",
+    "brand": "بلومبرج"
    },
    {
-    "url": "/c/haier/refrigerator/h1/",
-    "code": "h1",
-    "brand": "هاير",
-    "words": 270
+    "url": "/c/grundig/refrigerator/e8/",
+    "code": "e8",
+    "brand": "جرونديج"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "موتور ماكينة التلج (Buzmatik) مش شغال.",
+  "keep": "/c/altus/refrigerator/e9/",
+  "members": [
+   {
+    "url": "/c/ar-elik/refrigerator/e9/",
+    "code": "e9",
+    "brand": "أرسيليك"
    },
    {
-    "url": "/c/haier/refrigerator/h2/",
+    "url": "/c/blomberg/refrigerator/e9/",
+    "code": "e9",
+    "brand": "بلومبرج"
+   },
+   {
+    "url": "/c/grundig/refrigerator/e9/",
+    "code": "e9",
+    "brand": "جرونديج"
+   }
+  ]
+ },
+ {
+  "app": "water-heater",
+  "meaning": "طلب صيانة دورية",
+  "keep": "/c/ariston/water-heater/e50/",
+  "members": [
+   {
+    "url": "/c/ariston/water-heater/e60/",
+    "code": "e60",
+    "brand": "أريستون"
+   },
+   {
+    "url": "/c/ariston/water-heater/e80/",
+    "code": "e80",
+    "brand": "أريستون"
+   },
+   {
+    "url": "/c/ariston/water-heater/e92/",
+    "code": "e92",
+    "brand": "أريستون"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في ريلاي لوحة التحكم.",
+  "keep": "/c/bosch/dishwasher/e0103/",
+  "members": [
+   {
+    "url": "/c/bosch/dishwasher/e0107/",
+    "code": "e0107",
+    "brand": "بوش"
+   },
+   {
+    "url": "/c/thermador/dishwasher/e0103/",
+    "code": "e0103",
+    "brand": "ثيرمادور"
+   },
+   {
+    "url": "/c/thermador/dishwasher/e0107/",
+    "code": "e0107",
+    "brand": "ثيرمادور"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في سخان الـheat pump الداخلي.",
+  "keep": "/c/bosch/dishwasher/e2030/",
+  "members": [
+   {
+    "url": "/c/thermador/dishwasher/e2030/",
+    "code": "e2030",
+    "brand": "ثيرمادور"
+   },
+   {
+    "url": "/c/bosch/dishwasher/e6001/",
+    "code": "e6001",
+    "brand": "بوش"
+   },
+   {
+    "url": "/c/thermador/dishwasher/e6001/",
+    "code": "e6001",
+    "brand": "ثيرمادور"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "عطل في إعدادات بوردة التحكم.",
+  "keep": "/c/bosch/oven/e-144/",
+  "members": [
+   {
+    "url": "/c/bosch/oven/e-244/",
+    "code": "e-244",
+    "brand": "بوش"
+   },
+   {
+    "url": "/c/siemens/oven/e-144/",
+    "code": "e-144",
+    "brand": "سيمنز"
+   },
+   {
+    "url": "/c/siemens/oven/e-244/",
+    "code": "e-244",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "حمل غير متوازن.",
+  "keep": "/c/bosch/washing-machine/e4/",
+  "members": [
+   {
+    "url": "/c/electrolux/washing-machine/ef5/",
+    "code": "ef5",
+    "brand": "إلكترولوكس"
+   },
+   {
+    "url": "/c/ge-appliances/washing-machine/ue/",
+    "code": "ue",
+    "brand": "جي إي"
+   },
+   {
+    "url": "/c/kenmore/washing-machine/ue/",
+    "code": "ue",
+    "brand": "Kenmore"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "مشكلة في سحب المية.",
+  "keep": "/c/candy/washing-machine/e02/",
+  "members": [
+   {
+    "url": "/c/smeg/washing-machine/e05/",
+    "code": "e05",
+    "brand": "سميج"
+   },
+   {
+    "url": "/c/smeg/washing-machine/e06/",
+    "code": "e06",
+    "brand": "سميج"
+   },
+   {
+    "url": "/c/smeg/washing-machine/e12/",
+    "code": "e12",
+    "brand": "سميج"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "عطل في حساس حرارة قسم التبريد.",
+  "keep": "/c/frigidaire/refrigerator/e1/",
+  "members": [
+   {
+    "url": "/c/hitachi/refrigerator/f1-02/",
+    "code": "f1-02",
+    "brand": "هيتاشي"
+   },
+   {
+    "url": "/c/tcl/refrigerator/e6/",
+    "code": "e6",
+    "brand": "TCL"
+   },
+   {
+    "url": "/c/tcl/refrigerator/f6/",
+    "code": "f6",
+    "brand": "TCL"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "مشكلة في لوحة الأزرار (الكيبانيل) — غالبًا محتاجة تغيير",
+  "keep": "/c/ge-appliances/oven/f0/",
+  "members": [
+   {
+    "url": "/c/ge-appliances/oven/f1/",
+    "code": "f1",
+    "brand": "جي إي"
+   },
+   {
+    "url": "/c/ge-appliances/oven/f6/",
+    "code": "f6",
+    "brand": "جي إي"
+   },
+   {
+    "url": "/c/ge-appliances/oven/f7/",
+    "code": "f7",
+    "brand": "جي إي"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "عطل في الموتور.",
+  "keep": "/c/godrej/washing-machine/e04/",
+  "members": [
+   {
+    "url": "/c/godrej/washing-machine/e05/",
+    "code": "e05",
+    "brand": "جودريج"
+   },
+   {
+    "url": "/c/videocon/washing-machine/e6/",
+    "code": "e6",
+    "brand": "فيديوكون"
+   },
+   {
+    "url": "/c/whirlpool/washing-machine/f7e6/",
+    "code": "f7e6",
+    "brand": "ويرلبول"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "عطل في حساس حرارة الطرد.",
+  "keep": "/c/gree/air-conditioner/f4/",
+  "members": [
+   {
+    "url": "/c/o-general/air-conditioner/71/",
+    "code": "71",
+    "brand": "O جنرال"
+   },
+   {
+    "url": "/c/york/air-conditioner/f25/",
+    "code": "f25",
+    "brand": "يورك"
+   },
+   {
+    "url": "/c/godrej/air-conditioner/f5/",
+    "code": "f5",
+    "brand": "جودريج"
+   }
+  ]
+ },
+ {
+  "app": "دراير",
+  "meaning": "عطل اتصال.",
+  "keep": "/c/hisense/دراير/e2/",
+  "members": [
+   {
+    "url": "/c/haier/دراير/fc0/",
+    "code": "fc0",
+    "brand": "هاير"
+   },
+   {
+    "url": "/c/haier/دراير/fcd/",
+    "code": "fcd",
+    "brand": "هاير"
+   },
+   {
+    "url": "/c/haier/دراير/fcu/",
+    "code": "fcu",
+    "brand": "هاير"
+   }
+  ]
+ },
+ {
+  "app": "دراير",
+  "meaning": "عطل في وحدة التحكم.",
+  "keep": "/c/hisense/دراير/e6/",
+  "members": [
+   {
+    "url": "/c/hisense/دراير/e0/",
+    "code": "e0",
+    "brand": "هايسنس"
+   },
+   {
+    "url": "/c/hisense/دراير/e7/",
+    "code": "e7",
+    "brand": "هايسنس"
+   },
+   {
+    "url": "/c/hisense/دراير/e8/",
+    "code": "e8",
+    "brand": "هايسنس"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "عطل حساس حرارة الجو المحيط.",
+  "keep": "/c/kitchenaid/refrigerator/f6/",
+  "members": [
+   {
+    "url": "/c/midea/refrigerator/e7/",
+    "code": "e7",
+    "brand": "ميديا"
+   },
+   {
+    "url": "/c/toshiba/refrigerator/e7/",
+    "code": "e7",
+    "brand": "توشيبا"
+   },
+   {
+    "url": "/c/lg/refrigerator/rt/",
+    "code": "rt",
+    "brand": "إل جي"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "حساس حرارة الجو الخارجي T4 مفتوح أو مقفول.",
+  "keep": "/c/midea/air-conditioner/ec-53/",
+  "members": [
+   {
+    "url": "/c/bosch/air-conditioner/ec-53/",
+    "code": "ec-53",
+    "brand": "بوش"
+   },
+   {
+    "url": "/c/carrier/air-conditioner/f1/",
+    "code": "f1",
+    "brand": "كارير"
+   },
+   {
+    "url": "/c/bosch/air-conditioner/f1/",
+    "code": "f1",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل تصريف: الغسالة مش قادرة تصرّف.",
+  "keep": "/c/samsung/dishwasher/5c/",
+  "members": [
+   {
+    "url": "/c/samsung/dishwasher/5e/",
+    "code": "5e",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/dishwasher/sc/",
+    "code": "sc",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/dishwasher/se/",
+    "code": "se",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "مشكلة في الحرارة أو الحساسات اللي بتقيسها",
+  "keep": "/c/samsung/dryer/t5/",
+  "members": [
+   {
+    "url": "/c/samsung/dryer/t0/",
+    "code": "t0",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/dryer/tcs/",
+    "code": "tcs",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/dryer/te3/",
+    "code": "te3",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "microwave",
+  "meaning": "عطل اتصال.",
+  "keep": "/c/samsung/microwave/c-f0/",
+  "members": [
+   {
+    "url": "/c/samsung/microwave/c-f1/",
+    "code": "c-f1",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/microwave/c-f2/",
+    "code": "c-f2",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/microwave/e-83/",
+    "code": "e-83",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "عطل ملء: المية مش داخلة الغسالة صح.",
+  "keep": "/c/samsung/washing-machine/4c/",
+  "members": [
+   {
+    "url": "/c/samsung/washing-machine/4e/",
+    "code": "4e",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/washing-machine/nf/",
+    "code": "nf",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/washing-machine/1-4c/",
+    "code": "1-4c",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في تصريف المية.",
+  "keep": "/c/smeg/dishwasher/e6/",
+  "members": [
+   {
+    "url": "/c/teka/dishwasher/e6/",
+    "code": "e6",
+    "brand": "تيكا"
+   },
+   {
+    "url": "/c/hisense/dishwasher/1-6/",
+    "code": "1-6",
+    "brand": "هايسنس"
+   },
+   {
+    "url": "/c/gorenje/dishwasher/e6/",
+    "code": "e6",
+    "brand": "جورينيه"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "الحلة مش بتلف (موديلات BLDC بس).",
+  "keep": "/c/tornado/dryer/f11/",
+  "members": [
+   {
+    "url": "/c/tornado/dryer/f10/",
+    "code": "f10",
+    "brand": "تورنيدو"
+   },
+   {
+    "url": "/c/tornado/dryer/f13/",
+    "code": "f13",
+    "brand": "تورنيدو"
+   },
+   {
+    "url": "/c/tornado/dryer/f14/",
+    "code": "f14",
+    "brand": "تورنيدو"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في نظام التسخين.",
+  "keep": "/c/aeg/dishwasher/i61/",
+  "members": [
+   {
+    "url": "/c/aeg/dishwasher/i69/",
+    "code": "i69",
+    "brand": "AEG"
+   },
+   {
+    "url": "/c/aeg/dishwasher/i6c/",
+    "code": "i6c",
+    "brand": "AEG"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "حساس هوا الفريزر (الديب فريزر) مش شغال أو قرايته خارج المدى، فالتبريد في الفريزر بيبقى ضعيف أو متقطع.",
+  "keep": "/c/altus/refrigerator/e0/",
+  "members": [
+   {
+    "url": "/c/blomberg/refrigerator/e0/",
+    "code": "e0",
+    "brand": "بلومبرج"
+   },
+   {
+    "url": "/c/grundig/refrigerator/e0/",
+    "code": "e0",
+    "brand": "جرونديج"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "حساس الإيفابوريتور في الفريزر مش شغال، فدورة التبريد مش مضبوطة والفريزر ممكن يثلج زيادة.",
+  "keep": "/c/altus/refrigerator/e1/",
+  "members": [
+   {
+    "url": "/c/blomberg/refrigerator/e1/",
+    "code": "e1",
+    "brand": "بلومبرج"
+   },
+   {
+    "url": "/c/grundig/refrigerator/e1/",
+    "code": "e1",
+    "brand": "جرونديج"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "حساس هوا قسم التبريد مش شغال، فالتحكم في درجة حرارة الثلاجة باظ.",
+  "keep": "/c/altus/refrigerator/e3/",
+  "members": [
+   {
+    "url": "/c/blomberg/refrigerator/e3/",
+    "code": "e3",
+    "brand": "بلومبرج"
+   },
+   {
+    "url": "/c/grundig/refrigerator/e3/",
+    "code": "e3",
+    "brand": "جرونديج"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "تصريف طويل: الماء لا يخرج بسرعة كافية",
+  "keep": "/c/amana/washing-machine/f9-e1/",
+  "members": [
+   {
+    "url": "/c/maytag/washing-machine/f9-e1/",
+    "code": "f9-e1",
+    "brand": "مايتاج"
+   },
+   {
+    "url": "/c/kenmore/washing-machine/f9-e1/",
+    "code": "f9-e1",
+    "brand": "Kenmore"
+   }
+  ]
+ },
+ {
+  "app": "water-heater",
+  "meaning": "مفيش تواصل بين اللوحة الرئيسية والشاشة",
+  "keep": "/c/ariston/water-heater/331-332/",
+  "members": [
+   {
+    "url": "/c/ariston/water-heater/331/",
+    "code": "331",
+    "brand": "أريستون"
+   },
+   {
+    "url": "/c/ariston/water-heater/332/",
+    "code": "332",
+    "brand": "أريستون"
+   }
+  ]
+ },
+ {
+  "app": "water-heater",
+  "meaning": "عطل في حساس الحرارة NTC",
+  "keep": "/c/ariston/water-heater/e12/",
+  "members": [
+   {
+    "url": "/c/ariston/water-heater/e13/",
+    "code": "e13",
+    "brand": "أريستون"
+   },
+   {
+    "url": "/c/ariston/water-heater/e16/",
+    "code": "e16",
+    "brand": "أريستون"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "عطل في ثرمستور قياس الحرارة.",
+  "keep": "/c/asko/dryer/e1-1/",
+  "members": [
+   {
+    "url": "/c/asko/dryer/e1-2/",
+    "code": "e1-2",
+    "brand": "أسكو"
+   },
+   {
+    "url": "/c/asko/dryer/e1-3/",
+    "code": "e1-3",
+    "brand": "أسكو"
+   }
+  ]
+ },
+ {
+  "app": "cooktop",
+  "meaning": "عطل تواصل مع وحدة التحكم باللمس (Touch Control).",
+  "keep": "/c/bosch/cooktop/c0/",
+  "members": [
+   {
+    "url": "/c/siemens/cooktop/c0/",
+    "code": "c0",
+    "brand": "سيمنز"
+   },
+   {
+    "url": "/c/bsh/cooktop/c0/",
+    "code": "c0",
+    "brand": "BSH"
+   }
+  ]
+ },
+ {
+  "app": "cooktop",
+  "meaning": "عطل تواصل بين بوردتي MB.",
+  "keep": "/c/bosch/cooktop/c1/",
+  "members": [
+   {
+    "url": "/c/siemens/cooktop/c1/",
+    "code": "c1",
+    "brand": "سيمنز"
+   },
+   {
+    "url": "/c/bsh/cooktop/c1/",
+    "code": "c1",
+    "brand": "BSH"
+   }
+  ]
+ },
+ {
+  "app": "cooktop",
+  "meaning": "عطل تواصل بين MB وADB.",
+  "keep": "/c/bosch/cooktop/c2/",
+  "members": [
+   {
+    "url": "/c/siemens/cooktop/c2/",
+    "code": "c2",
+    "brand": "سيمنز"
+   },
+   {
+    "url": "/c/bsh/cooktop/c2/",
+    "code": "c2",
+    "brand": "BSH"
+   }
+  ]
+ },
+ {
+  "app": "cooktop",
+  "meaning": "المروحة تالفة.",
+  "keep": "/c/bosch/cooktop/c3/",
+  "members": [
+   {
+    "url": "/c/siemens/cooktop/c3/",
+    "code": "c3",
+    "brand": "سيمنز"
+   },
+   {
+    "url": "/c/bsh/cooktop/c3/",
+    "code": "c3",
+    "brand": "BSH"
+   }
+  ]
+ },
+ {
+  "app": "cooktop",
+  "meaning": "باص التواصل الداخلي تالف.",
+  "keep": "/c/bosch/cooktop/c8/",
+  "members": [
+   {
+    "url": "/c/siemens/cooktop/c8/",
+    "code": "c8",
+    "brand": "سيمنز"
+   },
+   {
+    "url": "/c/bsh/cooktop/c8/",
+    "code": "c8",
+    "brand": "BSH"
+   }
+  ]
+ },
+ {
+  "app": "cooktop",
+  "meaning": "ريلاي الدخل تالف.",
+  "keep": "/c/bosch/cooktop/e0/",
+  "members": [
+   {
+    "url": "/c/siemens/cooktop/e0/",
+    "code": "e0",
+    "brand": "سيمنز"
+   },
+   {
+    "url": "/c/bsh/cooktop/e0/",
+    "code": "e0",
+    "brand": "BSH"
+   }
+  ]
+ },
+ {
+  "app": "cooktop",
+  "meaning": "عطل في واجهة الاستخدام (UI).",
+  "keep": "/c/bosch/cooktop/e16/",
+  "members": [
+   {
+    "url": "/c/siemens/cooktop/e16/",
+    "code": "e16",
+    "brand": "سيمنز"
+   },
+   {
+    "url": "/c/bsh/cooktop/e16/",
+    "code": "e16",
+    "brand": "BSH"
+   }
+  ]
+ },
+ {
+  "app": "cooktop",
+  "meaning": "عطل ريلاي المنطقة.",
+  "keep": "/c/bosch/cooktop/e5/",
+  "members": [
+   {
+    "url": "/c/siemens/cooktop/e5/",
+    "code": "e5",
+    "brand": "سيمنز"
+   },
+   {
+    "url": "/c/bsh/cooktop/e5/",
+    "code": "e5",
+    "brand": "BSH"
+   }
+  ]
+ },
+ {
+  "app": "cooktop",
+  "meaning": "عطل في مستوى القدرة.",
+  "keep": "/c/bosch/cooktop/e6/",
+  "members": [
+   {
+    "url": "/c/siemens/cooktop/e6/",
+    "code": "e6",
+    "brand": "سيمنز"
+   },
+   {
+    "url": "/c/bsh/cooktop/e6/",
+    "code": "e6",
+    "brand": "BSH"
+   }
+  ]
+ },
+ {
+  "app": "cooktop",
+  "meaning": "فولت الدخل أعلى من ٢٨٠ فولت.",
+  "keep": "/c/bosch/cooktop/w0/",
+  "members": [
+   {
+    "url": "/c/siemens/cooktop/w0/",
+    "code": "w0",
+    "brand": "سيمنز"
+   },
+   {
+    "url": "/c/bsh/cooktop/w0/",
+    "code": "w0",
+    "brand": "BSH"
+   }
+  ]
+ },
+ {
+  "app": "cooktop",
+  "meaning": "فولت الدخل أقل من ١٦٠ فولت.",
+  "keep": "/c/bosch/cooktop/w1/",
+  "members": [
+   {
+    "url": "/c/siemens/cooktop/w1/",
+    "code": "w1",
+    "brand": "سيمنز"
+   },
+   {
+    "url": "/c/bsh/cooktop/w1/",
+    "code": "w1",
+    "brand": "BSH"
+   }
+  ]
+ },
+ {
+  "app": "cooktop",
+  "meaning": "سخونة زيادة في الإندكتور (ملف التسخين).",
+  "keep": "/c/bosch/cooktop/w2/",
+  "members": [
+   {
+    "url": "/c/siemens/cooktop/w2/",
+    "code": "w2",
+    "brand": "سيمنز"
+   },
+   {
+    "url": "/c/bsh/cooktop/w2/",
+    "code": "w2",
+    "brand": "BSH"
+   }
+  ]
+ },
+ {
+  "app": "cooktop",
+  "meaning": "سخونة زيادة في إلكترونيات الحث.",
+  "keep": "/c/bosch/cooktop/w3/",
+  "members": [
+   {
+    "url": "/c/siemens/cooktop/w3/",
+    "code": "w3",
+    "brand": "سيمنز"
+   },
+   {
+    "url": "/c/bsh/cooktop/w3/",
+    "code": "w3",
+    "brand": "BSH"
+   }
+  ]
+ },
+ {
+  "app": "cooktop",
+  "meaning": "سخونة زيادة في واجهة الاستخدام (التاتش).",
+  "keep": "/c/bosch/cooktop/w4/",
+  "members": [
+   {
+    "url": "/c/siemens/cooktop/w4/",
+    "code": "w4",
+    "brand": "سيمنز"
+   },
+   {
+    "url": "/c/bsh/cooktop/w4/",
+    "code": "w4",
+    "brand": "BSH"
+   }
+  ]
+ },
+ {
+  "app": "cooktop",
+  "meaning": "الفولت المقيس على واجهة الاستخدام عدى الحد المسموح.",
+  "keep": "/c/bosch/cooktop/w5/",
+  "members": [
+   {
+    "url": "/c/siemens/cooktop/w5/",
+    "code": "w5",
+    "brand": "سيمنز"
+   },
+   {
+    "url": "/c/bsh/cooktop/w5/",
+    "code": "w5",
+    "brand": "BSH"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "الجهاز شغال من غير تسخين: منسوب المية في الحوض واطي.",
+  "keep": "/c/bosch/dishwasher/e-08/",
+  "members": [
+   {
+    "url": "/c/bsh/dishwasher/e-08/",
+    "code": "e-08",
+    "brand": "BSH"
+   },
+   {
+    "url": "/c/siemens/dishwasher/e-08/",
+    "code": "e-08",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل تسخين: قراية حساس الحرارة بره المدى.",
+  "keep": "/c/bosch/dishwasher/e-11/",
+  "members": [
+   {
+    "url": "/c/bsh/dishwasher/e-11/",
+    "code": "e-11",
+    "brand": "BSH"
+   },
+   {
+    "url": "/c/siemens/dishwasher/e-11/",
+    "code": "e-11",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "حرارة مية السخان أعلى من ٨٣ درجة.",
+  "keep": "/c/bosch/dishwasher/e-13/",
+  "members": [
+   {
+    "url": "/c/bsh/dishwasher/e-13/",
+    "code": "e-13",
+    "brand": "BSH"
+   },
+   {
+    "url": "/c/siemens/dishwasher/e-13/",
+    "code": "e-13",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في موزّع المية: شغال باستمرار.",
+  "keep": "/c/bosch/dishwasher/e-26/",
+  "members": [
+   {
+    "url": "/c/siemens/dishwasher/e-26/",
+    "code": "e-26",
+    "brand": "سيمنز"
+   },
+   {
+    "url": "/c/bsh/dishwasher/e-26/",
+    "code": "e-26",
+    "brand": "BSH"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في حساس عكارة المية (AquaSensor).",
+  "keep": "/c/bosch/dishwasher/e-28/",
+  "members": [
+   {
+    "url": "/c/bsh/dishwasher/e-28/",
+    "code": "e-28",
+    "brand": "BSH"
+   },
+   {
+    "url": "/c/siemens/dishwasher/e-28/",
+    "code": "e-28",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل جهد: الكهربا واطية أو عالية.",
+  "keep": "/c/bosch/dishwasher/e-29/",
+  "members": [
+   {
+    "url": "/c/bsh/dishwasher/e-29/",
+    "code": "e-29",
+    "brand": "BSH"
+   },
+   {
+    "url": "/c/siemens/dishwasher/e-29/",
+    "code": "e-29",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في سخان غرفة الزيوليت (Crystal Dry).",
+  "keep": "/c/bosch/dishwasher/e2120/",
+  "members": [
+   {
+    "url": "/c/thermador/dishwasher/e2120/",
+    "code": "e2120",
+    "brand": "ثيرمادور"
+   },
+   {
+    "url": "/c/bosch/dishwasher/e10/",
+    "code": "e10",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "مضخة التصريف مسدودة.",
+  "keep": "/c/bosch/washing-machine/e-36-25-26/",
+  "members": [
+   {
+    "url": "/c/bosch/washing-machine/e00-18/",
+    "code": "e00-18",
+    "brand": "بوش"
+   },
+   {
+    "url": "/c/bosch/washing-machine/e-36/",
+    "code": "e-36",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "حمل غير متوازن: نظام كشف عدم الاتزان وقف العصر.",
+  "keep": "/c/bosch/washing-machine/e-60-2b/",
+  "members": [
+   {
+    "url": "/c/bosch/washing-machine/h-32/",
+    "code": "h-32",
+    "brand": "بوش"
+   },
+   {
+    "url": "/c/bosch/washing-machine/e-60/",
+    "code": "e-60",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "عطل في ثرمستور دايرة الفريون",
+  "keep": "/c/daikin/air-conditioner/j9/",
+  "members": [
+   {
+    "url": "/c/daikin/air-conditioner/j8/",
+    "code": "j8",
+    "brand": "دايكن"
+   },
+   {
+    "url": "/c/daikin/air-conditioner/j7/",
+    "code": "j7",
+    "brand": "دايكن"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "اسطوانة الفريون — الشحن الأوتوماتيك",
+  "keep": "/c/daikin/air-conditioner/pa/",
+  "members": [
+   {
+    "url": "/c/daikin/air-conditioner/pc/",
+    "code": "pc",
+    "brand": "دايكن"
+   },
+   {
+    "url": "/c/daikin/air-conditioner/ph/",
+    "code": "ph",
+    "brand": "دايكن"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "مشكلة في تغذية الكهربا الواصلة للجهاز",
+  "keep": "/c/electrolux/dryer/h2-b2/",
+  "members": [
+   {
+    "url": "/c/electrolux/dryer/b2/",
+    "code": "b2",
+    "brand": "إلكترولوكس"
+   },
+   {
+    "url": "/c/electrolux/dryer/h2/",
     "code": "h2",
-    "brand": "هاير",
-    "words": 270
+    "brand": "إلكترولوكس"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "توصيل الكهربا غلط في التركيب — مش عطل في الجهاز",
+  "keep": "/c/electrolux/dryer/h4-b4/",
+  "members": [
+   {
+    "url": "/c/electrolux/dryer/b4/",
+    "code": "b4",
+    "brand": "إلكترولوكس"
    },
    {
-    "url": "/c/haier/refrigerator/hh/",
-    "code": "hh",
-    "brand": "هاير",
-    "words": 270
+    "url": "/c/electrolux/dryer/h4/",
+    "code": "h4",
+    "brand": "إلكترولوكس"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "تسريب مية.",
+  "keep": "/c/electrolux/washing-machine/e13/",
+  "members": [
+   {
+    "url": "/c/zanussi/washing-machine/e13/",
+    "code": "e13",
+    "brand": "زانوسي"
    },
    {
-    "url": "/c/haier/refrigerator/l1/",
-    "code": "l1",
-    "brand": "هاير",
-    "words": 270
+    "url": "/c/onida/washing-machine/e8/",
+    "code": "e8",
+    "brand": "أونيدا"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "الباب مفتوح.",
+  "keep": "/c/electrolux/washing-machine/e40/",
+  "members": [
+   {
+    "url": "/c/smeg/washing-machine/open/",
+    "code": "open",
+    "brand": "سميج"
    },
    {
-    "url": "/c/haier/refrigerator/ll/",
-    "code": "ll",
-    "brand": "هاير",
-    "words": 270
+    "url": "/c/zanussi/washing-machine/e41/",
+    "code": "e41",
+    "brand": "زانوسي"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "تردد الكهربا خارج الحدود.",
+  "keep": "/c/electrolux/washing-machine/eb1-eh1/",
+  "members": [
+   {
+    "url": "/c/electrolux/washing-machine/eb1/",
+    "code": "eb1",
+    "brand": "إلكترولوكس"
    },
    {
-    "url": "/c/haier/refrigerator/l2/",
-    "code": "l2",
-    "brand": "هاير",
-    "words": 256
+    "url": "/c/electrolux/washing-machine/eh1/",
+    "code": "eh1",
+    "brand": "إلكترولوكس"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "جهد الكهربا عالي زيادة.",
+  "keep": "/c/electrolux/washing-machine/eb2/",
+  "members": [
+   {
+    "url": "/c/electrolux/washing-machine/eh2/",
+    "code": "eh2",
+    "brand": "إلكترولوكس"
+   },
+   {
+    "url": "/c/electrolux/washing-machine/eb2-eh2/",
+    "code": "eb2-eh2",
+    "brand": "إلكترولوكس"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "جهد الكهربا واطي زيادة.",
+  "keep": "/c/electrolux/washing-machine/eb3/",
+  "members": [
+   {
+    "url": "/c/electrolux/washing-machine/eh3/",
+    "code": "eh3",
+    "brand": "إلكترولوكس"
+   },
+   {
+    "url": "/c/electrolux/washing-machine/eb3-eh3/",
+    "code": "eb3-eh3",
+    "brand": "إلكترولوكس"
    }
   ]
  },
  {
   "app": "refrigerator",
-  "meaning": "N/A — الشركة كاتبة N/A في جدول الأعطال، مفيش تعريف.",
-  "keep": "/c/ge-appliances/refrigerator/0300/",
+  "meaning": "عطل في حساس حرارة الفريزر.",
+  "keep": "/c/frigidaire/refrigerator/e2/",
   "members": [
    {
-    "url": "/c/ge-appliances/refrigerator/0302/",
-    "code": "0302",
-    "brand": "جي إي",
-    "words": 483
+    "url": "/c/tcl/refrigerator/e5/",
+    "code": "e5",
+    "brand": "TCL"
    },
    {
-    "url": "/c/ge-appliances/refrigerator/0401/",
-    "code": "0401",
-    "brand": "جي إي",
-    "words": 483
+    "url": "/c/tcl/refrigerator/f5/",
+    "code": "f5",
+    "brand": "TCL"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "راجع مفتاح المقبض (Paddle) وتوصيلاته.",
+  "keep": "/c/ge-appliances/refrigerator/0508/",
+  "members": [
+   {
+    "url": "/c/ge-appliances/refrigerator/0709/",
+    "code": "0709",
+    "brand": "جي إي"
    },
    {
-    "url": "/c/ge-appliances/refrigerator/0012/",
-    "code": "0012",
-    "brand": "جي إي",
-    "words": 481
+    "url": "/c/ge-appliances/refrigerator/0507/",
+    "code": "0507",
+    "brand": "جي إي"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "عطل في بوردة الموزّع.",
+  "keep": "/c/ge-appliances/refrigerator/0708/",
+  "members": [
+   {
+    "url": "/c/ge-appliances/refrigerator/0724/",
+    "code": "0724",
+    "brand": "جي إي"
    },
    {
-    "url": "/c/ge-appliances/refrigerator/0505/",
-    "code": "0505",
-    "brand": "جي إي",
-    "words": 470
+    "url": "/c/ge-appliances/refrigerator/0755/",
+    "code": "0755",
+    "brand": "جي إي"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "حماية موتور مروحة الوحدة الداخلية. من الجدول التاني في نفس الصفحة.",
+  "keep": "/c/godrej/air-conditioner/h6-e5/",
+  "members": [
+   {
+    "url": "/c/godrej/air-conditioner/e5/",
+    "code": "e5",
+    "brand": "جودريج"
    },
    {
-    "url": "/c/ge-appliances/refrigerator/0506/",
-    "code": "0506",
-    "brand": "جي إي",
-    "words": 470
+    "url": "/c/godrej/air-conditioner/h6/",
+    "code": "h6",
+    "brand": "جودريج"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "حد الأمان: نظام تحديد مستوى المية جوه الغسالة اشتغل.",
+  "keep": "/c/gorenje/dishwasher/e2/",
+  "members": [
+   {
+    "url": "/c/smeg/dishwasher/e2/",
+    "code": "e2",
+    "brand": "سميج"
    },
    {
-    "url": "/c/ge-appliances/refrigerator/0720/",
-    "code": "0720",
-    "brand": "جي إي",
-    "words": 470
+    "url": "/c/teka/dishwasher/e2/",
+    "code": "e2",
+    "brand": "تيكا"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في مراقبة حرارة المية.",
+  "keep": "/c/gorenje/dishwasher/e4/",
+  "members": [
+   {
+    "url": "/c/smeg/dishwasher/e4/",
+    "code": "e4",
+    "brand": "سميج"
    },
    {
-    "url": "/c/ge-appliances/refrigerator/0002/",
-    "code": "0002",
-    "brand": "جي إي",
-    "words": 292
+    "url": "/c/teka/dishwasher/e4/",
+    "code": "e4",
+    "brand": "تيكا"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "عطل حساس الحرارة في نظام التسخين.",
+  "keep": "/c/gorenje/dryer/e91/",
+  "members": [
+   {
+    "url": "/c/gorenje/dryer/e92/",
+    "code": "e92",
+    "brand": "جورينيه"
+   },
+   {
+    "url": "/c/gorenje/dryer/e93/",
+    "code": "e93",
+    "brand": "جورينيه"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "حساس الإيفابوريتور في قسم التبريد (الثلاجة) مش شغال، فدرجة حرارة الثلاجة مش مضبوطة والأكل ممكن يبرد زيادة أو يسخن.",
+  "keep": "/c/grundig/refrigerator/e2/",
+  "members": [
+   {
+    "url": "/c/altus/refrigerator/e2/",
+    "code": "e2",
+    "brand": "ألتوس"
+   },
+   {
+    "url": "/c/blomberg/refrigerator/e2/",
+    "code": "e2",
+    "brand": "بلومبرج"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "نظام إذابة التلج (الديفروست) في الفريزر مش شغال، فالتلج بيتراكم على الإيفابوريتور والتبريد بيقل تدريجيًا.",
+  "keep": "/c/grundig/refrigerator/e4/",
+  "members": [
+   {
+    "url": "/c/altus/refrigerator/e4/",
+    "code": "e4",
+    "brand": "ألتوس"
+   },
+   {
+    "url": "/c/blomberg/refrigerator/e4/",
+    "code": "e4",
+    "brand": "بلومبرج"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "عطل في ذاكرة الوحدة الخارجية (EEPROM). عطل EEPROM الوحدة الخارجية",
+  "keep": "/c/hisense/air-conditioner/11/",
+  "members": [
+   {
+    "url": "/c/bosch/air-conditioner/ec-51/",
+    "code": "ec-51",
+    "brand": "بوش"
+   },
+   {
+    "url": "/c/york/air-conditioner/f12/",
+    "code": "f12",
+    "brand": "يورك"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "عطل في حساس حرارة الجو الخارجي. عطل حساس حرارة الجو الخارجي",
+  "keep": "/c/hisense/air-conditioner/14/",
+  "members": [
+   {
+    "url": "/c/o-general/air-conditioner/74/",
+    "code": "74",
+    "brand": "O جنرال"
+   },
+   {
+    "url": "/c/fujitsu/air-conditioner/74/",
+    "code": "74",
+    "brand": "فوجيتسو"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "عطل في حساس حرارة الغرفة (الوحدة الداخلية). عطل حساس حرارة الغرفة الداخلية",
+  "keep": "/c/hisense/air-conditioner/33/",
+  "members": [
+   {
+    "url": "/c/blue-star/air-conditioner/u3/",
+    "code": "u3",
+    "brand": "بلو ستار"
+   },
+   {
+    "url": "/c/fujitsu/air-conditioner/41/",
+    "code": "41",
+    "brand": "فوجيتسو"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "تسخين غير طبيعي.",
+  "keep": "/c/hisense/dishwasher/2-3/",
+  "members": [
+   {
+    "url": "/c/toshiba/dishwasher/e3/",
+    "code": "e3",
+    "brand": "توشيبا"
+   },
+   {
+    "url": "/c/amica/dishwasher/e6/",
+    "code": "e6",
+    "brand": "أميكا"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "تسريب مية.",
+  "keep": "/c/hisense/dishwasher/e6/",
+  "members": [
+   {
+    "url": "/c/hisense/dishwasher/1-12/",
+    "code": "1-12",
+    "brand": "هايسنس"
+   },
+   {
+    "url": "/c/lg/dishwasher/e1/",
+    "code": "e1",
+    "brand": "إل جي"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "وقت سحب مية البويلر عدّى الحد — اتأكد إن ذراع التصريف مقفول ومصدر المية شغال.",
+  "keep": "/c/hobart/dishwasher/033/",
+  "members": [
+   {
+    "url": "/c/hobart/dishwasher/140/",
+    "code": "140",
+    "brand": "Hobart"
+   },
+   {
+    "url": "/c/hobart/dishwasher/141/",
+    "code": "141",
+    "brand": "Hobart"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "الغسالة مش حاسة بمية.",
+  "keep": "/c/kitchenaid/dishwasher/h20/",
+  "members": [
+   {
+    "url": "/c/maytag/dishwasher/h20/",
+    "code": "h20",
+    "brand": "مايتاج"
+   },
+   {
+    "url": "/c/whirlpool/dishwasher/h20/",
+    "code": "h20",
+    "brand": "ويرلبول"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "حساس حرارة بايظ.",
+  "keep": "/c/liebherr/refrigerator/e2/",
+  "members": [
+   {
+    "url": "/c/liebherr/refrigerator/e0/",
+    "code": "e0",
+    "brand": "ليبهر"
+   },
+   {
+    "url": "/c/liebherr/refrigerator/re/",
+    "code": "re",
+    "brand": "ليبهر"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "حماية من انخفاض الجهد",
+  "keep": "/c/midea/air-conditioner/pc-10/",
+  "members": [
+   {
+    "url": "/c/kelvinator/air-conditioner/pl/",
+    "code": "pl",
+    "brand": "كلفيناتور"
+   },
+   {
+    "url": "/c/kelvinator/air-conditioner/f8/",
+    "code": "f8",
+    "brand": "كلفيناتور"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "عطل في حساس حرارة المية.",
+  "keep": "/c/midea/washing-machine/e34-e35/",
+  "members": [
+   {
+    "url": "/c/midea/washing-machine/e34/",
+    "code": "e34",
+    "brand": "ميديا"
+   },
+   {
+    "url": "/c/midea/washing-machine/e35/",
+    "code": "e35",
+    "brand": "ميديا"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "عطل تواصل بين الوحدة الداخلية والخارجية",
+  "keep": "/c/o-general/air-conditioner/01/",
+  "members": [
+   {
+    "url": "/c/beko/air-conditioner/ch05/",
+    "code": "ch05",
+    "brand": "بيكو"
+   },
+   {
+    "url": "/c/gree/air-conditioner/6-ومضات/",
+    "code": "6-ومضات",
+    "brand": "جري"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "عطل في حساس حرارة الغرفة.",
+  "keep": "/c/o-general/air-conditioner/41/",
+  "members": [
+   {
+    "url": "/c/samsung/air-conditioner/21/",
+    "code": "21",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/unionaire/air-conditioner/e1/",
+    "code": "e1",
+    "brand": "يونيون اير"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "فولت غير طبيعي أو عالي: الغسالة دخلت وضع الحماية، وغالبًا بعد ارتفاع كهرباء أو قطع قاطع.",
+  "keep": "/c/samsung/dishwasher/9c1/",
+  "members": [
+   {
+    "url": "/c/samsung/dishwasher/9e1/",
+    "code": "9e1",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/dishwasher/uc/",
+    "code": "uc",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "الغسالة بتخلص غسيل وتقف في التجفيف، والأطباق مبلولة ومفيش هوا دافي.",
+  "keep": "/c/samsung/dishwasher/fc2/",
+  "members": [
+   {
+    "url": "/c/samsung/dishwasher/fc3/",
+    "code": "fc3",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/dishwasher/fc4/",
+    "code": "fc4",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "مية زيادة: فيه مية أكتر من اللازم في الغسالة.",
+  "keep": "/c/samsung/dishwasher/oc/",
+  "members": [
+   {
+    "url": "/c/samsung/dishwasher/0c/",
+    "code": "0c",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/dishwasher/oe/",
+    "code": "oe",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "microwave",
+  "meaning": "عطل في حساس الغاز/الإيزي/PH.",
+  "keep": "/c/samsung/microwave/c-10/",
+  "members": [
+   {
+    "url": "/c/samsung/microwave/c-11/",
+    "code": "c-11",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/microwave/c-12/",
+    "code": "c-12",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "microwave",
+  "meaning": "عطل في حساس الحرارة.",
+  "keep": "/c/samsung/microwave/c-20/",
+  "members": [
+   {
+    "url": "/c/samsung/microwave/c-21/",
+    "code": "c-21",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/microwave/c-22/",
+    "code": "c-22",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "microwave",
+  "meaning": "عطل في حساس البخار.",
+  "keep": "/c/samsung/microwave/c-70/",
+  "members": [
+   {
+    "url": "/c/samsung/microwave/c-71/",
+    "code": "c-71",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/microwave/c-72/",
+    "code": "c-72",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "microwave",
+  "meaning": "عطل وظيفي.",
+  "keep": "/c/samsung/microwave/c-a0/",
+  "members": [
+   {
+    "url": "/c/samsung/microwave/c-a1/",
+    "code": "c-a1",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/microwave/c-a2/",
+    "code": "c-a2",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "microwave",
+  "meaning": "عطل باب أو أزرار.",
+  "keep": "/c/samsung/microwave/c-d0/",
+  "members": [
+   {
+    "url": "/c/samsung/microwave/c-d1/",
+    "code": "c-d1",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/microwave/c-d2/",
+    "code": "c-d2",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "عطل حساس.",
+  "keep": "/c/samsung/oven/c-20/",
+  "members": [
+   {
+    "url": "/c/samsung/oven/c-21/",
+    "code": "c-21",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/oven/c-22/",
+    "code": "c-22",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "وضع إيقاف التبريد (Demo/Shop): التبريد مقفول، عادة من عرض المحل. مش محتاج صيانة.",
+  "keep": "/c/samsung/refrigerator/o-ff/",
+  "members": [
+   {
+    "url": "/c/samsung/refrigerator/of-of/",
+    "code": "of-of",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/refrigerator/off-off/",
+    "code": "off-off",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "9C6 عطل دايرة حرارة عالية، 9C7 زيادة تيار هاردوير، 9C8 زيادة تيار سوفت.",
+  "keep": "/c/samsung/washing-machine/9c8/",
+  "members": [
+   {
+    "url": "/c/samsung/washing-machine/9c7/",
+    "code": "9c7",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/washing-machine/9c6/",
+    "code": "9c6",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "عطل زرار معلّق: لوحة الأزرار حاسة إن زرار مضغوط وثابت.",
+  "keep": "/c/samsung/washing-machine/be2/",
+  "members": [
+   {
+    "url": "/c/samsung/washing-machine/6e2/",
+    "code": "6e2",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/washing-machine/8e2/",
+    "code": "8e2",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "عطل حساس حرارة.",
+  "keep": "/c/samsung/washing-machine/tc/",
+  "members": [
+   {
+    "url": "/c/samsung/washing-machine/te/",
+    "code": "te",
+    "brand": "سامسونج"
+   },
+   {
+    "url": "/c/samsung/washing-machine/te1/",
+    "code": "te1",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "خطأ في الميكروكمبيوتر الفرعي",
+  "keep": "/c/sharp/air-conditioner/31-0/",
+  "members": [
+   {
+    "url": "/c/sharp/air-conditioner/31-7/",
+    "code": "31-7",
+    "brand": "شارب"
+   },
+   {
+    "url": "/c/sharp/air-conditioner/31-6/",
+    "code": "31-6",
+    "brand": "شارب"
+   }
+  ]
+ },
+ {
+  "app": "cooktop",
+  "meaning": "حساس حرارة الإندكتور (NTC) تالف.",
+  "keep": "/c/siemens/cooktop/ci4/",
+  "members": [
+   {
+    "url": "/c/bosch/cooktop/ci4/",
+    "code": "ci4",
+    "brand": "بوش"
+   },
+   {
+    "url": "/c/bsh/cooktop/ci4/",
+    "code": "ci4",
+    "brand": "BSH"
+   }
+  ]
+ },
+ {
+  "app": "cooktop",
+  "meaning": "الإندكتور موصول غلط.",
+  "keep": "/c/siemens/cooktop/ci9/",
+  "members": [
+   {
+    "url": "/c/bosch/cooktop/ci9/",
+    "code": "ci9",
+    "brand": "بوش"
+   },
+   {
+    "url": "/c/bsh/cooktop/ci9/",
+    "code": "ci9",
+    "brand": "BSH"
+   }
+  ]
+ },
+ {
+  "app": "cooktop",
+  "meaning": "عطل ريلاي الإندكتور.",
+  "keep": "/c/siemens/cooktop/e11/",
+  "members": [
+   {
+    "url": "/c/bosch/cooktop/e11/",
+    "code": "e11",
+    "brand": "بوش"
+   },
+   {
+    "url": "/c/bsh/cooktop/e11/",
+    "code": "e11",
+    "brand": "BSH"
+   }
+  ]
+ },
+ {
+  "app": "cooktop",
+  "meaning": "قياس تيار الإندكتور غلط.",
+  "keep": "/c/siemens/cooktop/e12/",
+  "members": [
+   {
+    "url": "/c/bosch/cooktop/e12/",
+    "code": "e12",
+    "brand": "بوش"
+   },
+   {
+    "url": "/c/bsh/cooktop/e12/",
+    "code": "e12",
+    "brand": "BSH"
+   }
+  ]
+ },
+ {
+  "app": "cooktop",
+  "meaning": "عطل في نظام كشف الحلة.",
+  "keep": "/c/siemens/cooktop/e13/",
+  "members": [
+   {
+    "url": "/c/bosch/cooktop/e13/",
+    "code": "e13",
+    "brand": "بوش"
+   },
+   {
+    "url": "/c/bsh/cooktop/e13/",
+    "code": "e13",
+    "brand": "BSH"
+   }
+  ]
+ },
+ {
+  "app": "cooktop",
+  "meaning": "عطل في ذاكرة البرنامج.",
+  "keep": "/c/siemens/cooktop/e15/",
+  "members": [
+   {
+    "url": "/c/bosch/cooktop/e15/",
+    "code": "e15",
+    "brand": "بوش"
+   },
+   {
+    "url": "/c/bsh/cooktop/e15/",
+    "code": "e15",
+    "brand": "BSH"
+   }
+  ]
+ },
+ {
+  "app": "cooktop",
+  "meaning": "قياس التيار غلط.",
+  "keep": "/c/siemens/cooktop/e8/",
+  "members": [
+   {
+    "url": "/c/bosch/cooktop/e8/",
+    "code": "e8",
+    "brand": "بوش"
+   },
+   {
+    "url": "/c/bsh/cooktop/e8/",
+    "code": "e8",
+    "brand": "BSH"
+   }
+  ]
+ },
+ {
+  "app": "cooktop",
+  "meaning": "خطأ في مقاومة NTC حرارة الجو.",
+  "keep": "/c/siemens/cooktop/e9/",
+  "members": [
+   {
+    "url": "/c/bosch/cooktop/e9/",
+    "code": "e9",
+    "brand": "بوش"
+   },
+   {
+    "url": "/c/bsh/cooktop/e9/",
+    "code": "e9",
+    "brand": "BSH"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في نظام الغسيل المتبادل (Alternate washing system).",
+  "keep": "/c/smeg/dishwasher/e8/",
+  "members": [
+   {
+    "url": "/c/teka/dishwasher/e8/",
+    "code": "e8",
+    "brand": "تيكا"
+   },
+   {
+    "url": "/c/gorenje/dishwasher/e8/",
+    "code": "e8",
+    "brand": "جورينيه"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "حساس حرارة التجويف 1 / التجويف 2 مفتوح.",
+  "keep": "/c/thermador/oven/e101-e201/",
+  "members": [
+   {
+    "url": "/c/thermador/oven/e101/",
+    "code": "e101",
+    "brand": "ثيرمادور"
+   },
+   {
+    "url": "/c/thermador/oven/e201/",
+    "code": "e201",
+    "brand": "ثيرمادور"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "حساس حرارة التجويف 1 / التجويف 2 مقفول (شورت).",
+  "keep": "/c/thermador/oven/e104-e204/",
+  "members": [
+   {
+    "url": "/c/thermador/oven/e104/",
+    "code": "e104",
+    "brand": "ثيرمادور"
+   },
+   {
+    "url": "/c/thermador/oven/e204/",
+    "code": "e204",
+    "brand": "ثيرمادور"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "قفل باب التجويف 1 / التجويف 2 مش بيقفل.",
+  "keep": "/c/thermador/oven/e106-e206/",
+  "members": [
+   {
+    "url": "/c/thermador/oven/e106/",
+    "code": "e106",
+    "brand": "ثيرمادور"
+   },
+   {
+    "url": "/c/thermador/oven/e206/",
+    "code": "e206",
+    "brand": "ثيرمادور"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "قفل باب التجويف 1 / التجويف 2 مش بيفتح.",
+  "keep": "/c/thermador/oven/e107-e207/",
+  "members": [
+   {
+    "url": "/c/thermador/oven/e107/",
+    "code": "e107",
+    "brand": "ثيرمادور"
+   },
+   {
+    "url": "/c/thermador/oven/e207/",
+    "code": "e207",
+    "brand": "ثيرمادور"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "حرارة عالية في التجويف 1 / التجويف 2 والباب مش مقفول.",
+  "keep": "/c/thermador/oven/e115-e215/",
+  "members": [
+   {
+    "url": "/c/thermador/oven/e115/",
+    "code": "e115",
+    "brand": "ثيرمادور"
+   },
+   {
+    "url": "/c/thermador/oven/e215/",
+    "code": "e215",
+    "brand": "ثيرمادور"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "عطل في الإشراف على مروحة التبريد: سرعة المروحة واطية أو عالية.",
+  "keep": "/c/thermador/oven/e118-e218/",
+  "members": [
+   {
+    "url": "/c/thermador/oven/e118/",
+    "code": "e118",
+    "brand": "ثيرمادور"
+   },
+   {
+    "url": "/c/thermador/oven/e218/",
+    "code": "e218",
+    "brand": "ثيرمادور"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "عطل في مفتاح الباب (المفتاح في حالة غير معروفة).",
+  "keep": "/c/thermador/oven/e124-e224/",
+  "members": [
+   {
+    "url": "/c/thermador/oven/e124/",
+    "code": "e124",
+    "brand": "ثيرمادور"
+   },
+   {
+    "url": "/c/thermador/oven/e224/",
+    "code": "e224",
+    "brand": "ثيرمادور"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "عطل في قفل الباب (القفل في حالة غير معروفة).",
+  "keep": "/c/thermador/oven/e126-e226/",
+  "members": [
+   {
+    "url": "/c/thermador/oven/e126/",
+    "code": "e126",
+    "brand": "ثيرمادور"
+   },
+   {
+    "url": "/c/thermador/oven/e226/",
+    "code": "e226",
+    "brand": "ثيرمادور"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "ضغط المية أو مستوى المية جوه الغسالة واطي. ضغط المية أو مستوى المية جوه الغسالة واطي.",
+  "keep": "/c/tornado/washing-machine/e02/",
+  "members": [
+   {
+    "url": "/c/daewoo/washing-machine/e02/",
+    "code": "e02",
+    "brand": "دايو"
+   },
+   {
+    "url": "/c/sharp/washing-machine/e02/",
+    "code": "e02",
+    "brand": "شارب"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "مشكلة في تصريف المية.",
+  "keep": "/c/unionaire/washing-machine/e2/",
+  "members": [
+   {
+    "url": "/c/siemens/washing-machine/e18/",
+    "code": "e18",
+    "brand": "سيمنز"
+   },
+   {
+    "url": "/c/siemens/washing-machine/f18/",
+    "code": "f18",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "باب الغسالة مش مقفول بإحكام.",
+  "keep": "/c/white-whale/washing-machine/e6/",
+  "members": [
+   {
+    "url": "/c/siemens/washing-machine/e16/",
+    "code": "e16",
+    "brand": "سيمنز"
+   },
+   {
+    "url": "/c/siemens/washing-machine/f16/",
+    "code": "f16",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في حسّاس مستوى المية. برشر سويتش أنالوج (analogue pressure switch)",
+  "keep": "/c/zanussi/dishwasher/i40/",
+  "members": [
+   {
+    "url": "/c/zanussi/dishwasher/i43/",
+    "code": "i43",
+    "brand": "زانوسي"
+   },
+   {
+    "url": "/c/zanussi/dishwasher/i44/",
+    "code": "i44",
+    "brand": "زانوسي"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في التسخين. مشاكل سخان (Heating element problems)",
+  "keep": "/c/zanussi/dishwasher/i61/",
+  "members": [
+   {
+    "url": "/c/zanussi/dishwasher/i69/",
+    "code": "i69",
+    "brand": "زانوسي"
+   },
+   {
+    "url": "/c/zanussi/dishwasher/i6c/",
+    "code": "i6c",
+    "brand": "زانوسي"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "حساس الحرارة بايظ",
+  "keep": "/c/zanussi/refrigerator/f3/",
+  "members": [
+   {
+    "url": "/c/zanussi/refrigerator/f4/",
+    "code": "f4",
+    "brand": "زانوسي"
+   },
+   {
+    "url": "/c/zanussi/refrigerator/f5/",
+    "code": "f5",
+    "brand": "زانوسي"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "مشكلة في دخول المية (رمز بديل في موديلات معينة).",
+  "keep": "/c/aeg/dishwasher/al5/",
+  "members": [
+   {
+    "url": "/c/aeg/dishwasher/c1/",
+    "code": "c1",
+    "brand": "AEG"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في حسّاس الضغط.",
+  "keep": "/c/aeg/dishwasher/i43/",
+  "members": [
+   {
+    "url": "/c/aeg/dishwasher/i44/",
+    "code": "i44",
+    "brand": "AEG"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في التحكم في مستوى المية.",
+  "keep": "/c/aeg/dishwasher/if0/",
+  "members": [
+   {
+    "url": "/c/aeg/dishwasher/if1/",
+    "code": "if1",
+    "brand": "AEG"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في دخول المية.",
+  "keep": "/c/amica/dishwasher/e2/",
+  "members": [
+   {
+    "url": "/c/hisense/dishwasher/1-20/",
+    "code": "1-20",
+    "brand": "هايسنس"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "دايرة الموتور المشتركة مفتوحة (وفي جدول LED: الموتور أو المروحة مقفولين).",
+  "keep": "/c/ariston/dryer/f02/",
+  "members": [
+   {
+    "url": "/c/hotpoint/dryer/f02/",
+    "code": "f02",
+    "brand": "هوت بوينت"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "الثرمستور الأمامي مفتوح أو مقفول (قصر).",
+  "keep": "/c/ariston/dryer/f03/",
+  "members": [
+   {
+    "url": "/c/hotpoint/dryer/f03/",
+    "code": "f03",
+    "brand": "هوت بوينت"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "المضخة شغالة وهي المفروض تكون واقفة.",
+  "keep": "/c/ariston/dryer/f04/",
+  "members": [
+   {
+    "url": "/c/hotpoint/dryer/f04/",
+    "code": "f04",
+    "brand": "هوت بوينت"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "المضخة مش شغالة وهي المفروض تشتغل.",
+  "keep": "/c/ariston/dryer/f05/",
+  "members": [
+   {
+    "url": "/c/hotpoint/dryer/f05/",
+    "code": "f05",
+    "brand": "هوت بوينت"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "عنصر التسخين السفلي بايظ.",
+  "keep": "/c/ariston/dryer/f07/",
+  "members": [
+   {
+    "url": "/c/hotpoint/dryer/f07/",
+    "code": "f07",
+    "brand": "هوت بوينت"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "العنصر السفلي شغال وهو المفروض واقف (وفي جدول LED: ريليه السخان ملتحم).",
+  "keep": "/c/ariston/dryer/f08/",
+  "members": [
+   {
+    "url": "/c/hotpoint/dryer/f08/",
+    "code": "f08",
+    "brand": "هوت بوينت"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "عطل في ملف الإعداد EEPROM: مش مبرمج أو مش شغال.",
+  "keep": "/c/ariston/dryer/f09/",
+  "members": [
+   {
+    "url": "/c/hotpoint/dryer/f09/",
+    "code": "f09",
+    "brand": "هوت بوينت"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "دايرة التسخين المشتركة مفتوحة (أو الترموستات الفاصل مفتوح).",
+  "keep": "/c/ariston/dryer/f10/",
+  "members": [
+   {
+    "url": "/c/hotpoint/dryer/f10/",
+    "code": "f10",
+    "brand": "هوت بوينت"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "دايرة المضخة مفتوحة.",
+  "keep": "/c/ariston/dryer/f11/",
+  "members": [
+   {
+    "url": "/c/hotpoint/dryer/f11/",
+    "code": "f11",
+    "brand": "هوت بوينت"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "مفيش اتصال بين بوردة العرض وبوردة التحكم.",
+  "keep": "/c/ariston/dryer/f12/",
+  "members": [
+   {
+    "url": "/c/hotpoint/dryer/f12/",
+    "code": "f12",
+    "brand": "هوت بوينت"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "الثرمستور الخلفي مفتوح أو مقفول (قصر).",
+  "keep": "/c/ariston/dryer/f13/",
+  "members": [
+   {
+    "url": "/c/hotpoint/dryer/f13/",
+    "code": "f13",
+    "brand": "هوت بوينت"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "عنصر التسخين العلوي بايظ.",
+  "keep": "/c/ariston/dryer/f14/",
+  "members": [
+   {
+    "url": "/c/hotpoint/dryer/f14/",
+    "code": "f14",
+    "brand": "هوت بوينت"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "العنصر العلوي شغال وهو المفروض واقف (ريليه السخان الديناميكي ملتحم).",
+  "keep": "/c/ariston/dryer/f15/",
+  "members": [
+   {
+    "url": "/c/hotpoint/dryer/f15/",
+    "code": "f15",
+    "brand": "هوت بوينت"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "ريليه التحكم الرئيسي ملتحم ومقفول.",
+  "keep": "/c/ariston/dryer/f17/",
+  "members": [
+   {
+    "url": "/c/hotpoint/dryer/f17/",
+    "code": "f17",
+    "brand": "هوت بوينت"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "عطل عبور الصفر (Zero Crossing).",
+  "keep": "/c/ariston/oven/er50-ariston/",
+  "members": [
+   {
+    "url": "/c/whirlpool/oven/f18/",
+    "code": "f18",
+    "brand": "ويرلبول"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "طلمبة الصرف مش قادرة تشتغل.",
+  "keep": "/c/ariston/washing-machine/f11/",
+  "members": [
+   {
+    "url": "/c/indesit/washing-machine/f11/",
+    "code": "f11",
+    "brand": "إنديزيت"
+   }
+  ]
+ },
+ {
+  "app": "water-heater",
+  "meaning": "سخونة زيادة في ميّة السخان",
+  "keep": "/c/ariston/water-heater/e01/",
+  "members": [
+   {
+    "url": "/c/ariston/water-heater/e03/",
+    "code": "e03",
+    "brand": "أريستون"
+   }
+  ]
+ },
+ {
+  "app": "water-heater",
+  "meaning": "عطل في الأنود (في الموديلات اللي فيها أنود نشط)",
+  "keep": "/c/ariston/water-heater/e14/",
+  "members": [
+   {
+    "url": "/c/ariston/water-heater/e15/",
+    "code": "e15",
+    "brand": "أريستون"
+   }
+  ]
+ },
+ {
+  "app": "water-heater",
+  "meaning": "عطل داخلي في بوردة التحكم (اتصال NFC أو بيانات NFC).",
+  "keep": "/c/ariston/water-heater/er-61/",
+  "members": [
+   {
+    "url": "/c/ariston/water-heater/er-62/",
+    "code": "er-62",
+    "brand": "أريستون"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "خطأ قفل الباب",
+  "keep": "/c/asko/washing-machine/e2/",
+  "members": [
+   {
+    "url": "/c/ge-appliances/washing-machine/e60/",
+    "code": "e60",
+    "brand": "جي إي"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "مفيش تغذية راجعة من مروحة الوحدة الخارجية ١.",
+  "keep": "/c/blue-star/air-conditioner/bc/",
+  "members": [
+   {
+    "url": "/c/blue-star/air-conditioner/eb/",
+    "code": "eb",
+    "brand": "بلو ستار"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "حساس حرارة طرد الكومبريسور (TP/T5) مفتوح أو مقفول.",
+  "keep": "/c/bosch/air-conditioner/ec-54/",
+  "members": [
+   {
+    "url": "/c/bosch/air-conditioner/f3/",
+    "code": "f3",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "حساس حرارة كويل الكوندنسر (T3) مفتوح أو مقفول.",
+  "keep": "/c/bosch/air-conditioner/f2/",
+  "members": [
+   {
+    "url": "/c/bosch/air-conditioner/ec52/",
+    "code": "ec52",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "حماية من ارتفاع أو انخفاض جهد الكهربا.",
+  "keep": "/c/bosch/air-conditioner/p1/",
+  "members": [
+   {
+    "url": "/c/bosch/air-conditioner/pc-01/",
+    "code": "pc-01",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "حماية من انخفاض حرارة الجو الخارجي.",
+  "keep": "/c/bosch/air-conditioner/pc-0l/",
+  "members": [
+   {
+    "url": "/c/york/air-conditioner/p3/",
+    "code": "p3",
+    "brand": "يورك"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "نظام حماية المية (Water protection) اشتغل.",
+  "keep": "/c/bosch/dishwasher/e-30-00/",
+  "members": [
+   {
+    "url": "/c/bosch/dishwasher/e-31-00/",
+    "code": "e-31-00",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "نظام حماية التسريب اشتغل.",
+  "keep": "/c/bosch/dishwasher/e-30/",
+  "members": [
+   {
+    "url": "/c/bosch/dishwasher/e-31/",
+    "code": "e-31",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في دايرة موتور مضخة الحرارة على لوحة التحكم.",
+  "keep": "/c/bosch/dishwasher/e0100/",
+  "members": [
+   {
+    "url": "/c/thermador/dishwasher/e0100/",
+    "code": "e0100",
+    "brand": "ثيرمادور"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في ريليه البوردة الرئيسية.",
+  "keep": "/c/bosch/dishwasher/e02/",
+  "members": [
+   {
+    "url": "/c/bosch/dishwasher/e03/",
+    "code": "e03",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في السخان الداخلي للمضخة الحرارية.",
+  "keep": "/c/bosch/dishwasher/e09/",
+  "members": [
+   {
+    "url": "/c/bosch/dishwasher/e20/",
+    "code": "e20",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "مشكلة في تدفق المية للغسالة أو نظام الملء: المية ممكن تكون مش قادرة تدخل. مشكلة في دخول المية: المية مش قادرة تدخل. تعلّم التشخيص: كورسات خبير البيت — خطوات الفحص من الأول للآخر. غسالات الأطباق في ماركات تانية: Hobart · Electrolux · Samsung · Siemens · Whirlpool · Miele · Bsh · Lg المقالات · من نحن · اتصل بنا · سياسة الخصوصية · شروط الاستخدام · الكوكيز",
+  "keep": "/c/bosch/dishwasher/e16/",
+  "members": [
+   {
+    "url": "/c/bosch/dishwasher/e17/",
+    "code": "e17",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "مية مش داخلة كفاية: المستوى واطي أو المية مش بتتضخ صح.",
+  "keep": "/c/bosch/dishwasher/e200/",
+  "members": [
+   {
+    "url": "/c/thermador/dishwasher/e3200/",
+    "code": "e3200",
+    "brand": "ثيرمادور"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "ترسبات كلس في مضخة الحرارة.",
+  "keep": "/c/bosch/dishwasher/e2060/",
+  "members": [
+   {
+    "url": "/c/thermador/dishwasher/e2060/",
+    "code": "e2060",
+    "brand": "ثيرمادور"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "مروحة الزيوليت (Crystal Dry) بايظة.",
+  "keep": "/c/bosch/dishwasher/e2130/",
+  "members": [
+   {
+    "url": "/c/thermador/dishwasher/e2130/",
+    "code": "e2130",
+    "brand": "ثيرمادور"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في عدّاد التدفق أو في دخول المية.",
+  "keep": "/c/bosch/dishwasher/e3000/",
+  "members": [
+   {
+    "url": "/c/thermador/dishwasher/e3000/",
+    "code": "e3000",
+    "brand": "ثيرمادور"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "عطل في الإلكترونيات.",
+  "keep": "/c/bosch/dryer/e06/",
+  "members": [
+   {
+    "url": "/c/bosch/dryer/e36/",
+    "code": "e36",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "خطأ اتصال بين واجهة المستخدم وبوردة التحكم وقت التشغيل. عطل في الاتصال مع بوردة العرض.",
+  "keep": "/c/bosch/oven/e-005/",
+  "members": [
+   {
+    "url": "/c/bosch/oven/e005/",
+    "code": "e005",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "فشل اختبار الـROM في واجهة المستخدم، وكل عناصر التسخين بتتقفل. عطل في اختبار الـROM.",
+  "keep": "/c/bosch/oven/e-009/",
+  "members": [
+   {
+    "url": "/c/bosch/oven/e009/",
+    "code": "e009",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "خطأ في ذاكرة البيانات في واجهة المستخدم، والتسخين بيتقفل. عطل في ذاكرة البيانات.",
+  "keep": "/c/bosch/oven/e-010/",
+  "members": [
+   {
+    "url": "/c/bosch/oven/e010/",
+    "code": "e010",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "حرارة الإنفرتر (IGBT) عالية زيادة، والثرموستور قرأ أكتر من 75 مئوي.",
+  "keep": "/c/bosch/oven/e-136/",
+  "members": [
+   {
+    "url": "/c/siemens/oven/e-136/",
+    "code": "e-136",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "حرارة الإنفرتر (IGBT) عالية جدا، والثرموستور قرأ أكتر من 90 مئوي.",
+  "keep": "/c/bosch/oven/e-137/",
+  "members": [
+   {
+    "url": "/c/siemens/oven/e-137/",
+    "code": "e-137",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "عطل إنفرتر (H97).",
+  "keep": "/c/bosch/oven/e-141/",
+  "members": [
+   {
+    "url": "/c/siemens/oven/e-141/",
+    "code": "e-141",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "عطل إنفرتر (H98).",
+  "keep": "/c/bosch/oven/e-142/",
+  "members": [
+   {
+    "url": "/c/siemens/oven/e-142/",
+    "code": "e-142",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "عطل في نبضات الإنفرتر (H99).",
+  "keep": "/c/bosch/oven/e-143/",
+  "members": [
+   {
+    "url": "/c/siemens/oven/e-143/",
+    "code": "e-143",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "تركيبة بوردات غلط أو ترميز الموديل (variant) غلط.",
+  "keep": "/c/bosch/oven/e-300/",
+  "members": [
+   {
+    "url": "/c/siemens/oven/e-300/",
+    "code": "e-300",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "خطأ في ذاكرة البيانات في بوردة التحكم. عطل في ذاكرة البيانات.",
+  "keep": "/c/bosch/oven/e-310/",
+  "members": [
+   {
+    "url": "/c/bosch/oven/e310/",
+    "code": "e310",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "تركيبة بوردات غلط.",
+  "keep": "/c/bosch/oven/e-344/",
+  "members": [
+   {
+    "url": "/c/siemens/oven/e-344/",
+    "code": "e-344",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "فشل في الكتابة على الـEEPROM.",
+  "keep": "/c/bosch/oven/e-395/",
+  "members": [
+   {
+    "url": "/c/siemens/oven/e-395/",
+    "code": "e-395",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "فشل في القراية من الـEEPROM.",
+  "keep": "/c/bosch/oven/e-396/",
+  "members": [
+   {
+    "url": "/c/siemens/oven/e-396/",
+    "code": "e-396",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "عطل في مسبار حرارة القلب (مسبار اللحم): المسبار مفصول أو الكابل مقطوع أو المسبار أو موديوله تالف.",
+  "keep": "/c/bosch/oven/e-516/",
+  "members": [
+   {
+    "url": "/c/siemens/oven/e-516/",
+    "code": "e-516",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "حساس حرارة التجويف مفتوح.",
+  "keep": "/c/bosch/oven/e101/",
+  "members": [
+   {
+    "url": "/c/bosch/oven/e201/",
+    "code": "e201",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "حساس حرارة التجويف مقفول (قصر على الأرضي).",
+  "keep": "/c/bosch/oven/e104/",
+  "members": [
+   {
+    "url": "/c/bosch/oven/e204/",
+    "code": "e204",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "قفل باب التجويف مش بيقفل.",
+  "keep": "/c/bosch/oven/e106/",
+  "members": [
+   {
+    "url": "/c/bosch/oven/e206/",
+    "code": "e206",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "قفل باب التجويف مش بيفتح.",
+  "keep": "/c/bosch/oven/e107/",
+  "members": [
+   {
+    "url": "/c/bosch/oven/e207/",
+    "code": "e207",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "حساس مسبار اللحم قرأ حرارة أعلى من الحد المسموح.",
+  "keep": "/c/bosch/oven/e122/",
+  "members": [
+   {
+    "url": "/c/bosch/oven/e222/",
+    "code": "e222",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "حساس مسبار اللحم قرأ حرارة أقل من الحد المسموح.",
+  "keep": "/c/bosch/oven/e123/",
+  "members": [
+   {
+    "url": "/c/bosch/oven/e223/",
+    "code": "e223",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "عطل في مسبار الحرارة. حساس حرارة بوردة التحكم تالف.",
+  "keep": "/c/bosch/oven/e312/",
+  "members": [
+   {
+    "url": "/c/bosch/oven/e-312/",
+    "code": "e-312",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "زرار الإلغاء/الإطفاء (Cancel/Off) فيه عطل، والفرن بيقف.",
+  "keep": "/c/bosch/oven/e314/",
+  "members": [
+   {
+    "url": "/c/bosch/oven/e414/",
+    "code": "e414",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "وصلنا لحد الفصل الأوتوماتيكي (قاطع الأمان).",
+  "keep": "/c/bosch/oven/f8/",
+  "members": [
+   {
+    "url": "/c/siemens/oven/f8/",
+    "code": "f8",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "أعطال تانية غير محددة بالاسم.",
+  "keep": "/c/bosch/washing-machine/c1-c3/",
+  "members": [
+   {
+    "url": "/c/bosch/washing-machine/f1-f8/",
+    "code": "f1-f8",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "مشكلة في تصريف المية: الكود بيظهر لما الغسالة متقدرش تصرّف.",
+  "keep": "/c/bosch/washing-machine/e-30-80/",
+  "members": [
+   {
+    "url": "/c/bosch/washing-machine/e-30/",
+    "code": "e-30",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "المية وصلت لمستوى الطفح.",
+  "keep": "/c/bosch/washing-machine/e-31/",
+  "members": [
+   {
+    "url": "/c/gorenje/washing-machine/f24/",
+    "code": "f24",
+    "brand": "جورينيه"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "إنذار تسريب: مية في قاع الجهاز.",
+  "keep": "/c/bosch/washing-machine/e-35-10/",
+  "members": [
+   {
+    "url": "/c/bosch/washing-machine/e-35/",
+    "code": "e-35",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "مضخة التصريف مسدودة أو فتحة السحب في الكاوتشوك مسدودة.",
+  "keep": "/c/bosch/washing-machine/e-38-25-26/",
+  "members": [
+   {
+    "url": "/c/bosch/washing-machine/e-38/",
+    "code": "e-38",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "خطأ التسخين",
+  "keep": "/c/bosch/washing-machine/e02/",
+  "members": [
+   {
+    "url": "/c/miele/washing-machine/f20/",
+    "code": "f20",
+    "brand": "ميله"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "عطل تصريف: طلمبة التصريف مسدودة أو خرطوم/ماسورة التصريف مسدودة.",
+  "keep": "/c/bosch/washing-machine/e18/",
+  "members": [
+   {
+    "url": "/c/bosch/washing-machine/e-18/",
+    "code": "e-18",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "وقت التسخين عدّى الحد.",
+  "keep": "/c/bosch/washing-machine/e19/",
+  "members": [
+   {
+    "url": "/c/bosch/washing-machine/e-19/",
+    "code": "e-19",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "فلاتر وصلة المية أو خرطوم AquaStop مسدودة، أو ضغط المية واطي",
+  "keep": "/c/bosch/washing-machine/f17/",
+  "members": [
+   {
+    "url": "/c/bosch/washing-machine/f29/",
+    "code": "f29",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل داخلي في بوردة القدرة (وحدة الباور).",
+  "keep": "/c/bsh/dishwasher/e-01/",
+  "members": [
+   {
+    "url": "/c/siemens/dishwasher/e-01/",
+    "code": "e-01",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل داخلي في بوردة القدرة: تسريب أرضي في دايرة السخان.",
+  "keep": "/c/bsh/dishwasher/e-02/",
+  "members": [
+   {
+    "url": "/c/siemens/dishwasher/e-02/",
+    "code": "e-02",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "سخونة زيادة عند نقطة التوصيل الرئيسية.",
+  "keep": "/c/bsh/dishwasher/e-03/",
+  "members": [
+   {
+    "url": "/c/siemens/dishwasher/e-03/",
+    "code": "e-03",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "الجهاز شغال بس من غير تسخين.",
+  "keep": "/c/bsh/dishwasher/e-04/",
+  "members": [
+   {
+    "url": "/c/siemens/dishwasher/e-04/",
+    "code": "e-04",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل تسخين: نظام الزيوليث مش شغال.",
+  "keep": "/c/bsh/dishwasher/e-07/",
+  "members": [
+   {
+    "url": "/c/siemens/dishwasher/e-07/",
+    "code": "e-07",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل تسخين.",
+  "keep": "/c/bsh/dishwasher/e-09/",
+  "members": [
+   {
+    "url": "/c/siemens/dishwasher/e-09/",
+    "code": "e-09",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل تسخين: عنصر التسخين متكلّس.",
+  "keep": "/c/bsh/dishwasher/e-12/",
+  "members": [
+   {
+    "url": "/c/siemens/dishwasher/e-12/",
+    "code": "e-12",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل تعبئة: مية داخلة من غير ما بلف التعبئة يشتغل.",
+  "keep": "/c/bsh/dishwasher/e-16/",
+  "members": [
+   {
+    "url": "/c/siemens/dishwasher/e-16/",
+    "code": "e-16",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "معدل دخول المية عالي والبرنامج بيقف بالتصريف.",
+  "keep": "/c/bsh/dishwasher/e-17/",
+  "members": [
+   {
+    "url": "/c/siemens/dishwasher/e-17/",
+    "code": "e-17",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في نظام الجرعات (الديسبنزر) أو في بلف المبادل الحراري.",
+  "keep": "/c/bsh/dishwasher/e-19/",
+  "members": [
+   {
+    "url": "/c/siemens/dishwasher/e-19/",
+    "code": "e-19",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في طلمبة التدوير.",
+  "keep": "/c/bsh/dishwasher/e-20/",
+  "members": [
+   {
+    "url": "/c/siemens/dishwasher/e-20/",
+    "code": "e-20",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "طلمبة التدوير واقفة.",
+  "keep": "/c/bsh/dishwasher/e-21/",
+  "members": [
+   {
+    "url": "/c/siemens/dishwasher/e-21/",
+    "code": "e-21",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في طلمبة التصريف: مية فاضلة في الحوض.",
+  "keep": "/c/bsh/dishwasher/e-22/",
+  "members": [
+   {
+    "url": "/c/siemens/dishwasher/e-22/",
+    "code": "e-22",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في طلمبة التصريف: دايرة الطلمبة مفتوحة.",
+  "keep": "/c/bsh/dishwasher/e-23/",
+  "members": [
+   {
+    "url": "/c/siemens/dishwasher/e-23/",
+    "code": "e-23",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في طلمبة التصريف: الجهاز مش قادر يصرّف.",
+  "keep": "/c/bsh/dishwasher/e-24/",
+  "members": [
+   {
+    "url": "/c/siemens/dishwasher/e-24/",
+    "code": "e-24",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "طلمبة التصريف مسدودة.",
+  "keep": "/c/bsh/dishwasher/e-25/",
+  "members": [
+   {
+    "url": "/c/siemens/dishwasher/e-25/",
+    "code": "e-25",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "جهد كهربا عالي (أكتر من ٢٩٠ فولت) والجهاز بيفصل.",
+  "keep": "/c/bsh/dishwasher/e-30/",
+  "members": [
+   {
+    "url": "/c/siemens/dishwasher/e-30/",
+    "code": "e-30",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "حساس المية في سخان الزيوليث بيبلّغ عطل.",
+  "keep": "/c/bsh/dishwasher/e-31/",
+  "members": [
+   {
+    "url": "/c/siemens/dishwasher/e-31/",
+    "code": "e-31",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "كود عطل داخلي محجوز.",
+  "keep": "/c/bsh/dishwasher/e-32/",
+  "members": [
+   {
+    "url": "/c/siemens/dishwasher/e-32/",
+    "code": "e-32",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "سرعة مروحة الوحدة الداخلية خارج المدى الطبيعي.",
+  "keep": "/c/carrier/air-conditioner/e3/",
+  "members": [
+   {
+    "url": "/c/bosch/air-conditioner/eh-03/",
+    "code": "eh-03",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "سرعة مروحة الوحدة الخارجية خارج المدى الطبيعي.",
+  "keep": "/c/carrier/air-conditioner/f5/",
+  "members": [
+   {
+    "url": "/c/bosch/air-conditioner/ec-07/",
+    "code": "ec-07",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "حماية الضغط العالي",
+  "keep": "/c/carrier/air-conditioner/j5/",
+  "members": [
+   {
+    "url": "/c/haier/air-conditioner/f20/",
+    "code": "f20",
+    "brand": "هاير"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "عطل في حساس حرارة كويل الوحدة الخارجية.",
+  "keep": "/c/carrier/air-conditioner/p6/",
+  "members": [
+   {
+    "url": "/c/godrej/air-conditioner/f7/",
+    "code": "f7",
+    "brand": "جودريج"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "عطل في مفتاح الضغط العالي.",
+  "keep": "/c/daikin/air-conditioner/h3/",
+  "members": [
+   {
+    "url": "/c/daikin/air-conditioner/ce/",
+    "code": "ce",
+    "brand": "دايكن"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "عطل في ثرمستور ماسورة الطرد",
+  "keep": "/c/daikin/air-conditioner/j3/",
+  "members": [
+   {
+    "url": "/c/daikin/air-conditioner/ca/",
+    "code": "ca",
+    "brand": "دايكن"
+   }
+  ]
+ },
+ {
+  "app": "split-ac",
+  "meaning": "عطل في مفتاح الضغط العالي.",
+  "keep": "/c/daikin/split-ac/h3/",
+  "members": [
+   {
+    "url": "/c/daikin/split-ac/ce/",
+    "code": "ce",
+    "brand": "دايكن"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "المية مش بتصرّف.",
+  "keep": "/c/elba/washing-machine/e2/",
+  "members": [
+   {
+    "url": "/c/hitachi/washing-machine/c2/",
+    "code": "c2",
+    "brand": "هيتاشي"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "الغسالة مش قادرة تصرّف المية.",
+  "keep": "/c/electrolux/dishwasher/f2/",
+  "members": [
+   {
+    "url": "/c/tornado/dishwasher/f2/",
+    "code": "f2",
+    "brand": "تورنيدو"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "مية بتدخل الغسالة باستمرار.",
+  "keep": "/c/electrolux/dishwasher/f3/",
+  "members": [
+   {
+    "url": "/c/bosch/dishwasher/e-34-00/",
+    "code": "e-34-00",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في مضخة الغسيل أو مضخة الصرف.",
+  "keep": "/c/electrolux/dishwasher/i51-i59/",
+  "members": [
+   {
+    "url": "/c/electrolux/dishwasher/i5a-i5f/",
+    "code": "i5a-i5f",
+    "brand": "إلكترولوكس"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "جهد الكهربا عالي زيادة.",
+  "keep": "/c/electrolux/dryer/eh2/",
+  "members": [
+   {
+    "url": "/c/frigidaire/dryer/ea2/",
+    "code": "ea2",
+    "brand": "فريدجيدير"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "جهد الكهربا واطي زيادة.",
+  "keep": "/c/electrolux/dryer/eh3/",
+  "members": [
+   {
+    "url": "/c/frigidaire/dryer/ea3/",
+    "code": "ea3",
+    "brand": "فريدجيدير"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "إنذار أمان في بوردة الإنفرتر.",
+  "keep": "/c/electrolux/dryer/ex55/",
+  "members": [
+   {
+    "url": "/c/electrolux/dryer/e55/",
+    "code": "e55",
+    "brand": "إلكترولوكس"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "بروتوكول بوردة الإنفرتر مش متوافق.",
+  "keep": "/c/electrolux/dryer/ex98/",
+  "members": [
+   {
+    "url": "/c/electrolux/dryer/e98/",
+    "code": "e98",
+    "brand": "إلكترولوكس"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "عطل داخلي في الإلكترونيات.",
+  "keep": "/c/electrolux/oven/f13/",
+  "members": [
+   {
+    "url": "/c/electrolux/oven/f15/",
+    "code": "f15",
+    "brand": "إلكترولوكس"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "حساس حرارة الفرن (PT500) خارج المدى (تحذير).",
+  "keep": "/c/electrolux/oven/f191/",
+  "members": [
+   {
+    "url": "/c/electrolux/oven/f194/",
+    "code": "f194",
+    "brand": "إلكترولوكس"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "عطل سوفت وير.",
+  "keep": "/c/electrolux/oven/f3/",
+  "members": [
+   {
+    "url": "/c/electrolux/oven/f14/",
+    "code": "f14",
+    "brand": "إلكترولوكس"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "حساس الحرارة الإلكتروني خارج المدى.",
+  "keep": "/c/electrolux/oven/f406/",
+  "members": [
+   {
+    "url": "/c/electrolux/oven/f106/",
+    "code": "f106",
+    "brand": "إلكترولوكس"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "مفيش اتصال بين بوردة القدرة وواجهة المستخدم.",
+  "keep": "/c/electrolux/oven/f908/",
+  "members": [
+   {
+    "url": "/c/electrolux/oven/f408/",
+    "code": "f408",
+    "brand": "إلكترولوكس"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "إنذار حرارة في إلكترونيات القدرة (بيتحول لـ F6).",
+  "keep": "/c/electrolux/oven/f95/",
+  "members": [
+   {
+    "url": "/c/electrolux/oven/f96/",
+    "code": "f96",
+    "brand": "إلكترولوكس"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "مفيش إشارة من مولد سرعة الموتور (التاكو).",
+  "keep": "/c/electrolux/washing-machine/e52/",
+  "members": [
+   {
+    "url": "/c/zanussi/washing-machine/e52/",
+    "code": "e52",
+    "brand": "زانوسي"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "خطأ في وضع إعادة ضبط مفتاح البرامج.",
+  "keep": "/c/electrolux/washing-machine/e82/",
+  "members": [
+   {
+    "url": "/c/zanussi/washing-machine/e82/",
+    "code": "e82",
+    "brand": "زانوسي"
+   }
+  ]
+ },
+ {
+  "app": "دراير",
+  "meaning": "جهد الكهربا عالي زيادة.",
+  "keep": "/c/electrolux/دراير/eh2/",
+  "members": [
+   {
+    "url": "/c/frigidaire/دراير/ea2/",
+    "code": "ea2",
+    "brand": "فريدجيدير"
+   }
+  ]
+ },
+ {
+  "app": "دراير",
+  "meaning": "جهد الكهربا واطي زيادة.",
+  "keep": "/c/electrolux/دراير/eh3/",
+  "members": [
+   {
+    "url": "/c/frigidaire/دراير/ea3/",
+    "code": "ea3",
+    "brand": "فريدجيدير"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "فلتر المضخة مسدود",
+  "keep": "/c/fisher-paykel/washing-machine/clr-fltr/",
+  "members": [
+   {
+    "url": "/c/beko/washing-machine/e5/",
+    "code": "e5",
+    "brand": "بيكو"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "خطأ الموتور أو وحدة التحكم فيه",
+  "keep": "/c/fisher-paykel/washing-machine/e7/",
+  "members": [
+   {
+    "url": "/c/asko/washing-machine/e12/",
+    "code": "e12",
+    "brand": "أسكو"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "تلف شيب الذاكرة (EEPROM) في الوحدة الداخلية",
+  "keep": "/c/fresh/air-conditioner/eh00/",
+  "members": [
+   {
+    "url": "/c/fresh/air-conditioner/eh0a/",
+    "code": "eh0a",
+    "brand": "فريش"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "عطل في حساس المبخر.",
+  "keep": "/c/fresh/air-conditioner/f2/",
+  "members": [
+   {
+    "url": "/c/unionaire/air-conditioner/e2/",
+    "code": "e2",
+    "brand": "يونيون اير"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "الباب مفتوح.",
+  "keep": "/c/frigidaire/dishwasher/cl/",
+  "members": [
+   {
+    "url": "/c/frigidaire/dishwasher/cd/",
+    "code": "cd",
+    "brand": "فريدجيدير"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "حرارة الطرد عالية بشكل خطر.",
+  "keep": "/c/fujitsu/air-conditioner/a1/",
+  "members": [
+   {
+    "url": "/c/o-general/air-conditioner/a1/",
+    "code": "a1",
+    "brand": "O جنرال"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "ضغط واطي — الفريون مش كافي للتشغيل الآمن.",
+  "keep": "/c/fujitsu/air-conditioner/a5/",
+  "members": [
+   {
+    "url": "/c/o-general/air-conditioner/a5/",
+    "code": "a5",
+    "brand": "O جنرال"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "حرارة الفرن عدّت الحد المسموح من غير سبب معروف",
+  "keep": "/c/ge-appliances/oven/f2/",
+  "members": [
+   {
+    "url": "/c/ge-appliances/oven/f20/",
+    "code": "f20",
+    "brand": "جي إي"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "حساس حرارة الفرن محتاج تغيير",
+  "keep": "/c/ge-appliances/oven/f3/",
+  "members": [
+   {
+    "url": "/c/ge-appliances/oven/f4/",
+    "code": "f4",
+    "brand": "جي إي"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "لوحة التحكم الإلكترونية محتاجة تغيير",
+  "keep": "/c/ge-appliances/oven/f5/",
+  "members": [
+   {
+    "url": "/c/ge-appliances/oven/f8/",
+    "code": "f8",
+    "brand": "جي إي"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "راجع مفتاح الحرارة والضغط (T&amp;P) بتاع المية السخنة وتوصيلاته.",
+  "keep": "/c/ge-appliances/refrigerator/0509/",
+  "members": [
+   {
+    "url": "/c/ge-appliances/refrigerator/0510/",
+    "code": "0510",
+    "brand": "جي إي"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "عطل هاردوير في بوردة الباب.",
+  "keep": "/c/ge-appliances/refrigerator/0515/",
+  "members": [
+   {
+    "url": "/c/ge-appliances/refrigerator/0517/",
+    "code": "0517",
+    "brand": "جي إي"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "تصريف بطيء",
+  "keep": "/c/ge-appliances/washing-machine/e21/",
+  "members": [
+   {
+    "url": "/c/kenmore/washing-machine/oe/",
+    "code": "oe",
+    "brand": "Kenmore"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "مشكلة في دخول المية أثناء الغسيل.",
+  "keep": "/c/godrej/washing-machine/e10/",
+  "members": [
+   {
+    "url": "/c/lloyd/washing-machine/e10/",
+    "code": "e10",
+    "brand": "لويد"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "التصريف واخد وقت أطول من اللازم.",
+  "keep": "/c/godrej/washing-machine/e21/",
+  "members": [
+   {
+    "url": "/c/lloyd/washing-machine/e21/",
+    "code": "e21",
+    "brand": "لويد"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "الباب مش مقفول كويس.",
+  "keep": "/c/godrej/washing-machine/e30/",
+  "members": [
+   {
+    "url": "/c/lloyd/washing-machine/e30/",
+    "code": "e30",
+    "brand": "لويد"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "حساس الحرارة (NTC) بايظ.",
+  "keep": "/c/godrej/washing-machine/f4/",
+  "members": [
+   {
+    "url": "/c/candy/washing-machine/e05/",
+    "code": "e05",
+    "brand": "كاندي"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "خطأ اتصال.",
+  "keep": "/c/gorenje/dryer/e02/",
+  "members": [
+   {
+    "url": "/c/frigidaire/dryer/e91/",
+    "code": "e91",
+    "brand": "فريدجيدير"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "حماية PFC.",
+  "keep": "/c/gree/air-conditioner/hc/",
+  "members": [
+   {
+    "url": "/c/hisense/air-conditioner/17/",
+    "code": "17",
+    "brand": "هايسنس"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "حماية من زيادة التيار.",
+  "keep": "/c/gree/air-conditioner/p5/",
+  "members": [
+   {
+    "url": "/c/kelvinator/air-conditioner/e5/",
+    "code": "e5",
+    "brand": "كلفيناتور"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "عطل في ذاكرة EEPROM للوحدة الخارجية. عطل EEPROM",
+  "keep": "/c/haier/air-conditioner/f12/",
+  "members": [
+   {
+    "url": "/c/pel/air-conditioner/f9/",
+    "code": "f9",
+    "brand": "بي إل"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "عطل في حساس حرارة السحب. عطل حساس حرارة السحب",
+  "keep": "/c/haier/air-conditioner/f7/",
+  "members": [
+   {
+    "url": "/c/godrej/air-conditioner/f6/",
+    "code": "f6",
+    "brand": "جودريج"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "عطل في حساس NTC.",
+  "keep": "/c/haier/dryer/f33/",
+  "members": [
+   {
+    "url": "/c/haier/dryer/f34/",
+    "code": "f34",
+    "brand": "هاير"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "حساس بايظ أو قرايته خارج المدى.",
+  "keep": "/c/haier/refrigerator/f8/",
+  "members": [
+   {
+    "url": "/c/haier/refrigerator/f9/",
+    "code": "f9",
+    "brand": "هاير"
+   }
+  ]
+ },
+ {
+  "app": "دراير",
+  "meaning": "عطل في حساس NTC.",
+  "keep": "/c/haier/دراير/f33/",
+  "members": [
+   {
+    "url": "/c/haier/دراير/f34/",
+    "code": "f34",
+    "brand": "هاير"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "عطل في حساس حرارة كويل الوحدة الداخلية. عطل حساس حرارة كويل الوحدة الداخلية",
+  "keep": "/c/hisense/air-conditioner/34/",
+  "members": [
+   {
+    "url": "/c/fujitsu/air-conditioner/42/",
+    "code": "42",
+    "brand": "فوجيتسو"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "عطل في ذاكرة الوحدة الداخلية (EEPROM). عطل EEPROM الوحدة الداخلية",
+  "keep": "/c/hisense/air-conditioner/38/",
+  "members": [
+   {
+    "url": "/c/york/air-conditioner/e0/",
+    "code": "e0",
+    "brand": "يورك"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "حسّاس الحرارة بايظ.",
+  "keep": "/c/hisense/dishwasher/e4/",
+  "members": [
+   {
+    "url": "/c/hisense/dishwasher/1-10/",
+    "code": "1-10",
+    "brand": "هايسنس"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "إنذار حرارة عالية في الفريزر.",
+  "keep": "/c/hisense/refrigerator/h2/",
+  "members": [
+   {
+    "url": "/c/midea/refrigerator/e9/",
+    "code": "e9",
+    "brand": "ميديا"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "خطأ تصريف: الجهاز لم يُفرّغ الماء في الوقت المتوقع",
+  "keep": "/c/hisense/washing-machine/e3/",
+  "members": [
+   {
+    "url": "/c/hitachi/washing-machine/e3/",
+    "code": "e3",
+    "brand": "هيتاشي"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في حساس حرارة البويلر (QTM1).",
+  "keep": "/c/hobart/dishwasher/002/",
+  "members": [
+   {
+    "url": "/c/hobart/dishwasher/001/",
+    "code": "001",
+    "brand": "Hobart"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "حرارة الشطف مش واصلة للدرجة المطلوبة.",
+  "keep": "/c/hobart/dishwasher/004/",
+  "members": [
+   {
+    "url": "/c/hobart/dishwasher/166/",
+    "code": "166",
+    "brand": "Hobart"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في حساس حرارة حوض الغسيل (QTM2).",
+  "keep": "/c/hobart/dishwasher/007/",
+  "members": [
+   {
+    "url": "/c/hobart/dishwasher/006/",
+    "code": "006",
+    "brand": "Hobart"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في حساس ضغط البويلر (PRS1).",
+  "keep": "/c/hobart/dishwasher/014/",
+  "members": [
+   {
+    "url": "/c/hobart/dishwasher/015/",
+    "code": "015",
+    "brand": "Hobart"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في حساس ضغط حوض الغسيل (PRS2).",
+  "keep": "/c/hobart/dishwasher/016/",
+  "members": [
+   {
+    "url": "/c/hobart/dishwasher/017/",
+    "code": "017",
+    "brand": "Hobart"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "وقت سحب المية للحوض عدّى الحد — اتأكد إن ذراع التصريف مقفول ومصدر المية شغال.",
+  "keep": "/c/hobart/dishwasher/023/",
+  "members": [
+   {
+    "url": "/c/hobart/dishwasher/020/",
+    "code": "020",
+    "brand": "Hobart"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في حساس حرارة الشطف النهائي (QTM3).",
+  "keep": "/c/hobart/dishwasher/081/",
+  "members": [
+   {
+    "url": "/c/hobart/dishwasher/082/",
+    "code": "082",
+    "brand": "Hobart"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في حساس ضغط حوض الشطف (PRS3).",
+  "keep": "/c/hobart/dishwasher/094/",
+  "members": [
+   {
+    "url": "/c/hobart/dishwasher/095/",
+    "code": "095",
+    "brand": "Hobart"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في حساس حرارة حوض الشطف (QTM4).",
+  "keep": "/c/hobart/dishwasher/100/",
+  "members": [
+   {
+    "url": "/c/hobart/dishwasher/101/",
+    "code": "101",
+    "brand": "Hobart"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في حساس حرارة نظام تبريد مية التصريف (DWT / QTM5).",
+  "keep": "/c/hobart/dishwasher/102/",
+  "members": [
+   {
+    "url": "/c/hobart/dishwasher/103/",
+    "code": "103",
+    "brand": "Hobart"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في حساس ضغط حوض الغسيل الأولي (PRS4).",
+  "keep": "/c/hobart/dishwasher/116/",
+  "members": [
+   {
+    "url": "/c/hobart/dishwasher/117/",
+    "code": "117",
+    "brand": "Hobart"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "حرارة حوض الغسيل مش واصلة للدرجة المطلوبة.",
+  "keep": "/c/hobart/dishwasher/160/",
+  "members": [
+   {
+    "url": "/c/hobart/dishwasher/163/",
+    "code": "163",
+    "brand": "Hobart"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "حرارة حوض الشطف مش واصلة للدرجة المطلوبة.",
+  "keep": "/c/hobart/dishwasher/170/",
+  "members": [
+   {
+    "url": "/c/hobart/dishwasher/169/",
+    "code": "169",
+    "brand": "Hobart"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "تنبيه مية قذرة — غيّر مية الغسيل.",
+  "keep": "/c/hobart/dishwasher/183/",
+  "members": [
+   {
+    "url": "/c/hobart/dishwasher/184/",
+    "code": "184",
+    "brand": "Hobart"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "تيار الموتور غير طبيعي.",
+  "keep": "/c/hoover/washing-machine/e21/",
+  "members": [
+   {
+    "url": "/c/candy/washing-machine/e21/",
+    "code": "e21",
+    "brand": "كاندي"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "طوفان: نظام الحماية من التسريب اشتغل.",
+  "keep": "/c/hotpoint/dishwasher/f01/",
+  "members": [
+   {
+    "url": "/c/indesit/dishwasher/f01/",
+    "code": "f01",
+    "brand": "إنديزيت"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في صمام ملء المية.",
+  "keep": "/c/hotpoint/dishwasher/f02/",
+  "members": [
+   {
+    "url": "/c/indesit/dishwasher/f02/",
+    "code": "f02",
+    "brand": "إنديزيت"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "فشل أو مهلة في تصريف المية.",
+  "keep": "/c/hotpoint/dishwasher/f03/",
+  "members": [
+   {
+    "url": "/c/indesit/dishwasher/f03/",
+    "code": "f03",
+    "brand": "إنديزيت"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في الترموستات.",
+  "keep": "/c/hotpoint/dishwasher/f04/",
+  "members": [
+   {
+    "url": "/c/indesit/dishwasher/f04/",
+    "code": "f04",
+    "brand": "إنديزيت"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "مهلة في ملء المية (Water fill timeout).",
+  "keep": "/c/hotpoint/dishwasher/f06/",
+  "members": [
+   {
+    "url": "/c/indesit/dishwasher/f06/",
+    "code": "f06",
+    "brand": "إنديزيت"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "تلف في تربينة قياس المية (Water turbine).",
+  "keep": "/c/hotpoint/dishwasher/f07/",
+  "members": [
+   {
+    "url": "/c/indesit/dishwasher/f07/",
+    "code": "f07",
+    "brand": "إنديزيت"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "مهلة في الوصول لدرجة الحرارة (Temperature timeout).",
+  "keep": "/c/hotpoint/dishwasher/f08/",
+  "members": [
+   {
+    "url": "/c/indesit/dishwasher/f08/",
+    "code": "f08",
+    "brand": "إنديزيت"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "خطأ في السوفتوير.",
+  "keep": "/c/hotpoint/dishwasher/f09/",
+  "members": [
+   {
+    "url": "/c/indesit/dishwasher/f09/",
+    "code": "f09",
+    "brand": "إنديزيت"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في عنصر التسخين.",
+  "keep": "/c/hotpoint/dishwasher/f10/",
+  "members": [
+   {
+    "url": "/c/indesit/dishwasher/f10/",
+    "code": "f10",
+    "brand": "إنديزيت"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في طلمبة الغسيل.",
+  "keep": "/c/hotpoint/dishwasher/f11/",
+  "members": [
+   {
+    "url": "/c/indesit/dishwasher/f11/",
+    "code": "f11",
+    "brand": "إنديزيت"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "خطأ في الاتصال بين اللوحة الرئيسية والشاشة.",
+  "keep": "/c/hotpoint/dishwasher/f12/",
+  "members": [
+   {
+    "url": "/c/indesit/dishwasher/f12/",
+    "code": "f12",
+    "brand": "إنديزيت"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في اللوحة الرئيسية.",
+  "keep": "/c/hotpoint/dishwasher/f13/",
+  "members": [
+   {
+    "url": "/c/indesit/dishwasher/f13/",
+    "code": "f13",
+    "brand": "إنديزيت"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في الحسّاس الافتراضي (Virtual sensor).",
+  "keep": "/c/hotpoint/dishwasher/f15/",
+  "members": [
+   {
+    "url": "/c/indesit/dishwasher/f15/",
+    "code": "f15",
+    "brand": "إنديزيت"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "الموتور شغال وهو المفروض يكون واقف (ترياك الموتور في قصر أو ريليه الموتور ملتحم).",
+  "keep": "/c/hotpoint/dryer/f01/",
+  "members": [
+   {
+    "url": "/c/ariston/dryer/f01/",
+    "code": "f01",
+    "brand": "أريستون"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "فولت الداخل عالي أو واطي في موديلات التحميل العلوي المعيّنة.",
+  "keep": "/c/ifb/washing-machine/ach/",
+  "members": [
+   {
+    "url": "/c/ifb/washing-machine/acl/",
+    "code": "acl",
+    "brand": "آي إف بي"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "الباب عالق أو مقفول في موديلات التحميل الأمامي المعيّنة.",
+  "keep": "/c/ifb/washing-machine/dler/",
+  "members": [
+   {
+    "url": "/c/ifb/washing-machine/dl-er/",
+    "code": "dl-er",
+    "brand": "آي إف بي"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "الباب أو الغطا مش مقفول صح.",
+  "keep": "/c/ifb/washing-machine/door/",
+  "members": [
+   {
+    "url": "/c/ifb/washing-machine/dor/",
+    "code": "dor",
+    "brand": "آي إف بي"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "فولت الداخل عالي أو واطي في موديلات التحميل الأمامي المعيّنة.",
+  "keep": "/c/ifb/washing-machine/h260/",
+  "members": [
+   {
+    "url": "/c/ifb/washing-machine/l175/",
+    "code": "l175",
+    "brand": "آي إف بي"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "الحمل غير متوازن.",
+  "keep": "/c/ifb/washing-machine/unbl/",
+  "members": [
+   {
+    "url": "/c/hitachi/washing-machine/c4/",
+    "code": "c4",
+    "brand": "هيتاشي"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "حماية من السخونة الزيادة.",
+  "keep": "/c/kelvinator/air-conditioner/f6/",
+  "members": [
+   {
+    "url": "/c/kelvinator/air-conditioner/ho/",
+    "code": "ho",
+    "brand": "كلفيناتور"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "عطل في صمام الأربع اتجاهات.",
+  "keep": "/c/kelvinator/air-conditioner/u7/",
+  "members": [
+   {
+    "url": "/c/o-general/air-conditioner/99/",
+    "code": "99",
+    "brand": "O جنرال"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "عطل في حساس الحرارة.",
+  "keep": "/c/kiriazi/washing-machine/ee/",
+  "members": [
+   {
+    "url": "/c/lloyd/washing-machine/f8/",
+    "code": "f8",
+    "brand": "لويد"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "عطل في سخان الغسالة.",
+  "keep": "/c/kiriazi/washing-machine/ef/",
+  "members": [
+   {
+    "url": "/c/sharp/washing-machine/e16/",
+    "code": "e16",
+    "brand": "شارب"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في موتور الغسيل.",
+  "keep": "/c/kitchenaid/dishwasher/f7e2/",
+  "members": [
+   {
+    "url": "/c/maytag/dishwasher/f7e2/",
+    "code": "f7e2",
+    "brand": "مايتاج"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "تصريف طويل: الغسالة مش بتصرّف.",
+  "keep": "/c/kitchenaid/dishwasher/f9e1/",
+  "members": [
+   {
+    "url": "/c/maytag/dishwasher/f9e1/",
+    "code": "f9e1",
+    "brand": "مايتاج"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "مشكلة تصريف: المية المتكوّنة جوه الوحدة الداخلية مش بتصرّف، أو تنك التكاثف مليان.",
+  "keep": "/c/lg/air-conditioner/ch04/",
+  "members": [
+   {
+    "url": "/c/lg/air-conditioner/fl/",
+    "code": "fl",
+    "brand": "إل جي"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "مشكلة في مروحة الوحدة الداخلية.",
+  "keep": "/c/lg/air-conditioner/ch10/",
+  "members": [
+   {
+    "url": "/c/lg/air-conditioner/e6/",
+    "code": "e6",
+    "brand": "إل جي"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "الفريون قليل: تحذير بيحمي الجهاز من التلف.",
+  "keep": "/c/lg/air-conditioner/ch38/",
+  "members": [
+   {
+    "url": "/c/lg/air-conditioner/f4/",
+    "code": "f4",
+    "brand": "إل جي"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "مشكلة في مروحة الوحدة الخارجية.",
+  "keep": "/c/lg/air-conditioner/ch67/",
+  "members": [
+   {
+    "url": "/c/lg/air-conditioner/ef/",
+    "code": "ef",
+    "brand": "إل جي"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "أكواد بتظهر عادة في مرحلة التشغيل التجريبي لمنع تلف الجهاز، وفي بعض الموديلات بتظهر F4.",
+  "keep": "/c/lg/air-conditioner/ch90/",
+  "members": [
+   {
+    "url": "/c/lg/air-conditioner/ch91/",
+    "code": "ch91",
+    "brand": "إل جي"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "خزان المية مليان أو خرطوم الطرد متني فالمية مش بتتصرف",
+  "keep": "/c/lg/dryer/drn/",
+  "members": [
+   {
+    "url": "/c/lg/dryer/oe/",
+    "code": "oe",
+    "brand": "إل جي"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "عطل في دايرة الإذابة — نفس كود dH (الحرارة اللي بيقراها حساس الإذابة مش بتعلى ٥ درجات في أول ٨٠ دقيقة)",
+  "keep": "/c/lg/refrigerator/dhf/",
+  "members": [
+   {
+    "url": "/c/lg/refrigerator/fdh/",
+    "code": "fdh",
+    "brand": "إل جي"
+   }
+  ]
+ },
+ {
+  "app": "split-ac",
+  "meaning": "مشكلة تصريف: المية المتكوّنة جوه الوحدة الداخلية مش بتصرّف، أو تنك التكاثف مليان.",
+  "keep": "/c/lg/split-ac/ch04/",
+  "members": [
+   {
+    "url": "/c/lg/split-ac/fl/",
+    "code": "fl",
+    "brand": "إل جي"
+   }
+  ]
+ },
+ {
+  "app": "split-ac",
+  "meaning": "مشكلة في مروحة الوحدة الداخلية.",
+  "keep": "/c/lg/split-ac/ch10/",
+  "members": [
+   {
+    "url": "/c/lg/split-ac/e6/",
+    "code": "e6",
+    "brand": "إل جي"
+   }
+  ]
+ },
+ {
+  "app": "split-ac",
+  "meaning": "الفريون قليل: تحذير بيحمي الجهاز من التلف.",
+  "keep": "/c/lg/split-ac/ch38/",
+  "members": [
+   {
+    "url": "/c/lg/split-ac/f4/",
+    "code": "f4",
+    "brand": "إل جي"
+   }
+  ]
+ },
+ {
+  "app": "split-ac",
+  "meaning": "مشكلة في مروحة الوحدة الخارجية.",
+  "keep": "/c/lg/split-ac/ch67/",
+  "members": [
+   {
+    "url": "/c/lg/split-ac/ef/",
+    "code": "ef",
+    "brand": "إل جي"
+   }
+  ]
+ },
+ {
+  "app": "split-ac",
+  "meaning": "أكواد بتظهر عادة في مرحلة التشغيل التجريبي لمنع تلف الجهاز، وفي بعض الموديلات بتظهر F4.",
+  "keep": "/c/lg/split-ac/ch90/",
+  "members": [
+   {
+    "url": "/c/lg/split-ac/ch91/",
+    "code": "ch91",
+    "brand": "إل جي"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "الغسالة مش قادرة تقفل بابها. نفس العطل بيظهر على شاشة إل جي بالرموز: DE / E01 / E30.",
+  "keep": "/c/lg/washing-machine/e01/",
+  "members": [
+   {
+    "url": "/c/lg/washing-machine/e30/",
+    "code": "e30",
+    "brand": "إل جي"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "مية السحب مش كفاية. نفس العطل بيظهر على شاشة إل جي بالرموز: IE / E02 / E10.",
+  "keep": "/c/lg/washing-machine/e02/",
+  "members": [
+   {
+    "url": "/c/lg/washing-machine/e10/",
+    "code": "e10",
+    "brand": "إل جي"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "الغسالة مش قادرة تصرّف المية. نفس العطل بيظهر على شاشة إل جي بالرموز: OE / E03 / E21.",
+  "keep": "/c/lg/washing-machine/e03/",
+  "members": [
+   {
+    "url": "/c/lg/washing-machine/e21/",
+    "code": "e21",
+    "brand": "إل جي"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "طفح: ميّة أكتر من اللازم جوه الغسالة. نفس العطل بيظهر على شاشة إل جي بالرموز: FE / E04 / E12.",
+  "keep": "/c/lg/washing-machine/e04/",
+  "members": [
+   {
+    "url": "/c/lg/washing-machine/e12/",
+    "code": "e12",
+    "brand": "إل جي"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "عطل في نظام الجرعة الأوتوماتيك (Easy Dispense).",
+  "keep": "/c/lg/washing-machine/ed/",
+  "members": [
+   {
+    "url": "/c/lg/washing-machine/op/",
+    "code": "op",
+    "brand": "إل جي"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "رغوة زائدة",
+  "keep": "/c/lg/washing-machine/sud/",
+  "members": [
+   {
+    "url": "/c/electrolux/washing-machine/su-ds/",
+    "code": "su-ds",
+    "brand": "إلكترولوكس"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "عطل في إلكترونيات التحكم.",
+  "keep": "/c/liebherr/refrigerator/ee/",
+  "members": [
+   {
+    "url": "/c/liebherr/refrigerator/ef/",
+    "code": "ef",
+    "brand": "ليبهر"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "الغطاء مفتوح (غسالة محمولة)",
+  "keep": "/c/magic-chef/washing-machine/e2/",
+  "members": [
+   {
+    "url": "/c/haier/washing-machine/do/",
+    "code": "do",
+    "brand": "هاير"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في واجهة المستخدم أو لوحة التحكم.",
+  "keep": "/c/maytag/dishwasher/f6e1/",
+  "members": [
+   {
+    "url": "/c/kitchenaid/dishwasher/f6e1/",
+    "code": "f6e1",
+    "brand": "كيتشن إيد"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "مية في صينية التسريب (Drip tray).",
+  "keep": "/c/maytag/dishwasher/f8e4/",
+  "members": [
+   {
+    "url": "/c/kitchenaid/dishwasher/f8e4/",
+    "code": "f8e4",
+    "brand": "كيتشن إيد"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "مفيش اتصال بين ACU وواجهة الاستخدام HMI.",
+  "keep": "/c/maytag/dryer/f6e1/",
+  "members": [
+   {
+    "url": "/c/maytag/dryer/f6e2/",
+    "code": "f6e2",
+    "brand": "مايتاج"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "وحدة الواي فاي مش بترد.",
+  "keep": "/c/maytag/dryer/fce1/",
+  "members": [
+   {
+    "url": "/c/whirlpool/dryer/fce1/",
+    "code": "fce1",
+    "brand": "ويرلبول"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "عطل في باراميتر EEPROM للوحدة الداخلية.",
+  "keep": "/c/midea/air-conditioner/eh-00/",
+  "members": [
+   {
+    "url": "/c/midea/air-conditioner/eh-0a/",
+    "code": "eh-0a",
+    "brand": "ميديا"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "سرعة المروحة شغالة بره النطاق الطبيعي (داخلية EH 03، خارجية EC 07).",
+  "keep": "/c/midea/air-conditioner/eh-03/",
+  "members": [
+   {
+    "url": "/c/midea/air-conditioner/ec-07/",
+    "code": "ec-07",
+    "brand": "ميديا"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "كشف تسريب فريون.",
+  "keep": "/c/midea/air-conditioner/el-0c/",
+  "members": [
+   {
+    "url": "/c/carrier/air-conditioner/ec/",
+    "code": "ec",
+    "brand": "كارير"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "حماية من انخفاض حرارة الجو",
+  "keep": "/c/midea/air-conditioner/pc0l/",
+  "members": [
+   {
+    "url": "/c/carrier/air-conditioner/p3/",
+    "code": "p3",
+    "brand": "كارير"
+   }
+  ]
+ },
+ {
+  "app": "microwave",
+  "meaning": "عطل في سويتش/إنترلوك الباب.",
+  "keep": "/c/midea/microwave/e1/",
+  "members": [
+   {
+    "url": "/c/daewoo/microwave/e1/",
+    "code": "e1",
+    "brand": "دايو"
+   }
+  ]
+ },
+ {
+  "app": "microwave",
+  "meaning": "عطل في لوحة الأزرار/اللمس.",
+  "keep": "/c/midea/microwave/e6/",
+  "members": [
+   {
+    "url": "/c/daewoo/microwave/e7/",
+    "code": "e7",
+    "brand": "دايو"
+   }
+  ]
+ },
+ {
+  "app": "split-ac",
+  "meaning": "عطل في باراميتر EEPROM للوحدة الداخلية.",
+  "keep": "/c/midea/split-ac/eh-00/",
+  "members": [
+   {
+    "url": "/c/midea/split-ac/eh-0a/",
+    "code": "eh-0a",
+    "brand": "ميديا"
+   }
+  ]
+ },
+ {
+  "app": "split-ac",
+  "meaning": "سرعة المروحة شغالة بره النطاق الطبيعي (داخلية EH 03، خارجية EC 07).",
+  "keep": "/c/midea/split-ac/eh-03/",
+  "members": [
+   {
+    "url": "/c/midea/split-ac/ec-07/",
+    "code": "ec-07",
+    "brand": "ميديا"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "مياه الدخول أسخن من المسموح للجهاز.",
+  "keep": "/c/neff/dishwasher/e13/",
+  "members": [
+   {
+    "url": "/c/siemens/dishwasher/e13/",
+    "code": "e13",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "المياه داخلة بسرعة زيادة أو منسوب المياه عالي.",
+  "keep": "/c/neff/dishwasher/e17/",
+  "members": [
+   {
+    "url": "/c/siemens/dishwasher/e17/",
+    "code": "e17",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "طلمبة الطرد محبوسة أو غطاها مش مركّب صح.",
+  "keep": "/c/neff/dishwasher/e25/",
+  "members": [
+   {
+    "url": "/c/siemens/dishwasher/e25/",
+    "code": "e25",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "عدد الوحدات على دايرة الريموت السلكي أكبر من المسموح.",
+  "keep": "/c/o-general/air-conditioner/29/",
+  "members": [
+   {
+    "url": "/c/fujitsu/air-conditioner/29/",
+    "code": "29",
+    "brand": "فوجيتسو"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "عطل في حساس حرارة الكومبريسور.",
+  "keep": "/c/o-general/air-conditioner/72/",
+  "members": [
+   {
+    "url": "/c/fujitsu/air-conditioner/72/",
+    "code": "72",
+    "brand": "فوجيتسو"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "عطل في حساس حرارة غاز السحب.",
+  "keep": "/c/o-general/air-conditioner/75/",
+  "members": [
+   {
+    "url": "/c/fujitsu/air-conditioner/75/",
+    "code": "75",
+    "brand": "فوجيتسو"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "عطل في حساس التيار.",
+  "keep": "/c/o-general/air-conditioner/84/",
+  "members": [
+   {
+    "url": "/c/mitsubishi-electric/air-conditioner/uh/",
+    "code": "uh",
+    "brand": "ميتسوبيشي إلكتريك"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "ضغط عالي غير طبيعي.",
+  "keep": "/c/o-general/air-conditioner/a4/",
+  "members": [
+   {
+    "url": "/c/fujitsu/air-conditioner/a4/",
+    "code": "a4",
+    "brand": "فوجيتسو"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "المية مش داخلة.",
+  "keep": "/c/onida/washing-machine/e1/",
+  "members": [
+   {
+    "url": "/c/hitachi/washing-machine/c1/",
+    "code": "c1",
+    "brand": "هيتاشي"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "الباب أو الغطا مش مقفول.",
+  "keep": "/c/onida/washing-machine/e2/",
+  "members": [
+   {
+    "url": "/c/videocon/washing-machine/e3/",
+    "code": "e3",
+    "brand": "فيديوكون"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "الكومبروسر مش بيدور أو خرج عن التزامن.",
+  "keep": "/c/orient/air-conditioner/f3/",
+  "members": [
+   {
+    "url": "/c/pel/air-conditioner/f3/",
+    "code": "f3",
+    "brand": "بي إل"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "حماية زيادة تيار التشغيل الكلي",
+  "keep": "/c/panasonic/air-conditioner/f16/",
+  "members": [
+   {
+    "url": "/c/panasonic/air-conditioner/f98/",
+    "code": "f98",
+    "brand": "باناسونيك"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "مروحة التهوية واقفة (محبوسة)",
+  "keep": "/c/panasonic/air-conditioner/h50/",
+  "members": [
+   {
+    "url": "/c/panasonic/air-conditioner/h51/",
+    "code": "h51",
+    "brand": "باناسونيك"
+   }
+  ]
+ },
+ {
+  "app": "microwave",
+  "meaning": "الجهاز اتقفل بسبب ثرمستور الإنفرتر.",
+  "keep": "/c/panasonic/microwave/u65/",
+  "members": [
+   {
+    "url": "/c/panasonic/microwave/h90/",
+    "code": "h90",
+    "brand": "باناسونيك"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "حماية زيادة التيار في الوحدة الداخلية.",
+  "keep": "/c/pel/air-conditioner/e0/",
+  "members": [
+   {
+    "url": "/c/orient/air-conditioner/e0/",
+    "code": "e0",
+    "brand": "أورينت"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "حساس حرارة الغرفة في الوحدة الداخلية بايظ.",
+  "keep": "/c/pel/air-conditioner/e1/",
+  "members": [
+   {
+    "url": "/c/orient/air-conditioner/e1/",
+    "code": "e1",
+    "brand": "أورينت"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "حماية من ارتفاع الجهد.",
+  "keep": "/c/pel/air-conditioner/p2/",
+  "members": [
+   {
+    "url": "/c/kelvinator/air-conditioner/ph/",
+    "code": "ph",
+    "brand": "كلفيناتور"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "عطل في لوحة العرض ولوحة الكهربا.",
+  "keep": "/c/point/dryer/f21/",
+  "members": [
+   {
+    "url": "/c/point/dryer/f22/",
+    "code": "f22",
+    "brand": "بوينت"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "حساس غير طبيعي.",
+  "keep": "/c/point/dryer/f50/",
+  "members": [
+   {
+    "url": "/c/point/dryer/f51/",
+    "code": "f51",
+    "brand": "بوينت"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "عطل في قفل الباب.",
+  "keep": "/c/point/washing-machine/f13/",
+  "members": [
+   {
+    "url": "/c/indesit/washing-machine/f17/",
+    "code": "f17",
+    "brand": "إنديزيت"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "عطل مروحة الوحدة الخارجية.",
+  "keep": "/c/samsung/air-conditioner/e458/",
+  "members": [
+   {
+    "url": "/c/pel/air-conditioner/f0/",
+    "code": "f0",
+    "brand": "بي إل"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "فلتر مسدود في موديلات Waterwall؛ وفي الموديلات الدوارة معناه حرارة سخان عالية.",
+  "keep": "/c/samsung/dishwasher/1e/",
+  "members": [
+   {
+    "url": "/c/samsung/dishwasher/ie/",
+    "code": "ie",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "الدورة بتبدأ بتصريف بسيط بعدين مية جديدة مش داخلة، والحوض بيفضل ناشف والغسالة تقف.",
+  "keep": "/c/samsung/dishwasher/4c/",
+  "members": [
+   {
+    "url": "/c/samsung/dishwasher/4e/",
+    "code": "4e",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "الغسالة بتحاول تملأ وتقف بدري والحوض ناشف.",
+  "keep": "/c/samsung/dishwasher/4c5/",
+  "members": [
+   {
+    "url": "/c/samsung/dishwasher/4e5/",
+    "code": "4e5",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "الأزرار مش شغالة أو اللوحة عالقة أو بتصفر على طول، واللوحة كأنها بتضغط نفسها.",
+  "keep": "/c/samsung/dishwasher/bc2/",
+  "members": [
+   {
+    "url": "/c/samsung/dishwasher/be2/",
+    "code": "be2",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "لوحة التحكم مش بتستجيب أو بتتصرف غلط: صفير مستمر أو خيارات بتنوّر لوحدها، وغالبًا بعد مسح اللوحة أو سائل أو بخار.",
+  "keep": "/c/samsung/dishwasher/bc3/",
+  "members": [
+   {
+    "url": "/c/samsung/dishwasher/be3/",
+    "code": "be3",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل تسريب: حساس التسريب شايف رطوبة. الغسالة بتشتغل لوحدها ومش بتطفي وهي بتحاول تصرّف المية.",
+  "keep": "/c/samsung/dishwasher/lc/",
+  "members": [
+   {
+    "url": "/c/samsung/dishwasher/le/",
+    "code": "le",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "الغسالة بتخلص الغسيل وتفشل في التجفيف أو تقف بدري.",
+  "keep": "/c/samsung/dishwasher/tc1/",
+  "members": [
+   {
+    "url": "/c/samsung/dishwasher/tc2/",
+    "code": "tc2",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "الغسالة بتولّع بس مش بتبدأ برنامج أو بتقف بعد شوية، وممكن تحاول تغسل لحظة وتقف.",
+  "keep": "/c/samsung/dishwasher/te1/",
+  "members": [
+   {
+    "url": "/c/samsung/dishwasher/tc/",
+    "code": "tc",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "عطل في الباب: المجفف مش حاسس إن الباب مقفول ومتأمّن.",
+  "keep": "/c/samsung/dryer/1dc/",
+  "members": [
+   {
+    "url": "/c/samsung/dryer/1df/",
+    "code": "1df",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "لوحة التحكم الإلكترونية محتاجة فحص — تغذية الكهربا مش سليمة",
+  "keep": "/c/samsung/dryer/9c2/",
+  "members": [
+   {
+    "url": "/c/samsung/dryer/9e2/",
+    "code": "9e2",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "فيه هدوم جوه الأسطوانة والاختبار حاسس بيها",
+  "keep": "/c/samsung/dryer/c1/",
+  "members": [
+   {
+    "url": "/c/samsung/dryer/cl1/",
+    "code": "cl1",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "microwave",
+  "meaning": "حساس الغاز مفتوح.",
+  "keep": "/c/samsung/microwave/e-11/",
+  "members": [
+   {
+    "url": "/c/samsung/microwave/e-31/",
+    "code": "e-31",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "microwave",
+  "meaning": "حساس الغاز مقفول (شورت).",
+  "keep": "/c/samsung/microwave/e-12/",
+  "members": [
+   {
+    "url": "/c/samsung/microwave/e-32/",
+    "code": "e-32",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "microwave",
+  "meaning": "باب مفتوح.",
+  "keep": "/c/samsung/microwave/e-36/",
+  "members": [
+   {
+    "url": "/c/samsung/microwave/e-47/",
+    "code": "e-47",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "لازم تتأكد من الحاجز: الحاجز اتشال أثناء الطهي في وضع Dual cook، أو اتحط أثناء الطهي في وضع Single cook.",
+  "keep": "/c/samsung/oven/dc/",
+  "members": [
+   {
+    "url": "/c/samsung/oven/de/",
+    "code": "de",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "عطل وظيفة صانع التلج.",
+  "keep": "/c/samsung/refrigerator/39c/",
+  "members": [
+   {
+    "url": "/c/samsung/refrigerator/39e/",
+    "code": "39e",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "عطل مروحة حجرة التلج.",
+  "keep": "/c/samsung/refrigerator/40c/",
+  "members": [
+   {
+    "url": "/c/samsung/refrigerator/40e/",
+    "code": "40e",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "الرقم 41 أو 42 مع نور أزرق بيرفّ في الداخل: عطل في لوحة Family Hub.",
+  "keep": "/c/samsung/refrigerator/41/",
+  "members": [
+   {
+    "url": "/c/samsung/refrigerator/42/",
+    "code": "42",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "عطل اتصال.",
+  "keep": "/c/samsung/refrigerator/88-88/",
+  "members": [
+   {
+    "url": "/c/toshiba/refrigerator/e6/",
+    "code": "e6",
+    "brand": "توشيبا"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "عطل موتور.",
+  "keep": "/c/samsung/washing-machine/3c/",
+  "members": [
+   {
+    "url": "/c/samsung/washing-machine/1-3c/",
+    "code": "1-3c",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "خطأ تشغيل الموتور من لوحة PBA (تشغيل غير مستقر للريلاي)",
+  "keep": "/c/samsung/washing-machine/3c2/",
+  "members": [
+   {
+    "url": "/c/samsung/washing-machine/3c3/",
+    "code": "3c3",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "عطل درج الصابون: الدرج مش مقفول للآخر.",
+  "keep": "/c/samsung/washing-machine/5dc/",
+  "members": [
+   {
+    "url": "/c/samsung/washing-machine/sdc/",
+    "code": "sdc",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "وضع المعايرة: الغسالة بتعيد معايرة حساس الوزن اللي بيحدد كمية المية لكل دورة. الحلة بتلف يمين وشمال من دقيقة لتلاتة وتقف لوحدها.",
+  "keep": "/c/samsung/washing-machine/c6/",
+  "members": [
+   {
+    "url": "/c/samsung/washing-machine/cb/",
+    "code": "cb",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "عطل باب الإضافة (Add Door): الباب الصغير مش مقفول ومتأمّن.",
+  "keep": "/c/samsung/washing-machine/dc3/",
+  "members": [
+   {
+    "url": "/c/samsung/washing-machine/ddc/",
+    "code": "ddc",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "عطل وضع الكلتش.",
+  "keep": "/c/samsung/washing-machine/pc/",
+  "members": [
+   {
+    "url": "/c/samsung/washing-machine/pe/",
+    "code": "pe",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "عطل إشارة هول الكلتش.",
+  "keep": "/c/samsung/washing-machine/pc1/",
+  "members": [
+   {
+    "url": "/c/samsung/washing-machine/pe1/",
+    "code": "pe1",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "عطل ريلاي السيستم.",
+  "keep": "/c/samsung/washing-machine/sr/",
+  "members": [
+   {
+    "url": "/c/samsung/washing-machine/5r/",
+    "code": "5r",
+    "brand": "سامسونج"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "خطأ في بيانات EEPROM الخارجية",
+  "keep": "/c/sharp/air-conditioner/10-0/",
+  "members": [
+   {
+    "url": "/c/sharp/air-conditioner/10-1/",
+    "code": "10-1",
+    "brand": "شارب"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "حرارة عالية في موديول الإنفرتر",
+  "keep": "/c/sharp/air-conditioner/2-5/",
+  "members": [
+   {
+    "url": "/c/sharp/air-conditioner/2-4/",
+    "code": "2-4",
+    "brand": "شارب"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "خطأ تواصل بين لوحة العرض والكارت (البوردة الرئيسية).",
+  "keep": "/c/sharp/refrigerator/e06/",
+  "members": [
+   {
+    "url": "/c/sharp/refrigerator/e6/",
+    "code": "e6",
+    "brand": "شارب"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "الفريزر مش واصل لدرجة الحرارة المطلوبة.",
+  "keep": "/c/sharp/refrigerator/e09/",
+  "members": [
+   {
+    "url": "/c/vestel/refrigerator/e09/",
+    "code": "e09",
+    "brand": "فيستل"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "قسم التبريد مش واصل لدرجة الحرارة المطلوبة.",
+  "keep": "/c/sharp/refrigerator/e10/",
+  "members": [
+   {
+    "url": "/c/vestel/refrigerator/e10/",
+    "code": "e10",
+    "brand": "فيستل"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "الغطا العلوي مفتوح وقت العصر.",
+  "keep": "/c/sharp/washing-machine/e2/",
+  "members": [
+   {
+    "url": "/c/beko/washing-machine/e2/",
+    "code": "e2",
+    "brand": "بيكو"
+   }
+  ]
+ },
+ {
+  "app": "cooktop",
+  "meaning": "توصيلات الإندكتورات متعاكسة (crosswise).",
+  "keep": "/c/siemens/cooktop/e10/",
+  "members": [
+   {
+    "url": "/c/bsh/cooktop/e10/",
+    "code": "e10",
+    "brand": "BSH"
+   }
+  ]
+ },
+ {
+  "app": "cooktop",
+  "meaning": "خطأ تواصل ASIC — البوردة الرئيسية (MB) بايظة.",
+  "keep": "/c/siemens/cooktop/e4/",
+  "members": [
+   {
+    "url": "/c/bosch/cooktop/e4/",
+    "code": "e4",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "cooktop",
+  "meaning": "خطأ في مقاومة NTC المشتت في بوردة MB.",
+  "keep": "/c/siemens/cooktop/e7/",
+  "members": [
+   {
+    "url": "/c/bsh/cooktop/e7/",
+    "code": "e7",
+    "brand": "BSH"
+   }
+  ]
+ },
+ {
+  "app": "cooktop",
+  "meaning": "تفعيل متعدد لحساسات الشاشة.",
+  "keep": "/c/siemens/cooktop/w6/",
+  "members": [
+   {
+    "url": "/c/bsh/cooktop/w6/",
+    "code": "w6",
+    "brand": "BSH"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "موزّع المية شغال باستمرار والبرنامج بيقف بالتصريف.",
+  "keep": "/c/siemens/dishwasher/e-05/",
+  "members": [
+   {
+    "url": "/c/bsh/dishwasher/e-05/",
+    "code": "e-05",
+    "brand": "BSH"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في حساس هول بتاع الباب.",
+  "keep": "/c/siemens/dishwasher/e-06/",
+  "members": [
+   {
+    "url": "/c/bsh/dishwasher/e-06/",
+    "code": "e-06",
+    "brand": "BSH"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "نظام الزيوليث مش شغال.",
+  "keep": "/c/siemens/dishwasher/e-10/",
+  "members": [
+   {
+    "url": "/c/bsh/dishwasher/e-10/",
+    "code": "e-10",
+    "brand": "BSH"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل تعبئة: الجهاز اتنقل من التعبئة النبضية للتعبئة بالوقت.",
+  "keep": "/c/siemens/dishwasher/e-14/",
+  "members": [
+   {
+    "url": "/c/bsh/dishwasher/e-14/",
+    "code": "e-14",
+    "brand": "BSH"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "البرنامج بيقف وبيرشح على فترات.",
+  "keep": "/c/siemens/dishwasher/e-15/",
+  "members": [
+   {
+    "url": "/c/bsh/dishwasher/e-15/",
+    "code": "e-15",
+    "brand": "BSH"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "مفيش مية داخلة، أو معدل الدخول واطي جدًا.",
+  "keep": "/c/siemens/dishwasher/e-18/",
+  "members": [
+   {
+    "url": "/c/bsh/dishwasher/e-18/",
+    "code": "e-18",
+    "brand": "BSH"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "جهد كهربا واطي بشكل مستمر.",
+  "keep": "/c/siemens/dishwasher/e-27/",
+  "members": [
+   {
+    "url": "/c/bsh/dishwasher/e-27/",
+    "code": "e-27",
+    "brand": "BSH"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "عطل في توصيل الإنفرتر (H95).",
+  "keep": "/c/siemens/oven/e-138/",
+  "members": [
+   {
+    "url": "/c/bosch/oven/e-138/",
+    "code": "e-138",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "عطل في دائرة التحكم في الإنفرتر (H96-1).",
+  "keep": "/c/siemens/oven/e-139/",
+  "members": [
+   {
+    "url": "/c/bosch/oven/e-139/",
+    "code": "e-139",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "عطل في دائرة التحكم في الإنفرتر (H96-2).",
+  "keep": "/c/siemens/oven/e-140/",
+  "members": [
+   {
+    "url": "/c/bosch/oven/e-140/",
+    "code": "e-140",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "عطل في اختبار الـROM.",
+  "keep": "/c/siemens/oven/e-309/",
+  "members": [
+   {
+    "url": "/c/siemens/oven/e-009/",
+    "code": "e-009",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "عطل في ذاكرة البيانات.",
+  "keep": "/c/siemens/oven/e-310/",
+  "members": [
+   {
+    "url": "/c/siemens/oven/e-010/",
+    "code": "e-010",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "وقت سحب المية خلص قبل ما تدخل المية الكفاية.",
+  "keep": "/c/siemens/washing-machine/e17/",
+  "members": [
+   {
+    "url": "/c/siemens/washing-machine/f17/",
+    "code": "f17",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "تسخين المية خد وقت أطول من المسموح.",
+  "keep": "/c/siemens/washing-machine/e19/",
+  "members": [
+   {
+    "url": "/c/siemens/washing-machine/f19/",
+    "code": "f19",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "المية سخنت في وقت ماكانش المفروض تسخن فيه.",
+  "keep": "/c/siemens/washing-machine/e20/",
+  "members": [
+   {
+    "url": "/c/siemens/washing-machine/f20/",
+    "code": "f20",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "عطل في حساس عكارة المية.",
+  "keep": "/c/siemens/washing-machine/e25/",
+  "members": [
+   {
+    "url": "/c/siemens/washing-machine/f25/",
+    "code": "f25",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "عطل في حساس الضغط التناظري.",
+  "keep": "/c/siemens/washing-machine/e26/",
+  "members": [
+   {
+    "url": "/c/siemens/washing-machine/f26/",
+    "code": "f26",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "عطل في حساس الضغط.",
+  "keep": "/c/siemens/washing-machine/e27/",
+  "members": [
+   {
+    "url": "/c/siemens/washing-machine/f27/",
+    "code": "f27",
+    "brand": "سيمنز"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل Aquastop: نظام مكافحة الطوفان اشتغل (في الموديلات اللي فيه).",
+  "keep": "/c/smeg/dishwasher/e1/",
+  "members": [
+   {
+    "url": "/c/gorenje/dishwasher/e1/",
+    "code": "e1",
+    "brand": "جورينيه"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في تسخين المية: المية مش بتتسخن أو معايير التسخين غلط.",
+  "keep": "/c/smeg/dishwasher/e3/",
+  "members": [
+   {
+    "url": "/c/teka/dishwasher/e3/",
+    "code": "e3",
+    "brand": "تيكا"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في سحب المية: الجهاز مش بيسحب مية أو بيسحب غلط.",
+  "keep": "/c/smeg/dishwasher/e5/",
+  "members": [
+   {
+    "url": "/c/teka/dishwasher/e5/",
+    "code": "e5",
+    "brand": "تيكا"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "عطل في نظام سحب المية.",
+  "keep": "/c/smeg/dishwasher/e9/",
+  "members": [
+   {
+    "url": "/c/teka/dishwasher/e9/",
+    "code": "e9",
+    "brand": "تيكا"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "حمل زيادة على الغسالة.",
+  "keep": "/c/smeg/washing-machine/e17/",
+  "members": [
+   {
+    "url": "/c/smeg/washing-machine/e18/",
+    "code": "e18",
+    "brand": "سميج"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "لوحة الدريڤ مش بتتكلم مع اللوحة الأمامية.",
+  "keep": "/c/speed-queen/washing-machine/er-co/",
+  "members": [
+   {
+    "url": "/c/speed-queen/washing-machine/co/",
+    "code": "co",
+    "brand": "Speed Queen"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "تسريب مية اتكشف في اختبار التسريب.",
+  "keep": "/c/speed-queen/washing-machine/er-le/",
+  "members": [
+   {
+    "url": "/c/speed-queen/washing-machine/le/",
+    "code": "le",
+    "brand": "Speed Queen"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "عطل في حساس الإيفابوريتور.",
+  "keep": "/c/tcl/refrigerator/e1/",
+  "members": [
+   {
+    "url": "/c/tcl/refrigerator/f1/",
+    "code": "f1",
+    "brand": "TCL"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "عطل في حساس الكوندنسر.",
+  "keep": "/c/tcl/refrigerator/e2/",
+  "members": [
+   {
+    "url": "/c/tcl/refrigerator/f2/",
+    "code": "f2",
+    "brand": "TCL"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "حماية من زيادة التيار.",
+  "keep": "/c/tcl/refrigerator/e3/",
+  "members": [
+   {
+    "url": "/c/tcl/refrigerator/f3/",
+    "code": "f3",
+    "brand": "TCL"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "حماية من انخفاض الجهد.",
+  "keep": "/c/tcl/refrigerator/e4/",
+  "members": [
+   {
+    "url": "/c/tcl/refrigerator/f4/",
+    "code": "f4",
+    "brand": "TCL"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "عطل في ذاكرة لوحة التحكم (EEPROM).",
+  "keep": "/c/tcl/refrigerator/e7/",
+  "members": [
+   {
+    "url": "/c/tcl/refrigerator/f7/",
+    "code": "f7",
+    "brand": "TCL"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "تسريب فريون.",
+  "keep": "/c/tcl/refrigerator/e8/",
+  "members": [
+   {
+    "url": "/c/tcl/refrigerator/f8/",
+    "code": "f8",
+    "brand": "TCL"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "عطل في الكومبريسور.",
+  "keep": "/c/tcl/refrigerator/e9/",
+  "members": [
+   {
+    "url": "/c/tcl/refrigerator/f9/",
+    "code": "f9",
+    "brand": "TCL"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "المجفف مش بيسخّن.",
+  "keep": "/c/tornado/dryer/f2/",
+  "members": [
+   {
+    "url": "/c/tornado/dryer/f3/",
+    "code": "f3",
+    "brand": "تورنيدو"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "عطل EEPROM الوحدة الداخلية.",
+  "keep": "/c/toshiba/air-conditioner/f29/",
+  "members": [
+   {
+    "url": "/c/blue-star/air-conditioner/e0/",
+    "code": "e0",
+    "brand": "بلو ستار"
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "عطل حساس حرارة الفريزر.",
+  "keep": "/c/toshiba/refrigerator/e2/",
+  "members": [
+   {
+    "url": "/c/lg/refrigerator/fs/",
+    "code": "fs",
+    "brand": "إل جي"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "باب الغسالة مش مقفول صح.",
+  "keep": "/c/toshiba/washing-machine/e-30/",
+  "members": [
+   {
+    "url": "/c/daewoo/washing-machine/e01/",
+    "code": "e01",
+    "brand": "دايو"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "انتهاء وقت التصريف: الغسالة سحبت وقت أطول من المسموح وهي بتصرّف.",
+  "keep": "/c/toshiba/washing-machine/e21/",
+  "members": [
+   {
+    "url": "/c/toshiba/washing-machine/e-21/",
+    "code": "e-21",
+    "brand": "توشيبا"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "مشكله في مصدر الكهرباء",
+  "keep": "/c/toshiba/washing-machine/pf/",
+  "members": [
+   {
+    "url": "/c/sharp/washing-machine/pf/",
+    "code": "pf",
+    "brand": "شارب"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "مية زيادة في الحلة.",
+  "keep": "/c/vestel/washing-machine/e04/",
+  "members": [
+   {
+    "url": "/c/candy/washing-machine/e04/",
+    "code": "e04",
+    "brand": "كاندي"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "عطل في الموديول الإلكتروني (أي كود من F04 لحد F98).",
+  "keep": "/c/weissgauff/washing-machine/f04-f98/",
+  "members": [
+   {
+    "url": "/c/point/washing-machine/f04-f98/",
+    "code": "f04-f98",
+    "brand": "بوينت"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "إنذار عدم اتزان الحمولة.",
+  "keep": "/c/weissgauff/washing-machine/unb/",
+  "members": [
+   {
+    "url": "/c/point/washing-machine/unb/",
+    "code": "unb",
+    "brand": "بوينت"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "مفيش اتصال بين البوردات.",
+  "keep": "/c/whirlpool/dryer/f-70/",
+  "members": [
+   {
+    "url": "/c/whirlpool/dryer/f-71/",
+    "code": "f-71",
+    "brand": "ويرلبول"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "عطل في حساس الرطوبة. عطل في حساس الرطوبة.",
+  "keep": "/c/whirlpool/dryer/f03/",
+  "members": [
+   {
+    "url": "/c/bosch/dryer/e56/",
+    "code": "e56",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "جهد الكهربا واطي. جهد الكهربا واطي.",
+  "keep": "/c/whirlpool/dryer/f14/",
+  "members": [
+   {
+    "url": "/c/whirlpool/dryer/l2/",
+    "code": "l2",
+    "brand": "ويرلبول"
+   }
+  ]
+ },
+ {
+  "app": "dryer",
+  "meaning": "البوردة (ACU) ولوحة التحكم (HMI) مش بيتكلموا.",
+  "keep": "/c/whirlpool/dryer/f6e1/",
+  "members": [
+   {
+    "url": "/c/whirlpool/dryer/f6e2/",
+    "code": "f6e2",
+    "brand": "ويرلبول"
+   }
+  ]
+ },
+ {
+  "app": "microwave",
+  "meaning": "لوحة المفاتيح (الكيباد) مش متوصلة باللوحة — الجهاز مش بيستقبل أوامر.",
+  "keep": "/c/whirlpool/microwave/f2-e0/",
+  "members": [
+   {
+    "url": "/c/whirlpool/microwave/f2-e1/",
+    "code": "f2-e1",
+    "brand": "ويرلبول"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "سرعة مروحة واطية.",
+  "keep": "/c/whirlpool/oven/f8e0/",
+  "members": [
+   {
+    "url": "/c/whirlpool/oven/f8e1/",
+    "code": "f8e1",
+    "brand": "ويرلبول"
+   }
+  ]
+ },
+ {
+  "app": "oven",
+  "meaning": "سرعة مروحة عالية.",
+  "keep": "/c/whirlpool/oven/f8e2/",
+  "members": [
+   {
+    "url": "/c/whirlpool/oven/f8e3/",
+    "code": "f8e3",
+    "brand": "ويرلبول"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "فيه حاجة جوه الحلة وقت دورة تنضيف الغسالة.",
+  "keep": "/c/whirlpool/washing-machine/f34/",
+  "members": [
+   {
+    "url": "/c/whirlpool/washing-machine/rl/",
+    "code": "rl",
+    "brand": "ويرلبول"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "الغسالة حاسة إن تدفق المية واطي.",
+  "keep": "/c/whirlpool/washing-machine/f8-e1/",
+  "members": [
+   {
+    "url": "/c/whirlpool/washing-machine/lo-fl/",
+    "code": "lo-fl",
+    "brand": "ويرلبول"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "قفل التحكم شغال.",
+  "keep": "/c/whirlpool/washing-machine/lc/",
+  "members": [
+   {
+    "url": "/c/whirlpool/washing-machine/loc/",
+    "code": "loc",
+    "brand": "ويرلبول"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "الغطا مفتوح.",
+  "keep": "/c/whirlpool/washing-machine/lid-opn/",
+  "members": [
+   {
+    "url": "/c/bosch/washing-machine/e3/",
+    "code": "e3",
+    "brand": "بوش"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "رغاوي كتير: الغسالة بتوقف العصر وتزوّد مية وتطوّل الشطف.",
+  "keep": "/c/whirlpool/washing-machine/sd/",
+  "members": [
+   {
+    "url": "/c/whirlpool/washing-machine/sud/",
+    "code": "sud",
+    "brand": "ويرلبول"
+   }
+  ]
+ },
+ {
+  "app": "دراير",
+  "meaning": "مفيش اتصال بين البوردات.",
+  "keep": "/c/whirlpool/دراير/f-70/",
+  "members": [
+   {
+    "url": "/c/whirlpool/دراير/f-71/",
+    "code": "f-71",
+    "brand": "ويرلبول"
+   }
+  ]
+ },
+ {
+  "app": "chest-freezer",
+  "meaning": "التبريد في الفريزر غير كافي (زي اللمبة الحمرا في الديب فريزر الأفقي) — طبيعي يظهر في بداية شغل الجهاز أو لو فيه مشكلة في التبريد",
+  "keep": "/c/white-point/chest-freezer/lf/",
+  "members": [
+   {
+    "url": "/c/zanussi/chest-freezer/lf/",
+    "code": "lf",
+    "brand": "زانوسي"
+   }
+  ]
+ },
+ {
+  "app": "chest-freezer",
+  "meaning": "بيظهر لو الكهربا في البيت قلت عن ١٩٠ فولت — الكباس R600",
+  "keep": "/c/white-point/chest-freezer/lp/",
+  "members": [
+   {
+    "url": "/c/zanussi/chest-freezer/lp/",
+    "code": "lp",
+    "brand": "زانوسي"
+   }
+  ]
+ },
+ {
+  "app": "chest-freezer",
+  "meaning": "ثرمو فيوز — أمبول بلاستيك لونه أحمر راكب على المبخر ناحية الشمال",
+  "keep": "/c/white-point/chest-freezer/sr/",
+  "members": [
+   {
+    "url": "/c/zanussi/chest-freezer/sr/",
+    "code": "sr",
+    "brand": "زانوسي"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "عدم اتزان الغسالة.",
+  "keep": "/c/white-point/washing-machine/e4/",
+  "members": [
+   {
+    "url": "/c/zanussi/washing-machine/ue/",
+    "code": "ue",
+    "brand": "زانوسي"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "عطل في السخان.",
+  "keep": "/c/white-whale/washing-machine/e7c/",
+  "members": [
+   {
+    "url": "/c/sharp/washing-machine/he/",
+    "code": "he",
+    "brand": "شارب"
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "فيه مية جوه الغسالة.",
+  "keep": "/c/white-whale/washing-machine/err9/",
+  "members": [
+   {
+    "url": "/c/beko/washing-machine/e12/",
+    "code": "e12",
+    "brand": "بيكو"
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "تعارض في وضع التشغيل بين الوحدات.",
+  "keep": "/c/york/air-conditioner/p5/",
+  "members": [
+   {
+    "url": "/c/blue-star/air-conditioner/u9/",
+    "code": "u9",
+    "brand": "بلو ستار"
+   }
+  ]
+ },
+ {
+  "app": "dishwasher",
+  "meaning": "مشكلة في تغذية المية (رمز بديل في موديلات معينة).",
+  "keep": "/c/zanussi/dishwasher/c1/",
+  "members": [
+   {
+    "url": "/c/zanussi/dishwasher/al5/",
+    "code": "al5",
+    "brand": "زانوسي"
    }
   ]
  }
