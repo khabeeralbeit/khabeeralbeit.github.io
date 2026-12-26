@@ -1,0 +1,138 @@
+{
+ "ch01": {
+  "name": "Indoor Air Sensor (Open/Short)",
+  "case": "Open or Short Circuit"
+ },
+ "ch02": {
+  "name": "Inlet Pipe Sensor",
+  "case": "Open or Short Circuit"
+ },
+ "ch03": {
+  "name": "Communication (Indoor ↔ Wired R/Control)",
+  "case": "Data Communication Fault"
+ },
+ "ch04": {
+  "name": "Drain Pump / Float Switch",
+  "case": "Float Switch Open Circuit (High Level Water Alarm)"
+ },
+ "ch05": {
+  "name": "Communication Error (Indoor ↔ Outdoor)",
+  "case": "Data Communication Fault"
+ },
+ "ch06": {
+  "name": "Outlet Pipe Sensor",
+  "case": "Open or Short Circuit"
+ },
+ "ch07": {
+  "name": "Different Operation Mode",
+  "case": "Indoor Unit is Set in Different Cool/Heat Operation Mode"
+ },
+ "ch09": {
+  "name": "EEPROM Check Sum",
+  "case": "Check Sum Mis-matching"
+ },
+ "hl": {
+  "name": "High Limit (Float Switch) or Hard Lock",
+  "case": "Same as CH 04 (Float Switch Open Circuit) or Unit under Central Control"
+ },
+ "cl": {
+  "name": "Child Lock Function Selected",
+  "case": "Not an Error, Press Timer & Min Buttons Simultaneously for 3 seconds to Toggle On/Off"
+ },
+ "po": {
+  "name": "Jet Cool Mode Selected",
+  "case": "Not an Error, Press Jet Cool Button to Toggle On/Off"
+ },
+ "lo": {
+  "name": "System in Test Mode",
+  "case": "Not an Error"
+ },
+ "21": {
+  "name": "IPM Fault (Compressor Over Current)",
+  "case": "Compressor Malfunction, IPM Fault"
+ },
+ "22": {
+  "name": "CT 2 (Max. Current)",
+  "case": "Current is 14A ↑"
+ },
+ "23": {
+  "name": "DC Link Low Volt.",
+  "case": "DC Link Voltage is 140V ↓"
+ },
+ "24": {
+  "name": "Low / High Pressure",
+  "case": "Low / High Press Switch OPEN Circuit"
+ },
+ "25": {
+  "name": "AC Low / AC High Volts.",
+  "case": "Abnormal AC Input Voltage (140V ↓ , 300V ↑)"
+ },
+ "26": {
+  "name": "DC Compressor Position",
+  "case": "Position Detection Error"
+ },
+ "27": {
+  "name": "PSC Fault (Reactor)",
+  "case": "Over Current at “IGBT”"
+ },
+ "28": {
+  "name": "DC Link High Volts",
+  "case": "DC Link Voltage is 420V ↑"
+ },
+ "32": {
+  "name": "Discharge Pipe Temp. High (INV. Compressor)",
+  "case": "Discharge Sensor High Temp. (105°C ↑)"
+ },
+ "33": {
+  "name": "Discharge Pipe Temp. High (Cons. Compressor)",
+  "case": "Discharge Sensor High Temp. (105°C ↑)"
+ },
+ "40": {
+  "name": "CT Circuit",
+  "case": "CT Circuit malfunction"
+ },
+ "41": {
+  "name": "D-Pipe Sensor INV. Compressor (Open/Short)",
+  "case": "Open / Short Circuit."
+ },
+ "44": {
+  "name": "Air Sensor (Open/Short)",
+  "case": "Open / Short circuit"
+ },
+ "45": {
+  "name": "Cond. Pipe Sensor (Open/Short)",
+  "case": "Open / Short circuit"
+ },
+ "46": {
+  "name": "Suction Pipe Sensor (Open/Short)",
+  "case": "Open / Short circuit"
+ },
+ "47": {
+  "name": "D-Pipe Sensor Cons. Compressor (Open/Short)",
+  "case": "Open / Short circuit"
+ },
+ "51": {
+  "name": "Over Capacity",
+  "case": "Over Capacity Combination"
+ },
+ "53": {
+  "name": "Communication Error (Indoor ↔ Outdoor)",
+  "case": "Poor/Loss of Communication"
+ },
+ "60": {
+  "name": "EEPROM Check Sum",
+  "case": "Check Sum Mis-Match"
+ },
+ "61": {
+  "name": "Cond. Pipe Sensor Temp. High",
+  "case": "Cond. Temp. High (65°C ↑)"
+ },
+ "62": {
+  "name": "Heat Sink Sensor Temp. High",
+  "case": "Heat Sink Temp. High (85°C ↑)"
+ },
+ "65": {
+  "name": "Heat Sink Sensor (Open/Short)",
+  "case": "Open / Short circuit"
+ }
+}
