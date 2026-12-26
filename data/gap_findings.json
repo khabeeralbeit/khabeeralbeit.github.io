@@ -217,5 +217,26 @@
    "hoover": "الحلة بتلف أسرع من المسموح.",
    "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
   }
+ },
+ "Indesit|غسالة أطباق": {
+  "F05": {
+   "status": "documented",
+   "m": "مشكلة في الصرف: الغسالة مش بتصرّف المية.",
+   "k": "فلتر مسدود، أو خرطوم الصرف متني/مسدود، أو طلمبة الصرف بايظة.",
+   "f": "نضّف الفلتر، وافحص خرطوم الصرف، ولو المية لسه واقفة في القاعدة يبقى الطلمبة.",
+   "s": "Indesit dishwasher error F05 — TechFaultFix · ApplianceCodeHub",
+   "u": "https://techfaultfix.com/dishwashers/indesit/error-f05-dishwasher-does-not-drain-water",
+   "l": "2 - الفنيون"
+  }
+ },
+ "Ariston|مجفف": {
+  "F06": {
+   "status": "needs_source",
+   "note": "جدول أكواد أريستون (موديل ASL75VXS أمريكا الشمالية) على elektrotanya بيقول F6 «Not Used»، ومش دليل على الموديلات الأوروبية. محتاج سيرفس مانوال للموديل الصح."
+  },
+  "F16": {
+   "status": "needs_source",
+   "note": "نفس الجدول: F16 «Not Used» وعنده ملاحظة إن F13–F16 للموديلات الكومبو بس. مش كفاية لنشر معنى."
+  }
  }
 }
