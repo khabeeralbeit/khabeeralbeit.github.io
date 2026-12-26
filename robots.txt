@@ -35,3 +35,4 @@ Allow: /
 Disallow: /dev/
 
 Sitemap: https://khabeeralbeit.com/sitemap.xml
+Sitemap: https://khabeeralbeit.com/sitemap-en.xml
