@@ -14,45 +14,18 @@
   ]
  },
  {
-  "brand": "Samsung",
-  "appliance": "تكييف",
-  "prefix": "E",
-  "have": 37,
-  "lowest": 1,
-  "highest": 554,
-  "missing_count": 2,
-  "missing": [
-   "E460",
-   "E463"
-  ]
- },
- {
-  "brand": "Samsung",
-  "appliance": "تكييف سبليت",
-  "prefix": "E",
-  "have": 33,
-  "lowest": 101,
-  "highest": 554,
-  "missing_count": 2,
-  "missing": [
-   "E460",
-   "E463"
-  ]
- },
- {
   "brand": "Bosch",
   "appliance": "غسالة ملابس",
   "prefix": "E",
-  "have": 21,
+  "have": 51,
   "lowest": 1,
   "highest": 92,
-  "missing_count": 5,
+  "missing_count": 4,
   "missing": [
-   "E07",
-   "E09",
    "E22",
    "E24",
-   "E27"
+   "E27",
+   "E39"
   ]
  },
  {
@@ -144,28 +117,43 @@
   "brand": "Whirlpool",
   "appliance": "مجفف",
   "prefix": "F",
-  "have": 18,
+  "have": 26,
   "lowest": 1,
-  "highest": 24,
-  "missing_count": 3,
+  "highest": 71,
+  "missing_count": 4,
   "missing": [
    "F13",
    "F16",
-   "F17"
+   "F17",
+   "F27"
   ]
  },
  {
   "brand": "Whirlpool",
   "appliance": "مجفف ملابس",
   "prefix": "F",
-  "have": 18,
+  "have": 26,
   "lowest": 1,
-  "highest": 24,
-  "missing_count": 3,
+  "highest": 71,
+  "missing_count": 4,
   "missing": [
    "F13",
    "F16",
-   "F17"
+   "F17",
+   "F27"
+  ]
+ },
+ {
+  "brand": "Whirlpool",
+  "appliance": "دراير",
+  "prefix": "F",
+  "have": 14,
+  "lowest": 1,
+  "highest": 71,
+  "missing_count": 2,
+  "missing": [
+   "F21",
+   "F27"
   ]
  },
  {
@@ -205,30 +193,6 @@
   "missing": [
    "F06",
    "F16"
-  ]
- },
- {
-  "brand": "Indesit",
-  "appliance": "غسالة أطباق",
-  "prefix": "F",
-  "have": 13,
-  "lowest": 1,
-  "highest": 15,
-  "missing_count": 1,
-  "missing": [
-   "F05"
-  ]
- },
- {
-  "brand": "Hoover",
-  "appliance": "غسالة ملابس",
-  "prefix": "E",
-  "have": 22,
-  "lowest": 0,
-  "highest": 22,
-  "missing_count": 1,
-  "missing": [
-   "E19"
   ]
  },
  {
@@ -398,6 +362,22 @@
  },
  {
   "brand": "Midea",
+  "appliance": "تكييف",
+  "prefix": "PC",
+  "have": 18,
+  "lowest": 0,
+  "highest": 49,
+  "missing_count": 5,
+  "missing": [
+   "PC05",
+   "PC07",
+   "PC09",
+   "PC47",
+   "PC48"
+  ]
+ },
+ {
+  "brand": "Midea",
   "appliance": "غسالة ملابس",
   "prefix": "E",
   "have": 20,
@@ -448,6 +428,18 @@
   "missing_count": 1,
   "missing": [
    "E05"
+  ]
+ },
+ {
+  "brand": "Hisense",
+  "appliance": "فرن",
+  "prefix": "ERR",
+  "have": 11,
+  "lowest": 1,
+  "highest": 15,
+  "missing_count": 1,
+  "missing": [
+   "ERR09"
   ]
  },
  {
@@ -655,6 +647,19 @@
   ]
  },
  {
+  "brand": "Wolf",
+  "appliance": "أفران وبوتاجازات",
+  "prefix": "ERR",
+  "have": 8,
+  "lowest": 1,
+  "highest": 10,
+  "missing_count": 2,
+  "missing": [
+   "ERR05",
+   "ERR06"
+  ]
+ },
+ {
   "brand": "Orient",
   "appliance": "تكييف",
   "prefix": "F",
@@ -772,6 +777,19 @@
   ]
  },
  {
+  "brand": "Wolf",
+  "appliance": "سطح طبخ",
+  "prefix": "ERR",
+  "have": 8,
+  "lowest": 1,
+  "highest": 10,
+  "missing_count": 2,
+  "missing": [
+   "ERR05",
+   "ERR06"
+  ]
+ },
+ {
   "brand": "Neff",
   "appliance": "غسالة أطباق",
   "prefix": "E",
@@ -821,6 +839,19 @@
   "missing": [
    "H03",
    "H06"
+  ]
+ },
+ {
+  "brand": "Wolf",
+  "appliance": "فرن",
+  "prefix": "ERR",
+  "have": 8,
+  "lowest": 1,
+  "highest": 10,
+  "missing_count": 2,
+  "missing": [
+   "ERR05",
+   "ERR06"
   ]
  },
  {
