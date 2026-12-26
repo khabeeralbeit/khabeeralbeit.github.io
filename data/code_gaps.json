@@ -1,0 +1,1582 @@
+[
+ {
+  "brand": "LG",
+  "appliance": "غسالة ملابس",
+  "prefix": "E",
+  "have": 11,
+  "lowest": 0,
+  "highest": 33,
+  "missing_count": 4,
+  "missing": [
+   "E05",
+   "E06",
+   "E08",
+   "E09"
+  ]
+ },
+ {
+  "brand": "LG",
+  "appliance": "فرن",
+  "prefix": "F",
+  "have": 8,
+  "lowest": 1,
+  "highest": 27,
+  "missing_count": 3,
+  "missing": [
+   "F05",
+   "F06",
+   "F08"
+  ]
+ },
+ {
+  "brand": "LG",
+  "appliance": "تكييف",
+  "prefix": "CH",
+  "have": 21,
+  "lowest": 1,
+  "highest": 93,
+  "missing_count": 1,
+  "missing": [
+   "CH08"
+  ]
+ },
+ {
+  "brand": "Samsung",
+  "appliance": "ميكروويف",
+  "prefix": "E",
+  "have": 41,
+  "lowest": 1,
+  "highest": 83,
+  "missing_count": 14,
+  "missing": [
+   "E07",
+   "E08",
+   "E09",
+   "E20",
+   "E27",
+   "E28",
+   "E29",
+   "E30",
+   "E37",
+   "E38",
+   "E39",
+   "E40",
+   "E48",
+   "E49"
+  ]
+ },
+ {
+  "brand": "Samsung",
+  "appliance": "تكييف",
+  "prefix": "E",
+  "have": 37,
+  "lowest": 1,
+  "highest": 554,
+  "missing_count": 2,
+  "missing": [
+   "E460",
+   "E463"
+  ]
+ },
+ {
+  "brand": "Samsung",
+  "appliance": "تكييف سبليت",
+  "prefix": "E",
+  "have": 33,
+  "lowest": 101,
+  "highest": 554,
+  "missing_count": 2,
+  "missing": [
+   "E460",
+   "E463"
+  ]
+ },
+ {
+  "brand": "Samsung",
+  "appliance": "مجفف",
+  "prefix": "",
+  "have": 8,
+  "lowest": 2,
+  "highest": 11,
+  "missing_count": 2,
+  "missing": [
+   "03",
+   "05"
+  ]
+ },
+ {
+  "brand": "Samsung",
+  "appliance": "مجفف ملابس",
+  "prefix": "",
+  "have": 8,
+  "lowest": 2,
+  "highest": 11,
+  "missing_count": 2,
+  "missing": [
+   "03",
+   "05"
+  ]
+ },
+ {
+  "brand": "Samsung",
+  "appliance": "غسالة ملابس",
+  "prefix": "AE",
+  "have": 6,
+  "lowest": 2,
+  "highest": 8,
+  "missing_count": 1,
+  "missing": [
+   "AE07"
+  ]
+ },
+ {
+  "brand": "Bosch",
+  "appliance": "غسالة ملابس",
+  "prefix": "E",
+  "have": 21,
+  "lowest": 1,
+  "highest": 92,
+  "missing_count": 5,
+  "missing": [
+   "E07",
+   "E09",
+   "E22",
+   "E24",
+   "E27"
+  ]
+ },
+ {
+  "brand": "Bosch",
+  "appliance": "مجفف",
+  "prefix": "E",
+  "have": 16,
+  "lowest": 1,
+  "highest": 90,
+  "missing_count": 2,
+  "missing": [
+   "E05",
+   "E07"
+  ]
+ },
+ {
+  "brand": "Bosch",
+  "appliance": "مجفف ملابس",
+  "prefix": "E",
+  "have": 16,
+  "lowest": 1,
+  "highest": 90,
+  "missing_count": 2,
+  "missing": [
+   "E05",
+   "E07"
+  ]
+ },
+ {
+  "brand": "Beko",
+  "appliance": "تكييف",
+  "prefix": "CH",
+  "have": 34,
+  "lowest": 1,
+  "highest": 93,
+  "missing_count": 9,
+  "missing": [
+   "CH07",
+   "CH08",
+   "CH20",
+   "CH24",
+   "CH25",
+   "CH28",
+   "CH47",
+   "CH48",
+   "CH49"
+  ]
+ },
+ {
+  "brand": "Beko",
+  "appliance": "مجفف",
+  "prefix": "E",
+  "have": 26,
+  "lowest": 1,
+  "highest": 31,
+  "missing_count": 4,
+  "missing": [
+   "E14",
+   "E15",
+   "E28",
+   "E29"
+  ]
+ },
+ {
+  "brand": "Beko",
+  "appliance": "مجفف ملابس",
+  "prefix": "E",
+  "have": 26,
+  "lowest": 1,
+  "highest": 31,
+  "missing_count": 4,
+  "missing": [
+   "E14",
+   "E15",
+   "E28",
+   "E29"
+  ]
+ },
+ {
+  "brand": "Beko",
+  "appliance": "ثلاجة",
+  "prefix": "E",
+  "have": 21,
+  "lowest": 0,
+  "highest": 24,
+  "missing_count": 2,
+  "missing": [
+   "E06",
+   "E07"
+  ]
+ },
+ {
+  "brand": "Whirlpool",
+  "appliance": "مجفف",
+  "prefix": "F",
+  "have": 18,
+  "lowest": 1,
+  "highest": 24,
+  "missing_count": 6,
+  "missing": [
+   "F05",
+   "F08",
+   "F09",
+   "F13",
+   "F16",
+   "F17"
+  ]
+ },
+ {
+  "brand": "Whirlpool",
+  "appliance": "مجفف ملابس",
+  "prefix": "F",
+  "have": 18,
+  "lowest": 1,
+  "highest": 24,
+  "missing_count": 6,
+  "missing": [
+   "F05",
+   "F08",
+   "F09",
+   "F13",
+   "F16",
+   "F17"
+  ]
+ },
+ {
+  "brand": "Whirlpool",
+  "appliance": "ميكروويف",
+  "prefix": "F",
+  "have": 6,
+  "lowest": 1,
+  "highest": 9,
+  "missing_count": 3,
+  "missing": [
+   "F04",
+   "F06",
+   "F08"
+  ]
+ },
+ {
+  "brand": "Whirlpool",
+  "appliance": "غسالة أطباق",
+  "prefix": "F",
+  "have": 12,
+  "lowest": 1,
+  "highest": 15,
+  "missing_count": 2,
+  "missing": [
+   "F05",
+   "F09"
+  ]
+ },
+ {
+  "brand": "Ariston",
+  "appliance": "فرن",
+  "prefix": "ER",
+  "have": 13,
+  "lowest": 1,
+  "highest": 99,
+  "missing_count": 3,
+  "missing": [
+   "ER03",
+   "ER04",
+   "ER08"
+  ]
+ },
+ {
+  "brand": "Ariston",
+  "appliance": "سخان مياه",
+  "prefix": "",
+  "have": 24,
+  "lowest": 9,
+  "highest": 337,
+  "missing_count": 2,
+  "missing": [
+   "330",
+   "334"
+  ]
+ },
+ {
+  "brand": "Ariston",
+  "appliance": "مجفف",
+  "prefix": "F",
+  "have": 15,
+  "lowest": 1,
+  "highest": 17,
+  "missing_count": 2,
+  "missing": [
+   "F06",
+   "F16"
+  ]
+ },
+ {
+  "brand": "Ariston",
+  "appliance": "مجفف ملابس",
+  "prefix": "F",
+  "have": 15,
+  "lowest": 1,
+  "highest": 17,
+  "missing_count": 2,
+  "missing": [
+   "F06",
+   "F16"
+  ]
+ },
+ {
+  "brand": "Indesit",
+  "appliance": "غسالة أطباق",
+  "prefix": "F",
+  "have": 13,
+  "lowest": 1,
+  "highest": 15,
+  "missing_count": 1,
+  "missing": [
+   "F05"
+  ]
+ },
+ {
+  "brand": "Hoover",
+  "appliance": "غسالة ملابس",
+  "prefix": "E",
+  "have": 22,
+  "lowest": 0,
+  "highest": 22,
+  "missing_count": 1,
+  "missing": [
+   "E19"
+  ]
+ },
+ {
+  "brand": "Zanussi",
+  "appliance": "غسالة ملابس",
+  "prefix": "E",
+  "have": 45,
+  "lowest": 1,
+  "highest": 97,
+  "missing_count": 10,
+  "missing": [
+   "E08",
+   "E09",
+   "E31",
+   "E32",
+   "E34",
+   "E38",
+   "E46",
+   "E47",
+   "E48",
+   "E49"
+  ]
+ },
+ {
+  "brand": "Zanussi",
+  "appliance": "ثلاجة",
+  "prefix": "E",
+  "have": 8,
+  "lowest": 1,
+  "highest": 11,
+  "missing_count": 3,
+  "missing": [
+   "E04",
+   "E05",
+   "E09"
+  ]
+ },
+ {
+  "brand": "Zanussi",
+  "appliance": "تكييف",
+  "prefix": "F",
+  "have": 8,
+  "lowest": 1,
+  "highest": 9,
+  "missing_count": 1,
+  "missing": [
+   "F07"
+  ]
+ },
+ {
+  "brand": "Electrolux",
+  "appliance": "فرن",
+  "prefix": "F",
+  "have": 124,
+  "lowest": 0,
+  "highest": 928,
+  "missing_count": 19,
+  "missing": [
+   "F17",
+   "F18",
+   "F19",
+   "F100",
+   "F103",
+   "F108",
+   "F190",
+   "F198",
+   "F199",
+   "F244",
+   "F245",
+   "F246",
+   "F248",
+   "F320",
+   "F328",
+   "F600",
+   "F607",
+   "F608",
+   "F609"
+  ]
+ },
+ {
+  "brand": "Electrolux",
+  "appliance": "غسالة ملابس",
+  "prefix": "E",
+  "have": 50,
+  "lowest": 10,
+  "highest": 98,
+  "missing_count": 12,
+  "missing": [
+   "E46",
+   "E47",
+   "E48",
+   "E49",
+   "E55",
+   "E56",
+   "E63",
+   "E64",
+   "E65",
+   "E67",
+   "E90",
+   "E96"
+  ]
+ },
+ {
+  "brand": "Electrolux",
+  "appliance": "غسالة أطباق",
+  "prefix": "I",
+  "have": 41,
+  "lowest": 0,
+  "highest": 95,
+  "missing_count": 4,
+  "missing": [
+   "I47",
+   "I48",
+   "I49",
+   "I68"
+  ]
+ },
+ {
+  "brand": "Electrolux",
+  "appliance": "مجفف",
+  "prefix": "E",
+  "have": 41,
+  "lowest": 4,
+  "highest": 98,
+  "missing_count": 4,
+  "missing": [
+   "E56",
+   "E69",
+   "E95",
+   "E96"
+  ]
+ },
+ {
+  "brand": "Electrolux",
+  "appliance": "مجفف ملابس",
+  "prefix": "E",
+  "have": 41,
+  "lowest": 4,
+  "highest": 98,
+  "missing_count": 4,
+  "missing": [
+   "E56",
+   "E69",
+   "E95",
+   "E96"
+  ]
+ },
+ {
+  "brand": "Electrolux",
+  "appliance": "دراير",
+  "prefix": "E",
+  "have": 24,
+  "lowest": 21,
+  "highest": 97,
+  "missing_count": 3,
+  "missing": [
+   "E60",
+   "E68",
+   "E69"
+  ]
+ },
+ {
+  "brand": "Toshiba",
+  "appliance": "تكييف",
+  "prefix": "E",
+  "have": 20,
+  "lowest": 1,
+  "highest": 31,
+  "missing_count": 5,
+  "missing": [
+   "E05",
+   "E07",
+   "E13",
+   "E14",
+   "E17"
+  ]
+ },
+ {
+  "brand": "Haier",
+  "appliance": "تكييف",
+  "prefix": "F",
+  "have": 23,
+  "lowest": 1,
+  "highest": 43,
+  "missing_count": 3,
+  "missing": [
+   "F05",
+   "F26",
+   "F29"
+  ]
+ },
+ {
+  "brand": "Haier",
+  "appliance": "غسالة أطباق",
+  "prefix": "E",
+  "have": 8,
+  "lowest": 1,
+  "highest": 30,
+  "missing_count": 3,
+  "missing": [
+   "E06",
+   "E07",
+   "E09"
+  ]
+ },
+ {
+  "brand": "Haier",
+  "appliance": "غسالة ملابس",
+  "prefix": "",
+  "have": 24,
+  "lowest": 0,
+  "highest": 85,
+  "missing_count": 3,
+  "missing": [
+   "21",
+   "23",
+   "28"
+  ]
+ },
+ {
+  "brand": "Midea",
+  "appliance": "غسالة ملابس",
+  "prefix": "E",
+  "have": 20,
+  "lowest": 1,
+  "highest": 80,
+  "missing_count": 2,
+  "missing": [
+   "E32",
+   "E39"
+  ]
+ },
+ {
+  "brand": "Midea",
+  "appliance": "غسالة أطباق",
+  "prefix": "E",
+  "have": 7,
+  "lowest": 1,
+  "highest": 8,
+  "missing_count": 1,
+  "missing": [
+   "E05"
+  ]
+ },
+ {
+  "brand": "Hisense",
+  "appliance": "تكييف",
+  "prefix": "",
+  "have": 43,
+  "lowest": 0,
+  "highest": 83,
+  "missing_count": 6,
+  "missing": [
+   "25",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32"
+  ]
+ },
+ {
+  "brand": "Hisense",
+  "appliance": "غسالة ملابس",
+  "prefix": "F",
+  "have": 11,
+  "lowest": 1,
+  "highest": 98,
+  "missing_count": 3,
+  "missing": [
+   "F02",
+   "F08",
+   "F09"
+  ]
+ },
+ {
+  "brand": "Hisense",
+  "appliance": "دراير",
+  "prefix": "E",
+  "have": 8,
+  "lowest": 0,
+  "highest": 8,
+  "missing_count": 1,
+  "missing": [
+   "E05"
+  ]
+ },
+ {
+  "brand": "Hisense",
+  "appliance": "مجفف",
+  "prefix": "E",
+  "have": 8,
+  "lowest": 0,
+  "highest": 8,
+  "missing_count": 1,
+  "missing": [
+   "E05"
+  ]
+ },
+ {
+  "brand": "Hisense",
+  "appliance": "مجفف ملابس",
+  "prefix": "E",
+  "have": 8,
+  "lowest": 0,
+  "highest": 8,
+  "missing_count": 1,
+  "missing": [
+   "E05"
+  ]
+ },
+ {
+  "brand": "Tornado",
+  "appliance": "تكييف",
+  "prefix": "E",
+  "have": 8,
+  "lowest": 1,
+  "highest": 9,
+  "missing_count": 1,
+  "missing": [
+   "E07"
+  ]
+ },
+ {
+  "brand": "Tornado",
+  "appliance": "غسالة أطباق",
+  "prefix": "F",
+  "have": 8,
+  "lowest": 1,
+  "highest": 9,
+  "missing_count": 1,
+  "missing": [
+   "F04"
+  ]
+ },
+ {
+  "brand": "Elba",
+  "appliance": "غسالة ملابس",
+  "prefix": "E",
+  "have": 8,
+  "lowest": 1,
+  "highest": 21,
+  "missing_count": 2,
+  "missing": [
+   "E08",
+   "E09"
+  ]
+ },
+ {
+  "brand": "GE Appliances",
+  "appliance": "ثلاجة",
+  "prefix": "",
+  "have": 77,
+  "lowest": 1,
+  "highest": 802,
+  "missing_count": 20,
+  "missing": [
+   "05",
+   "07",
+   "500",
+   "501",
+   "502",
+   "514",
+   "516",
+   "519",
+   "521",
+   "527",
+   "528",
+   "529",
+   "710",
+   "711",
+   "712",
+   "718",
+   "756",
+   "757",
+   "758",
+   "759"
+  ]
+ },
+ {
+  "brand": "O General",
+  "appliance": "تكييف",
+  "prefix": "",
+  "have": 57,
+  "lowest": 0,
+  "highest": 99,
+  "missing_count": 18,
+  "missing": [
+   "10",
+   "16",
+   "17",
+   "19",
+   "20",
+   "25",
+   "28",
+   "50",
+   "52",
+   "56",
+   "59",
+   "60",
+   "66",
+   "67",
+   "69",
+   "70",
+   "78",
+   "79"
+  ]
+ },
+ {
+  "brand": "Hobart",
+  "appliance": "غسالة أطباق",
+  "prefix": "",
+  "have": 77,
+  "lowest": 1,
+  "highest": 234,
+  "missing_count": 11,
+  "missing": [
+   "05",
+   "10",
+   "11",
+   "12",
+   "13",
+   "72",
+   "73",
+   "78",
+   "105",
+   "108",
+   "109"
+  ]
+ },
+ {
+  "brand": "Speed Queen",
+  "appliance": "غسالة ملابس",
+  "prefix": "",
+  "have": 24,
+  "lowest": 10,
+  "highest": 64,
+  "missing_count": 11,
+  "missing": [
+   "20",
+   "26",
+   "27",
+   "28",
+   "40",
+   "41",
+   "42",
+   "43",
+   "57",
+   "58",
+   "59"
+  ]
+ },
+ {
+  "brand": "Panasonic",
+  "appliance": "تكييف",
+  "prefix": "H",
+  "have": 41,
+  "lowest": 0,
+  "highest": 99,
+  "missing_count": 6,
+  "missing": [
+   "H10",
+   "H13",
+   "H18",
+   "H20",
+   "H22",
+   "H29"
+  ]
+ },
+ {
+  "brand": "Manitowoc",
+  "appliance": "ماكينات ثلج",
+  "prefix": "E",
+  "have": 32,
+  "lowest": 1,
+  "highest": 38,
+  "missing_count": 6,
+  "missing": [
+   "E06",
+   "E13",
+   "E14",
+   "E17",
+   "E18",
+   "E35"
+  ]
+ },
+ {
+  "brand": "Manitowoc",
+  "appliance": "ماكينة ثلج",
+  "prefix": "E",
+  "have": 32,
+  "lowest": 1,
+  "highest": 38,
+  "missing_count": 6,
+  "missing": [
+   "E06",
+   "E13",
+   "E14",
+   "E17",
+   "E18",
+   "E35"
+  ]
+ },
+ {
+  "brand": "Fujitsu",
+  "appliance": "تكييف",
+  "prefix": "",
+  "have": 46,
+  "lowest": 3,
+  "highest": 99,
+  "missing_count": 5,
+  "missing": [
+   "25",
+   "28",
+   "70",
+   "78",
+   "79"
+  ]
+ },
+ {
+  "brand": "GE Appliances",
+  "appliance": "أفران وبوتاجازات",
+  "prefix": "F",
+  "have": 7,
+  "lowest": 0,
+  "highest": 97,
+  "missing_count": 4,
+  "missing": [
+   "F01",
+   "F05",
+   "F06",
+   "F08"
+  ]
+ },
+ {
+  "brand": "Frigidaire",
+  "appliance": "دراير",
+  "prefix": "E",
+  "have": 20,
+  "lowest": 31,
+  "highest": 97,
+  "missing_count": 4,
+  "missing": [
+   "E60",
+   "E62",
+   "E68",
+   "E69"
+  ]
+ },
+ {
+  "brand": "GE Appliances",
+  "appliance": "سطح طبخ",
+  "prefix": "F",
+  "have": 7,
+  "lowest": 0,
+  "highest": 97,
+  "missing_count": 4,
+  "missing": [
+   "F01",
+   "F05",
+   "F06",
+   "F08"
+  ]
+ },
+ {
+  "brand": "Hotpoint",
+  "appliance": "غسالة ملابس",
+  "prefix": "F",
+  "have": 14,
+  "lowest": 1,
+  "highest": 18,
+  "missing_count": 4,
+  "missing": [
+   "F04",
+   "F10",
+   "F14",
+   "F17"
+  ]
+ },
+ {
+  "brand": "ASKO",
+  "appliance": "غسالة ملابس",
+  "prefix": "E",
+  "have": 12,
+  "lowest": 0,
+  "highest": 37,
+  "missing_count": 4,
+  "missing": [
+   "E04",
+   "E05",
+   "E08",
+   "E09"
+  ]
+ },
+ {
+  "brand": "Frigidaire",
+  "appliance": "مجفف",
+  "prefix": "E",
+  "have": 20,
+  "lowest": 31,
+  "highest": 97,
+  "missing_count": 4,
+  "missing": [
+   "E60",
+   "E62",
+   "E68",
+   "E69"
+  ]
+ },
+ {
+  "brand": "Miele",
+  "appliance": "مجفف",
+  "prefix": "F",
+  "have": 29,
+  "lowest": 1,
+  "highest": 252,
+  "missing_count": 4,
+  "missing": [
+   "F42",
+   "F44",
+   "F48",
+   "F49"
+  ]
+ },
+ {
+  "brand": "Miele",
+  "appliance": "مجفف ملابس",
+  "prefix": "F",
+  "have": 29,
+  "lowest": 1,
+  "highest": 252,
+  "missing_count": 4,
+  "missing": [
+   "F42",
+   "F44",
+   "F48",
+   "F49"
+  ]
+ },
+ {
+  "brand": "Frigidaire",
+  "appliance": "مجفف ملابس",
+  "prefix": "E",
+  "have": 20,
+  "lowest": 31,
+  "highest": 97,
+  "missing_count": 4,
+  "missing": [
+   "E60",
+   "E62",
+   "E68",
+   "E69"
+  ]
+ },
+ {
+  "brand": "Panasonic",
+  "appliance": "ميكروويف",
+  "prefix": "H",
+  "have": 7,
+  "lowest": 0,
+  "highest": 99,
+  "missing_count": 4,
+  "missing": [
+   "H91",
+   "H92",
+   "H93",
+   "H94"
+  ]
+ },
+ {
+  "brand": "Siemens",
+  "appliance": "أفران وبوتاجازات",
+  "prefix": "ER",
+  "have": 7,
+  "lowest": 1,
+  "highest": 15,
+  "missing_count": 3,
+  "missing": [
+   "ER05",
+   "ER07",
+   "ER08"
+  ]
+ },
+ {
+  "brand": "Miele",
+  "appliance": "غسالة أطباق",
+  "prefix": "F",
+  "have": 40,
+  "lowest": 0,
+  "highest": 607,
+  "missing_count": 3,
+  "missing": [
+   "F10",
+   "F16",
+   "F17"
+  ]
+ },
+ {
+  "brand": "Gorenje",
+  "appliance": "غسالة ملابس",
+  "prefix": "F",
+  "have": 10,
+  "lowest": 1,
+  "highest": 24,
+  "missing_count": 3,
+  "missing": [
+   "F02",
+   "F08",
+   "F09"
+  ]
+ },
+ {
+  "brand": "Hitachi",
+  "appliance": "غسالة ملابس",
+  "prefix": "C",
+  "have": 7,
+  "lowest": 0,
+  "highest": 9,
+  "missing_count": 3,
+  "missing": [
+   "C05",
+   "C06",
+   "C07"
+  ]
+ },
+ {
+  "brand": "Voltas Beko",
+  "appliance": "غسالة ملابس",
+  "prefix": "E",
+  "have": 15,
+  "lowest": 1,
+  "highest": 18,
+  "missing_count": 3,
+  "missing": [
+   "E14",
+   "E15",
+   "E16"
+  ]
+ },
+ {
+  "brand": "Danby",
+  "appliance": "غسالة ملابس",
+  "prefix": "E",
+  "have": 10,
+  "lowest": 1,
+  "highest": 30,
+  "missing_count": 3,
+  "missing": [
+   "E07",
+   "E08",
+   "E09"
+  ]
+ },
+ {
+  "brand": "Magic Chef",
+  "appliance": "غسالة ملابس",
+  "prefix": "E",
+  "have": 10,
+  "lowest": 1,
+  "highest": 30,
+  "missing_count": 3,
+  "missing": [
+   "E07",
+   "E08",
+   "E09"
+  ]
+ },
+ {
+  "brand": "Siemens",
+  "appliance": "فرن",
+  "prefix": "ER",
+  "have": 7,
+  "lowest": 1,
+  "highest": 15,
+  "missing_count": 3,
+  "missing": [
+   "ER05",
+   "ER07",
+   "ER08"
+  ]
+ },
+ {
+  "brand": "Hotpoint",
+  "appliance": "فرن",
+  "prefix": "F",
+  "have": 14,
+  "lowest": 1,
+  "highest": 53,
+  "missing_count": 3,
+  "missing": [
+   "F10",
+   "F11",
+   "F15"
+  ]
+ },
+ {
+  "brand": "GE Appliances",
+  "appliance": "ميكروويف",
+  "prefix": "F",
+  "have": 7,
+  "lowest": 1,
+  "highest": 10,
+  "missing_count": 3,
+  "missing": [
+   "F07",
+   "F08",
+   "F09"
+  ]
+ },
+ {
+  "brand": "Orient",
+  "appliance": "تكييف",
+  "prefix": "F",
+  "have": 8,
+  "lowest": 0,
+  "highest": 9,
+  "missing_count": 2,
+  "missing": [
+   "F05",
+   "F07"
+  ]
+ },
+ {
+  "brand": "Arçelik",
+  "appliance": "ثلاجة",
+  "prefix": "E",
+  "have": 20,
+  "lowest": 0,
+  "highest": 24,
+  "missing_count": 2,
+  "missing": [
+   "E06",
+   "E07"
+  ]
+ },
+ {
+  "brand": "Grundig",
+  "appliance": "ثلاجة",
+  "prefix": "E",
+  "have": 20,
+  "lowest": 0,
+  "highest": 24,
+  "missing_count": 2,
+  "missing": [
+   "E06",
+   "E07"
+  ]
+ },
+ {
+  "brand": "Blomberg",
+  "appliance": "ثلاجة",
+  "prefix": "E",
+  "have": 20,
+  "lowest": 0,
+  "highest": 24,
+  "missing_count": 2,
+  "missing": [
+   "E06",
+   "E07"
+  ]
+ },
+ {
+  "brand": "Altus",
+  "appliance": "ثلاجة",
+  "prefix": "E",
+  "have": 20,
+  "lowest": 0,
+  "highest": 24,
+  "missing_count": 2,
+  "missing": [
+   "E06",
+   "E07"
+  ]
+ },
+ {
+  "brand": "Vestel",
+  "appliance": "ثلاجة",
+  "prefix": "E",
+  "have": 9,
+  "lowest": 1,
+  "highest": 11,
+  "missing_count": 2,
+  "missing": [
+   "E04",
+   "E05"
+  ]
+ },
+ {
+  "brand": "U-Line",
+  "appliance": "ثلاجة",
+  "prefix": "E",
+  "have": 8,
+  "lowest": 0,
+  "highest": 9,
+  "missing_count": 2,
+  "missing": [
+   "E04",
+   "E08"
+  ]
+ },
+ {
+  "brand": "Rheem",
+  "appliance": "سخان",
+  "prefix": "C",
+  "have": 10,
+  "lowest": 1,
+  "highest": 13,
+  "missing_count": 2,
+  "missing": [
+   "C03",
+   "C09"
+  ]
+ },
+ {
+  "brand": "Rheem",
+  "appliance": "سخان مياه",
+  "prefix": "C",
+  "have": 10,
+  "lowest": 1,
+  "highest": 13,
+  "missing_count": 2,
+  "missing": [
+   "C03",
+   "C09"
+  ]
+ },
+ {
+  "brand": "Neff",
+  "appliance": "غسالة أطباق",
+  "prefix": "E",
+  "have": 28,
+  "lowest": 1,
+  "highest": 31,
+  "missing_count": 2,
+  "missing": [
+   "E28",
+   "E29"
+  ]
+ },
+ {
+  "brand": "Thermador",
+  "appliance": "غسالة أطباق",
+  "prefix": "E",
+  "have": 17,
+  "lowest": 12,
+  "highest": 110,
+  "missing_count": 2,
+  "missing": [
+   "E13",
+   "E19"
+  ]
+ },
+ {
+  "brand": "White Point",
+  "appliance": "غسالة ملابس",
+  "prefix": "E",
+  "have": 9,
+  "lowest": 0,
+  "highest": 20,
+  "missing_count": 2,
+  "missing": [
+   "E08",
+   "E09"
+  ]
+ },
+ {
+  "brand": "Godrej",
+  "appliance": "غسالة ملابس",
+  "prefix": "E",
+  "have": 12,
+  "lowest": 0,
+  "highest": 30,
+  "missing_count": 2,
+  "missing": [
+   "E08",
+   "E09"
+  ]
+ },
+ {
+  "brand": "Panasonic",
+  "appliance": "غسالة ملابس",
+  "prefix": "H",
+  "have": 14,
+  "lowest": 1,
+  "highest": 51,
+  "missing_count": 2,
+  "missing": [
+   "H03",
+   "H06"
+  ]
+ },
+ {
+  "brand": "Hotpoint",
+  "appliance": "مجفف",
+  "prefix": "F",
+  "have": 15,
+  "lowest": 1,
+  "highest": 17,
+  "missing_count": 2,
+  "missing": [
+   "F06",
+   "F16"
+  ]
+ },
+ {
+  "brand": "Hotpoint",
+  "appliance": "مجفف ملابس",
+  "prefix": "F",
+  "have": 15,
+  "lowest": 1,
+  "highest": 17,
+  "missing_count": 2,
+  "missing": [
+   "F06",
+   "F16"
+  ]
+ },
+ {
+  "brand": "Blue Star",
+  "appliance": "تكييف",
+  "prefix": "E",
+  "have": 9,
+  "lowest": 0,
+  "highest": 9,
+  "missing_count": 1,
+  "missing": [
+   "E07"
+  ]
+ },
+ {
+  "brand": "Voltas",
+  "appliance": "تكييف",
+  "prefix": "E",
+  "have": 6,
+  "lowest": 0,
+  "highest": 6,
+  "missing_count": 1,
+  "missing": [
+   "E04"
+  ]
+ },
+ {
+  "brand": "A.O. Smith",
+  "appliance": "سخان",
+  "prefix": "E",
+  "have": 10,
+  "lowest": 1,
+  "highest": 11,
+  "missing_count": 1,
+  "missing": [
+   "E08"
+  ]
+ },
+ {
+  "brand": "A.O. Smith",
+  "appliance": "سخان مياه",
+  "prefix": "E",
+  "have": 10,
+  "lowest": 1,
+  "highest": 11,
+  "missing_count": 1,
+  "missing": [
+   "E08"
+  ]
+ },
+ {
+  "brand": "Hotpoint",
+  "appliance": "غسالة أطباق",
+  "prefix": "F",
+  "have": 13,
+  "lowest": 1,
+  "highest": 15,
+  "missing_count": 1,
+  "missing": [
+   "F05"
+  ]
+ },
+ {
+  "brand": "Amica",
+  "appliance": "غسالة أطباق",
+  "prefix": "E",
+  "have": 6,
+  "lowest": 1,
+  "highest": 7,
+  "missing_count": 1,
+  "missing": [
+   "E03"
+  ]
+ },
+ {
+  "brand": "Avanti",
+  "appliance": "غسالة أطباق",
+  "prefix": "F",
+  "have": 8,
+  "lowest": 1,
+  "highest": 9,
+  "missing_count": 1,
+  "missing": [
+   "F04"
+  ]
+ },
+ {
+  "brand": "Danby",
+  "appliance": "غسالة أطباق",
+  "prefix": "F",
+  "have": 8,
+  "lowest": 1,
+  "highest": 9,
+  "missing_count": 1,
+  "missing": [
+   "F04"
+  ]
+ },
+ {
+  "brand": "White Point",
+  "appliance": "غسالة أطباق",
+  "prefix": "F",
+  "have": 7,
+  "lowest": 2,
+  "highest": 9,
+  "missing_count": 1,
+  "missing": [
+   "F04"
+  ]
+ },
+ {
+  "brand": "Smeg",
+  "appliance": "غسالة ملابس",
+  "prefix": "E",
+  "have": 23,
+  "lowest": 1,
+  "highest": 120,
+  "missing_count": 1,
+  "missing": [
+   "E19"
+  ]
+ },
+ {
+  "brand": "Universal",
+  "appliance": "غسالة ملابس",
+  "prefix": "E",
+  "have": 20,
+  "lowest": 1,
+  "highest": 62,
+  "missing_count": 1,
+  "missing": [
+   "E08"
+  ]
+ },
+ {
+  "brand": "Siemens",
+  "appliance": "غسالة ملابس",
+  "prefix": "F",
+  "have": 19,
+  "lowest": 1,
+  "highest": 37,
+  "missing_count": 1,
+  "missing": [
+   "F24"
+  ]
+ },
+ {
+  "brand": "Scotsman",
+  "appliance": "ماكينات ثلج",
+  "prefix": "",
+  "have": 7,
+  "lowest": 1,
+  "highest": 8,
+  "missing_count": 1,
+  "missing": [
+   "06"
+  ]
+ },
+ {
+  "brand": "Scotsman",
+  "appliance": "ماكينة ثلج",
+  "prefix": "",
+  "have": 7,
+  "lowest": 1,
+  "highest": 8,
+  "missing_count": 1,
+  "missing": [
+   "06"
+  ]
+ },
+ {
+  "brand": "GE Appliances",
+  "appliance": "مجفف",
+  "prefix": "E",
+  "have": 10,
+  "lowest": 1,
+  "highest": 14,
+  "missing_count": 1,
+  "missing": [
+   "E09"
+  ]
+ },
+ {
+  "brand": "GE Appliances",
+  "appliance": "مجفف ملابس",
+  "prefix": "E",
+  "have": 10,
+  "lowest": 1,
+  "highest": 14,
+  "missing_count": 1,
+  "missing": [
+   "E09"
+  ]
+ }
+]

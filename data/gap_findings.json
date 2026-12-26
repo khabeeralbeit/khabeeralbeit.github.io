@@ -1,0 +1,23 @@
+{
+ "note": "Per-code findings for the numbering gaps in www/data/code_gaps.json. status: documented (meaning + source), conflicting (two readings, both shown), not_in_sources (the maker's own list has no such code). Only 'documented' and 'conflicting' may become a page; 'not_in_sources' is a line on the hub, never a page with an invented meaning.",
+ "LG|غسالة ملابس": {
+  "E05": {"status": "not_in_sources", "checked": ["https://www.lg.com/us/support/help-library/lg-front-load-washer-error-code-list--20155069413456", "https://www.lg.com/us/support/help-library/lg-top-load-washer-error-code-list--20154403824105"]},
+  "E06": {"status": "not_in_sources", "checked": ["https://www.lg.com/us/support/help-library/lg-front-load-washer-error-code-list--20155069413456", "https://www.lg.com/us/support/help-library/lg-top-load-washer-error-code-list--20154403824105"]},
+  "E08": {"status": "not_in_sources", "checked": ["https://www.lg.com/us/support/help-library/lg-front-load-washer-error-code-list--20155069413456", "https://www.lg.com/us/support/help-library/lg-top-load-washer-error-code-list--20154403824105"]},
+  "E09": {"status": "not_in_sources", "checked": ["https://www.lg.com/us/support/help-library/lg-front-load-washer-error-code-list--20155069413456", "https://www.lg.com/us/support/help-library/lg-top-load-washer-error-code-list--20154403824105"]}
+ },
+ "LG|تكييف": {
+  "CH08": {"status": "documented",
+           "m": "عطل في مروحة الوحدة الداخلية: الموتور أو توصيله.",
+           "k": "مروحة داخلية مش بتلف بحرية، أو مفيش فولت واصل لموتور المروحة.",
+           "f": "لف المروحة بإيدك واتأكد إنها مش محبوسة، وقيس الفولت على موتور المروحة (بيتغير من 120 لـ170 فولت حسب السرعة).",
+           "s": "LG air conditioner fault codes — Orion Air",
+           "u": "https://orionair.co.uk/lg_air_con_fault_codes.htm",
+           "l": "2 - الفنيون"}
+ },
+ "LG|فرن": {
+  "F05": {"status": "needs_source", "note": "LG's own range list shows the codes as images only; the meaning cannot be read from it. Not written."},
+  "F06": {"status": "needs_source", "note": "same"},
+  "F08": {"status": "needs_source", "note": "same"}
+ }
+}
