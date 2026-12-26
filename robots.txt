@@ -1,38 +1,29 @@
 User-agent: *
 Allow: /
-Disallow: /dev/
 
 User-agent: Googlebot
 Allow: /
-Disallow: /dev/
 
 User-agent: Bingbot
 Allow: /
-Disallow: /dev/
 
 User-agent: OAI-SearchBot
 Allow: /
-Disallow: /dev/
 
 User-agent: GPTBot
 Allow: /
-Disallow: /dev/
 
 User-agent: PerplexityBot
 Allow: /
-Disallow: /dev/
 
 User-agent: ClaudeBot
 Allow: /
-Disallow: /dev/
 
 User-agent: Google-Extended
 Allow: /
-Disallow: /dev/
 
 User-agent: Applebot
 Allow: /
-Disallow: /dev/
 
 Sitemap: https://khabeeralbeit.com/sitemap.xml
 Sitemap: https://khabeeralbeit.com/sitemap-en.xml
