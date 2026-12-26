@@ -1,11 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://khabeeralbeit.com/dev/</loc></url>
+<url><loc>https://khabeeralbeit.com/dev/cooking/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/cooking/فرن/فرن-أكواد-f01-و-f02-و-f1-و-f1-2-و-f1-3-و-f1-h-و-f1-l-و-f2-و-f3-1-و-f3-e1-في-فرن-/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/cooking/فرن/فرن-أكواد-f03-و-f04-و-f06-و-f1-7-و-f1-9-و-f1-e-و-f3-و-f6-و-f1-e1-و-f1-e2-و-f1-e5/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/cooking/فرن/فرن-أكواد-f05-و-f5-و-f5-e0-و-f5-e2-و-f5-e3-و-f5-e7-و-f7-e1-في-فرن-whirlpool-مشكل/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/cooking/فرن/فرن-أكواد-f1-e7-و-f1-e9-و-f6-e0-و-f6-e1-و-f6-e3-و-f6-e4-في-فرن-whirlpool-مشكلة-ف/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/cooking/فرن/فرن-أكواد-f2-e1-و-f2-e2-و-f2-e3-و-f2-e4-و-f2-e5-و-f2-e6-في-فرن-whirlpool-مشكلة-ف/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/cooking/فرن/فرن-أكواد-fc-e4-و-fc-e5-و-fc-e6-و-fc-e9-في-فرن-whirlpool-مشكلة-في-هوائي-الواي-فا/</loc></url>
+<url><loc>https://khabeeralbeit.com/dev/cooling/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/cooling/تكييف-سبليت/تكييف-سبليت-أكواد-04-و-09-في-تكييف-توشيبا-كابل-الوصل-أو-مفيش-تغيير-في-الحرارة/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/cooling/تكييف-سبليت/تكييف-سبليت-أكواد-e2-إلى-e8-في-تكييف-زانوسي-حماية-الكومبروسر-والفريون/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/cooling/تكييف-سبليت/تكييف-سبليت-كود-e1-خطأ-تواصل-بين-الوحدة-الداخلية-والخارجية/</loc></url>
@@ -16,6 +19,7 @@
 <url><loc>https://khabeeralbeit.com/dev/cooling/تكييف-سبليت/تكييف-سبليت-كود-p6-سيريس-ab-حماية-من-الضغط-العالي/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/cooling/ثلاجة/ثلاجة-lg-مش-بتبرد-كفاية-أو-مش-باردة-كفاية/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/cooling/ثلاجة/ثلاجة-سامسونج-مش-بتبرد/</loc></url>
+<url><loc>https://khabeeralbeit.com/dev/en/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/en/builtin/cooker-hood/cooker-hood-4c24787d4b/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/en/cooking/gas-cooker/gas-cooker-21984c09f2/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/en/cooking/gas-cooker/gas-cooker-52a328aa2f/</loc></url>
@@ -278,6 +282,7 @@
 <url><loc>https://khabeeralbeit.com/dev/en/water/water-pump/water-pump-ebbbd316ec/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/en/water/water-pump/water-pump-f645a2e27d/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/en/water/water-pump/water-pump-f8fa666f55/</loc></url>
+<url><loc>https://khabeeralbeit.com/dev/es/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/es/air/air-purifier/air-purifier-3353372bb0/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/es/air/electric-heater/electric-heater-2d514f3b17/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/es/builtin/cooker-hood/cooker-hood-4c24787d4b/</loc></url>
@@ -770,6 +775,7 @@
 <url><loc>https://khabeeralbeit.com/dev/es/water/water-pump/water-pump-ebbbd316ec/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/es/water/water-pump/water-pump-f645a2e27d/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/es/water/water-pump/water-pump-f8fa666f55/</loc></url>
+<url><loc>https://khabeeralbeit.com/dev/hi/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/hi/builtin/gas-hob/gas-hob-3a87aa6c7c/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/hi/cooking/gas-cooker/gas-cooker-52a328aa2f/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/hi/cooking/gas-cooker/gas-cooker-8c34f293ec/</loc></url>
@@ -1115,6 +1121,7 @@
 <url><loc>https://khabeeralbeit.com/dev/hi/water/water-pump/water-pump-ebbbd316ec/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/hi/water/water-pump/water-pump-f645a2e27d/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/hi/water/water-pump/water-pump-f8fa666f55/</loc></url>
+<url><loc>https://khabeeralbeit.com/dev/home/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/home/ثلاجة/ثلاجة-أكواد-f0-في-ثلاجة-هيتاشي-معنى-كل-رقم/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/home/ثلاجة/ثلاجة-كود-a1-حساس-أو-قراية-حرارة-خارج-المدى-في-الوين-كولر/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/home/ثلاجة/ثلاجة-كود-a2-حساس-أو-قراية-حرارة-خارج-المدى-في-الوين-كولر/</loc></url>
@@ -1168,8 +1175,10 @@
 <url><loc>https://khabeeralbeit.com/dev/home/غسالة/غسالة-كود-ue-في-غسالة-lg-الحمل-مش-متوازن/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/home/مجفف-ملابس/مجفف-ملابس-إزاي-أنض-ف-المبادل-الحراري-في-المجفف/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/home/مجفف-ملابس/مجفف-ملابس-الهدوم-بتطلع-مش-ناشفة-بعد-دورة-المجفف/</loc></url>
+<url><loc>https://khabeeralbeit.com/dev/kitchen/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/kitchen/غسالة-أطباق/غسالة-أطباق-أكواد-e05-وe06-وe07-وe08-وe09-وe10-وe12-وe14-وe15-وe16-وe17-في-غسالة/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/kitchen/غسالة-أطباق/غسالة-أطباق-كود-e02-في-غسالة-أطباق-candy-المية-مش-داخلة/</loc></url>
+<url><loc>https://khabeeralbeit.com/dev/tr/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/tr/cooling/split-air-conditioner/split-air-conditioner-4876a1ccea/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/tr/cooling/split-air-conditioner/split-air-conditioner-4db1794431/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/tr/home/dishwasher/dishwasher-ba53aa8c60/</loc></url>
@@ -1186,6 +1195,7 @@
 <url><loc>https://khabeeralbeit.com/dev/tr/home/washing-machine/washing-machine-a039b26dc2/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/tr/home/washing-machine/washing-machine-d0653c0f65/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/tr/home/washing-machine/washing-machine-e5fd099ef5/</loc></url>
+<url><loc>https://khabeeralbeit.com/dev/ur/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/ur/air/air-purifier/air-purifier-3353372bb0/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/ur/builtin/cooker-hood/cooker-hood-4c24787d4b/</loc></url>
 <url><loc>https://khabeeralbeit.com/dev/ur/builtin/gas-hob/gas-hob-3a87aa6c7c/</loc></url>
