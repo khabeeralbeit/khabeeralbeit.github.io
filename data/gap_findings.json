@@ -90,5 +90,16 @@
    "status": "needs_source",
    "note": "not checked yet: needs the LG/Samsung service manual for the E46x block"
   }
+ },
+ "Hoover|غسالة ملابس": {
+  "E19": {
+   "status": "documented",
+   "m": "خطأ اتصال داخلي في ناقل البيانات بين كروت البوردة.",
+   "k": "عطل في التوصيلات بين الكروت، أو كارتة تالفة.",
+   "f": "اقفل الجهاز من الكهربا وافتحه تاني (power cycle)؛ لو الكود رجع يبقى محتاج فحص فني.",
+   "s": "Hoover washing machine error codes — Whitegoods Help",
+   "u": "https://www.whitegoodshelp.co.uk/hoover-washing-machine-error-codes/",
+   "l": "2 - الفنيون"
+  }
  }
 }
