@@ -1,0 +1,714 @@
+[
+ {
+  "app": "washing-machine",
+  "meaning": "أكواد محتاجة زيارة فني (زيارة مهندس).",
+  "keep": "/c/smeg/washing-machine/e01/",
+  "members": [
+   {
+    "url": "/c/smeg/washing-machine/e02/",
+    "code": "e02",
+    "brand": "سميج",
+    "words": 239
+   },
+   {
+    "url": "/c/smeg/washing-machine/e03/",
+    "code": "e03",
+    "brand": "سميج",
+    "words": 239
+   },
+   {
+    "url": "/c/smeg/washing-machine/e120/",
+    "code": "e120",
+    "brand": "سميج",
+    "words": 238
+   },
+   {
+    "url": "/c/smeg/washing-machine/e04/",
+    "code": "e04",
+    "brand": "سميج",
+    "words": 225
+   },
+   {
+    "url": "/c/smeg/washing-machine/e07/",
+    "code": "e07",
+    "brand": "سميج",
+    "words": 225
+   },
+   {
+    "url": "/c/smeg/washing-machine/e08/",
+    "code": "e08",
+    "brand": "سميج",
+    "words": 225
+   },
+   {
+    "url": "/c/smeg/washing-machine/e09/",
+    "code": "e09",
+    "brand": "سميج",
+    "words": 225
+   },
+   {
+    "url": "/c/smeg/washing-machine/e10/",
+    "code": "e10",
+    "brand": "سميج",
+    "words": 225
+   },
+   {
+    "url": "/c/smeg/washing-machine/e11/",
+    "code": "e11",
+    "brand": "سميج",
+    "words": 225
+   },
+   {
+    "url": "/c/smeg/washing-machine/e13/",
+    "code": "e13",
+    "brand": "سميج",
+    "words": 225
+   },
+   {
+    "url": "/c/smeg/washing-machine/e14/",
+    "code": "e14",
+    "brand": "سميج",
+    "words": 225
+   },
+   {
+    "url": "/c/smeg/washing-machine/e15/",
+    "code": "e15",
+    "brand": "سميج",
+    "words": 225
+   },
+   {
+    "url": "/c/smeg/washing-machine/e16/",
+    "code": "e16",
+    "brand": "سميج",
+    "words": 225
+   },
+   {
+    "url": "/c/smeg/washing-machine/e25/",
+    "code": "e25",
+    "brand": "سميج",
+    "words": 225
+   },
+   {
+    "url": "/c/smeg/washing-machine/e26/",
+    "code": "e26",
+    "brand": "سميج",
+    "words": 225
+   },
+   {
+    "url": "/c/smeg/washing-machine/e28/",
+    "code": "e28",
+    "brand": "سميج",
+    "words": 225
+   },
+   {
+    "url": "/c/smeg/washing-machine/e29/",
+    "code": "e29",
+    "brand": "سميج",
+    "words": 225
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "عطل حساس MEMS؛ وفي بعض الموديلات 8E و BE معناهم عطل حساس اهتزاز.",
+  "keep": "/c/samsung/washing-machine/bc/",
+  "members": [
+   {
+    "url": "/c/samsung/washing-machine/bc2/",
+    "code": "bc2",
+    "brand": "سامسونج",
+    "words": 570
+   },
+   {
+    "url": "/c/samsung/washing-machine/1-8c/",
+    "code": "1-8c",
+    "brand": "سامسونج",
+    "words": 564
+   },
+   {
+    "url": "/c/samsung/washing-machine/1-bc/",
+    "code": "1-bc",
+    "brand": "سامسونج",
+    "words": 564
+   },
+   {
+    "url": "/c/samsung/washing-machine/8c/",
+    "code": "8c",
+    "brand": "سامسونج",
+    "words": 563
+   },
+   {
+    "url": "/c/samsung/washing-machine/8c1/",
+    "code": "8c1",
+    "brand": "سامسونج",
+    "words": 563
+   },
+   {
+    "url": "/c/samsung/washing-machine/8c2/",
+    "code": "8c2",
+    "brand": "سامسونج",
+    "words": 563
+   },
+   {
+    "url": "/c/samsung/washing-machine/18c1/",
+    "code": "18c1",
+    "brand": "سامسونج",
+    "words": 562
+   },
+   {
+    "url": "/c/samsung/washing-machine/18c2/",
+    "code": "18c2",
+    "brand": "سامسونج",
+    "words": 562
+   },
+   {
+    "url": "/c/samsung/washing-machine/1bc1/",
+    "code": "1bc1",
+    "brand": "سامسونج",
+    "words": 562
+   },
+   {
+    "url": "/c/samsung/washing-machine/8e/",
+    "code": "8e",
+    "brand": "سامسونج",
+    "words": 548
+   },
+   {
+    "url": "/c/samsung/washing-machine/8e1/",
+    "code": "8e1",
+    "brand": "سامسونج",
+    "words": 548
+   },
+   {
+    "url": "/c/samsung/washing-machine/bc1/",
+    "code": "bc1",
+    "brand": "سامسونج",
+    "words": 548
+   },
+   {
+    "url": "/c/samsung/washing-machine/1bc2/",
+    "code": "1bc2",
+    "brand": "سامسونج",
+    "words": 547
+   },
+   {
+    "url": "/c/samsung/washing-machine/be1/",
+    "code": "be1",
+    "brand": "سامسونج",
+    "words": 316
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "عطل اتصال بين البوردات.",
+  "keep": "/c/samsung/washing-machine/ac/",
+  "members": [
+   {
+    "url": "/c/samsung/washing-machine/ae/",
+    "code": "ae",
+    "brand": "سامسونج",
+    "words": 496
+   },
+   {
+    "url": "/c/samsung/washing-machine/1-ac/",
+    "code": "1-ac",
+    "brand": "سامسونج",
+    "words": 481
+   },
+   {
+    "url": "/c/samsung/washing-machine/1ac6/",
+    "code": "1ac6",
+    "brand": "سامسونج",
+    "words": 479
+   },
+   {
+    "url": "/c/samsung/washing-machine/ac3/",
+    "code": "ac3",
+    "brand": "سامسونج",
+    "words": 479
+   },
+   {
+    "url": "/c/samsung/washing-machine/ac4/",
+    "code": "ac4",
+    "brand": "سامسونج",
+    "words": 479
+   },
+   {
+    "url": "/c/samsung/washing-machine/ac5/",
+    "code": "ac5",
+    "brand": "سامسونج",
+    "words": 479
+   },
+   {
+    "url": "/c/samsung/washing-machine/acb/",
+    "code": "acb",
+    "brand": "سامسونج",
+    "words": 479
+   },
+   {
+    "url": "/c/samsung/washing-machine/ae4/",
+    "code": "ae4",
+    "brand": "سامسونج",
+    "words": 479
+   },
+   {
+    "url": "/c/samsung/washing-machine/ae5/",
+    "code": "ae5",
+    "brand": "سامسونج",
+    "words": 479
+   },
+   {
+    "url": "/c/samsung/washing-machine/ae6/",
+    "code": "ae6",
+    "brand": "سامسونج",
+    "words": 479
+   },
+   {
+    "url": "/c/samsung/washing-machine/aeb/",
+    "code": "aeb",
+    "brand": "سامسونج",
+    "words": 479
+   },
+   {
+    "url": "/c/samsung/washing-machine/ac6/",
+    "code": "ac6",
+    "brand": "سامسونج",
+    "words": 465
+   },
+   {
+    "url": "/c/samsung/washing-machine/ac7/",
+    "code": "ac7",
+    "brand": "سامسونج",
+    "words": 465
+   },
+   {
+    "url": "/c/samsung/washing-machine/ae8/",
+    "code": "ae8",
+    "brand": "سامسونج",
+    "words": 465
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "عطل باب: الغسالة مش شايفة الباب مقفول ومتأمّن.",
+  "keep": "/c/samsung/washing-machine/dc1/",
+  "members": [
+   {
+    "url": "/c/samsung/washing-machine/de/",
+    "code": "de",
+    "brand": "سامسونج",
+    "words": 583
+   },
+   {
+    "url": "/c/samsung/washing-machine/de1/",
+    "code": "de1",
+    "brand": "سامسونج",
+    "words": 583
+   },
+   {
+    "url": "/c/samsung/washing-machine/de2/",
+    "code": "de2",
+    "brand": "سامسونج",
+    "words": 583
+   },
+   {
+    "url": "/c/samsung/washing-machine/1-dc/",
+    "code": "1-dc",
+    "brand": "سامسونج",
+    "words": 578
+   },
+   {
+    "url": "/c/samsung/washing-machine/1dc1/",
+    "code": "1dc1",
+    "brand": "سامسونج",
+    "words": 576
+   },
+   {
+    "url": "/c/samsung/washing-machine/1dc4/",
+    "code": "1dc4",
+    "brand": "سامسونج",
+    "words": 576
+   },
+   {
+    "url": "/c/samsung/washing-machine/d5/",
+    "code": "d5",
+    "brand": "سامسونج",
+    "words": 576
+   },
+   {
+    "url": "/c/samsung/washing-machine/dl/",
+    "code": "dl",
+    "brand": "سامسونج",
+    "words": 576
+   },
+   {
+    "url": "/c/samsung/washing-machine/ds/",
+    "code": "ds",
+    "brand": "سامسونج",
+    "words": 576
+   },
+   {
+    "url": "/c/samsung/washing-machine/fl/",
+    "code": "fl",
+    "brand": "سامسونج",
+    "words": 576
+   },
+   {
+    "url": "/c/samsung/washing-machine/l0/",
+    "code": "l0",
+    "brand": "سامسونج",
+    "words": 576
+   },
+   {
+    "url": "/c/samsung/washing-machine/lo/",
+    "code": "lo",
+    "brand": "سامسونج",
+    "words": 576
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "عطل في الموديول الإلكتروني.",
+  "keep": "/c/hisense/washing-machine/f04/",
+  "members": [
+   {
+    "url": "/c/gorenje/washing-machine/f04/",
+    "code": "f04",
+    "brand": "جورينيه",
+    "words": 204
+   },
+   {
+    "url": "/c/hisense/washing-machine/f05/",
+    "code": "f05",
+    "brand": "هايسنس",
+    "words": 199
+   },
+   {
+    "url": "/c/hisense/washing-machine/f06/",
+    "code": "f06",
+    "brand": "هايسنس",
+    "words": 199
+   },
+   {
+    "url": "/c/hisense/washing-machine/f07/",
+    "code": "f07",
+    "brand": "هايسنس",
+    "words": 199
+   },
+   {
+    "url": "/c/hisense/washing-machine/f23/",
+    "code": "f23",
+    "brand": "هايسنس",
+    "words": 199
+   },
+   {
+    "url": "/c/gorenje/washing-machine/f05/",
+    "code": "f05",
+    "brand": "جورينيه",
+    "words": 190
+   },
+   {
+    "url": "/c/gorenje/washing-machine/f06/",
+    "code": "f06",
+    "brand": "جورينيه",
+    "words": 190
+   },
+   {
+    "url": "/c/gorenje/washing-machine/f07/",
+    "code": "f07",
+    "brand": "جورينيه",
+    "words": 190
+   },
+   {
+    "url": "/c/gorenje/washing-machine/f23/",
+    "code": "f23",
+    "brand": "جورينيه",
+    "words": 190
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "عطل سيستم.",
+  "keep": "/c/samsung/washing-machine/5f/",
+  "members": [
+   {
+    "url": "/c/samsung/washing-machine/ie/",
+    "code": "ie",
+    "brand": "سامسونج",
+    "words": 462
+   },
+   {
+    "url": "/c/samsung/washing-machine/1-sf/",
+    "code": "1-sf",
+    "brand": "سامسونج",
+    "words": 457
+   },
+   {
+    "url": "/c/samsung/washing-machine/5f1/",
+    "code": "5f1",
+    "brand": "سامسونج",
+    "words": 455
+   },
+   {
+    "url": "/c/samsung/washing-machine/5f2/",
+    "code": "5f2",
+    "brand": "سامسونج",
+    "words": 455
+   },
+   {
+    "url": "/c/samsung/washing-machine/5f3/",
+    "code": "5f3",
+    "brand": "سامسونج",
+    "words": 455
+   },
+   {
+    "url": "/c/samsung/washing-machine/sf/",
+    "code": "sf",
+    "brand": "سامسونج",
+    "words": 455
+   },
+   {
+    "url": "/c/samsung/washing-machine/sf1/",
+    "code": "sf1",
+    "brand": "سامسونج",
+    "words": 455
+   },
+   {
+    "url": "/c/samsung/washing-machine/sf2/",
+    "code": "sf2",
+    "brand": "سامسونج",
+    "words": 455
+   },
+   {
+    "url": "/c/samsung/washing-machine/sf3/",
+    "code": "sf3",
+    "brand": "سامسونج",
+    "words": 455
+   }
+  ]
+ },
+ {
+  "app": "washing-machine",
+  "meaning": "عطل فولت: التيار الداخل للغسالة غير منتظم. و PF معناها انقطاع الكهرباء أو فصل الفيشة أو قطع القاطع.",
+  "keep": "/c/samsung/washing-machine/3e/",
+  "members": [
+   {
+    "url": "/c/samsung/washing-machine/pf/",
+    "code": "pf",
+    "brand": "سامسونج",
+    "words": 575
+   },
+   {
+    "url": "/c/samsung/washing-machine/uc/",
+    "code": "uc",
+    "brand": "سامسونج",
+    "words": 575
+   },
+   {
+    "url": "/c/samsung/washing-machine/19c1/",
+    "code": "19c1",
+    "brand": "سامسونج",
+    "words": 568
+   },
+   {
+    "url": "/c/samsung/washing-machine/19c2/",
+    "code": "19c2",
+    "brand": "سامسونج",
+    "words": 568
+   },
+   {
+    "url": "/c/samsung/washing-machine/2e/",
+    "code": "2e",
+    "brand": "سامسونج",
+    "words": 568
+   },
+   {
+    "url": "/c/samsung/washing-machine/9c1/",
+    "code": "9c1",
+    "brand": "سامسونج",
+    "words": 554
+   },
+   {
+    "url": "/c/samsung/washing-machine/9c2/",
+    "code": "9c2",
+    "brand": "سامسونج",
+    "words": 554
+   },
+   {
+    "url": "/c/samsung/washing-machine/9e1/",
+    "code": "9e1",
+    "brand": "سامسونج",
+    "words": 554
+   },
+   {
+    "url": "/c/samsung/washing-machine/9e2/",
+    "code": "9e2",
+    "brand": "سامسونج",
+    "words": 554
+   }
+  ]
+ },
+ {
+  "app": "air-conditioner",
+  "meaning": "عطل اتصال بين الوحدة الداخلية والخارجية.",
+  "keep": "/c/midea/air-conditioner/el-01/",
+  "members": [
+   {
+    "url": "/c/carrier/air-conditioner/e1/",
+    "code": "e1",
+    "brand": "كارير",
+    "words": 500
+   },
+   {
+    "url": "/c/samsung/air-conditioner/e101/",
+    "code": "e101",
+    "brand": "سامسونج",
+    "words": 269
+   },
+   {
+    "url": "/c/samsung/air-conditioner/e102/",
+    "code": "e102",
+    "brand": "سامسونج",
+    "words": 269
+   },
+   {
+    "url": "/c/lg/air-conditioner/ch05/",
+    "code": "ch05",
+    "brand": "إل جي",
+    "words": 258
+   },
+   {
+    "url": "/c/lg/air-conditioner/ch53/",
+    "code": "ch53",
+    "brand": "إل جي",
+    "words": 258
+   },
+   {
+    "url": "/c/lg/air-conditioner/e0/",
+    "code": "e0",
+    "brand": "إل جي",
+    "words": 258
+   },
+   {
+    "url": "/c/york/air-conditioner/e7/",
+    "code": "e7",
+    "brand": "يورك",
+    "words": 249
+   },
+   {
+    "url": "/c/orient/air-conditioner/e5/",
+    "code": "e5",
+    "brand": "أورينت",
+    "words": 240
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "حساس أو قراية حرارة خارج المدى في الوين كولر.",
+  "keep": "/c/haier/refrigerator/a1/",
+  "members": [
+   {
+    "url": "/c/haier/refrigerator/a2/",
+    "code": "a2",
+    "brand": "هاير",
+    "words": 270
+   },
+   {
+    "url": "/c/haier/refrigerator/ee/",
+    "code": "ee",
+    "brand": "هاير",
+    "words": 270
+   },
+   {
+    "url": "/c/haier/refrigerator/h1/",
+    "code": "h1",
+    "brand": "هاير",
+    "words": 270
+   },
+   {
+    "url": "/c/haier/refrigerator/h2/",
+    "code": "h2",
+    "brand": "هاير",
+    "words": 270
+   },
+   {
+    "url": "/c/haier/refrigerator/hh/",
+    "code": "hh",
+    "brand": "هاير",
+    "words": 270
+   },
+   {
+    "url": "/c/haier/refrigerator/l1/",
+    "code": "l1",
+    "brand": "هاير",
+    "words": 270
+   },
+   {
+    "url": "/c/haier/refrigerator/ll/",
+    "code": "ll",
+    "brand": "هاير",
+    "words": 270
+   },
+   {
+    "url": "/c/haier/refrigerator/l2/",
+    "code": "l2",
+    "brand": "هاير",
+    "words": 256
+   }
+  ]
+ },
+ {
+  "app": "refrigerator",
+  "meaning": "N/A — الشركة كاتبة N/A في جدول الأعطال، مفيش تعريف.",
+  "keep": "/c/ge-appliances/refrigerator/0300/",
+  "members": [
+   {
+    "url": "/c/ge-appliances/refrigerator/0302/",
+    "code": "0302",
+    "brand": "جي إي",
+    "words": 483
+   },
+   {
+    "url": "/c/ge-appliances/refrigerator/0401/",
+    "code": "0401",
+    "brand": "جي إي",
+    "words": 483
+   },
+   {
+    "url": "/c/ge-appliances/refrigerator/0012/",
+    "code": "0012",
+    "brand": "جي إي",
+    "words": 481
+   },
+   {
+    "url": "/c/ge-appliances/refrigerator/0505/",
+    "code": "0505",
+    "brand": "جي إي",
+    "words": 470
+   },
+   {
+    "url": "/c/ge-appliances/refrigerator/0506/",
+    "code": "0506",
+    "brand": "جي إي",
+    "words": 470
+   },
+   {
+    "url": "/c/ge-appliances/refrigerator/0720/",
+    "code": "0720",
+    "brand": "جي إي",
+    "words": 470
+   },
+   {
+    "url": "/c/ge-appliances/refrigerator/0002/",
+    "code": "0002",
+    "brand": "جي إي",
+    "words": 292
+   }
+  ]
+ }
+]
