@@ -306,5 +306,56 @@
    "status": "needs_source",
    "note": "جدول Whitegoods Help بيحط E20/E27 مع «Power»، وده بيتعارض مع مصدر بوش الهند اللي عندنا (E20 = تسخين غير متوقع). E22 وE24 وE39 مش في الجدول أصلًا."
   }
+ },
+ "Beko|تكييف": {
+  "CH07": {
+   "status": "documented",
+   "m": "تشغيل على مود غلط في أنظمة الملتي سبليت/الملتي VRS، أو تيار زيادة في الضاغط في السبليت.",
+   "k": "أمر تشغيل بمود مش مسموح في النظام متعدد الوحدات، أو حمل زايد على الضاغط.",
+   "f": "راجع مود التشغيل في كل الوحدات الداخلية، واتأكد إنهم على نفس المود؛ ولو سبليت قيس تيار الضاغط.",
+   "s": "Beko klima ariza kodlari (Bodrum Klima Teknik Servis)",
+   "u": "https://bodrumklimateknikservis.com/beko-klima-ariza-kodlari-ve-cozumleri/",
+   "l": "3 - مصدر واحد — غير مؤكد"
+  },
+  "CH08": {
+   "status": "documented",
+   "m": "عطل في موتور مروحة الوحدة الداخلية (BLDC).",
+   "k": "موتور المروحة أو توصيله أو البوردة اللي بتغذيه.",
+   "f": "افحص موتور المروحة وتوصيله، ولو محتاج يتغير غيّره.",
+   "s": "Beko klima ariza kodlari (Bodrum Klima Teknik Servis)",
+   "u": "https://bodrumklimateknikservis.com/beko-klima-ariza-kodlari-ve-cozumleri/",
+   "l": "3 - مصدر واحد — غير مؤكد"
+  },
+  "CH47": {
+   "status": "documented",
+   "m": "عطل في حساس حرارة طرد الضاغط (Discharge).",
+   "k": "الحساس نفسه أو توصيله.",
+   "f": "افحص الحساس وقراءته وتوصيله.",
+   "s": "Beko klima ariza kodlari (Bodrum Klima Teknik Servis)",
+   "u": "https://bodrumklimateknikservis.com/beko-klima-ariza-kodlari-ve-cozumleri/",
+   "l": "3 - مصدر واحد — غير مؤكد"
+  }
+ },
+ "Beko|مجفف": {
+  "E14": {
+   "status": "conflicting",
+   "m": "قراءتين: عطل في مروحة النفخ/مراقبة الهوا (TechFaultFix وApplianceCodeHub)، أو إن حرارة الحلة بترتفع بسرعة أكتر من الطبيعي (MyApplianceErrorCodes).",
+   "k": "مروحة نفخ أو حساس هوا؛ أو حساس حرارة/دايرة تسخين بتسخن بسرعة.",
+   "f": "افحص مروحة النفخ ومجرى الهوا الأول، وبعدها حساس الحرارة ودايرة التسخين.",
+   "s": "Beko tumble dryer codes — TechFaultFix · ApplianceCodeHub · MyApplianceErrorCodes",
+   "u": "https://techfaultfix.com/dryers/beko",
+   "l": "2 - الفنيون"
+  }
+ },
+ "Beko|مجفف ملابس": {
+  "E14": {
+   "status": "conflicting",
+   "m": "قراءتين: عطل في مروحة النفخ/مراقبة الهوا (TechFaultFix وApplianceCodeHub)، أو إن حرارة الحلة بترتفع بسرعة أكتر من الطبيعي (MyApplianceErrorCodes).",
+   "k": "مروحة نفخ أو حساس هوا؛ أو حساس حرارة/دايرة تسخين بتسخن بسرعة.",
+   "f": "افحص مروحة النفخ ومجرى الهوا الأول، وبعدها حساس الحرارة ودايرة التسخين.",
+   "s": "Beko tumble dryer codes — TechFaultFix · ApplianceCodeHub · MyApplianceErrorCodes",
+   "u": "https://techfaultfix.com/dryers/beko",
+   "l": "2 - الفنيون"
+  }
  }
 }
