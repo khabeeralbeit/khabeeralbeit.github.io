@@ -146,31 +146,31 @@
   "E07": {
    "status": "brand_differs",
    "candy": "قفل الباب أو الموتور — حسب جيل الموديل.",
-   "hoover": "ترياك التحكم في الموتور على البوردة اتلف.",
+   "hoover": "عطل في لوك الباب.",
    "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
   },
   "E08": {
    "status": "brand_differs",
    "candy": "حساس سرعة الحلة (التاكو) مش بيقرأ.",
-   "hoover": "حساس سرعة الحلة مش بيكتشف الدوران.",
+   "hoover": "عطل في التاكو أو موتور الغسالة.",
    "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
   },
   "E09": {
    "status": "brand_differs",
    "candy": "ترياك على الكارتة اتلف (تسخين أو موتور).",
-   "hoover": "عطل في الموتور أو الحلة.",
+   "hoover": "عطل في توصيل الموتور بالكارتة.",
    "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
   },
   "E10": {
    "status": "brand_differs",
    "candy": "فقد اتصال بين كروت التحكم.",
-   "hoover": "مشكلة في سحب المية (نسخة تانية من E02 في بعض الموديلات).",
+   "hoover": "الغسالة مش متزنة.",
    "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
   },
   "E11": {
    "status": "brand_differs",
    "candy": "عطل في دايرة التسخين أو التجفيف (في المجففة).",
-   "hoover": "عطل اتصال داخلي بين كروت التحكم.",
+   "hoover": "تنبيه سينسور المجفف.",
    "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
   },
   "E12": {
