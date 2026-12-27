@@ -139,19 +139,6 @@
   ]
  },
  {
-  "brand": "Whirlpool",
-  "appliance": "غسالة أطباق",
-  "prefix": "F",
-  "have": 12,
-  "lowest": 1,
-  "highest": 15,
-  "missing_count": 2,
-  "missing": [
-   "F05",
-   "F09"
-  ]
- },
- {
   "brand": "Ariston",
   "appliance": "مجفف",
   "prefix": "F",
@@ -952,18 +939,6 @@
   "have": 7,
   "lowest": 2,
   "highest": 9,
-  "missing_count": 1,
-  "missing": [
-   "F04"
-  ]
- },
- {
-  "brand": "Hotpoint",
-  "appliance": "غسالة ملابس",
-  "prefix": "F",
-  "have": 14,
-  "lowest": 1,
-  "highest": 18,
   "missing_count": 1,
   "missing": [
    "F04"
