@@ -66,7 +66,7 @@
 <div><label for="ctype">وسيلة التواصل</label>
 <select id="ctype"><option>واتساب</option><option>تليفون</option><option>إيميل</option></select></div>
 </div>
-<label for="contact">رقم الواتساب أو التليفون أو الإيميل (للمراجعة بس)</label>
+<label for="contact">رقم الواتساب أو التليفون أو الإيميل (اختياري — بيتخزن مقنّع ومش بيظهر لأي حد)</label>
 <input id="contact" placeholder="مثال: 01xxxxxxxxx أو name@example.com">
 <label style="display:flex;gap:10px;align-items:flex-start;font-weight:500;margin-top:16px">
 <input type="checkbox" id="consent" style="width:20px;height:20px;min-height:0;flex:0 0 20px;margin-top:3px">
@@ -83,7 +83,7 @@ g.addEventListener('click',async()=>{
   gov:v('gov'),area:v('area'),when:v('when'),contactType:v('ctype')};
  o.hidden=false;
  if(!API){o.textContent='الخدمة قيد التجهيز — مفيش بيانات اتبعتت.';return;}
- if(!p.device||!p.desc||!p.contact){o.textContent='لازم تكتب الجهاز والعطل ووسيلة تواصل.';return;}
+ if(!p.device||!p.desc){o.textContent='لازم تكتب الجهاز والعطل.';return;}
  if(!document.getElementById('consent').checked){o.textContent='لازم توافق على حفظ البيانات قبل الإرسال.';return;}
  o.textContent='جاري الإرسال…';
  try{const r=await fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(p)});

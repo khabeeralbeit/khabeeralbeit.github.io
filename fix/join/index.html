@@ -59,7 +59,7 @@
 <div class="row">
 <div><label for="ctype2">وسيلة التواصل</label>
 <select id="ctype2"><option>واتساب</option><option>تليفون</option><option>إيميل</option></select></div>
-<div><label for="contact2">رقم التواصل أو الإيميل (للمراجعة بس)</label>
+<div><label for="contact2">رقم التواصل أو الإيميل (اختياري — بيتخزن مقنّع ومش بيظهر لأي حد)</label>
 <input id="contact2" placeholder="مثال: 01xxxxxxxxx أو name@example.com"></div>
 </div>
 <label style="display:flex;gap:10px;align-items:flex-start;font-weight:500;margin-top:16px">
@@ -78,7 +78,7 @@ g.addEventListener('click',async()=>{
   specialties:spec,years:v('years'),contactType:v('ctype2')};
  o.hidden=false;
  if(!API){o.textContent='الخدمة قيد التجهيز — مفيش بيانات اتبعتت.';return;}
- if(!p.name||!p.area||!p.contact){o.textContent='لازم تكتب الاسم والمنطقة ووسيلة تواصل.';return;}
+ if(!p.name||!p.area){o.textContent='لازم تكتب الاسم والمنطقة.';return;}
  if(!document.getElementById('consent2').checked){o.textContent='لازم توافق على حفظ البيانات قبل الإرسال.';return;}
  o.textContent='جاري الإرسال…';
  try{const r=await fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(p)});
