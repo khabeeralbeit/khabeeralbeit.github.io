@@ -1,4 +1,4 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>اطلب فني لعطل جهازك — مجاني وبدون أرقام تليفون</title><meta name="description" content="اكتب الجهاز والعطل والمنطقة، والطلب يوصل للفنيين في تخصصك ومنطقتك."><link rel="canonical" href="https://khabeeralbeit.com/fix/request/"><style>body{font-family:system-ui,'Noto Sans',sans-serif;margin:0 auto;padding:16px 16px 70px;max-width:820px;line-height:1.9;color:#15202b}h1{font-size:23px;margin:6px 0}h2{font-size:18px;margin:22px 0 6px}.meta{color:#5a6b7b;font-size:13px}label{display:block;margin:12px 0 4px;font-weight:600}input,select,textarea{width:100%;padding:10px;border:1px solid #cfd8e0;border-radius:8px;font:inherit;box-sizing:border-box}.row{display:flex;gap:10px;flex-wrap:wrap}.row>div{flex:1 1 220px}button{margin-top:16px;padding:12px 18px;border:0;border-radius:10px;background:#0F5132;color:#fff;font:inherit;font-weight:700;cursor:pointer}.out{margin-top:16px;padding:12px;border:1px dashed #9bb0c2;border-radius:10px;white-space:pre-wrap;background:#f7fbff}a{color:#14507f}</style></head><body><!--fix-request--><h1>اطلب فني — اكتب عطلك ومين في منطقتك يرد عليك</h1>
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>اطلب فني لعطل جهازك — مجاني وبدون أرقام تليفون</title><meta name="description" content="اكتب الجهاز والعطل والمنطقة، والطلب يوصل للفنيين في تخصصك ومنطقتك."><link rel="canonical" href="https://khabeeralbeit.com/fix/request/"><style>body{font-family:system-ui,'Noto Sans',sans-serif;margin:0 auto;padding:16px 16px 70px;max-width:820px;line-height:1.9;color:#15202b}h1{font-size:23px;margin:6px 0}h2{font-size:18px;margin:22px 0 6px}.meta{color:#5a6b7b;font-size:13px}label{display:block;margin:12px 0 4px;font-weight:600}input,select,textarea{width:100%;padding:10px;border:1px solid #cfd8e0;border-radius:8px;font:inherit;box-sizing:border-box}.row{display:flex;gap:10px;flex-wrap:wrap}.row>div{flex:1 1 220px}button{margin-top:16px;padding:12px 18px;border:0;border-radius:10px;background:#0F5132;color:#fff;font:inherit;font-weight:700;cursor:pointer}.out{margin-top:16px;padding:12px;border:1px dashed #9bb0c2;border-radius:10px;white-space:pre-wrap;background:#f7fbff}a{color:#14507f}</style></head><body><h1>اطلب فني — اكتب عطلك ومين في منطقتك يرد عليك</h1>
 <p class="meta">مجاني. مفيش رقم تليفون بيتنشر على الموقع، لا لك ولا للفني.</p>
 <h2>إيه اللي بيحصل بعد ما تبعت</h2>
 <ol>
@@ -16,27 +16,36 @@
 <div><label for="brand">الماركة (لو معروفة)</label><input id="brand" placeholder="مثال: سامسونج"></div>
 </div>
 <label for="code">الكود اللي ظاهر على الشاشة (لو موجود)</label><input id="code" placeholder="مثال: E2 أو 5E">
-<label for="sym">العطل بكلامك</label><textarea id="sym" rows="3" placeholder="مثال: مش بتصرّف المية وبينقط من تحت"></textarea>
+<label for="desc">العطل بكلامك</label><textarea id="desc" rows="3" placeholder="مثال: مش بتصرّف المية وبينقط من تحت"></textarea>
 <div class="row">
+<div><label for="gov">المحافظة</label><input id="gov" placeholder="مثال: المنوفية"></div>
 <div><label for="area">المنطقة / الحي</label><input id="area" placeholder="مثال: شبين الكوم"></div>
-<div><label for="when">وقت مناسب للزيارة</label><input id="when" placeholder="مثال: بعد ٦ المغرب أو الجمعة صباحًا"></div>
 </div>
-<button type="button" id="go">جهّز الطلب</button>
+<div class="row">
+<div><label for="when">وقت مناسب للزيارة</label><input id="when" placeholder="مثال: بعد ٦ المغرب أو الجمعة صباحًا"></div>
+<div><label for="ctype">وسيلة التواصل</label>
+<select id="ctype"><option>واتساب</option><option>تليفون</option><option>إيميل</option></select></div>
+</div>
+<label for="contact">رقم الواتساب أو التليفون أو الإيميل (للمراجعة بس)</label>
+<input id="contact" placeholder="مثال: 01xxxxxxxxx أو name@example.com">
+<button type="button" id="go">ابعت الطلب</button>
 </form>
 <div class="out" id="out" hidden></div>
-<p class="meta">الخدمة قيد التجهيز: الصفحة بتجمّع طلبك وتعرضه كملخّص، ومفيش أي بيانات بتتبعت أو بتتخزن لحد ما القناة تتفتح.</p><script>
-const API=null;
+<p class="meta">رقمك بيتخزن للمراجعة ومش بيظهر على الموقع. التفاصيل في <a href="/privacy.html">سياسة الخصوصية</a>.</p><script>
+const API="https://rafiq-api.ahmed-hr6.workers.dev/fix/request";
 const g=document.getElementById('go'),o=document.getElementById('out');
-g.addEventListener('click',async()=>{const v=id=>document.getElementById(id).value.trim();
-const payload={kind:'request',device:v('dev'),brand:v('brand'),code:v('code'),symptom:v('sym'),
-area:v('area'),when:v('when')};
-const t=['طلب فني','الجهاز: '+payload.device,'الماركة: '+(payload.brand||'غير مذكورة'),
-'الكود: '+(payload.code||'غير مذكور'),'العطل: '+payload.symptom,'المنطقة: '+payload.area,
-'الوقت المناسب: '+payload.when].join('\n');
-o.hidden=false;
-if(!API){o.textContent=t+'\n\n(الخدمة قيد التجهيز — مفيش بيانات اتبعتت أو اتخزنت.)';return;}
-if(!payload.symptom||!payload.area){o.textContent='اكتب العطل والمنطقة الأول.';return;}
-o.textContent='جاري الإرسال…';
-try{const r=await fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
-o.textContent=r.ok?'تم إرسال الطلب. هيتعرض على الفنيين في منطقتك وتخصصك.':('الإرسال ماحصلش (كود '+r.status+'). جرّب تاني بعد شوية.');}
-catch(e){o.textContent='الإرسال ماحصلش. اتأكد من النت وجرّب تاني.';}});</script><p class="meta" style="margin-top:26px"><a href="/">خبير البيت</a> · <a href="/p/">الأعطال بالاسم</a> · <a href="/c/">الأكواد</a></p></body></html>
+const v=id=>document.getElementById(id).value.trim();
+g.addEventListener('click',async()=>{
+ const p={device:v('dev'),desc:v('desc'),contact:v('contact'),brand:v('brand'),code:v('code'),
+  gov:v('gov'),area:v('area'),when:v('when'),contactType:v('ctype')};
+ o.hidden=false;
+ if(!API){o.textContent='الخدمة قيد التجهيز — مفيش بيانات اتبعتت.';return;}
+ if(!p.device||!p.desc||!p.contact){o.textContent='لازم تكتب الجهاز والعطل ووسيلة تواصل.';return;}
+ o.textContent='جاري الإرسال…';
+ try{const r=await fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(p)});
+  let j={};try{j=await r.json()}catch(e){}
+  if(r.status===201&&j.ok){o.textContent='تم، رقم طلبك '+j.id+'. هنعرضه على الفنيين في منطقتك وتخصصك.';}
+  else if(r.status===400&&j.error==='bad_contact'){o.textContent='رقم التواصل مش صحيح. اكتب رقم صحيح أو إيميل.';}
+  else if(r.status===400){o.textContent='فيه بيانات ناقصة. راجع الجهاز والعطل ووسيلة التواصل.';}
+  else {o.textContent='الإرسال ماحصلش (كود '+r.status+'). جرّب تاني بعد شوية.';}}
+ catch(e){o.textContent='الإرسال ماحصلش. اتأكد من النت وجرّب تاني.';}});</script><p class="meta" style="margin-top:26px"><a href="/">خبير البيت</a> · <a href="/p/">الأعطال بالاسم</a> · <a href="/c/">الأكواد</a></p></body></html>
