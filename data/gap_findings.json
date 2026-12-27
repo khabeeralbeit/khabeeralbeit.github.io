@@ -413,5 +413,36 @@
    "status": "needs_source",
    "note": "اتفحص: دعم إلكترولوكس الرسمي (صفحة أكواد i) + دليل المالك الرسمي + سيرفس مانوال غسالات الأطباق (599/770/043EN) + finderrorcode. مفيش ذكر لـI68؛ العائلة في المصادر بتبدأ i41 وتخلص i45 وبعدها i60."
   }
+ },
+ "Hotpoint|غسالة ملابس": {
+  "F04": {
+   "status": "documented",
+   "m": "عطل في مفتاح الضغط (حساس مستوى المية).",
+   "k": "مفتاح الضغط أو خرطومه مسدود/مفصول، أو قراءته غلط.",
+   "f": "افحص خرطوم مفتاح الضغط ونضّفه، ولو القراءة لسه غلط يبقى المفتاح محتاج تغيير.",
+   "s": "F04 on Indesit/Hotpoint washing machine — Check Appliance · eSpares",
+   "u": "https://checkappliance.co.uk/f04-error-code-on-indesit-hotpoint-washing-machine/",
+   "l": "2 - الفنيون"
+  }
+ },
+ "Whirlpool|غسالة أطباق": {
+  "F05": {
+   "status": "documented",
+   "m": "مشكلة في الصرف: الغسالة مش بتصرّف المية.",
+   "k": "انسداد في الفلتر أو خرطوم الصرف أو المروحة (impeller).",
+   "f": "شيل المية الزايدة، ونضّف الفلتر والخرطوم، وافحص المروحة — وخد بالك من الزجاج المكسور.",
+   "s": "Whirlpool dishwasher error code F05 — eSpares · UK Whitegoods",
+   "u": "https://www.espares.ie/dishwashers/symptom/whirlpool-dishwasher-error-code-f05/advice.pl",
+   "l": "2 - الفنيون"
+  },
+  "F09": {
+   "status": "documented",
+   "m": "الغسالة بتفضل تملأ مية باستمرار (مفيش وقف للمية الداخلة).",
+   "k": "صمام الدخول مش بيقفل، أو مفتاح الضغط بيدي قراءة غلط.",
+   "f": "اقفل محبس المية، وافحص صمام الدخول ومفتاح الضغط.",
+   "s": "Whirlpool dishwasher error code F09 — eSpares",
+   "u": "https://www.espares.ie/dishwashers/symptom/whirlpool-dishwasher-error-code-f09/advice.pl",
+   "l": "3 - مصدر واحد — غير مؤكد"
+  }
  }
 }

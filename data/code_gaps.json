@@ -241,21 +241,6 @@
  },
  {
   "brand": "Electrolux",
-  "appliance": "غسالة ملابس",
-  "prefix": "E",
-  "have": 50,
-  "lowest": 10,
-  "highest": 98,
-  "missing_count": 4,
-  "missing": [
-   "E55",
-   "E56",
-   "E90",
-   "E96"
-  ]
- },
- {
-  "brand": "Electrolux",
   "appliance": "مجفف",
   "prefix": "E",
   "have": 41,
