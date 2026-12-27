@@ -529,5 +529,85 @@
    "status": "not_in_sources",
    "note": "اتفحص: 599 72 40-73 (Dryers Alarms & Diagnostic، جدول الأكواد) · 599 72 63-27 (Tumble dryer 2010) · 599 70 50-53 (service bulletin تحديث جدول الإنذارات ENV06). الأكواد الموجودة في الجداول: E51-E54 · E61-E63 · E64 · E71 · E82 · E83 · E91-E95 · E97 — والأرقام دي مش فيهم."
   }
+ },
+ "Whirlpool|مجفف ملابس": {
+  "F13": {
+   "status": "needs_source",
+   "note": "اتفحص: Whirlpool Service Manual W11040040 Rev A (4.3 cu ft Compact Heat Pump Dryer — نفس الوثيقة اللي الصفحة بتستشهد بيها لـF01/F02) — جدول الأكواد فيه F00–F24 وفيه فراغات في F05 وF08 وF09 وF13 وF16 وF17، يعني الأرقام دي مش موجودة في الوثيقة. كمان: Technical Manual W11416805 ترقيمه F#E# (F1E1, F3E2) مش F13؛ service manual W11169659 محجوب 403 من whirlpool.com؛ tech sheet W11393082 محجوب 403. قوايم الموزعين (nettoparts.ie / sparesonweb.com — نفس الجدول منسوخ) فيها F13 = «communication error ACU/MCU» بس نفس الجدول بيقول F02 = communication error، بينما وثيقة الشركة بتقول F02 = EEPROM — يعني القايمة دي لعيلة/سوق تاني، فمضفتهاش. محتاج نشرة خدمة Whirlpool الأوروبية."
+  },
+  "F16": {
+   "status": "needs_source",
+   "note": "اتفحص: Whirlpool Service Manual W11040040 Rev A (4.3 cu ft Compact Heat Pump Dryer — نفس الوثيقة اللي الصفحة بتستشهد بيها لـF01/F02) — جدول الأكواد فيه F00–F24 وفيه فراغات في F05 وF08 وF09 وF13 وF16 وF17، يعني الأرقام دي مش موجودة في الوثيقة. كمان: Technical Manual W11416805 ترقيمه F#E# (F1E1, F3E2) مش F13؛ service manual W11169659 محجوب 403 من whirlpool.com؛ tech sheet W11393082 محجوب 403. قوايم الموزعين (nettoparts.ie / sparesonweb.com — نفس الجدول منسوخ) فيها F13 = «communication error ACU/MCU» بس نفس الجدول بيقول F02 = communication error، بينما وثيقة الشركة بتقول F02 = EEPROM — يعني القايمة دي لعيلة/سوق تاني، فمضفتهاش. محتاج نشرة خدمة Whirlpool الأوروبية."
+  },
+  "F17": {
+   "status": "needs_source",
+   "note": "اتفحص: Whirlpool Service Manual W11040040 Rev A (4.3 cu ft Compact Heat Pump Dryer — نفس الوثيقة اللي الصفحة بتستشهد بيها لـF01/F02) — جدول الأكواد فيه F00–F24 وفيه فراغات في F05 وF08 وF09 وF13 وF16 وF17، يعني الأرقام دي مش موجودة في الوثيقة. كمان: Technical Manual W11416805 ترقيمه F#E# (F1E1, F3E2) مش F13؛ service manual W11169659 محجوب 403 من whirlpool.com؛ tech sheet W11393082 محجوب 403. قوايم الموزعين (nettoparts.ie / sparesonweb.com — نفس الجدول منسوخ) فيها F13 = «communication error ACU/MCU» بس نفس الجدول بيقول F02 = communication error، بينما وثيقة الشركة بتقول F02 = EEPROM — يعني القايمة دي لعيلة/سوق تاني، فمضفتهاش. محتاج نشرة خدمة Whirlpool الأوروبية."
+  },
+  "F27": {
+   "status": "needs_source",
+   "note": "اتفحص: Whirlpool Service Manual W11040040 Rev A (4.3 cu ft Compact Heat Pump Dryer — نفس الوثيقة اللي الصفحة بتستشهد بيها لـF01/F02) — جدول الأكواد فيه F00–F24 وفيه فراغات في F05 وF08 وF09 وF13 وF16 وF17، يعني الأرقام دي مش موجودة في الوثيقة. كمان: Technical Manual W11416805 ترقيمه F#E# (F1E1, F3E2) مش F13؛ service manual W11169659 محجوب 403 من whirlpool.com؛ tech sheet W11393082 محجوب 403. قوايم الموزعين (nettoparts.ie / sparesonweb.com — نفس الجدول منسوخ) فيها F13 = «communication error ACU/MCU» بس نفس الجدول بيقول F02 = communication error، بينما وثيقة الشركة بتقول F02 = EEPROM — يعني القايمة دي لعيلة/سوق تاني، فمضفتهاش. محتاج نشرة خدمة Whirlpool الأوروبية."
+  }
+ },
+ "Hisense|تكييف": {
+  "25": {
+   "status": "documented",
+   "m": "عطل في حساس صمام التمدد C (الماسورة الرفيعة) في الوحدة الخارجية.",
+   "k": "توصيل سلك الحساس محلول أو مش متوصل كويس، أو الحساس نفسه بايظ، أو دايرة القراية في بوردة الوحدة الخارجية فيها عطل.",
+   "f": "ارجّع توصيل سلك الحساس. لو التوصيل سليم، غيّر الحساس. لو العطل فضل، غيّر بوردة الوحدة الخارجية.",
+   "s": "Hisense Technical & Service Manual V7.5 — Multi-Split Type Air Conditioners، جدول أعطال الوحدة الخارجية (7. Trouble Shooting)",
+   "u": "https://docs.breez.ru/catalog/hisense/hi-vnutrennie-kanal-free-match-dc-inverter/hi-vnutrennie-kanal-free-match-dc-inverter-service-manual-or.pdf",
+   "l": "1 - مستند الشركة",
+   "extra": "<h2>الكود ده بيظهر فين</h2><p>في جدول الشركة، السطور دي متعلّمة إنها للوحدة الخارجية في موديلات MULTI-SPLIT (وبعض السطور مكتوب عليها inverter unitary). يعني الكود بيتقرا من بوردة الوحدة الخارجية، وممكن ميبانش في موديل سبليت عادي بوحدة داخلية واحدة.</p><h2>ترتيب الشغل</h2><p>الترتيب اللي النشرة بتمشي عليه: التوصيل الأول، وبعده الحساس، وبعده بوردة الوحدة الخارجية. متبدأش بالبوردة لأنها أغلى حاجة في التلاتة.</p>"
+  },
+  "28": {
+   "status": "documented",
+   "m": "عطل في حساس صمام التمدد B (الماسورة التخينة) في الوحدة الخارجية.",
+   "k": "توصيل سلك الحساس محلول أو مش متوصل كويس، أو الحساس نفسه بايظ، أو دايرة القراية في بوردة الوحدة الخارجية فيها عطل.",
+   "f": "ارجّع توصيل سلك الحساس. لو التوصيل سليم، غيّر الحساس. لو العطل فضل، غيّر بوردة الوحدة الخارجية.",
+   "s": "Hisense Technical & Service Manual V7.5 — Multi-Split Type Air Conditioners، جدول أعطال الوحدة الخارجية (7. Trouble Shooting)",
+   "u": "https://docs.breez.ru/catalog/hisense/hi-vnutrennie-kanal-free-match-dc-inverter/hi-vnutrennie-kanal-free-match-dc-inverter-service-manual-or.pdf",
+   "l": "1 - مستند الشركة",
+   "extra": "<h2>الكود ده بيظهر فين</h2><p>في جدول الشركة، السطور دي متعلّمة إنها للوحدة الخارجية في موديلات MULTI-SPLIT (وبعض السطور مكتوب عليها inverter unitary). يعني الكود بيتقرا من بوردة الوحدة الخارجية، وممكن ميبانش في موديل سبليت عادي بوحدة داخلية واحدة.</p><h2>ترتيب الشغل</h2><p>الترتيب اللي النشرة بتمشي عليه: التوصيل الأول، وبعده الحساس، وبعده بوردة الوحدة الخارجية. متبدأش بالبوردة لأنها أغلى حاجة في التلاتة.</p>"
+  },
+  "29": {
+   "status": "documented",
+   "m": "عطل في حساس صمام التمدد C (الماسورة التخينة) في الوحدة الخارجية.",
+   "k": "توصيل سلك الحساس محلول أو مش متوصل كويس، أو الحساس نفسه بايظ، أو دايرة القراية في بوردة الوحدة الخارجية فيها عطل.",
+   "f": "ارجّع توصيل سلك الحساس. لو التوصيل سليم، غيّر الحساس. لو العطل فضل، غيّر بوردة الوحدة الخارجية.",
+   "s": "Hisense Technical & Service Manual V7.5 — Multi-Split Type Air Conditioners، جدول أعطال الوحدة الخارجية (7. Trouble Shooting)",
+   "u": "https://docs.breez.ru/catalog/hisense/hi-vnutrennie-kanal-free-match-dc-inverter/hi-vnutrennie-kanal-free-match-dc-inverter-service-manual-or.pdf",
+   "l": "1 - مستند الشركة",
+   "extra": "<h2>الكود ده بيظهر فين</h2><p>في جدول الشركة، السطور دي متعلّمة إنها للوحدة الخارجية في موديلات MULTI-SPLIT (وبعض السطور مكتوب عليها inverter unitary). يعني الكود بيتقرا من بوردة الوحدة الخارجية، وممكن ميبانش في موديل سبليت عادي بوحدة داخلية واحدة.</p><h2>ترتيب الشغل</h2><p>الترتيب اللي النشرة بتمشي عليه: التوصيل الأول، وبعده الحساس، وبعده بوردة الوحدة الخارجية. متبدأش بالبوردة لأنها أغلى حاجة في التلاتة.</p>"
+  },
+  "30": {
+   "status": "documented",
+   "m": "عطل في حساس صمام التمدد D (الماسورة التخينة) في الوحدة الخارجية.",
+   "k": "توصيل سلك الحساس محلول أو مش متوصل كويس، أو الحساس نفسه بايظ، أو دايرة القراية في بوردة الوحدة الخارجية فيها عطل.",
+   "f": "ارجّع توصيل سلك الحساس. لو التوصيل سليم، غيّر الحساس. لو العطل فضل، غيّر بوردة الوحدة الخارجية.",
+   "s": "Hisense Technical & Service Manual V7.5 — Multi-Split Type Air Conditioners، جدول أعطال الوحدة الخارجية (7. Trouble Shooting)",
+   "u": "https://docs.breez.ru/catalog/hisense/hi-vnutrennie-kanal-free-match-dc-inverter/hi-vnutrennie-kanal-free-match-dc-inverter-service-manual-or.pdf",
+   "l": "1 - مستند الشركة",
+   "extra": "<h2>الكود ده بيظهر فين</h2><p>في جدول الشركة، السطور دي متعلّمة إنها للوحدة الخارجية في موديلات MULTI-SPLIT (وبعض السطور مكتوب عليها inverter unitary). يعني الكود بيتقرا من بوردة الوحدة الخارجية، وممكن ميبانش في موديل سبليت عادي بوحدة داخلية واحدة.</p><h2>ترتيب الشغل</h2><p>الترتيب اللي النشرة بتمشي عليه: التوصيل الأول، وبعده الحساس، وبعده بوردة الوحدة الخارجية. متبدأش بالبوردة لأنها أغلى حاجة في التلاتة.</p>"
+  },
+  "31": {
+   "status": "documented",
+   "m": "ضغط الطرد عالي زيادة.",
+   "k": "تحميل زيادة على الوحدة في التبريد، أو تحميل زيادة في التدفئة.",
+   "f": "خفّف التحميل: الحرارة اللي داخلة على الوحدة الخارجية أو عدد الوحدات الداخلية الشغالة في نفس الوقت. النشرة مذكورة إن الحالتين دول هما السبب.",
+   "s": "Hisense Technical & Service Manual V7.5 — Multi-Split Type Air Conditioners، جدول أعطال الوحدة الخارجية (7. Trouble Shooting)",
+   "u": "https://docs.breez.ru/catalog/hisense/hi-vnutrennie-kanal-free-match-dc-inverter/hi-vnutrennie-kanal-free-match-dc-inverter-service-manual-or.pdf",
+   "l": "1 - مستند الشركة",
+   "extra": "<h2>الكود ده بيظهر فين</h2><p>النشرة معلّمة الكود ده إنه في الوحدات الخارجية VRF، مش في السبليت العادي. لو جهازك سبليت عادي، الرقم ده غالبا مش هيظهر عندك.</p><h2>ملاحظة على النشرة</h2><p>النشرة مذكورة في الكود ده سببين بس (تحميل زيادة في التبريد أو تحميل زيادة في التدفئة)، ومفيش فيها أي خطوة قياس ولا رقم ضغط. يعني الحل هو تقليل التحميل، مش تغيير قطعة.</p>"
+  },
+  "32": {
+   "status": "documented",
+   "m": "ضغط السحب واطي — الشفط أقل من الطبيعي.",
+   "k": "شحنة فريون أقل من اللازم، أو صمام التمدد بايظ في وضع التدفئة، أو حرارة الجو بره واطية زيادة في وضع التدفئة.",
+   "f": "افحص نقط اللحام وشوف فيه تسريب، وبعدها زوّد فريون. لو صمام التمدد بايظ غيّره. وشغّل الوحدة في المدى الحراري المسموح بيه.",
+   "s": "Hisense Technical & Service Manual V7.5 — Multi-Split Type Air Conditioners، جدول أعطال الوحدة الخارجية (7. Trouble Shooting)",
+   "u": "https://docs.breez.ru/catalog/hisense/hi-vnutrennie-kanal-free-match-dc-inverter/hi-vnutrennie-kanal-free-match-dc-inverter-service-manual-or.pdf",
+   "l": "1 - مستند الشركة",
+   "extra": "<h2>الكود ده بيظهر فين</h2><p>النشرة معلّمة الكود ده إنه في الوحدات الخارجية VRF، مش في السبليت العادي. لو جهازك سبليت عادي، الرقم ده غالبا مش هيظهر عندك.</p>"
+  }
  }
 }
