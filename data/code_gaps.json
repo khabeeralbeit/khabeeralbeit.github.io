@@ -330,25 +330,6 @@
   ]
  },
  {
-  "brand": "GE Appliances",
-  "appliance": "ثلاجة",
-  "prefix": "",
-  "have": 77,
-  "lowest": 1,
-  "highest": 802,
-  "missing_count": 8,
-  "missing": [
-   "0005",
-   "0007",
-   "0500",
-   "0501",
-   "0502",
-   "0514",
-   "0516",
-   "0519"
-  ]
- },
- {
   "brand": "Hobart",
   "appliance": "غسالة أطباق",
   "prefix": "",
@@ -398,6 +379,23 @@
    "H20",
    "H22",
    "H29"
+  ]
+ },
+ {
+  "brand": "GE Appliances",
+  "appliance": "ثلاجة",
+  "prefix": "",
+  "have": 79,
+  "lowest": 1,
+  "highest": 802,
+  "missing_count": 6,
+  "missing": [
+   "0005",
+   "0007",
+   "0500",
+   "0514",
+   "0516",
+   "0519"
   ]
  },
  {
