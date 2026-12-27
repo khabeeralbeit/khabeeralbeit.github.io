@@ -444,5 +444,89 @@
    "u": "https://www.espares.ie/dishwashers/symptom/whirlpool-dishwasher-error-code-f09/advice.pl",
    "l": "3 - مصدر واحد — غير مؤكد"
   }
+ },
+ "Electrolux|فرن": {
+  "F17": {
+   "status": "documented",
+   "m": "بوردة واجهة الفرن مش قادرة تضبط لوحة اللمس (touch panel).",
+   "k": "توصيل سلك لوحة اللمس (موصل I2C1 أو I2C2)، أو مجموعة التحكم نفسها.",
+   "f": "افصل الكهربا ٣٠ ثانية وارجّعها. لو العطل رجع، افحص السلك الواصل لموصل I2C1 أو I2C2 في لوحة اللمس. لو فضل، غيّر مجموعة التحكم (بوردة الواجهة ولوحة اللمس).",
+   "s": "Electrolux Service Data Sheet 808532646 — Electric Ranges with 5XX Oven Controls",
+   "u": "https://na2.electroluxmedia.com/Original/Electrolux/Electrolux%20Assets/Document/Tech%20Data%20Sheet/808532646.pdf",
+   "l": "1 - مستند الشركة"
+  },
+  "F18": {
+   "status": "documented",
+   "m": "عطل في بوردة الريلاي (الويجلر).",
+   "k": "عطل داخلي في بوردة الريلاي.",
+   "f": "غيّر بوردة الريلاي.",
+   "s": "Electrolux Service Data Sheet 808532646 — Electric Ranges with 5XX Oven Controls",
+   "u": "https://na2.electroluxmedia.com/Original/Electrolux/Electrolux%20Assets/Document/Tech%20Data%20Sheet/808532646.pdf",
+   "l": "1 - مستند الشركة"
+  },
+  "F19": {
+   "status": "documented",
+   "m": "بوردة واجهة الفرن مش قادرة تضبط بوردة الريلاي.",
+   "k": "الوصلة بين بوردة الواجهة (MACS، موصل J4) وبوردة الريلاي، أو إحدى البوردتين.",
+   "f": "افصل الكهربا ٣٠ ثانية وارجّعها. لو العطل رجع، اتأكد من الوصلة بين بوردة الواجهة (MACS J4) وبوردة الريلاي. لو فضل، غيّر مجموعة التحكم، وبعدها بوردة الريلاي.",
+   "s": "Electrolux Service Data Sheet 808532646 — Electric Ranges with 5XX Oven Controls",
+   "u": "https://na2.electroluxmedia.com/Original/Electrolux/Electrolux%20Assets/Document/Tech%20Data%20Sheet/808532646.pdf",
+   "l": "1 - مستند الشركة"
+  },
+  "F100": {
+   "status": "needs_source",
+   "note": "اتفحص: 599 73 44-70 (OMEGA، جدول الأكواد كامل) · 599 79 33-13 (Oven Alarm Management) · 599 37 14-84 · 599 35 96-40 · 599 74 68-69 (SPUTNIK) · Service Data Sheet 808532646 (5XX). الأكواد اللي حواليهم موثقة (F101 F102 F104-F107 F109 · F191-F197 · F321-F327 F329) والأرقام دي مش موجودة في أي واحد منهم."
+  },
+  "F103": {
+   "status": "needs_source",
+   "note": "اتفحص: 599 73 44-70 (OMEGA، جدول الأكواد كامل) · 599 79 33-13 (Oven Alarm Management) · 599 37 14-84 · 599 35 96-40 · 599 74 68-69 (SPUTNIK) · Service Data Sheet 808532646 (5XX). الأكواد اللي حواليهم موثقة (F101 F102 F104-F107 F109 · F191-F197 · F321-F327 F329) والأرقام دي مش موجودة في أي واحد منهم."
+  },
+  "F108": {
+   "status": "needs_source",
+   "note": "اتفحص: 599 73 44-70 (OMEGA، جدول الأكواد كامل) · 599 79 33-13 (Oven Alarm Management) · 599 37 14-84 · 599 35 96-40 · 599 74 68-69 (SPUTNIK) · Service Data Sheet 808532646 (5XX). الأكواد اللي حواليهم موثقة (F101 F102 F104-F107 F109 · F191-F197 · F321-F327 F329) والأرقام دي مش موجودة في أي واحد منهم."
+  },
+  "F190": {
+   "status": "needs_source",
+   "note": "اتفحص: 599 73 44-70 (OMEGA، جدول الأكواد كامل) · 599 79 33-13 (Oven Alarm Management) · 599 37 14-84 · 599 35 96-40 · 599 74 68-69 (SPUTNIK) · Service Data Sheet 808532646 (5XX). الأكواد اللي حواليهم موثقة (F101 F102 F104-F107 F109 · F191-F197 · F321-F327 F329) والأرقام دي مش موجودة في أي واحد منهم."
+  },
+  "F198": {
+   "status": "needs_source",
+   "note": "اتفحص: 599 73 44-70 (OMEGA، جدول الأكواد كامل) · 599 79 33-13 (Oven Alarm Management) · 599 37 14-84 · 599 35 96-40 · 599 74 68-69 (SPUTNIK) · Service Data Sheet 808532646 (5XX). الأكواد اللي حواليهم موثقة (F101 F102 F104-F107 F109 · F191-F197 · F321-F327 F329) والأرقام دي مش موجودة في أي واحد منهم."
+  },
+  "F199": {
+   "status": "needs_source",
+   "note": "اتفحص: 599 73 44-70 (OMEGA، جدول الأكواد كامل) · 599 79 33-13 (Oven Alarm Management) · 599 37 14-84 · 599 35 96-40 · 599 74 68-69 (SPUTNIK) · Service Data Sheet 808532646 (5XX). الأكواد اللي حواليهم موثقة (F101 F102 F104-F107 F109 · F191-F197 · F321-F327 F329) والأرقام دي مش موجودة في أي واحد منهم."
+  },
+  "F320": {
+   "status": "needs_source",
+   "note": "اتفحص: 599 73 44-70 (OMEGA، جدول الأكواد كامل) · 599 79 33-13 (Oven Alarm Management) · 599 37 14-84 · 599 35 96-40 · 599 74 68-69 (SPUTNIK) · Service Data Sheet 808532646 (5XX). الأكواد اللي حواليهم موثقة (F101 F102 F104-F107 F109 · F191-F197 · F321-F327 F329) والأرقام دي مش موجودة في أي واحد منهم."
+  },
+  "F328": {
+   "status": "needs_source",
+   "note": "اتفحص: 599 73 44-70 (OMEGA، جدول الأكواد كامل) · 599 79 33-13 (Oven Alarm Management) · 599 37 14-84 · 599 35 96-40 · 599 74 68-69 (SPUTNIK) · Service Data Sheet 808532646 (5XX). الأكواد اللي حواليهم موثقة (F101 F102 F104-F107 F109 · F191-F197 · F321-F327 F329) والأرقام دي مش موجودة في أي واحد منهم."
+  }
+ },
+ "Electrolux|مجفف ملابس": {
+  "E95": {
+   "status": "documented",
+   "m": "عطل اتصال بين المعالج وEEPROM — البوردة الإلكترونية بايظة.",
+   "k": "البوردة الإلكترونية (فشل قراءة الإعدادات من الـEEPROM).",
+   "f": "غيّر البوردة الإلكترونية. الدورة بتتوقف والجهاز بيفضل واقف لحد ما البوردة تتغيّر.",
+   "s": "Electrolux 599 72 40-73 — Dryers Alarms & Diagnostic، صفحة 16/59",
+   "u": "https://tds.electrolux.com/others/599/724/073EN.PDF",
+   "l": "1 - مستند الشركة"
+  },
+  "E56": {
+   "status": "needs_source",
+   "note": "اتفحص: 599 72 40-73 (Dryers Alarms & Diagnostic، جدول الأكواد) · 599 72 63-27 (Tumble dryer 2010) · 599 70 50-53 (service bulletin تحديث جدول الإنذارات ENV06). الأكواد الموجودة في الجداول: E51-E54 · E61-E63 · E64 · E71 · E82 · E83 · E91-E95 · E97 — والأرقام دي مش فيهم."
+  },
+  "E69": {
+   "status": "needs_source",
+   "note": "اتفحص: 599 72 40-73 (Dryers Alarms & Diagnostic، جدول الأكواد) · 599 72 63-27 (Tumble dryer 2010) · 599 70 50-53 (service bulletin تحديث جدول الإنذارات ENV06). الأكواد الموجودة في الجداول: E51-E54 · E61-E63 · E64 · E71 · E82 · E83 · E91-E95 · E97 — والأرقام دي مش فيهم."
+  },
+  "E96": {
+   "status": "needs_source",
+   "note": "اتفحص: 599 72 40-73 (Dryers Alarms & Diagnostic، جدول الأكواد) · 599 72 63-27 (Tumble dryer 2010) · 599 70 50-53 (service bulletin تحديث جدول الإنذارات ENV06). الأكواد الموجودة في الجداول: E51-E54 · E61-E63 · E64 · E71 · E82 · E83 · E91-E95 · E97 — والأرقام دي مش فيهم."
+  }
  }
 }

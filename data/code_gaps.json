@@ -30,19 +30,6 @@
  },
  {
   "brand": "Bosch",
-  "appliance": "مجفف",
-  "prefix": "E",
-  "have": 16,
-  "lowest": 1,
-  "highest": 90,
-  "missing_count": 2,
-  "missing": [
-   "E05",
-   "E07"
-  ]
- },
- {
-  "brand": "Bosch",
   "appliance": "مجفف ملابس",
   "prefix": "E",
   "have": 16,
@@ -52,20 +39,6 @@
   "missing": [
    "E05",
    "E07"
-  ]
- },
- {
-  "brand": "Beko",
-  "appliance": "مجفف",
-  "prefix": "E",
-  "have": 27,
-  "lowest": 1,
-  "highest": 31,
-  "missing_count": 3,
-  "missing": [
-   "E15",
-   "E28",
-   "E29"
   ]
  },
  {
@@ -97,21 +70,6 @@
  },
  {
   "brand": "Whirlpool",
-  "appliance": "مجفف",
-  "prefix": "F",
-  "have": 26,
-  "lowest": 1,
-  "highest": 71,
-  "missing_count": 4,
-  "missing": [
-   "F13",
-   "F16",
-   "F17",
-   "F27"
-  ]
- },
- {
-  "brand": "Whirlpool",
   "appliance": "مجفف ملابس",
   "prefix": "F",
   "have": 26,
@@ -126,34 +84,22 @@
   ]
  },
  {
-  "brand": "Whirlpool",
-  "appliance": "دراير",
-  "prefix": "F",
-  "have": 14,
+  "brand": "Ariston",
+  "appliance": "سخان مياه",
+  "prefix": "E",
+  "have": 19,
   "lowest": 1,
-  "highest": 71,
-  "missing_count": 2,
+  "highest": 92,
+  "missing_count": 3,
   "missing": [
-   "F21",
-   "F27"
+   "E17",
+   "E18",
+   "E19"
   ]
  },
  {
   "brand": "Ariston",
   "appliance": "مجفف",
-  "prefix": "F",
-  "have": 15,
-  "lowest": 1,
-  "highest": 17,
-  "missing_count": 2,
-  "missing": [
-   "F06",
-   "F16"
-  ]
- },
- {
-  "brand": "Ariston",
-  "appliance": "مجفف ملابس",
   "prefix": "F",
   "have": 15,
   "lowest": 1,
@@ -228,21 +174,6 @@
  },
  {
   "brand": "Electrolux",
-  "appliance": "مجفف",
-  "prefix": "E",
-  "have": 41,
-  "lowest": 4,
-  "highest": 98,
-  "missing_count": 4,
-  "missing": [
-   "E56",
-   "E69",
-   "E95",
-   "E96"
-  ]
- },
- {
-  "brand": "Electrolux",
   "appliance": "مجفف ملابس",
   "prefix": "E",
   "have": 41,
@@ -254,20 +185,6 @@
    "E69",
    "E95",
    "E96"
-  ]
- },
- {
-  "brand": "Electrolux",
-  "appliance": "دراير",
-  "prefix": "E",
-  "have": 24,
-  "lowest": 21,
-  "highest": 97,
-  "missing_count": 3,
-  "missing": [
-   "E60",
-   "E68",
-   "E69"
   ]
  },
  {
@@ -374,18 +291,6 @@
  },
  {
   "brand": "Hisense",
-  "appliance": "دراير",
-  "prefix": "E",
-  "have": 8,
-  "lowest": 0,
-  "highest": 8,
-  "missing_count": 1,
-  "missing": [
-   "E05"
-  ]
- },
- {
-  "brand": "Hisense",
   "appliance": "فرن",
   "prefix": "ERR",
   "have": 11,
@@ -394,18 +299,6 @@
   "missing_count": 1,
   "missing": [
    "ERR09"
-  ]
- },
- {
-  "brand": "Hisense",
-  "appliance": "مجفف",
-  "prefix": "E",
-  "have": 8,
-  "lowest": 0,
-  "highest": 8,
-  "missing_count": 1,
-  "missing": [
-   "E05"
   ]
  },
  {
@@ -706,19 +599,6 @@
  },
  {
   "brand": "Rheem",
-  "appliance": "سخان",
-  "prefix": "C",
-  "have": 10,
-  "lowest": 1,
-  "highest": 13,
-  "missing_count": 2,
-  "missing": [
-   "C03",
-   "C09"
-  ]
- },
- {
-  "brand": "Rheem",
   "appliance": "سخان مياه",
   "prefix": "C",
   "have": 10,
@@ -810,19 +690,6 @@
  },
  {
   "brand": "Manitowoc",
-  "appliance": "ماكينات ثلج",
-  "prefix": "E",
-  "have": 32,
-  "lowest": 1,
-  "highest": 38,
-  "missing_count": 2,
-  "missing": [
-   "E06",
-   "E35"
-  ]
- },
- {
-  "brand": "Manitowoc",
   "appliance": "ماكينة ثلج",
   "prefix": "E",
   "have": 32,
@@ -832,19 +699,6 @@
   "missing": [
    "E06",
    "E35"
-  ]
- },
- {
-  "brand": "Hotpoint",
-  "appliance": "مجفف",
-  "prefix": "F",
-  "have": 15,
-  "lowest": 1,
-  "highest": 17,
-  "missing_count": 2,
-  "missing": [
-   "F06",
-   "F16"
   ]
  },
  {
@@ -870,18 +724,6 @@
   "missing_count": 1,
   "missing": [
    "E07"
-  ]
- },
- {
-  "brand": "A.O. Smith",
-  "appliance": "سخان",
-  "prefix": "E",
-  "have": 10,
-  "lowest": 1,
-  "highest": 11,
-  "missing_count": 1,
-  "missing": [
-   "E08"
   ]
  },
  {
@@ -982,18 +824,6 @@
  },
  {
   "brand": "Scotsman",
-  "appliance": "ماكينات ثلج",
-  "prefix": "",
-  "have": 7,
-  "lowest": 1,
-  "highest": 8,
-  "missing_count": 1,
-  "missing": [
-   "06"
-  ]
- },
- {
-  "brand": "Scotsman",
   "appliance": "ماكينة ثلج",
   "prefix": "",
   "have": 7,
@@ -1002,18 +832,6 @@
   "missing_count": 1,
   "missing": [
    "06"
-  ]
- },
- {
-  "brand": "GE Appliances",
-  "appliance": "مجفف",
-  "prefix": "E",
-  "have": 10,
-  "lowest": 1,
-  "highest": 14,
-  "missing_count": 1,
-  "missing": [
-   "E09"
   ]
  },
  {
