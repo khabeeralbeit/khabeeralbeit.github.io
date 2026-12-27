@@ -593,7 +593,9 @@ function hydrate(r){
   if(!r || !r._lazy) return Promise.resolve(r);
   return ensureRow(r.i).then(full=>{ if(full){ Object.assign(r, full); delete r._lazy; } return r; });
 }
+const EMPTY_IDX={byBrand:{},byApp:{},byCode:{}};
 function idx(){
+  if(!DATA || !Array.isArray(DATA.rows)) return EMPTY_IDX;
   if(DATA._i) return DATA._i;
   const byBrand={},byApp={},byCode={};
   DATA.rows.forEach(r=>{
