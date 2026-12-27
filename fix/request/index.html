@@ -68,6 +68,9 @@
 </div>
 <label for="contact">رقم الواتساب أو التليفون أو الإيميل (للمراجعة بس)</label>
 <input id="contact" placeholder="مثال: 01xxxxxxxxx أو name@example.com">
+<label style="display:flex;gap:10px;align-items:flex-start;font-weight:500;margin-top:16px">
+<input type="checkbox" id="consent" style="width:20px;height:20px;min-height:0;flex:0 0 20px;margin-top:3px">
+<span>أوافق على حفظ البيانات دي للمراجعة والتواصل بخصوص الطلب، وقرأت <a href="/privacy.html">سياسة الخصوصية</a>.</span></label>
 <button type="button" id="go">ابعت الطلب</button>
 </form>
 <div class="out" id="out" hidden></div>
@@ -81,6 +84,7 @@ g.addEventListener('click',async()=>{
  o.hidden=false;
  if(!API){o.textContent='الخدمة قيد التجهيز — مفيش بيانات اتبعتت.';return;}
  if(!p.device||!p.desc||!p.contact){o.textContent='لازم تكتب الجهاز والعطل ووسيلة تواصل.';return;}
+ if(!document.getElementById('consent').checked){o.textContent='لازم توافق على حفظ البيانات قبل الإرسال.';return;}
  o.textContent='جاري الإرسال…';
  try{const r=await fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(p)});
   let j={};try{j=await r.json()}catch(e){}
