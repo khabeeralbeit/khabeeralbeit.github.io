@@ -56,30 +56,13 @@
  },
  {
   "brand": "Beko",
-  "appliance": "تكييف",
-  "prefix": "CH",
-  "have": 34,
-  "lowest": 1,
-  "highest": 93,
-  "missing_count": 5,
-  "missing": [
-   "CH07",
-   "CH08",
-   "CH47",
-   "CH48",
-   "CH49"
-  ]
- },
- {
-  "brand": "Beko",
   "appliance": "مجفف",
   "prefix": "E",
-  "have": 26,
+  "have": 27,
   "lowest": 1,
   "highest": 31,
-  "missing_count": 4,
+  "missing_count": 3,
   "missing": [
-   "E14",
    "E15",
    "E28",
    "E29"
@@ -89,12 +72,11 @@
   "brand": "Beko",
   "appliance": "مجفف ملابس",
   "prefix": "E",
-  "have": 26,
+  "have": 27,
   "lowest": 1,
   "highest": 31,
-  "missing_count": 4,
+  "missing_count": 3,
   "missing": [
-   "E14",
    "E15",
    "E28",
    "E29"
@@ -102,15 +84,15 @@
  },
  {
   "brand": "Beko",
-  "appliance": "ثلاجة",
-  "prefix": "E",
-  "have": 21,
-  "lowest": 0,
-  "highest": 24,
+  "appliance": "تكييف",
+  "prefix": "CH",
+  "have": 37,
+  "lowest": 1,
+  "highest": 93,
   "missing_count": 2,
   "missing": [
-   "E06",
-   "E07"
+   "CH48",
+   "CH49"
   ]
  },
  {
