@@ -7,6 +7,9 @@
   "lowest": 1,
   "highest": 83,
   "missing_count": 3,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 3,
   "missing": [
    "E040",
    "E048",
@@ -21,6 +24,9 @@
   "lowest": 1,
   "highest": 92,
   "missing_count": 4,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 4,
   "missing": [
    "E22",
    "E24",
@@ -36,6 +42,9 @@
   "lowest": 1,
   "highest": 90,
   "missing_count": 2,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 2,
   "missing": [
    "E05",
    "E07"
@@ -49,6 +58,9 @@
   "lowest": 1,
   "highest": 31,
   "missing_count": 3,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 3,
   "missing": [
    "E15",
    "E28",
@@ -63,6 +75,9 @@
   "lowest": 1,
   "highest": 93,
   "missing_count": 2,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 2,
   "missing": [
    "CH48",
    "CH49"
@@ -76,6 +91,9 @@
   "lowest": 1,
   "highest": 71,
   "missing_count": 4,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 4,
   "missing": [
    "F13",
    "F16",
@@ -91,6 +109,9 @@
   "lowest": 1,
   "highest": 92,
   "missing_count": 3,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 3,
   "missing": [
    "E17",
    "E18",
@@ -105,6 +126,9 @@
   "lowest": 1,
   "highest": 17,
   "missing_count": 2,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 2,
   "missing": [
    "F06",
    "F16"
@@ -118,6 +142,9 @@
   "lowest": 1,
   "highest": 97,
   "missing_count": 2,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 2,
   "missing": [
    "E08",
    "E09"
@@ -131,6 +158,9 @@
   "lowest": 1,
   "highest": 9,
   "missing_count": 1,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 1,
   "missing": [
    "F07"
   ]
@@ -143,6 +173,18 @@
   "lowest": 0,
   "highest": 928,
   "missing_count": 8,
+  "closed_count": 8,
+  "closed": [
+   "F100",
+   "F103",
+   "F108",
+   "F190",
+   "F198",
+   "F199",
+   "F320",
+   "F328"
+  ],
+  "open_count": 0,
   "missing": [
    "F100",
    "F103",
@@ -162,6 +204,9 @@
   "lowest": 0,
   "highest": 95,
   "missing_count": 4,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 4,
   "missing": [
    "I47",
    "I48",
@@ -177,6 +222,13 @@
   "lowest": 4,
   "highest": 98,
   "missing_count": 3,
+  "closed_count": 3,
+  "closed": [
+   "E56",
+   "E69",
+   "E96"
+  ],
+  "open_count": 0,
   "missing": [
    "E56",
    "E69",
@@ -191,6 +243,9 @@
   "lowest": 1,
   "highest": 31,
   "missing_count": 5,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 5,
   "missing": [
    "E05",
    "E07",
@@ -207,6 +262,9 @@
   "lowest": 1,
   "highest": 43,
   "missing_count": 3,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 3,
   "missing": [
    "F05",
    "F26",
@@ -221,6 +279,9 @@
   "lowest": 0,
   "highest": 85,
   "missing_count": 3,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 3,
   "missing": [
    "21",
    "23",
@@ -235,6 +296,9 @@
   "lowest": 0,
   "highest": 49,
   "missing_count": 5,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 5,
   "missing": [
    "PC05",
    "PC07",
@@ -251,6 +315,9 @@
   "lowest": 1,
   "highest": 80,
   "missing_count": 2,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 2,
   "missing": [
    "E32",
    "E39"
@@ -264,6 +331,9 @@
   "lowest": 1,
   "highest": 8,
   "missing_count": 1,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 1,
   "missing": [
    "E05"
   ]
@@ -276,6 +346,11 @@
   "lowest": 1,
   "highest": 15,
   "missing_count": 1,
+  "closed_count": 1,
+  "closed": [
+   "ERR009"
+  ],
+  "open_count": 0,
   "missing": [
    "ERR009"
   ]
@@ -288,6 +363,11 @@
   "lowest": 0,
   "highest": 8,
   "missing_count": 1,
+  "closed_count": 1,
+  "closed": [
+   "E05"
+  ],
+  "open_count": 0,
   "missing": [
    "E05"
   ]
@@ -300,6 +380,9 @@
   "lowest": 1,
   "highest": 9,
   "missing_count": 1,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 1,
   "missing": [
    "E07"
   ]
@@ -312,6 +395,9 @@
   "lowest": 1,
   "highest": 9,
   "missing_count": 1,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 1,
   "missing": [
    "F04"
   ]
@@ -324,6 +410,9 @@
   "lowest": 1,
   "highest": 21,
   "missing_count": 2,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 2,
   "missing": [
    "E08",
    "E09"
@@ -337,6 +426,9 @@
   "lowest": 1,
   "highest": 234,
   "missing_count": 7,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 7,
   "missing": [
    "005",
    "072",
@@ -355,6 +447,9 @@
   "lowest": 0,
   "highest": 99,
   "missing_count": 6,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 6,
   "missing": [
    "20",
    "25",
@@ -372,6 +467,16 @@
   "lowest": 0,
   "highest": 99,
   "missing_count": 6,
+  "closed_count": 6,
+  "closed": [
+   "H10",
+   "H13",
+   "H18",
+   "H20",
+   "H22",
+   "H29"
+  ],
+  "open_count": 0,
   "missing": [
    "H10",
    "H13",
@@ -389,6 +494,16 @@
   "lowest": 1,
   "highest": 802,
   "missing_count": 6,
+  "closed_count": 6,
+  "closed": [
+   "0005",
+   "0007",
+   "0500",
+   "0514",
+   "0516",
+   "0519"
+  ],
+  "open_count": 0,
   "missing": [
    "0005",
    "0007",
@@ -406,6 +521,9 @@
   "lowest": 3,
   "highest": 99,
   "missing_count": 5,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 5,
   "missing": [
    "25",
    "28",
@@ -422,6 +540,9 @@
   "lowest": 0,
   "highest": 607,
   "missing_count": 3,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 3,
   "missing": [
    "F10",
    "F16",
@@ -436,6 +557,9 @@
   "lowest": 0,
   "highest": 9,
   "missing_count": 3,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 3,
   "missing": [
    "C05",
    "C06",
@@ -450,6 +574,9 @@
   "lowest": 10,
   "highest": 64,
   "missing_count": 3,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 3,
   "missing": [
    "57",
    "58",
@@ -464,6 +591,9 @@
   "lowest": 1,
   "highest": 53,
   "missing_count": 3,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 3,
   "missing": [
    "F10",
    "F11",
@@ -478,6 +608,9 @@
   "lowest": 1,
   "highest": 10,
   "missing_count": 2,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 2,
   "missing": [
    "ERR05",
    "ERR06"
@@ -491,6 +624,9 @@
   "lowest": 0,
   "highest": 9,
   "missing_count": 2,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 2,
   "missing": [
    "F05",
    "F07"
@@ -504,6 +640,9 @@
   "lowest": 0,
   "highest": 24,
   "missing_count": 2,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 2,
   "missing": [
    "E06",
    "E07"
@@ -517,6 +656,9 @@
   "lowest": 0,
   "highest": 24,
   "missing_count": 2,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 2,
   "missing": [
    "E06",
    "E07"
@@ -530,6 +672,9 @@
   "lowest": 0,
   "highest": 24,
   "missing_count": 2,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 2,
   "missing": [
    "E06",
    "E07"
@@ -543,6 +688,9 @@
   "lowest": 0,
   "highest": 24,
   "missing_count": 2,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 2,
   "missing": [
    "E06",
    "E07"
@@ -556,6 +704,9 @@
   "lowest": 1,
   "highest": 11,
   "missing_count": 2,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 2,
   "missing": [
    "E04",
    "E05"
@@ -569,6 +720,9 @@
   "lowest": 0,
   "highest": 9,
   "missing_count": 2,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 2,
   "missing": [
    "E04",
    "E08"
@@ -582,6 +736,9 @@
   "lowest": 1,
   "highest": 13,
   "missing_count": 2,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 2,
   "missing": [
    "C03",
    "C09"
@@ -595,6 +752,9 @@
   "lowest": 1,
   "highest": 10,
   "missing_count": 2,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 2,
   "missing": [
    "ERR05",
    "ERR06"
@@ -608,6 +768,9 @@
   "lowest": 1,
   "highest": 31,
   "missing_count": 2,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 2,
   "missing": [
    "E28",
    "E29"
@@ -621,6 +784,9 @@
   "lowest": 0,
   "highest": 20,
   "missing_count": 2,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 2,
   "missing": [
    "E08",
    "E09"
@@ -634,6 +800,9 @@
   "lowest": 0,
   "highest": 30,
   "missing_count": 2,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 2,
   "missing": [
    "E08",
    "E09"
@@ -647,6 +816,9 @@
   "lowest": 1,
   "highest": 51,
   "missing_count": 2,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 2,
   "missing": [
    "H03",
    "H06"
@@ -660,6 +832,9 @@
   "lowest": 1,
   "highest": 10,
   "missing_count": 2,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 2,
   "missing": [
    "ERR05",
    "ERR06"
@@ -673,6 +848,9 @@
   "lowest": 1,
   "highest": 38,
   "missing_count": 2,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 2,
   "missing": [
    "E06",
    "E35"
@@ -686,6 +864,9 @@
   "lowest": 1,
   "highest": 17,
   "missing_count": 2,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 2,
   "missing": [
    "F06",
    "F16"
@@ -699,6 +880,9 @@
   "lowest": 0,
   "highest": 9,
   "missing_count": 1,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 1,
   "missing": [
    "E07"
   ]
@@ -711,6 +895,9 @@
   "lowest": 1,
   "highest": 11,
   "missing_count": 1,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 1,
   "missing": [
    "E08"
   ]
@@ -723,6 +910,9 @@
   "lowest": 1,
   "highest": 15,
   "missing_count": 1,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 1,
   "missing": [
    "F05"
   ]
@@ -735,6 +925,9 @@
   "lowest": 1,
   "highest": 9,
   "missing_count": 1,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 1,
   "missing": [
    "F04"
   ]
@@ -747,6 +940,9 @@
   "lowest": 1,
   "highest": 9,
   "missing_count": 1,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 1,
   "missing": [
    "F04"
   ]
@@ -759,6 +955,9 @@
   "lowest": 2,
   "highest": 9,
   "missing_count": 1,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 1,
   "missing": [
    "F04"
   ]
@@ -771,6 +970,9 @@
   "lowest": 1,
   "highest": 120,
   "missing_count": 1,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 1,
   "missing": [
    "E19"
   ]
@@ -783,6 +985,9 @@
   "lowest": 1,
   "highest": 62,
   "missing_count": 1,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 1,
   "missing": [
    "E08"
   ]
@@ -795,6 +1000,9 @@
   "lowest": 1,
   "highest": 37,
   "missing_count": 1,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 1,
   "missing": [
    "F24"
   ]
@@ -807,6 +1015,9 @@
   "lowest": 1,
   "highest": 8,
   "missing_count": 1,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 1,
   "missing": [
    "06"
   ]
@@ -819,6 +1030,9 @@
   "lowest": 1,
   "highest": 14,
   "missing_count": 1,
+  "closed_count": 0,
+  "closed": [],
+  "open_count": 1,
   "missing": [
    "E09"
   ]
