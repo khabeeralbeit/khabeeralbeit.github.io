@@ -1,0 +1,29 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>سجّل كفني — بياناتك تتراجع قبل النشر</title><meta name="description" content="تسجيل الفنيين: الاسم والمنطقة والتخصصات، والبيانات تتراجع قبل النشر."><link rel="canonical" href="https://khabeeralbeit.com/fix/join/"><style>body{font-family:system-ui,'Noto Sans',sans-serif;margin:0 auto;padding:16px 16px 70px;max-width:820px;line-height:1.9;color:#15202b}h1{font-size:23px;margin:6px 0}h2{font-size:18px;margin:22px 0 6px}.meta{color:#5a6b7b;font-size:13px}label{display:block;margin:12px 0 4px;font-weight:600}input,select,textarea{width:100%;padding:10px;border:1px solid #cfd8e0;border-radius:8px;font:inherit;box-sizing:border-box}.row{display:flex;gap:10px;flex-wrap:wrap}.row>div{flex:1 1 220px}button{margin-top:16px;padding:12px 18px;border:0;border-radius:10px;background:#0F5132;color:#fff;font:inherit;font-weight:700;cursor:pointer}.out{margin-top:16px;padding:12px;border:1px dashed #9bb0c2;border-radius:10px;white-space:pre-wrap;background:#f7fbff}a{color:#14507f}</style></head><body><!--fix-request--><h1>سجّل كفني — بياناتك تتراجع قبل النشر</h1>
+<p class="meta">التسجيل مجاني. مفيش رقم تليفون بيتنشر: التواصل مع العميل بيحصل جوه الموقع.</p>
+<h2>سياسة البيانات</h2>
+<ul>
+<li>الاسم والمنطقة والتخصصات بس. مفيش أرقام تليفون على الصفحة.</li>
+<li>كل تسجيل بيتراجع قبل ما يظهر لأي عميل.</li>
+<li>لو البيانات ناقصة أو مش متأكدين منها، مش بتتنشر.</li>
+</ul>
+<h2>بيانات التسجيل</h2>
+<form id="fj" onsubmit="return false">
+<div class="row">
+<div><label for="name">الاسم</label><input id="name" placeholder="الاسم اللي تظهر بيه"></div>
+<div><label for="area2">المنطقة</label><input id="area2" placeholder="مثال: المنوفية - شبين الكوم"></div>
+</div>
+<label for="spec">التخصصات</label>
+<select id="spec" multiple size="6">
+<option>غسالات ملابس</option><option>غسالات أطباق</option><option>مجففات</option>
+<option>ثلاجات وديب فريزر</option><option>تكييفات</option><option>أفران وبوتاجازات</option>
+<option>سخانات مياه</option><option>ميكروويف</option></select>
+<label for="years">سنين الخبرة</label><input id="years" placeholder="مثال: ٧">
+<button type="button" id="go2">جهّز التسجيل</button>
+</form>
+<div class="out" id="out2" hidden></div><script>
+const g=document.getElementById('go2'),o=document.getElementById('out2');
+g.addEventListener('click',()=>{const v=id=>document.getElementById(id).value.trim();
+const spec=[...document.getElementById('spec').selectedOptions].map(x=>x.value).join('، ');
+const t=['تسجيل فني','الاسم: '+v('name'),'المنطقة: '+v('area2'),'التخصصات: '+(spec||'غير محددة'),
+'سنين الخبرة: '+(v('years')||'غير مذكورة')].join('\n');
+o.hidden=false;o.textContent=t+'\n\n(التسجيل جاهز. قناة الإرسال لسه مش متاحة على الموقع، فمفيش بيانات اتحفظت.)';});</script><p class="meta" style="margin-top:26px"><a href="/">خبير البيت</a> · <a href="/p/">الأعطال بالاسم</a> · <a href="/c/">الأكواد</a></p></body></html>

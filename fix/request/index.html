@@ -1,0 +1,33 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>اطلب فني لعطل جهازك — مجاني وبدون أرقام تليفون</title><meta name="description" content="اكتب الجهاز والعطل والمنطقة، والطلب يوصل للفنيين في تخصصك ومنطقتك."><link rel="canonical" href="https://khabeeralbeit.com/fix/request/"><style>body{font-family:system-ui,'Noto Sans',sans-serif;margin:0 auto;padding:16px 16px 70px;max-width:820px;line-height:1.9;color:#15202b}h1{font-size:23px;margin:6px 0}h2{font-size:18px;margin:22px 0 6px}.meta{color:#5a6b7b;font-size:13px}label{display:block;margin:12px 0 4px;font-weight:600}input,select,textarea{width:100%;padding:10px;border:1px solid #cfd8e0;border-radius:8px;font:inherit;box-sizing:border-box}.row{display:flex;gap:10px;flex-wrap:wrap}.row>div{flex:1 1 220px}button{margin-top:16px;padding:12px 18px;border:0;border-radius:10px;background:#0F5132;color:#fff;font:inherit;font-weight:700;cursor:pointer}.out{margin-top:16px;padding:12px;border:1px dashed #9bb0c2;border-radius:10px;white-space:pre-wrap;background:#f7fbff}a{color:#14507f}</style></head><body><!--fix-request--><h1>اطلب فني — اكتب عطلك ومين في منطقتك يرد عليك</h1>
+<p class="meta">مجاني. مفيش رقم تليفون بيتنشر على الموقع، لا لك ولا للفني.</p>
+<h2>إيه اللي بيحصل بعد ما تبعت</h2>
+<ol>
+<li>الطلب بيتبعت للفنيين المسجّلين اللي تخصصهم يطابق جهازك ومنطقتك.</li>
+<li>كل فني بيبعت عرضه (السعر والميعاد) جوه الموقع.</li>
+<li>انت بتختار العرض اللي يناسبك، والتواصل بيكمل جوه الموقع.</li>
+</ol>
+<h2>بيانات الطلب</h2>
+<form id="fr" onsubmit="return false">
+<div class="row">
+<div><label for="dev">الجهاز</label>
+<select id="dev"><option>غسالة ملابس</option><option>مجفف ملابس</option><option>غسالة أطباق</option>
+<option>ثلاجة</option><option>تكييف</option><option>فرن</option><option>ميكروويف</option>
+<option>سخان مياه</option><option>بوتاجاز</option></select></div>
+<div><label for="brand">الماركة (لو معروفة)</label><input id="brand" placeholder="مثال: سامسونج"></div>
+</div>
+<label for="code">الكود اللي ظاهر على الشاشة (لو موجود)</label><input id="code" placeholder="مثال: E2 أو 5E">
+<label for="sym">العطل بكلامك</label><textarea id="sym" rows="3" placeholder="مثال: مش بتصرّف المية وبينقط من تحت"></textarea>
+<div class="row">
+<div><label for="area">المنطقة / الحي</label><input id="area" placeholder="مثال: شبين الكوم"></div>
+<div><label for="when">وقت مناسب للزيارة</label><input id="when" placeholder="مثال: بعد ٦ المغرب أو الجمعة صباحًا"></div>
+</div>
+<button type="button" id="go">جهّز الطلب</button>
+</form>
+<div class="out" id="out" hidden></div>
+<p class="meta">الطلب بيتبعت على قناة الموقع بعد ما تتأكد من الملخّص. لو القناة مش متاحة لسه،
+الصفحة بتقولك كده بصراحة ومش بتحفظ بياناتك في أي مكان.</p><script>
+const g=document.getElementById('go'),o=document.getElementById('out');
+g.addEventListener('click',()=>{const v=id=>document.getElementById(id).value.trim();
+const t=['طلب فني','الجهاز: '+v('dev'),'الماركة: '+(v('brand')||'غير مذكورة'),'الكود: '+(v('code')||'غير مذكور'),
+'العطل: '+v('sym'),'المنطقة: '+v('area'),'الوقت المناسب: '+v('when')].join('\n');
+o.hidden=false;o.textContent=t+'\n\n(الطلب جاهز. قناة الإرسال لسه مش متاحة على الموقع، فمفيش بيانات اتحفظت.)';});</script><p class="meta" style="margin-top:26px"><a href="/">خبير البيت</a> · <a href="/p/">الأعطال بالاسم</a> · <a href="/c/">الأكواد</a></p></body></html>
