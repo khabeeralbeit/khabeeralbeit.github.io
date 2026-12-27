@@ -24,10 +24,19 @@
 <button type="button" id="go">جهّز الطلب</button>
 </form>
 <div class="out" id="out" hidden></div>
-<p class="meta">الطلب بيتبعت على قناة الموقع بعد ما تتأكد من الملخّص. لو القناة مش متاحة لسه،
-الصفحة بتقولك كده بصراحة ومش بتحفظ بياناتك في أي مكان.</p><script>
+<p class="meta">الخدمة قيد التجهيز: الصفحة بتجمّع طلبك وتعرضه كملخّص، ومفيش أي بيانات بتتبعت أو بتتخزن لحد ما القناة تتفتح.</p><script>
+const API=null;
 const g=document.getElementById('go'),o=document.getElementById('out');
-g.addEventListener('click',()=>{const v=id=>document.getElementById(id).value.trim();
-const t=['طلب فني','الجهاز: '+v('dev'),'الماركة: '+(v('brand')||'غير مذكورة'),'الكود: '+(v('code')||'غير مذكور'),
-'العطل: '+v('sym'),'المنطقة: '+v('area'),'الوقت المناسب: '+v('when')].join('\n');
-o.hidden=false;o.textContent=t+'\n\n(الطلب جاهز. قناة الإرسال لسه مش متاحة على الموقع، فمفيش بيانات اتحفظت.)';});</script><p class="meta" style="margin-top:26px"><a href="/">خبير البيت</a> · <a href="/p/">الأعطال بالاسم</a> · <a href="/c/">الأكواد</a></p></body></html>
+g.addEventListener('click',async()=>{const v=id=>document.getElementById(id).value.trim();
+const payload={kind:'request',device:v('dev'),brand:v('brand'),code:v('code'),symptom:v('sym'),
+area:v('area'),when:v('when')};
+const t=['طلب فني','الجهاز: '+payload.device,'الماركة: '+(payload.brand||'غير مذكورة'),
+'الكود: '+(payload.code||'غير مذكور'),'العطل: '+payload.symptom,'المنطقة: '+payload.area,
+'الوقت المناسب: '+payload.when].join('\n');
+o.hidden=false;
+if(!API){o.textContent=t+'\n\n(الخدمة قيد التجهيز — مفيش بيانات اتبعتت أو اتخزنت.)';return;}
+if(!payload.symptom||!payload.area){o.textContent='اكتب العطل والمنطقة الأول.';return;}
+o.textContent='جاري الإرسال…';
+try{const r=await fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+o.textContent=r.ok?'تم إرسال الطلب. هيتعرض على الفنيين في منطقتك وتخصصك.':('الإرسال ماحصلش (كود '+r.status+'). جرّب تاني بعد شوية.');}
+catch(e){o.textContent='الإرسال ماحصلش. اتأكد من النت وجرّب تاني.';}});</script><p class="meta" style="margin-top:26px"><a href="/">خبير البيت</a> · <a href="/p/">الأعطال بالاسم</a> · <a href="/c/">الأكواد</a></p></body></html>

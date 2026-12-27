@@ -21,9 +21,17 @@
 <button type="button" id="go2">جهّز التسجيل</button>
 </form>
 <div class="out" id="out2" hidden></div><script>
+const API=null;
 const g=document.getElementById('go2'),o=document.getElementById('out2');
-g.addEventListener('click',()=>{const v=id=>document.getElementById(id).value.trim();
+g.addEventListener('click',async()=>{const v=id=>document.getElementById(id).value.trim();
 const spec=[...document.getElementById('spec').selectedOptions].map(x=>x.value).join('، ');
-const t=['تسجيل فني','الاسم: '+v('name'),'المنطقة: '+v('area2'),'التخصصات: '+(spec||'غير محددة'),
-'سنين الخبرة: '+(v('years')||'غير مذكورة')].join('\n');
-o.hidden=false;o.textContent=t+'\n\n(التسجيل جاهز. قناة الإرسال لسه مش متاحة على الموقع، فمفيش بيانات اتحفظت.)';});</script><p class="meta" style="margin-top:26px"><a href="/">خبير البيت</a> · <a href="/p/">الأعطال بالاسم</a> · <a href="/c/">الأكواد</a></p></body></html>
+const payload={kind:'join',name:v('name'),area:v('area2'),specialties:spec,years:v('years')};
+const t=['تسجيل فني','الاسم: '+payload.name,'المنطقة: '+payload.area,'التخصصات: '+(spec||'غير محددة'),
+'سنين الخبرة: '+(payload.years||'غير مذكورة')].join('\n');
+o.hidden=false;
+if(!API){o.textContent=t+'\n\n(الخدمة قيد التجهيز — مفيش بيانات اتبعتت أو اتخزنت.)';return;}
+if(!payload.name||!payload.area){o.textContent='اكتب الاسم والمنطقة الأول.';return;}
+o.textContent='جاري الإرسال…';
+try{const r=await fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+o.textContent=r.ok?'تم إرسال التسجيل. هيتراجع قبل النشر.':('الإرسال ماحصلش (كود '+r.status+'). جرّب تاني بعد شوية.');}
+catch(e){o.textContent='الإرسال ماحصلش. اتأكد من النت وجرّب تاني.';}});</script><p class="meta" style="margin-top:26px"><a href="/">خبير البيت</a> · <a href="/p/">الأعطال بالاسم</a> · <a href="/c/">الأكواد</a></p></body></html>
