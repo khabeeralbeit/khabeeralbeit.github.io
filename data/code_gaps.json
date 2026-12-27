@@ -8,9 +8,9 @@
   "highest": 83,
   "missing_count": 3,
   "missing": [
-   "E40",
-   "E48",
-   "E49"
+   "E040",
+   "E048",
+   "E049"
   ]
  },
  {
@@ -139,14 +139,11 @@
   "brand": "Electrolux",
   "appliance": "فرن",
   "prefix": "F",
-  "have": 124,
+  "have": 127,
   "lowest": 0,
   "highest": 928,
-  "missing_count": 11,
+  "missing_count": 8,
   "missing": [
-   "F17",
-   "F18",
-   "F19",
    "F100",
    "F103",
    "F108",
@@ -176,14 +173,13 @@
   "brand": "Electrolux",
   "appliance": "مجفف ملابس",
   "prefix": "E",
-  "have": 41,
+  "have": 42,
   "lowest": 4,
   "highest": 98,
-  "missing_count": 4,
+  "missing_count": 3,
   "missing": [
    "E56",
    "E69",
-   "E95",
    "E96"
   ]
  },
@@ -274,23 +270,6 @@
  },
  {
   "brand": "Hisense",
-  "appliance": "تكييف",
-  "prefix": "",
-  "have": 43,
-  "lowest": 0,
-  "highest": 83,
-  "missing_count": 6,
-  "missing": [
-   "25",
-   "28",
-   "29",
-   "30",
-   "31",
-   "32"
-  ]
- },
- {
-  "brand": "Hisense",
   "appliance": "فرن",
   "prefix": "ERR",
   "have": 11,
@@ -298,7 +277,7 @@
   "highest": 15,
   "missing_count": 1,
   "missing": [
-   "ERR09"
+   "ERR009"
   ]
  },
  {
@@ -359,14 +338,14 @@
   "highest": 802,
   "missing_count": 8,
   "missing": [
-   "05",
-   "07",
-   "500",
-   "501",
-   "502",
-   "514",
-   "516",
-   "519"
+   "0005",
+   "0007",
+   "0500",
+   "0501",
+   "0502",
+   "0514",
+   "0516",
+   "0519"
   ]
  },
  {
@@ -378,10 +357,10 @@
   "highest": 234,
   "missing_count": 7,
   "missing": [
-   "05",
-   "72",
-   "73",
-   "78",
+   "005",
+   "072",
+   "073",
+   "078",
    "105",
    "108",
    "109"
