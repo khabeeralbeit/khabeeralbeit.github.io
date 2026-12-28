@@ -546,7 +546,7 @@ function applyLang(){
   document.getElementById('langBtn').textContent=LANGSHORT[LANG]||'EN';
   document.getElementById('langBtn').setAttribute('aria-label',t('langTitle')||'اللغة / Language');
   const _fv=(META&&META.generated)?META.generated:'';
-  document.getElementById('footNote').textContent=t('foot')+(_fv?' · '+((DATA&&DATA.rows.length)||(META&&META.rows)||0)+' · '+_fv:'');
+  document.getElementById('footNote').textContent=t('foot')+(_fv?' · '+((DATA&&DATA.rows&&DATA.rows.length)||(META&&META.rows)||0)+' · '+_fv:'');
   document.querySelectorAll('#tabs a').forEach(a=>{ if(!a.dataset.tab) return; a.textContent=T(a.dataset.tab); });
   uiNote();
   try{offlineBar();}catch(e){}
@@ -714,7 +714,7 @@ function searchCode(q){
   }
   const i=idx();
   let rows=i.byCode[nq]||[];
-  if(!rows.length) rows=DATA.rows.filter(r=>ckey(r.c).startsWith(nq));
+  if(!rows.length) rows=((DATA&&DATA.rows)||[]).filter(r=>ckey(r.c).startsWith(nq));
   return rows;
 }
 function searchSymptom(q){
@@ -726,7 +726,7 @@ function searchSymptom(q){
   });
   const words=nq.split(' ').filter(w=>w.length>2);
   const terms=[...new Set([...hits,...words])];
-  let pool=DATA.rows;
+  let pool=(DATA&&DATA.rows)||[];
   if(appHint) pool=pool.filter(r=>r.a===appHint);
   const scored=[];
   pool.forEach(r=>{
@@ -740,7 +740,7 @@ function searchSymptom(q){
   return {rows:scored.slice(0,50).map(x=>x[1]),hits:terms.slice(0,8),safety};
 }
 function statLine(){
-  const n=(DATA&&DATA.rows.length)||(META&&META.rows)||0, b=((DATA&&DATA.brands)||[]).length,
+  const n=(DATA&&DATA.rows&&DATA.rows.length)||(META&&META.rows)||0, b=((DATA&&DATA.brands)||[]).length,
         a=Object.keys((META&&META.by_app)||{}).length||Object.keys(idx().byApp).length;
   if(LANG==='ar') return `${n} كود · ${b} ماركة · ${a} نوع جهاز — كلها من مستندات الشركات`;
   if(LANG==='en') return `${n} codes · ${b} brands · ${a} appliance types — all from manufacturer documents`;
@@ -805,7 +805,7 @@ function viewSearch(kind,q){
     ${body}`;
 }
 function viewCodePage(brand,app,code){
-  const rows=DATA.rows.filter(r=>r.b===brand&&r.a===app&&r.c.toUpperCase()===code.toUpperCase());
+  const rows=((DATA&&DATA.rows)||[]).filter(r=>r.b===brand&&r.a===app&&r.c.toUpperCase()===code.toUpperCase());
   if(!rows.length) return `<div class="empty">${t('none')}</div>`;
   const r=rows[0];
   if(r._lazy){ hydrate(r).then(()=>route()); return `<div class="empty">…</div>`; }
@@ -1481,7 +1481,7 @@ function route(){
     fillGroup(view,parts[0],parts[1]);
   } else if(parts[0]==='c'&&parts.length>=4){
     view.innerHTML=viewCodePage(parts[1],parts[2],parts[3]);
-    const row=DATA.rows.find(r=>r.b===parts[1]&&r.a===parts[2]&&r.c.toUpperCase()===parts[3].toUpperCase());
+    const row=((DATA&&DATA.rows)||[]).find(r=>r.b===parts[1]&&r.a===parts[2]&&r.c.toUpperCase()===parts[3].toUpperCase());
     if(row) wireShare(view,row);
   } else if(parts[0]==='advertise'){
     view.innerHTML=viewAdvertise();
