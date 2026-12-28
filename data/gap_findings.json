@@ -185,12 +185,6 @@
    "hoover": "عطل في الوصلات بين البوردة الرئيسية وبوردة العرض",
    "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
   },
-  "E14": {
-   "status": "brand_differs",
-   "candy": "قراءتين للمصادر: نشرة كاندي بتقول إن مفيش تسخين مية — حساس الحرارة NTC أو عنصر التسخين أو التوصيلات. ومصدر تاني (Whitegoods Help) بيحط E14 مع أعطال البوردة (PCB).",
-   "hoover": "عطل في عملية تسخين المياه (سخان المياه أو حساس التسخين أو الوصلات)",
-   "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
-  },
   "E15": {
    "status": "brand_differs",
    "candy": "عطل في سخان التجفيف (في المجففة).",
