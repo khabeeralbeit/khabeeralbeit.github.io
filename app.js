@@ -468,7 +468,7 @@ const STORE_BUILD=(new URLSearchParams(location.search).get('store')==='1');
 const CONTACT_EMAIL='ahmedhr.business@gmail.com';
 let ROLE=(new URLSearchParams(location.search).get('role'))||localStorage.getItem('role')||'all';
 let COMP_LOADING=false;
-let JOBS=null,PREVENT=null,TRADES=null,DATA=null,DOMAINS=null,TOPICS=null,TECHS=null,COURSES=null,CARE=null,SIGNS=null,DIAG=null,TESTM=null,ZAN=null,ARI=null,ELAR=null,COMP=null,COMP_Q=null,COMP_HP=null,COMP_REF=null,LANG=(()=>{const q=new URLSearchParams(location.search).get('lang');const ok=['ar','en','es','tr','ur','hi'];const pick=(q&&ok.includes(q))?q:(localStorage.getItem('lang')||'ar');if(!ok.includes(pick)) return 'ar'; try{if(q&&ok.includes(q)) localStorage.setItem('lang',q);}catch(e){} return pick;})(),FILTER=null,FILTER_SP=null,FILTER_GOV=null,FILTER_COUNTRY=null,FILTER_REGION=null;
+let JOBS=null,PREVENT=null,TRADES=null,DATA=null,DOMAINS=null,TOPICS=null,TECHS=null,COURSES=null,CARE=null,SIGNS=null,DIAG=null,TESTM=null,ZAN=null,ARI=null,ELAR=null,COMP=null,COMP_Q=null,COMP_HP=null,COMP_REF=null,LANG=(()=>{const q=new URLSearchParams(location.search).get('lang');const ok=['ar','en','ur'];const pick=(q&&ok.includes(q))?q:(localStorage.getItem('lang')||'ar');if(!ok.includes(pick)) return 'ar'; try{if(q&&ok.includes(q)) localStorage.setItem('lang',q);}catch(e){} return pick;})(),FILTER=null,FILTER_SP=null,FILTER_GOV=null,FILTER_COUNTRY=null,FILTER_REGION=null;
 const t=k=>I18N[LANG][k], T=k=>I18N[LANG].tabs[k];
 const norm=s=>(s||'').toString().toLowerCase().replace(/[\u064B-\u0652\u0670\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/\s+/g,' ').trim();
 const ckey=s=>(s==null?'':String(s)).toLowerCase().replace(/[^a-z0-9\u0621-\u064a]/g,'');
@@ -497,7 +497,7 @@ const levelName=l=>{
 const appName=a=>{const f=APP_FIX[a]||a; if(LANG==='ar') return f; if(APP_L10N[LANG]&&APP_L10N[LANG][f]) return APP_L10N[LANG][f]; return APP_EN[f]||f;};
 const esc=s=>(s||'').toString().replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
 
-const LANGS=[['ar','العربية'],['en','English'],['es','Español'],['tr','Türkçe'],['ur','اردو'],['hi','हिन्दी']];
+const LANGS=[['ar','العربية'],['en','English'],['ur','اردو']];
 const LANGSHORT={ar:'ع',en:'EN',ur:'UR',hi:'हि',es:'ES',tr:'TR'};
 function uiNote(){
   let e=document.getElementById('uiNote');
