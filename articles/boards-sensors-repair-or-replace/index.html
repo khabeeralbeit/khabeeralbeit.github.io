@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><link rel="canonical" href="https://khabeeralbeit.com/articles/boards-sensors-repair-or-replace/">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>البوردات والحساسات: إيه اللي بيتصلح وإيه اللي بيتغير</title>
+<meta name="description" content="الحساس بيقرأ، والبوردة بتقرر. ترتيب التشخيص الصح: الفيشة، وبعدها الحساس، وبعدها البوردة. مع رموز البوردة وقيم الاختبار من كتالوجات الخدمة.">
+<link rel="stylesheet" href="/styles.css">
+<style>body{padding:16px;max-width:820px;margin:0 auto;line-height:1.75}h2{margin-top:26px}ul{padding-inline-start:22px}a[href^="mailto"]{white-space:nowrap}</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4118549984665069" crossorigin="anonymous"></script>
+<style id="kbProtect">body{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;-webkit-touch-callout:none}input,textarea,[contenteditable="true"]{-webkit-user-select:text;user-select:text}@media print{body{display:none!important}}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://khabeeralbeit.com/"}, {"@type": "ListItem", "position": 2, "name": "مقالات", "item": "https://khabeeralbeit.com/articles/"}, {"@type": "ListItem", "position": 3, "name": "البوردات والحساسات: إيه اللي بيتصلح وإيه اللي بيتغير", "item": "https://khabeeralbeit.com/articles/boards-sensors-repair-or-replace/"}]}</script><style>img{max-width:100%;height:auto}figure.hero{margin:14px 0}figure.hero img{display:block;margin:0 auto;border-radius:8px}</style><meta property="og:type" content="article">
+<meta property="og:image" content="https://khabeeralbeit.com/img/articles/boards-sensors-repair-or-replace.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="800">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "البوردات والحساسات: إيه اللي بيتصلح وإيه اللي بيتغير", "description": "الحساس بيقرأ، والبوردة بتقرر. ترتيب التشخيص الصح: الفيشة، وبعدها الحساس، وبعدها البوردة. مع رموز البوردة وقيم الاختبار من كتالوجات الخدمة.", "inLanguage": "ar", "datePublished": "2026-12-28", "dateModified": "2026-12-28", "mainEntityOfPage": "https://khabeeralbeit.com/articles/boards-sensors-repair-or-replace/", "author": {"@type": "Organization", "name": "خبير البيت"}, "publisher": {"@type": "Organization", "name": "خبير البيت"}, "image": ["https://khabeeralbeit.com/img/articles/boards-sensors-repair-or-replace.png"]}</script><!--ga4-tag--><script async src="https://www.googletagmanager.com/gtag/js?id=G-26PJNHHNG4"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-26PJNHHNG4');</script><!--mobile-table--><style>@media (max-width:640px){table{width:100%;font-size:13px}td,th{padding:5px 6px;word-break:break-word}.tbl-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}}</style></head>
+<body>
+<p><a href="/">← خبير البيت / Home Expert</a></p>
+<h1>البوردات والحساسات: إيه اللي بيتصلح وإيه اللي بيتغير</h1><p class="meta">مقال من خبير البيت · <a href="/articles/">كل المقالات</a></p><figure class="hero"><img src="/img/articles/boards-sensors-repair-or-replace.png" alt="البوردات والحساسات: إيه اللي بيتصلح وإيه اللي بيتغير" width="1200" height="800" decoding="async"></figure><h2>مين بيقرر في الجهاز</h2>
+<p>كل جهاز فيه دايرة تحكم: بوردة بتقرأ حساسات، وبتشغّل قطع تنفيذ. والحساس بيحوّل حالة فيزيائية (حرارة، مستوى مية، ضغط) لإشارة كهربية، والبوردة بتقارن الإشارة بقيمة متوقعة وبتقرر تشغّل أو تقفل.</p>
+<p>ولما جهاز يفصل، السؤال مش «البوردة باظت؟» السؤال: مين اللي قرأ غلط، ولا مين اللي نفّذ غلط؟</p>
+<h2>أنواع البوردات</h2>
+<ul>
+<li><strong>بوردة رئيسية:</strong> بتنظّم دورة التشغيل كلها.</li>
+<li><strong>بوردة إنفرتر:</strong> بتتحكم في سرعة المحرك أو الكمبروسر.</li>
+<li><strong>بوردة عرض:</strong> الشاشة والأزرار.</li>
+</ul>
+<p>والبوردة الرئيسية في كتالوج الخدمة ليها مخارج بأسماء ثابتة، وده اللي بيسهّل التشخيص.</p>
+<h2>مثال حقيقي من كتالوج غسالة أطباق</h2>
+<p>الكتالوج بيحدد مخارج البوردة: ML لطلمبة الغسيل، PS لطلمبة التصريف، EV1 لصمام الدخول، P01/P02 للسخان، RE للثرمستور، IS للباب، IAQS لكشف الفيضان، FM لعدّاد التدفق.</p>
+<p>يعني لو الكود بيقول مشكلة سخان، الطريق: الفيشة، وبعدها عنصر التسخين، وبعدها الفيوز، وأخيرًا مخرج البوردة.</p>
+<h2>الحساسات الشائعة</h2>
+<ul>
+<li><strong>الثرمستور (NTC):</strong> بيقيس الحرارة، ومقاومته بتتغير مع الحرارة. وكتالوج Daikin بيقول افحص إن الثرمستور مش متشقق أو مكسور.</li>
+<li><strong>مفتاح الضغط:</strong> مستوى المية في الغسالة أو غسالة الأطباق.</li>
+<li><strong>عدّاد التدفق:</strong> كمية المية الداخلة.</li>
+<li><strong>حساس العكارة:</strong> درجة اتساخ المية.</li>
+<li><strong>الثرموستات والحد الأعلى (ECO):</strong> في السخانات، وبيقطع الكهربا عند حرارة عالية.</li>
+</ul>
+<h2>الثرموستات في السخان</h2>
+<p>كتالوج State بيشرح إن الثرموستات والحد الأعلى مثبتين على جانب التانك، وبيتحسسوا حرارة السطح. وفي موديلات، الحد الأعلى فيه زرار إعادة ضبط بيتضغط لما يشتغل.</p>
+<p>والكتالوج بيحط في جدول الأعطال: «مفيش مية سخنة» والسبب الحد الأعلى، والحل ضغط زرار الإعادة الأحمر.</p>
+<h2>ترتيب التشخيص الصح</h2>
+<ol>
+<li>افصل الكهربا.</li>
+<li>اقرأ الكود، وحدد الدايرة.</li>
+<li>افحص الفيشة والأطراف: مرتخية، محروقة، أو مقطوعة.</li>
+<li>افحص الحساس نفسه (قراءة مقاومة أو استمرارية).</li>
+<li>افحص قطعة التنفيذ (طلمبة، صمام، سخان).</li>
+<li>بعد كل ده، شك في البوردة.</li>
+</ol>
+<p>والترتيب ده بيوفر فلوس، لأن الفيشة المرتخية بتعمل نفس أعراض البوردة.</p>
+<h2>إيه اللي بيتصلح وإيه اللي بيتغير</h2>
+<ul>
+<li><strong>الفيشة والسلك:</strong> يتصلح أو يتغير.</li>
+<li><strong>الحساس:</strong> بيتغير كقطعة، ونادرًا بيتصلح.</li>
+<li><strong>الصمام والطلمبة:</strong> بيتغيروا كقطعة.</li>
+<li><strong>البوردة:</strong> في الأجهزة الحديثة بتتغير كوحدة، وإصلاحها على مستوى المكونات محتاج خبرة ومعدات.</li>
+<li><strong>المكثف:</strong> بيتغير، وكتالوج Daikin بيشرح اختباره وتفريغ شحنته قبل الفك من خلال مقاومة 200 إلى 300 أوم.</li>
+</ul>
+<h2>أمان لازم يتقال</h2>
+<ul>
+<li>افصل الكهربا قبل أي فحص.</li>
+<li>فرّغ المكثفات، لأنها بتحتفظ بشحنة.</li>
+<li>متشغّلش الجهاز والقطع مفكوكة.</li>
+<li>استخدم أفوميتر سليم، وتأكد من نطاق القياس.</li>
+</ul>
+<h2>ليه البوردة بتتغير أكتر من إنها تتصلح</h2>
+<p>البوردة فيها مكونات صغيرة ملحومة، وتغيير مكون واحد محتاج معرفة بالمخطط ومهارة لحام. والشركات بتوفر البوردة كقطعة كاملة، فالتكلفة بتبقى في القطعة مش في الإصلاح.</p>
+<h2>إمتى الإصلاح يستاهل</h2>
+<ul>
+<li>الجهاز جديد وقطعته متوفرة.</li>
+<li>العطل في قطعة رخيصة زي حساس أو صمام.</li>
+<li>البوردة متوفرة بسعر معقول.</li>
+</ul>
+<p>ولو القطعة غالية والجهاز قديم، الحساب بيتغير، والقرار بيبقى للمستخدم.</p>
+<h2>علامات بوردة تالفة بالعين</h2>
+<ul>
+<li>بقعة سودا أو ريحة شياط.</li>
+<li>مكثف منتفخ أو فاشل.</li>
+<li>أثر مية أو صدأ على البوردة.</li>
+<li>أطراف محروقة عند المخارج.</li>
+<li>لحامات متشققة عند القطع التقيلة.</li>
+</ul>
+<p>ولو الأعراض دي موجودة، البوردة غالباً مش هتتصلح بالتغيير البسيط.</p>
+<h2>الرطوبة عدو البوردة</h2>
+<p>البوردة في الغسالة وغسالة الأطباق قريبة من المية. التسريب أو البخار بيوصل للأطراف، والصدأ بيعمل مقاومة، والبوردة بتقرأ غلط. عشان كده التنشيف والتهوية بعد كل دورة مش رفاهية.</p>
+<h2>القياس إزاي</h2>
+<ul>
+<li><strong>الاستمرارية:</strong> بتوريك السلك أو الفيوز واصل ولا مقطوع.</li>
+<li><strong>المقاومة:</strong> بتوريك قيمة الحساس أو عنصر التسخين.</li>
+<li><strong>الجهد:</strong> بيتقاس والجهاز شغال، وده بيحتاج حذر.</li>
+</ul>
+<p>وكل قياس ليه قيمة متوقعة، والمرجع كتالوج الجهاز.</p>
+<h2>جدول سريع</h2>
+<table>
+<thead>
+<tr>
+<th>المكوّن</th>
+<th>يتصلح؟</th>
+<th>ملاحظات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>فيشة/سلك</td>
+<td>أيوه</td>
+<td>أول حاجة تتفحص</td>
+</tr>
+<tr>
+<td>ثرمستور</td>
+<td>يتغير</td>
+<td>قطعة رخيصة</td>
+</tr>
+<tr>
+<td>مفتاح ضغط</td>
+<td>يتغير</td>
+<td>بيفرق بين E1 وغيره</td>
+</tr>
+<tr>
+<td>مكثف</td>
+<td>يتغير</td>
+<td>تفريغ قبل الفك</td>
+</tr>
+<tr>
+<td>بوردة</td>
+<td>تتغير</td>
+<td>إصلاحها يحتاج خبرة</td>
+</tr>
+</tbody>
+</table>
+<h2>أسئلة بتوصلنا كتير</h2>
+<p><strong>أغيّر البوردة على طول؟</strong> لأ، افحص الفيشة والحساس الأول.</p>
+<p><strong>الثرمستور بيتقاس إزاي؟</strong> بمقاومة، ومقارنة بالقراءة المتوقعة.</p>
+<p><strong>زرار الإعادة الأحمر إيه؟</strong> إعادة ضبط الحد الأعلى في السخان.</p>
+<p><strong>البوردة بتتصلح في مصر؟</strong> فيه ورش بتصلح، والضمان بيتأثر.</p>
+<p><strong>الكود بيحدد القطعة؟</strong> بيحدد الدايرة، والفحص بيحدد القطعة.</p>
+<p><strong>أشتري بوردة مستعملة؟</strong> ممكن، بشرط مطابقة الموديل والضمان.</p>
+<p><strong>أغسل البوردة بمية؟</strong> لأ، تنظيف بفرشاة ناعمة وكحول مخصص، وبعدها تجفيف كامل.</p>
+<p><strong>الفيوز بيقطع ليه؟</strong> حمولة زيادة أو قصر، وتغييره من غير سبب بيعيد العطل.</p>
+<p><strong>ضمان البوردة؟</strong> بيتوقف على الشركة والورشة، واسأل قبل الإصلاح.</p>
+<p><strong>الكود بيرجع بعد التغيير؟</strong> الدايرة فيها سبب تاني لسه موجود.</p>
+<p><strong>أشوف البوردة قبل الشراء؟</strong> اطلب صورة للقطعة ومطابقة رقم الموديل.</p>
+<p><strong>أستنى قد إيه بعد تغيير البوردة؟</strong> اختبر كل وظيفة قبل ما تقفل الجهاز.</p>
+<h2>المصدر</h2>
+<ul>
+<li>Midea، كتالوج خدمة غسالة أطباق MDWEF1433DW: جدول مخارج البوردة ووظيفة كل طرف.</li>
+<li>State Water Heaters، «Residential Electric Service Handbook»: الثرموستات والحد الأعلى (ECO) وزرار الإعادة، وجدول الأعطال.</li>
+<li>Daikin، «Service and Troubleshooting Guide»: فحص الثرمستور NTC، واختبار المكثف وتفريغه بمقاومة 200 إلى 300 أوم.</li>
+</ul>
+<p>الأرقام والخطوات دي من كتالوجات الشركات، والتطبيق بيختلف بين الموديلات. المرجع كتالوج جهازك.</p><h2>المصادر</h2><ul><li>Midea dishwasher service manual (MDWEF1433DW)</li><li>State Water Heaters، Residential Electric Service Handbook</li><li>Daikin Service and Troubleshooting Guide</li></ul><footer id="legalFoot" style="margin:24px auto 0;padding:16px 16px 30px;max-width:820px;font-size:12.5px;color:#5a6b7b;text-align:center;line-height:2"><a href="/best/2027/" style="color:inherit;margin:0 7px;font-weight:600">أفضل الأجهزة 2027</a>·<a href="/contact.html" style="color:inherit;margin:0 7px">اتصل بنا</a>·<a href="/terms.html" style="color:inherit;margin:0 7px">شروط الاستخدام</a>·<a href="/about.html" style="color:inherit;margin:0 7px">من نحن</a>·<a href="/privacy.html" style="color:inherit;margin:0 7px">سياسة الخصوصية</a>·<a href="/cookie.html" style="color:inherit;margin:0 7px">الكوكيز</a>·<a href="/app/" style="color:inherit;margin:0 7px;font-weight:600">تطبيق أندرويد</a></footer><script src="/protect.js?v=42c99e9833" defer></script><script src="/net.js?v=202612212056" defer></script>
+<!--vc--><script>(function(){try{var go=function(){try{var k=new Date().toISOString().slice(0,10);var b="https://abacus.jasoncameron.dev/hit/khabeeralbeit.com/";var ua=navigator.userAgent||"";var bot=/bot|crawl|spider|slurp|bingpreview|headless|lighthouse|python|curl|wget|facebookexternalhit|embedly|preview|monitor/i.test(ua);var p=function(x){var i=new Image();i.src=b+x+"?t="+Date.now();};p("total");p("d"+k);if(!bot){p("human");p("h"+k);}}catch(e){}};if(window.requestIdleCallback){requestIdleCallback(go,{timeout:4000});}else{addEventListener("load",function(){setTimeout(go,1200);});}}catch(e){}})();</script></body>
+</html>
