@@ -544,7 +544,7 @@ function applyLang(){
   document.getElementById('appTitle').textContent=t('title');
   document.getElementById('appSub').textContent=t('sub');
   document.getElementById('langBtn').textContent=LANGSHORT[LANG]||'EN';
-  document.getElementById('langBtn').setAttribute('aria-label',t('langTitle'));
+  document.getElementById('langBtn').setAttribute('aria-label',t('langTitle')||'اللغة / Language');
   const _fv=(META&&META.generated)?META.generated:'';
   document.getElementById('footNote').textContent=t('foot')+(_fv?' · '+((DATA&&DATA.rows.length)||(META&&META.rows)||0)+' · '+_fv:'');
   document.querySelectorAll('#tabs a').forEach(a=>{ if(!a.dataset.tab) return; a.textContent=T(a.dataset.tab); });
