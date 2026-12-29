@@ -719,27 +719,55 @@ function searchCode(q){
   if(!rows.length) rows=((DATA&&DATA.rows)||[]).filter(r=>ckey(r.c).startsWith(nq));
   return rows;
 }
+/* --- بحث بالعطل: تطبيع عربي + مرادفات + مطابقة بالكلمات (main 2026-12-29) --- */
+const AR_SYN={'ماء':'ميه','مياه':'ميه','مية':'ميه','مويه':'ميه','مش':'مش','ما':'مش','لا':'مش','مو':'مش','مب':'مش',
+ 'يسحب':'سحب','بيسحب':'سحب','تسحب':'سحب','بتسحب':'سحب','نسحب':'سحب','سحب':'سحب','بتشفط':'سحب','يشفط':'سحب',
+ 'يبرد':'برد','بيبرد':'برد','تبرد':'برد','بتبرد':'برد','تبريد':'برد','برد':'برد','تبريده':'برد',
+ 'تنشف':'نشف','بتنشف':'نشف','ينشف':'نشف','تنشيف':'نشف','نشف':'نشف','مجفف':'نشف',
+ 'تصرف':'صرف','بتصرف':'صرف','يصرف':'صرف','تصريف':'صرف','صرف':'صرف',
+ 'تسريب':'تسريب','بتسرب':'تسريب','تسرب':'تسريب','بتنقط':'تسريب','ينقط':'تسريب','ترشيح':'تسريب',
+ 'صوت':'صوت','صوتا':'صوت','اصوات':'صوت','ضوضاء':'صوت','عالي':'عالي','عاليه':'عالي','عالية':'عالي',
+ 'دوران':'لف','بيلف':'لف','بتلف':'لف','يلف':'لف','لف':'لف','بتدور':'لف','بيدور':'لف',
+ 'سخونه':'سخن','سخونة':'سخن','بيسخن':'سخن','بتسخن':'سخن','سخن':'سخن','حرارة':'سخن',
+ 'كهربا':'كهربا','كهرباء':'كهربا','فيشه':'كهربا','فيشة':'كهربا'};
+const AR_STOP=new Set(['من','في','على','عن','مع','ال','و','او','ان','الي','هو','هي','ده','دي','دا','بعد','قبل','تحت','فوق','جوه','كل','اي','ايه','ليه','ازاي','بس','بقي','كمان','بين']);
+function arTok(w){
+  w=norm(w).replace(/^ال+/,'');
+  w=w.replace(/(ات|ين|ون|ها|هم|ه)$/,'');
+  if(AR_SYN[w]) w=AR_SYN[w];
+  return w;
+}
+function arTokens(s){
+  return norm(s).split(' ').map(arTok).filter(w=>w && w.length>1 && !AR_STOP.has(w));
+}
 function searchSymptom(q){
-  const nq=norm(q); if(!nq) return {rows:[],hits:[],safety:false};
-  const hits=[]; let safety=false, appHint=null;
+  const nq=norm(q); if(!nq) return {rows:[],hits:[],safety:false,suggest:false};
+  const qt=arTokens(q);
+  const hits=[]; let safety=false, appHint=null, best=0;
   SYMPTOMS.forEach(s=>{
-    const hit=s.say.some(p=>nq.includes(norm(p))||norm(p).includes(nq));
+    const toks=s.say.map(arTokens);
+    // مطابقة: كل كلمات عبارة العرض موجودة في السؤال (أو العكس) — مش النص كوحدة
+    const hit=toks.some(pt=>pt.length && (pt.every(w=>qt.includes(w)) || (qt.length && qt.every(w=>pt.includes(w)))));
     if(hit){ hits.push(...s.terms); if(s.safety) safety=true; if(s.app&&!appHint) appHint=s.app; }
   });
-  const words=nq.split(' ').filter(w=>w.length>2);
-  const terms=[...new Set([...hits,...words])];
   let pool=(DATA&&DATA.rows)||[];
   if(appHint) pool=pool.filter(r=>r.a===appHint);
-  const scored=[];
-  pool.forEach(r=>{
-    const m=norm(r.m),k=norm(r.k),f=norm(r.f);
-    let sc=0;
-    terms.forEach(term=>{ const nt=norm(term); if(!nt) return;
-      if(m.includes(nt)) sc+=3; if(k.includes(nt)) sc+=2; if(f.includes(nt)) sc+=1; });
-    if(sc>0) scored.push([sc,r]);
-  });
-  scored.sort((a,b)=>b[0]-a[0]);
-  return {rows:scored.slice(0,50).map(x=>x[1]),hits:terms.slice(0,8),safety};
+  const prep=pool.map(r=>({r, m:norm(r.m), k:norm(r.k), f:norm(r.f)}));
+  const score=(o,terms)=>{let sc=0; terms.forEach(term=>{const nt=norm(term); if(!nt) return;
+      if(o.m.includes(nt)) sc+=3; if(o.k.includes(nt)) sc+=2; if(o.f.includes(nt)) sc+=1;}); return sc;};
+  const terms=[...new Set([...hits,...qt])];
+  // ١) AND: كل كلمات السؤال موجودة في نص الصف
+  let out=prep.filter(o=>qt.length && qt.every(w=>o.m.includes(w)||o.k.includes(w)||o.f.includes(w)))
+              .map(o=>[score(o,terms),o.r]);
+  // ٢) لو أقل من ٣ نتايج: OR بالدرجة
+  if(out.length<3){
+    const or=prep.map(o=>[score(o,terms),o.r]).filter(x=>x[0]>0);
+    const seen=new Set(out.map(x=>x[1]));
+    or.forEach(x=>{ if(!seen.has(x[1])) out.push(x); });
+  }
+  out.sort((a,b)=>b[0]-a[0]);
+  const rows=out.slice(0,50).map(x=>x[1]);
+  return {rows,hits:terms.slice(0,8),safety,suggest:!rows.length};
 }
 function statLine(){
   const n=(META&&META.codes)||(DATA&&DATA.rows&&DATA.rows.length)||0, b=((DATA&&DATA.brands)||[]).length,
