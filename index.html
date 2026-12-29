@@ -228,6 +228,20 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
+<!--/prices-block--><h2>ابدأ من الجهاز</h2>
+<ul class='applist'><li>غسالات الأطباق <span class='n'>622 كود</span></li><li>التكييفات السبليت <span class='n'>846 كود</span></li><li>الغسالات <span class='n'>1258 كود</span></li><li>الثلاجات <span class='n'>541 كود</span></li><li>الأفران <span class='n'>367 كود</span></li><li>مجففات الملابس <span class='n'>424 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>السخانات الكهربائية <span class='n'>42 كود</span></li></ul>
+<h2>لو الكود مش موجود</h2>
+<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
+<h2>أقسام الموقع</h2>
+<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+</section>
+<script>(function(){
+  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
+  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
+  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
+  if(ok.indexOf(pick)<0)pick='ar';
+  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
+})();</script>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
   try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
