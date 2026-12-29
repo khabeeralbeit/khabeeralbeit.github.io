@@ -1,15 +1,15 @@
 {
- "codes": 4405,
+ "codes": 4389,
  "brands": 87,
- "verified": 2087,
+ "verified": 2075,
  "by_slug": {
   "dishwasher": 622,
   "refrigerator": 541,
-  "washing-machine": 1262,
+  "washing-machine": 1259,
   "water-heater": 42,
-  "oven": 381,
-  "dryer": 433,
-  "air-conditioner": 847,
+  "oven": 371,
+  "dryer": 431,
+  "air-conditioner": 846,
   "cooktop": 95,
   "microwave": 154,
   "ice-maker": 28
