@@ -11942,24 +11942,6 @@
    "visible": true
   },
   {
-   "c": "E1.1",
-   "b": "ASKO",
-   "ba": "أسكو",
-   "a": "مجفف ملابس",
-   "m": "عطل اتصال بموتور BLDC.",
-   "k": "الاتصال بموتور BLDC فيه مشكلة.",
-   "f": "دوّن الكود واتصل بمركز الصيانة.",
-   "j": "مستخدم",
-   "s": "ASKO TD86 T5HXL Tumble Dryer Instructions for Use, Failure display",
-   "u": "https://assets.ajmadison.com/ajmadison/itemdocs/ASKO_T5HXL_Electric-Dryer_Users-Manual.pdf",
-   "l": "١ — وثيقة الشركة المصنعة",
-   "x": "TD86 (T5HXLW.U / T5HXLT.U / T5HXLG.U)",
-   "sa": "افصل فيش المجفف من الكهربا قبل أي حاجة، ونضّف فلتر الوبر قبل كل دورة، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
-   "lv": 1,
-   "code_kind": "code",
-   "visible": true
-  },
-  {
    "b": "ASKO",
    "a": "مجفف ملابس",
    "c": "E1.2",
