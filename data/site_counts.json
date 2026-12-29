@@ -1,14 +1,14 @@
 {
- "codes": 4758,
+ "codes": 4757,
  "brands": 87,
- "verified": 2428,
+ "verified": 2427,
  "by_slug": {
   "dishwasher": 623,
   "refrigerator": 553,
   "washing-machine": 1309,
   "water-heater": 83,
   "oven": 388,
-  "dryer": 452,
+  "dryer": 451,
   "air-conditioner": 1069,
   "cooktop": 95,
   "microwave": 154,
@@ -18,6 +18,6 @@
  },
  "notices": 0,
  "master_rows": 5716,
- "master_visible": 5707,
+ "master_visible": 5706,
  "generated": "20261229"
 }
