@@ -10636,6 +10636,24 @@
    "visible": true
   },
   {
+   "c": "E1.1",
+   "b": "ASKO",
+   "ba": "أسكو",
+   "a": "مجفف ملابس",
+   "m": "عطل اتصال بموتور BLDC.",
+   "k": "الاتصال بموتور BLDC فيه مشكلة.",
+   "f": "دوّن الكود واتصل بمركز الصيانة.",
+   "j": "مستخدم",
+   "s": "ASKO TD86 T5HXL Tumble Dryer Instructions for Use, Failure display",
+   "u": "https://assets.ajmadison.com/ajmadison/itemdocs/ASKO_T5HXL_Electric-Dryer_Users-Manual.pdf",
+   "l": "١ — وثيقة الشركة المصنعة",
+   "x": "TD86 (T5HXLW.U / T5HXLT.U / T5HXLG.U)",
+   "sa": "افصل فيش المجفف من الكهربا قبل أي حاجة، ونضّف فلتر الوبر قبل كل دورة، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "lv": 1,
+   "code_kind": "code",
+   "visible": true
+  },
+  {
    "b": "ASKO",
    "a": "مجفف ملابس",
    "c": "E1.2",
@@ -41973,6 +41991,70 @@
    "aud": 1
   },
   {
+   "c": "E 005",
+   "b": "Bosch",
+   "ba": "بوش",
+   "a": "فرن",
+   "m": "خطأ اتصال بين واجهة المستخدم وبوردة التحكم وقت التشغيل.",
+   "k": "الضفيرة أو التوصيلات أو البوردة.",
+   "f": "افحص ضفيرة الاتصال والتوصيلات (حوالي 4.9 فولت على السن الوسطاني).",
+   "j": "فني",
+   "s": "Bosch 800 Series built-in wall ovens service manual, section 7.1 Error Codes",
+   "u": "https://forum.appliancepartspros.com/uploads/short-url/ySZUeatVNr8PRy59IvE8x5LkltJ.pdf",
+   "l": "١ — وثيقة الشركة المصنعة",
+   "x": "IC5_E3 (BSH compact oven with microwave, 56500000092510)",
+   "sa": "افصل فيش الفرن من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "aud": 1,
+   "src_kind": "official_support_page",
+   "lv": 1,
+   "code_kind": "spaced_code",
+   "visible": true
+  },
+  {
+   "c": "E 009",
+   "b": "Bosch",
+   "ba": "بوش",
+   "a": "فرن",
+   "m": "فشل اختبار الـROM في واجهة المستخدم، وكل عناصر التسخين بتتقفل.",
+   "k": "الواجهة مش بتاخد بياناتها كاملة من البوردة.",
+   "f": "افحص الضفيرة، ولو سليمة غيّر الواجهة.",
+   "j": "فني",
+   "s": "Bosch 800 Series built-in wall ovens service manual, section 7.1 Error Codes — المستند من الشركة، منشور على موقع تاني (اللينك ممكن يبوظ، وفيه نسخة أرشيف تحته) · غير متحقق — المصدر محفوظ ومحتاج فحص (الموقع رفض الفحص) — المصدر الأصلي: BSH Codes pannes et programmes test, platform IC5_E3 (Bosch/Siemens compact oven with microwave), document 56500000092510 / material 9000412782",
+   "u": "https://forum.appliancepartspros.com/uploads/short-url/ySZUeatVNr8PRy59IvE8x5LkltJ.pdf",
+   "l": "١ — وثيقة الشركة المصنعة",
+   "x": "IC5_E3 (BSH compact oven with microwave, 56500000092510)",
+   "sa": "افصل فيش الفرن من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "aud": 1,
+   "src_kind": "official_support_page",
+   "u2": "https://web.archive.org/web/2/https://forum.appliancepartspros.com/uploads/short-url/ySZUeatVNr8PRy59IvE8x5LkltJ.pdf",
+   "merged_from": 2,
+   "lv": 1,
+   "code_kind": "spaced_code",
+   "visible": true
+  },
+  {
+   "c": "E 010",
+   "b": "Bosch",
+   "ba": "بوش",
+   "a": "فرن",
+   "m": "خطأ في ذاكرة البيانات في واجهة المستخدم، والتسخين بيتقفل.",
+   "k": "الواجهة.",
+   "f": "غيّر الواجهة.",
+   "j": "فني",
+   "s": "Bosch 800 Series built-in wall ovens service manual, section 7.1 Error Codes — المستند من الشركة، منشور على موقع تاني (اللينك ممكن يبوظ، وفيه نسخة أرشيف تحته) · غير متحقق — المصدر محفوظ ومحتاج فحص (الموقع رفض الفحص) — المصدر الأصلي: BSH Codes pannes et programmes test, platform IC5_E3 (Bosch/Siemens compact oven with microwave), document 56500000092510 / material 9000412782",
+   "u": "https://forum.appliancepartspros.com/uploads/short-url/ySZUeatVNr8PRy59IvE8x5LkltJ.pdf",
+   "l": "١ — وثيقة الشركة المصنعة",
+   "x": "IC5_E3 (BSH compact oven with microwave, 56500000092510)",
+   "sa": "افصل فيش الفرن من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "aud": 1,
+   "src_kind": "official_support_page",
+   "u2": "https://web.archive.org/web/2/https://forum.appliancepartspros.com/uploads/short-url/ySZUeatVNr8PRy59IvE8x5LkltJ.pdf",
+   "merged_from": 2,
+   "lv": 1,
+   "code_kind": "spaced_code",
+   "visible": true
+  },
+  {
    "c": "E 011",
    "b": "Bosch",
    "ba": "بوش",
@@ -41990,6 +42072,46 @@
    "src_kind": "official_support_page",
    "u2": "https://web.archive.org/web/2/https://media3.bsh-group.com/Documents/9000644419_A.pdf",
    "merged_from": 2,
+   "lv": 1,
+   "code_kind": "spaced_code",
+   "visible": true
+  },
+  {
+   "c": "E 101",
+   "b": "Bosch",
+   "ba": "بوش",
+   "a": "فرن",
+   "m": "حساس حرارة التجويف مفتوح.",
+   "k": "الحساس أو توصيلاته.",
+   "f": "افحص توصيلات الحساس، وقيس مقاومته؛ لو سليم يبقى العيب في البوردة.",
+   "j": "فني",
+   "s": "Bosch 800 Series built-in wall ovens service manual, section 7.1 Error Codes",
+   "u": "https://forum.appliancepartspros.com/uploads/short-url/ySZUeatVNr8PRy59IvE8x5LkltJ.pdf",
+   "l": "١ — وثيقة الشركة المصنعة",
+   "x": "IC5_E3 (BSH compact oven with microwave, 56500000092510)",
+   "sa": "افصل فيش الفرن من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "aud": 1,
+   "src_kind": "official_support_page",
+   "lv": 1,
+   "code_kind": "spaced_code",
+   "visible": true
+  },
+  {
+   "c": "E 104",
+   "b": "Bosch",
+   "ba": "بوش",
+   "a": "فرن",
+   "m": "حساس حرارة التجويف مقفول (قصر على الأرضي).",
+   "k": "الحساس أو الضفيرة.",
+   "f": "افحص الضفيرة لو فيها قصر أو حتة مقصوصة، وقيس الحساس.",
+   "j": "فني",
+   "s": "Bosch 800 Series built-in wall ovens service manual, section 7.1 Error Codes",
+   "u": "https://forum.appliancepartspros.com/uploads/short-url/ySZUeatVNr8PRy59IvE8x5LkltJ.pdf",
+   "l": "١ — وثيقة الشركة المصنعة",
+   "x": "IC5_E3 (BSH compact oven with microwave, 56500000092510)",
+   "sa": "افصل فيش الفرن من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "aud": 1,
+   "src_kind": "official_support_page",
    "lv": 1,
    "code_kind": "spaced_code",
    "visible": true
@@ -42475,6 +42597,48 @@
    "mod": "حسب الموديل"
   },
   {
+   "c": "E 115",
+   "b": "Bosch",
+   "ba": "بوش",
+   "a": "فرن",
+   "m": "حرارة جوه حلة الطهي عالية أكتر من اللازم.",
+   "k": "حرارة الفرن.",
+   "f": "باب الفرن بيتقفل لوحده؛ استنى لحد ما الحلة تبرد، وبعدها اقفل الرسالة بزرار ٠.",
+   "j": "فني",
+   "s": "Bosch built-in oven HB78GB.90B instruction manual, error messages with E",
+   "u": "https://media3.bsh-group.com/Documents/9000644419_A.pdf",
+   "l": "١ — وثيقة الشركة المصنعة",
+   "x": "IC5_E3 (BSH compact oven with microwave, 56500000092510)",
+   "sa": "افصل فيش الفرن من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "aud": 1,
+   "src_kind": "official_support_page",
+   "lv": 1,
+   "code_kind": "spaced_code",
+   "visible": true
+  },
+  {
+   "c": "E 303",
+   "b": "Bosch",
+   "ba": "بوش",
+   "a": "فرن",
+   "m": "حرارة الإلكترونيات عالية أكتر من المسموح (فرق حرارة متزايد مع الوقت).",
+   "k": "المروحة أو عنصر تسخين شغال وهو مش المفروض، أو تهوية مسدودة.",
+   "f": "افحص المروحة والتوصيلات، افحص عناصر التسخين، شوف التهوية، وافحص الريليهات لو لازقة.",
+   "j": "فني",
+   "s": "Bosch 800 Series built-in wall ovens service manual, section 7.1 Error Codes — المستند من الشركة، منشور على موقع تاني (اللينك ممكن يبوظ، وفيه نسخة أرشيف تحته) · غير متحقق — المصدر محفوظ ومحتاج فحص (الموقع رفض الفحص) — المصدر الأصلي: BSH Codes pannes et programmes test, platform IC5_E3 (Bosch/Siemens compact oven with microwave), document 56500000092510 / material 9000412782",
+   "u": "https://forum.appliancepartspros.com/uploads/short-url/ySZUeatVNr8PRy59IvE8x5LkltJ.pdf",
+   "l": "١ — وثيقة الشركة المصنعة",
+   "x": "IC5_E3 (BSH compact oven with microwave, 56500000092510)",
+   "sa": "افصل فيش الفرن من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "aud": 1,
+   "src_kind": "official_support_page",
+   "u2": "https://web.archive.org/web/2/https://forum.appliancepartspros.com/uploads/short-url/ySZUeatVNr8PRy59IvE8x5LkltJ.pdf",
+   "merged_from": 2,
+   "lv": 1,
+   "code_kind": "spaced_code",
+   "visible": true
+  },
+  {
    "b": "Bosch",
    "a": "فرن",
    "c": "E 305",
@@ -42955,6 +43119,134 @@
    "mod": "حسب الموديل"
   },
   {
+   "c": "E 310",
+   "b": "Bosch",
+   "ba": "بوش",
+   "a": "فرن",
+   "m": "خطأ في ذاكرة البيانات في بوردة التحكم.",
+   "k": "البوردة.",
+   "f": "غيّر بوردة التحكم.",
+   "j": "فني",
+   "s": "Bosch 800 Series built-in wall ovens service manual, section 7.1 Error Codes",
+   "u": "https://forum.appliancepartspros.com/uploads/short-url/ySZUeatVNr8PRy59IvE8x5LkltJ.pdf",
+   "l": "١ — وثيقة الشركة المصنعة",
+   "x": "IC5_E3 (BSH compact oven with microwave, 56500000092510)",
+   "sa": "افصل فيش الفرن من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "aud": 1,
+   "src_kind": "official_support_page",
+   "lv": 1,
+   "code_kind": "spaced_code",
+   "visible": true
+  },
+  {
+   "c": "E 312",
+   "b": "Bosch",
+   "ba": "بوش",
+   "a": "فرن",
+   "m": "حساس حرارة بوردة التحكم تالف.",
+   "k": "البوردة.",
+   "f": "غيّر بوردة التحكم.",
+   "j": "فني",
+   "s": "Bosch 800 Series built-in wall ovens service manual, section 7.1 Error Codes",
+   "u": "https://forum.appliancepartspros.com/uploads/short-url/ySZUeatVNr8PRy59IvE8x5LkltJ.pdf",
+   "l": "١ — وثيقة الشركة المصنعة",
+   "x": "IC5_E3 (BSH compact oven with microwave, 56500000092510)",
+   "sa": "افصل فيش الفرن من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "aud": 1,
+   "src_kind": "official_support_page",
+   "lv": 1,
+   "code_kind": "spaced_code",
+   "visible": true
+  },
+  {
+   "c": "E000",
+   "b": "Bosch",
+   "ba": "بوش",
+   "a": "فرن",
+   "m": "تركيبة موديول غلط: بوردة التحكم وواجهة المستخدم مش متطابقين، والفرن مش بيشتغل خالص.",
+   "k": "البوردة أو الواجهة اتغيّرت من غير ما يتضبط كود الاختيار (Option Code).",
+   "f": "ادخل مود الخدمة واضبط الـOption Code الصح للموديل.",
+   "j": "فني",
+   "s": "Bosch 58300000202443_ARA_EN_C (يناير 2018)، صفحة 31-36 (جدول الأكواد) — المستند من الشركة، منشور على موقع تاني (اللينك ممكن يبوظ، وفيه نسخة أرشيف تحته)",
+   "u": "https://forum.appliancepartspros.com/uploads/short-url/ySZUeatVNr8PRy59IvE8x5LkltJ.pdf",
+   "l": "٣ — مصدر واحد غير مؤكد",
+   "x": "800 Series built-in wall ovens (58300000202443)",
+   "sa": "افصل فيش الفرن من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "aud": 1,
+   "src_kind": "official_support_page",
+   "u2": "https://web.archive.org/web/2/https://forum.appliancepartspros.com/uploads/short-url/ySZUeatVNr8PRy59IvE8x5LkltJ.pdf",
+   "code_aliases": [
+    "E 000"
+   ],
+   "own": "افصل الكهربا قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك.",
+   "br": [
+    {
+     "c": "E011",
+     "m": "زرار مضغوط لمدة طويلة أو ملزوق.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e011/"
+    },
+    {
+     "c": "E005",
+     "m": "خطأ اتصال بين واجهة المستخدم وبوردة التحكم وقت التشغيل.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e005/"
+    },
+    {
+     "c": "E009",
+     "m": "فشل اختبار الـROM في واجهة المستخدم، وكل عناصر التسخين بتتقفل.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e009/"
+    },
+    {
+     "c": "E010",
+     "m": "خطأ في ذاكرة البيانات في واجهة المستخدم، والتسخين بيتقفل.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e010/"
+    },
+    {
+     "c": "E032",
+     "m": "أكتر من زرار مضغوط باستمرار 10 ثواني، أو لوحة الأزرار فيها أكتر من زرار تالف.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e032/"
+    },
+    {
+     "c": "E044",
+     "m": "موديول اللمس (TCM) مش قادر ياخد كود الاختيار (Option Code) وقت التشغيل.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e044/"
+    },
+    {
+     "c": "E050",
+     "m": "قصر في مفتاح الـRotary Encoder على خط التغذية (Vcc).",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e050/"
+    },
+    {
+     "c": "E003",
+     "m": "إلكترونيات واجهة المستخدم سخنت أكتر من 85 مئوي.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e003/"
+    },
+    {
+     "c": "E012",
+     "m": "حساس حرارة لوحة واجهة المستخدم تالف.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e012/"
+    },
+    {
+     "c": "E014",
+     "m": "زرار التشغيل/الإطفاء (ON/OFF) مش بيستجيب.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e014/"
+    }
+   ],
+   "pas": "fetch",
+   "lv": 3,
+   "code_kind": "code",
+   "visible": true
+  },
+  {
    "b": "Bosch",
    "a": "فرن",
    "c": "E003",
@@ -43339,6 +43631,133 @@
     }
    ],
    "own": "افصل الكهربا قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
+  },
+  {
+   "b": "Bosch",
+   "a": "فرن",
+   "c": "E011",
+   "m": "زرار في الواجهة مضغوط باستمرار 10 ثواني، أو لوحة الأزرار فيها زرار تالف.",
+   "k": "رطوبة أو ميّة على اللوحة؛ بقع على الأزرار؛ اللوحة عايزة إعادة تشغيل",
+   "f": "اقفل قاطع الفرن 10 ثواني نشّف لوحة التحكم بقماشة ناشفة رجّع القاطع وشوف الأزرار بتستجيب متستخدمش ميّة على اللوحة",
+   "s": "Bosch 58300000202443_ARA_EN_C (يناير 2018)، صفحة 31-36 (جدول الأكواد)",
+   "u": "https://forum.appliancepartspros.com/uploads/short-url/ySZUeatVNr8PRy59IvE8x5LkltJ.pdf",
+   "l": "١ — وثيقة الشركة المصنعة",
+   "lv": "1",
+   "code_kind": "code",
+   "visible": true,
+   "code_canonical": "E11",
+   "appliance_canonical": "فرن",
+   "code_aliases": [
+    "E 011",
+    "E11"
+   ],
+   "merged_from": [
+    800,
+    819,
+    820,
+    830
+   ],
+   "status": "needs_review_official_conflict",
+   "record_type": "code",
+   "sources": [
+    {
+     "s": "Bosch built-in oven HB78GB.90B instruction manual, error messages with E — المستند من الشركة، منشور على موقع تاني (اللينك ممكن يبوظ، وفيه نسخة أرشيف تحته) · غير متحقق — المصدر محفوظ ومحتاج فحص (الموقع رفض الفحص) — المصدر الأصلي: BSH Codes pannes et programmes test, platform IC5_E3 (Bosch/Siemens compact oven with microwave), document 56500000092510 / material 9000412782",
+     "u": "https://media3.bsh-group.com/Documents/9000644419_A.pdf",
+     "u2": "https://web.archive.org/web/2/https://media3.bsh-group.com/Documents/9000644419_A.pdf",
+     "l": "١ — وثيقة الشركة المصنعة",
+     "lv": "1"
+    },
+    {
+     "s": "Bosch HB78GB.90B، صفحة 33 (Error messages with E) — المستند من الشركة، منشور على موقع تاني (اللينك ممكن يبوظ، وفيه نسخة أرشيف تحته)",
+     "u": "https://media3.bsh-group.com/Documents/9000644419_A.pdf",
+     "u2": "https://web.archive.org/web/2/https://media3.bsh-group.com/Documents/9000644419_A.pdf",
+     "l": "١ — وثيقة الشركة المصنعة",
+     "lv": "1"
+    },
+    {
+     "s": "Bosch 58300000202443_ARA_EN_C (يناير 2018)، صفحة 31-36 (جدول الأكواد)",
+     "u": "https://forum.appliancepartspros.com/uploads/short-url/ySZUeatVNr8PRy59IvE8x5LkltJ.pdf",
+     "u2": "",
+     "l": "١ — وثيقة الشركة المصنعة",
+     "lv": "1"
+    },
+    {
+     "s": "Bosch — أكواد أعطال الأفران والمايكروويف (دعم Bosch الرسمي)",
+     "u": "https://www.bosch-home.com/us/en/c/spotlight/blt99076a2476568206/owner-support/error-codes/ovens-microwaves",
+     "u2": "",
+     "l": "١ — وثيقة الشركة المصنعة",
+     "lv": "1"
+    }
+   ],
+   "ba": "بوش",
+   "sa": "افصل فيش الفرن من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "j": "مستخدم",
+   "src_kind": "official_support_page",
+   "aud": 1,
+   "pas": "fetch",
+   "br": [
+    {
+     "c": "E000",
+     "m": "تركيبة موديول غلط: بوردة التحكم وواجهة المستخدم مش متطابقين، والفرن مش بيشتغل خالص.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e000/"
+    },
+    {
+     "c": "E005",
+     "m": "خطأ اتصال بين واجهة المستخدم وبوردة التحكم وقت التشغيل.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e005/"
+    },
+    {
+     "c": "E009",
+     "m": "فشل اختبار الـROM في واجهة المستخدم، وكل عناصر التسخين بتتقفل.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e009/"
+    },
+    {
+     "c": "E010",
+     "m": "خطأ في ذاكرة البيانات في واجهة المستخدم، والتسخين بيتقفل.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e010/"
+    },
+    {
+     "c": "E032",
+     "m": "أكتر من زرار مضغوط باستمرار 10 ثواني، أو لوحة الأزرار فيها أكتر من زرار تالف.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e032/"
+    },
+    {
+     "c": "E044",
+     "m": "موديول اللمس (TCM) مش قادر ياخد كود الاختيار (Option Code) وقت التشغيل.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e044/"
+    },
+    {
+     "c": "E050",
+     "m": "قصر في مفتاح الـRotary Encoder على خط التغذية (Vcc).",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e050/"
+    },
+    {
+     "c": "E003",
+     "m": "إلكترونيات واجهة المستخدم سخنت أكتر من 85 مئوي.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e003/"
+    },
+    {
+     "c": "E012",
+     "m": "حساس حرارة لوحة واجهة المستخدم تالف.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e012/"
+    },
+    {
+     "c": "E014",
+     "m": "زرار التشغيل/الإطفاء (ON/OFF) مش بيستجيب.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e014/"
+    }
+   ],
+   "own": "افصل الكهربا قبل أي حاجة. دوس على كل الأزرار واحد واحد واتأكد إنها نضيفة؛ لو العطل فضل اتصل بالخدمة."
   },
   {
    "b": "Bosch",
@@ -44066,6 +44485,182 @@
     }
    ],
    "own": "افصل الكهربا قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
+  },
+  {
+   "c": "E106",
+   "b": "Bosch",
+   "ba": "بوش",
+   "a": "فرن",
+   "m": "قفل باب التجويف مش بيقفل.",
+   "k": "محرك القفل أو مفتاح الباب أو الضفيرة.",
+   "f": "افحص توصيلات محرك القفل والمفتاح، وافحص القفل لو فيه تحبيش ميكانيكي.",
+   "j": "فني",
+   "s": "Bosch 58300000202443_ARA_EN_C (يناير 2018)، صفحة 31-36 (جدول الأكواد) — المستند من الشركة، منشور على موقع تاني (اللينك ممكن يبوظ، وفيه نسخة أرشيف تحته)",
+   "u": "https://forum.appliancepartspros.com/uploads/short-url/ySZUeatVNr8PRy59IvE8x5LkltJ.pdf",
+   "l": "٣ — مصدر واحد غير مؤكد",
+   "x": "800 Series built-in wall ovens (58300000202443)",
+   "sa": "افصل فيش الفرن من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "aud": 1,
+   "src_kind": "official_support_page",
+   "u2": "https://web.archive.org/web/2/https://forum.appliancepartspros.com/uploads/short-url/ySZUeatVNr8PRy59IvE8x5LkltJ.pdf",
+   "code_aliases": [
+    "E 106"
+   ],
+   "own": "افصل الكهربا قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك.",
+   "br": [
+    {
+     "c": "E115",
+     "m": "حرارة جوه حلة الطهي عالية أكتر من اللازم.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e115/"
+    },
+    {
+     "c": "E116",
+     "m": "مسبار اللحم (Meat probe) مش شغال في التجويف العلوي، والفرن بيكمّل شغل من غيره.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e116/"
+    },
+    {
+     "c": "E126",
+     "m": "قفل باب التجويف العلوي مش بيبعت إشارة حالته للبوردة (إشارات المفتاح ضاعت).",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e126/"
+    },
+    {
+     "c": "E118",
+     "m": "مراقبة سرعة مروحة تبريد التجويف العلوي: السرعة واطية أو عالية زيادة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e118/"
+    },
+    {
+     "c": "E124",
+     "m": "مفتاح باب التجويف العلوي في حالة غير معروفة (مش مقفول ومش مفتوح).",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e124/"
+    },
+    {
+     "c": "E101",
+     "m": "حساس حرارة التجويف مفتوح.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e101/"
+    },
+    {
+     "c": "E104",
+     "m": "حساس حرارة التجويف مقفول (قصر على الأرضي).",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e104/"
+    },
+    {
+     "c": "E107",
+     "m": "قفل باب التجويف مش بيفتح.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e107/"
+    },
+    {
+     "c": "E122",
+     "m": "حساس مسبار اللحم قرأ حرارة أعلى من الحد المسموح.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e122/"
+    },
+    {
+     "c": "E123",
+     "m": "حساس مسبار اللحم قرأ حرارة أقل من الحد المسموح.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e123/"
+    }
+   ],
+   "pas": "fetch",
+   "lv": 3,
+   "code_kind": "code",
+   "visible": true
+  },
+  {
+   "c": "E107",
+   "b": "Bosch",
+   "ba": "بوش",
+   "a": "فرن",
+   "m": "قفل باب التجويف مش بيفتح.",
+   "k": "محرك القفل أو مفتاح الباب أو الضفيرة.",
+   "f": "افحص محرك القفل ومفتاح الباب، وافحص القفل لو فيه تحبيش.",
+   "j": "فني",
+   "s": "Bosch 58300000202443_ARA_EN_C (يناير 2018)، صفحة 31-36 (جدول الأكواد) — المستند من الشركة، منشور على موقع تاني (اللينك ممكن يبوظ، وفيه نسخة أرشيف تحته)",
+   "u": "https://forum.appliancepartspros.com/uploads/short-url/ySZUeatVNr8PRy59IvE8x5LkltJ.pdf",
+   "l": "٣ — مصدر واحد غير مؤكد",
+   "x": "800 Series built-in wall ovens (58300000202443)",
+   "sa": "افصل فيش الفرن من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "aud": 1,
+   "src_kind": "official_support_page",
+   "u2": "https://web.archive.org/web/2/https://forum.appliancepartspros.com/uploads/short-url/ySZUeatVNr8PRy59IvE8x5LkltJ.pdf",
+   "code_aliases": [
+    "E 107"
+   ],
+   "own": "افصل الكهربا قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك.",
+   "br": [
+    {
+     "c": "E115",
+     "m": "حرارة جوه حلة الطهي عالية أكتر من اللازم.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e115/"
+    },
+    {
+     "c": "E116",
+     "m": "مسبار اللحم (Meat probe) مش شغال في التجويف العلوي، والفرن بيكمّل شغل من غيره.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e116/"
+    },
+    {
+     "c": "E126",
+     "m": "قفل باب التجويف العلوي مش بيبعت إشارة حالته للبوردة (إشارات المفتاح ضاعت).",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e126/"
+    },
+    {
+     "c": "E118",
+     "m": "مراقبة سرعة مروحة تبريد التجويف العلوي: السرعة واطية أو عالية زيادة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e118/"
+    },
+    {
+     "c": "E124",
+     "m": "مفتاح باب التجويف العلوي في حالة غير معروفة (مش مقفول ومش مفتوح).",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e124/"
+    },
+    {
+     "c": "E101",
+     "m": "حساس حرارة التجويف مفتوح.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e101/"
+    },
+    {
+     "c": "E104",
+     "m": "حساس حرارة التجويف مقفول (قصر على الأرضي).",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e104/"
+    },
+    {
+     "c": "E106",
+     "m": "قفل باب التجويف مش بيقفل.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e106/"
+    },
+    {
+     "c": "E122",
+     "m": "حساس مسبار اللحم قرأ حرارة أعلى من الحد المسموح.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e122/"
+    },
+    {
+     "c": "E123",
+     "m": "حساس مسبار اللحم قرأ حرارة أقل من الحد المسموح.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e123/"
+    }
+   ],
+   "pas": "fetch",
+   "lv": 3,
+   "code_kind": "code",
+   "visible": true
   },
   {
    "b": "Bosch",
@@ -46082,6 +46677,134 @@
     }
    ],
    "own": "افصل الكهربا قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
+  },
+  {
+   "c": "E305",
+   "b": "Bosch",
+   "ba": "بوش",
+   "a": "فرن",
+   "m": "خطأ اتصال بين موديول اللمس (TCM) وبوردة التحكم، أو بين الموديول وواجهة المستخدم.",
+   "k": "موديول اللمس أو الضفيرة.",
+   "f": "افحص توصيلات الموديول والبوردة.",
+   "j": "فني",
+   "s": "Bosch 58300000202443_ARA_EN_C (يناير 2018)، صفحة 31-36 (جدول الأكواد) — المستند من الشركة، منشور على موقع تاني (اللينك ممكن يبوظ، وفيه نسخة أرشيف تحته)",
+   "u": "https://forum.appliancepartspros.com/uploads/short-url/ySZUeatVNr8PRy59IvE8x5LkltJ.pdf",
+   "l": "٣ — مصدر واحد غير مؤكد",
+   "x": "800 Series built-in wall ovens (58300000202443)",
+   "sa": "افصل فيش الفرن من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "aud": 1,
+   "src_kind": "official_support_page",
+   "u2": "https://web.archive.org/web/2/https://forum.appliancepartspros.com/uploads/short-url/ySZUeatVNr8PRy59IvE8x5LkltJ.pdf",
+   "code_aliases": [
+    "E 305"
+   ],
+   "own": "افصل الكهربا قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك.",
+   "br": [
+    {
+     "c": "E302",
+     "m": "بوردة التحكم سخنت زيادة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e302/"
+    },
+    {
+     "c": "E309",
+     "m": "فشل اختبار الـROM في بوردة التحكم.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e309/"
+    },
+    {
+     "c": "E310",
+     "m": "خطأ في ذاكرة البيانات في بوردة التحكم.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e310/"
+    },
+    {
+     "c": "E312",
+     "m": "حساس حرارة بوردة التحكم تالف.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e312/"
+    },
+    {
+     "c": "E314",
+     "m": "زرار الإلغاء/الإطفاء (Cancel/Off) فيه عطل، والفرن بيقف.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e314/"
+    },
+    {
+     "c": "E303",
+     "m": "حرارة الإلكترونيات عالية أكتر من المسموح (فرق حرارة متزايد مع الوقت).",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e303/"
+    }
+   ],
+   "pas": "fetch",
+   "lv": 3,
+   "code_kind": "code",
+   "visible": true
+  },
+  {
+   "c": "E309",
+   "b": "Bosch",
+   "ba": "بوش",
+   "a": "فرن",
+   "m": "فشل اختبار الـROM في بوردة التحكم.",
+   "k": "البوردة.",
+   "f": "غيّر بوردة التحكم.",
+   "j": "فني",
+   "s": "Bosch 58300000202443_ARA_EN_C (يناير 2018)، صفحة 31-36 (جدول الأكواد) — المستند من الشركة، منشور على موقع تاني (اللينك ممكن يبوظ، وفيه نسخة أرشيف تحته)",
+   "u": "https://forum.appliancepartspros.com/uploads/short-url/ySZUeatVNr8PRy59IvE8x5LkltJ.pdf",
+   "l": "٣ — مصدر واحد غير مؤكد",
+   "x": "800 Series built-in wall ovens (58300000202443)",
+   "sa": "افصل فيش الفرن من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "aud": 1,
+   "src_kind": "official_support_page",
+   "u2": "https://web.archive.org/web/2/https://forum.appliancepartspros.com/uploads/short-url/ySZUeatVNr8PRy59IvE8x5LkltJ.pdf",
+   "code_aliases": [
+    "E 309"
+   ],
+   "own": "افصل الكهربا قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك.",
+   "br": [
+    {
+     "c": "E302",
+     "m": "بوردة التحكم سخنت زيادة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e302/"
+    },
+    {
+     "c": "E305",
+     "m": "خطأ اتصال بين موديول اللمس (TCM) وبوردة التحكم، أو بين الموديول وواجهة المستخدم.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e305/"
+    },
+    {
+     "c": "E310",
+     "m": "خطأ في ذاكرة البيانات في بوردة التحكم.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e310/"
+    },
+    {
+     "c": "E312",
+     "m": "حساس حرارة بوردة التحكم تالف.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e312/"
+    },
+    {
+     "c": "E314",
+     "m": "زرار الإلغاء/الإطفاء (Cancel/Off) فيه عطل، والفرن بيقف.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e314/"
+    },
+    {
+     "c": "E303",
+     "m": "حرارة الإلكترونيات عالية أكتر من المسموح (فرق حرارة متزايد مع الوقت).",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e303/"
+    }
+   ],
+   "pas": "fetch",
+   "lv": 3,
+   "code_kind": "code",
+   "visible": true
   },
   {
    "b": "Bosch",
@@ -187809,6 +188532,27 @@
    "x": "Maytag — موديلات متعددة"
   },
   {
+   "c": "F8 E1",
+   "b": "Maytag",
+   "ba": "Maytag",
+   "a": "غسالة ملابس",
+   "m": "خطأ F8 E1 في غسالة Maytag (ويظهر LF أو Lo FL): الغسالة لا تستشعر كمية الماء الداخلة الصحيحة. وقائمة Maytag تبدأ بإمداد الماء: صنبور غير مفتوح تمامًا، أو خرطوم مثني أو مسدود، أو مصافي الدخول مسدودة",
+   "k": "المحبس مش مفتوح على الآخر، أو ضغط المية واطي، أو خرطوم الدخول متني، أو فلتر الصمام مسدود، أو صمام السحب بايظ.",
+   "f": "افتح المحبس على الآخر، افرد الخرطوم، نضّف الفلتر الشبكي في مدخل الصمام، ولو المية واصلة والكود فضل يبقى الصمام أو حساس المستوى.",
+   "j": "مستخدم",
+   "s": "FaultDex — جدول أكواد أحمد (١٨ ديسمبر ٢٠٢٦، ثقة عالي)",
+   "u": "https://faultdex.com/washers/https%3A//faultcodedatabase.com/maytag-washer-f8-e1/https%3A//errbase.com/maytag/washer",
+   "l": "٣ — مصدر واحد غير مؤكد",
+   "x": "Maytag — موديلات متعددة",
+   "sa": "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "code_aliases": [
+    "F8E1"
+   ],
+   "lv": 3,
+   "code_kind": "spaced_code",
+   "visible": true
+  },
+  {
    "b": "Maytag",
    "a": "غسالة ملابس",
    "c": "F8E1",
@@ -284038,6 +284782,61 @@
   {
    "b": "Whirlpool",
    "a": "غسالة ملابس",
+   "c": "F5E2",
+   "m": "عطل في قفل الغطا: القفل مش بيوصل لوضع القفل.",
+   "k": "في حاجة سادّة الباب أو الباب مش بيقفل تمامًا، أو كالون بايظ.",
+   "f": "اتأكد إن مفيش حاجة سادّة وإن الباب بيقفل تمامًا؛ دوس Pause أو Cancel مرتين والكهرباء مرة. لو رجع، صيانة.",
+   "s": "Whirlpool top-load washer tech sheet WTW5000DW, Fault/Error Codes pages 6-7",
+   "u": "https://api.whirlpoolcentral.ca/_resources/documents/WTW5000DW_tech_sheet_w11348497_rev_a.pdf",
+   "l": "١ — وثيقة الشركة المصنعة",
+   "lv": "1",
+   "code_kind": "code",
+   "visible": true,
+   "code_canonical": "F5E2",
+   "appliance_canonical": "غسالة ملابس",
+   "code_aliases": [
+    "F5 E2"
+   ],
+   "merged_from": [
+    5814,
+    5816,
+    5817
+   ],
+   "status": "needs_review_official_conflict",
+   "record_type": "code",
+   "sources": [
+    {
+     "s": "Whirlpool product help, آخر تحديث 2019-12-14",
+     "u": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+     "u2": "",
+     "l": "١ — وثيقة الشركة المصنعة",
+     "lv": "1"
+    },
+    {
+     "s": "Error Codes in Front Load Washers · Whirlpool top-load washer tech sheet WTW5000DW, Fault/Error Codes pages 6-7",
+     "u": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+     "u2": "",
+     "l": "١ — وثيقة الشركة المصنعة",
+     "lv": "1"
+    },
+    {
+     "s": "Whirlpool top-load washer tech sheet WTW5000DW, Fault/Error Codes pages 6-7",
+     "u": "https://api.whirlpoolcentral.ca/_resources/documents/WTW5000DW_tech_sheet_w11348497_rev_a.pdf",
+     "u2": "",
+     "l": "١ — وثيقة الشركة المصنعة",
+     "lv": "1"
+    }
+   ],
+   "ba": "ويرلبول",
+   "sa": "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "j": "فني",
+   "x": "WTW5000DW",
+   "aud": 1,
+   "pas": "fetch"
+  },
+  {
+   "b": "Whirlpool",
+   "a": "غسالة ملابس",
    "c": "F5E3",
    "m": "عطل في فتح قفل الغطا: القفل مش بيرجع لوضع الفتح أو الموتور مش بيوصله كهربا.",
    "k": "اعتراض في القفل أو الموتور أو البوردة.",
@@ -284152,6 +284951,31 @@
     }
    ],
    "own": "افصل الكهربا والمية قبل أي حاجة. افتح الغطا بين الدورات."
+  },
+  {
+   "c": "F7 E1",
+   "b": "Whirlpool",
+   "ba": "ويرلبول",
+   "a": "غسالة ملابس",
+   "m": "عطل حساس سرعة الموتور: الموتور مش بيوصل للسرعة المطلوبة.",
+   "k": "مسامير النقل مش متشالة، أو الغسالة محمّلة زيادة.",
+   "f": "اتأكد إن مسامير النقل اتشالت والغسالة مش محمّلة زيادة؛ دوس Pause أو Cancel مرتين والكهرباء مرة.",
+   "j": "مستخدم",
+   "s": "Whirlpool product help, آخر تحديث 2019-12-14",
+   "u": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+   "l": "١ — وثيقة الشركة المصنعة",
+   "x": "",
+   "sa": "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "aud": 1,
+   "pas": "fetch",
+   "src_kind": "official_support_page",
+   "code_aliases": [
+    "F7E1"
+   ],
+   "own": "افصل الكهربا والمية قبل أي حاجة. اتأكد إن مسامير النقل اتشالت والغسالة مش محمّلة زيادة؛ دوس Pause أو Cancel مرتين والكهرباء مرة.",
+   "lv": 1,
+   "code_kind": "spaced_code",
+   "visible": true
   },
   {
    "b": "Whirlpool",
@@ -284386,6 +285210,39 @@
    "own": "افصل الكهربا والمية قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
   },
   {
+   "c": "F8 E1",
+   "b": "Whirlpool",
+   "ba": "ويرلبول",
+   "a": "غسالة ملابس",
+   "m": "الغسالة حاسة إن تدفق المية واطي.",
+   "k": "المية مقفولة، الخراطيم متنية، أو فيه أجهزة منع طفح في الخط.",
+   "f": "اتأكد إن المية مفتوحة والمحبسين مفتوحين للآخر، وافحص الخراطيم، وشيل أي وصلة منع طفح من الخط.",
+   "j": "مستخدم",
+   "s": "Whirlpool product help, آخر تحديث 2019-12-14",
+   "u": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+   "l": "١ — وثيقة الشركة المصنعة",
+   "x": "",
+   "sa": "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "aud": 1,
+   "pas": "fetch",
+   "src_kind": "official_support_page",
+   "code_aliases": [
+    "F8E1"
+   ],
+   "own": "افصل الكهربا والمية قبل أي حاجة. اتأكد إن المية مفتوحة والمحبسين مفتوحين للآخر، وافحص الخراطيم، وشيل أي وصلة منع طفح من الخط.",
+   "br": [
+    {
+     "c": "F8 E2",
+     "m": "مشكلة في نظام الصابون (موديلات معيّنة).",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/washing-machine/f8-e2/"
+    }
+   ],
+   "lv": 1,
+   "code_kind": "spaced_code",
+   "visible": true
+  },
+  {
    "b": "Whirlpool",
    "a": "غسالة ملابس",
    "c": "F8 E2",
@@ -284591,6 +285448,31 @@
     }
    ],
    "own": "افصل الكهربا والمية قبل أي حاجة. بدّل خرطوم السخن والبارد."
+  },
+  {
+   "c": "F9 E1",
+   "b": "Whirlpool",
+   "ba": "ويرلبول",
+   "a": "غسالة ملابس",
+   "m": "وقت التصريف أطول من الطبيعي، عادة أكتر من ٨ دقايق.",
+   "k": "خرطوم تصريف متني أو مسدود، ارتفاع ماسورة الصرف بره ٩٩-٢٤٤ سم، أو رغاوي زيادة.",
+   "f": "افحص الخرطوم، استخدم مشطاف الحرف U، خلّي الماسورة بين ٩٩ و٢٤٤ سم، واستخدم صابون HE.",
+   "j": "مستخدم",
+   "s": "Whirlpool product help, آخر تحديث 2019-12-14",
+   "u": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+   "l": "١ — وثيقة الشركة المصنعة",
+   "x": "",
+   "sa": "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "aud": 1,
+   "pas": "fetch",
+   "src_kind": "official_support_page",
+   "code_aliases": [
+    "F9E1"
+   ],
+   "own": "افصل الكهربا والمية قبل أي حاجة. افحص الخرطوم، استخدم مشطاف الحرف U، خلّي الماسورة بين ٩٩ و٢٤٤ سم، واستخدم صابون HE.",
+   "lv": 1,
+   "code_kind": "spaced_code",
+   "visible": true
   },
   {
    "b": "Whirlpool",
