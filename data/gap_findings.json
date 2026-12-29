@@ -116,7 +116,7 @@
   "E02": {
    "status": "brand_differs",
    "candy": "مشكلة في دخول المية أو في قفل الباب — الغسالة مش قادرة تسحب مية.",
-   "hoover": "الغسالة مش بتسحب مية في الوقت المتوقع.",
+   "hoover": "الغسالة لا تستطيع الملء بالماء.",
    "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
   },
   "E03": {
@@ -128,7 +128,7 @@
   "E04": {
    "status": "brand_differs",
    "candy": "مية زيادة في الحلة أو رغاوي زيادة من المسحوق.",
-   "hoover": "حساس الحرارة (NTC) بايظ أو مغطى جير.",
+   "hoover": "كمية صابون زائدة عن اللازم.",
    "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
   },
   "E05": {
@@ -152,7 +152,7 @@
   "E08": {
    "status": "brand_differs",
    "candy": "الموتور مقفول أو حساس سرعة الموتور فيه مشكلة.",
-   "hoover": "حساس سرعة الحلة مش بيكتشف الدوران.",
+   "hoover": "تحميل زائد على الحلة.",
    "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
   },
   "E09": {
