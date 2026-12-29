@@ -1,5 +1,5 @@
 {
- "codes": 4420,
+ "codes": 4405,
  "brands": 87,
  "verified": 2087,
  "by_slug": {
@@ -7,8 +7,8 @@
   "refrigerator": 541,
   "washing-machine": 1262,
   "water-heater": 42,
-  "oven": 391,
-  "dryer": 438,
+  "oven": 381,
+  "dryer": 433,
   "air-conditioner": 847,
   "cooktop": 95,
   "microwave": 154,
@@ -16,6 +16,6 @@
  },
  "notices": 0,
  "master_rows": 5383,
- "master_visible": 6170,
+ "master_visible": 5366,
  "generated": "20261229"
 }
