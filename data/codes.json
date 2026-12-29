@@ -10525,7 +10525,8 @@
     }
    ],
    "lv": 3,
-   "code_kind": "code"
+   "code_kind": "code",
+   "visible": true
   },
   {
    "b": "ASKO",
@@ -10631,7 +10632,8 @@
    "src_kind": "third_party",
    "u2": "https://web.archive.org/web/2/https://assets.ajmadison.com/ajmadison/itemdocs/ASKO_T5HXL_Electric-Dryer_Users-Manual.pdf",
    "lv": 2,
-   "code_kind": "code"
+   "code_kind": "code",
+   "visible": true
   },
   {
    "c": "E1.1",
@@ -10648,7 +10650,8 @@
    "x": "TD86 (T5HXLW.U / T5HXLT.U / T5HXLG.U)",
    "sa": "افصل فيش المجفف من الكهربا قبل أي حاجة، ونضّف فلتر الوبر قبل كل دورة، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
    "lv": 1,
-   "code_kind": "code"
+   "code_kind": "code",
+   "visible": true
   },
   {
    "b": "ASKO",
@@ -23070,7 +23073,8 @@
    "pas": "fetch",
    "src_kind": "official_service_manual_third_party_host",
    "lv": 1,
-   "code_kind": "code"
+   "code_kind": "code",
+   "visible": true
   },
   {
    "b": "Beko",
@@ -40155,7 +40159,8 @@
    "pas": "fetch",
    "src_kind": "service_manual",
    "lv": 1,
-   "code_kind": "symbol"
+   "code_kind": "symbol",
+   "visible": true
   },
   {
    "c": "E:17",
@@ -40175,7 +40180,8 @@
    "pas": "fetch",
    "src_kind": "service_manual",
    "lv": 1,
-   "code_kind": "symbol"
+   "code_kind": "symbol",
+   "visible": true
   },
   {
    "c": "E:19",
@@ -40195,7 +40201,8 @@
    "pas": "fetch",
    "src_kind": "service_manual",
    "lv": 1,
-   "code_kind": "symbol"
+   "code_kind": "symbol",
+   "visible": true
   },
   {
    "c": "E:20",
@@ -40215,7 +40222,8 @@
    "pas": "fetch",
    "src_kind": "service_manual",
    "lv": 1,
-   "code_kind": "symbol"
+   "code_kind": "symbol",
+   "visible": true
   },
   {
    "c": "E:26",
@@ -40235,7 +40243,8 @@
    "pas": "fetch",
    "src_kind": "service_manual",
    "lv": 1,
-   "code_kind": "symbol"
+   "code_kind": "symbol",
+   "visible": true
   },
   {
    "c": "E:28",
@@ -40255,7 +40264,8 @@
    "pas": "fetch",
    "src_kind": "service_manual",
    "lv": 1,
-   "code_kind": "symbol"
+   "code_kind": "symbol",
+   "visible": true
   },
   {
    "b": "Bosch",
@@ -41997,7 +42007,8 @@
    "aud": 1,
    "src_kind": "official_support_page",
    "lv": 1,
-   "code_kind": "spaced_code"
+   "code_kind": "spaced_code",
+   "visible": true
   },
   {
    "c": "E 009",
@@ -42018,7 +42029,8 @@
    "u2": "https://web.archive.org/web/2/https://forum.appliancepartspros.com/uploads/short-url/ySZUeatVNr8PRy59IvE8x5LkltJ.pdf",
    "merged_from": 2,
    "lv": 1,
-   "code_kind": "spaced_code"
+   "code_kind": "spaced_code",
+   "visible": true
   },
   {
    "c": "E 010",
@@ -42039,7 +42051,8 @@
    "u2": "https://web.archive.org/web/2/https://forum.appliancepartspros.com/uploads/short-url/ySZUeatVNr8PRy59IvE8x5LkltJ.pdf",
    "merged_from": 2,
    "lv": 1,
-   "code_kind": "spaced_code"
+   "code_kind": "spaced_code",
+   "visible": true
   },
   {
    "c": "E 011",
@@ -42060,7 +42073,8 @@
    "u2": "https://web.archive.org/web/2/https://media3.bsh-group.com/Documents/9000644419_A.pdf",
    "merged_from": 2,
    "lv": 1,
-   "code_kind": "spaced_code"
+   "code_kind": "spaced_code",
+   "visible": true
   },
   {
    "c": "E 101",
@@ -42079,7 +42093,8 @@
    "aud": 1,
    "src_kind": "official_support_page",
    "lv": 1,
-   "code_kind": "spaced_code"
+   "code_kind": "spaced_code",
+   "visible": true
   },
   {
    "c": "E 104",
@@ -42098,7 +42113,8 @@
    "aud": 1,
    "src_kind": "official_support_page",
    "lv": 1,
-   "code_kind": "spaced_code"
+   "code_kind": "spaced_code",
+   "visible": true
   },
   {
    "b": "Bosch",
@@ -42597,7 +42613,8 @@
    "aud": 1,
    "src_kind": "official_support_page",
    "lv": 1,
-   "code_kind": "spaced_code"
+   "code_kind": "spaced_code",
+   "visible": true
   },
   {
    "c": "E 303",
@@ -42618,7 +42635,8 @@
    "u2": "https://web.archive.org/web/2/https://forum.appliancepartspros.com/uploads/short-url/ySZUeatVNr8PRy59IvE8x5LkltJ.pdf",
    "merged_from": 2,
    "lv": 1,
-   "code_kind": "spaced_code"
+   "code_kind": "spaced_code",
+   "visible": true
   },
   {
    "b": "Bosch",
@@ -43117,7 +43135,8 @@
    "aud": 1,
    "src_kind": "official_support_page",
    "lv": 1,
-   "code_kind": "spaced_code"
+   "code_kind": "spaced_code",
+   "visible": true
   },
   {
    "c": "E 312",
@@ -43136,7 +43155,8 @@
    "aud": 1,
    "src_kind": "official_support_page",
    "lv": 1,
-   "code_kind": "spaced_code"
+   "code_kind": "spaced_code",
+   "visible": true
   },
   {
    "c": "E000",
@@ -43223,7 +43243,8 @@
    ],
    "pas": "fetch",
    "lv": 3,
-   "code_kind": "code"
+   "code_kind": "code",
+   "visible": true
   },
   {
    "b": "Bosch",
@@ -44550,7 +44571,8 @@
    ],
    "pas": "fetch",
    "lv": 3,
-   "code_kind": "code"
+   "code_kind": "code",
+   "visible": true
   },
   {
    "c": "E107",
@@ -44637,7 +44659,8 @@
    ],
    "pas": "fetch",
    "lv": 3,
-   "code_kind": "code"
+   "code_kind": "code",
+   "visible": true
   },
   {
    "b": "Bosch",
@@ -44653,7 +44676,8 @@
    "ba": "بوش",
    "sa": "افصل فيش الفرن من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
    "lv": 1,
-   "code_kind": "code"
+   "code_kind": "code",
+   "visible": true
   },
   {
    "b": "Bosch",
@@ -46715,7 +46739,8 @@
    ],
    "pas": "fetch",
    "lv": 3,
-   "code_kind": "code"
+   "code_kind": "code",
+   "visible": true
   },
   {
    "c": "E309",
@@ -46778,7 +46803,8 @@
    ],
    "pas": "fetch",
    "lv": 3,
-   "code_kind": "code"
+   "code_kind": "code",
+   "visible": true
   },
   {
    "b": "Bosch",
@@ -188523,7 +188549,8 @@
     "F8E1"
    ],
    "lv": 3,
-   "code_kind": "spaced_code"
+   "code_kind": "spaced_code",
+   "visible": true
   },
   {
    "b": "Maytag",
@@ -191434,7 +191461,8 @@
    "pas": "fetch",
    "src_kind": "service_document",
    "lv": 1,
-   "code_kind": "spaced_code"
+   "code_kind": "spaced_code",
+   "visible": true
   },
   {
    "b": "Midea",
@@ -270206,7 +270234,8 @@
    "ba": "توشيبا",
    "x": "الكود ده للغسالات الأمامية. التحميل العلوي عند توشيبا بيستخدم E2 للتصريف.",
    "lv": 1,
-   "code_kind": "code"
+   "code_kind": "code",
+   "visible": true
   },
   {
    "b": "Toshiba",
@@ -284688,7 +284717,8 @@
    ],
    "own": "افصل الكهربا والمية قبل أي حاجة. اتأكد إن مفيش حاجة سادّة وإن الباب بيقفل تمامًا؛ دوس Pause أو Cancel مرتين والكهرباء مرة. لو رجع، صيانة.",
    "lv": 1,
-   "code_kind": "spaced_code"
+   "code_kind": "spaced_code",
+   "visible": true
   },
   {
    "b": "Whirlpool",
@@ -284944,7 +284974,8 @@
    ],
    "own": "افصل الكهربا والمية قبل أي حاجة. اتأكد إن مسامير النقل اتشالت والغسالة مش محمّلة زيادة؛ دوس Pause أو Cancel مرتين والكهرباء مرة.",
    "lv": 1,
-   "code_kind": "spaced_code"
+   "code_kind": "spaced_code",
+   "visible": true
   },
   {
    "b": "Whirlpool",
@@ -285208,7 +285239,8 @@
     }
    ],
    "lv": 1,
-   "code_kind": "spaced_code"
+   "code_kind": "spaced_code",
+   "visible": true
   },
   {
    "b": "Whirlpool",
@@ -285439,7 +285471,8 @@
    ],
    "own": "افصل الكهربا والمية قبل أي حاجة. افحص الخرطوم، استخدم مشطاف الحرف U، خلّي الماسورة بين ٩٩ و٢٤٤ سم، واستخدم صابون HE.",
    "lv": 1,
-   "code_kind": "spaced_code"
+   "code_kind": "spaced_code",
+   "visible": true
   },
   {
    "b": "Whirlpool",
@@ -289021,7 +289054,8 @@
    "mod": "حسب الموديل",
    "ba": "ويرلبول",
    "lv": 3,
-   "code_kind": "code"
+   "code_kind": "code",
+   "visible": true
   },
   {
    "b": "Whirlpool",
@@ -289178,7 +289212,8 @@
    ],
    "ba": "ويرلبول",
    "lv": 3,
-   "code_kind": "symbol"
+   "code_kind": "symbol",
+   "visible": true
   },
   {
    "b": "Whirlpool",
@@ -289273,7 +289308,8 @@
    ],
    "ba": "ويرلبول",
    "lv": 3,
-   "code_kind": "symbol"
+   "code_kind": "symbol",
+   "visible": true
   },
   {
    "b": "Whirlpool",
@@ -289368,7 +289404,8 @@
    ],
    "ba": "ويرلبول",
    "lv": 3,
-   "code_kind": "symbol"
+   "code_kind": "symbol",
+   "visible": true
   },
   {
    "b": "Whirlpool",
@@ -289463,7 +289500,8 @@
    ],
    "ba": "ويرلبول",
    "lv": 3,
-   "code_kind": "symbol"
+   "code_kind": "symbol",
+   "visible": true
   },
   {
    "b": "Whirlpool",
@@ -289558,7 +289596,8 @@
    ],
    "ba": "ويرلبول",
    "lv": 3,
-   "code_kind": "symbol"
+   "code_kind": "symbol",
+   "visible": true
   },
   {
    "b": "Whirlpool",
@@ -290402,7 +290441,8 @@
    "x": "L-93 compact heat pump dryer (W11040040 RevA)",
    "sa": "افصل فيش المجفف من الكهربا قبل أي حاجة، ونضّف فلتر الوبر قبل كل دورة، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
    "lv": 3,
-   "code_kind": "code"
+   "code_kind": "code",
+   "visible": true
   },
   {
    "b": "Whirlpool",
@@ -291073,7 +291113,8 @@
    "x": "Duet Sport (tech sheet W10177459A)",
    "sa": "افصل فيش المجفف من الكهربا قبل أي حاجة، ونضّف فلتر الوبر قبل كل دورة، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
    "lv": 1,
-   "code_kind": "symbol"
+   "code_kind": "symbol",
+   "visible": true
   },
   {
    "c": "F:02",
@@ -291090,7 +291131,8 @@
    "x": "Duet Sport (tech sheet W10177459A)",
    "sa": "افصل فيش المجفف من الكهربا قبل أي حاجة، ونضّف فلتر الوبر قبل كل دورة، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
    "lv": 1,
-   "code_kind": "symbol"
+   "code_kind": "symbol",
+   "visible": true
   },
   {
    "b": "Whirlpool",
@@ -291168,7 +291210,8 @@
    "x": "Duet Sport (tech sheet W10177459A)",
    "sa": "افصل فيش المجفف من الكهربا قبل أي حاجة، ونضّف فلتر الوبر قبل كل دورة، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
    "lv": 1,
-   "code_kind": "symbol"
+   "code_kind": "symbol",
+   "visible": true
   },
   {
    "c": "F:23",
@@ -291185,7 +291228,8 @@
    "x": "Duet Sport (tech sheet W10177459A)",
    "sa": "افصل فيش المجفف من الكهربا قبل أي حاجة، ونضّف فلتر الوبر قبل كل دورة، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
    "lv": 1,
-   "code_kind": "symbol"
+   "code_kind": "symbol",
+   "visible": true
   },
   {
    "c": "F:24",
@@ -291202,7 +291246,8 @@
    "x": "Duet Sport (tech sheet W10177459A)",
    "sa": "افصل فيش المجفف من الكهربا قبل أي حاجة، ونضّف فلتر الوبر قبل كل دورة، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
    "lv": 1,
-   "code_kind": "symbol"
+   "code_kind": "symbol",
+   "visible": true
   },
   {
    "b": "Whirlpool",
