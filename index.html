@@ -65,6 +65,7 @@
   </nav>
   <div id="roleBar" class="rolebar"></div>
 </header>
+<!--homeintro-start-->
 <section class='homeintro' id='intro-ar' lang='ar' dir='rtl'>
 <h1>خبير البيت: أكواد أعطال الأجهزة المنزلية</h1>
 <p class='lead'>«خبير البيت» مرجع عربي لأكواد أعطال الأجهزة المنزلية. كل كود في الموقع له صفحة فيها معناه، السبب المحتمل، الخطوات اللي تتعمل، والمصدر اللي الكلام متاخد منه — كتالوج الشركة المصنعة أو دليل الخدمة بتاعها، مكتوب باسمه على الصفحة.</p>
@@ -144,6 +145,9 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
+<!--homeintro-end-->
+
+
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
   try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
@@ -151,12 +155,14 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
-<!--/prices-block--><h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>التكييفات السبليت <span class='n'>1065 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li><li>البوتاجازات <span class='n'>2 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+<script>(function(){
+  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
+  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
+  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
+  if(ok.indexOf(pick)<0)pick='ar';
+  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
+})();</script>
+<!--/prices-block-->
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -172,12 +178,7 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
-<!--/prices-block--><h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>التكييفات السبليت <span class='n'>1065 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li><li>البوتاجازات <span class='n'>2 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+<!--/prices-block-->
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -193,12 +194,7 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
-<!--/prices-block--><h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>التكييفات السبليت <span class='n'>1065 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li><li>البوتاجازات <span class='n'>2 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+<!--/prices-block-->
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -214,12 +210,7 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
-<!--/prices-block--><h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>التكييفات السبليت <span class='n'>1065 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li><li>البوتاجازات <span class='n'>2 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+<!--/prices-block-->
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -235,12 +226,7 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
-<!--/prices-block--><h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>التكييفات السبليت <span class='n'>1065 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li><li>البوتاجازات <span class='n'>2 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+<!--/prices-block-->
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -256,12 +242,7 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
-<!--/prices-block--><h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>التكييفات السبليت <span class='n'>1065 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li><li>البوتاجازات <span class='n'>2 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+<!--/prices-block-->
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -277,12 +258,7 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
-<!--/prices-block--><h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>التكييفات السبليت <span class='n'>1065 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li><li>البوتاجازات <span class='n'>2 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+<!--/prices-block-->
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -298,12 +274,7 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
-<!--/prices-block--><h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>التكييفات السبليت <span class='n'>1065 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li><li>البوتاجازات <span class='n'>2 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+<!--/prices-block-->
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -319,12 +290,7 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
-<!--/prices-block--><h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>التكييفات السبليت <span class='n'>1065 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li><li>البوتاجازات <span class='n'>2 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+<!--/prices-block-->
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -340,12 +306,7 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
-<!--/prices-block--><h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>التكييفات السبليت <span class='n'>1065 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li><li>البوتاجازات <span class='n'>2 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+<!--/prices-block-->
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -375,12 +336,7 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
-<!--/prices-block--><h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>التكييفات السبليت <span class='n'>1065 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+<!--/prices-block-->
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -396,12 +352,7 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
-<!--/prices-block--><h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>التكييفات السبليت <span class='n'>1065 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+<!--/prices-block-->
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -417,12 +368,7 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
-<!--/prices-block--><h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>التكييفات السبليت <span class='n'>1065 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+<!--/prices-block-->
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -431,12 +377,7 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
-<!--/prices-block--><h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>التكييفات السبليت <span class='n'>1065 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+<!--/prices-block-->
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -445,12 +386,7 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
-<!--/prices-block--><h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>التكييفات السبليت <span class='n'>1065 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+<!--/prices-block-->
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -459,12 +395,7 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
-<!--/prices-block--><h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>التكييفات السبليت <span class='n'>1065 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+<!--/prices-block-->
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -473,12 +404,7 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
-<!--/prices-block--><h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>التكييفات السبليت <span class='n'>1065 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+<!--/prices-block-->
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -487,12 +413,7 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
-<!--/prices-block--><h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>التكييفات السبليت <span class='n'>1065 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+<!--/prices-block-->
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -501,12 +422,7 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
-<!--/prices-block--><h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>التكييفات السبليت <span class='n'>1065 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+<!--/prices-block-->
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -515,12 +431,7 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
-<!--/prices-block--><h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>التكييفات السبليت <span class='n'>1065 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+<!--/prices-block-->
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -529,12 +440,7 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
-<!--/prices-block--><h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>التكييفات السبليت <span class='n'>1065 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+<!--/prices-block-->
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -543,12 +449,7 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
-<!--/prices-block--><h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>التكييفات السبليت <span class='n'>1065 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+<!--/prices-block-->
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -557,12 +458,7 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
-<!--/prices-block--><h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>التكييفات السبليت <span class='n'>1065 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+<!--/prices-block-->
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -571,12 +467,7 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
-<!--/prices-block--><h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>التكييفات السبليت <span class='n'>1065 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+<!--/prices-block-->
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -592,12 +483,7 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
-<!--/prices-block--><h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>التكييفات السبليت <span class='n'>1065 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+<!--/prices-block-->
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -617,12 +503,7 @@
 <p class='lead'>«خبير البيت» مرجع عربي لأكواد أعطال الأجهزة المنزلية. كل كود في الموقع له صفحة فيها معناه، السبب المحتمل، الخطوات اللي تتعمل، والمصدر اللي الكلام متاخد منه — كتالوج الشركة المصنعة أو دليل الخدمة بتاعها، مكتوب باسمه على الصفحة.</p>
 <p>القاعدة فيها دلوقتي <strong>4,757 كود</strong> في <strong>87 ماركة</strong>: غسالات الأطباق، التكييفات السبليت، الغسالات، الثلاجات، الأفران، مجففات الملابس، الميكروويف، التكييفات. الصفحات مكتوبة بالعربي، وفيه نسخة إنجليزية ونسخة أردية.</p>
 <p>الصفحات مكتوبة لصاحب البيت اللي عايز يفهم الكود قبل ما يتصل بالفني، وللفني اللي عايز يشوف المصدر بسرعة. وأي خطوة فيها كهربا أو مية أو غاز مكتوب فيها مين اللي يعملها: انت، ولا فني مرخّص لازم ييجي.</p>
-<h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>التكييفات السبليت <span class='n'>1065 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -638,12 +519,7 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
-<!--/prices-block--><h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>التكييفات السبليت <span class='n'>1065 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+<!--/prices-block-->
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -652,12 +528,7 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
-<!--/prices-block--><h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>التكييفات السبليت <span class='n'>1065 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+<!--/prices-block-->
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -673,12 +544,7 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
-<!--/prices-block--><h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>التكييفات <span class='n'>1065 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+<!--/prices-block-->
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -687,12 +553,7 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
-<!--/prices-block--><h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>التكييفات <span class='n'>1065 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+<!--/prices-block-->
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -701,12 +562,7 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
-<!--/prices-block--><h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>التكييفات <span class='n'>1065 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+<!--/prices-block-->
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -715,12 +571,7 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
-<!--/prices-block--><h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>التكييفات <span class='n'>1065 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+<!--/prices-block-->
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -729,12 +580,7 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
-<!--/prices-block--><h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>التكييفات <span class='n'>1065 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+<!--/prices-block-->
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -743,12 +589,7 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
-<!--/prices-block--><h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>التكييفات <span class='n'>1065 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+<!--/prices-block-->
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -757,12 +598,7 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
-<!--/prices-block--><h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>التكييفات <span class='n'>1065 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+<!--/prices-block-->
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -771,12 +607,7 @@
   if(ok.indexOf(pick)<0)pick='ar';
   ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
 })();</script>
-<!--/prices-block--><h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li>غسالات الأطباق <span class='n'>623 كود</span></li><li>الغسالات <span class='n'>1305 كود</span></li><li>الثلاجات <span class='n'>553 كود</span></li><li>الأفران <span class='n'>388 كود</span></li><li>مجففات الملابس <span class='n'>444 كود</span></li><li>الميكروويف <span class='n'>154 كود</span></li><li>التكييفات <span class='n'>1065 كود</span></li><li>السخانات الكهربائية <span class='n'>83 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
+<!--/prices-block-->
 </section>
 <script>(function(){
   var ok=['ar','en','es','tr','ur','hi'],pick='ar';
@@ -925,5 +756,5 @@ window.addEventListener('load',function(){setTimeout(function(){import('./commen
   x.addEventListener('click',function(){ bar.style.display='none'; localStorage.setItem('pwaHide','1'); });
 })();
 </script>
-<script src="/protect.js?v=42c99e9833" defer></script><p class="meta" id="trust-count">4,757 كود في 87 ماركة، ٢٤٧٠ منهم موثّق بوثيقة الشركة. <span style="display:block;font-size:12px;color:#5b6b7b">صفحة الكود = كل ماركة وجهاز وكود. الكود الواحد عند نفس الماركة على جهازين = صفحتين.</span></p><p class='langs' id='langline-home' style='font-size:.9rem;color:#5a6b7b;margin:18px 0 0'>الموقع باللغات التانية: <a href='/en/' hreflang='en'>English</a> · <a href='/ur/' hreflang='ur'>اردو</a></p><!--vc--><script>(function(){try{var go=function(){try{var k=new Date().toISOString().slice(0,10);var b="https://abacus.jasoncameron.dev/hit/khabeeralbeit.com/";var ua=navigator.userAgent||"";var bot=/bot|crawl|spider|slurp|bingpreview|headless|lighthouse|python|curl|wget|facebookexternalhit|embedly|preview|monitor/i.test(ua);var p=function(x){var i=new Image();i.src=b+x+"?t="+Date.now();};p("total");p("d"+k);if(!bot){p("human");p("h"+k);}}catch(e){}};if(window.requestIdleCallback){requestIdleCallback(go,{timeout:4000});}else{addEventListener("load",function(){setTimeout(go,1200);});}}catch(e){}})();</script><script id="kbRoute">(function(){var d=document.documentElement;function s(){var r=(location.hash||"").replace(/^#\/?/,"");d.classList.toggle("kb-routed",!!r&&r!=="home");}s();addEventListener("hashchange",s);try{new MutationObserver(s).observe(document.body,{childList:true,subtree:false});}catch(e){}})();</script><p style="margin:18px 0;font-size:14px"><a href="/about-ahmed/" style="color:#0F5132">عن أحمد علي — مؤسس خبير البيت</a></p><!--brand-entity--><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "مين خبير البيت؟", "acceptedAnswer": {"@type": "Answer", "text": "خبير البيت موقع مصري بيشرح أكواد أعطال الأجهزة المنزلية من كتالوجات الشركات المصنعة، وصاحبه قناة «خبير الأجهزة – Ahmed Ali DIY» على يوتيوب و«خبير البيت – Ahmed Ali DIY» على يوتيوب وإنستجرام وتيك توك."}}]}</script><section style="margin:22px 0"><h2>مين خبير البيت؟</h2><p>خبير البيت موقع مصري بيشرح أكواد أعطال الأجهزة المنزلية من كتالوجات الشركات المصنعة، وصاحبه قناة «خبير الأجهزة – Ahmed Ali DIY» على يوتيوب و«خبير البيت – Ahmed Ali DIY» على يوتيوب وإنستجرام وتيك توك.</p></section><!--/brand-entity--></body>
+<script src="/protect.js?v=42c99e9833" defer></script><p class="meta" id="trust-count">4,757 كود في 87 ماركة، ٢٤٨٤ منهم موثّق بوثيقة الشركة. <span style="display:block;font-size:12px;color:#5b6b7b">صفحة الكود = كل ماركة وجهاز وكود. الكود الواحد عند نفس الماركة على جهازين = صفحتين.</span></p><p class='langs' id='langline-home' style='font-size:.9rem;color:#5a6b7b;margin:18px 0 0'>الموقع باللغات التانية: <a href='/en/' hreflang='en'>English</a> · <a href='/ur/' hreflang='ur'>اردو</a></p><!--vc--><script>(function(){try{var go=function(){try{var k=new Date().toISOString().slice(0,10);var b="https://abacus.jasoncameron.dev/hit/khabeeralbeit.com/";var ua=navigator.userAgent||"";var bot=/bot|crawl|spider|slurp|bingpreview|headless|lighthouse|python|curl|wget|facebookexternalhit|embedly|preview|monitor/i.test(ua);var p=function(x){var i=new Image();i.src=b+x+"?t="+Date.now();};p("total");p("d"+k);if(!bot){p("human");p("h"+k);}}catch(e){}};if(window.requestIdleCallback){requestIdleCallback(go,{timeout:4000});}else{addEventListener("load",function(){setTimeout(go,1200);});}}catch(e){}})();</script><script id="kbRoute">(function(){var d=document.documentElement;function s(){var r=(location.hash||"").replace(/^#\/?/,"");d.classList.toggle("kb-routed",!!r&&r!=="home");}s();addEventListener("hashchange",s);try{new MutationObserver(s).observe(document.body,{childList:true,subtree:false});}catch(e){}})();</script><p style="margin:18px 0;font-size:14px"><a href="/about-ahmed/" style="color:#0F5132">عن أحمد علي — مؤسس خبير البيت</a></p><!--brand-entity--><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "مين خبير البيت؟", "acceptedAnswer": {"@type": "Answer", "text": "خبير البيت موقع مصري بيشرح أكواد أعطال الأجهزة المنزلية من كتالوجات الشركات المصنعة، وصاحبه قناة «خبير الأجهزة – Ahmed Ali DIY» على يوتيوب و«خبير البيت – Ahmed Ali DIY» على يوتيوب وإنستجرام وتيك توك."}}]}</script><section style="margin:22px 0"><h2>مين خبير البيت؟</h2><p>خبير البيت موقع مصري بيشرح أكواد أعطال الأجهزة المنزلية من كتالوجات الشركات المصنعة، وصاحبه قناة «خبير الأجهزة – Ahmed Ali DIY» على يوتيوب و«خبير البيت – Ahmed Ali DIY» على يوتيوب وإنستجرام وتيك توك.</p></section><!--/brand-entity--></body>
 </html>
