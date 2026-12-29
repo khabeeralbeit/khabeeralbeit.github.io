@@ -115,49 +115,49 @@
  "Candy+Hoover|غسالة ملابس": {
   "E02": {
    "status": "brand_differs",
-   "candy": "مشكلة في سحب المية.",
+   "candy": "مشكلة في دخول المية أو في قفل الباب — الغسالة مش قادرة تسحب مية.",
    "hoover": "الغسالة مش بتسحب مية في الوقت المتوقع.",
    "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
   },
   "E03": {
    "status": "brand_differs",
-   "candy": "الغسالة مش بتصرف (أشهر كود عند كاندي).",
+   "candy": "مشكلة في دايرة التصريف — الغسالة مش قادرة تصرّف المية.",
    "hoover": "عطل في عملية الصرف (خرطوم الصرف مثنى – سدد بفلتر الصرف – عطل بالطلمبة)",
    "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
   },
   "E04": {
    "status": "brand_differs",
-   "candy": "مية زيادة في الحلة.",
+   "candy": "مية زيادة في الحلة أو رغاوي زيادة من المسحوق.",
    "hoover": "حساس الحرارة (NTC) بايظ أو مغطى جير.",
    "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
   },
   "E05": {
    "status": "brand_differs",
-   "candy": "حساس الحرارة (NTC) بايظ.",
+   "candy": "مشكلة في الدايرة الكهربية.",
    "hoover": "عطل حساس التسخين NTC الخاص بسخان المياه أو الوصلات",
    "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
   },
   "E06": {
    "status": "brand_differs",
-   "candy": "عطل ذاكرة الكارتة (EEPROM).",
+   "candy": "مشكلة في توزيع الغسيل (حمل غير متوازن).",
    "hoover": "تاكو الموتور مش بيقرأ سرعة الحلة.",
    "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
   },
   "E07": {
    "status": "brand_differs",
-   "candy": "قفل الباب أو الموتور — حسب جيل الموديل.",
+   "candy": "مشكلة في نظام قفل الباب.",
    "hoover": "ترياك التحكم في الموتور على البوردة اتلف.",
    "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
   },
   "E08": {
    "status": "brand_differs",
-   "candy": "حساس سرعة الحلة (التاكو) مش بيقرأ.",
+   "candy": "الموتور مقفول أو حساس سرعة الموتور فيه مشكلة.",
    "hoover": "حساس سرعة الحلة مش بيكتشف الدوران.",
    "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
   },
   "E09": {
    "status": "brand_differs",
-   "candy": "ترياك على الكارتة اتلف (تسخين أو موتور).",
+   "candy": "مشكلة في البوردة الإلكترونية.",
    "hoover": "عطل في توصيل الموتور بالكارتة.",
    "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
   },
@@ -169,25 +169,25 @@
   },
   "E11": {
    "status": "brand_differs",
-   "candy": "عطل في دايرة التسخين أو التجفيف (في المجففة).",
+   "candy": "مشكلة في الدايرة الإلكترونية.",
    "hoover": "عطل اتصال داخلي بين كروت التحكم.",
    "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
   },
   "E12": {
    "status": "brand_differs",
-   "candy": "مشكلة اتصال بين كروت التحكم.",
+   "candy": "مشكلة في نظام التجفيف.",
    "hoover": "عطل بمجفف البخار (سخان البخار أو حساس التسخين أو الوصلات)",
    "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
   },
   "E13": {
    "status": "brand_differs",
-   "candy": "عطل في كارتة التحكم.",
+   "candy": "مشكلة في الدايرة الإلكترونية.",
    "hoover": "عطل في الوصلات بين البوردة الرئيسية وبوردة العرض",
    "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
   },
   "E15": {
    "status": "brand_differs",
-   "candy": "عطل في سخان التجفيف (في المجففة).",
+   "candy": "مشكلة في الدايرة الإلكترونية.",
    "hoover": "الموتور بيسحب تيار أعلى من المسموح (حمل زيادة).",
    "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
   },
@@ -199,7 +199,7 @@
   },
   "E17": {
    "status": "brand_differs",
-   "candy": "مفيش إشارة تاكو — الحساس مش حاسس بدوران الحلة.",
+   "candy": "مشكلة في الدايرة الإلكترونية.",
    "hoover": "حرارة المية عالية زيادة.",
    "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
   },
@@ -219,6 +219,12 @@
    "status": "brand_differs",
    "candy": "البوردة مش قادرة تقرا مستوى المية: حساس الضغط APS بيبعت تردد غلط.",
    "hoover": "الحلة بتلف أسرع من المسموح.",
+   "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
+  },
+  "E21": {
+   "status": "brand_differs",
+   "candy": "مشكلة في قراءة مستوى المية.",
+   "hoover": "تيار الموتور غير طبيعي.",
    "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
   }
  },

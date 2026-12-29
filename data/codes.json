@@ -58004,13 +58004,13 @@
    "b": "Candy",
    "a": "غسالة ملابس",
    "c": "E02",
-   "m": "مشكلة في سحب المية.",
-   "k": "المحبس أو الخرطوم أو فلتر الدخول أو ضغط المية.",
-   "f": "افتح المحبس ونضّف الفلتر وافرد الخرطوم.",
-   "s": "Candy washing machine error codes E01–E22 — Whitegoods Help",
-   "u": "https://www.whitegoodshelp.co.uk/candy-washing-machine-error-codes/",
-   "l": "٢ — مصدر فني",
-   "lv": "2",
+   "m": "مشكلة في دخول المية أو في قفل الباب — الغسالة مش قادرة تسحب مية.",
+   "k": "الحنفية مقفولة أو فلتر الدخول مسدود أو الخرطوم مضغوط أو ضغط المية أقل من 0.3 ميجا.",
+   "f": "افتح الحنفية كاملة، نضّف فلتر الدخول، عدّل الخرطوم، واتأكد إن الباب مقفول كويس.",
+   "s": "Candy — صفحة الدعم الرسمية (candy-home.com) — قسم Códigos de error",
+   "u": "https://www.candy-home.com/es_ES/pages/asistencia/lavadoras",
+   "l": "٣ — صفحة الشركة الرسمية",
+   "lv": "1",
    "code_kind": "code",
    "visible": true,
    "code_canonical": "E2",
@@ -58083,19 +58083,20 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/candy/washing-machine/e09/"
     }
-   ]
+   ],
+   "deg": "3"
   },
   {
    "b": "Candy",
    "a": "غسالة ملابس",
    "c": "E03",
-   "m": "الغسالة مش بتصرف (أشهر كود عند كاندي).",
-   "k": "فلتر الطلمبة مسدود غالبًا، أو الخرطوم، أو الطلمبة.",
-   "f": "نضّف فلتر الطلمبة والخرطوم وافحص الطلمبة.",
-   "s": "Candy washing machine error codes E01–E22 — Whitegoods Help",
-   "u": "https://www.whitegoodshelp.co.uk/candy-washing-machine-error-codes/",
-   "l": "٢ — مصدر فني",
-   "lv": "2",
+   "m": "مشكلة في دايرة التصريف — الغسالة مش قادرة تصرّف المية.",
+   "k": "فلتر الطلمبة مسدود أو خرطوم التصريف مسدود أو متني.",
+   "f": "نضّف فلتر الطلمبة، وشوف خرطوم الحيط، وجرّب تصريف حر في حوض.",
+   "s": "Candy — صفحة الدعم الرسمية (candy-home.com) — قسم Códigos de error",
+   "u": "https://www.candy-home.com/es_ES/pages/asistencia/lavadoras",
+   "l": "٣ — صفحة الشركة الرسمية",
+   "lv": "1",
    "code_kind": "code",
    "visible": true,
    "code_canonical": "E3",
@@ -58168,19 +58169,20 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/candy/washing-machine/e09/"
     }
-   ]
+   ],
+   "deg": "3"
   },
   {
    "b": "Candy",
    "a": "غسالة ملابس",
    "c": "E04",
-   "m": "مية زيادة في الحلة.",
-   "k": "صمام الدخول عالق مفتوح، أو مفتاح الضغط بيقرأ غلط، أو رغاوي زيادة.",
-   "f": "اقفل المحبس بعد الغسلة، قلّل الصابون، وافحص الصمام والحساس.",
-   "s": "Candy washing machine error codes E01–E22 — Whitegoods Help",
-   "u": "https://www.whitegoodshelp.co.uk/candy-washing-machine-error-codes/",
-   "l": "٢ — مصدر فني",
-   "lv": "2",
+   "m": "مية زيادة في الحلة أو رغاوي زيادة من المسحوق.",
+   "k": "جرعة مسحوق زيادة أو صمام دخول مية بايظ.",
+   "f": "قلّل المسحوق، وشوف صمام الدخول وضغط المية.",
+   "s": "Candy — صفحة الدعم الرسمية (candy-home.com) — قسم Códigos de error",
+   "u": "https://www.candy-home.com/es_ES/pages/asistencia/lavadoras",
+   "l": "٣ — صفحة الشركة الرسمية",
+   "lv": "1",
    "code_kind": "code",
    "visible": true,
    "code_canonical": "E4",
@@ -58253,19 +58255,20 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/candy/washing-machine/e09/"
     }
-   ]
+   ],
+   "deg": "3"
   },
   {
    "b": "Candy",
    "a": "غسالة ملابس",
    "c": "E05",
-   "m": "حساس الحرارة (NTC) بايظ.",
-   "k": "الحساس أو الوصلة.",
-   "f": "قياس الحساس وتغييره.",
-   "s": "Candy washing machine error codes E01–E22 — Whitegoods Help",
-   "u": "https://www.whitegoodshelp.co.uk/candy-washing-machine-error-codes/",
-   "l": "٢ — مصدر فني",
-   "lv": "2",
+   "m": "مشكلة في الدايرة الكهربية.",
+   "k": "عطل كهربي في الجهاز.",
+   "f": "اعمل إعادة تشغيل؛ لو الكود رجع كلم فني.",
+   "s": "Candy — صفحة الدعم الرسمية (candy-home.com) — قسم Códigos de error",
+   "u": "https://www.candy-home.com/es_ES/pages/asistencia/lavadoras",
+   "l": "٣ — صفحة الشركة الرسمية",
+   "lv": "1",
    "code_kind": "code",
    "visible": true,
    "code_canonical": "E5",
@@ -58338,19 +58341,20 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/candy/washing-machine/e09/"
     }
-   ]
+   ],
+   "deg": "3"
   },
   {
    "b": "Candy",
    "a": "غسالة ملابس",
    "c": "E06",
-   "m": "عطل ذاكرة الكارتة (EEPROM).",
-   "k": "بوردة تالفة أو برمجة.",
-   "f": "فحص/برمجة البوردة عند الفني.",
-   "s": "Candy washing machine error codes E01–E22 — Whitegoods Help",
-   "u": "https://www.whitegoodshelp.co.uk/candy-washing-machine-error-codes/",
-   "l": "٢ — مصدر فني",
-   "lv": "2",
+   "m": "مشكلة في توزيع الغسيل (حمل غير متوازن).",
+   "k": "الحمل مش متوزان في الحلة.",
+   "f": "رتّب الغسيل في الحلة ووزّعه بالتساوي.",
+   "s": "Candy — صفحة الدعم الرسمية (candy-home.com) — قسم Códigos de error",
+   "u": "https://www.candy-home.com/es_ES/pages/asistencia/lavadoras",
+   "l": "٣ — صفحة الشركة الرسمية",
+   "lv": "1",
    "code_kind": "code",
    "visible": true,
    "code_canonical": "E6",
@@ -58423,19 +58427,20 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/candy/washing-machine/e09/"
     }
-   ]
+   ],
+   "deg": "3"
   },
   {
    "b": "Candy",
    "a": "غسالة ملابس",
    "c": "E07",
-   "m": "قفل الباب أو الموتور — حسب جيل الموديل.",
-   "k": "القفل بايظ في بعض الموديلات، والموتور في موديلات تانية.",
-   "f": "اتأكد من الموديل الأول، وبعدها افحص القفل أو الموتور.",
-   "s": "Candy washing machine error codes E01–E22 — Whitegoods Help",
-   "u": "https://www.whitegoodshelp.co.uk/candy-washing-machine-error-codes/",
-   "l": "٢ — مصدر فني",
-   "lv": "2",
+   "m": "مشكلة في نظام قفل الباب.",
+   "k": "نظام قفل الباب مش شغال.",
+   "f": "اعمل إعادة تشغيل؛ لو الكود رجع كلم فني.",
+   "s": "Candy — صفحة الدعم الرسمية (candy-home.com) — قسم Códigos de error",
+   "u": "https://www.candy-home.com/es_ES/pages/asistencia/lavadoras",
+   "l": "٣ — صفحة الشركة الرسمية",
+   "lv": "1",
    "code_kind": "code",
    "visible": true,
    "code_canonical": "E7",
@@ -58508,19 +58513,20 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/candy/washing-machine/e09/"
     }
-   ]
+   ],
+   "deg": "3"
   },
   {
    "b": "Candy",
    "a": "غسالة ملابس",
    "c": "E08",
-   "m": "حساس سرعة الحلة (التاكو) مش بيقرأ.",
-   "k": "التاكو أو الفرش أو السلك.",
-   "f": "فحص التاكو والفرش.",
-   "s": "Candy washing machine error codes E01–E22 — Whitegoods Help",
-   "u": "https://www.whitegoodshelp.co.uk/candy-washing-machine-error-codes/",
-   "l": "٢ — مصدر فني",
-   "lv": "2",
+   "m": "الموتور مقفول أو حساس سرعة الموتور فيه مشكلة.",
+   "k": "حمل زيادة على الموتور أو حساس السرعة مش بيقرأ.",
+   "f": "قلّل الحمل، واتأكد إن الجهاز في مكان دافي، ولو الكود فضل كلم فني.",
+   "s": "Candy — صفحة الدعم الرسمية (candy-home.com) — قسم Códigos de error",
+   "u": "https://www.candy-home.com/es_ES/pages/asistencia/lavadoras",
+   "l": "٣ — صفحة الشركة الرسمية",
+   "lv": "1",
    "code_kind": "code",
    "visible": true,
    "code_canonical": "E8",
@@ -58593,19 +58599,20 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/candy/washing-machine/e09/"
     }
-   ]
+   ],
+   "deg": "3"
   },
   {
    "b": "Candy",
    "a": "غسالة ملابس",
    "c": "E09",
-   "m": "ترياك على الكارتة اتلف (تسخين أو موتور).",
-   "k": "قصر في الترياك.",
-   "f": "عطل بوردة: فحص قبل التشغيل.",
-   "s": "Candy washing machine error codes E01–E22 — Whitegoods Help",
-   "u": "https://www.whitegoodshelp.co.uk/candy-washing-machine-error-codes/",
-   "l": "٢ — مصدر فني",
-   "lv": "2",
+   "m": "مشكلة في البوردة الإلكترونية.",
+   "k": "عطل في البوردة.",
+   "f": "اعمل إعادة تشغيل؛ لو الكود رجع كلم فني.",
+   "s": "Candy — صفحة الدعم الرسمية (candy-home.com) — قسم Códigos de error",
+   "u": "https://www.candy-home.com/es_ES/pages/asistencia/lavadoras",
+   "l": "٣ — صفحة الشركة الرسمية",
+   "lv": "1",
    "code_kind": "code",
    "visible": true,
    "code_canonical": "E9",
@@ -58678,7 +58685,8 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/candy/washing-machine/e08/"
     }
-   ]
+   ],
+   "deg": "3"
   },
   {
    "b": "Candy",
@@ -58757,13 +58765,13 @@
    "b": "Candy",
    "a": "غسالة ملابس",
    "c": "E11",
-   "m": "عطل في دايرة التسخين أو التجفيف (في المجففة).",
-   "k": "السخان أو الريليه.",
-   "f": "قياس السخان والريليه.",
-   "s": "Candy washing machine error codes E01–E22 — Whitegoods Help",
-   "u": "https://www.whitegoodshelp.co.uk/candy-washing-machine-error-codes/",
-   "l": "٢ — مصدر فني",
-   "lv": "2",
+   "m": "مشكلة في الدايرة الإلكترونية.",
+   "k": "عطل في الدايرة الإلكترونية.",
+   "f": "اعمل إعادة تشغيل؛ لو الكود رجع كلم فني.",
+   "s": "Candy — صفحة الدعم الرسمية (candy-home.com) — قسم Códigos de error",
+   "u": "https://www.candy-home.com/es_ES/pages/asistencia/lavadoras",
+   "l": "٣ — صفحة الشركة الرسمية",
+   "lv": "1",
    "code_kind": "code",
    "visible": true,
    "code_canonical": "E11",
@@ -58824,19 +58832,20 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/candy/washing-machine/e19/"
     }
-   ]
+   ],
+   "deg": "3"
   },
   {
    "b": "Candy",
    "a": "غسالة ملابس",
    "c": "E12",
-   "m": "مشكلة اتصال بين كروت التحكم.",
-   "k": "كابل أو وصلة داخلية بين الكارتة واللوحة.",
-   "f": "افحص الوصلات والكابلات بين الكروت، ولو سليمة تبقى الكارتة نفسها.",
-   "s": "Candy washing machine error codes — Whitegoods Help",
-   "u": "https://www.whitegoodshelp.co.uk/candy-washing-machine-error-codes/",
-   "l": "٣ — مصدر واحد غير مؤكد",
-   "lv": "3",
+   "m": "مشكلة في نظام التجفيف.",
+   "k": "عطل في نظام التجفيف.",
+   "f": "اعمل إعادة تشغيل؛ لو الكود رجع كلم فني.",
+   "s": "Candy — صفحة الدعم الرسمية (candy-home.com) — قسم Códigos de error",
+   "u": "https://www.candy-home.com/es_ES/pages/asistencia/lavadoras",
+   "l": "٣ — صفحة الشركة الرسمية",
+   "lv": "1",
    "code_kind": "code",
    "visible": true,
    "code_canonical": "E12",
@@ -58860,19 +58869,20 @@
    "sa": "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
    "j": "فني",
    "x": "كاندي تحميل أمامي (Go / Smart / CO / Grando وغيرها)",
-   "br": []
+   "br": [],
+   "deg": "3"
   },
   {
    "b": "Candy",
    "a": "غسالة ملابس",
    "c": "E13",
-   "m": "عطل في كارتة التحكم.",
-   "k": "بوردة تالفة.",
-   "f": "فحص البوردة.",
-   "s": "Candy washing machine error codes E01–E22 — Whitegoods Help",
-   "u": "https://www.whitegoodshelp.co.uk/candy-washing-machine-error-codes/",
-   "l": "٢ — مصدر فني",
-   "lv": "2",
+   "m": "مشكلة في الدايرة الإلكترونية.",
+   "k": "عطل في الدايرة الإلكترونية.",
+   "f": "اعمل إعادة تشغيل؛ لو الكود رجع كلم فني.",
+   "s": "Candy — صفحة الدعم الرسمية (candy-home.com) — قسم Códigos de error",
+   "u": "https://www.candy-home.com/es_ES/pages/asistencia/lavadoras",
+   "l": "٣ — صفحة الشركة الرسمية",
+   "lv": "1",
    "code_kind": "code",
    "visible": true,
    "code_canonical": "E13",
@@ -58933,7 +58943,8 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/candy/washing-machine/e19/"
     }
-   ]
+   ],
+   "deg": "3"
   },
   {
    "b": "Candy",
@@ -58975,13 +58986,13 @@
    "b": "Candy",
    "a": "غسالة ملابس",
    "c": "E15",
-   "m": "عطل في سخان التجفيف (في المجففة).",
-   "k": "عنصر التسخين.",
-   "f": "قياس عنصر التجفيف.",
-   "s": "Candy washing machine error codes E01–E22 — Whitegoods Help",
-   "u": "https://www.whitegoodshelp.co.uk/candy-washing-machine-error-codes/",
-   "l": "٢ — مصدر فني",
-   "lv": "2",
+   "m": "مشكلة في الدايرة الإلكترونية.",
+   "k": "عطل في الدايرة الإلكترونية.",
+   "f": "اعمل إعادة تشغيل؛ لو الكود رجع كلم فني.",
+   "s": "Candy — صفحة الدعم الرسمية (candy-home.com) — قسم Códigos de error",
+   "u": "https://www.candy-home.com/es_ES/pages/asistencia/lavadoras",
+   "l": "٣ — صفحة الشركة الرسمية",
+   "lv": "1",
    "code_kind": "code",
    "visible": true,
    "code_canonical": "E15",
@@ -59042,7 +59053,8 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/candy/washing-machine/e19/"
     }
-   ]
+   ],
+   "deg": "3"
   },
   {
    "b": "Candy",
@@ -59121,13 +59133,13 @@
    "b": "Candy",
    "a": "غسالة ملابس",
    "c": "E17",
-   "m": "مفيش إشارة تاكو — الحساس مش حاسس بدوران الحلة.",
-   "k": "التاكو أو سلكه.",
-   "f": "فحص التاكو والوصلة.",
-   "s": "Candy washing machine error codes E01–E22 — Whitegoods Help",
-   "u": "https://www.whitegoodshelp.co.uk/candy-washing-machine-error-codes/",
-   "l": "٢ — مصدر فني",
-   "lv": "2",
+   "m": "مشكلة في الدايرة الإلكترونية.",
+   "k": "عطل في الدايرة الإلكترونية.",
+   "f": "اعمل إعادة تشغيل؛ لو الكود رجع كلم فني.",
+   "s": "Candy — صفحة الدعم الرسمية (candy-home.com) — قسم Códigos de error",
+   "u": "https://www.candy-home.com/es_ES/pages/asistencia/lavadoras",
+   "l": "٣ — صفحة الشركة الرسمية",
+   "lv": "1",
    "code_kind": "code",
    "visible": true,
    "code_canonical": "E17",
@@ -59188,7 +59200,8 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/candy/washing-machine/e19/"
     }
-   ]
+   ],
+   "deg": "3"
   },
   {
    "b": "Candy",
@@ -59339,13 +59352,13 @@
    "b": "Candy",
    "a": "غسالة ملابس",
    "c": "E21",
-   "m": "تيار الموتور غير طبيعي.",
-   "k": "الموتور أو الدرايڤ.",
-   "f": "فحص الموتور والدرايف.",
-   "s": "Candy washing machine error codes E01–E22 — Whitegoods Help",
-   "u": "https://www.whitegoodshelp.co.uk/candy-washing-machine-error-codes/",
-   "l": "٢ — مصدر فني",
-   "lv": "2",
+   "m": "مشكلة في قراءة مستوى المية.",
+   "k": "حساس مستوى المية مش بيقرأ صح.",
+   "f": "اعمل إعادة تشغيل؛ لو الكود رجع كلم فني.",
+   "s": "Candy — صفحة الدعم الرسمية (candy-home.com) — قسم Códigos de error",
+   "u": "https://www.candy-home.com/es_ES/pages/asistencia/lavadoras",
+   "l": "٣ — صفحة الشركة الرسمية",
+   "lv": "1",
    "code_kind": "code",
    "visible": true,
    "code_canonical": "E21",
@@ -59376,7 +59389,8 @@
      "l": null,
      "p": "https://khabeeralbeit.com/c/candy/washing-machine/e22/"
     }
-   ]
+   ],
+   "deg": "3"
   },
   {
    "b": "Candy",
