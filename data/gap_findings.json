@@ -113,6 +113,102 @@
   }
  },
  "Candy+Hoover|غسالة ملابس": {
+  "E02": {
+   "status": "brand_differs",
+   "candy": "مشكلة في سحب المية.",
+   "hoover": "الغسالة مش بتسحب مية في الوقت المتوقع.",
+   "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
+  },
+  "E03": {
+   "status": "brand_differs",
+   "candy": "الغسالة مش بتصرف (أشهر كود عند كاندي).",
+   "hoover": "عطل في عملية الصرف (خرطوم الصرف مثنى – سدد بفلتر الصرف – عطل بالطلمبة)",
+   "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
+  },
+  "E04": {
+   "status": "brand_differs",
+   "candy": "مية زيادة في الحلة.",
+   "hoover": "حساس الحرارة (NTC) بايظ أو مغطى جير.",
+   "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
+  },
+  "E05": {
+   "status": "brand_differs",
+   "candy": "حساس الحرارة (NTC) بايظ.",
+   "hoover": "عطل حساس التسخين NTC الخاص بسخان المياه أو الوصلات",
+   "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
+  },
+  "E06": {
+   "status": "brand_differs",
+   "candy": "عطل ذاكرة الكارتة (EEPROM).",
+   "hoover": "تاكو الموتور مش بيقرأ سرعة الحلة.",
+   "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
+  },
+  "E07": {
+   "status": "brand_differs",
+   "candy": "قفل الباب أو الموتور — حسب جيل الموديل.",
+   "hoover": "ترياك التحكم في الموتور على البوردة اتلف.",
+   "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
+  },
+  "E08": {
+   "status": "brand_differs",
+   "candy": "حساس سرعة الحلة (التاكو) مش بيقرأ.",
+   "hoover": "حساس سرعة الحلة مش بيكتشف الدوران.",
+   "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
+  },
+  "E09": {
+   "status": "brand_differs",
+   "candy": "ترياك على الكارتة اتلف (تسخين أو موتور).",
+   "hoover": "عطل في توصيل الموتور بالكارتة.",
+   "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
+  },
+  "E10": {
+   "status": "brand_differs",
+   "candy": "فقد اتصال بين كروت التحكم.",
+   "hoover": "مشكلة في سحب المية (نسخة تانية من E02 في بعض الموديلات).",
+   "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
+  },
+  "E11": {
+   "status": "brand_differs",
+   "candy": "عطل في دايرة التسخين أو التجفيف (في المجففة).",
+   "hoover": "عطل اتصال داخلي بين كروت التحكم.",
+   "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
+  },
+  "E12": {
+   "status": "brand_differs",
+   "candy": "مشكلة اتصال بين كروت التحكم.",
+   "hoover": "عطل بمجفف البخار (سخان البخار أو حساس التسخين أو الوصلات)",
+   "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
+  },
+  "E13": {
+   "status": "brand_differs",
+   "candy": "عطل في كارتة التحكم.",
+   "hoover": "عطل في الوصلات بين البوردة الرئيسية وبوردة العرض",
+   "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
+  },
+  "E15": {
+   "status": "brand_differs",
+   "candy": "عطل في سخان التجفيف (في المجففة).",
+   "hoover": "الموتور بيسحب تيار أعلى من المسموح (حمل زيادة).",
+   "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
+  },
+  "E16": {
+   "status": "brand_differs",
+   "candy": "عطل في عنصر التسخين أو كارتة الإنفرتر.",
+   "hoover": "عطل في كارتة الإنفرتر / درايڤ الموتور.",
+   "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
+  },
+  "E17": {
+   "status": "brand_differs",
+   "candy": "مفيش إشارة تاكو — الحساس مش حاسس بدوران الحلة.",
+   "hoover": "حرارة المية عالية زيادة.",
+   "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
+  },
+  "E18": {
+   "status": "brand_differs",
+   "candy": "عطل في كارتة الباور (Cuore) و/أو التوصيلات، أو تردد الكهرباء الداخل غلط.",
+   "hoover": "قراية حساس الحرارة غير صحيحة (نسخة تانية من E04).",
+   "note": "same code number, different meaning per brand source; both shown on /c/candy-hoover/"
+  },
   "E19": {
    "status": "brand_differs",
    "candy": "عطل في مفتاح الضغط / حساس المستوى.",
