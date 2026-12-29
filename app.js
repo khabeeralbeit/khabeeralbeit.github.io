@@ -740,7 +740,7 @@ function searchSymptom(q){
   return {rows:scored.slice(0,50).map(x=>x[1]),hits:terms.slice(0,8),safety};
 }
 function statLine(){
-  const n=(DATA&&DATA.rows&&DATA.rows.length)||(META&&META.rows)||0, b=((DATA&&DATA.brands)||[]).length,
+  const n=(META&&META.codes)||(DATA&&DATA.rows&&DATA.rows.length)||0, b=((DATA&&DATA.brands)||[]).length,
         a=Object.keys((META&&META.by_app)||{}).length||Object.keys(idx().byApp).length;
   if(LANG==='ar') return `${n} كود · ${b} ماركة · ${a} نوع جهاز — كلها من مستندات الشركات`;
   if(LANG==='en') return `${n} codes · ${b} brands · ${a} appliance types — all from manufacturer documents`;
