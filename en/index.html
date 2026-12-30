@@ -121,7 +121,7 @@ window.addEventListener('load',function(){setTimeout(function(){import('./commen
   go.addEventListener('click',function(){
     if(deferred){ deferred.prompt(); deferred.userChoice.then(function(){ deferred=null; bar.style.display='none'; localStorage.setItem('pwaHide','1'); }); return; }
     if(isSafariIOS){ hint.textContent='from the Share button in Safari, choose Add to Home Screen.'; }
-    else { hint.textContent='من قائمة المتصفح (⋮) اختار «Install التطبيق» أو «إضافة إلى الشاشة الرئيسية».'; }
+    else { hint.textContent='from the browser menu (⋮) choose "Install app" or "Add to Home screen".'; }
   });
   x.addEventListener('click',function(){ bar.style.display='none'; localStorage.setItem('pwaHide','1'); });
 })();
