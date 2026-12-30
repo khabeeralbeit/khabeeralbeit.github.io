@@ -1,853 +1,151 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta name="keywords" content="خبير البيت, خبير الأجهزة, Ahmed Ali DIY, أكواد أعطال, أسعار قطع الغيار"><meta name="google-site-verification" content="_0Pri6v3E0lotfmrNLSnMoMFSw6yRzZKDfEni-71WXU">
-<link rel="canonical" href="https://khabeeralbeit.com/">
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0d3b66">
-<title>خبير البيت: أكواد أعطال الأجهزة بمعناها وسببها وأسعار</title>
-<meta name="description" content="أكواد أعطال الأجهزة المنزلية بمعناها وسببها، وأسعار الأجهزة وأسعار قطع الغيار وأماكن بيعها في مصر — كل سعر بتاريخ قراءته ومصدره. · خبير البيت">
-<link rel="manifest" href="manifest.webmanifest">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="خبير البيت">
-<link rel="apple-touch-icon" sizes="180x180" href="/icons/icon-180.png">
-
-<link rel="icon" href="icons/icon-192.png">
-<link rel="apple-touch-icon" href="icons/icon-192.png">
-<link rel="stylesheet" href="styles.css?v=4604157498fee829b4b?v=dcfd650c6d">
-<link rel="preload" href="app.js?v=3ed286f89b" as="script">
-<style>#boot{max-width:820px;margin:20px auto;padding:0 16px;font:16px/1.8 system-ui,'Noto Sans',sans-serif;color:#15202b}#boot p{margin:0 0 10px}#boot .bl{display:inline-block;width:9px;height:9px;border-radius:50%;background:#0d3b66;opacity:.3;margin-inline-end:5px;animation:bp 1s infinite alternate}#boot .bl:nth-child(2){animation-delay:.18s}#boot .bl:nth-child(3){animation-delay:.36s}@keyframes bp{to{opacity:1}}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>خبير البيت — أكواد أعطال الأجهزة المنزلية</title>
+<style>
+  :root{--navy:#0d3b66;--ink:#16232e;--muted:#5b6b7b;--line:#e3ebf2;--bg:#f6f9fc}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;color:var(--ink);background:#fff;line-height:1.7}
+  header{position:sticky;top:0;z-index:50;background:var(--navy);color:#fff;transition:transform .25s ease}
+  header.hide{transform:translateY(-100%)}
+  .bar{display:flex;align-items:center;gap:14px;padding:10px 18px;max-width:1080px;margin:0 auto}
+  .brand{font-weight:800;font-size:19px;letter-spacing:.2px}
+  nav{display:flex;gap:22px;margin-inline-start:auto;flex-wrap:wrap}
+  nav a{color:#eaf2fb;text-decoration:none;font-size:16px;padding:6px 2px;border-bottom:2px solid transparent}
+  nav a:hover{border-bottom-color:#7fb3e8}
+  .hero{background:var(--navy);color:#fff;padding:26px 18px 34px}
+  .hero .in{max-width:760px;margin:0 auto;text-align:center}
+  .hero h1{font-size:27px;line-height:1.35;margin:0 0 8px;font-weight:800}
+  .hero p.sub{margin:0 0 18px;color:#d7e6f6;font-size:15.5px}
+  .search{display:flex;background:#fff;border-radius:14px;padding:6px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+  .search input{flex:1;border:0;outline:0;font-size:18px;padding:16px 14px;border-radius:10px;color:var(--ink)}
+  .search button{border:0;background:#137a4b;color:#fff;font-size:17px;font-weight:700;padding:0 26px;border-radius:10px;cursor:pointer}
+  .hint{margin:12px 0 0;font-size:15px;color:#cfe1f3}
+  .hint a{color:#fff;font-weight:700}
+  main{max-width:900px;margin:0 auto;padding:26px 18px 60px}
+  h2{font-size:19px;margin:30px 0 12px}
+  .devices{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  .devices a{display:block;text-align:center;padding:16px 8px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink);font-weight:700;font-size:16px;background:#fff}
+  .devices a:hover{border-color:#b9d3ea;background:var(--bg)}
+  .devices span{display:block;font-weight:400;color:var(--muted);font-size:13px;margin-top:4px}
+  .codes{display:flex;flex-wrap:wrap;gap:10px}
+  .codes a{text-decoration:none;color:var(--navy);border:1px solid var(--line);border-radius:10px;padding:9px 14px;font-size:15.5px;background:#fff}
+  .codes a:hover{background:var(--bg)}
+  .blocks{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
+  .block{border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--bg)}
+  .block b{display:block;font-size:17px;margin-bottom:6px}
+  .block p{margin:0 0 12px;color:var(--muted);font-size:14.5px}
+  .block a{color:#137a4b;font-weight:700;text-decoration:none}
+  .about{margin-top:26px;font-size:15px;color:#334}
+  .about p{margin:6px 0}
+  .count{color:var(--muted);font-size:13.5px;margin-top:14px}
+  footer{border-top:1px solid var(--line);padding:18px;text-align:center;color:var(--muted);font-size:13px}
+  @media(max-width:640px){
+    .bar{flex-wrap:nowrap;gap:10px;padding:8px 10px}
+    .brand{display:none}
+    nav{gap:10px;font-size:13px;flex-wrap:nowrap;white-space:nowrap;margin:0 auto;justify-content:center;width:100%}
+    nav::-webkit-scrollbar{display:none}
+    .hero h1{font-size:22px}
+    .search input{font-size:16px;padding:14px 10px}
+    .search button{padding:0 18px;font-size:15px}
+    .devices{grid-template-columns:repeat(2,1fr)}
+    .blocks{grid-template-columns:1fr}
+  }
+</style>
+<link rel="canonical" href="https://khabeeralbeit.com/">
+<link rel="alternate" hreflang="ar" href="https://khabeeralbeit.com/">
+<link rel="alternate" hreflang="en" href="https://khabeeralbeit.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://khabeeralbeit.com/">
+<meta name="description" content="أكواد أعطال الأجهزة المنزلية بمعناها وسببها وخطوات إصلاحها، بمصدر من دليل الشركة المصنّعة أو صفحتها الرسمية — خبير البيت">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4118549984665069" crossorigin="anonymous"></script>
-<style id="kbProtect">body{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;-webkit-touch-callout:none}input,textarea,[contenteditable="true"]{-webkit-user-select:text;user-select:text}@media print{body{display:none!important}}</style><style id="kbIntro">.homeintro{max-width:860px;margin:0 auto;padding:18px 16px 6px;font:16px/1.9 system-ui,'Noto Sans',sans-serif;color:#15202b}
-.brandline .appname{font-size:20px;font-weight:700;line-height:1.4}
-.homeintro h1{font-size:24px;margin:6px 0 10px;line-height:1.5}
-.homeintro h2{font-size:19px;margin:24px 0 8px}
-.homeintro p{margin:0 0 12px}
-.homeintro .lead{font-size:17px;color:#22313f}
-.homeintro a{color:#0d3b66}
-.homeintro .applist{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:6px 18px;padding:0;margin:0;list-style:none}
-.homeintro .applist li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid #e6ecf2;padding:4px 0}
-.homeintro .applist .n{color:#6a7b8c;font-size:14px;white-space:nowrap}
-.homeintro .seclist{columns:2;padding-inline-start:18px;margin:0}
-@media(max-width:560px){.homeintro .seclist{columns:1}}</style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "خبير البيت", "alternateName": ["خبير البيت", "خبير الأجهزة", "Ahmed Ali DIY"], "url": "https://khabeeralbeit.com/", "inLanguage": "ar", "description": "أكواد أعطال الأجهزة المنزلية بمعناها وسببها وخطواتها، من كتالوجات الشركات المصنعة.", "sameAs": ["https://www.youtube.com/@ahmedalidiy", "https://www.youtube.com/@diyahmedali", "https://www.instagram.com/diyahmedali/", "https://www.tiktok.com/@diyahmedali"], "publisher": {"@type": "Organization", "name": "خبير البيت", "alternateName": ["خبير البيت", "خبير الأجهزة", "Ahmed Ali DIY"], "url": "https://khabeeralbeit.com/", "sameAs": ["https://www.youtube.com/@ahmedalidiy", "https://www.youtube.com/@diyahmedali", "https://www.instagram.com/diyahmedali/", "https://www.tiktok.com/@diyahmedali"], "brand": {"@type": "Brand", "name": "خبير البيت", "alternateName": ["خبير البيت", "خبير الأجهزة", "Ahmed Ali DIY"]}, "logo": {"@type": "ImageObject", "url": "https://khabeeralbeit.com/icons/icon-192.png"}}}</script>
-<link rel='alternate' hreflang='en' href='https://khabeeralbeit.com/en/'><link rel='alternate' hreflang='ar' href='https://khabeeralbeit.com/'><meta name="msvalidate.01" content="A1791C4DCE5E81CD1D5C63AE41C28B02"><!--og--><meta property="og:type" content="website"><meta property="og:site_name" content="خبير البيت"><meta property="og:title" content="أكواد أعطال الأجهزة المنزلية — خبير البيت"><meta property="og:description" content="كل كود عطل: معناه، سببه، حله، ومصدره. غسالات وثلاجات وتكييفات وأفران وسخانات، بمصادر الشركات."><meta property="og:url" content="https://khabeeralbeit.com/"><meta property="og:image" content="https://khabeeralbeit.com/assets/og/e83249bd3ba79932.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="أكواد أعطال الأجهزة المنزلية — خبير البيت"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="أكواد أعطال الأجهزة المنزلية — خبير البيت"><meta name="twitter:description" content="كل كود عطل: معناه، سببه، حله، ومصدره. غسالات وثلاجات وتكييفات وأفران وسخانات، بمصادر الشركات."><meta name="twitter:image" content="https://khabeeralbeit.com/assets/og/e83249bd3ba79932.png"><!--/og--><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0"><!--feed-links--><link rel="alternate" type="application/rss+xml" title="خبير البيت" href="/feed.xml"><link rel="search" type="application/opensearchdescription+xml" title="خبير البيت" href="/opensearch.xml"><!--/feed-links--><!--ga4-tag--><script async src="https://www.googletagmanager.com/gtag/js?id=G-26PJNHHNG4"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-26PJNHHNG4');</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "خبير البيت: أكواد أعطال الأجهزة المنزلية", "item": "https://khabeeralbeit.com/"}]}</script><style id="kbRoute">html.kb-routed .homeintro{display:none!important}</style></head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-26PJNHHNG4"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-26PJNHHNG4');</script>
+</head>
 <body>
-<header class="bar">
-  <div class="brandline">
-    <a class="logo" href="#/">⚙</a>
-    <div>
-      <div class="appname" id="appTitle" role="heading" aria-level="2">خبير البيت</div>
-      <p class="sub" id="appSub">الكود، العَرَض، والسبب — من كتالوجات الشركات المصنعة</p>
-    </div>
-    <button id="langBtn" class="lang" aria-label="language">EN</button>
+<header id="hdr">
+  <div class="bar">
+    <div class="brand">خبير البيت</div>
+    <nav>
+      <a href="/">الرئيسية</a>
+      <a href="/c/">أكواد الأعطال</a>
+      <a href="/apps/">الأجهزة</a>
+      <a href="/parts/">قطع الغيار</a>
+      <a href="/about-ahmed/">عن الموقع</a><a href="/en/" hreflang="en" lang="en">EN</a>
+    </nav>
   </div>
-  <nav class="tabs" id="tabs">
-    <a href="#/" data-tab="home">الرئيسية</a>
-    <a href="#/code" data-tab="code">بحث بالكود</a>
-    <a href="#/symptom" data-tab="symptom">بحث بالعطل</a>
-    <a href="#/testmode" data-tab="testmode">وضع الاختبار</a>
-    <a href="#/guides" data-tab="guides">أدلة الأجهزة</a>
-    <a href="#/brands" data-tab="brands">الماركات</a>
-    <a href="#/appliances" data-tab="appliances">الأجهزة</a>
-    <a href="#/topics" data-tab="topics">مواضيع</a>
-    <a href="#/signs" data-tab="signs">إشارات اللمبات</a>
-    <a href="#/diag" data-tab="diag">وضع الأعطال</a>
-    <a href="#/tech" data-tab="tech">فنيين</a>
-    <a href="#/jobs" data-tab="jobs">شغل</a>
-    <a href="#/comp" data-tab="comp">الضواغط</a>
-    <a href="#/courses" data-tab="courses">كورسات</a>
-    <a href="/as3ar/">أسعار</a><a href="/parts/" id="navParts">قطع الغيار</a>
-    <a href="/best/2027/" id="navBest">أفضل الأجهزة</a>
-  </nav>
-  <div id="roleBar" class="rolebar"></div>
 </header>
-<!--homeintro-start-->
-<section class='homeintro' id='intro-ar' lang='ar' dir='rtl'>
-<h1>خبير البيت: أكواد أعطال الأجهزة المنزلية</h1>
-<p class='lead'>«خبير البيت» مرجع عربي لأكواد أعطال الأجهزة المنزلية. كل كود في الموقع له صفحة فيها معناه، السبب المحتمل، الخطوات اللي تتعمل، والمصدر اللي الكلام متاخد منه — كتالوج الشركة المصنعة أو دليل الخدمة بتاعها، مكتوب باسمه على الصفحة.</p>
-<p>القاعدة فيها دلوقتي <strong>5,040 كود</strong> في <strong>99 ماركة</strong>: غسالات الأطباق، التكييفات السبليت، الغسالات، الثلاجات، الأفران، مجففات الملابس، الميكروويف، التكييفات. </p>
-<p>الصفحات مكتوبة لصاحب البيت اللي عايز يفهم الكود قبل ما يتصل بالفني، وللفني اللي عايز يشوف المصدر بسرعة. وأي خطوة فيها كهربا أو مية أو غاز مكتوب فيها مين اللي يعملها: انت، ولا فني مرخّص لازم ييجي.</p>
-<h2>ابدأ من الجهاز</h2>
-<ul class='applist'><li><a href='/s/dishwasher/'>غسالات الأطباق</a> <span class='n'>683 كود</span></li><li><a href='/s/air-conditioner/'>التكييفات السبليت</a> <span class='n'>1072 كود</span></li><li><a href='/s/washing-machine/'>الغسالات</a> <span class='n'>1310 كود</span></li><li><a href='/s/refrigerator/'>الثلاجات</a> <span class='n'>685 كود</span></li><li><a href='/s/oven/'>الأفران</a> <span class='n'>398 كود</span></li><li><a href='/s/dryer/'>مجففات الملابس</a> <span class='n'>474 كود</span></li><li><a href='/s/microwave/'>الميكروويف</a> <span class='n'>160 كود</span></li><li><a href='#/appliance/%D8%B3%D8%AE%D8%A7%D9%86%20%D9%85%D9%8A%D8%A7%D9%87%20%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A'>السخانات الكهربائية</a> <span class='n'>89 كود</span></li><li><a href='#/appliance/%D8%A8%D9%88%D8%AA%D8%A7%D8%AC%D8%A7%D8%B2'>البوتاجازات</a> <span class='n'>2 كود</span></li></ul>
-<h2>لو الكود مش موجود</h2>
-<p>مش كل ماركة بتنشر جدول أكوادها. الماركات اللي مش بتنشر جدول أكواد متجمّعة في <a href="/no-codes.html">صفحة الماركات اللي من غير جدول أكواد</a> بدل ما نألّف أرقام. ولو الكود موجود عندنا، الصفحة بتقول مستوى توثيقه: الشركة المصنعة، أو مصدرين فنيين متفقين، أو مصدر واحد غير مؤكد.</p>
-<h2>أقسام الموقع</h2>
-<ul class='seclist'><li><a href='/parts/'>قطع الغيار</a></li><li><a href='/parts/part-numbers/'>أرقام القطع: بحث برقم القطعة</a></li><li><a href='#/code'>بحث بالكود</a></li><li><a href='#/symptom'>بحث بالعَرَض</a></li><li><a href='#/brands'>الماركات</a></li><li><a href='#/appliances'>الأجهزة</a></li><li><a href='#/signs'>إشارات اللمبات</a></li><li><a href='#/diag'>وضع الأعطال</a></li><li><a href='#/testmode'>وضع الاختبار</a></li><li><a href='/best/2027/'>أفضل الأجهزة</a></li><li><a href='/about.html'>عن الموقع</a></li><li><a href='/contact.html'>اتصل بنا</a></li></ul>
-</section>
-<section class='homeintro' id='intro-en' lang='en' dir='ltr' hidden>
-<h2 style="font-size:1.6rem;line-height:1.35;font-weight:700;margin:0 0 10px">Khabeer Al Bait: home appliance fault codes</h2>
-<p class='lead'>Khabeer Al Bait is a reference for home appliance fault codes. Every code has its own page: what it means, the likely cause, the steps to take, and the source the answer came from — the maker's own manual or service document, named on the page.</p>
-<p>The database holds <strong>5,040 codes</strong> from <strong>99 brands</strong>: dishwashers, split air conditioners, washing machines, refrigerators, ovens, dryers, microwaves, air conditioners. </p>
-<p>It is written for two readers: the householder who wants to understand a code before calling anyone, and the technician who wants the source quickly. Any step that involves electricity, water or gas says who does it — you, or a licensed technician.</p>
-<h2>Start from the appliance</h2>
-<ul class='applist'><li><a href='#/appliance/%D8%BA%D8%B3%D8%A7%D9%84%D8%A9%20%D8%A3%D8%B7%D8%A8%D8%A7%D9%82'>dishwashers</a> <span class='n'>683 codes</span></li><li><a href='#/appliance/%D8%AA%D9%83%D9%8A%D9%8A%D9%81%20%D8%B3%D8%A8%D9%84%D9%8A%D8%AA'>split air conditioners</a> <span class='n'>1072 codes</span></li><li><a href='#/appliance/%D8%BA%D8%B3%D8%A7%D9%84%D8%A9'>washing machines</a> <span class='n'>1309 codes</span></li><li><a href='#/appliance/%D8%AB%D9%84%D8%A7%D8%AC%D8%A9'>refrigerators</a> <span class='n'>680 codes</span></li><li><a href='#/appliance/%D9%81%D8%B1%D9%86'>ovens</a> <span class='n'>398 codes</span></li><li><a href='#/appliance/%D9%85%D8%AC%D9%81%D9%81%20%D9%85%D9%84%D8%A7%D8%A8%D8%B3'>dryers</a> <span class='n'>474 codes</span></li><li><a href='#/appliance/%D9%85%D9%8A%D9%83%D8%B1%D9%88%D9%88%D9%8A%D9%81'>microwaves</a> <span class='n'>159 codes</span></li><li><a href='#/appliance/%D8%B3%D8%AE%D8%A7%D9%86%20%D9%85%D9%8A%D8%A7%D9%87%20%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A'>electric water heaters</a> <span class='n'>88 codes</span></li><li><a href='#/appliance/%D9%85%D9%83%D9%86%D8%B3%D8%A9%20%D8%B1%D9%88%D8%A8%D9%88%D8%AA'>robot vacuums</a> <span class='n'>15 codes</span></li><li><a href='#/appliance/%D9%81%D8%B1%D9%86%20%D8%A8%D9%84%D8%AA%20%D8%A5%D9%86'>built-in ovens</a> <span class='n'>14 codes</span></li><li><a href='#/appliance/%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86'>televisions</a> <span class='n'>13 codes</span></li><li><a href='#/appliance/%D8%AF%D9%8A%D8%A8%20%D9%81%D8%B1%D9%8A%D8%B2%D8%B1'>freezers</a> <span class='n'>13 codes</span></li><li><a href='#/appliance/%D9%82%D9%84%D8%A7%D9%8A%D8%A9%20%D9%87%D9%88%D8%A7%D8%A6%D9%8A%D8%A9'>air fryers</a> <span class='n'>12 codes</span></li><li><a href='#/appliance/%D9%85%D9%83%D9%88%D8%A7%D8%A9%20%D8%A8%D8%AE%D8%A7%D8%B1'>steam irons</a> <span class='n'>12 codes</span></li><li><a href='#/appliance/%D9%85%D9%86%D9%82%D9%91%D9%8A%20%D9%87%D9%88%D8%A7%D8%A1'>air purifiers</a> <span class='n'>12 codes</span></li><li><a href='#/appliance/%D8%BA%D9%84%D8%A7%D9%8A%D8%A9%20%D9%85%D9%8A%D8%A9'>kettles</a> <span class='n'>12 codes</span></li><li><a href='#/appliance/%D9%85%D8%AC%D9%81%D9%91%D9%81%20%D9%87%D9%88%D8%A7%D8%A1'>dehumidifiers</a> <span class='n'>12 codes</span></li><li><a href='#/appliance/%D8%A8%D9%88%D8%AA%D8%A7%D8%AC%D8%A7%D8%B2'>cookers</a> <span class='n'>2 codes</span></li><li><a href='#/appliance/%D9%85%D9%83%D9%86%D8%B3%D8%A9%20%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9'>vacuum cleaners</a> <span class='n'>11 codes</span></li><li><a href='#/appliance/%D9%85%D8%A7%D9%83%D9%8A%D9%86%D8%A9%20%D8%A5%D8%B3%D8%A8%D8%B1%D9%8A%D8%B3%D9%88'>espresso machines</a> <span class='n'>11 codes</span></li><li><a href='#/appliance/%D9%85%D8%A7%D9%83%D9%8A%D9%86%D8%A9%20%D8%AE%D9%8A%D8%A7%D8%B7%D8%A9'>sewing machines</a> <span class='n'>11 codes</span></li><li><a href='#/appliance/%D8%B5%D8%A7%D8%B1%D9%88%D8%AE'>angle grinder</a> <span class='n'>10 codes</span></li><li><a href='#/appliance/%D8%B4%D9%86%D9%8A%D9%88%D8%B1'>drill</a> <span class='n'>10 codes</span></li><li><a href='#/appliance/%D8%AA%D9%88%D8%AA%D8%B3%D8%AA%D8%B1'>toasters</a> <span class='n'>10 codes</span></li><li><a href='#/appliance/%D9%85%D9%83%D8%A8%D8%B3%20%D8%A8%D8%AE%D8%A7%D8%B1'>steam presses</a> <span class='n'>10 codes</span></li><li><a href='#/appliance/%D9%85%D9%88%D8%B2%D9%91%D8%B9%20%D9%85%D9%8A%D8%A7%D9%87'>water dispensers</a> <span class='n'>10 codes</span></li><li><a href='#/appliance/%D9%85%D8%B1%D9%88%D8%AD%D8%A9%20%D8%B3%D9%82%D9%81'>ceiling fans</a> <span class='n'>10 codes</span></li></ul>
-<h2>If your code is not here</h2>
-<p>Not every maker publishes a code table. Brands that publish none are collected on <a href="/no-codes.html">one page</a> instead of inventing numbers, and each page states how well it is documented: the maker, two agreeing technician sources, or a single unconfirmed source.</p>
-<h2>Sections</h2>
-<ul class='seclist'><li><a href='/parts/'>Spare parts</a></li><li><a href='#/code'>Search by code</a></li><li><a href='#/symptom'>Search by symptom</a></li><li><a href='#/brands'>Brands</a></li><li><a href='#/appliances'>Appliances</a></li><li><a href='#/signs'>Indicator lights</a></li><li><a href='#/diag'>Fault mode</a></li><li><a href='#/testmode'>Test mode</a></li><li><a href='/best/2027/'>Best appliances</a></li><li><a href='/about.html'>About</a></li><li><a href='/contact.html'>Contact</a></li></ul>
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--homeintro-end-->
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-
-
-
-
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-</section>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<!--/prices-block-->
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-})();</script>
-<script>(function(){
-  var ok=['ar','en','es','tr','ur','hi'],pick='ar';
-  try{pick=localStorage.getItem('lang')||'ar';}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang'); if(q&&ok.indexOf(q)>=0)pick=q;
-  if(ok.indexOf(pick)<0)pick='ar';
-  ok.forEach(function(l){var el=document.getElementById('intro-'+l); if(el){ if(l===pick){el.removeAttribute('hidden');} else {el.setAttribute('hidden','');} }});
-  var nav={'ar':'أفضل الأجهزة','en':'Best appliances','es':'Mejores aparatos','tr':'En iyi cihazlar','ur':'بہترین آلات','hi':'सबसे अच्छे उपकरण'};
-  var nb=document.getElementById('navBest'); if(nb&&nav[pick]) nb.textContent=nav[pick];
-  var parts={'ar':'قطع الغيار','en':'Spare parts','es':'Repuestos','tr':'Yedek parça','ur':'پرزے','hi':'स्पेयर पार्ट्स'};
-  var np=document.getElementById('navParts'); if(np&&parts[pick]) np.textContent=parts[pick];
-})();</script>
-
-<main id="view">
-<!--home-nav--><nav id="homeNav" aria-label="أقسام الموقع" style="max-width:820px;margin:0 auto;padding:10px 16px 0;display:grid;grid-template-columns:repeat(2,1fr);gap:10px">
-<a href="/c/" style="display:block;border:1px solid #e2e8ee;border-radius:12px;padding:12px 14px;text-decoration:none;color:#15202b;background:#fff"><b style="display:block;font-size:16px">كل الأكواد</b><span style="font-size:13px;color:#4a5a6a">حسب الجهاز والماركة</span></a>
-<a href="/p/" style="display:block;border:1px solid #e2e8ee;border-radius:12px;padding:12px 14px;text-decoration:none;color:#15202b;background:#fff"><b style="display:block;font-size:16px">عطل بالاسم</b><span style="font-size:13px;color:#4a5a6a">الغسالة مش بتعصر؟</span></a>
-<a href="/courses/" style="display:block;border:1px solid #e2e8ee;border-radius:12px;padding:12px 14px;text-decoration:none;color:#15202b;background:#fff"><b style="display:block;font-size:16px">الكورسات</b><span style="font-size:13px;color:#4a5a6a">تعلّم التشخيص خطوة خطوة</span></a>
-<a href="/parts/" style="display:block;border:1px solid #e2e8ee;border-radius:12px;padding:12px 14px;text-decoration:none;color:#15202b;background:#fff"><b style="display:block;font-size:16px">قطع الغيار</b><span style="font-size:13px;color:#4a5a6a">الأسعار وأماكن البيع</span></a>
-<a href="/tools/" style="display:block;border:1px solid #e2e8ee;border-radius:12px;padding:12px 14px;text-decoration:none;color:#15202b;background:#fff"><b style="display:block;font-size:16px">أدوات الفني</b><span style="font-size:13px;color:#4a5a6a">صيانة العدد والتنضيف</span></a>
-<a href="/apps/" style="display:block;border:1px solid #e2e8ee;border-radius:12px;padding:12px 14px;text-decoration:none;color:#15202b;background:#fff"><b style="display:block;font-size:16px">التطبيقات</b><span style="font-size:13px;color:#4a5a6a">في مرحلة الاختبار على Google Play</span></a>
-</nav><!--/home-nav-->
-<!--home-apps--><section id="homeApps" style="max-width:820px;margin:0 auto;padding:6px 16px 2px">
-<h2 style="font-size:18px;margin:14px 0 6px">تطبيقات أندرويد — تحميل مباشر</h2>
-<p style="margin:0 0 10px;color:#4d5d6c;font-size:15px">١٢ تطبيق لمهنة الصيانة والبيع: دليل الأعطال، الأسعار، قطع الغيار، دفتر المحل، حاسبة الكهربا وغيرها — كلها في مرحلة الاختبار على Google Play.</p>
-<a href="/apps/" style="display:inline-block;background:#0F5132;color:#fff;padding:10px 16px;border-radius:10px;font-weight:700;text-decoration:none">كل التطبيقات</a>
-</section><!--/home-apps-->
-<!--home-static-->
-<section id="homeStatic" style="max-width:820px;margin:0 auto;padding:8px 16px 4px">
-<form action="/" method="get" role="search" style="display:flex;gap:8px;margin:6px 0 14px">
-<input type="search" name="q" placeholder="اكتب الكود أو اسم الجهاز — مثال: OE أو غسالة" aria-label="بحث" style="flex:1;padding:11px 12px;border:1px solid #c9d6e2;border-radius:10px;font-size:16px">
-<button type="submit" style="padding:11px 16px;border:0;border-radius:10px;background:#0d3b66;color:#fff;font-size:16px;font-weight:600">ابحث</button></form>
-<h2 style="font-size:17px;margin:14px 0 6px">الأجهزة</h2><p style="line-height:2.2;margin:0 0 10px">
-<a href="/c/" style="color:#14507f">غسالة ملابس</a> <span style="color:#5a6b7b;font-size:13px">(1310)</span> · <a href="/s/air-conditioner/" style="color:#14507f">تكييف</a> <span style="color:#5a6b7b;font-size:13px">(1072)</span> · <a href="/s/dishwasher/" style="color:#14507f">غسالة أطباق</a> <span style="color:#5a6b7b;font-size:13px">(683)</span> · <a href="/s/refrigerator/" style="color:#14507f">ثلاجة</a> <span style="color:#5a6b7b;font-size:13px">(685)</span> · <a href="/s/dryer/" style="color:#14507f">مجفف ملابس</a> <span style="color:#5a6b7b;font-size:13px">(474)</span> · <a href="/s/oven/" style="color:#14507f">فرن</a> <span style="color:#5a6b7b;font-size:13px">(398)</span> · <a href="/s/microwave/" style="color:#14507f">ميكروويف</a> <span style="color:#5a6b7b;font-size:13px">(160)</span> · <a href="/c/" style="color:#14507f">سطح طبخ</a> <span style="color:#5a6b7b;font-size:13px">(113)</span> · <a href="/c/" style="color:#14507f">سخان مياه</a> <span style="color:#5a6b7b;font-size:13px">(89)</span> · <a href="/c/" style="color:#14507f">ديب فريزر</a> <span style="color:#5a6b7b;font-size:13px">(14)</span> · <a href="/c/" style="color:#14507f">ماكينة ثلج</a> <span style="color:#5a6b7b;font-size:13px">(73)</span>
-</p><h2 style="font-size:17px;margin:16px 0 6px">أكواد كثيرة البحث</h2><ul style="line-height:2;margin:0;padding-inline-start:18px">
-<li><a href="/c/lg/washing-machine/oe/" style="color:#14507f">OE — LG غسالة ملابس</a> — الغسالة مش قادرة تصرّف المية.</li>
-<li><a href="/c/lg/washing-machine/ue/" style="color:#14507f">UE — LG غسالة ملابس</a> — الهدوم مش متوازنة.</li>
-<li><a href="/c/samsung/washing-machine/4c/" style="color:#14507f">4E — Samsung غسالة ملابس</a> — عطل ملء: المية مش داخلة الغسالة صح.</li>
-<li><a href="/c/samsung/washing-machine/5c/" style="color:#14507f">5E — Samsung غسالة ملابس</a> — عطل تصريف: الغسالة مش بتصرّف بسرعة صح أو مش بتصرّف خالص.</li>
-<li><a href="/c/bosch/cooktop/e15/" style="color:#14507f">e15 — Bosch غسالة أطباق</a> — مفتاح الأمان حسّ بمية في قاعدة الغسالة: نظام حماية التسريب اشتغل.</li>
-<li><a href="/c/lg/dishwasher/" style="color:#14507f">LE — LG غسالة أطباق</a> — الغسالة حاسة بمشكلة في تشغيل الموتور.</li>
-<li>Er FF — LG ثلاجة — خطأ Er FF في ثلاجة LG (ويظهر E FF أو FF): موتور مروحة الفريزر لا يعمل </li>
-<li><a href="/c/carrier/air-conditioner/" style="color:#14507f">E5 — Carrier تكييف</a> — حساس حرارة كويل المبخر (T2) مفتوح أو مقفول.</li>
-<li><a href="/c/bosch/oven/" style="color:#14507f">E011 — Bosch فرن</a> — زرار مضغوط لمدة طويلة أو ملزوق.</li>
-<li><a href="/c/beko/dryer/" style="color:#14507f">E01 — Beko مجفف ملابس</a> — الباب اتفتح والجهاز شغال.</li>
-</p><h2 style="font-size:17px;margin:16px 0 6px">أكبر الصفحات الجامعة (كل أكواد ماركة وماركة وجهاز)</h2><ul style="line-height:2;margin:0;padding-inline-start:18px">
-<li><a href="/c/samsung/washing-machine/" style="color:#14507f">كل أكواد Samsung غسالة ملابس</a> <span style="color:#5a6b7b;font-size:13px">(186 كود)</span></li>
-<li><a href="/c/electrolux/oven/" style="color:#14507f">كل أكواد Electrolux فرن</a> <span style="color:#5a6b7b;font-size:13px">(142 كود)</span></li>
-<li><a href="/c/daikin/air-conditioner/" style="color:#14507f">كل أكواد Daikin تكييف</a> <span style="color:#5a6b7b;font-size:13px">(140 كود)</span></li>
-<li><a href="/c/electrolux/dishwasher/" style="color:#14507f">كل أكواد Electrolux غسالة أطباق</a> <span style="color:#5a6b7b;font-size:13px">(123 كود)</span></li>
-<li><a href="/c/speed-queen/washing-machine/" style="color:#14507f">كل أكواد Speed Queen غسالة ملابس</a> <span style="color:#5a6b7b;font-size:13px">(111 كود)</span></li>
-<li><a href="/c/toshiba/air-conditioner/" style="color:#14507f">كل أكواد Toshiba تكييف</a> <span style="color:#5a6b7b;font-size:13px">(104 كود)</span></li>
-<li><a href="/c/bosch/oven/" style="color:#14507f">كل أكواد Bosch فرن</a> <span style="color:#5a6b7b;font-size:13px">(100 كود)</span></li>
-<li><a href="/c/electrolux/dryer/" style="color:#14507f">كل أكواد Electrolux مجفف ملابس</a> <span style="color:#5a6b7b;font-size:13px">(98 كود)</span></li>
-<li><a href="/c/electrolux/dryer/" style="color:#14507f">كل أكواد Electrolux مجفف</a> <span style="color:#5a6b7b;font-size:13px">(96 كود)</span></li>
-<li><a href="/c/bosch/dishwasher/" style="color:#14507f">كل أكواد Bosch غسالة أطباق</a> <span style="color:#5a6b7b;font-size:13px">(95 كود)</span></li>
-<li><a href="/c/miele/dishwasher/" style="color:#14507f">كل أكواد Miele غسالة أطباق</a> <span style="color:#5a6b7b;font-size:13px">(92 كود)</span></li>
-<li><a href="/c/electrolux/washing-machine/" style="color:#14507f">كل أكواد Electrolux غسالة ملابس</a> <span style="color:#5a6b7b;font-size:13px">(91 كود)</span></li>
-<li><a href="/c/siemens/dishwasher/" style="color:#14507f">كل أكواد Siemens غسالة أطباق</a> <span style="color:#5a6b7b;font-size:13px">(89 كود)</span></li>
-<li><a href="/c/hobart/dishwasher/" style="color:#14507f">كل أكواد Hobart غسالة أطباق</a> <span style="color:#5a6b7b;font-size:13px">(87 كود)</span></li>
-<li><a href="/c/samsung/dishwasher/" style="color:#14507f">كل أكواد Samsung غسالة أطباق</a> <span style="color:#5a6b7b;font-size:13px">(86 كود)</span></li>
-<li><a href="/c/ge-appliances/refrigerator/" style="color:#14507f">كل أكواد GE Appliances ثلاجة</a> <span style="color:#5a6b7b;font-size:13px">(84 كود)</span></li>
-<li><a href="/c/blue-star/air-conditioner/" style="color:#14507f">كل أكواد Blue Star تكييف</a> <span style="color:#5a6b7b;font-size:13px">(83 كود)</span></li>
-<li><a href="/c/sharp/air-conditioner/" style="color:#14507f">كل أكواد Sharp تكييف</a> <span style="color:#5a6b7b;font-size:13px">(83 كود)</span></li>
-<li><a href="/c/hisense/air-conditioner/" style="color:#14507f">كل أكواد Hisense تكييف</a> <span style="color:#5a6b7b;font-size:13px">(80 كود)</span></li>
-<li><a href="/c/gree/air-conditioner/" style="color:#14507f">كل أكواد Gree تكييف</a> <span style="color:#5a6b7b;font-size:13px">(77 كود)</span></li>
-</ul>
-</ul><p style="margin:12px 0 0"><a href="/c/" style="color:#14507f">كل الماركات</a> · <a href="/parts/part-numbers/" style="color:#14507f">قطع الغيار</a> · <a href="/best/2027/" style="color:#14507f">أفضل الأجهزة 2027</a></p></section>
-
-<div id="boot" aria-hidden="true"><p><span class="bl"></span><span class="bl"></span><span class="bl"></span></p></div><h2>جديد: الحلاقة والعناية والعدد</h2><ul><li><a href='/grooming/'>الحلاقة والعناية — ماكينة الحلاقة ومجفف الشعر: الاستخدام والتنظيف</a></li><li><a href='/tools/'>العدد والأدوات — الدريل: التنظيف والصيانة</a></li></ul><!--sym-home-start--><h2 style="font-size:17px;margin:18px 0 6px">أشهر الأعطال — الحل خطوة بخطوة</h2><ul style="line-height:2;margin:0;padding-inline-start:18px"><li><a href='/p/fridge-not-cooling/'>ثلاجة مش بتبرد — الأسباب مرتبة، والاختبار اللي تعمله بنفسك</a></li><li><a href='/p/washer-not-draining/'>غسالة مش بتصرف المية — الأسباب مرتبة، والاختبار اللي تعمله بنفسك</a></li><li><a href='/p/gas-cooker-not-igniting/'>بوتاجاز مش بيولّع — الأسباب مرتبة، والاختبار الآمن اللي تعمله بنفسك</a></li><li><a href='/p/ac-not-cooling/'>تكييف مش بيبرد — الأسباب مرتبة، والاختبار اللي تعمله بنفسك</a></li><li><a href='/p/washer-leaking/'>غسالة بتسرب مية — الأسباب مرتبة، والاختبار اللي تعمله بنفسك</a></li><li><a href='/p/water-heater-not-heating/'>سخان مش بيسخن — الأسباب مرتبة، والفحص اللي تعمله بنفسك</a></li><li><a href='/p/microwave-not-heating/'>ميكروويف مش بيسخن — الأسباب مرتبة، والاختبار اللي تعمله بنفسك</a></li><li><a href='/p/dishwasher-not-cleaning/'>غسالة أطباق مش بتنضف — الأسباب مرتبة، والاختبار اللي تعمله بنفسك</a></li><li><a href='/p/ac-dripping-water/'>تكييف بينقط مية — الأسباب مرتبة، والاختبار اللي تعمله بنفسك</a></li><li><a href='/p/fridge-freezing-food/'>ثلاجة بتجمّد الأكل — الأسباب مرتبة، والاختبار اللي تعمله بنفسك</a></li><li><a href='/p/washer-not-spinning/'>غسالة مش بتعصر — الأسباب مرتبة، والاختبار اللي تعمله بنفسك</a></li><li><a href='/p/oven-not-heating/'>الفرن مش بيسخن — الأسباب مرتبة، والفحص اللي تعمله بنفسك</a></li><li><a href='/p/fridge-leaking-water/'>ثلاجة بتنقط مية — الأسباب مرتبة، والاختبار اللي يحدد السبب في ٥ دقايق</a></li><li><a href='/p/dryer-not-drying/'>مجفف مش بينشف — الأسباب مرتبة، والاختبار اللي يقولك فين العطل</a></li><li><a href='/p/microwave-sparking/'>ميكروويف بيشرز — الأسباب، وامتى تقفله خالص وامتى ينفع تكمّل</a></li><li><a href='/p/washer-not-starting/'>غسالة مش بتشتغل خالص — الأسباب مرتبة، وأول حاجة تبص عليها</a></li><li><a href='/p/dishwasher-not-draining/'>غسالة أطباق مش بتصرف المية — الأسباب مرتبة من الفلتر للخرطوم للمضخة</a></li><li><a href='/p/water-heater-leaking/'>سخان مية بينقط — الأسباب السبعة مرتبة، وامتى الخزان نفسه هو المشكلة</a></li><li><a href='/p/freezer-not-freezing/'>فريزر مش بيجمد — الأسباب مرتبة، وامتى المشكلة في الجهاز مش في الاستخدام</a></li><li><a href='/p/washer-vibrating/'>غسالة بتكركر وبتتحرك من مكانها — الأسباب مرتبة، وأول حاجة تبص عليها</a></li><li><a href='/p/fridge-noise/'>ثلاجة بتعمل صوت — الصوت العادي والعطل، واحد واحد</a></li><li><a href='/p/heater-not-heating/'>دفاية كهربائية مش بتسخن — الأسباب مرتبة قبل ما تشتري جديدة</a></li><li><a href='/p/dishwasher-leaking/'>غسالة أطباق بتسرب مية — الأسباب مرتبة حسب مكان التسريب</a></li><li><a href='/p/freezer-frost/'>جليد في الفريزر — إمتى يكون طبيعي وإمتى يكون عطل</a></li><li><a href='/p/fridge-sides-hot/'>ثلاجة جوانبها سخنة — طبيعي ولا عطل؟ الفرق في رقمين</a></li><li><a href='/p/water-heater-slow/'>سخان بيسخن ببطء — ليه المية السخنة مش كفاية، وإيه اللي تعمله</a></li><li><a href='/p/washer-not-heating/'>الغسالة مش بتسخن المية — الغسيل بيطلع بارد، إيه السبب؟</a></li><li><a href='/p/dishwasher-not-drying/'>غسالة الأطباق بتطلع الأطباق مبلولة — الأسباب والترتيب الصح</a></li><li><a href='/p/gas-water-heater-not-igniting/'>سخان الغاز مش بيولّع — الترتيب الآمن للفحص</a></li><li><a href='/p/washer-stops-mid-cycle/'>الغسالة بتقف في نص الغسيل — الأسباب والترتيب</a></li><li><a href='/p/washer-smell/'>الغسالة بتطلع ريحة — منين بتيجي وإزاي تخلص منها</a></li><li><a href='/p/dishwasher-smell/'>غسالة الأطباق بتطلع ريحة — السبب والتنضيف الصح</a></li><li><a href='/p/washer-long-cycle/'>الغسالة بتاخد وقت طويل — الأسباب الحقيقية والترتيب</a></li><li><a href='/p/oven-temperature-wrong/'>الفرن مش بيسخن كويس أو الحرارة مش مظبوطة — الترتيب الصح</a></li><li><a href='/p/ac-noise/'>التكييف بيعمل صوت — إيه الطبيعي وإيه اللي محتاج تصرف</a></li><li><a href='/p/water-cooler-not-cooling/'>مبرد المياه مش بيبرّد — الأسباب مرتبة، والاختبار اللي تعمله بنفسك</a></li><li><a href='/p/water-cooler-leaking/'>مبرد المياه بينقط أو بيسرّب — من فين المية، وكل خطوة تفحصها</a></li></ul><!--sym-home-end--></main>
-<div id="adTop" class="adslot" data-ad="top" hidden></div>
-<div id="sheet" class="sheet hidden" role="dialog" aria-modal="true">
-  <div class="sheet-inner">
-    <button id="closeSheet" class="close" aria-label="close">✕</button>
-    <div id="sheetBody"></div>
+<section class="hero">
+  <div class="in">
+    <h1>اكتب كود العطل، نطلعلك معناه وسببه وإصلاحه</h1>
+    <p class="sub">أكواد أعطال الأجهزة المنزلية بمصدرها — من دليل الشركة المصنّعة أو صفحتها الرسمية.</p>
+    <form class="search" action="/" method="get" role="search">
+      <input name="q" placeholder="اكتب الكود أو العطل…" aria-label="اكتب كود العطل">
+      <button type="submit">ابحث</button>
+    </form>
+    <p class="hint">مش عارف الكود؟ <a href="#devices">اختار الجهاز</a></p>
   </div>
-</div>
-<!--internal-links-boost--><div style="margin:22px 0 0;padding:12px 14px;background:#f6f9f7;border-radius:10px;line-height:2"><b>صفحات تهمك</b><br><a href="/t/electrical/">electrical</a> · <a href="/t/garden/">garden</a> · <a href="/t/plumbing/">plumbing</a></div><!--internal-links-boost-s--><div style="margin:22px 0 0;padding:12px 14px;background:#f6f9f7;border-radius:10px;line-height:2"><b>أعطال الأجهزة بالاسم (سبع صفحات)</b><br><a href="/s/washing-machine/">غسالات الملابس</a> · <a href="/s/refrigerator/">الثلاجات</a> · <a href="/s/dishwasher/">غسالات الأطباق</a> · <a href="/s/air-conditioner/">التكييفات</a> · <a href="/s/oven/">الأفران</a> · <a href="/s/microwave/">الميكروويف</a> · <a href="/s/dryer/">المجففات</a></div><!--internal-links-boost-orphans--><div style="margin:22px 0 0;padding:12px 14px;background:#f6f9f7;border-radius:10px;line-height:2"><b>صفحات تهمك</b><br></div><footer class="foot"><div id="footContact" class="footc"></div><p id="footNote"></p></footer>
-<script src="/net.js?v=202612212050" defer></script><script src="app.js?v=3ed286f89b"></script>
-<script>
-/* comments are not part of the first paint: pull them in once the page is up */
-window.addEventListener('load',function(){setTimeout(function(){import('./comments.js').then(function(m){window.__mountComments=m.mountComments;}).catch(function(){});},700);});
-</script>
-<footer id="legalFoot" style="margin:24px auto 0;padding:16px 16px 30px;max-width:820px;font-size:12.5px;color:#5a6b7b;text-align:center;line-height:2"><a href="/best/2027/" style="color:inherit;margin:0 7px;font-weight:600">أفضل الأجهزة 2027</a>·<a href="/contact.html" style="color:inherit;margin:0 7px">اتصل بنا</a>·<a href="/terms.html" style="color:inherit;margin:0 7px">شروط الاستخدام</a>·<a href="/about.html" style="color:inherit;margin:0 7px">من نحن</a>·<a href="/privacy.html" style="color:inherit;margin:0 7px">سياسة الخصوصية</a>·<a href="/cookie.html" style="color:inherit;margin:0 7px">الكوكيز</a>·<a href="/app/" style="color:inherit;margin:0 7px;font-weight:600">تطبيق أندرويد</a></footer><div id="pwaBar" style="display:none;position:fixed;inset-inline:10px;bottom:10px;z-index:9999;background:#0d3b66;color:#fff;border-radius:14px;padding:12px 14px;box-shadow:0 6px 24px rgba(0,0,0,.28);font:15px/1.6 system-ui,'Noto Naskh Arabic',sans-serif">
-  <div style="display:flex;gap:10px;align-items:center">
-    <img src="/icons/icon-192.png" alt="" width="38" height="38" style="border-radius:9px;flex:0 0 auto">
-    <div style="flex:1">
-      <b style="font-size:15px">ثبّت تطبيق خبير البيت</b>
-      <div id="pwaHint" style="font-size:13px;opacity:.9">يفتح ملء الشاشة.</div>
+</section>
+
+<main>
+  <h2 id="devices">اختار الجهاز</h2>
+  <div class="devices">
+    <a href="/c/">غسالة ملابس<span>1,310 كود</span></a>
+    <a href="/c/">غسالة أطباق<span>683 كود</span></a>
+    <a href="/c/">ثلاجة<span>685 كود</span></a>
+    <a href="/c/">تكييف<span>1,072 كود</span></a>
+    <a href="/c/">فرن<span>398 كود</span></a>
+    <a href="/c/">ميكروويف<span>160 كود</span></a>
+    <a href="/c/">مجفف ملابس<span>474 كود</span></a>
+    <a href="/c/">سخان مياه<span>89 كود</span></a>
+  </div>
+
+  <h2>أكواد الناس بتدوّر عليها</h2>
+  <div class="codes">
+    <a href="/c/lg/washing-machine/oe/">LG OE — المية مش بتصرّف</a>
+    <a href="/c/bosch/washing-machine/e19/">Bosch E19 — وقت التسخين</a>
+    <a href="/c/samsung/washing-machine/4c/">Samsung 4C — المية مش داخلة</a>
+    <a href="/c/beko/refrigerator/e1/">Beko E1 — الثلاجة مش بتبرّد</a>
+    <a href="/c/whirlpool/dryer/e2/">Whirlpool E2 — المجفف</a>
+    <a href="/c/electrolux/washing-machine/e20/">Electrolux E20 — تصريف</a>
+    <a href="/c/gree/air-conditioner/e5/">Gree E5 — التكييف</a>
+    <a href="/c/midea/air-conditioner/e3/">Midea E3 — التكييف</a>
+  </div>
+
+  <div class="blocks">
+    <div class="block">
+      <b>قارن بين الأجهزة قبل ما تشتري</b>
+      <p>مواصفات وأسعار وأعطال معروفة لكل موديل، جنب بعض في صفحة واحدة.</p>
+      <a href="/best/2027/">افتح المقارنة</a>
     </div>
-    <button id="pwaGo" style="background:#fff;color:#0d3b66;border:0;border-radius:9px;padding:9px 14px;font-weight:700;font-size:14px">تثبيت</button>
-    <button id="pwaX" aria-label="إغلاق" style="background:transparent;border:0;color:#fff;font-size:20px;line-height:1;padding:4px 2px">×</button>
+    <div class="block">
+      <b>محتاج فني؟ وسّطناك بفني</b>
+      <p>سجّل العطل، وفني في محافظتك يوصلك — من غير ما رقم حد يتعرض للعامة.</p>
+      <a href="/fix/join/">سجّل طلب</a>
+    </div>
   </div>
-</div>
+
+  <div class="about">
+    <p>خبير البيت مرجع عربي لأكواد أعطال الأجهزة المنزلية: لكل كود صفحة فيها معناه، السبب المحتمل، خطوات الإصلاح، ومصدره.</p>
+    <p>المصدر: دليل الشركة المصنّعة أو صفحتها الرسمية — ومكتوب على كل صفحة.</p>
+    <p class="count">5,040 كود · 99 ماركة</p>
+  </div>
+</main>
+
+<footer>خبير البيت — أكواد أعطال الأجهزة المنزلية</footer>
 <script>
-(function(){
-  var bar=document.getElementById('pwaBar'),go=document.getElementById('pwaGo'),hint=document.getElementById('pwaHint'),x=document.getElementById('pwaX');
-  if(!bar) return;
-  var standalone = (window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches) || navigator.standalone===true;
-  if(/[?&]nopwa=1/.test(location.search)) standalone = true;
-  if(standalone || localStorage.getItem('pwaHide')==='1') return;
-  var ua=navigator.userAgent||'';
-  var isIOS=/iPad|iPhone|iPod/.test(ua) || (navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
-  var isSafariIOS=isIOS && /Safari/.test(ua) && !/CriOS|FxiOS|EdgiOS/.test(ua);
-  var deferred=null;
-  window.addEventListener('beforeinstallprompt',function(e){ e.preventDefault(); deferred=e; show('تثبيت'); });
-  window.addEventListener('appinstalled',function(){ bar.style.display='none'; localStorage.setItem('pwaHide','1'); });
-  function show(label){ go.textContent=label||'تثبيت'; bar.style.display='block'; }
-  if(isSafariIOS){ hint.textContent='من زر المشاركة ⬆️ في سفاري، اختار «إضافة إلى الشاشة الرئيسية».'; show('تمام'); }
-  else if(/Android/i.test(ua)){ setTimeout(function(){ if(!deferred) show('تثبيت'); },1200); }
-  else { setTimeout(function(){ if(!deferred) return; },1500); }
-  go.addEventListener('click',function(){
-    if(deferred){ deferred.prompt(); deferred.userChoice.then(function(){ deferred=null; bar.style.display='none'; localStorage.setItem('pwaHide','1'); }); return; }
-    if(isSafariIOS){ hint.textContent='من زر المشاركة ⬆️ في سفاري، اختار «إضافة إلى الشاشة الرئيسية».'; }
-    else { hint.textContent='من قائمة المتصفح (⋮) اختار «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».'; }
-  });
-  x.addEventListener('click',function(){ bar.style.display='none'; localStorage.setItem('pwaHide','1'); });
-})();
+  let last=0;
+  const hdr=document.getElementById('hdr');
+  addEventListener('scroll',()=>{
+    const y=scrollY;
+    hdr.classList.toggle('hide', y>last && y>120);
+    last=y;
+  },{passive:true});
 </script>
-<script src="/protect.js?v=42c99e9833" defer></script><p class="meta" id="trust-count">٥٠٤٠ كود في ٩٩ ماركة، ٢٨١١ منهم موثّق بوثيقة الشركة. <span style="display:block;font-size:12px;color:#5b6b7b">كود = صف منشور (ماركة + جهاز + كود). الكود الواحد عند نفس الماركة على جهازين = صفين. الرقم من data/meta.json.</span></p><p class='langs' id='langline-home' style='font-size:.9rem;color:#5a6b7b;margin:18px 0 0'>الموقع باللغات التانية: <a href='/en/' hreflang='en'>English</a></p><!--vc--><script>(function(){try{var go=function(){try{var k=new Date().toISOString().slice(0,10);var b="https://abacus.jasoncameron.dev/hit/khabeeralbeit.com/";var ua=navigator.userAgent||"";var bot=/bot|crawl|spider|slurp|bingpreview|headless|lighthouse|python|curl|wget|facebookexternalhit|embedly|preview|monitor/i.test(ua);var p=function(x){var i=new Image();i.src=b+x+"?t="+Date.now();};p("total");p("d"+k);if(!bot){p("human");p("h"+k);}}catch(e){}};if(window.requestIdleCallback){requestIdleCallback(go,{timeout:4000});}else{addEventListener("load",function(){setTimeout(go,1200);});}}catch(e){}})();</script><script id="kbRoute">(function(){var d=document.documentElement;function s(){var r=(location.hash||"").replace(/^#\/?/,"");d.classList.toggle("kb-routed",!!r&&r!=="home");}s();addEventListener("hashchange",s);try{new MutationObserver(s).observe(document.body,{childList:true,subtree:false});}catch(e){}})();</script><p style="margin:18px 0;font-size:14px"><a href="/about-ahmed/" style="color:#0F5132">عن أحمد علي — مؤسس خبير البيت</a></p><!--brand-entity--><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "مين خبير البيت؟", "acceptedAnswer": {"@type": "Answer", "text": "خبير البيت موقع مصري بيشرح أكواد أعطال الأجهزة المنزلية من كتالوجات الشركات المصنعة، وصاحبه قناة «خبير الأجهزة – Ahmed Ali DIY» على يوتيوب و«خبير البيت – Ahmed Ali DIY» على يوتيوب وإنستجرام وتيك توك."}}]}</script><section style="margin:22px 0"><h2>مين خبير البيت؟</h2><p>خبير البيت موقع مصري بيشرح أكواد أعطال الأجهزة المنزلية من كتالوجات الشركات المصنعة، وصاحبه قناة «خبير الأجهزة – Ahmed Ali DIY» على يوتيوب و«خبير البيت – Ahmed Ali DIY» على يوتيوب وإنستجرام وتيك توك.</p></section><!--/brand-entity--></body>
+<script src="/net.js?v=202612212050" defer></script>
+<script src="app.js?v=3ed286f89b"></script>
+<script src="/protect.js?v=42c99e9833" defer></script>
+</body>
 </html>
