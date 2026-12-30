@@ -11982,35 +11982,6 @@
   },
   {
    "b": "ASKO",
-   "a": "مجفف",
-   "c": "E1.1",
-   "m": "عطل في ثرمستور قياس الحرارة.",
-   "k": "حساس حرارة. الكتالوج مجمّع الأكواد التلاتة ومش بيفرّق بينهم.",
-   "f": "دوّن الكود واتصل بمركز الصيانة.",
-   "l": "٣ — مصدر واحد غير مؤكد",
-   "s": "الوثيقة المذكورة مش فيها الكود ده — المصدر الأصلي: ASKO TD86 T5HXL Tumble Dryer Instructions for Use, Failure display",
-   "u": "https://assets.ajmadison.com/ajmadison/itemdocs/ASKO_T5HXL_Electric-Dryer_Users-Manual.pdf",
-   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. دوّن الكود واتصل بمركز الصيانة.",
-   "br": [
-    {
-     "c": "E1.2",
-     "m": "عطل في ثرمستور قياس الحرارة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/asko/dryer/e1-2/"
-    },
-    {
-     "c": "E1.3",
-     "m": "عطل في ثرمستور قياس الحرارة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/asko/dryer/e1-3/"
-    }
-   ],
-   "lv": 3,
-   "code_kind": "code",
-   "visible": true
-  },
-  {
-   "b": "ASKO",
    "a": "مجفف ملابس",
    "c": "E0",
    "m": "عطل في وحدة التحكم.",
@@ -105860,896 +105831,6 @@
   },
   {
    "b": "Electrolux",
-   "a": "مجفف",
-   "c": "E5E",
-   "m": "خطأ اتصال بين بوردة الإنفرتر والبوردة الرئيسية.",
-   "k": "توصيلات بايظة بين البوردة الرئيسية والإنفرتر، أو بوردة إنفرتر تالفة، أو البوردة الرئيسية تالفة.",
-   "f": "افحص الضفيرة بين البوردة الرئيسية والإنفرتر، ولو سليمة استبدل بوردة الإنفرتر، وبعدها البوردة الرئيسية.",
-   "s": "Electrolux dryer service manual 599 76 86-51 Rev. 01 — 599 76 86-51",
-   "u": "https://support.electrolux.co.uk/support-articles/article/tumble-dryer-displays-error-message-e50",
-   "l": "١ — وثيقة الشركة المصنعة",
-   "lv": "1",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "E5E",
-   "appliance_canonical": "مجفف ملابس",
-   "code_aliases": [],
-   "merged_from": [
-    1684
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "Electrolux dryer service manual 599 76 86-51 Rev. 01 — 599 76 86-51",
-     "u": "https://support.electrolux.co.uk/support-articles/article/tumble-dryer-displays-error-message-e50",
-     "u2": "",
-     "l": "١ — وثيقة الشركة المصنعة",
-     "lv": "1"
-    }
-   ],
-   "ba": "إلكترولوكس",
-   "src_kind": "service_document",
-   "aud": 1,
-   "pas": "fetch",
-   "br": [
-    {
-     "c": "E57",
-     "m": "الإنفرتر بيسحب تيار أكتر من ١٥ أمبير.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/e57/"
-    },
-    {
-     "c": "E58",
-     "m": "الإنفرتر بيسحب تيار أكتر من ٤.٥ أمبير.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/e58/"
-    },
-    {
-     "c": "E59",
-     "m": "مفيش إشارة من مولد السرعة (التاكو) لمدة ٣ ثواني.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/e59/"
-    },
-    {
-     "c": "E5A",
-     "m": "حرارة مشتت تبريد الإنفرتر عالية أكتر من ٨٨ درجة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/e5a/"
-    },
-    {
-     "c": "E5B",
-     "m": "جهد الإنفرتر واطي.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/e5b/"
-    },
-    {
-     "c": "E5C",
-     "m": "جهد الكهربا الداخل عالي أكتر من ٤٣٠ فولت.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/e5c/"
-    },
-    {
-     "c": "E5d",
-     "m": "خطأ في نقل البيانات بين الإنفرتر والبوردة الرئيسية.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/e5d/"
-    },
-    {
-     "c": "E5F",
-     "m": "بوردة الإنفرتر مش قادرة تشغل الموتور.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/e5f/"
-    },
-    {
-     "c": "E5H",
-     "m": "جهد الكهربا الداخل أقل من ١٧٥ فولت.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/e5h/"
-    },
-    {
-     "c": "E51",
-     "m": "قصر في ترياك قدرة الموتور.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/e51/"
-    },
-    {
-     "c": "E52",
-     "m": "قاطع حماية الموتور فصل.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/e52/"
-    },
-    {
-     "c": "E53",
-     "m": "دايرة الإحساس بترياك الموتور فيها عطل.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/e53/"
-    },
-    {
-     "c": "E54",
-     "m": "الموتور وقف.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/e54/"
-    },
-    {
-     "c": "E55",
-     "m": "إنذار أمان في بوردة الإنفرتر.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/e55/"
-    },
-    {
-     "c": "E50",
-     "m": "حمل زائد على الأسطوانة أو مشكلة في نظام الموتور",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/e50/"
-    }
-   ],
-   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
-  },
-  {
-   "b": "Electrolux",
-   "a": "مجفف",
-   "c": "Ex97",
-   "m": "برنامج ناقص في CTF.",
-   "k": "ملف البرامج.",
-   "f": "أعد البرمجة.",
-   "s": "Electrolux/AEG condensation tumble dryer service manual 599 74 12-74 Rev.01, alarms table",
-   "u": "https://tds.electrolux.com/others/599/741/274EN.PDF",
-   "l": "١ — وثيقة الشركة المصنعة",
-   "lv": "1",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "EX97",
-   "appliance_canonical": "مجفف ملابس",
-   "code_aliases": [],
-   "merged_from": [
-    1743
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "Electrolux/AEG condensation tumble dryer service manual 599 74 12-74 Rev.01, alarms table",
-     "u": "https://tds.electrolux.com/others/599/741/274EN.PDF",
-     "u2": "",
-     "l": "١ — وثيقة الشركة المصنعة",
-     "lv": "1"
-    }
-   ],
-   "ba": "إلكترولوكس",
-   "src_kind": "service_document",
-   "aud": 1,
-   "pas": "fetch",
-   "br": [
-    {
-     "c": "Ex21",
-     "m": "طرمبة ملء مية التكثيف: إنذار الطرمبة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex21/"
-    },
-    {
-     "c": "Ex22",
-     "m": "إنذار كشف طرمبة ملء مية التكثيف.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex22/"
-    },
-    {
-     "c": "Ex31",
-     "m": "تردد حساس التوصيلية عالي أكتر من اللازم.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex31/"
-    },
-    {
-     "c": "Ex32",
-     "m": "تردد حساس التوصيلية واطي أكتر من اللازم.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex32/"
-    },
-    {
-     "c": "Ex45",
-     "m": "إنذار الإحساس بقفل الباب.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex45/"
-    },
-    {
-     "c": "Ex51",
-     "m": "قصر في الترياك اللي بيغذي موتور الدورة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex51/"
-    },
-    {
-     "c": "Ex52",
-     "m": "الكات أوت الحراري للموتور اشتغل.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex52/"
-    },
-    {
-     "c": "Ex53",
-     "m": "دايرة إحساس الترياك بتاع الموتور بايظة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex53/"
-    },
-    {
-     "c": "Ex54",
-     "m": "الموتور مقفول.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex54/"
-    },
-    {
-     "c": "Ex55",
-     "m": "إنذار أمان في بوردة الإنفرتر.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex55/"
-    },
-    {
-     "c": "Ex56",
-     "m": "فيشة موتور FCV مش موصولة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex56/"
-    },
-    {
-     "c": "Ex61",
-     "m": "عطل هاردوير في الكومبريسور.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex61/"
-    },
-    {
-     "c": "Ex62",
-     "m": "قصر في الكومبريسور.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex62/"
-    },
-    {
-     "c": "Ex63",
-     "m": "إنذار الكومبريسور.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex63/"
-    },
-    {
-     "c": "Ex64",
-     "m": "دايرة إحساس الكومبريسور بايظة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex64/"
-    },
-    {
-     "c": "Ex65",
-     "m": "إنذار أمان في الـVSC.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex65/"
-    },
-    {
-     "c": "Ex66",
-     "m": "فيشة موتور VSC مش موصولة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex66/"
-    },
-    {
-     "c": "Ex67",
-     "m": "قصر تيار في الـVSC.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex67/"
-    },
-    {
-     "c": "Ex68",
-     "m": "تيار زيادة في الـVSC.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex68/"
-    },
-    {
-     "c": "Ex69",
-     "m": "موتور VSC مش متابع الأمر.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex69/"
-    },
-    {
-     "c": "Ex6A",
-     "m": "بوردة VSC سخنت زيادة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6a/"
-    },
-    {
-     "c": "Ex6B",
-     "m": "جهد VSC واطي.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6b/"
-    },
-    {
-     "c": "Ex6C",
-     "m": "جهد VSC عالي.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6c/"
-    },
-    {
-     "c": "Ex6D",
-     "m": "عطل VSC (المستند بيقول مفيش إجراء).",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6d/"
-    },
-    {
-     "c": "Ex6E",
-     "m": "رسالة غير معروفة من VSC.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6e/"
-    },
-    {
-     "c": "Ex6F",
-     "m": "عطل VSC.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6f/"
-    },
-    {
-     "c": "Ex92",
-     "m": "بروتوكول بوردة واجهة المستخدم مش متوافق.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex92/"
-    },
-    {
-     "c": "Ex93",
-     "m": "خطأ checksum في ملف الإعدادات (MCF).",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex93/"
-    },
-    {
-     "c": "Ex94",
-     "m": "خطأ checksum في ملف الإعدادات (CCF).",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex94/"
-    },
-    {
-     "c": "Ex98",
-     "m": "بروتوكول بوردة الإنفرتر مش متوافق.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex98/"
-    },
-    {
-     "c": "Ex9C",
-     "m": "خطأ checksum في واجهة المستخدم.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex9c/"
-    },
-    {
-     "c": "Ex9E",
-     "m": "زرار أو أكتر من أزرار اللمس في الواجهة مش شغال.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex9e/"
-    },
-    {
-     "c": "Ex58",
-     "m": "كود Ex58: الإنفرتر بيسحب تيار عالي (أكتر من ٤.٥ أمبير)",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex58/"
-    },
-    {
-     "c": "Ex59",
-     "m": "كود Ex59: مفيش إشارة من مولد السرعة",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex59/"
-    },
-    {
-     "c": "Ex5A",
-     "m": "كود Ex5A: سخونة زيادة على مشتت الإنفرتر",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex5a/"
-    },
-    {
-     "c": "Ex5B",
-     "m": "كود Ex5B: جهد تغذية بوردة FCV واطي",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex5b/"
-    }
-   ],
-   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
-  },
-  {
-   "b": "Electrolux",
-   "a": "مجفف",
-   "c": "Ex9C",
-   "m": "خطأ checksum في واجهة المستخدم.",
-   "k": "بوردة الواجهة.",
-   "f": "راجع البوردة.",
-   "s": "Electrolux/AEG condensation tumble dryer service manual 599 74 12-74 Rev.01, alarms table",
-   "u": "https://tds.electrolux.com/others/599/741/274EN.PDF",
-   "l": "١ — وثيقة الشركة المصنعة",
-   "lv": "1",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "EX9C",
-   "appliance_canonical": "مجفف ملابس",
-   "code_aliases": [],
-   "merged_from": [
-    1745
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "Electrolux/AEG condensation tumble dryer service manual 599 74 12-74 Rev.01, alarms table",
-     "u": "https://tds.electrolux.com/others/599/741/274EN.PDF",
-     "u2": "",
-     "l": "١ — وثيقة الشركة المصنعة",
-     "lv": "1"
-    }
-   ],
-   "ba": "إلكترولوكس",
-   "src_kind": "service_document",
-   "aud": 1,
-   "pas": "fetch",
-   "br": [
-    {
-     "c": "Ex21",
-     "m": "طرمبة ملء مية التكثيف: إنذار الطرمبة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex21/"
-    },
-    {
-     "c": "Ex22",
-     "m": "إنذار كشف طرمبة ملء مية التكثيف.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex22/"
-    },
-    {
-     "c": "Ex31",
-     "m": "تردد حساس التوصيلية عالي أكتر من اللازم.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex31/"
-    },
-    {
-     "c": "Ex32",
-     "m": "تردد حساس التوصيلية واطي أكتر من اللازم.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex32/"
-    },
-    {
-     "c": "Ex45",
-     "m": "إنذار الإحساس بقفل الباب.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex45/"
-    },
-    {
-     "c": "Ex51",
-     "m": "قصر في الترياك اللي بيغذي موتور الدورة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex51/"
-    },
-    {
-     "c": "Ex52",
-     "m": "الكات أوت الحراري للموتور اشتغل.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex52/"
-    },
-    {
-     "c": "Ex53",
-     "m": "دايرة إحساس الترياك بتاع الموتور بايظة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex53/"
-    },
-    {
-     "c": "Ex54",
-     "m": "الموتور مقفول.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex54/"
-    },
-    {
-     "c": "Ex55",
-     "m": "إنذار أمان في بوردة الإنفرتر.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex55/"
-    },
-    {
-     "c": "Ex56",
-     "m": "فيشة موتور FCV مش موصولة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex56/"
-    },
-    {
-     "c": "Ex61",
-     "m": "عطل هاردوير في الكومبريسور.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex61/"
-    },
-    {
-     "c": "Ex62",
-     "m": "قصر في الكومبريسور.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex62/"
-    },
-    {
-     "c": "Ex63",
-     "m": "إنذار الكومبريسور.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex63/"
-    },
-    {
-     "c": "Ex64",
-     "m": "دايرة إحساس الكومبريسور بايظة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex64/"
-    },
-    {
-     "c": "Ex65",
-     "m": "إنذار أمان في الـVSC.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex65/"
-    },
-    {
-     "c": "Ex66",
-     "m": "فيشة موتور VSC مش موصولة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex66/"
-    },
-    {
-     "c": "Ex67",
-     "m": "قصر تيار في الـVSC.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex67/"
-    },
-    {
-     "c": "Ex68",
-     "m": "تيار زيادة في الـVSC.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex68/"
-    },
-    {
-     "c": "Ex69",
-     "m": "موتور VSC مش متابع الأمر.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex69/"
-    },
-    {
-     "c": "Ex6A",
-     "m": "بوردة VSC سخنت زيادة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6a/"
-    },
-    {
-     "c": "Ex6B",
-     "m": "جهد VSC واطي.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6b/"
-    },
-    {
-     "c": "Ex6C",
-     "m": "جهد VSC عالي.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6c/"
-    },
-    {
-     "c": "Ex6D",
-     "m": "عطل VSC (المستند بيقول مفيش إجراء).",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6d/"
-    },
-    {
-     "c": "Ex6E",
-     "m": "رسالة غير معروفة من VSC.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6e/"
-    },
-    {
-     "c": "Ex6F",
-     "m": "عطل VSC.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6f/"
-    },
-    {
-     "c": "Ex92",
-     "m": "بروتوكول بوردة واجهة المستخدم مش متوافق.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex92/"
-    },
-    {
-     "c": "Ex93",
-     "m": "خطأ checksum في ملف الإعدادات (MCF).",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex93/"
-    },
-    {
-     "c": "Ex94",
-     "m": "خطأ checksum في ملف الإعدادات (CCF).",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex94/"
-    },
-    {
-     "c": "Ex97",
-     "m": "برنامج ناقص في CTF.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex97/"
-    },
-    {
-     "c": "Ex98",
-     "m": "بروتوكول بوردة الإنفرتر مش متوافق.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex98/"
-    },
-    {
-     "c": "Ex9E",
-     "m": "زرار أو أكتر من أزرار اللمس في الواجهة مش شغال.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex9e/"
-    },
-    {
-     "c": "Ex58",
-     "m": "كود Ex58: الإنفرتر بيسحب تيار عالي (أكتر من ٤.٥ أمبير)",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex58/"
-    },
-    {
-     "c": "Ex59",
-     "m": "كود Ex59: مفيش إشارة من مولد السرعة",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex59/"
-    },
-    {
-     "c": "Ex5A",
-     "m": "كود Ex5A: سخونة زيادة على مشتت الإنفرتر",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex5a/"
-    },
-    {
-     "c": "Ex5B",
-     "m": "كود Ex5B: جهد تغذية بوردة FCV واطي",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex5b/"
-    }
-   ],
-   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
-  },
-  {
-   "b": "Electrolux",
-   "a": "مجفف",
-   "c": "Ex9E",
-   "m": "زرار أو أكتر من أزرار اللمس في الواجهة مش شغال.",
-   "k": "بوردة الواجهة.",
-   "f": "افحص الواجهة.",
-   "s": "Electrolux/AEG condensation tumble dryer service manual 599 74 12-74 Rev.01, alarms table",
-   "u": "https://tds.electrolux.com/others/599/741/274EN.PDF",
-   "l": "١ — وثيقة الشركة المصنعة",
-   "lv": "1",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "EX9E",
-   "appliance_canonical": "مجفف ملابس",
-   "code_aliases": [],
-   "merged_from": [
-    1746
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "Electrolux/AEG condensation tumble dryer service manual 599 74 12-74 Rev.01, alarms table",
-     "u": "https://tds.electrolux.com/others/599/741/274EN.PDF",
-     "u2": "",
-     "l": "١ — وثيقة الشركة المصنعة",
-     "lv": "1"
-    }
-   ],
-   "ba": "إلكترولوكس",
-   "src_kind": "service_document",
-   "aud": 1,
-   "pas": "fetch",
-   "br": [
-    {
-     "c": "Ex21",
-     "m": "طرمبة ملء مية التكثيف: إنذار الطرمبة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex21/"
-    },
-    {
-     "c": "Ex22",
-     "m": "إنذار كشف طرمبة ملء مية التكثيف.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex22/"
-    },
-    {
-     "c": "Ex31",
-     "m": "تردد حساس التوصيلية عالي أكتر من اللازم.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex31/"
-    },
-    {
-     "c": "Ex32",
-     "m": "تردد حساس التوصيلية واطي أكتر من اللازم.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex32/"
-    },
-    {
-     "c": "Ex45",
-     "m": "إنذار الإحساس بقفل الباب.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex45/"
-    },
-    {
-     "c": "Ex51",
-     "m": "قصر في الترياك اللي بيغذي موتور الدورة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex51/"
-    },
-    {
-     "c": "Ex52",
-     "m": "الكات أوت الحراري للموتور اشتغل.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex52/"
-    },
-    {
-     "c": "Ex53",
-     "m": "دايرة إحساس الترياك بتاع الموتور بايظة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex53/"
-    },
-    {
-     "c": "Ex54",
-     "m": "الموتور مقفول.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex54/"
-    },
-    {
-     "c": "Ex55",
-     "m": "إنذار أمان في بوردة الإنفرتر.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex55/"
-    },
-    {
-     "c": "Ex56",
-     "m": "فيشة موتور FCV مش موصولة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex56/"
-    },
-    {
-     "c": "Ex61",
-     "m": "عطل هاردوير في الكومبريسور.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex61/"
-    },
-    {
-     "c": "Ex62",
-     "m": "قصر في الكومبريسور.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex62/"
-    },
-    {
-     "c": "Ex63",
-     "m": "إنذار الكومبريسور.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex63/"
-    },
-    {
-     "c": "Ex64",
-     "m": "دايرة إحساس الكومبريسور بايظة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex64/"
-    },
-    {
-     "c": "Ex65",
-     "m": "إنذار أمان في الـVSC.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex65/"
-    },
-    {
-     "c": "Ex66",
-     "m": "فيشة موتور VSC مش موصولة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex66/"
-    },
-    {
-     "c": "Ex67",
-     "m": "قصر تيار في الـVSC.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex67/"
-    },
-    {
-     "c": "Ex68",
-     "m": "تيار زيادة في الـVSC.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex68/"
-    },
-    {
-     "c": "Ex69",
-     "m": "موتور VSC مش متابع الأمر.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex69/"
-    },
-    {
-     "c": "Ex6A",
-     "m": "بوردة VSC سخنت زيادة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6a/"
-    },
-    {
-     "c": "Ex6B",
-     "m": "جهد VSC واطي.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6b/"
-    },
-    {
-     "c": "Ex6C",
-     "m": "جهد VSC عالي.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6c/"
-    },
-    {
-     "c": "Ex6D",
-     "m": "عطل VSC (المستند بيقول مفيش إجراء).",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6d/"
-    },
-    {
-     "c": "Ex6E",
-     "m": "رسالة غير معروفة من VSC.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6e/"
-    },
-    {
-     "c": "Ex6F",
-     "m": "عطل VSC.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6f/"
-    },
-    {
-     "c": "Ex92",
-     "m": "بروتوكول بوردة واجهة المستخدم مش متوافق.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex92/"
-    },
-    {
-     "c": "Ex93",
-     "m": "خطأ checksum في ملف الإعدادات (MCF).",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex93/"
-    },
-    {
-     "c": "Ex94",
-     "m": "خطأ checksum في ملف الإعدادات (CCF).",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex94/"
-    },
-    {
-     "c": "Ex97",
-     "m": "برنامج ناقص في CTF.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex97/"
-    },
-    {
-     "c": "Ex98",
-     "m": "بروتوكول بوردة الإنفرتر مش متوافق.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex98/"
-    },
-    {
-     "c": "Ex9C",
-     "m": "خطأ checksum في واجهة المستخدم.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex9c/"
-    },
-    {
-     "c": "Ex58",
-     "m": "كود Ex58: الإنفرتر بيسحب تيار عالي (أكتر من ٤.٥ أمبير)",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex58/"
-    },
-    {
-     "c": "Ex59",
-     "m": "كود Ex59: مفيش إشارة من مولد السرعة",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex59/"
-    },
-    {
-     "c": "Ex5A",
-     "m": "كود Ex5A: سخونة زيادة على مشتت الإنفرتر",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex5a/"
-    },
-    {
-     "c": "Ex5B",
-     "m": "كود Ex5B: جهد تغذية بوردة FCV واطي",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex5b/"
-    }
-   ],
-   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
-  },
-  {
-   "b": "Electrolux",
    "a": "مجفف ملابس",
    "c": "B2",
    "m": "مشكلة في تغذية الكهربا الواصلة للجهاز",
@@ -107696,6 +106777,134 @@
    "src_kind": "official_support_page",
    "aud": 1,
    "pas": "fetch"
+  },
+  {
+   "b": "Electrolux",
+   "a": "مجفف ملابس",
+   "c": "E5E",
+   "m": "خطأ اتصال بين بوردة الإنفرتر والبوردة الرئيسية.",
+   "k": "توصيلات بايظة بين البوردة الرئيسية والإنفرتر، أو بوردة إنفرتر تالفة، أو البوردة الرئيسية تالفة.",
+   "f": "افحص الضفيرة بين البوردة الرئيسية والإنفرتر، ولو سليمة استبدل بوردة الإنفرتر، وبعدها البوردة الرئيسية.",
+   "s": "Electrolux dryer service manual 599 76 86-51 Rev. 01 — 599 76 86-51",
+   "u": "https://support.electrolux.co.uk/support-articles/article/tumble-dryer-displays-error-message-e50",
+   "l": "١ — وثيقة الشركة المصنعة",
+   "lv": "1",
+   "code_kind": "code",
+   "visible": true,
+   "code_canonical": "E5E",
+   "appliance_canonical": "مجفف ملابس",
+   "code_aliases": [],
+   "merged_from": [
+    1684
+   ],
+   "status": "single",
+   "record_type": "code",
+   "sources": [
+    {
+     "s": "Electrolux dryer service manual 599 76 86-51 Rev. 01 — 599 76 86-51",
+     "u": "https://support.electrolux.co.uk/support-articles/article/tumble-dryer-displays-error-message-e50",
+     "u2": "",
+     "l": "١ — وثيقة الشركة المصنعة",
+     "lv": "1"
+    }
+   ],
+   "ba": "إلكترولوكس",
+   "src_kind": "service_document",
+   "aud": 1,
+   "pas": "fetch",
+   "br": [
+    {
+     "c": "E57",
+     "m": "الإنفرتر بيسحب تيار أكتر من ١٥ أمبير.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/e57/"
+    },
+    {
+     "c": "E58",
+     "m": "الإنفرتر بيسحب تيار أكتر من ٤.٥ أمبير.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/e58/"
+    },
+    {
+     "c": "E59",
+     "m": "مفيش إشارة من مولد السرعة (التاكو) لمدة ٣ ثواني.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/e59/"
+    },
+    {
+     "c": "E5A",
+     "m": "حرارة مشتت تبريد الإنفرتر عالية أكتر من ٨٨ درجة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/e5a/"
+    },
+    {
+     "c": "E5B",
+     "m": "جهد الإنفرتر واطي.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/e5b/"
+    },
+    {
+     "c": "E5C",
+     "m": "جهد الكهربا الداخل عالي أكتر من ٤٣٠ فولت.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/e5c/"
+    },
+    {
+     "c": "E5d",
+     "m": "خطأ في نقل البيانات بين الإنفرتر والبوردة الرئيسية.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/e5d/"
+    },
+    {
+     "c": "E5F",
+     "m": "بوردة الإنفرتر مش قادرة تشغل الموتور.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/e5f/"
+    },
+    {
+     "c": "E5H",
+     "m": "جهد الكهربا الداخل أقل من ١٧٥ فولت.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/e5h/"
+    },
+    {
+     "c": "E51",
+     "m": "قصر في ترياك قدرة الموتور.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/e51/"
+    },
+    {
+     "c": "E52",
+     "m": "قاطع حماية الموتور فصل.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/e52/"
+    },
+    {
+     "c": "E53",
+     "m": "دايرة الإحساس بترياك الموتور فيها عطل.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/e53/"
+    },
+    {
+     "c": "E54",
+     "m": "الموتور وقف.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/e54/"
+    },
+    {
+     "c": "E55",
+     "m": "إنذار أمان في بوردة الإنفرتر.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/e55/"
+    },
+    {
+     "c": "E50",
+     "m": "حمل زائد على الأسطوانة أو مشكلة في نظام الموتور",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/e50/"
+    }
+   ],
+   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
   },
   {
    "b": "Electrolux",
@@ -110454,6 +109663,260 @@
   {
    "b": "Electrolux",
    "a": "مجفف ملابس",
+   "c": "Ex97",
+   "m": "برنامج ناقص في CTF.",
+   "k": "ملف البرامج.",
+   "f": "أعد البرمجة.",
+   "s": "Electrolux/AEG condensation tumble dryer service manual 599 74 12-74 Rev.01, alarms table",
+   "u": "https://tds.electrolux.com/others/599/741/274EN.PDF",
+   "l": "١ — وثيقة الشركة المصنعة",
+   "lv": "1",
+   "code_kind": "code",
+   "visible": true,
+   "code_canonical": "EX97",
+   "appliance_canonical": "مجفف ملابس",
+   "code_aliases": [],
+   "merged_from": [
+    1743
+   ],
+   "status": "single",
+   "record_type": "code",
+   "sources": [
+    {
+     "s": "Electrolux/AEG condensation tumble dryer service manual 599 74 12-74 Rev.01, alarms table",
+     "u": "https://tds.electrolux.com/others/599/741/274EN.PDF",
+     "u2": "",
+     "l": "١ — وثيقة الشركة المصنعة",
+     "lv": "1"
+    }
+   ],
+   "ba": "إلكترولوكس",
+   "src_kind": "service_document",
+   "aud": 1,
+   "pas": "fetch",
+   "br": [
+    {
+     "c": "Ex21",
+     "m": "طرمبة ملء مية التكثيف: إنذار الطرمبة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex21/"
+    },
+    {
+     "c": "Ex22",
+     "m": "إنذار كشف طرمبة ملء مية التكثيف.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex22/"
+    },
+    {
+     "c": "Ex31",
+     "m": "تردد حساس التوصيلية عالي أكتر من اللازم.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex31/"
+    },
+    {
+     "c": "Ex32",
+     "m": "تردد حساس التوصيلية واطي أكتر من اللازم.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex32/"
+    },
+    {
+     "c": "Ex45",
+     "m": "إنذار الإحساس بقفل الباب.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex45/"
+    },
+    {
+     "c": "Ex51",
+     "m": "قصر في الترياك اللي بيغذي موتور الدورة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex51/"
+    },
+    {
+     "c": "Ex52",
+     "m": "الكات أوت الحراري للموتور اشتغل.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex52/"
+    },
+    {
+     "c": "Ex53",
+     "m": "دايرة إحساس الترياك بتاع الموتور بايظة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex53/"
+    },
+    {
+     "c": "Ex54",
+     "m": "الموتور مقفول.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex54/"
+    },
+    {
+     "c": "Ex55",
+     "m": "إنذار أمان في بوردة الإنفرتر.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex55/"
+    },
+    {
+     "c": "Ex56",
+     "m": "فيشة موتور FCV مش موصولة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex56/"
+    },
+    {
+     "c": "Ex61",
+     "m": "عطل هاردوير في الكومبريسور.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex61/"
+    },
+    {
+     "c": "Ex62",
+     "m": "قصر في الكومبريسور.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex62/"
+    },
+    {
+     "c": "Ex63",
+     "m": "إنذار الكومبريسور.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex63/"
+    },
+    {
+     "c": "Ex64",
+     "m": "دايرة إحساس الكومبريسور بايظة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex64/"
+    },
+    {
+     "c": "Ex65",
+     "m": "إنذار أمان في الـVSC.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex65/"
+    },
+    {
+     "c": "Ex66",
+     "m": "فيشة موتور VSC مش موصولة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex66/"
+    },
+    {
+     "c": "Ex67",
+     "m": "قصر تيار في الـVSC.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex67/"
+    },
+    {
+     "c": "Ex68",
+     "m": "تيار زيادة في الـVSC.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex68/"
+    },
+    {
+     "c": "Ex69",
+     "m": "موتور VSC مش متابع الأمر.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex69/"
+    },
+    {
+     "c": "Ex6A",
+     "m": "بوردة VSC سخنت زيادة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6a/"
+    },
+    {
+     "c": "Ex6B",
+     "m": "جهد VSC واطي.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6b/"
+    },
+    {
+     "c": "Ex6C",
+     "m": "جهد VSC عالي.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6c/"
+    },
+    {
+     "c": "Ex6D",
+     "m": "عطل VSC (المستند بيقول مفيش إجراء).",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6d/"
+    },
+    {
+     "c": "Ex6E",
+     "m": "رسالة غير معروفة من VSC.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6e/"
+    },
+    {
+     "c": "Ex6F",
+     "m": "عطل VSC.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6f/"
+    },
+    {
+     "c": "Ex92",
+     "m": "بروتوكول بوردة واجهة المستخدم مش متوافق.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex92/"
+    },
+    {
+     "c": "Ex93",
+     "m": "خطأ checksum في ملف الإعدادات (MCF).",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex93/"
+    },
+    {
+     "c": "Ex94",
+     "m": "خطأ checksum في ملف الإعدادات (CCF).",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex94/"
+    },
+    {
+     "c": "Ex98",
+     "m": "بروتوكول بوردة الإنفرتر مش متوافق.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex98/"
+    },
+    {
+     "c": "Ex9C",
+     "m": "خطأ checksum في واجهة المستخدم.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex9c/"
+    },
+    {
+     "c": "Ex9E",
+     "m": "زرار أو أكتر من أزرار اللمس في الواجهة مش شغال.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex9e/"
+    },
+    {
+     "c": "Ex58",
+     "m": "كود Ex58: الإنفرتر بيسحب تيار عالي (أكتر من ٤.٥ أمبير)",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex58/"
+    },
+    {
+     "c": "Ex59",
+     "m": "كود Ex59: مفيش إشارة من مولد السرعة",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex59/"
+    },
+    {
+     "c": "Ex5A",
+     "m": "كود Ex5A: سخونة زيادة على مشتت الإنفرتر",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex5a/"
+    },
+    {
+     "c": "Ex5B",
+     "m": "كود Ex5B: جهد تغذية بوردة FCV واطي",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex5b/"
+    }
+   ],
+   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
+  },
+  {
+   "b": "Electrolux",
+   "a": "مجفف ملابس",
    "c": "Ex98",
    "m": "بروتوكول بوردة الإنفرتر مش متوافق.",
    "k": "بوردة الإنفرتر.",
@@ -110494,6 +109957,514 @@
    "j": "فني",
    "aud": 1,
    "pas": "fetch"
+  },
+  {
+   "b": "Electrolux",
+   "a": "مجفف ملابس",
+   "c": "Ex9C",
+   "m": "خطأ checksum في واجهة المستخدم.",
+   "k": "بوردة الواجهة.",
+   "f": "راجع البوردة.",
+   "s": "Electrolux/AEG condensation tumble dryer service manual 599 74 12-74 Rev.01, alarms table",
+   "u": "https://tds.electrolux.com/others/599/741/274EN.PDF",
+   "l": "١ — وثيقة الشركة المصنعة",
+   "lv": "1",
+   "code_kind": "code",
+   "visible": true,
+   "code_canonical": "EX9C",
+   "appliance_canonical": "مجفف ملابس",
+   "code_aliases": [],
+   "merged_from": [
+    1745
+   ],
+   "status": "single",
+   "record_type": "code",
+   "sources": [
+    {
+     "s": "Electrolux/AEG condensation tumble dryer service manual 599 74 12-74 Rev.01, alarms table",
+     "u": "https://tds.electrolux.com/others/599/741/274EN.PDF",
+     "u2": "",
+     "l": "١ — وثيقة الشركة المصنعة",
+     "lv": "1"
+    }
+   ],
+   "ba": "إلكترولوكس",
+   "src_kind": "service_document",
+   "aud": 1,
+   "pas": "fetch",
+   "br": [
+    {
+     "c": "Ex21",
+     "m": "طرمبة ملء مية التكثيف: إنذار الطرمبة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex21/"
+    },
+    {
+     "c": "Ex22",
+     "m": "إنذار كشف طرمبة ملء مية التكثيف.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex22/"
+    },
+    {
+     "c": "Ex31",
+     "m": "تردد حساس التوصيلية عالي أكتر من اللازم.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex31/"
+    },
+    {
+     "c": "Ex32",
+     "m": "تردد حساس التوصيلية واطي أكتر من اللازم.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex32/"
+    },
+    {
+     "c": "Ex45",
+     "m": "إنذار الإحساس بقفل الباب.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex45/"
+    },
+    {
+     "c": "Ex51",
+     "m": "قصر في الترياك اللي بيغذي موتور الدورة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex51/"
+    },
+    {
+     "c": "Ex52",
+     "m": "الكات أوت الحراري للموتور اشتغل.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex52/"
+    },
+    {
+     "c": "Ex53",
+     "m": "دايرة إحساس الترياك بتاع الموتور بايظة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex53/"
+    },
+    {
+     "c": "Ex54",
+     "m": "الموتور مقفول.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex54/"
+    },
+    {
+     "c": "Ex55",
+     "m": "إنذار أمان في بوردة الإنفرتر.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex55/"
+    },
+    {
+     "c": "Ex56",
+     "m": "فيشة موتور FCV مش موصولة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex56/"
+    },
+    {
+     "c": "Ex61",
+     "m": "عطل هاردوير في الكومبريسور.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex61/"
+    },
+    {
+     "c": "Ex62",
+     "m": "قصر في الكومبريسور.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex62/"
+    },
+    {
+     "c": "Ex63",
+     "m": "إنذار الكومبريسور.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex63/"
+    },
+    {
+     "c": "Ex64",
+     "m": "دايرة إحساس الكومبريسور بايظة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex64/"
+    },
+    {
+     "c": "Ex65",
+     "m": "إنذار أمان في الـVSC.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex65/"
+    },
+    {
+     "c": "Ex66",
+     "m": "فيشة موتور VSC مش موصولة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex66/"
+    },
+    {
+     "c": "Ex67",
+     "m": "قصر تيار في الـVSC.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex67/"
+    },
+    {
+     "c": "Ex68",
+     "m": "تيار زيادة في الـVSC.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex68/"
+    },
+    {
+     "c": "Ex69",
+     "m": "موتور VSC مش متابع الأمر.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex69/"
+    },
+    {
+     "c": "Ex6A",
+     "m": "بوردة VSC سخنت زيادة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6a/"
+    },
+    {
+     "c": "Ex6B",
+     "m": "جهد VSC واطي.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6b/"
+    },
+    {
+     "c": "Ex6C",
+     "m": "جهد VSC عالي.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6c/"
+    },
+    {
+     "c": "Ex6D",
+     "m": "عطل VSC (المستند بيقول مفيش إجراء).",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6d/"
+    },
+    {
+     "c": "Ex6E",
+     "m": "رسالة غير معروفة من VSC.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6e/"
+    },
+    {
+     "c": "Ex6F",
+     "m": "عطل VSC.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6f/"
+    },
+    {
+     "c": "Ex92",
+     "m": "بروتوكول بوردة واجهة المستخدم مش متوافق.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex92/"
+    },
+    {
+     "c": "Ex93",
+     "m": "خطأ checksum في ملف الإعدادات (MCF).",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex93/"
+    },
+    {
+     "c": "Ex94",
+     "m": "خطأ checksum في ملف الإعدادات (CCF).",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex94/"
+    },
+    {
+     "c": "Ex97",
+     "m": "برنامج ناقص في CTF.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex97/"
+    },
+    {
+     "c": "Ex98",
+     "m": "بروتوكول بوردة الإنفرتر مش متوافق.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex98/"
+    },
+    {
+     "c": "Ex9E",
+     "m": "زرار أو أكتر من أزرار اللمس في الواجهة مش شغال.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex9e/"
+    },
+    {
+     "c": "Ex58",
+     "m": "كود Ex58: الإنفرتر بيسحب تيار عالي (أكتر من ٤.٥ أمبير)",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex58/"
+    },
+    {
+     "c": "Ex59",
+     "m": "كود Ex59: مفيش إشارة من مولد السرعة",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex59/"
+    },
+    {
+     "c": "Ex5A",
+     "m": "كود Ex5A: سخونة زيادة على مشتت الإنفرتر",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex5a/"
+    },
+    {
+     "c": "Ex5B",
+     "m": "كود Ex5B: جهد تغذية بوردة FCV واطي",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex5b/"
+    }
+   ],
+   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
+  },
+  {
+   "b": "Electrolux",
+   "a": "مجفف ملابس",
+   "c": "Ex9E",
+   "m": "زرار أو أكتر من أزرار اللمس في الواجهة مش شغال.",
+   "k": "بوردة الواجهة.",
+   "f": "افحص الواجهة.",
+   "s": "Electrolux/AEG condensation tumble dryer service manual 599 74 12-74 Rev.01, alarms table",
+   "u": "https://tds.electrolux.com/others/599/741/274EN.PDF",
+   "l": "١ — وثيقة الشركة المصنعة",
+   "lv": "1",
+   "code_kind": "code",
+   "visible": true,
+   "code_canonical": "EX9E",
+   "appliance_canonical": "مجفف ملابس",
+   "code_aliases": [],
+   "merged_from": [
+    1746
+   ],
+   "status": "single",
+   "record_type": "code",
+   "sources": [
+    {
+     "s": "Electrolux/AEG condensation tumble dryer service manual 599 74 12-74 Rev.01, alarms table",
+     "u": "https://tds.electrolux.com/others/599/741/274EN.PDF",
+     "u2": "",
+     "l": "١ — وثيقة الشركة المصنعة",
+     "lv": "1"
+    }
+   ],
+   "ba": "إلكترولوكس",
+   "src_kind": "service_document",
+   "aud": 1,
+   "pas": "fetch",
+   "br": [
+    {
+     "c": "Ex21",
+     "m": "طرمبة ملء مية التكثيف: إنذار الطرمبة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex21/"
+    },
+    {
+     "c": "Ex22",
+     "m": "إنذار كشف طرمبة ملء مية التكثيف.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex22/"
+    },
+    {
+     "c": "Ex31",
+     "m": "تردد حساس التوصيلية عالي أكتر من اللازم.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex31/"
+    },
+    {
+     "c": "Ex32",
+     "m": "تردد حساس التوصيلية واطي أكتر من اللازم.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex32/"
+    },
+    {
+     "c": "Ex45",
+     "m": "إنذار الإحساس بقفل الباب.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex45/"
+    },
+    {
+     "c": "Ex51",
+     "m": "قصر في الترياك اللي بيغذي موتور الدورة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex51/"
+    },
+    {
+     "c": "Ex52",
+     "m": "الكات أوت الحراري للموتور اشتغل.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex52/"
+    },
+    {
+     "c": "Ex53",
+     "m": "دايرة إحساس الترياك بتاع الموتور بايظة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex53/"
+    },
+    {
+     "c": "Ex54",
+     "m": "الموتور مقفول.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex54/"
+    },
+    {
+     "c": "Ex55",
+     "m": "إنذار أمان في بوردة الإنفرتر.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex55/"
+    },
+    {
+     "c": "Ex56",
+     "m": "فيشة موتور FCV مش موصولة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex56/"
+    },
+    {
+     "c": "Ex61",
+     "m": "عطل هاردوير في الكومبريسور.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex61/"
+    },
+    {
+     "c": "Ex62",
+     "m": "قصر في الكومبريسور.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex62/"
+    },
+    {
+     "c": "Ex63",
+     "m": "إنذار الكومبريسور.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex63/"
+    },
+    {
+     "c": "Ex64",
+     "m": "دايرة إحساس الكومبريسور بايظة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex64/"
+    },
+    {
+     "c": "Ex65",
+     "m": "إنذار أمان في الـVSC.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex65/"
+    },
+    {
+     "c": "Ex66",
+     "m": "فيشة موتور VSC مش موصولة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex66/"
+    },
+    {
+     "c": "Ex67",
+     "m": "قصر تيار في الـVSC.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex67/"
+    },
+    {
+     "c": "Ex68",
+     "m": "تيار زيادة في الـVSC.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex68/"
+    },
+    {
+     "c": "Ex69",
+     "m": "موتور VSC مش متابع الأمر.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex69/"
+    },
+    {
+     "c": "Ex6A",
+     "m": "بوردة VSC سخنت زيادة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6a/"
+    },
+    {
+     "c": "Ex6B",
+     "m": "جهد VSC واطي.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6b/"
+    },
+    {
+     "c": "Ex6C",
+     "m": "جهد VSC عالي.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6c/"
+    },
+    {
+     "c": "Ex6D",
+     "m": "عطل VSC (المستند بيقول مفيش إجراء).",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6d/"
+    },
+    {
+     "c": "Ex6E",
+     "m": "رسالة غير معروفة من VSC.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6e/"
+    },
+    {
+     "c": "Ex6F",
+     "m": "عطل VSC.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex6f/"
+    },
+    {
+     "c": "Ex92",
+     "m": "بروتوكول بوردة واجهة المستخدم مش متوافق.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex92/"
+    },
+    {
+     "c": "Ex93",
+     "m": "خطأ checksum في ملف الإعدادات (MCF).",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex93/"
+    },
+    {
+     "c": "Ex94",
+     "m": "خطأ checksum في ملف الإعدادات (CCF).",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex94/"
+    },
+    {
+     "c": "Ex97",
+     "m": "برنامج ناقص في CTF.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex97/"
+    },
+    {
+     "c": "Ex98",
+     "m": "بروتوكول بوردة الإنفرتر مش متوافق.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex98/"
+    },
+    {
+     "c": "Ex9C",
+     "m": "خطأ checksum في واجهة المستخدم.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex9c/"
+    },
+    {
+     "c": "Ex58",
+     "m": "كود Ex58: الإنفرتر بيسحب تيار عالي (أكتر من ٤.٥ أمبير)",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex58/"
+    },
+    {
+     "c": "Ex59",
+     "m": "كود Ex59: مفيش إشارة من مولد السرعة",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex59/"
+    },
+    {
+     "c": "Ex5A",
+     "m": "كود Ex5A: سخونة زيادة على مشتت الإنفرتر",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex5a/"
+    },
+    {
+     "c": "Ex5B",
+     "m": "كود Ex5B: جهد تغذية بوردة FCV واطي",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex5b/"
+    }
+   ],
+   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
   },
   {
    "b": "Electrolux",
@@ -133701,41 +133672,6 @@
   },
   {
    "b": "GE Appliances",
-   "a": "مجفف",
-   "c": "E7",
-   "m": "مشكلة في توصيل كهربا الجهاز.",
-   "k": "توصيلات تغذية المجفف.",
-   "f": "راجع توصيلات التغذية.",
-   "s": "مصدر طرف تالت (مش مستند من الشركة) — المصدر الأصلي: GE Appliances 31-9209: GE HA Dryer With Mist",
-   "u": "https://www.applianceaid.com/pdfdryerse/31-9209GE-HA-Dryer-With-Mist.pdf",
-   "l": "٣ — مصدر واحد غير مؤكد",
-   "lv": "3",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "E7",
-   "appliance_canonical": "مجفف ملابس",
-   "code_aliases": [],
-   "merged_from": [
-    2292
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "مصدر طرف تالت (مش مستند من الشركة) — المصدر الأصلي: GE Appliances 31-9209: GE HA Dryer With Mist",
-     "u": "https://www.applianceaid.com/pdfdryerse/31-9209GE-HA-Dryer-With-Mist.pdf",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    }
-   ],
-   "src_kind": "third_party",
-   "aud": 1,
-   "pas": "fetch",
-   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
-  },
-  {
-   "b": "GE Appliances",
    "a": "مجفف ملابس",
    "c": "001",
    "m": "ثرمستور الدخول تالف",
@@ -134333,6 +134269,41 @@
    "x": "GFDS350 / GFDS355 / GFDN240 / GFDN245",
    "aud": 1,
    "pas": "fetch"
+  },
+  {
+   "b": "GE Appliances",
+   "a": "مجفف ملابس",
+   "c": "E7",
+   "m": "مشكلة في توصيل كهربا الجهاز.",
+   "k": "توصيلات تغذية المجفف.",
+   "f": "راجع توصيلات التغذية.",
+   "s": "مصدر طرف تالت (مش مستند من الشركة) — المصدر الأصلي: GE Appliances 31-9209: GE HA Dryer With Mist",
+   "u": "https://www.applianceaid.com/pdfdryerse/31-9209GE-HA-Dryer-With-Mist.pdf",
+   "l": "٣ — مصدر واحد غير مؤكد",
+   "lv": "3",
+   "code_kind": "code",
+   "visible": true,
+   "code_canonical": "E7",
+   "appliance_canonical": "مجفف ملابس",
+   "code_aliases": [],
+   "merged_from": [
+    2292
+   ],
+   "status": "single",
+   "record_type": "code",
+   "sources": [
+    {
+     "s": "مصدر طرف تالت (مش مستند من الشركة) — المصدر الأصلي: GE Appliances 31-9209: GE HA Dryer With Mist",
+     "u": "https://www.applianceaid.com/pdfdryerse/31-9209GE-HA-Dryer-With-Mist.pdf",
+     "u2": "",
+     "l": "٣ — مصدر واحد غير مؤكد",
+     "lv": "3"
+    }
+   ],
+   "src_kind": "third_party",
+   "aud": 1,
+   "pas": "fetch",
+   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
   },
   {
    "b": "GE Appliances",
@@ -142220,118 +142191,6 @@
    "u": "https://www.haier.com.au/support/articles/Haier-Quad-Door-Refrigerator-Fault-Codes-ka0Jw000000PKBdIAO/",
    "own": "افصل الكهربا والمية قبل أي حاجة. الكود ده محتاج فني — متحاولش تفتح الجهاز بنفسك.",
    "lv": "1",
-   "code_kind": "code",
-   "visible": true
-  },
-  {
-   "b": "Haier",
-   "a": "دراير",
-   "c": "F2",
-   "m": "عطل في الطلمبة أو مفتاح مستوى المياه.",
-   "k": "خزان المياه مليان أو مفتاح المستوى.",
-   "f": "فضّي خزان المياه الأول، ولو الكود فضل ظاهر اطلب صيانة.",
-   "s": "Haier NZ support article: Haier Heat Pump Dryer Fault Codes",
-   "u": "https://www.haier.co.nz/support/articles/Haier-Heat-Pump-Dryer-Fault-Codes-ka0Jw000000PLpFIAW/",
-   "level": "2 - الفنيين",
-   "src_kind": "third_party",
-   "lv": "1",
-   "l": "غير متحقق — محتاج فحص",
-   "code_kind": "code",
-   "visible": true
-  },
-  {
-   "b": "Haier",
-   "a": "دراير",
-   "c": "F4",
-   "m": "تسخين غير طبيعي: مفيش ارتفاع في الحرارة.",
-   "k": "دايرة التسخين أو الحساس.",
-   "f": "اطلب صيانة.",
-   "s": "Haier NZ support article: Haier Heat Pump Dryer Fault Codes",
-   "u": "https://www.haier.co.nz/support/articles/Haier-Heat-Pump-Dryer-Fault-Codes-ka0Jw000000PLpFIAW/",
-   "level": "2 - الفنيين",
-   "src_kind": "third_party",
-   "lv": "1",
-   "l": "غير متحقق — محتاج فحص",
-   "code_kind": "code",
-   "visible": true
-  },
-  {
-   "b": "Haier",
-   "a": "دراير",
-   "c": "F7",
-   "m": "عطل في الموتور.",
-   "k": "الموتور أو دايرته.",
-   "f": "اطلب صيانة.",
-   "s": "Haier NZ support article: Haier Heat Pump Dryer Fault Codes",
-   "u": "https://www.haier.co.nz/support/articles/Haier-Heat-Pump-Dryer-Fault-Codes-ka0Jw000000PLpFIAW/",
-   "level": "2 - الفنيين",
-   "src_kind": "third_party",
-   "lv": "1",
-   "l": "غير متحقق — محتاج فحص",
-   "code_kind": "code",
-   "visible": true
-  },
-  {
-   "b": "Haier",
-   "a": "دراير",
-   "c": "FCU",
-   "m": "عطل اتصال.",
-   "k": "الضفيرة بين البوردات.",
-   "f": "اطلب صيانة.",
-   "s": "Haier NZ support article: Haier Heat Pump Dryer Fault Codes",
-   "u": "https://www.haier.co.nz/support/articles/Haier-Heat-Pump-Dryer-Fault-Codes-ka0Jw000000PLpFIAW/",
-   "level": "2 - الفنيين",
-   "src_kind": "third_party",
-   "lv": "1",
-   "l": "غير متحقق — محتاج فحص",
-   "code_kind": "code",
-   "visible": true
-  },
-  {
-   "b": "Haier",
-   "a": "دراير",
-   "c": "FE",
-   "m": "عطل في تردد المروحة.",
-   "k": "المروحة أو دايرتها.",
-   "f": "اطلب صيانة.",
-   "s": "Haier NZ support article: Haier Heat Pump Dryer Fault Codes",
-   "u": "https://www.haier.co.nz/support/articles/Haier-Heat-Pump-Dryer-Fault-Codes-ka0Jw000000PLpFIAW/",
-   "level": "2 - الفنيين",
-   "src_kind": "third_party",
-   "lv": "1",
-   "l": "غير متحقق — محتاج فحص",
-   "code_kind": "code",
-   "visible": true
-  },
-  {
-   "b": "Haier",
-   "a": "دراير",
-   "c": "FF",
-   "m": "عطل في الكومبروسور.",
-   "k": "الكومبروسور أو دايرته.",
-   "f": "اطلب صيانة.",
-   "s": "Haier NZ support article: Haier Heat Pump Dryer Fault Codes",
-   "u": "https://www.haier.co.nz/support/articles/Haier-Heat-Pump-Dryer-Fault-Codes-ka0Jw000000PLpFIAW/",
-   "level": "2 - الفنيين",
-   "src_kind": "third_party",
-   "lv": "1",
-   "l": "غير متحقق — محتاج فحص",
-   "code_kind": "code",
-   "visible": true
-  },
-  {
-   "b": "Haier",
-   "a": "دراير",
-   "c": "FH",
-   "m": "هاير نفسها بتحط للكود ده معنيين في نفس الجدول: عطل في حساس العكارة (Turbidity) وفي سطر تاني عطل في الإعدادات (Configuration).",
-   "k": "حساس العكارة أو إعدادات البوردة.",
-   "f": "اطلب صيانة، واتأكد من هاير أي المعنيين بيخص موديلك.",
-   "s": "Haier NZ support article: Haier Heat Pump Dryer Fault Codes",
-   "u": "https://www.haier.co.nz/support/articles/Haier-Heat-Pump-Dryer-Fault-Codes-ka0Jw000000PLpFIAW/",
-   "level": "2 - الفنيين",
-   "src_kind": "third_party",
-   "lv": "1",
-   "l": "غير متحقق — محتاج فحص",
    "code_kind": "code",
    "visible": true
   },
@@ -186572,22 +186431,6 @@
   },
   {
    "b": "LG",
-   "a": "مجفف",
-   "c": "E05",
-   "m": "مشكلة في تغذية المية لدورة البخار",
-   "k": "الحنفية مقفولة أو متجمدة؛ خرطوم الدخول مسدود؛ فلتر الدخول مسدود؛ صمام الدخول تالف",
-   "f": "افتح الحنفية افحص خرطوم الدخول نضّف فلتر الدخول لو رجع، كلّم الفني",
-   "l": "غير متحقق — محتاج فحص",
-   "s": "LG US — قائمة أكواد أعطال المجفف (المصدر إنجليزي)",
-   "u": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
-   "own": "افصل الكهربا والمية قبل أي حاجة. الكود ده محتاج فني — متحاولش تفتح الجهاز بنفسك.",
-   "ba": "إل جي",
-   "lv": "1",
-   "code_kind": "code",
-   "visible": true
-  },
-  {
-   "b": "LG",
    "a": "مجفف ملابس",
    "c": "AE",
    "m": "مشكلة في الكمبروسور (مصدر التسخين في المجفف الحراري)",
@@ -186972,6 +186815,22 @@
     }
    ],
    "sa": "افصل فيش المجفف من الكهربا قبل أي حاجة، ونضّف فلتر الوبر قبل كل دورة، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول."
+  },
+  {
+   "b": "LG",
+   "a": "مجفف ملابس",
+   "c": "E05",
+   "m": "مشكلة في تغذية المية لدورة البخار",
+   "k": "الحنفية مقفولة أو متجمدة؛ خرطوم الدخول مسدود؛ فلتر الدخول مسدود؛ صمام الدخول تالف",
+   "f": "افتح الحنفية افحص خرطوم الدخول نضّف فلتر الدخول لو رجع، كلّم الفني",
+   "l": "غير متحقق — محتاج فحص",
+   "s": "LG US — قائمة أكواد أعطال المجفف (المصدر إنجليزي)",
+   "u": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+   "own": "افصل الكهربا والمية قبل أي حاجة. الكود ده محتاج فني — متحاولش تفتح الجهاز بنفسك.",
+   "ba": "إل جي",
+   "lv": "1",
+   "code_kind": "code",
+   "visible": true
   },
   {
    "b": "LG",
@@ -294242,39 +294101,16 @@
    "b": "Whirlpool",
    "a": "غسالة ملابس",
    "c": "F20",
-   "m": "مشكلة في إمداد المياه: الصنبور مقفول، خرطوم المدخل مكسور، فلتر صمام المدخل مسدود، الضغط أقل من ١٠ psi، أو جهاز منع فيضان قافل المياه",
-   "k": "صنابير المياه السخنة أو الباردة مش مفتوحة للآخر، أو فلتر مدخل المياه مسدود، أو خرطوم دخول المياه متعقّد أو مكسور.",
-   "f": "اتأكد إن الساخن والبارد مفتوحين ومتوصلين، وافحص الخراطيم إنها مش مكسورة، ونضّف فلتر صمام المدخل، واستخدم منظف HE. لإزالة الكود اضغط Pause/Cancel مرتين، ولو ما اتمسحش افصل الكهربا ٥ دقايق وشغّل الدورة تاني",
-   "s": "Whirlpool Product Help — What is an F20 or FH Error Code on a Front Load Washer",
-   "u": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/What_is_an_F20_or_FH_Error_Code_on_a_Front_Load_Washer",
-   "level": "1 - وثيقة معتمدة",
-   "src_kind": "official_support_page",
-   "code_aliases": [
-    "FH"
-   ],
+   "m": "مفيش مية أو ضغطها واطي (تحميل أمام — كل غسالات ويرلبول الأمامية (Front Load Washer) - صفحة دعم رسمية",
+   "k": "صنابير السخن والبارد مش مفتوحة للآخر، أو فلتر صمام المدخل مسدود، أو خراطيم المدخل متعقّدة، أو ضغط المياه أقل من 10 psi، أو جهاز منع الفيضان قافل المياه.",
+   "f": "افتح الصنبورين للآخر، ونضّف فلتر صمام المدخل، وافرد الخراطيم. لمسح الكود اضغط Pause/Cancel مرتين؛ لو ما اتمسحش افصل الكهربا 5 دقايق ورجّعها وشغّل الدورة تاني.",
+   "s": "Whirlpool Product Help - F20 - Front Load Washer: «F20 indicates a water inlet problem-no water or insufficient water supply»",
+   "u": "",
+   "l": "١ — وثيقة الشركة المصنعة",
    "lv": "1",
-   "l": "غير متحقق — محتاج فحص",
-   "code_kind": "code",
-   "visible": true
-  },
-  {
-   "b": "Whirlpool",
-   "a": "غسالة ملابس",
-   "c": "F20",
-   "m": "مشكلة في دخول المياه: مفيش مية أو المية واصلة ضعيفة.",
-   "k": "صنابير المياه السخنة أو الباردة مش مفتوحة للآخر، أو فلتر مدخل المياه مسدود، أو خرطوم دخول المياه متعقّد أو مكسور.",
-   "f": "اتأكد إن صنبور السخن وصنبور البارد مفتوحين للآخر. بص على الفلتر عند مدخل الخرطوم — لو مسدود نضّفه. اتأكد إن الخرطوم مش متعقّد ولا مضغوط وراه. بعدين افصل الغسالة من الكهربا 5 دقايق ورجّعها تشتغل من جديد.",
-   "s": "Whirlpool Product Help — F20 (Front Load Washer)",
-   "u": "https://producthelp.whirlpool.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F20_-_Front_Load_Washer",
-   "level": "1 - وثيقة معتمدة",
-   "src_kind": "official_support_page",
-   "code_aliases": [
-    "FH"
-   ],
-   "lv": "1",
-   "l": "غير متحقق — محتاج فحص",
-   "code_kind": "code",
-   "visible": true
+   "model_scope": "كل غسالات ويرلبول الأمامية (Front Load Washer) - صفحة دعم رسمية",
+   "models": "كل غسالات ويرلبول الأمامية (Front Load Washer) - صفحة دعم رسمية",
+   "code_kind": "code"
   },
   {
    "b": "Whirlpool",
@@ -298068,1381 +297904,6 @@
   },
   {
    "b": "Whirlpool",
-   "a": "مجفف",
-   "c": "F03",
-   "m": "عطل في حساس الرطوبة.",
-   "k": "عطل داخلي أو قراية حساس غلط في دايرة التحكم.",
-   "f": "إعادة الضبط: شغّل الفرن، واضغط POWER مستمر لحد ما «3-2-1» وبعدها «rES» تظهر في الشاشة. شغّل دورة. لو المشكلة فضلت: افصل الكهربا، افحص توصيلات ACU والضفيرة، واعمل Test #5 (صفحة 18).",
-   "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
-   "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
-   "l": "١ — وثيقة الشركة المصنعة",
-   "lv": "1",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "F3",
-   "appliance_canonical": "مجفف ملابس",
-   "code_aliases": [],
-   "merged_from": [
-    5907
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
-     "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
-     "u2": "",
-     "l": "١ — وثيقة الشركة المصنعة",
-     "lv": "1"
-    }
-   ],
-   "ba": "ويرلبول",
-   "src_kind": "service_document",
-   "aud": 1,
-   "pas": "fetch",
-   "br": [
-    {
-     "c": "F01",
-     "m": "عطل في الريليه الرئيسي.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f01/"
-    },
-    {
-     "c": "F02",
-     "m": "ذاكرة EEPROM بايظة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f02/"
-    },
-    {
-     "c": "F04",
-     "m": "عطل في ريليه (K002 أو K003).",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f04/"
-    },
-    {
-     "c": "F06",
-     "m": "قراية حساس حرارة المبادل الحراري (NTC) عالية أو واطية زيادة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f06/"
-    },
-    {
-     "c": "F07",
-     "m": "الموتور مش بيلف أو سير الحلة مقطوع.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f07/"
-    }
-   ],
-   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
-  },
-  {
-   "b": "Whirlpool",
-   "a": "مجفف",
-   "c": "F04",
-   "m": "عطل في ريليه (K002 أو K003).",
-   "k": "عطل داخلي أو قراية حساس غلط في دايرة التحكم.",
-   "f": "نفس خطوات F01 بالحرف: إعادة الضبط: شغّل الفرن، واضغط POWER مستمر لحد ما «3-2-1» وبعدها «rES» تظهر في الشاشة. بعدها Tests #1 و#2 و#3 (صفحات 12–14)، ولو فشلوا استبدل ACU.",
-   "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
-   "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
-   "l": "١ — وثيقة الشركة المصنعة",
-   "lv": "1",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "F4",
-   "appliance_canonical": "مجفف ملابس",
-   "code_aliases": [],
-   "merged_from": [
-    5908
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
-     "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
-     "u2": "",
-     "l": "١ — وثيقة الشركة المصنعة",
-     "lv": "1"
-    }
-   ],
-   "ba": "ويرلبول",
-   "src_kind": "service_document",
-   "aud": 1,
-   "pas": "fetch",
-   "br": [
-    {
-     "c": "F01",
-     "m": "عطل في الريليه الرئيسي.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f01/"
-    },
-    {
-     "c": "F02",
-     "m": "ذاكرة EEPROM بايظة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f02/"
-    },
-    {
-     "c": "F03",
-     "m": "عطل في حساس الرطوبة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f03/"
-    },
-    {
-     "c": "F06",
-     "m": "قراية حساس حرارة المبادل الحراري (NTC) عالية أو واطية زيادة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f06/"
-    },
-    {
-     "c": "F07",
-     "m": "الموتور مش بيلف أو سير الحلة مقطوع.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f07/"
-    }
-   ],
-   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
-  },
-  {
-   "b": "Whirlpool",
-   "a": "مجفف",
-   "c": "F06",
-   "m": "قراية حساس حرارة المبادل الحراري (NTC) عالية أو واطية زيادة.",
-   "k": "عطل داخلي أو قراية حساس غلط في دايرة التحكم.",
-   "f": "إعادة الضبط: شغّل الفرن، واضغط POWER مستمر لحد ما «3-2-1» وبعدها «rES» تظهر في الشاشة. شغّل دورة. لو المشكلة فضلت: افصل الكهربا، افحص توصيلات ACU والضفيرة، واعمل Test #4C (صفحة 18). ملاحظة المستند: مفيش غسيل جوه، وحرارة المكان بين ٥ و٣٥ درجة مئوية.",
-   "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
-   "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
-   "l": "١ — وثيقة الشركة المصنعة",
-   "lv": "1",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "F6",
-   "appliance_canonical": "مجفف ملابس",
-   "code_aliases": [],
-   "merged_from": [
-    5909
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
-     "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
-     "u2": "",
-     "l": "١ — وثيقة الشركة المصنعة",
-     "lv": "1"
-    }
-   ],
-   "ba": "ويرلبول",
-   "src_kind": "service_document",
-   "aud": 1,
-   "pas": "fetch",
-   "br": [
-    {
-     "c": "F01",
-     "m": "عطل في الريليه الرئيسي.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f01/"
-    },
-    {
-     "c": "F02",
-     "m": "ذاكرة EEPROM بايظة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f02/"
-    },
-    {
-     "c": "F03",
-     "m": "عطل في حساس الرطوبة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f03/"
-    },
-    {
-     "c": "F04",
-     "m": "عطل في ريليه (K002 أو K003).",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f04/"
-    },
-    {
-     "c": "F07",
-     "m": "الموتور مش بيلف أو سير الحلة مقطوع.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f07/"
-    }
-   ],
-   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
-  },
-  {
-   "b": "Whirlpool",
-   "a": "مجفف",
-   "c": "F07",
-   "m": "الموتور مش بيلف أو سير الحلة مقطوع.",
-   "k": "عطل داخلي أو قراية حساس غلط في دايرة التحكم.",
-   "f": "إعادة الضبط: شغّل الفرن، واضغط POWER مستمر لحد ما «3-2-1» وبعدها «rES» تظهر في الشاشة. شغّل دورة. لو المشكلة فضلت: افصل الكهربا، افحص توصيلات ACU والضفيرة، واعمل Test #3 (صفحة 14). ملاحظة: مفيش غسيل جوه.",
-   "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
-   "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
-   "l": "١ — وثيقة الشركة المصنعة",
-   "lv": "1",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "F7",
-   "appliance_canonical": "مجفف ملابس",
-   "code_aliases": [],
-   "merged_from": [
-    5910
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
-     "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
-     "u2": "",
-     "l": "١ — وثيقة الشركة المصنعة",
-     "lv": "1"
-    }
-   ],
-   "ba": "ويرلبول",
-   "src_kind": "service_document",
-   "aud": 1,
-   "pas": "fetch",
-   "br": [
-    {
-     "c": "F01",
-     "m": "عطل في الريليه الرئيسي.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f01/"
-    },
-    {
-     "c": "F02",
-     "m": "ذاكرة EEPROM بايظة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f02/"
-    },
-    {
-     "c": "F03",
-     "m": "عطل في حساس الرطوبة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f03/"
-    },
-    {
-     "c": "F04",
-     "m": "عطل في ريليه (K002 أو K003).",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f04/"
-    },
-    {
-     "c": "F06",
-     "m": "قراية حساس حرارة المبادل الحراري (NTC) عالية أو واطية زيادة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f06/"
-    }
-   ],
-   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
-  },
-  {
-   "b": "Whirlpool",
-   "a": "مجفف",
-   "c": "F10",
-   "m": "مفيش اتصال بين ACU وMCU.",
-   "k": "عطل داخلي أو قراية حساس غلط في دايرة التحكم.",
-   "f": "المستند بيقول: مشكلة MCU — نفس خطوات F07 بالحرف.",
-   "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
-   "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
-   "l": "١ — وثيقة الشركة المصنعة",
-   "lv": "1",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "F10",
-   "appliance_canonical": "مجفف ملابس",
-   "code_aliases": [],
-   "merged_from": [
-    5911
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
-     "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
-     "u2": "",
-     "l": "١ — وثيقة الشركة المصنعة",
-     "lv": "1"
-    }
-   ],
-   "ba": "ويرلبول",
-   "src_kind": "service_document",
-   "aud": 1,
-   "pas": "fetch",
-   "br": [
-    {
-     "c": "F11",
-     "m": "عطل في موتور الـMCU.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f11/"
-    },
-    {
-     "c": "F12",
-     "m": "الـMCU مش بيعمل إعادة ضبط.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f12/"
-    },
-    {
-     "c": "F14",
-     "m": "جهد الكهربا واطي.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f14/"
-    },
-    {
-     "c": "F15",
-     "m": "عطل في الـMCU: دايود التوحيد مقفول أو مفتوح.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f15/"
-    },
-    {
-     "c": "F18",
-     "m": "حرارة الـMCU عالية.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f18/"
-    },
-    {
-     "c": "F19",
-     "m": "جهد الكهربا عالي.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f19/"
-    }
-   ],
-   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
-  },
-  {
-   "b": "Whirlpool",
-   "a": "مجفف",
-   "c": "F11",
-   "m": "عطل في موتور الـMCU.",
-   "k": "عطل داخلي أو قراية حساس غلط في دايرة التحكم.",
-   "f": "نفس خطوات F07 بالحرف.",
-   "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
-   "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
-   "l": "١ — وثيقة الشركة المصنعة",
-   "lv": "1",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "F11",
-   "appliance_canonical": "مجفف ملابس",
-   "code_aliases": [],
-   "merged_from": [
-    5912
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
-     "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
-     "u2": "",
-     "l": "١ — وثيقة الشركة المصنعة",
-     "lv": "1"
-    }
-   ],
-   "ba": "ويرلبول",
-   "src_kind": "service_document",
-   "aud": 1,
-   "pas": "fetch",
-   "br": [
-    {
-     "c": "F10",
-     "m": "مفيش اتصال بين ACU وMCU.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f10/"
-    },
-    {
-     "c": "F12",
-     "m": "الـMCU مش بيعمل إعادة ضبط.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f12/"
-    },
-    {
-     "c": "F14",
-     "m": "جهد الكهربا واطي.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f14/"
-    },
-    {
-     "c": "F15",
-     "m": "عطل في الـMCU: دايود التوحيد مقفول أو مفتوح.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f15/"
-    },
-    {
-     "c": "F18",
-     "m": "حرارة الـMCU عالية.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f18/"
-    },
-    {
-     "c": "F19",
-     "m": "جهد الكهربا عالي.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f19/"
-    }
-   ],
-   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
-  },
-  {
-   "b": "Whirlpool",
-   "a": "مجفف",
-   "c": "F12",
-   "m": "الـMCU مش بيعمل إعادة ضبط.",
-   "k": "عطل داخلي أو قراية حساس غلط في دايرة التحكم.",
-   "f": "نفس خطوات F07 بالحرف.",
-   "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
-   "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
-   "l": "١ — وثيقة الشركة المصنعة",
-   "lv": "1",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "F12",
-   "appliance_canonical": "مجفف ملابس",
-   "code_aliases": [],
-   "merged_from": [
-    5913
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
-     "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
-     "u2": "",
-     "l": "١ — وثيقة الشركة المصنعة",
-     "lv": "1"
-    }
-   ],
-   "ba": "ويرلبول",
-   "src_kind": "service_document",
-   "aud": 1,
-   "pas": "fetch",
-   "br": [
-    {
-     "c": "F10",
-     "m": "مفيش اتصال بين ACU وMCU.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f10/"
-    },
-    {
-     "c": "F11",
-     "m": "عطل في موتور الـMCU.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f11/"
-    },
-    {
-     "c": "F14",
-     "m": "جهد الكهربا واطي.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f14/"
-    },
-    {
-     "c": "F15",
-     "m": "عطل في الـMCU: دايود التوحيد مقفول أو مفتوح.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f15/"
-    },
-    {
-     "c": "F18",
-     "m": "حرارة الـMCU عالية.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f18/"
-    },
-    {
-     "c": "F19",
-     "m": "جهد الكهربا عالي.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f19/"
-    }
-   ],
-   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
-  },
-  {
-   "b": "Whirlpool",
-   "a": "مجفف",
-   "c": "F14",
-   "m": "جهد الكهربا واطي.",
-   "k": "عطل داخلي أو قراية حساس غلط في دايرة التحكم.",
-   "f": "إعادة الضبط: شغّل الفرن، واضغط POWER مستمر لحد ما «3-2-1» وبعدها «rES» تظهر في الشاشة. شغّل دورة. لو المشكلة فضلت: افصل الكهربا، افحص توصيلات ACU والضفيرة، واعمل Tests #1 و#2 و#3 (صفحات 12–14).",
-   "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
-   "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
-   "l": "١ — وثيقة الشركة المصنعة",
-   "lv": "1",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "F14",
-   "appliance_canonical": "مجفف ملابس",
-   "code_aliases": [],
-   "merged_from": [
-    5914
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
-     "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
-     "u2": "",
-     "l": "١ — وثيقة الشركة المصنعة",
-     "lv": "1"
-    }
-   ],
-   "ba": "ويرلبول",
-   "src_kind": "service_document",
-   "aud": 1,
-   "pas": "fetch",
-   "br": [
-    {
-     "c": "F10",
-     "m": "مفيش اتصال بين ACU وMCU.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f10/"
-    },
-    {
-     "c": "F11",
-     "m": "عطل في موتور الـMCU.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f11/"
-    },
-    {
-     "c": "F12",
-     "m": "الـMCU مش بيعمل إعادة ضبط.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f12/"
-    },
-    {
-     "c": "F15",
-     "m": "عطل في الـMCU: دايود التوحيد مقفول أو مفتوح.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f15/"
-    },
-    {
-     "c": "F18",
-     "m": "حرارة الـMCU عالية.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f18/"
-    },
-    {
-     "c": "F19",
-     "m": "جهد الكهربا عالي.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f19/"
-    }
-   ],
-   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
-  },
-  {
-   "b": "Whirlpool",
-   "a": "مجفف",
-   "c": "F15",
-   "m": "عطل في الـMCU: دايود التوحيد مقفول أو مفتوح.",
-   "k": "عطل داخلي أو قراية حساس غلط في دايرة التحكم.",
-   "f": "نفس خطوات F07 بالحرف.",
-   "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
-   "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
-   "l": "١ — وثيقة الشركة المصنعة",
-   "lv": "1",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "F15",
-   "appliance_canonical": "مجفف ملابس",
-   "code_aliases": [],
-   "merged_from": [
-    5915
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
-     "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
-     "u2": "",
-     "l": "١ — وثيقة الشركة المصنعة",
-     "lv": "1"
-    }
-   ],
-   "ba": "ويرلبول",
-   "src_kind": "service_document",
-   "aud": 1,
-   "pas": "fetch",
-   "br": [
-    {
-     "c": "F10",
-     "m": "مفيش اتصال بين ACU وMCU.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f10/"
-    },
-    {
-     "c": "F11",
-     "m": "عطل في موتور الـMCU.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f11/"
-    },
-    {
-     "c": "F12",
-     "m": "الـMCU مش بيعمل إعادة ضبط.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f12/"
-    },
-    {
-     "c": "F14",
-     "m": "جهد الكهربا واطي.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f14/"
-    },
-    {
-     "c": "F18",
-     "m": "حرارة الـMCU عالية.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f18/"
-    },
-    {
-     "c": "F19",
-     "m": "جهد الكهربا عالي.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f19/"
-    }
-   ],
-   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
-  },
-  {
-   "b": "Whirlpool",
-   "a": "مجفف",
-   "c": "F18",
-   "m": "حرارة الـMCU عالية.",
-   "k": "عطل داخلي أو قراية حساس غلط في دايرة التحكم.",
-   "f": "نفس خطوات F07، بس استنى كام دقيقة بعد ما تفصل الكهربا لحد ما الفرن يبرد.",
-   "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
-   "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
-   "l": "١ — وثيقة الشركة المصنعة",
-   "lv": "1",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "F18",
-   "appliance_canonical": "مجفف ملابس",
-   "code_aliases": [],
-   "merged_from": [
-    5916
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
-     "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
-     "u2": "",
-     "l": "١ — وثيقة الشركة المصنعة",
-     "lv": "1"
-    }
-   ],
-   "ba": "ويرلبول",
-   "src_kind": "service_document",
-   "aud": 1,
-   "pas": "fetch",
-   "br": [
-    {
-     "c": "F10",
-     "m": "مفيش اتصال بين ACU وMCU.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f10/"
-    },
-    {
-     "c": "F11",
-     "m": "عطل في موتور الـMCU.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f11/"
-    },
-    {
-     "c": "F12",
-     "m": "الـMCU مش بيعمل إعادة ضبط.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f12/"
-    },
-    {
-     "c": "F14",
-     "m": "جهد الكهربا واطي.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f14/"
-    },
-    {
-     "c": "F15",
-     "m": "عطل في الـMCU: دايود التوحيد مقفول أو مفتوح.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f15/"
-    },
-    {
-     "c": "F19",
-     "m": "جهد الكهربا عالي.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f19/"
-    }
-   ],
-   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
-  },
-  {
-   "b": "Whirlpool",
-   "a": "مجفف",
-   "c": "F19",
-   "m": "جهد الكهربا عالي.",
-   "k": "عطل داخلي أو قراية حساس غلط في دايرة التحكم.",
-   "f": "نفس خطوات F14 بالحرف.",
-   "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
-   "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
-   "l": "١ — وثيقة الشركة المصنعة",
-   "lv": "1",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "F19",
-   "appliance_canonical": "مجفف ملابس",
-   "code_aliases": [],
-   "merged_from": [
-    5917
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
-     "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
-     "u2": "",
-     "l": "١ — وثيقة الشركة المصنعة",
-     "lv": "1"
-    }
-   ],
-   "ba": "ويرلبول",
-   "src_kind": "service_document",
-   "aud": 1,
-   "pas": "fetch",
-   "br": [
-    {
-     "c": "F10",
-     "m": "مفيش اتصال بين ACU وMCU.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f10/"
-    },
-    {
-     "c": "F11",
-     "m": "عطل في موتور الـMCU.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f11/"
-    },
-    {
-     "c": "F12",
-     "m": "الـMCU مش بيعمل إعادة ضبط.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f12/"
-    },
-    {
-     "c": "F14",
-     "m": "جهد الكهربا واطي.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f14/"
-    },
-    {
-     "c": "F15",
-     "m": "عطل في الـMCU: دايود التوحيد مقفول أو مفتوح.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f15/"
-    },
-    {
-     "c": "F18",
-     "m": "حرارة الـMCU عالية.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f18/"
-    }
-   ],
-   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
-  },
-  {
-   "b": "Whirlpool",
-   "a": "مجفف",
-   "c": "F20",
-   "m": "سحب زيادة على الموتور.",
-   "k": "عطل داخلي أو قراية حساس غلط في دايرة التحكم.",
-   "f": "نفس خطوات F14 بالحرف.",
-   "l": "٣ — مصدر واحد غير مؤكد",
-   "s": "الوثيقة المذكورة مش فيها الكود ده — المصدر الأصلي: Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
-   "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
-   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك.",
-   "br": [
-    {
-     "c": "F21",
-     "m": "مفيش اتصال بين ACU وواجهة الاستخدام UI.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f21/"
-    },
-    {
-     "c": "F22",
-     "m": "مفيش اتصال بين ACU وواجهة الاستخدام UI، والعطل في ACU.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f22/"
-    },
-    {
-     "c": "F23",
-     "m": "عطل في الكومبريسور.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f23/"
-    },
-    {
-     "c": "F24",
-     "m": "عطل في المروحة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f24/"
-    }
-   ],
-   "mod": "حسب الموديل",
-   "ba": "ويرلبول",
-   "lv": 3,
-   "code_kind": "code",
-   "visible": true
-  },
-  {
-   "b": "Whirlpool",
-   "a": "مجفف",
-   "c": "F21",
-   "m": "مفيش اتصال بين ACU وواجهة الاستخدام UI.",
-   "k": "عطل داخلي أو قراية حساس غلط في دايرة التحكم.",
-   "f": "المستند بيقول: المشكلة في UI — اعمل Test #12 (صفحة 22).",
-   "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
-   "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
-   "l": "١ — وثيقة الشركة المصنعة",
-   "lv": "1",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "F21",
-   "appliance_canonical": "مجفف ملابس",
-   "code_aliases": [],
-   "merged_from": [
-    5920
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
-     "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
-     "u2": "",
-     "l": "١ — وثيقة الشركة المصنعة",
-     "lv": "1"
-    }
-   ],
-   "ba": "ويرلبول",
-   "src_kind": "service_document",
-   "aud": 1,
-   "pas": "fetch",
-   "br": [
-    {
-     "c": "F20",
-     "m": "سحب زيادة على الموتور.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f20/"
-    },
-    {
-     "c": "F22",
-     "m": "مفيش اتصال بين ACU وواجهة الاستخدام UI، والعطل في ACU.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f22/"
-    },
-    {
-     "c": "F23",
-     "m": "عطل في الكومبريسور.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f23/"
-    },
-    {
-     "c": "F24",
-     "m": "عطل في المروحة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f24/"
-    }
-   ],
-   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
-  },
-  {
-   "b": "Whirlpool",
-   "a": "مجفف",
-   "c": "F:01",
-   "m": "عطل في بوردة التحكم الرئيسية.",
-   "k": "بوردة التحكم.",
-   "f": "غيّر إلكترونيات التحكم في الماكينة.",
-   "l": "٣ — مصدر واحد غير مؤكد",
-   "s": "الوثيقة المذكورة مش فيها الكود ده — المصدر الأصلي: Whirlpool Duet Sport dryer service tech sheet W10177459A, Display Fault/Error Codes",
-   "u": "https://manuals.plus/m/64289754e893fa983c982b23306a6ed36f0af7492e2ec10c090177785fbc79ab",
-   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك.",
-   "br": [
-    {
-     "c": "F:02",
-     "m": "عطل في لوحة المفاتيح أو الواجهة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-02/"
-    },
-    {
-     "c": "F:20",
-     "m": "عطل في السخان.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-20/"
-    },
-    {
-     "c": "F:22",
-     "m": "ثرموستور مخرج الهوا مفتوح.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-22/"
-    },
-    {
-     "c": "F:23",
-     "m": "ثرموستور مخرج الهوا مقفول (قصر).",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-23/"
-    },
-    {
-     "c": "F:24",
-     "m": "ثرموستور دخول الهوا مفتوح.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-24/"
-    },
-    {
-     "c": "F:25",
-     "m": "ثرموستور دخول الهوا مقفول (قصر).",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-25/"
-    },
-    {
-     "c": "F:26",
-     "m": "عطل في تشغيل الموتور.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-26/"
-    },
-    {
-     "c": "F:28",
-     "m": "حساس الرطوبة مفتوح.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-28/"
-    },
-    {
-     "c": "F:29",
-     "m": "حساس الرطوبة مقفول (قصر).",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-29/"
-    },
-    {
-     "c": "F:30",
-     "m": "هوا مسدود/مقيد.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-30/"
-    },
-    {
-     "c": "F:31",
-     "m": "خطأ في جهد خط L2.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-31/"
-    },
-    {
-     "c": "F:70",
-     "m": "مفيش اتصال بين البوردات.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-70/"
-    },
-    {
-     "c": "F:71",
-     "m": "مفيش اتصال بين البوردات.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-71/"
-    }
-   ],
-   "ba": "ويرلبول",
-   "lv": 3,
-   "code_kind": "symbol",
-   "visible": true
-  },
-  {
-   "b": "Whirlpool",
-   "a": "مجفف",
-   "c": "F:02",
-   "m": "عطل في لوحة المفاتيح أو الواجهة.",
-   "k": "زرار ملزوق أو عدم توافق الواجهة مع البوردة.",
-   "f": "اختبر الأزرار واللمبات (اختبار 6).",
-   "l": "٣ — مصدر واحد غير مؤكد",
-   "s": "الوثيقة المذكورة مش فيها الكود ده — المصدر الأصلي: Whirlpool Duet Sport dryer service tech sheet W10177459A, Display Fault/Error Codes",
-   "u": "https://manuals.plus/m/64289754e893fa983c982b23306a6ed36f0af7492e2ec10c090177785fbc79ab",
-   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك.",
-   "br": [
-    {
-     "c": "F:01",
-     "m": "عطل في بوردة التحكم الرئيسية.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-01/"
-    },
-    {
-     "c": "F:20",
-     "m": "عطل في السخان.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-20/"
-    },
-    {
-     "c": "F:22",
-     "m": "ثرموستور مخرج الهوا مفتوح.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-22/"
-    },
-    {
-     "c": "F:23",
-     "m": "ثرموستور مخرج الهوا مقفول (قصر).",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-23/"
-    },
-    {
-     "c": "F:24",
-     "m": "ثرموستور دخول الهوا مفتوح.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-24/"
-    },
-    {
-     "c": "F:25",
-     "m": "ثرموستور دخول الهوا مقفول (قصر).",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-25/"
-    },
-    {
-     "c": "F:26",
-     "m": "عطل في تشغيل الموتور.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-26/"
-    },
-    {
-     "c": "F:28",
-     "m": "حساس الرطوبة مفتوح.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-28/"
-    },
-    {
-     "c": "F:29",
-     "m": "حساس الرطوبة مقفول (قصر).",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-29/"
-    },
-    {
-     "c": "F:30",
-     "m": "هوا مسدود/مقيد.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-30/"
-    },
-    {
-     "c": "F:31",
-     "m": "خطأ في جهد خط L2.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-31/"
-    },
-    {
-     "c": "F:70",
-     "m": "مفيش اتصال بين البوردات.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-70/"
-    },
-    {
-     "c": "F:71",
-     "m": "مفيش اتصال بين البوردات.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-71/"
-    }
-   ],
-   "ba": "ويرلبول",
-   "lv": 3,
-   "code_kind": "symbol",
-   "visible": true
-  },
-  {
-   "b": "Whirlpool",
-   "a": "مجفف",
-   "c": "F:22",
-   "m": "ثرموستور مخرج الهوا مفتوح.",
-   "k": "الثرموستور أو الضفيرة.",
-   "f": "افحص الثرموستور والضفيرة (اختبار 4أ).",
-   "l": "٣ — مصدر واحد غير مؤكد",
-   "s": "الوثيقة المذكورة مش فيها الكود ده — المصدر الأصلي: Whirlpool Duet Sport dryer service tech sheet W10177459A, Display Fault/Error Codes",
-   "u": "https://manuals.plus/m/64289754e893fa983c982b23306a6ed36f0af7492e2ec10c090177785fbc79ab",
-   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك.",
-   "br": [
-    {
-     "c": "F:01",
-     "m": "عطل في بوردة التحكم الرئيسية.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-01/"
-    },
-    {
-     "c": "F:02",
-     "m": "عطل في لوحة المفاتيح أو الواجهة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-02/"
-    },
-    {
-     "c": "F:20",
-     "m": "عطل في السخان.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-20/"
-    },
-    {
-     "c": "F:23",
-     "m": "ثرموستور مخرج الهوا مقفول (قصر).",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-23/"
-    },
-    {
-     "c": "F:24",
-     "m": "ثرموستور دخول الهوا مفتوح.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-24/"
-    },
-    {
-     "c": "F:25",
-     "m": "ثرموستور دخول الهوا مقفول (قصر).",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-25/"
-    },
-    {
-     "c": "F:26",
-     "m": "عطل في تشغيل الموتور.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-26/"
-    },
-    {
-     "c": "F:28",
-     "m": "حساس الرطوبة مفتوح.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-28/"
-    },
-    {
-     "c": "F:29",
-     "m": "حساس الرطوبة مقفول (قصر).",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-29/"
-    },
-    {
-     "c": "F:30",
-     "m": "هوا مسدود/مقيد.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-30/"
-    },
-    {
-     "c": "F:31",
-     "m": "خطأ في جهد خط L2.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-31/"
-    },
-    {
-     "c": "F:70",
-     "m": "مفيش اتصال بين البوردات.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-70/"
-    },
-    {
-     "c": "F:71",
-     "m": "مفيش اتصال بين البوردات.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-71/"
-    }
-   ],
-   "ba": "ويرلبول",
-   "lv": 3,
-   "code_kind": "symbol",
-   "visible": true
-  },
-  {
-   "b": "Whirlpool",
-   "a": "مجفف",
-   "c": "F:23",
-   "m": "ثرموستور مخرج الهوا مقفول (قصر).",
-   "k": "الثرموستور أو الضفيرة.",
-   "f": "افحص الثرموستور والضفيرة (اختبار 4أ).",
-   "l": "٣ — مصدر واحد غير مؤكد",
-   "s": "الوثيقة المذكورة مش فيها الكود ده — المصدر الأصلي: Whirlpool Duet Sport dryer service tech sheet W10177459A, Display Fault/Error Codes",
-   "u": "https://manuals.plus/m/64289754e893fa983c982b23306a6ed36f0af7492e2ec10c090177785fbc79ab",
-   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك.",
-   "br": [
-    {
-     "c": "F:01",
-     "m": "عطل في بوردة التحكم الرئيسية.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-01/"
-    },
-    {
-     "c": "F:02",
-     "m": "عطل في لوحة المفاتيح أو الواجهة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-02/"
-    },
-    {
-     "c": "F:20",
-     "m": "عطل في السخان.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-20/"
-    },
-    {
-     "c": "F:22",
-     "m": "ثرموستور مخرج الهوا مفتوح.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-22/"
-    },
-    {
-     "c": "F:24",
-     "m": "ثرموستور دخول الهوا مفتوح.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-24/"
-    },
-    {
-     "c": "F:25",
-     "m": "ثرموستور دخول الهوا مقفول (قصر).",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-25/"
-    },
-    {
-     "c": "F:26",
-     "m": "عطل في تشغيل الموتور.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-26/"
-    },
-    {
-     "c": "F:28",
-     "m": "حساس الرطوبة مفتوح.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-28/"
-    },
-    {
-     "c": "F:29",
-     "m": "حساس الرطوبة مقفول (قصر).",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-29/"
-    },
-    {
-     "c": "F:30",
-     "m": "هوا مسدود/مقيد.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-30/"
-    },
-    {
-     "c": "F:31",
-     "m": "خطأ في جهد خط L2.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-31/"
-    },
-    {
-     "c": "F:70",
-     "m": "مفيش اتصال بين البوردات.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-70/"
-    },
-    {
-     "c": "F:71",
-     "m": "مفيش اتصال بين البوردات.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-71/"
-    }
-   ],
-   "ba": "ويرلبول",
-   "lv": 3,
-   "code_kind": "symbol",
-   "visible": true
-  },
-  {
-   "b": "Whirlpool",
-   "a": "مجفف",
-   "c": "F:24",
-   "m": "ثرموستور دخول الهوا مفتوح.",
-   "k": "الثرموستور أو الضفيرة.",
-   "f": "افحص الثرموستور والضفيرة (اختبار 4أ).",
-   "l": "٣ — مصدر واحد غير مؤكد",
-   "s": "الوثيقة المذكورة مش فيها الكود ده — المصدر الأصلي: Whirlpool Duet Sport dryer service tech sheet W10177459A, Display Fault/Error Codes",
-   "u": "https://manuals.plus/m/64289754e893fa983c982b23306a6ed36f0af7492e2ec10c090177785fbc79ab",
-   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك.",
-   "br": [
-    {
-     "c": "F:01",
-     "m": "عطل في بوردة التحكم الرئيسية.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-01/"
-    },
-    {
-     "c": "F:02",
-     "m": "عطل في لوحة المفاتيح أو الواجهة.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-02/"
-    },
-    {
-     "c": "F:20",
-     "m": "عطل في السخان.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-20/"
-    },
-    {
-     "c": "F:22",
-     "m": "ثرموستور مخرج الهوا مفتوح.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-22/"
-    },
-    {
-     "c": "F:23",
-     "m": "ثرموستور مخرج الهوا مقفول (قصر).",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-23/"
-    },
-    {
-     "c": "F:25",
-     "m": "ثرموستور دخول الهوا مقفول (قصر).",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-25/"
-    },
-    {
-     "c": "F:26",
-     "m": "عطل في تشغيل الموتور.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-26/"
-    },
-    {
-     "c": "F:28",
-     "m": "حساس الرطوبة مفتوح.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-28/"
-    },
-    {
-     "c": "F:29",
-     "m": "حساس الرطوبة مقفول (قصر).",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-29/"
-    },
-    {
-     "c": "F:30",
-     "m": "هوا مسدود/مقيد.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-30/"
-    },
-    {
-     "c": "F:31",
-     "m": "خطأ في جهد خط L2.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-31/"
-    },
-    {
-     "c": "F:70",
-     "m": "مفيش اتصال بين البوردات.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-70/"
-    },
-    {
-     "c": "F:71",
-     "m": "مفيش اتصال بين البوردات.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-71/"
-    }
-   ],
-   "ba": "ويرلبول",
-   "lv": 3,
-   "code_kind": "symbol",
-   "visible": true
-  },
-  {
-   "b": "Whirlpool",
    "a": "مجفف ملابس",
    "c": "d1",
    "m": "وحدة التحكم شايفة حالة غير صحيحة في دايرة باب المجفف العلوي.",
@@ -300100,7 +298561,7 @@
    "a": "مجفف ملابس",
    "c": "F01",
    "m": "عطل في الريليه الرئيسي.",
-   "k": "عطل داخلي أو قراية حساس غلط في دايرة التحكم.",
+   "k": "المصدر مبيذكرش السبب.",
    "f": "اعمل إعادة ضبط الأول: شغّل الجهاز واستمر ضاغط على POWER لحد ما الشاشة تعرض 3-2-1 وبعدها rES. لو العطل فضل، افصل الكهربا واتبع اختبارات الدليل. راجع الاختبارات 1 و2 و3 (صفحات 12-14).",
    "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
    "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
@@ -300164,8 +298625,8 @@
    "a": "مجفف ملابس",
    "c": "F02",
    "m": "ذاكرة EEPROM بايظة.",
-   "k": "عطل داخلي أو قراية حساس غلط في دايرة التحكم.",
-   "f": "نفس خطوات F01 بالحرف: إعادة الضبط: شغّل الفرن، واضغط POWER مستمر لحد ما «3-2-1» وبعدها «rES» تظهر في الشاشة. بعدها Tests #1 و#2 و#3 (صفحات 12–14)، ولو فشلوا استبدل ACU.",
+   "k": "المصدر مبيذكرش السبب.",
+   "f": "نفس خطوات F01 بالحرف: إعادة الضبط: شغّل المجفف، واضغط POWER مستمر لحد ما «3-2-1» وبعدها «rES» تظهر في الشاشة. بعدها Tests #1 و#2 و#3 (صفحات 12–14)، ولو فشلوا استبدل ACU.",
    "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
    "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
    "l": "١ — وثيقة الشركة المصنعة",
@@ -300226,6 +298687,796 @@
   {
    "b": "Whirlpool",
    "a": "مجفف ملابس",
+   "c": "F03",
+   "m": "عطل في حساس الرطوبة.",
+   "k": "المصدر مبيذكرش السبب.",
+   "f": "إعادة الضبط: شغّل المجفف، واضغط POWER مستمر لحد ما «3-2-1» وبعدها «rES» تظهر في الشاشة. شغّل دورة. لو المشكلة فضلت: افصل الكهربا، افحص توصيلات ACU والضفيرة، واعمل Test #5 (صفحة 18).",
+   "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
+   "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
+   "l": "١ — وثيقة الشركة المصنعة",
+   "lv": "1",
+   "code_kind": "code",
+   "visible": true,
+   "code_canonical": "F3",
+   "appliance_canonical": "مجفف ملابس",
+   "code_aliases": [],
+   "merged_from": [
+    5907
+   ],
+   "status": "single",
+   "record_type": "code",
+   "sources": [
+    {
+     "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
+     "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
+     "u2": "",
+     "l": "١ — وثيقة الشركة المصنعة",
+     "lv": "1"
+    }
+   ],
+   "ba": "ويرلبول",
+   "src_kind": "service_document",
+   "aud": 1,
+   "pas": "fetch",
+   "br": [
+    {
+     "c": "F01",
+     "m": "عطل في الريليه الرئيسي.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f01/"
+    },
+    {
+     "c": "F02",
+     "m": "ذاكرة EEPROM بايظة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f02/"
+    },
+    {
+     "c": "F04",
+     "m": "عطل في ريليه (K002 أو K003).",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f04/"
+    },
+    {
+     "c": "F06",
+     "m": "قراية حساس حرارة المبادل الحراري (NTC) عالية أو واطية زيادة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f06/"
+    },
+    {
+     "c": "F07",
+     "m": "الموتور مش بيلف أو سير الحلة مقطوع.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f07/"
+    }
+   ],
+   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
+  },
+  {
+   "b": "Whirlpool",
+   "a": "مجفف ملابس",
+   "c": "F04",
+   "m": "عطل في ريليه (K002 أو K003).",
+   "k": "المصدر مبيذكرش السبب.",
+   "f": "نفس خطوات F01 بالحرف: إعادة الضبط: شغّل المجفف، واضغط POWER مستمر لحد ما «3-2-1» وبعدها «rES» تظهر في الشاشة. بعدها Tests #1 و#2 و#3 (صفحات 12–14)، ولو فشلوا استبدل ACU.",
+   "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
+   "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
+   "l": "١ — وثيقة الشركة المصنعة",
+   "lv": "1",
+   "code_kind": "code",
+   "visible": true,
+   "code_canonical": "F4",
+   "appliance_canonical": "مجفف ملابس",
+   "code_aliases": [],
+   "merged_from": [
+    5908
+   ],
+   "status": "single",
+   "record_type": "code",
+   "sources": [
+    {
+     "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
+     "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
+     "u2": "",
+     "l": "١ — وثيقة الشركة المصنعة",
+     "lv": "1"
+    }
+   ],
+   "ba": "ويرلبول",
+   "src_kind": "service_document",
+   "aud": 1,
+   "pas": "fetch",
+   "br": [
+    {
+     "c": "F01",
+     "m": "عطل في الريليه الرئيسي.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f01/"
+    },
+    {
+     "c": "F02",
+     "m": "ذاكرة EEPROM بايظة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f02/"
+    },
+    {
+     "c": "F03",
+     "m": "عطل في حساس الرطوبة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f03/"
+    },
+    {
+     "c": "F06",
+     "m": "قراية حساس حرارة المبادل الحراري (NTC) عالية أو واطية زيادة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f06/"
+    },
+    {
+     "c": "F07",
+     "m": "الموتور مش بيلف أو سير الحلة مقطوع.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f07/"
+    }
+   ],
+   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
+  },
+  {
+   "b": "Whirlpool",
+   "a": "مجفف ملابس",
+   "c": "F06",
+   "m": "قراية حساس حرارة المبادل الحراري (NTC) عالية أو واطية زيادة.",
+   "k": "المصدر مبيذكرش السبب.",
+   "f": "إعادة الضبط: شغّل المجفف، واضغط POWER مستمر لحد ما «3-2-1» وبعدها «rES» تظهر في الشاشة. شغّل دورة. لو المشكلة فضلت: افصل الكهربا، افحص توصيلات ACU والضفيرة، واعمل Test #4C (صفحة 18). ملاحظة المستند: مفيش غسيل جوه، وحرارة المكان بين ٥ و٣٥ درجة مئوية.",
+   "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
+   "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
+   "l": "١ — وثيقة الشركة المصنعة",
+   "lv": "1",
+   "code_kind": "code",
+   "visible": true,
+   "code_canonical": "F6",
+   "appliance_canonical": "مجفف ملابس",
+   "code_aliases": [],
+   "merged_from": [
+    5909
+   ],
+   "status": "single",
+   "record_type": "code",
+   "sources": [
+    {
+     "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
+     "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
+     "u2": "",
+     "l": "١ — وثيقة الشركة المصنعة",
+     "lv": "1"
+    }
+   ],
+   "ba": "ويرلبول",
+   "src_kind": "service_document",
+   "aud": 1,
+   "pas": "fetch",
+   "br": [
+    {
+     "c": "F01",
+     "m": "عطل في الريليه الرئيسي.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f01/"
+    },
+    {
+     "c": "F02",
+     "m": "ذاكرة EEPROM بايظة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f02/"
+    },
+    {
+     "c": "F03",
+     "m": "عطل في حساس الرطوبة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f03/"
+    },
+    {
+     "c": "F04",
+     "m": "عطل في ريليه (K002 أو K003).",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f04/"
+    },
+    {
+     "c": "F07",
+     "m": "الموتور مش بيلف أو سير الحلة مقطوع.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f07/"
+    }
+   ],
+   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
+  },
+  {
+   "b": "Whirlpool",
+   "a": "مجفف ملابس",
+   "c": "F07",
+   "m": "الموتور مش بيلف أو سير الحلة مقطوع.",
+   "k": "المصدر مبيذكرش السبب.",
+   "f": "إعادة الضبط: شغّل المجفف، واضغط POWER مستمر لحد ما «3-2-1» وبعدها «rES» تظهر في الشاشة. شغّل دورة. لو المشكلة فضلت: افصل الكهربا، افحص توصيلات ACU والضفيرة، واعمل Test #3 (صفحة 14). ملاحظة: مفيش غسيل جوه.",
+   "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
+   "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
+   "l": "١ — وثيقة الشركة المصنعة",
+   "lv": "1",
+   "code_kind": "code",
+   "visible": true,
+   "code_canonical": "F7",
+   "appliance_canonical": "مجفف ملابس",
+   "code_aliases": [],
+   "merged_from": [
+    5910
+   ],
+   "status": "single",
+   "record_type": "code",
+   "sources": [
+    {
+     "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
+     "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
+     "u2": "",
+     "l": "١ — وثيقة الشركة المصنعة",
+     "lv": "1"
+    }
+   ],
+   "ba": "ويرلبول",
+   "src_kind": "service_document",
+   "aud": 1,
+   "pas": "fetch",
+   "br": [
+    {
+     "c": "F01",
+     "m": "عطل في الريليه الرئيسي.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f01/"
+    },
+    {
+     "c": "F02",
+     "m": "ذاكرة EEPROM بايظة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f02/"
+    },
+    {
+     "c": "F03",
+     "m": "عطل في حساس الرطوبة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f03/"
+    },
+    {
+     "c": "F04",
+     "m": "عطل في ريليه (K002 أو K003).",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f04/"
+    },
+    {
+     "c": "F06",
+     "m": "قراية حساس حرارة المبادل الحراري (NTC) عالية أو واطية زيادة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f06/"
+    }
+   ],
+   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
+  },
+  {
+   "b": "Whirlpool",
+   "a": "مجفف ملابس",
+   "c": "F10",
+   "m": "مفيش اتصال بين ACU وMCU.",
+   "k": "المصدر مبيذكرش السبب.",
+   "f": "المستند بيقول: مشكلة MCU — نفس خطوات F07 بالحرف.",
+   "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
+   "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
+   "l": "١ — وثيقة الشركة المصنعة",
+   "lv": "1",
+   "code_kind": "code",
+   "visible": true,
+   "code_canonical": "F10",
+   "appliance_canonical": "مجفف ملابس",
+   "code_aliases": [],
+   "merged_from": [
+    5911
+   ],
+   "status": "single",
+   "record_type": "code",
+   "sources": [
+    {
+     "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
+     "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
+     "u2": "",
+     "l": "١ — وثيقة الشركة المصنعة",
+     "lv": "1"
+    }
+   ],
+   "ba": "ويرلبول",
+   "src_kind": "service_document",
+   "aud": 1,
+   "pas": "fetch",
+   "br": [
+    {
+     "c": "F11",
+     "m": "عطل في موتور الـMCU.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f11/"
+    },
+    {
+     "c": "F12",
+     "m": "الـMCU مش بيعمل إعادة ضبط.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f12/"
+    },
+    {
+     "c": "F14",
+     "m": "جهد الكهربا واطي.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f14/"
+    },
+    {
+     "c": "F15",
+     "m": "عطل في الـMCU: دايود التوحيد مقفول أو مفتوح.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f15/"
+    },
+    {
+     "c": "F18",
+     "m": "حرارة الـMCU عالية.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f18/"
+    },
+    {
+     "c": "F19",
+     "m": "جهد الكهربا عالي.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f19/"
+    }
+   ],
+   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
+  },
+  {
+   "b": "Whirlpool",
+   "a": "مجفف ملابس",
+   "c": "F11",
+   "m": "عطل في موتور الـMCU.",
+   "k": "المصدر مبيذكرش السبب.",
+   "f": "نفس خطوات F07 بالحرف.",
+   "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
+   "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
+   "l": "١ — وثيقة الشركة المصنعة",
+   "lv": "1",
+   "code_kind": "code",
+   "visible": true,
+   "code_canonical": "F11",
+   "appliance_canonical": "مجفف ملابس",
+   "code_aliases": [],
+   "merged_from": [
+    5912
+   ],
+   "status": "single",
+   "record_type": "code",
+   "sources": [
+    {
+     "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
+     "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
+     "u2": "",
+     "l": "١ — وثيقة الشركة المصنعة",
+     "lv": "1"
+    }
+   ],
+   "ba": "ويرلبول",
+   "src_kind": "service_document",
+   "aud": 1,
+   "pas": "fetch",
+   "br": [
+    {
+     "c": "F10",
+     "m": "مفيش اتصال بين ACU وMCU.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f10/"
+    },
+    {
+     "c": "F12",
+     "m": "الـMCU مش بيعمل إعادة ضبط.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f12/"
+    },
+    {
+     "c": "F14",
+     "m": "جهد الكهربا واطي.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f14/"
+    },
+    {
+     "c": "F15",
+     "m": "عطل في الـMCU: دايود التوحيد مقفول أو مفتوح.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f15/"
+    },
+    {
+     "c": "F18",
+     "m": "حرارة الـMCU عالية.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f18/"
+    },
+    {
+     "c": "F19",
+     "m": "جهد الكهربا عالي.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f19/"
+    }
+   ],
+   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
+  },
+  {
+   "b": "Whirlpool",
+   "a": "مجفف ملابس",
+   "c": "F12",
+   "m": "الـMCU مش بيعمل إعادة ضبط.",
+   "k": "المصدر مبيذكرش السبب.",
+   "f": "نفس خطوات F07 بالحرف.",
+   "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
+   "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
+   "l": "١ — وثيقة الشركة المصنعة",
+   "lv": "1",
+   "code_kind": "code",
+   "visible": true,
+   "code_canonical": "F12",
+   "appliance_canonical": "مجفف ملابس",
+   "code_aliases": [],
+   "merged_from": [
+    5913
+   ],
+   "status": "single",
+   "record_type": "code",
+   "sources": [
+    {
+     "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
+     "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
+     "u2": "",
+     "l": "١ — وثيقة الشركة المصنعة",
+     "lv": "1"
+    }
+   ],
+   "ba": "ويرلبول",
+   "src_kind": "service_document",
+   "aud": 1,
+   "pas": "fetch",
+   "br": [
+    {
+     "c": "F10",
+     "m": "مفيش اتصال بين ACU وMCU.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f10/"
+    },
+    {
+     "c": "F11",
+     "m": "عطل في موتور الـMCU.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f11/"
+    },
+    {
+     "c": "F14",
+     "m": "جهد الكهربا واطي.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f14/"
+    },
+    {
+     "c": "F15",
+     "m": "عطل في الـMCU: دايود التوحيد مقفول أو مفتوح.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f15/"
+    },
+    {
+     "c": "F18",
+     "m": "حرارة الـMCU عالية.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f18/"
+    },
+    {
+     "c": "F19",
+     "m": "جهد الكهربا عالي.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f19/"
+    }
+   ],
+   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
+  },
+  {
+   "b": "Whirlpool",
+   "a": "مجفف ملابس",
+   "c": "F14",
+   "m": "جهد الكهربا واطي.",
+   "k": "المصدر مبيذكرش السبب.",
+   "f": "إعادة الضبط: شغّل المجفف، واضغط POWER مستمر لحد ما «3-2-1» وبعدها «rES» تظهر في الشاشة. شغّل دورة. لو المشكلة فضلت: افصل الكهربا، افحص توصيلات ACU والضفيرة، واعمل Tests #1 و#2 و#3 (صفحات 12–14).",
+   "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
+   "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
+   "l": "١ — وثيقة الشركة المصنعة",
+   "lv": "1",
+   "code_kind": "code",
+   "visible": true,
+   "code_canonical": "F14",
+   "appliance_canonical": "مجفف ملابس",
+   "code_aliases": [],
+   "merged_from": [
+    5914
+   ],
+   "status": "single",
+   "record_type": "code",
+   "sources": [
+    {
+     "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
+     "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
+     "u2": "",
+     "l": "١ — وثيقة الشركة المصنعة",
+     "lv": "1"
+    }
+   ],
+   "ba": "ويرلبول",
+   "src_kind": "service_document",
+   "aud": 1,
+   "pas": "fetch",
+   "br": [
+    {
+     "c": "F10",
+     "m": "مفيش اتصال بين ACU وMCU.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f10/"
+    },
+    {
+     "c": "F11",
+     "m": "عطل في موتور الـMCU.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f11/"
+    },
+    {
+     "c": "F12",
+     "m": "الـMCU مش بيعمل إعادة ضبط.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f12/"
+    },
+    {
+     "c": "F15",
+     "m": "عطل في الـMCU: دايود التوحيد مقفول أو مفتوح.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f15/"
+    },
+    {
+     "c": "F18",
+     "m": "حرارة الـMCU عالية.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f18/"
+    },
+    {
+     "c": "F19",
+     "m": "جهد الكهربا عالي.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f19/"
+    }
+   ],
+   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
+  },
+  {
+   "b": "Whirlpool",
+   "a": "مجفف ملابس",
+   "c": "F15",
+   "m": "عطل في الـMCU: دايود التوحيد مقفول أو مفتوح.",
+   "k": "المصدر مبيذكرش السبب.",
+   "f": "نفس خطوات F07 بالحرف.",
+   "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
+   "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
+   "l": "١ — وثيقة الشركة المصنعة",
+   "lv": "1",
+   "code_kind": "code",
+   "visible": true,
+   "code_canonical": "F15",
+   "appliance_canonical": "مجفف ملابس",
+   "code_aliases": [],
+   "merged_from": [
+    5915
+   ],
+   "status": "single",
+   "record_type": "code",
+   "sources": [
+    {
+     "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
+     "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
+     "u2": "",
+     "l": "١ — وثيقة الشركة المصنعة",
+     "lv": "1"
+    }
+   ],
+   "ba": "ويرلبول",
+   "src_kind": "service_document",
+   "aud": 1,
+   "pas": "fetch",
+   "br": [
+    {
+     "c": "F10",
+     "m": "مفيش اتصال بين ACU وMCU.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f10/"
+    },
+    {
+     "c": "F11",
+     "m": "عطل في موتور الـMCU.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f11/"
+    },
+    {
+     "c": "F12",
+     "m": "الـMCU مش بيعمل إعادة ضبط.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f12/"
+    },
+    {
+     "c": "F14",
+     "m": "جهد الكهربا واطي.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f14/"
+    },
+    {
+     "c": "F18",
+     "m": "حرارة الـMCU عالية.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f18/"
+    },
+    {
+     "c": "F19",
+     "m": "جهد الكهربا عالي.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f19/"
+    }
+   ],
+   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
+  },
+  {
+   "b": "Whirlpool",
+   "a": "مجفف ملابس",
+   "c": "F18",
+   "m": "حرارة الـMCU عالية.",
+   "k": "المصدر مبيذكرش السبب.",
+   "f": "نفس خطوات F07، بس استنى كام دقيقة بعد ما تفصل الكهربا لحد ما الفرن يبرد.",
+   "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
+   "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
+   "l": "١ — وثيقة الشركة المصنعة",
+   "lv": "1",
+   "code_kind": "code",
+   "visible": true,
+   "code_canonical": "F18",
+   "appliance_canonical": "مجفف ملابس",
+   "code_aliases": [],
+   "merged_from": [
+    5916
+   ],
+   "status": "single",
+   "record_type": "code",
+   "sources": [
+    {
+     "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
+     "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
+     "u2": "",
+     "l": "١ — وثيقة الشركة المصنعة",
+     "lv": "1"
+    }
+   ],
+   "ba": "ويرلبول",
+   "src_kind": "service_document",
+   "aud": 1,
+   "pas": "fetch",
+   "br": [
+    {
+     "c": "F10",
+     "m": "مفيش اتصال بين ACU وMCU.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f10/"
+    },
+    {
+     "c": "F11",
+     "m": "عطل في موتور الـMCU.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f11/"
+    },
+    {
+     "c": "F12",
+     "m": "الـMCU مش بيعمل إعادة ضبط.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f12/"
+    },
+    {
+     "c": "F14",
+     "m": "جهد الكهربا واطي.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f14/"
+    },
+    {
+     "c": "F15",
+     "m": "عطل في الـMCU: دايود التوحيد مقفول أو مفتوح.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f15/"
+    },
+    {
+     "c": "F19",
+     "m": "جهد الكهربا عالي.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f19/"
+    }
+   ],
+   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
+  },
+  {
+   "b": "Whirlpool",
+   "a": "مجفف ملابس",
+   "c": "F19",
+   "m": "جهد الكهربا عالي.",
+   "k": "المصدر مبيذكرش السبب.",
+   "f": "نفس خطوات F14 بالحرف.",
+   "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
+   "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
+   "l": "١ — وثيقة الشركة المصنعة",
+   "lv": "1",
+   "code_kind": "code",
+   "visible": true,
+   "code_canonical": "F19",
+   "appliance_canonical": "مجفف ملابس",
+   "code_aliases": [],
+   "merged_from": [
+    5917
+   ],
+   "status": "single",
+   "record_type": "code",
+   "sources": [
+    {
+     "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
+     "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
+     "u2": "",
+     "l": "١ — وثيقة الشركة المصنعة",
+     "lv": "1"
+    }
+   ],
+   "ba": "ويرلبول",
+   "src_kind": "service_document",
+   "aud": 1,
+   "pas": "fetch",
+   "br": [
+    {
+     "c": "F10",
+     "m": "مفيش اتصال بين ACU وMCU.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f10/"
+    },
+    {
+     "c": "F11",
+     "m": "عطل في موتور الـMCU.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f11/"
+    },
+    {
+     "c": "F12",
+     "m": "الـMCU مش بيعمل إعادة ضبط.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f12/"
+    },
+    {
+     "c": "F14",
+     "m": "جهد الكهربا واطي.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f14/"
+    },
+    {
+     "c": "F15",
+     "m": "عطل في الـMCU: دايود التوحيد مقفول أو مفتوح.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f15/"
+    },
+    {
+     "c": "F18",
+     "m": "حرارة الـMCU عالية.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f18/"
+    }
+   ],
+   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
+  },
+  {
+   "b": "Whirlpool",
+   "a": "مجفف ملابس",
    "c": "F1E1",
    "m": "مفيش فولت عند ريلاي السخان: عطل في الموتور أو السخان أو التوصيل.",
    "k": "السخان أو الريلاي أو التوصيل.",
@@ -300274,7 +299525,7 @@
    "ba": "ويرلبول",
    "a": "مجفف ملابس",
    "m": "سحب زيادة على الموتور.",
-   "k": "عطل داخلي أو قراية حساس غلط في دايرة التحكم.",
+   "k": "المصدر مبيذكرش السبب.",
    "f": "اعمل إعادة ضبط الأول: شغّل الجهاز واستمر ضاغط على POWER لحد ما الشاشة تعرض 3-2-1 وبعدها rES. لو العطل فضل، افصل الكهربا واتبع اختبارات الدليل. نفس خطوات F14.",
    "j": "فني",
    "s": "الوثيقة المذكورة مش فيها الكود ده — المصدر الأصلي: Whirlpool Service Manual W11040040 Rev A — Fault/Error Codes، مجفف بمضخة حرارة",
@@ -300289,9 +299540,71 @@
   {
    "b": "Whirlpool",
    "a": "مجفف ملابس",
+   "c": "F21",
+   "m": "مفيش اتصال بين ACU وواجهة الاستخدام UI.",
+   "k": "المصدر مبيذكرش السبب.",
+   "f": "المستند بيقول: المشكلة في UI — اعمل Test #12 (صفحة 22).",
+   "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
+   "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
+   "l": "١ — وثيقة الشركة المصنعة",
+   "lv": "1",
+   "code_kind": "code",
+   "visible": true,
+   "code_canonical": "F21",
+   "appliance_canonical": "مجفف ملابس",
+   "code_aliases": [],
+   "merged_from": [
+    5920
+   ],
+   "status": "single",
+   "record_type": "code",
+   "sources": [
+    {
+     "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
+     "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
+     "u2": "",
+     "l": "١ — وثيقة الشركة المصنعة",
+     "lv": "1"
+    }
+   ],
+   "ba": "ويرلبول",
+   "src_kind": "service_document",
+   "aud": 1,
+   "pas": "fetch",
+   "br": [
+    {
+     "c": "F20",
+     "m": "سحب زيادة على الموتور.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f20/"
+    },
+    {
+     "c": "F22",
+     "m": "مفيش اتصال بين ACU وواجهة الاستخدام UI، والعطل في ACU.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f22/"
+    },
+    {
+     "c": "F23",
+     "m": "عطل في الكومبريسور.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f23/"
+    },
+    {
+     "c": "F24",
+     "m": "عطل في المروحة.",
+     "l": null,
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f24/"
+    }
+   ],
+   "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
+  },
+  {
+   "b": "Whirlpool",
+   "a": "مجفف ملابس",
    "c": "F22",
    "m": "مفيش اتصال بين ACU وواجهة الاستخدام UI، والعطل في ACU.",
-   "k": "عطل داخلي أو قراية حساس غلط في دايرة التحكم.",
+   "k": "المصدر مبيذكرش السبب.",
    "f": "اعمل إعادة ضبط الأول: شغّل الجهاز واستمر ضاغط على POWER لحد ما الشاشة تعرض 3-2-1 وبعدها rES. لو العطل فضل، افصل الكهربا واتبع اختبارات الدليل. اعمل الاختبار رقم 12 (صفحة 22).",
    "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
    "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
@@ -300355,8 +299668,8 @@
    "a": "مجفف ملابس",
    "c": "F23",
    "m": "عطل في الكومبريسور.",
-   "k": "عطل داخلي أو قراية حساس غلط في دايرة التحكم.",
-   "f": "إعادة الضبط: شغّل الفرن، واضغط POWER مستمر لحد ما «3-2-1» وبعدها «rES» تظهر في الشاشة. شغّل دورة. لو المشكلة فضلت: افصل الكهربا، افحص توصيلات ACU والضفيرة، واعمل Test #4b (صفحة 15).",
+   "k": "المصدر مبيذكرش السبب.",
+   "f": "إعادة الضبط: شغّل المجفف، واضغط POWER مستمر لحد ما «3-2-1» وبعدها «rES» تظهر في الشاشة. شغّل دورة. لو المشكلة فضلت: افصل الكهربا، افحص توصيلات ACU والضفيرة، واعمل Test #4b (صفحة 15).",
    "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
    "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
    "l": "١ — وثيقة الشركة المصنعة",
@@ -300419,8 +299732,8 @@
    "a": "مجفف ملابس",
    "c": "F24",
    "m": "عطل في المروحة.",
-   "k": "عطل داخلي أو قراية حساس غلط في دايرة التحكم.",
-   "f": "إعادة الضبط: شغّل الفرن، واضغط POWER مستمر لحد ما «3-2-1» وبعدها «rES» تظهر في الشاشة. شغّل دورة. لو المشكلة فضلت: افصل الكهربا، افحص توصيلات ACU والضفيرة، واعمل Test #10 (صفحة 21).",
+   "k": "المصدر مبيذكرش السبب.",
+   "f": "إعادة الضبط: شغّل المجفف، واضغط POWER مستمر لحد ما «3-2-1» وبعدها «rES» تظهر في الشاشة. شغّل دورة. لو المشكلة فضلت: افصل الكهربا، افحص توصيلات ACU والضفيرة، واعمل Test #10 (صفحة 21).",
    "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA) — W11040040 Rev A",
    "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
    "l": "١ — وثيقة الشركة المصنعة",
@@ -300941,47 +300254,11 @@
    "sa": "افصل فيش المجفف من الكهربا قبل أي حاجة، ونضّف فلتر الوبر قبل كل دورة، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول."
   },
   {
-   "c": "F:01",
-   "b": "Whirlpool",
-   "ba": "ويرلبول",
-   "a": "مجفف ملابس",
-   "m": "عطل في الريليه الرئيسي.",
-   "k": "عطل داخلي أو قراية حساس غلط في دايرة التحكم.",
-   "f": "إعادة الضبط: شغّل الفرن، واضغط POWER مستمر لحد ما «3-2-1» وبعدها «rES» تظهر في الشاشة. بعدها اعمل Tests #1 و#2 و#3 (صفحات 12–14). لو فشلوا، استبدل ACU.",
-   "j": "فني",
-   "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA)",
-   "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
-   "l": "١ — وثيقة الشركة المصنعة",
-   "x": "Duet Sport (tech sheet W10177459A)",
-   "sa": "افصل فيش المجفف من الكهربا قبل أي حاجة، ونضّف فلتر الوبر قبل كل دورة، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
-   "lv": 1,
-   "code_kind": "symbol",
-   "visible": true
-  },
-  {
-   "c": "F:02",
-   "b": "Whirlpool",
-   "ba": "ويرلبول",
-   "a": "مجفف ملابس",
-   "m": "ذاكرة EEPROM بايظة.",
-   "k": "عطل داخلي أو قراية حساس غلط في دايرة التحكم.",
-   "f": "نفس خطوات F01 بالحرف: إعادة الضبط: شغّل الفرن، واضغط POWER مستمر لحد ما «3-2-1» وبعدها «rES» تظهر في الشاشة. بعدها Tests #1 و#2 و#3 (صفحات 12–14)، ولو فشلوا استبدل ACU.",
-   "j": "فني",
-   "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA)",
-   "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
-   "l": "١ — وثيقة الشركة المصنعة",
-   "x": "Duet Sport (tech sheet W10177459A)",
-   "sa": "افصل فيش المجفف من الكهربا قبل أي حاجة، ونضّف فلتر الوبر قبل كل دورة، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
-   "lv": 1,
-   "code_kind": "symbol",
-   "visible": true
-  },
-  {
    "b": "Whirlpool",
    "a": "مجفف ملابس",
    "c": "F:20",
    "m": "سحب زيادة على الموتور.",
-   "k": "عطل داخلي أو قراية حساس غلط في دايرة التحكم.",
+   "k": "المصدر مبيذكرش السبب.",
    "f": "نفس خطوات F14 بالحرف.",
    "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA)",
    "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
@@ -301036,60 +300313,6 @@
    "sa": "افصل فيش المجفف من الكهربا قبل أي حاجة، ونضّف فلتر الوبر قبل كل دورة، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
    "j": "فني",
    "x": "Duet Sport (tech sheet W10177459A)"
-  },
-  {
-   "c": "F:22",
-   "b": "Whirlpool",
-   "ba": "ويرلبول",
-   "a": "مجفف ملابس",
-   "m": "مفيش اتصال بين ACU وواجهة الاستخدام UI، والعطل في ACU.",
-   "k": "عطل داخلي أو قراية حساس غلط في دايرة التحكم.",
-   "f": "المستند بيقول: المشكلة في ACU — اعمل Test #12 (صفحة 22).",
-   "j": "فني",
-   "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA)",
-   "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
-   "l": "١ — وثيقة الشركة المصنعة",
-   "x": "Duet Sport (tech sheet W10177459A)",
-   "sa": "افصل فيش المجفف من الكهربا قبل أي حاجة، ونضّف فلتر الوبر قبل كل دورة، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
-   "lv": 1,
-   "code_kind": "symbol",
-   "visible": true
-  },
-  {
-   "c": "F:23",
-   "b": "Whirlpool",
-   "ba": "ويرلبول",
-   "a": "مجفف ملابس",
-   "m": "عطل في الكومبريسور.",
-   "k": "عطل داخلي أو قراية حساس غلط في دايرة التحكم.",
-   "f": "إعادة الضبط: شغّل الفرن، واضغط POWER مستمر لحد ما «3-2-1» وبعدها «rES» تظهر في الشاشة. شغّل دورة. لو المشكلة فضلت: افصل الكهربا، افحص توصيلات ACU والضفيرة، واعمل Test #4b (صفحة 15).",
-   "j": "فني",
-   "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA)",
-   "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
-   "l": "١ — وثيقة الشركة المصنعة",
-   "x": "Duet Sport (tech sheet W10177459A)",
-   "sa": "افصل فيش المجفف من الكهربا قبل أي حاجة، ونضّف فلتر الوبر قبل كل دورة، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
-   "lv": 1,
-   "code_kind": "symbol",
-   "visible": true
-  },
-  {
-   "c": "F:24",
-   "b": "Whirlpool",
-   "ba": "ويرلبول",
-   "a": "مجفف ملابس",
-   "m": "عطل في المروحة.",
-   "k": "عطل داخلي أو قراية حساس غلط في دايرة التحكم.",
-   "f": "إعادة الضبط: شغّل الفرن، واضغط POWER مستمر لحد ما «3-2-1» وبعدها «rES» تظهر في الشاشة. شغّل دورة. لو المشكلة فضلت: افصل الكهربا، افحص توصيلات ACU والضفيرة، واعمل Test #10 (صفحة 21).",
-   "j": "فني",
-   "s": "Whirlpool 4.3 cu ft Compact Heat Pump Dryer Service Manual, L-93 (W11040040 RevA)",
-   "u": "https://whirlpoolpro.com/wp-content/uploads/2021/03/ServiceManual-W11040040-RevA.pdf",
-   "l": "١ — وثيقة الشركة المصنعة",
-   "x": "Duet Sport (tech sheet W10177459A)",
-   "sa": "افصل فيش المجفف من الكهربا قبل أي حاجة، ونضّف فلتر الوبر قبل كل دورة، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
-   "lv": 1,
-   "code_kind": "symbol",
-   "visible": true
   },
   {
    "b": "Whirlpool",
