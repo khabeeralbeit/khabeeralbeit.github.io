@@ -510,7 +510,6 @@ function uiNote(){
   if(LANG==='ar'||LANG==='en'){ e.style.display='none'; e.textContent=''; return; }
   e.style.display='block'; e.textContent=t('uiOnlyNote')+' — '+t('mtNote');
 }
-const BLOG=['المدونة · Blog','https://ahmedalihr.blogspot.com'];
 const SOCIAL=[
  ['YouTube','https://www.youtube.com/@ahmedalidiy'],
  ['YouTube 2','https://www.youtube.com/@diyahmedali'],
@@ -522,8 +521,7 @@ const SOCIAL=[
 ];
 function renderFooter(){
   const box=document.getElementById('footContact'); if(!box) return;
-  box.innerHTML=`<a href="${BLOG[1]}" target="_blank" rel="noopener noreferrer">${esc(BLOG[0])}</a>`
-    +SOCIAL.map(([n,u])=>`<a href="${u}" target="_blank" rel="noopener noreferrer">${esc(n)}</a>`).join('')
+  box.innerHTML=SOCIAL.map(([n,u])=>`<a href="${u}" target="_blank" rel="noopener noreferrer">${esc(n)}</a>`).join('')
     +`<a href="mailto:${CONTACT_EMAIL}">${esc(t('footEmail'))}: ${esc(CONTACT_EMAIL)}</a>`
     +`<a href="#/advertise">${esc(t('advTitle'))}</a>`
     +`<a href="contact.html">${esc(LANG==='ar'?'اتصل بنا':LANG==='es'?'Contacto':LANG==='tr'?'İletişim':LANG==='hi'?'संपर्क':'Contact')}</a>`
