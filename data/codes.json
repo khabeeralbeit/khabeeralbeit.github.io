@@ -140934,6 +140934,43 @@
   {
    "b": "Haier",
    "a": "غسالة ملابس",
+   "c": "E4",
+   "m": "مستوى الماء لم يُبلَغ بعد 12 دقيقة: افحص إمداد الماء",
+   "k": "",
+   "f": "",
+   "s": "قناة وصفحة خبير الأجهزة",
+   "u": "https://faultdex.com/washers/\nhttps://appliancecodebase.com/haier/washer/hw90-b14939s8/\nhttps://appliancecodebase.com/haier/washer/hw110-bd14397u1s/",
+   "l": "غير متحقق — محتاج فحص",
+   "lv": "3",
+   "code_kind": "code",
+   "visible": true,
+   "code_canonical": "E4",
+   "appliance_canonical": "غسالة ملابس",
+   "code_aliases": [],
+   "merged_from": [
+    2597
+   ],
+   "status": "single",
+   "record_type": "code",
+   "sources": [
+    {
+     "s": "ملف أحمد — FaultDex + ApplianceCodebase",
+     "u": "https://faultdex.com/washers/\nhttps://appliancecodebase.com/haier/washer/hw90-b14939s8/\nhttps://appliancecodebase.com/haier/washer/hw110-bd14397u1s/",
+     "u2": "",
+     "l": "٣ — مصدر واحد غير مؤكد",
+     "lv": "3"
+    }
+   ],
+   "ba": "هاير",
+   "sa": "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
+   "j": "مستخدم",
+   "x": "هاير تحميل أمامي (الخليج والهند)",
+   "aud": 1,
+   "pas": "fetch"
+  },
+  {
+   "b": "Haier",
+   "a": "غسالة ملابس",
    "c": "E8",
    "m": "خطأ نظام حماية الماء: اتصل بالصيانة",
    "k": "صمام الدخول مش بيقفل تمامًا، أو حساس المستوى بيدي قراية أقل من الحقيقة، أو صابون زيادة.",
@@ -163334,42 +163371,6 @@
   {
    "b": "Kelvinator",
    "a": "تكييف",
-   "c": "EU",
-   "m": "تحديد/تخفيض التردد بسبب سخونة الموديول.",
-   "k": "تهوية ضعيفة أو حمل عالي.",
-   "f": "المستخدم ينضّف الوحدة الخارجية. لو الكود رجع يبقى فني.",
-   "s": "غير موثق",
-   "u": "",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "2",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "EU",
-   "appliance_canonical": "تكييف",
-   "code_aliases": [],
-   "merged_from": [
-    3109
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ARMA — أكواد أعطال تكييف Electrolux-Kelvinator الإنفرتر (موديلات KSV26/35/53/62/70/80)",
-     "u": "https://www.arma.org.au/wp-content/uploads/2017/02/Kelvinator-fault-codes.pdf",
-     "u2": "",
-     "l": "٢ — مصدر فني",
-     "lv": "2"
-    }
-   ],
-   "ba": "كلفيناتور",
-   "sa": "افصل التكييف من الكهربا واقفل القاطع بتاعه قبل أي حاجة، ومتفتحش اللوحة بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
-   "j": "فني",
-   "x": "كلفيناتور (Kelvinator) تكييف سبليت إنفرتر — موديلات KSV26/35/53/62/70/80 — تكييف سبليت",
-   "sx": "مصدر غير متاح"
-  },
-  {
-   "b": "Kelvinator",
-   "a": "تكييف",
    "c": "F6",
    "m": "حماية من السخونة الزيادة.",
    "k": "حماية من السخونة الزيادة (Anti-High Temperature Protection)، كود حالة.",
@@ -163400,42 +163401,6 @@
    "ba": "كلفيناتور",
    "sa": "افصل التكييف من الكهربا واقفل القاطع بتاعه قبل أي حاجة، ومتفتحش اللوحة بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
    "j": "فني",
-   "x": "كلفيناتور (Kelvinator) تكييف سبليت إنفرتر — موديلات KSV26/35/53/62/70/80 — تكييف سبليت",
-   "sx": "مصدر غير متاح"
-  },
-  {
-   "b": "Kelvinator",
-   "a": "تكييف",
-   "c": "F8",
-   "m": "حماية من انخفاض الجهد.",
-   "k": "جهد واطي.",
-   "f": "المستخدم يشيك الكهربا ويشغّل على منظم جهد.",
-   "s": "غير موثق",
-   "u": "",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "2",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "F8",
-   "appliance_canonical": "تكييف",
-   "code_aliases": [],
-   "merged_from": [
-    3111
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ARMA — أكواد أعطال تكييف Electrolux-Kelvinator الإنفرتر (موديلات KSV26/35/53/62/70/80)",
-     "u": "https://www.arma.org.au/wp-content/uploads/2017/02/Kelvinator-fault-codes.pdf",
-     "u2": "",
-     "l": "٢ — مصدر فني",
-     "lv": "2"
-    }
-   ],
-   "ba": "كلفيناتور",
-   "sa": "افصل التكييف من الكهربا واقفل القاطع بتاعه قبل أي حاجة، ومتفتحش اللوحة بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
-   "j": "المستخدم",
    "x": "كلفيناتور (Kelvinator) تكييف سبليت إنفرتر — موديلات KSV26/35/53/62/70/80 — تكييف سبليت",
    "sx": "مصدر غير متاح"
   },
@@ -163586,42 +163551,6 @@
   {
    "b": "Kelvinator",
    "a": "تكييف",
-   "c": "HO",
-   "m": "حماية من السخونة الزيادة.",
-   "k": "هوا مسدود أو حمل عالي.",
-   "f": "المستخدم ينضّف الوحدة. لو الكود رجع يبقى فني.",
-   "s": "غير موثق",
-   "u": "",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "2",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "HO",
-   "appliance_canonical": "تكييف",
-   "code_aliases": [],
-   "merged_from": [
-    3117
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ARMA — أكواد أعطال تكييف Electrolux-Kelvinator الإنفرتر (موديلات KSV26/35/53/62/70/80)",
-     "u": "https://www.arma.org.au/wp-content/uploads/2017/02/Kelvinator-fault-codes.pdf",
-     "u2": "",
-     "l": "٢ — مصدر فني",
-     "lv": "2"
-    }
-   ],
-   "ba": "كلفيناتور",
-   "sa": "افصل التكييف من الكهربا واقفل القاطع بتاعه قبل أي حاجة، ومتفتحش اللوحة بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
-   "j": "فني",
-   "x": "كلفيناتور (Kelvinator) تكييف سبليت إنفرتر — موديلات KSV26/35/53/62/70/80 — تكييف سبليت",
-   "sx": "مصدر غير متاح"
-  },
-  {
-   "b": "Kelvinator",
-   "a": "تكييف",
    "c": "LP",
    "m": "الوحدة الداخلية والخارجية مش متطابقين.",
    "k": "الوحدة الداخلية والخارجية مش متطابقين (Indoor & Outdoor units do not match).",
@@ -163637,42 +163566,6 @@
    "code_aliases": [],
    "merged_from": [
     3118
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ARMA — أكواد أعطال تكييف Electrolux-Kelvinator الإنفرتر (موديلات KSV26/35/53/62/70/80)",
-     "u": "https://www.arma.org.au/wp-content/uploads/2017/02/Kelvinator-fault-codes.pdf",
-     "u2": "",
-     "l": "٢ — مصدر فني",
-     "lv": "2"
-    }
-   ],
-   "ba": "كلفيناتور",
-   "sa": "افصل التكييف من الكهربا واقفل القاطع بتاعه قبل أي حاجة، ومتفتحش اللوحة بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
-   "j": "فني",
-   "x": "كلفيناتور (Kelvinator) تكييف سبليت إنفرتر — موديلات KSV26/35/53/62/70/80 — تكييف سبليت",
-   "sx": "مصدر غير متاح"
-  },
-  {
-   "b": "Kelvinator",
-   "a": "تكييف",
-   "c": "P5",
-   "m": "تيار الكومبريسور خارج المدى الطبيعي.",
-   "k": "هوا مسدود على الكويل الداخلي أو الخارجي.",
-   "f": "المستخدم ينضّف الفلاتر والوحدة الخارجية. لو الكود رجع يبقى فني يقيس التيار.",
-   "s": "غير موثق",
-   "u": "",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "2",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "P5",
-   "appliance_canonical": "تكييف",
-   "code_aliases": [],
-   "merged_from": [
-    3119
    ],
    "status": "single",
    "record_type": "code",
@@ -163760,78 +163653,6 @@
    "ba": "كلفيناتور",
    "sa": "افصل التكييف من الكهربا واقفل القاطع بتاعه قبل أي حاجة، ومتفتحش اللوحة بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
    "j": "فني",
-   "x": "كلفيناتور (Kelvinator) تكييف سبليت إنفرتر — موديلات KSV26/35/53/62/70/80 — تكييف سبليت",
-   "sx": "مصدر غير متاح"
-  },
-  {
-   "b": "Kelvinator",
-   "a": "تكييف",
-   "c": "PH",
-   "m": "حماية من ارتفاع الجهد.",
-   "k": "جهد عالي.",
-   "f": "المستخدم يشيك الكهربا. لو الكود رجع يبقى كهربائي.",
-   "s": "غير موثق",
-   "u": "",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "2",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "PH",
-   "appliance_canonical": "تكييف",
-   "code_aliases": [],
-   "merged_from": [
-    3122
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ARMA — أكواد أعطال تكييف Electrolux-Kelvinator الإنفرتر (موديلات KSV26/35/53/62/70/80)",
-     "u": "https://www.arma.org.au/wp-content/uploads/2017/02/Kelvinator-fault-codes.pdf",
-     "u2": "",
-     "l": "٢ — مصدر فني",
-     "lv": "2"
-    }
-   ],
-   "ba": "كلفيناتور",
-   "sa": "افصل التكييف من الكهربا واقفل القاطع بتاعه قبل أي حاجة، ومتفتحش اللوحة بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
-   "j": "المستخدم",
-   "x": "كلفيناتور (Kelvinator) تكييف سبليت إنفرتر — موديلات KSV26/35/53/62/70/80 — تكييف سبليت",
-   "sx": "مصدر غير متاح"
-  },
-  {
-   "b": "Kelvinator",
-   "a": "تكييف",
-   "c": "PL",
-   "m": "حماية من انخفاض الجهد.",
-   "k": "جهد واطي.",
-   "f": "المستخدم يشيك الكهربا. لو الكود رجع يبقى كهربائي.",
-   "s": "غير موثق",
-   "u": "",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "2",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "PL",
-   "appliance_canonical": "تكييف",
-   "code_aliases": [],
-   "merged_from": [
-    3123
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ARMA — أكواد أعطال تكييف Electrolux-Kelvinator الإنفرتر (موديلات KSV26/35/53/62/70/80)",
-     "u": "https://www.arma.org.au/wp-content/uploads/2017/02/Kelvinator-fault-codes.pdf",
-     "u2": "",
-     "l": "٢ — مصدر فني",
-     "lv": "2"
-    }
-   ],
-   "ba": "كلفيناتور",
-   "sa": "افصل التكييف من الكهربا واقفل القاطع بتاعه قبل أي حاجة، ومتفتحش اللوحة بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
-   "j": "المستخدم",
    "x": "كلفيناتور (Kelvinator) تكييف سبليت إنفرتر — موديلات KSV26/35/53/62/70/80 — تكييف سبليت",
    "sx": "مصدر غير متاح"
   },
@@ -174181,198 +174002,6 @@
   {
    "b": "LG",
    "a": "ثلاجة",
-   "c": "Er H2",
-   "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
-   "k": "",
-   "f": "مفيش خطوة آمنة، فني",
-   "s": "غير موثق",
-   "u": "https://www.lg.com/us/support/help-library/how-to-troubleshoot-the-error-codes-on-your-lg-refrigerator-co-od-sd-ci-if-cf-iu-dh-d1-d2-d-h1-h2-fs-rs-f1-f2-us-ls-e1-e2-r-ds-is-id-gs-and-gf--20155399831331",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "1",
-   "code_kind": "spaced_code",
-   "visible": true,
-   "code_canonical": "ERH2",
-   "appliance_canonical": "ثلاجة",
-   "code_aliases": [],
-   "merged_from": [
-    3319
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "LG US — صفحة أكواد الثلاجات (المصدر إنجليزي): الصفحة بتدّي معنى عام واحد لكل الأكواد دي",
-     "u": "https://www.lg.com/us/support/help-library/how-to-troubleshoot-the-error-codes-on-your-lg-refrigerator-co-od-sd-ci-if-cf-iu-dh-d1-d2-d-h1-h2-fs-rs-f1-f2-us-ls-e1-e2-r-ds-is-id-gs-and-gf--20155399831331",
-     "u2": "",
-     "l": "١ — وثيقة الشركة المصنعة",
-     "lv": "1"
-    }
-   ],
-   "ba": "إل جي",
-   "sa": "افصل فيش الثلاجة من الكهربا قبل أي حاجة، ومتفتحش الضهر ولا تلمس الكمبروسر ولا المكثف ولا أي سلك وهي موصولة — المكثف بيحتفظ بشحنة حتى بعد ما تفصلها. ومتفتحش دورة التبريد بنفسك لأن الغاز مضغوط، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
-   "br": [
-    {
-     "c": "Er CF",
-     "m": "مروحة المكثّف / غرفة الماكينة",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-cf/"
-    },
-    {
-     "c": "Er dH",
-     "m": "فشل إذابة الجليد",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-dh/"
-    },
-    {
-     "c": "Er FF",
-     "m": "خطأ Er FF في ثلاجة LG (ويظهر E FF أو FF): موتور مروحة الفريزر لا يعمل بشكل طبيعي. وقائمة أكواد LG الرقمية تقول إنه لا تُ",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-ff/"
-    },
-    {
-     "c": "Er FS",
-     "m": "حساس حرارة الفريزر",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-fs/"
-    },
-    {
-     "c": "Er gF",
-     "m": "مقياس تدفق الماء / ضغط منخفض",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-gf/"
-    },
-    {
-     "c": "ER IF",
-     "m": "خطأ Er IF في ثلاجة LG (ويظهر IF أو E IF أو F1 في أحد أدلة LG): خطأ مروحة ماكينة الثلج، أي المروحة التي تنقل الهواء البار",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-if/"
-    },
-    {
-     "c": "Er RF",
-     "m": "مروحة التلاجة فيها مشكلة",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-rf/"
-    },
-    {
-     "c": "Er dS",
-     "m": "حساس الإذابة فيه مشكلة",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-ds/"
-    },
-    {
-     "c": "Er rS",
-     "m": "حساس التلاجة فيه مشكلة",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-rs/"
-    },
-    {
-     "c": "Er IS",
-     "m": "حساس صانع التلج فيه مشكلة",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-is/"
-    },
-    {
-     "c": "Er CO",
-     "m": "عطل تواصل بين البوردة الرئيسية والشاشة",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-co/"
-    },
-    {
-     "c": "Er Od",
-     "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-od/"
-    },
-    {
-     "c": "Er Sd",
-     "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-sd/"
-    },
-    {
-     "c": "Er CI",
-     "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-ci/"
-    },
-    {
-     "c": "Er IU",
-     "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-iu/"
-    },
-    {
-     "c": "Er d1",
-     "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-d1/"
-    },
-    {
-     "c": "Er d2",
-     "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-d2/"
-    },
-    {
-     "c": "Er H1",
-     "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-h1/"
-    },
-    {
-     "c": "Er F1",
-     "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-f1/"
-    },
-    {
-     "c": "Er F2",
-     "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-f2/"
-    },
-    {
-     "c": "Er US",
-     "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-us/"
-    },
-    {
-     "c": "Er LS",
-     "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-ls/"
-    },
-    {
-     "c": "Er E1",
-     "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-e1/"
-    },
-    {
-     "c": "Er E2",
-     "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-e2/"
-    },
-    {
-     "c": "Er Id",
-     "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-id/"
-    },
-    {
-     "c": "Er gS",
-     "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-gs/"
-    }
-   ],
-   "own": "افصل الكهربا والمية قبل أي حاجة. الكود ده محتاج فني — متحاولش تفتح الجهاز بنفسك."
-  },
-  {
-   "b": "LG",
-   "a": "ثلاجة",
    "c": "Er Id",
    "m": "عطل في أحد المكونات الداخلية للثلاجة (مكوّن تالف أو دائرة تحكم أو سلك مفصول).",
    "k": "خلل في مكوّن داخلي أو دائرة التحكم أو توصيل سلكي.",
@@ -177425,134 +177054,6 @@
   },
   {
    "b": "LG",
-   "a": "سطح طبخ",
-   "c": "CF7",
-   "m": "خطأ اتصال بين المفاتيح والشاشة في وحدات التحكم",
-   "k": "",
-   "f": "",
-   "s": "غير موثق",
-   "u": "https://appliancecodebase.com/lg/range/lsgl6335f/\nhttps://appliancecodebase.com/lg/range/lre3061st/\nhttps://appliancecodebase.com/lg/range/lrg3061st/",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "3",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "CF7",
-   "appliance_canonical": "سطح طبخ",
-   "code_aliases": [],
-   "merged_from": [
-    3360
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/lg/range/lsgl6335f/\nhttps://appliancecodebase.com/lg/range/lre3061st/\nhttps://appliancecodebase.com/lg/range/lrg3061st/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    }
-   ],
-   "sa": "اقفل كهربا سطح الطبخ من القاطع قبل أي حاجة، ومتفتحش الجزء السفلي ولا تلمس أي سلك وهو متوصّل، وسيبه يبرد قبل أي تنضيف — ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول."
-  },
-  {
-   "b": "LG",
-   "a": "سطح طبخ",
-   "c": "F20",
-   "m": "فشل نظام قفل باب الفرن",
-   "k": "",
-   "f": "",
-   "s": "غير موثق",
-   "u": "https://appliancecodebase.com/lg/range/lsgl6335f/\nhttps://appliancecodebase.com/lg/range/lre3061st/\nhttps://appliancecodebase.com/lg/range/lrg3061st/",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "3",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "F20",
-   "appliance_canonical": "سطح طبخ",
-   "code_aliases": [],
-   "merged_from": [
-    3361
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/lg/range/lsgl6335f/\nhttps://appliancecodebase.com/lg/range/lre3061st/\nhttps://appliancecodebase.com/lg/range/lrg3061st/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    }
-   ],
-   "sa": "اقفل كهربا سطح الطبخ من القاطع قبل أي حاجة، ومتفتحش الجزء السفلي ولا تلمس أي سلك وهو متوصّل، وسيبه يبرد قبل أي تنضيف — ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول."
-  },
-  {
-   "b": "LG",
-   "a": "سطح طبخ",
-   "c": "F27",
-   "m": "توقف أو قفل مروحة تبريد الفرن أثناء التنظيف الذاتي",
-   "k": "",
-   "f": "",
-   "s": "غير موثق",
-   "u": "https://appliancecodebase.com/lg/range/lsgl6335f/\nhttps://appliancecodebase.com/lg/range/lre3061st/\nhttps://appliancecodebase.com/lg/range/lrg3061st/",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "3",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "F27",
-   "appliance_canonical": "سطح طبخ",
-   "code_aliases": [],
-   "merged_from": [
-    3362
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/lg/range/lsgl6335f/\nhttps://appliancecodebase.com/lg/range/lre3061st/\nhttps://appliancecodebase.com/lg/range/lrg3061st/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    }
-   ],
-   "sa": "اقفل كهربا سطح الطبخ من القاطع قبل أي حاجة، ومتفتحش الجزء السفلي ولا تلمس أي سلك وهو متوصّل، وسيبه يبرد قبل أي تنضيف — ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول."
-  },
-  {
-   "b": "LG",
-   "a": "سطح طبخ",
-   "c": "F3",
-   "m": "قِصر أو التصاق مفتاح في لوحة اللمس",
-   "k": "",
-   "f": "",
-   "s": "غير موثق",
-   "u": "https://appliancecodebase.com/lg/range/lsgl6335f/\nhttps://appliancecodebase.com/lg/range/lre3061st/\nhttps://appliancecodebase.com/lg/range/lrg3061st/",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "3",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "F3",
-   "appliance_canonical": "سطح طبخ",
-   "code_aliases": [],
-   "merged_from": [
-    3363
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ملف أحمد — ApplianceCodebase + ErrBase",
-     "u": "https://appliancecodebase.com/lg/range/lsgl6335f/\nhttps://appliancecodebase.com/lg/range/lre3061st/\nhttps://appliancecodebase.com/lg/range/lrg3061st/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    }
-   ],
-   "sa": "اقفل كهربا سطح الطبخ من القاطع قبل أي حاجة، ومتفتحش الجزء السفلي ولا تلمس أي سلك وهو متوصّل، وسيبه يبرد قبل أي تنضيف — ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول."
-  },
-  {
-   "b": "LG",
    "a": "غسالة أطباق",
    "c": "AE",
    "m": "تسريب داخلي: فيوت سويتش الأمان اشتغل.",
@@ -180254,47 +179755,6 @@
   {
    "b": "LG",
    "a": "فرن",
-   "c": "F27",
-   "m": "توقف أو قفل مروحة تبريد الفرن أثناء التنظيف الذاتي",
-   "k": "",
-   "f": "",
-   "s": "غير موثق",
-   "u": "https://appliancecodebase.com/lg/range/lsgl6335f/\nhttps://appliancecodebase.com/lg/range/lre3061st/\nhttps://appliancecodebase.com/lg/range/lrg3061st/",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "3",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "F27",
-   "appliance_canonical": "فرن",
-   "code_aliases": [],
-   "merged_from": [
-    3438
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/lg/range/lsgl6335f/\nhttps://appliancecodebase.com/lg/range/lre3061st/\nhttps://appliancecodebase.com/lg/range/lrg3061st/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    }
-   ],
-   "ba": "إل جي",
-   "sa": "افصل فيش الفرن من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
-   "br": [
-    {
-     "c": "F20",
-     "m": "فشل نظام قفل باب الفرن",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/oven/f20/"
-    }
-   ]
-  },
-  {
-   "b": "LG",
-   "a": "فرن",
    "c": "F3",
    "m": "حساس الفرن مفتوح (دايرة الحساس مقطوعة)",
    "k": "حساس الفرن أو توصيله",
@@ -180332,40 +179792,6 @@
    ],
    "sa": "افصل فيش الفرن من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
    "src_kind": "third_party"
-  },
-  {
-   "b": "LG",
-   "a": "فرن",
-   "c": "F7",
-   "m": "الفرن مش بيسخّن",
-   "k": "",
-   "f": "اضغط Clear/Off لوقف الصفير افصل الكهربا أو القاطع ٣–٥ دقايق رجّع الكهربا وشغّل لو رجع، فني",
-   "s": "غير موثق",
-   "u": "https://www.lg.com/ca_en/support/product-support/troubleshoot/help-library/cs-CT20098053-1358261948526-error-codes/",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "2",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "F7",
-   "appliance_canonical": "فرن",
-   "code_aliases": [],
-   "merged_from": [
-    3441
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "الوثيقة المذكورة مش فيها الكود ده — المصدر الأصلي: LG Canada — صفحة عطل الفرن الكهربائي (إنجليزي)",
-     "u": "https://www.lg.com/ca_en/support/product-support/troubleshoot/help-library/cs-CT20098053-1358261948526-error-codes/",
-     "u2": "",
-     "l": "٢ — مصدر فني",
-     "lv": "2"
-    }
-   ],
-   "ba": "إل جي",
-   "sa": "افصل فيش الفرن من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
-   "own": "افصل الكهربا والمية قبل أي حاجة. الكود ده محتاج فني — متحاولش تفتح الجهاز بنفسك."
   },
   {
    "b": "LG",
@@ -180689,7 +180115,7 @@
    "m": "مصهر المنزل تالف أو القاطع فصل أو حدث انقطاع تيار: افحص التغذية الكهربائية",
    "k": "",
    "f": "",
-   "s": "غير موثق",
+   "s": "قناة وصفحة خبير الأجهزة",
    "u": "https://appliancecodebase.com/lg/dryer/dle6100w/",
    "l": "غير متحقق — محتاج فحص",
    "lv": "3",
@@ -181031,46 +180457,6 @@
   {
    "b": "LG",
    "a": "مجفف ملابس",
-   "c": "FLOW",
-   "m": "مؤشر SENSE TM يعرض أربع شرطات أثناء دورة التجفيف",
-   "k": "",
-   "f": "",
-   "s": "غير موثق",
-   "u": "https://appliancecodebase.com/lg/dryer/dle7000/",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "3",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "FLOW",
-   "appliance_canonical": "مجفف ملابس",
-   "code_aliases": [],
-   "merged_from": [
-    3447,
-    3482
-   ],
-   "status": "merged_ok",
-   "record_type": "notice",
-   "sources": [
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/lg/dryer/dle7000/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    },
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/lg/dryer/dle7000/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    }
-   ],
-   "sa": "افصل فيش المجفف من الكهربا قبل أي حاجة، ونضّف فلتر الوبر قبل كل دورة، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول."
-  },
-  {
-   "b": "LG",
-   "a": "مجفف ملابس",
    "c": "FO",
    "m": "الفلتر مش مركّب صح — الشاشة بتقول INSERT FILTER",
    "k": "الفلتر مش داخل مكانه للآخر",
@@ -181128,46 +180514,6 @@
      "u2": "",
      "l": "١ — وثيقة الشركة المصنعة",
      "lv": "1"
-    }
-   ],
-   "sa": "افصل فيش المجفف من الكهربا قبل أي حاجة، ونضّف فلتر الوبر قبل كل دورة، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول."
-  },
-  {
-   "b": "LG",
-   "a": "مجفف ملابس",
-   "c": "GZG",
-   "m": "افحص توصيل ريلايات الأطراف جيدًا",
-   "k": "",
-   "f": "",
-   "s": "غير موثق",
-   "u": "https://appliancecodebase.com/lg/dryer/dlgx3371w/",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "3",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "GZG",
-   "appliance_canonical": "مجفف ملابس",
-   "code_aliases": [],
-   "merged_from": [
-    3448,
-    3485
-   ],
-   "status": "merged_ok",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/lg/dryer/dlgx3371w/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    },
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/lg/dryer/dlgx3371w/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
     }
    ],
    "sa": "افصل فيش المجفف من الكهربا قبل أي حاجة، ونضّف فلتر الوبر قبل كل دورة، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول."
@@ -181247,46 +180593,6 @@
      "u2": "",
      "l": "١ — وثيقة الشركة المصنعة",
      "lv": "1"
-    }
-   ],
-   "sa": "افصل فيش المجفف من الكهربا قبل أي حاجة، ونضّف فلتر الوبر قبل كل دورة، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول."
-  },
-  {
-   "b": "LG",
-   "a": "مجفف ملابس",
-   "c": "IQ",
-   "m": "الشاشة تعرض نصًا مشوشًا (احتمال خلل في لوحة التحكم)",
-   "k": "",
-   "f": "",
-   "s": "غير موثق",
-   "u": "https://appliancecodebase.com/lg/dryer/dle7000/",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "3",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "IQ",
-   "appliance_canonical": "مجفف ملابس",
-   "code_aliases": [],
-   "merged_from": [
-    3450,
-    3488
-   ],
-   "status": "merged_ok",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/lg/dryer/dle7000/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    },
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/lg/dryer/dle7000/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
     }
    ],
    "sa": "افصل فيش المجفف من الكهربا قبل أي حاجة، ونضّف فلتر الوبر قبل كل دورة، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول."
@@ -181390,46 +180696,6 @@
      "u2": "",
      "l": "١ — وثيقة الشركة المصنعة",
      "lv": "1"
-    }
-   ],
-   "sa": "افصل فيش المجفف من الكهربا قبل أي حاجة، ونضّف فلتر الوبر قبل كل دورة، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول."
-  },
-  {
-   "b": "LG",
-   "a": "مجفف ملابس",
-   "c": "LONG",
-   "m": "مجاري العادم مسدودة أو متسخة أو طويلة جدًا: الملابس تحتاج وقتًا طويلًا للتجفيف، افحص التهوية",
-   "k": "",
-   "f": "",
-   "s": "غير موثق",
-   "u": "https://appliancecodebase.com/lg/dryer/dle6100w/",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "3",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "LONG",
-   "appliance_canonical": "مجفف ملابس",
-   "code_aliases": [],
-   "merged_from": [
-    3451,
-    3492
-   ],
-   "status": "merged_ok",
-   "record_type": "notice",
-   "sources": [
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/lg/dryer/dle6100w/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    },
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/lg/dryer/dle6100w/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
     }
    ],
    "sa": "افصل فيش المجفف من الكهربا قبل أي حاجة، ونضّف فلتر الوبر قبل كل دورة، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول."
@@ -181672,7 +180938,7 @@
    "m": "تلف حساس الحرارة: أطفئ المجفف واتصل بالصيانة",
    "k": "",
    "f": "",
-   "s": "غير موثق",
+   "s": "قناة وصفحة خبير الأجهزة",
    "u": "https://appliancecodebase.com/lg/dryer/dlex3850/",
    "l": "غير متحقق — محتاج فحص",
    "lv": "3",
@@ -182036,51 +181302,11 @@
   {
    "b": "LG",
    "a": "مجفف ملابس",
-   "c": "TEZ",
-   "m": "تلف حساس الحرارة: أطفئ الجهاز واتصل بالصيانة",
-   "k": "",
-   "f": "",
-   "s": "غير موثق",
-   "u": "https://appliancecodebase.com/lg/dryer/dle8200w/",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "3",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "TEZ",
-   "appliance_canonical": "مجفف ملابس",
-   "code_aliases": [],
-   "merged_from": [
-    3461,
-    3509
-   ],
-   "status": "merged_ok",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/lg/dryer/dle8200w/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    },
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/lg/dryer/dle8200w/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    }
-   ],
-   "sa": "افصل فيش المجفف من الكهربا قبل أي حاجة، ونضّف فلتر الوبر قبل كل دورة، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول."
-  },
-  {
-   "b": "LG",
-   "a": "مجفف ملابس",
    "c": "THE",
    "m": "نظام العادم يحتاج تنظيفًا أو استبدالًا (لا تستخدم الجهاز حتى يُعالج)",
    "k": "",
    "f": "",
-   "s": "غير موثق",
+   "s": "قناة وصفحة خبير الأجهزة",
    "u": "https://appliancecodebase.com/lg/dryer/dle7000/",
    "l": "غير متحقق — محتاج فحص",
    "lv": "3",
@@ -188877,6 +188103,37 @@
   {
    "b": "Midea",
    "a": "تكييف",
+   "c": "AS",
+   "m": "حساس الرطوبة في مزيل الرطوبة",
+   "k": "",
+   "f": "",
+   "s": "قناة وصفحة خبير الأجهزة",
+   "u": "https://faultdex.com/portable-ac/",
+   "l": "غير متحقق — محتاج فحص",
+   "lv": "3",
+   "code_kind": "code",
+   "visible": true,
+   "code_canonical": "AS",
+   "appliance_canonical": "تكييف",
+   "code_aliases": [],
+   "merged_from": [
+    3686
+   ],
+   "status": "single",
+   "record_type": "code",
+   "sources": [
+    {
+     "s": "ملف أحمد — FaultDex",
+     "u": "https://faultdex.com/portable-ac/",
+     "u2": "",
+     "l": "٣ — مصدر واحد غير مؤكد",
+     "lv": "3"
+    }
+   ]
+  },
+  {
+   "b": "Midea",
+   "a": "تكييف",
    "c": "CP",
    "m": "مش أكواد أعطال: F تذكير تغيير الفلتر، FP تدفئة والغرفة أقل من ٨ درجات، FC تبريد قسري، AP وضع الاتصال بالواي فاي، CP إيقاف من الريموت.",
    "k": "حالات عرض عادية.",
@@ -193835,6 +193092,46 @@
    ],
    "sa": "افصل فيش المجفف من الكهربا قبل أي حاجة، ونضّف فلتر الوبر قبل كل دورة، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
    "m_prev": "خطأ حساس الرطوبة: اتصل بمركز صيانة معتمد"
+  },
+  {
+   "b": "Midea",
+   "a": "مجفف ملابس",
+   "c": "NOT",
+   "m": "انقطاع التيار: القابس غير مثبت جيدًا، أو الملابس أكثر من الحد، أو الحرارة (نص المصدر مبتور)",
+   "k": "",
+   "f": "",
+   "s": "قناة وصفحة خبير الأجهزة",
+   "u": "https://appliancecodebase.com/midea/dryer/md-7388/",
+   "l": "غير متحقق — محتاج فحص",
+   "lv": "3",
+   "code_kind": "code",
+   "visible": true,
+   "code_canonical": "NOT",
+   "appliance_canonical": "مجفف ملابس",
+   "code_aliases": [],
+   "merged_from": [
+    3791,
+    3794
+   ],
+   "status": "merged_ok",
+   "record_type": "code",
+   "sources": [
+    {
+     "s": "ملف أحمد — ApplianceCodebase",
+     "u": "https://appliancecodebase.com/midea/dryer/md-7388/",
+     "u2": "",
+     "l": "٣ — مصدر واحد غير مؤكد",
+     "lv": "3"
+    },
+    {
+     "s": "ملف أحمد — ApplianceCodebase",
+     "u": "https://appliancecodebase.com/midea/dryer/md-7388/",
+     "u2": "",
+     "l": "٣ — مصدر واحد غير مؤكد",
+     "lv": "3"
+    }
+   ],
+   "sa": "افصل فيش المجفف من الكهربا قبل أي حاجة، ونضّف فلتر الوبر قبل كل دورة، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول."
   },
   {
    "b": "Midea",
@@ -215950,166 +215247,6 @@
   {
    "b": "Samsung",
    "a": "سطح طبخ",
-   "c": "E-08",
-   "m": "الفرن لا يصل أو لا يحافظ على درجة الحرارة المضبوطة",
-   "k": "",
-   "f": "",
-   "s": "غير موثق",
-   "u": "https://appliancecodebase.com/samsung/range/ne63a6511ss/\nhttps://appliancecodebase.com/samsung/range/ne63t8111ss/\nhttps://appliancecodebase.com/samsung/range/ne59r4321ss/",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "3",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "E8",
-   "appliance_canonical": "سطح طبخ",
-   "code_aliases": [],
-   "merged_from": [
-    4328
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ملف أحمد — ApplianceCodebase + ErrBase",
-     "u": "https://appliancecodebase.com/samsung/range/ne63a6511ss/\nhttps://appliancecodebase.com/samsung/range/ne63t8111ss/\nhttps://appliancecodebase.com/samsung/range/ne59r4321ss/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    }
-   ],
-   "sa": "اقفل كهربا سطح الطبخ من القاطع قبل أي حاجة، ومتفتحش الجزء السفلي ولا تلمس أي سلك وهو متوصّل، وسيبه يبرد قبل أي تنضيف — ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول."
-  },
-  {
-   "b": "Samsung",
-   "a": "سطح طبخ",
-   "c": "E-0A",
-   "m": "اكتشاف ارتفاع حرارة الفرن فوق 650 فهرنهايت أثناء دورة طهي عادية",
-   "k": "",
-   "f": "",
-   "s": "غير موثق",
-   "u": "https://appliancecodebase.com/samsung/range/ne63a6511ss/\nhttps://appliancecodebase.com/samsung/range/ne63t8111ss/\nhttps://appliancecodebase.com/samsung/range/ne59r4321ss/",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "3",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "E0A",
-   "appliance_canonical": "سطح طبخ",
-   "code_aliases": [],
-   "merged_from": [
-    4329
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/samsung/range/ne63a6511ss/\nhttps://appliancecodebase.com/samsung/range/ne63t8111ss/\nhttps://appliancecodebase.com/samsung/range/ne59r4321ss/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    }
-   ],
-   "sa": "اقفل كهربا سطح الطبخ من القاطع قبل أي حاجة، ومتفتحش الجزء السفلي ولا تلمس أي سلك وهو متوصّل، وسيبه يبرد قبل أي تنضيف — ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول."
-  },
-  {
-   "b": "Samsung",
-   "a": "سطح طبخ",
-   "c": "E-27",
-   "m": "اكتشاف دائرة مفتوحة في حساس حرارة الفرن",
-   "k": "",
-   "f": "",
-   "s": "غير موثق",
-   "u": "https://appliancecodebase.com/samsung/range/ne63a6511ss/\nhttps://appliancecodebase.com/samsung/range/ne63t8111ss/\nhttps://appliancecodebase.com/samsung/range/ne59r4321ss/",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "3",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "E27",
-   "appliance_canonical": "سطح طبخ",
-   "code_aliases": [],
-   "merged_from": [
-    4330
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/samsung/range/ne63a6511ss/\nhttps://appliancecodebase.com/samsung/range/ne63t8111ss/\nhttps://appliancecodebase.com/samsung/range/ne59r4321ss/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    }
-   ],
-   "sa": "اقفل كهربا سطح الطبخ من القاطع قبل أي حاجة، ومتفتحش الجزء السفلي ولا تلمس أي سلك وهو متوصّل، وسيبه يبرد قبل أي تنضيف — ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول."
-  },
-  {
-   "b": "Samsung",
-   "a": "سطح طبخ",
-   "c": "E-28",
-   "m": "اكتشاف قِصر في حساس حرارة الفرن",
-   "k": "",
-   "f": "",
-   "s": "غير موثق",
-   "u": "https://appliancecodebase.com/samsung/range/ne63a6511ss/\nhttps://appliancecodebase.com/samsung/range/ne63t8111ss/\nhttps://appliancecodebase.com/samsung/range/ne59r4321ss/",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "3",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "E28",
-   "appliance_canonical": "سطح طبخ",
-   "code_aliases": [],
-   "merged_from": [
-    4331
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/samsung/range/ne63a6511ss/\nhttps://appliancecodebase.com/samsung/range/ne63t8111ss/\nhttps://appliancecodebase.com/samsung/range/ne59r4321ss/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    }
-   ],
-   "sa": "اقفل كهربا سطح الطبخ من القاطع قبل أي حاجة، ومتفتحش الجزء السفلي ولا تلمس أي سلك وهو متوصّل، وسيبه يبرد قبل أي تنضيف — ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول."
-  },
-  {
-   "b": "Samsung",
-   "a": "سطح طبخ",
-   "c": "E-OE",
-   "m": "فشل آلية قفل باب الفرن أثناء أو بعد التنظيف الذاتي",
-   "k": "",
-   "f": "",
-   "s": "غير موثق",
-   "u": "https://appliancecodebase.com/samsung/range/ne63a6511ss/\nhttps://appliancecodebase.com/samsung/range/ne63t8111ss/\nhttps://appliancecodebase.com/samsung/range/ne59r4321ss/",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "3",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "EOE",
-   "appliance_canonical": "سطح طبخ",
-   "code_aliases": [],
-   "merged_from": [
-    4332
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/samsung/range/ne63a6511ss/\nhttps://appliancecodebase.com/samsung/range/ne63t8111ss/\nhttps://appliancecodebase.com/samsung/range/ne59r4321ss/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    }
-   ],
-   "sa": "اقفل كهربا سطح الطبخ من القاطع قبل أي حاجة، ومتفتحش الجزء السفلي ولا تلمس أي سلك وهو متوصّل، وسيبه يبرد قبل أي تنضيف — ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول."
-  },
-  {
-   "b": "Samsung",
-   "a": "سطح طبخ",
    "c": "tESt",
    "m": "البوتاجاز في وضع العرض التجاري وكل وظائف التسخين معطّلة",
    "k": "البوتاجاز في وضع العرض (Demo mode): الفرن والسطح مش هيسخنوا، لكن الشعلات الغاز هتولّع عادي.",
@@ -216610,39 +215747,6 @@
    "aud": 1,
    "pas": "fetch",
    "own": "افصل الكهربا والمية قبل أي حاجة. اتأكد من الفلتر وخرطوم التصريف. لو لسه مش بتصرّف، صيانة."
-  },
-  {
-   "b": "Samsung",
-   "a": "غسالة أطباق",
-   "c": "60",
-   "m": "لا ماء: الصنبور غير مفتوح، أو مفتاح الضغط تالف، أو مشكلة في مضخة الغسيل",
-   "k": "",
-   "f": "",
-   "s": "غير موثق",
-   "u": "https://appliancecodebase.com/samsung/dishwasher/dw80cg4021sr/",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "3",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "60",
-   "appliance_canonical": "غسالة أطباق",
-   "code_aliases": [],
-   "merged_from": [
-    4350
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/samsung/dishwasher/dw80cg4021sr/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    }
-   ],
-   "ba": "سامسونج",
-   "sa": "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول."
   },
   {
    "b": "Samsung",
@@ -218015,105 +217119,6 @@
   {
    "b": "Samsung",
    "a": "غسالة أطباق",
-   "c": "N5",
-   "m": "خطأ موتور الموزع",
-   "k": "",
-   "f": "",
-   "s": "غير موثق",
-   "u": "https://appliancecodebase.com/samsung/dishwasher/dw80h99-series/",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "3",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "N5",
-   "appliance_canonical": "غسالة أطباق",
-   "code_aliases": [],
-   "merged_from": [
-    4391
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/samsung/dishwasher/dw80h99-series/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    }
-   ],
-   "ba": "سامسونج",
-   "sa": "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول."
-  },
-  {
-   "b": "Samsung",
-   "a": "غسالة أطباق",
-   "c": "N6",
-   "m": "خطأ في الموزع الثانوي",
-   "k": "",
-   "f": "",
-   "s": "غير موثق",
-   "u": "https://appliancecodebase.com/samsung/dishwasher/dw80h99-series/",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "3",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "N6",
-   "appliance_canonical": "غسالة أطباق",
-   "code_aliases": [],
-   "merged_from": [
-    4392
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/samsung/dishwasher/dw80h99-series/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    }
-   ],
-   "ba": "سامسونج",
-   "sa": "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول."
-  },
-  {
-   "b": "Samsung",
-   "a": "غسالة أطباق",
-   "c": "N8",
-   "m": "حماية من فيضان صمام الدخول",
-   "k": "",
-   "f": "",
-   "s": "غير موثق",
-   "u": "https://appliancecodebase.com/samsung/dishwasher/dw80h99-series/",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "3",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "N8",
-   "appliance_canonical": "غسالة أطباق",
-   "code_aliases": [],
-   "merged_from": [
-    4393
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/samsung/dishwasher/dw80h99-series/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    }
-   ],
-   "ba": "سامسونج",
-   "sa": "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول."
-  },
-  {
-   "b": "Samsung",
-   "a": "غسالة أطباق",
    "c": "OC",
    "m": "مية زيادة: فيه مية أكتر من اللازم في الغسالة.",
    "k": "ملء زيادة من محبس أو من قراية مستوى المياه.",
@@ -218606,72 +217611,6 @@
    "aud": 1,
    "pas": "fetch",
    "own": "افصل الكهربا والمية قبل أي حاجة. افحص مصدر الكهرباء والفيشة والكابل؛ ولو كان فيه ارتفاع مفاجئ، افصل القاطع وشغّله."
-  },
-  {
-   "b": "Samsung",
-   "a": "غسالة أطباق",
-   "c": "UUUU",
-   "m": "خطأ في تسلسل الدورة",
-   "k": "",
-   "f": "",
-   "s": "غير موثق",
-   "u": "https://appliancecodebase.com/samsung/dishwasher/dw80r9950-series/",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "3",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "UUUU",
-   "appliance_canonical": "غسالة أطباق",
-   "code_aliases": [],
-   "merged_from": [
-    4410
-   ],
-   "status": "single",
-   "record_type": "notice",
-   "sources": [
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/samsung/dishwasher/dw80r9950-series/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    }
-   ],
-   "ba": "سامسونج",
-   "sa": "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول."
-  },
-  {
-   "b": "Samsung",
-   "a": "غسالة أطباق",
-   "c": "VLD",
-   "m": "تنشيط التشخيص الذكي",
-   "k": "",
-   "f": "",
-   "s": "غير موثق",
-   "u": "https://appliancecodebase.com/samsung/dishwasher/dw80h99-series/",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "3",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "VLD",
-   "appliance_canonical": "غسالة أطباق",
-   "code_aliases": [],
-   "merged_from": [
-    4411
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/samsung/dishwasher/dw80h99-series/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    }
-   ],
-   "ba": "سامسونج",
-   "sa": "افصل فيش غسالة الأطباق من الكهربا واقفل محبس المية قبل أي حاجة، ومتفتحش اللوحة السفلية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول."
   },
   {
    "b": "Samsung",
@@ -224757,59 +223696,6 @@
   {
    "b": "Samsung",
    "a": "غسالة ملابس",
-   "c": "DCI",
-   "m": "خطأ تلامس مفتاح الباب بسبب تشوه الخطاف",
-   "k": "عطل في توصيل مفتاح الباب بسبب تشوّه في خطاف (هوك) الباب.",
-   "f": "",
-   "s": "غير موثق",
-   "u": "https://appliancecodebase.com/samsung/washer/wd10t534abw/",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "2",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "DCI",
-   "appliance_canonical": "غسالة ملابس",
-   "code_aliases": [],
-   "merged_from": [
-    4523
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/samsung/washer/wd10t534abw/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    }
-   ],
-   "ba": "سامسونج",
-   "sa": "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
-   "br": [
-    {
-     "c": "dC1",
-     "m": "عطل باب: الغسالة مش شايفة الباب مقفول ومتأمّن.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/samsung/washing-machine/dc1/"
-    },
-    {
-     "c": "dC3",
-     "m": "عطل باب الإضافة (Add Door): الباب الصغير مش مقفول ومتأمّن.",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/samsung/washing-machine/dc3/"
-    },
-    {
-     "c": "DC6",
-     "m": "الفتح التلقائي للباب لا يعمل",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/samsung/washing-machine/dc6/"
-    }
-   ]
-  },
-  {
-   "b": "Samsung",
-   "a": "غسالة ملابس",
    "c": "ddC",
    "m": "عطل باب الإضافة (Add Door): الباب الصغير مش مقفول ومتأمّن.",
    "k": "هدوم محشورة في باب الإضافة، الكالون مش داخل، أو كالون بايظ.",
@@ -225050,47 +223936,6 @@
    "aud": 1,
    "pas": "fetch",
    "own": "افصل الكهربا والمية قبل أي حاجة. سيب الغسالة على الكهرباء واستنى؛ التحديث بياخد حوالي ربع ساعة والرسالة بتختفي. لو فضلت أكتر من نص ساعة والكهرباء شغالة ومفيش مشكلة واي فاي، صيانة."
-  },
-  {
-   "b": "Samsung",
-   "a": "غسالة ملابس",
-   "c": "DOC2",
-   "m": "خطأ مفتاح الباب أو مفتاح التشغيل",
-   "k": "عطل في مفتاح الباب أو مفتاح الكهربا.",
-   "f": "",
-   "s": "غير موثق",
-   "u": "https://appliancecodebase.com/samsung/washer/ww81cgc04aabe/",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "2",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "DOC2",
-   "appliance_canonical": "غسالة ملابس",
-   "code_aliases": [],
-   "merged_from": [
-    4530
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/samsung/washer/ww81cgc04aabe/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    }
-   ],
-   "ba": "سامسونج",
-   "sa": "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
-   "br": [
-    {
-     "c": "DOOR",
-     "m": "خطأ آلية قفل الباب: تحقق من محاذاة المزلاج وتوصيلات اللوحة الرئيسية",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/samsung/washing-machine/door/"
-    }
-   ]
   },
   {
    "b": "Samsung",
@@ -229214,301 +228059,6 @@
   {
    "b": "Samsung",
    "a": "فرن",
-   "c": "E-08",
-   "m": "الفرن لا يصل أو لا يحافظ على درجة الحرارة المضبوطة",
-   "k": "",
-   "f": "",
-   "s": "غير موثق",
-   "u": "https://appliancecodebase.com/samsung/range/ne63a6511ss/\nhttps://appliancecodebase.com/samsung/range/ne63t8111ss/\nhttps://appliancecodebase.com/samsung/range/ne59r4321ss/",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "3",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "E8",
-   "appliance_canonical": "فرن",
-   "code_aliases": [],
-   "merged_from": [
-    4607
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ملف أحمد — ApplianceCodebase + ErrBase",
-     "u": "https://appliancecodebase.com/samsung/range/ne63a6511ss/\nhttps://appliancecodebase.com/samsung/range/ne63t8111ss/\nhttps://appliancecodebase.com/samsung/range/ne59r4321ss/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    }
-   ],
-   "ba": "سامسونج",
-   "sa": "افصل فيش الفرن من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
-   "br": [
-    {
-     "c": "E-0A",
-     "m": "اكتشاف ارتفاع حرارة الفرن فوق 650 فهرنهايت أثناء دورة طهي عادية",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/samsung/oven/e-0a/"
-    },
-    {
-     "c": "E-27",
-     "m": "اكتشاف دائرة مفتوحة في حساس حرارة الفرن",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/samsung/oven/e-27/"
-    },
-    {
-     "c": "E-28",
-     "m": "اكتشاف قِصر في حساس حرارة الفرن",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/samsung/oven/e-28/"
-    },
-    {
-     "c": "E-OE",
-     "m": "فشل آلية قفل باب الفرن أثناء أو بعد التنظيف الذاتي",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/samsung/oven/e-oe/"
-    }
-   ]
-  },
-  {
-   "b": "Samsung",
-   "a": "فرن",
-   "c": "E-0A",
-   "m": "اكتشاف ارتفاع حرارة الفرن فوق 650 فهرنهايت أثناء دورة طهي عادية",
-   "k": "",
-   "f": "",
-   "s": "غير موثق",
-   "u": "https://appliancecodebase.com/samsung/range/ne63a6511ss/\nhttps://appliancecodebase.com/samsung/range/ne63t8111ss/\nhttps://appliancecodebase.com/samsung/range/ne59r4321ss/",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "3",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "E0A",
-   "appliance_canonical": "فرن",
-   "code_aliases": [],
-   "merged_from": [
-    4608
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/samsung/range/ne63a6511ss/\nhttps://appliancecodebase.com/samsung/range/ne63t8111ss/\nhttps://appliancecodebase.com/samsung/range/ne59r4321ss/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    }
-   ],
-   "ba": "سامسونج",
-   "sa": "افصل فيش الفرن من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
-   "br": [
-    {
-     "c": "E-08",
-     "m": "الفرن لا يصل أو لا يحافظ على درجة الحرارة المضبوطة",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/samsung/oven/e-08/"
-    },
-    {
-     "c": "E-27",
-     "m": "اكتشاف دائرة مفتوحة في حساس حرارة الفرن",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/samsung/oven/e-27/"
-    },
-    {
-     "c": "E-28",
-     "m": "اكتشاف قِصر في حساس حرارة الفرن",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/samsung/oven/e-28/"
-    },
-    {
-     "c": "E-OE",
-     "m": "فشل آلية قفل باب الفرن أثناء أو بعد التنظيف الذاتي",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/samsung/oven/e-oe/"
-    }
-   ]
-  },
-  {
-   "b": "Samsung",
-   "a": "فرن",
-   "c": "E-27",
-   "m": "اكتشاف دائرة مفتوحة في حساس حرارة الفرن",
-   "k": "",
-   "f": "",
-   "s": "غير موثق",
-   "u": "https://appliancecodebase.com/samsung/range/ne63a6511ss/\nhttps://appliancecodebase.com/samsung/range/ne63t8111ss/\nhttps://appliancecodebase.com/samsung/range/ne59r4321ss/",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "3",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "E27",
-   "appliance_canonical": "فرن",
-   "code_aliases": [],
-   "merged_from": [
-    4609
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/samsung/range/ne63a6511ss/\nhttps://appliancecodebase.com/samsung/range/ne63t8111ss/\nhttps://appliancecodebase.com/samsung/range/ne59r4321ss/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    }
-   ],
-   "ba": "سامسونج",
-   "sa": "افصل فيش الفرن من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
-   "br": [
-    {
-     "c": "E-08",
-     "m": "الفرن لا يصل أو لا يحافظ على درجة الحرارة المضبوطة",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/samsung/oven/e-08/"
-    },
-    {
-     "c": "E-0A",
-     "m": "اكتشاف ارتفاع حرارة الفرن فوق 650 فهرنهايت أثناء دورة طهي عادية",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/samsung/oven/e-0a/"
-    },
-    {
-     "c": "E-28",
-     "m": "اكتشاف قِصر في حساس حرارة الفرن",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/samsung/oven/e-28/"
-    },
-    {
-     "c": "E-OE",
-     "m": "فشل آلية قفل باب الفرن أثناء أو بعد التنظيف الذاتي",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/samsung/oven/e-oe/"
-    }
-   ]
-  },
-  {
-   "b": "Samsung",
-   "a": "فرن",
-   "c": "E-28",
-   "m": "اكتشاف قِصر في حساس حرارة الفرن",
-   "k": "",
-   "f": "",
-   "s": "غير موثق",
-   "u": "https://appliancecodebase.com/samsung/range/ne63a6511ss/\nhttps://appliancecodebase.com/samsung/range/ne63t8111ss/\nhttps://appliancecodebase.com/samsung/range/ne59r4321ss/",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "3",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "E28",
-   "appliance_canonical": "فرن",
-   "code_aliases": [],
-   "merged_from": [
-    4610
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/samsung/range/ne63a6511ss/\nhttps://appliancecodebase.com/samsung/range/ne63t8111ss/\nhttps://appliancecodebase.com/samsung/range/ne59r4321ss/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    }
-   ],
-   "ba": "سامسونج",
-   "sa": "افصل فيش الفرن من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
-   "br": [
-    {
-     "c": "E-08",
-     "m": "الفرن لا يصل أو لا يحافظ على درجة الحرارة المضبوطة",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/samsung/oven/e-08/"
-    },
-    {
-     "c": "E-0A",
-     "m": "اكتشاف ارتفاع حرارة الفرن فوق 650 فهرنهايت أثناء دورة طهي عادية",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/samsung/oven/e-0a/"
-    },
-    {
-     "c": "E-27",
-     "m": "اكتشاف دائرة مفتوحة في حساس حرارة الفرن",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/samsung/oven/e-27/"
-    },
-    {
-     "c": "E-OE",
-     "m": "فشل آلية قفل باب الفرن أثناء أو بعد التنظيف الذاتي",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/samsung/oven/e-oe/"
-    }
-   ]
-  },
-  {
-   "b": "Samsung",
-   "a": "فرن",
-   "c": "E-OE",
-   "m": "فشل آلية قفل باب الفرن أثناء أو بعد التنظيف الذاتي",
-   "k": "",
-   "f": "",
-   "s": "غير موثق",
-   "u": "https://appliancecodebase.com/samsung/range/ne63a6511ss/\nhttps://appliancecodebase.com/samsung/range/ne63t8111ss/\nhttps://appliancecodebase.com/samsung/range/ne59r4321ss/",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "3",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "EOE",
-   "appliance_canonical": "فرن",
-   "code_aliases": [],
-   "merged_from": [
-    4611
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/samsung/range/ne63a6511ss/\nhttps://appliancecodebase.com/samsung/range/ne63t8111ss/\nhttps://appliancecodebase.com/samsung/range/ne59r4321ss/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    }
-   ],
-   "ba": "سامسونج",
-   "sa": "افصل فيش الفرن من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
-   "br": [
-    {
-     "c": "E-08",
-     "m": "الفرن لا يصل أو لا يحافظ على درجة الحرارة المضبوطة",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/samsung/oven/e-08/"
-    },
-    {
-     "c": "E-0A",
-     "m": "اكتشاف ارتفاع حرارة الفرن فوق 650 فهرنهايت أثناء دورة طهي عادية",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/samsung/oven/e-0a/"
-    },
-    {
-     "c": "E-27",
-     "m": "اكتشاف دائرة مفتوحة في حساس حرارة الفرن",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/samsung/oven/e-27/"
-    },
-    {
-     "c": "E-28",
-     "m": "اكتشاف قِصر في حساس حرارة الفرن",
-     "l": null,
-     "p": "https://khabeeralbeit.com/c/samsung/oven/e-28/"
-    }
-   ]
-  },
-  {
-   "b": "Samsung",
-   "a": "فرن",
    "c": "Pr E",
    "m": "تسخين مبدئي: الفرن بيسخّن. ده طبيعي.",
    "k": "تسخين عادي.",
@@ -230860,38 +229410,6 @@
   {
    "b": "Samsung",
    "a": "مجفف ملابس",
-   "c": "dn",
-   "m": "تنزيل تحديث سوفتوير شغال — مش عطل",
-   "k": "",
-   "f": "متفصلش الكهربا والمجفف بيحدّث المجفف هيعيد التشغيل لوحده لو فضل ٢٤ ساعة، كلّم مركز الخدمة",
-   "s": "غير موثق",
-   "u": "https://www.samsung.com/uk/support/home-appliances/check-the-information-codes-of-the-dryer/",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "1",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "DN",
-   "appliance_canonical": "مجفف ملابس",
-   "code_aliases": [],
-   "merged_from": [
-    4692
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "Samsung UK — أكواد معلومات المجفف (المصدر إنجليزي)",
-     "u": "https://www.samsung.com/uk/support/home-appliances/check-the-information-codes-of-the-dryer/",
-     "u2": "",
-     "l": "١ — وثيقة الشركة المصنعة",
-     "lv": "1"
-    }
-   ],
-   "sa": "افصل فيش المجفف من الكهربا قبل أي حاجة، ونضّف فلتر الوبر قبل كل دورة، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول."
-  },
-  {
-   "b": "Samsung",
-   "a": "مجفف ملابس",
    "c": "dO",
    "m": "الدراير شغالة والباب مفتوح.",
    "k": "الباب مفتوح، أو فيشة/ضفيرة حساس الباب فيها سلك مفكوك أو مقطوع.",
@@ -231113,46 +229631,6 @@
   {
    "b": "Samsung",
    "a": "مجفف ملابس",
-   "c": "FIA",
-   "m": "إنذار فلتر الوبر: نظّف فلتر الوبر وافحص بيت الفلتر",
-   "k": "",
-   "f": "",
-   "s": "غير موثق",
-   "u": "https://appliancecodebase.com/samsung/dryer/dv42h5200ew/",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "3",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "FIA",
-   "appliance_canonical": "مجفف ملابس",
-   "code_aliases": [],
-   "merged_from": [
-    4639,
-    4698
-   ],
-   "status": "merged_ok",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/samsung/dryer/dv42h5200ew/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    },
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/samsung/dryer/dv42h5200ew/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    }
-   ],
-   "sa": "افصل فيش المجفف من الكهربا قبل أي حاجة، ونضّف فلتر الوبر قبل كل دورة، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول."
-  },
-  {
-   "b": "Samsung",
-   "a": "مجفف ملابس",
    "c": "HC",
    "m": "حرارة التسخين غير صحيحة أثناء التشغيل.",
    "k": "الدليل بيطلب مراجعة نظافة المبادل الحراري وفلتر الوبر.",
@@ -231331,51 +229809,11 @@
   {
    "b": "Samsung",
    "a": "مجفف ملابس",
-   "c": "II",
-   "m": "خطأ إدخال في لوحة التحكم: افحص توصيلات لوحة التحكم",
-   "k": "",
-   "f": "",
-   "s": "غير موثق",
-   "u": "https://appliancecodebase.com/samsung/dryer/dv42h5200ew/",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "3",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "II",
-   "appliance_canonical": "مجفف ملابس",
-   "code_aliases": [],
-   "merged_from": [
-    4642,
-    4705
-   ],
-   "status": "merged_ok",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/samsung/dryer/dv42h5200ew/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    },
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/samsung/dryer/dv42h5200ew/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    }
-   ],
-   "sa": "افصل فيش المجفف من الكهربا قبل أي حاجة، ونضّف فلتر الوبر قبل كل دورة، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول."
-  },
-  {
-   "b": "Samsung",
-   "a": "مجفف ملابس",
    "c": "IN",
    "m": "زمن تجفيف غير صحيح أو زائد: افحص توصيلات شريط الحساس",
    "k": "",
    "f": "",
-   "s": "غير موثق",
+   "s": "قناة وصفحة خبير الأجهزة",
    "u": "https://appliancecodebase.com/samsung/dryer/dv220aew/",
    "l": "غير متحقق — محتاج فحص",
    "lv": "3",
@@ -278316,39 +276754,6 @@
   {
    "b": "Whirlpool",
    "a": "ثلاجة",
-   "c": "CF",
-   "m": "فشل الاتصال",
-   "k": "",
-   "f": "",
-   "s": "غير موثق",
-   "u": "https://appliancecodebase.com/whirlpool/refrigerator/wrf535swhz/\nhttps://appliancecodebase.com/whirlpool/refrigerator/wrs325sdhz/\nhttps://appliancecodebase.com/whirlpool/refrigerator/wrx735sdhz/",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "3",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "CF",
-   "appliance_canonical": "ثلاجة",
-   "code_aliases": [],
-   "merged_from": [
-    5742
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/whirlpool/refrigerator/wrf535swhz/\nhttps://appliancecodebase.com/whirlpool/refrigerator/wrs325sdhz/\nhttps://appliancecodebase.com/whirlpool/refrigerator/wrx735sdhz/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    }
-   ],
-   "ba": "ويرلبول",
-   "sa": "افصل فيش الثلاجة من الكهربا قبل أي حاجة، ومتفتحش الضهر ولا تلمس الكمبروسر ولا المكثف ولا أي سلك وهي موصولة — المكثف بيحتفظ بشحنة حتى بعد ما تفصلها. ومتفتحش دورة التبريد بنفسك لأن الغاز مضغوط، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول."
-  },
-  {
-   "b": "Whirlpool",
-   "a": "ثلاجة",
    "c": "F3E1",
    "m": "حساس حرارة كابينة التلاجة",
    "k": "المصدر مبيذكرش السبب",
@@ -279019,39 +277424,6 @@
   {
    "b": "Whirlpool",
    "a": "ثلاجة",
-   "c": "F9",
-   "m": "تلف حساس حرارة قسم التبريد",
-   "k": "",
-   "f": "",
-   "s": "غير موثق",
-   "u": "https://appliancecodebase.com/whirlpool/refrigerator/wrf535swhz/\nhttps://appliancecodebase.com/whirlpool/refrigerator/wrs325sdhz/\nhttps://appliancecodebase.com/whirlpool/refrigerator/wrx735sdhz/",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "3",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "F9",
-   "appliance_canonical": "ثلاجة",
-   "code_aliases": [],
-   "merged_from": [
-    5754
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ملف أحمد — ApplianceCodebase",
-     "u": "https://appliancecodebase.com/whirlpool/refrigerator/wrf535swhz/\nhttps://appliancecodebase.com/whirlpool/refrigerator/wrs325sdhz/\nhttps://appliancecodebase.com/whirlpool/refrigerator/wrx735sdhz/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    }
-   ],
-   "ba": "ويرلبول",
-   "sa": "افصل فيش الثلاجة من الكهربا قبل أي حاجة، ومتفتحش الضهر ولا تلمس الكمبروسر ولا المكثف ولا أي سلك وهي موصولة — المكثف بيحتفظ بشحنة حتى بعد ما تفصلها. ومتفتحش دورة التبريد بنفسك لأن الغاز مضغوط، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول."
-  },
-  {
-   "b": "Whirlpool",
-   "a": "ثلاجة",
    "c": "FA E1",
    "m": "مروحة مبخر قسم التبريد",
    "k": "",
@@ -279369,39 +277741,6 @@
     }
    ],
    "own": "افصل الكهربا والمية قبل أي حاجة. الكود ده محتاج فني — متحاولش تفتح الجهاز بنفسك."
-  },
-  {
-   "b": "Whirlpool",
-   "a": "ثلاجة",
-   "c": "PO",
-   "m": "مؤشر انقطاع التيار",
-   "k": "",
-   "f": "",
-   "s": "غير موثق",
-   "u": "https://faultdex.com/refrigerators/\nhttps://appliancecodebase.com/whirlpool/refrigerator/wrf535swhz/\nhttps://appliancecodebase.com/whirlpool/refrigerator/wrs325sdhz/",
-   "l": "غير متحقق — محتاج فحص",
-   "lv": "3",
-   "code_kind": "code",
-   "visible": true,
-   "code_canonical": "PO",
-   "appliance_canonical": "ثلاجة",
-   "code_aliases": [],
-   "merged_from": [
-    5762
-   ],
-   "status": "single",
-   "record_type": "code",
-   "sources": [
-    {
-     "s": "ملف أحمد — FaultDex + ApplianceCodebase + ErrBase",
-     "u": "https://faultdex.com/refrigerators/\nhttps://appliancecodebase.com/whirlpool/refrigerator/wrf535swhz/\nhttps://appliancecodebase.com/whirlpool/refrigerator/wrs325sdhz/",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
-    }
-   ],
-   "ba": "ويرلبول",
-   "sa": "افصل فيش الثلاجة من الكهربا قبل أي حاجة، ومتفتحش الضهر ولا تلمس الكمبروسر ولا المكثف ولا أي سلك وهي موصولة — المكثف بيحتفظ بشحنة حتى بعد ما تفصلها. ومتفتحش دورة التبريد بنفسك لأن الغاز مضغوط، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول."
   },
   {
    "b": "Whirlpool",
