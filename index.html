@@ -161,7 +161,7 @@
   var data=null, loading=false, SL=function(s){return (s||'').toLowerCase().replace(/[^a-z0-9\u0621-\u064a]+/g,'-').replace(/^-+|-+$/g,'')||'x';};
   var AP={"غسالة ملابس": "washing-machine", "غسالة أطباق": "dishwasher", "مجفف ملابس": "dryer", "ثلاجة": "refrigerator", "فرن": "oven", "ميكروويف": "microwave", "تكييف": "air-conditioner", "سطح طبخ": "cooktop", "سخان مياه": "water-heater", "غسالة ومجفف مدمجة": "washer-dryer", "منقي مياه": "water-purifier", "خلاط": "mixer", "تكييف سبليت": "air-conditioner", "ماكينة ثلج": "ice-maker", "ماكينات ثلج": "ice-maker", "مجفف": "dryer", "غسالة بمجفف": "washer-dryer", "ديب فريزر": "chest-freezer", "دراير": "dryer", "أفران وبوتاجازات": "range", "سخان": "water-heater", "سخان مية": "water-heater", "أجهزة مطبخ صغيرة": "small-kitchen-appliances", "مكانس كهربائية": "vacuum", "ماكينات قهوة": "coffee-machine", "أفران تدفئة مركزية": "boiler", "بوتاجاز": "cooker"};
   function load(){ if(data||loading) return; loading=true;
-    fetch('/data/index.json').then(function(r){return r.json();}).then(function(j){data=j;}).catch(function(){data=[];});
+    fetch('/data/index.json').then(function(r){return r.json();}).then(function(j){data=j;render(box.value.trim());}).catch(function(){data=[];});
   }
   function render(q){
     if(!data||!q) { wrap.style.display='none'; return; }
