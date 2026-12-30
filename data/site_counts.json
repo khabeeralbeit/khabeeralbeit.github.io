@@ -1,13 +1,13 @@
 {
- "codes": 5053,
+ "codes": 5041,
  "brands": 99,
- "code_pairs": 5043,
+ "code_pairs": 5031,
  "verified": 2803,
  "by_slug": {
   "water-heater": 89,
   "dishwasher": 683,
   "refrigerator": 685,
-  "washing-machine": 1322,
+  "washing-machine": 1310,
   "oven": 398,
   "dryer": 475,
   "air-conditioner": 1074,
@@ -18,9 +18,9 @@
   "ice-maker": 49
  },
  "notices": 0,
- "master_rows": 5053,
- "master_visible": 5050,
- "rows": 5053,
+ "master_rows": 5041,
+ "master_visible": 5038,
+ "rows": 5041,
  "brands_all": 99,
  "generated": "20261230"
 }
