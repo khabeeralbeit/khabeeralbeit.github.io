@@ -1,168 +1,237 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>خبير البيت — أكواد أعطال الأجهزة المنزلية</title>
-<style>
-  :root{--navy:#0d3b66;--ink:#16232e;--muted:#5b6b7b;--line:#e3ebf2;--bg:#f6f9fc}
-  *{box-sizing:border-box}
-  body{margin:0;overflow-x:hidden;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;color:var(--ink);background:#fff;line-height:1.7}
-  header{position:sticky;top:0;z-index:50;background:var(--navy);color:#fff;transition:transform .25s ease}
-  header.hide{transform:translateY(-100%)}
-  .bar{display:flex;align-items:center;gap:14px;padding:10px 18px;max-width:1080px;margin:0 auto}
-  .brand{font-weight:800;font-size:19px;letter-spacing:.2px}
-  nav{display:flex;gap:22px;margin-inline-start:auto;flex-wrap:wrap}
-  nav a{color:#eaf2fb;text-decoration:none;font-size:16px;padding:6px 2px;border-bottom:2px solid transparent}
-  nav a:hover{border-bottom-color:#7fb3e8}
-  .hero{background:var(--navy);color:#fff;padding:26px 18px 34px}
-  .hero .in{max-width:760px;margin:0 auto;text-align:center}
-  .hero h1{font-size:27px;line-height:1.35;margin:0 0 8px;font-weight:800}
-  .hero p.sub{margin:0 0 18px;color:#d7e6f6;font-size:15.5px}
-  .search{display:flex;background:#fff;border-radius:14px;padding:6px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
-  .search input{flex:1;border:0;outline:0;font-size:18px;padding:16px 14px;border-radius:10px;color:var(--ink)}
-  .search button{border:0;background:#137a4b;color:#fff;font-size:17px;font-weight:700;padding:0 26px;border-radius:10px;cursor:pointer}
-  .hint{margin:12px 0 0;font-size:15px;color:#cfe1f3}
-  .hint a{color:#fff;font-weight:700}
-  main{max-width:900px;margin:0 auto;padding:26px 18px 60px}
-  h2{font-size:19px;margin:30px 0 12px}
-  .devices{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-  .devices a{display:block;text-align:center;padding:16px 8px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink);font-weight:700;font-size:16px;background:#fff}
-  .devices a:hover{border-color:#b9d3ea;background:var(--bg)}
-  .devices span{display:block;font-weight:400;color:var(--muted);font-size:13px;margin-top:4px}
-  .codes{display:flex;flex-wrap:wrap;gap:10px}
-  .codes a{text-decoration:none;color:var(--navy);border:1px solid var(--line);border-radius:10px;padding:9px 14px;font-size:15.5px;background:#fff}
-  .codes a:hover{background:var(--bg)}
-  .blocks{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
-  .block{border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--bg)}
-  .block b{display:block;font-size:17px;margin-bottom:6px}
-  .block p{margin:0 0 12px;color:var(--muted);font-size:14.5px}
-  .block a{color:#137a4b;font-weight:700;text-decoration:none}
-  .about{margin-top:26px;font-size:15px;color:#334}
-  .about p{margin:6px 0}
-  .count{color:var(--muted);font-size:13.5px;margin-top:14px}
-  footer{border-top:1px solid var(--line);padding:18px;text-align:center;color:var(--muted);font-size:13px}
-  @media(max-width:640px){
-    .bar{flex-wrap:nowrap;gap:10px;padding:8px 10px}
-    .brand{display:none}
-    nav a[hreflang]{display:none}
-    nav a{font-size:13px;padding:6px 0}
-    nav{gap:14px;font-size:13.5px;flex-wrap:nowrap;white-space:nowrap;margin:0 auto;justify-content:flex-start;width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:2px}
-    nav::-webkit-scrollbar{display:none}
-    .hero h1{font-size:22px}
-    .search input{font-size:16px;padding:14px 10px}
-    .search button{padding:0 18px;font-size:15px}
-    .devices{grid-template-columns:repeat(2,1fr)}
-    .blocks{grid-template-columns:1fr}
-  }
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>خبير البيت — أكواد أعطال الأجهزة المنزلية بالعربي</title>
+<meta name="description" content="مرجع عربي لأكواد أعطال الأجهزة المنزلية: معنى الكود، السبب المحتمل، خطوات الفحص، ومصدر كل معلومة. 5,040 كود في 99 ماركة و12 نوع جهاز.">
+<meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://khabeeralbeit.com/">
-<link rel="alternate" hreflang="ar" href="https://khabeeralbeit.com/">
-<link rel="alternate" hreflang="en" href="https://khabeeralbeit.com/en/">
-<link rel="alternate" hreflang="x-default" href="https://khabeeralbeit.com/">
-<meta name="description" content="أكواد أعطال الأجهزة المنزلية بمعناها وسببها وخطوات إصلاحها، بمصدر من دليل الشركة المصنّعة أو صفحتها الرسمية — خبير البيت">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4118549984665069" crossorigin="anonymous"></script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-26PJNHHNG4"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-26PJNHHNG4');</script>
-<style id="morecss">.feat{display:block;padding:0 0 30px;margin:0 0 30px;border-bottom:1px solid #e3ebf2}.feat img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px;display:block;margin:0 0 14px}.feat.noimg{grid-template-columns:1fr}.feat h3{font-size:25px;margin:0 0 10px}.feat h3 a{color:#0d3b66;text-decoration:none}.feat p{margin:0;font-size:18px;color:#3d4b58;max-width:70ch}.dvcs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.dvc{display:block;border:1px solid #e3ebf2;border-radius:12px;overflow:hidden;text-decoration:none;color:#16232e;background:#fff}.dvc img{width:100%;height:110px;object-fit:cover;display:block}.dvc b{display:block;font-size:16px;padding:8px 10px 0}.dvc span{display:block;font-size:13px;color:#5b6b7b;padding:0 10px 10px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.card{border:1px solid #e3ebf2;border-radius:12px;padding:16px;text-decoration:none;color:#16232e}.card b{display:block;font-size:17px}.card span{font-size:14px;color:#5b6b7b}@media(max-width:640px){.dvcs{grid-template-columns:1fr 1fr}.dvc img{height:96px}.devices{display:none!important}.codes a{padding:9px 10px!important}.hero{padding-bottom:22px!important}.feat{padding:0 0 24px;margin:0 0 24px}.feat h3{font-size:21px}.feat p{font-size:17px}.cards{grid-template-columns:1fr 1fr}}summary::-webkit-details-marker{display:none}</style></head>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="خبير البيت">
+<meta property="og:title" content="خبير البيت — أكواد أعطال الأجهزة المنزلية بالعربي">
+<meta property="og:description" content="كل كود عطل: معناه، سببه، وخطوات الفحص. 5,040 كود في 99 ماركة.">
+<meta property="og:image" content="https://khabeeralbeit.com/assets/img/hero-1600x700.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
 <body>
-<header id="hdr">
-  <div class="bar">
-    <div class="brand">خبير البيت</div>
-    <nav>
-      <a href="/">الرئيسية</a>
+
+<!-- ===== أيقونات (sprite) ===== -->
+<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+  <defs>
+    <symbol id="i-washer" viewBox="0 0 32 32"><rect x="6" y="3" width="20" height="26" rx="3"/><path d="M10 8h6"/><circle cx="16" cy="19" r="6.5"/></symbol>
+    <symbol id="i-dishwasher" viewBox="0 0 32 32"><rect x="5" y="4" width="22" height="24" rx="3"/><path d="M5 11h22"/><rect x="9" y="15" width="14" height="9" rx="1.5"/></symbol>
+    <symbol id="i-fridge" viewBox="0 0 32 32"><rect x="8" y="3" width="16" height="26" rx="3"/><path d="M8 12.5h16"/><path d="M11.5 6.5v3"/><path d="M11.5 16v4"/></symbol>
+    <symbol id="i-freezer" viewBox="0 0 32 32"><rect x="8" y="3" width="16" height="26" rx="3"/><path d="M8 14h16"/><path d="M12 7.5h8"/></symbol>
+    <symbol id="i-ac" viewBox="0 0 32 32"><rect x="3" y="8" width="26" height="12" rx="3"/><path d="M6 20h20"/><path d="M8 24h4"/><path d="M16 24h4"/></symbol>
+    <symbol id="i-oven" viewBox="0 0 32 32"><rect x="5" y="4" width="22" height="24" rx="3"/><path d="M5 12h22"/><circle cx="11" cy="8" r="1.6"/><circle cx="16" cy="8" r="1.6"/><path d="M9 17h14"/></symbol>
+    <symbol id="i-stove" viewBox="0 0 32 32"><rect x="4" y="6" width="24" height="20" rx="3"/><circle cx="11" cy="12" r="2.6"/><circle cx="21" cy="12" r="2.6"/><circle cx="11" cy="20" r="2.6"/><circle cx="21" cy="20" r="2.6"/></symbol>
+    <symbol id="i-microwave" viewBox="0 0 32 32"><rect x="3" y="8" width="26" height="16" rx="3"/><rect x="6" y="11" width="15" height="10" rx="1.5"/><path d="M24 12h2"/><path d="M24 17h2"/></symbol>
+    <symbol id="i-dryer" viewBox="0 0 32 32"><rect x="6" y="3" width="20" height="26" rx="3"/><circle cx="16" cy="19" r="6.5"/><path d="M11 8h5"/></symbol>
+    <symbol id="i-heater" viewBox="0 0 32 32"><rect x="10" y="4" width="12" height="22" rx="5"/><path d="M13 10c2 1.6 4 1.6 6 0"/><path d="M13 16c2 1.6 4 1.6 6 0"/><path d="M12 26v2"/><path d="M20 26v2"/></symbol>
+    <symbol id="i-vacuum" viewBox="0 0 32 32"><circle cx="19" cy="21" r="6.5"/><path d="M13.5 17L8 7"/><circle cx="7" cy="5.5" r="2"/></symbol>
+    <symbol id="i-all" viewBox="0 0 32 32"><rect x="5" y="5" width="9" height="9" rx="2"/><rect x="18" y="5" width="9" height="9" rx="2"/><rect x="5" y="18" width="9" height="9" rx="2"/><rect x="18" y="18" width="9" height="9" rx="2"/></symbol>
+    <symbol id="i-search" viewBox="0 0 32 32"><circle cx="14" cy="14" r="8"/><path d="M20 20l7 7"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 32 32"><path d="M19 7L10 16l9 9"/></symbol>
+  </defs>
+</svg>
+
+<!-- ===== الهيدر ===== -->
+<header class="hd">
+  <div class="wrap hd-in">
+    <a class="logo" href="/" aria-label="خبير البيت — الصفحة الرئيسية">
+      <span class="logo-mark">خ</span>
+      <span class="logo-txt">
+        <span class="logo-name">خبير البيت</span>
+        <span class="logo-sub">أكواد الأعطال وإصلاح البيت</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="القائمة الرئيسية">
+      <a href="/" class="is-on" aria-current="page">الرئيسية</a>
       <a href="/c/">أكواد الأعطال</a>
-      <a href="/apps/">الأجهزة</a>
+      <a href="/s/">الأجهزة</a>
       <a href="/parts/">قطع الغيار</a>
-      <a href="/about-ahmed/">عن الموقع</a><a href="/en/" hreflang="en" lang="en">EN</a>
+      <a href="/fix/request/">اطلب فني</a>
     </nav>
+
+    <form class="search" action="/" method="get" role="search">
+      <input type="search" name="q" placeholder="ابحث عن كود…" aria-label="اكتب كود العطل">
+      <button type="submit" aria-label="ابحث"><svg class="ico"><use href="#i-search"/></svg></button>
+    </form>
   </div>
 </header>
 
-<section class="hero">
-  <div class="in">
-    <h1>خبير البيت</h1>
-    <p class="sub">أكواد أعطال كل الأجهزة المنزلية: معناها وسببها وخطوات الإصلاح، بمصدر من دليل الشركة المصنّعة أو صفحتها الرسمية.</p>
-    <form class="search" action="/" method="get" role="search">
-      <input name="q" placeholder="اكتب الكود أو العطل…" aria-label="اكتب كود العطل">
-      <button type="submit">ابحث</button>
-    </form>
-    <p class="hint">مش عارف الكود؟ <a href="#devices">اختار الجهاز</a></p>
-  </div>
-</section>
-
 <main>
-  
 
-  <h2>أكواد الناس بتدوّر عليها</h2>
-  <div class="codes">
-    <a href="/c/lg/washing-machine/oe/">LG OE — المية مش بتصرّف</a>
-    <a href="/c/bosch/washing-machine/e19/">Bosch E19 — وقت التسخين</a>
-    <a href="/c/samsung/washing-machine/4c/">Samsung 4C — المية مش داخلة</a>
-    <a href="/c/beko/refrigerator/e1/">Beko E1 — الثلاجة مش بتبرّد</a>
-    <a href="/c/whirlpool/dryer/e2/">Whirlpool E2 — المجفف</a>
-    <a href="/c/electrolux/washing-machine/e20/">Electrolux E20 — تصريف</a>
-    <a href="/c/gree/air-conditioner/e5/">Gree E5 — التكييف</a>
-    <a href="/c/midea/air-conditioner/e3/">Midea E3 — التكييف</a>
-  </div>
-<section id="main2" class="wrap">
-<h2 class="sec">اختار الجهاز</h2>
-<div class="dvcs"><a class="dvc" href="/c/"><img src="/assets/ph/washing-machine.jpg" alt="" loading="lazy" width="300" height="200"><b>غسالة ملابس</b><span>1,312 كود</span></a><a class="dvc" href="/c/"><img src="/assets/ph/dishwasher.jpg" alt="" loading="lazy" width="300" height="200"><b>غسالة أطباق</b><span>683 كود</span></a><a class="dvc" href="/c/"><img src="/assets/ph/refrigerator.jpg" alt="" loading="lazy" width="300" height="200"><b>ثلاجة</b><span>680 كود</span></a><a class="dvc" href="/c/"><img src="/assets/ph/air-conditioner.jpg" alt="" loading="lazy" width="300" height="200"><b>تكييف</b><span>1,076 كود</span></a><a class="dvc" href="/c/"><img src="/assets/ph/oven.jpg" alt="" loading="lazy" width="300" height="200"><b>فرن</b><span>398 كود</span></a><a class="dvc" href="/c/"><img src="/assets/ph/microwave.jpg" alt="" loading="lazy" width="300" height="200"><b>ميكروويف</b><span>159 كود</span></a><a class="dvc" href="/c/"><img src="/assets/ph/dryer.jpg" alt="" loading="lazy" width="300" height="200"><b>مجفف ملابس</b><span>475 كود</span></a><a class="dvc" href="/c/"><img src="/assets/ph/water-heater.jpg" alt="" loading="lazy" width="300" height="200"><b>سخان مياه</b><span>88 كود</span></a><a class="dvc" href="/c/"><img src="/assets/ph/freezer.jpg" alt="" loading="lazy" width="300" height="200"><b>فريزر</b><span>0 كود</span></a><a class="dvc" href="/c/"><img src="/assets/ph/cooker.jpg" alt="" loading="lazy" width="300" height="200"><b>بوتاجاز</b><span>2 كود</span></a><a class="dvc" href="/c/"><img src="/assets/ph/range-hood.jpg" alt="" loading="lazy" width="300" height="200"><b>شفاط</b><span>0 كود</span></a><a class="dvc" href="/c/"><img src="/assets/ph/water-cooler.jpg" alt="" loading="lazy" width="300" height="200"><b>كولر</b><span>0 كود</span></a></div>
-<h2 class="sec">الموقع بيقدم إيه</h2>
-<article class="feat"><img src="/assets/ph/fault-codes-01.jpg" alt="" loading="lazy" width="800" height="450"><div><h3><a href="/c/">أكواد الأعطال</a></h3><p>كل كود صفحة فيها معناه، سببه المحتمل، خطوات الفحص والحل، ومصدره من دليل الشركة المصنّعة.</p></div></article><article class="feat"><img src="/assets/ph/fault-diagnosis-01.jpg" alt="" loading="lazy" width="800" height="450"><div><h3><a href="/t/">تشخيص العطل</a></h3><p>مش عارف الكود؟ تدخل بنوع الجهاز والأعراض وتوصل للسبب المحتمل خطوة بخطوة.</p></div></article><article class="feat"><img src="/assets/ph/test-mode-01.jpg" alt="" loading="lazy" width="800" height="450"><div><h3><a href="/testmode/">وضع الاختبار</a></h3><p>إزاي تدخل جهازك وضع الاختبار وتقرا الأكواد بنفسك، خطوة بخطوة.</p></div></article><article class="feat"><img src="/assets/ph/indicator-lights-01.jpg" alt="" loading="lazy" width="800" height="450"><div><h3><a href="/signs/">إشارات اللمبات</a></h3><p>معنى رمز اللمبة اللي بتنور على جهازك، وأشهر إشارات الغسالات والأطباق.</p></div></article><article class="feat"><img src="/assets/ph/spare-parts-01.jpg" alt="" loading="lazy" width="800" height="450"><div><h3><a href="/parts/">أسعار قطع الغيار وأماكن البيع</a></h3><p>كل سعر مكتوب جنبه مصدره وتاريخ قراءته، ومحلات القطع بالتليفون واللوكيشن.</p></div></article><article class="feat"><img src="/assets/ph/appliance-comparison-01.jpg" alt="" loading="lazy" width="800" height="450"><div><h3><a href="/comp/">مقارنة الأجهزة</a></h3><p>تقارن مواصفات وأسعار وأعطال معروفة قبل ما تشتري، في صفحة واحدة.</p></div></article><article class="feat"><img src="/assets/ph/technicians-01.jpg" alt="" loading="lazy" width="800" height="450"><div><h3><a href="/fix/join/">وساطة الفنيين</a></h3><p>محتاج فني؟ تسيب طلب، وفني في محافظتك يتواصل معاك — من غير ما رقم حد يتعرض للعامة.</p></div></article><article class="feat"><img src="/assets/ph/maintenance-01.jpg" alt="" loading="lazy" width="800" height="450"><div><h3><a href="/articles/">الصيانة والوقاية</a></h3><p>إزاي تحافظ على الجهاز، وإمتى تصلحه وإمتى تغيّره — من غير ما تدفع مرتين.</p></div></article><article class="feat"><img src="/assets/ph/articles-courses-01.jpg" alt="" loading="lazy" width="800" height="450"><div><h3><a href="/articles/">المقالات والكورسات</a></h3><p>مقالات صيانة مشروحة بالخطوات وكورسات تعلّم التشخيص، بلا تسجيل وبلا اشتراك.</p></div></article>
-<h2 class="sec">فهرس الصفحات</h2>
-<div class="cards"><a class="card" href="/c/"><b>كل الأكواد</b><span>5,040 كود</span></a><a class="card" href="/p/"><b>عطل بالاسم</b><span>236 عطل</span></a><a class="card" href="/courses/"><b>الكورسات</b><span>18 كورس</span></a><a class="card" href="/parts/"><b>قطع الغيار</b><span>الأسعار وأماكن البيع</span></a><a class="card" href="/tools/"><b>أدوات الفني</b><span>صيانة العدد والتنظيف</span></a><a class="card" href="/apps/"><b>التطبيقات</b><span>مرحلة الاختبار على Google Play</span></a></div>
-</section>
+  <!-- ===== العنوان الرئيسي ===== -->
+  <section class="hero">
+    <div class="wrap">
+      <p class="kicker">دليل عربي لأكواد الأعطال</p>
+      <h1>كل كود عطل في بيتك، معناه وحلّه</h1>
+      <p class="lede">5,040 كود في 99 ماركة و12 نوع جهاز، بالعربي، وكل كود مكتوب بمصدره.</p>
+      <figure class="hero-media">
+        <img src="assets/img/hero-1600x700.jpg" width="1600" height="700" alt="صورة رئيسية: أجهزة منزلية" fetchpriority="high">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== اختار الجهاز ===== -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-hd">
+        <div>
+          <h2>اختار الجهاز</h2>
+          <p class="sec-sub">12 نوع جهاز، من الغسالة للتكييف.</p>
+        </div>
+        <a class="more" href="/s/">كل الأجهزة <svg class="ico"><use href="#i-chev"/></svg></a>
+      </div>
+
+      <ul class="devs">
+        <li><a class="dev" href="/s/washing-machine/"><span class="dev-ic"><svg class="ico"><use href="#i-washer"/></svg></span><span class="dev-nm">غسالات الملابس</span><svg class="ico chev"><use href="#i-chev"/></svg></a></li>
+        <li><a class="dev" href="/s/dishwasher/"><span class="dev-ic"><svg class="ico"><use href="#i-dishwasher"/></svg></span><span class="dev-nm">غسالات الأطباق</span><svg class="ico chev"><use href="#i-chev"/></svg></a></li>
+        <li><a class="dev" href="/s/refrigerator/"><span class="dev-ic"><svg class="ico"><use href="#i-fridge"/></svg></span><span class="dev-nm">الثلاجات</span><svg class="ico chev"><use href="#i-chev"/></svg></a></li>
+        <li><a class="dev" href="/c/"><span class="dev-ic"><svg class="ico"><use href="#i-freezer"/></svg></span><span class="dev-nm">الديب فريزر</span><svg class="ico chev"><use href="#i-chev"/></svg></a></li>
+        <li><a class="dev" href="/s/air-conditioner/"><span class="dev-ic"><svg class="ico"><use href="#i-ac"/></svg></span><span class="dev-nm">التكييفات</span><svg class="ico chev"><use href="#i-chev"/></svg></a></li>
+        <li><a class="dev" href="/s/oven/"><span class="dev-ic"><svg class="ico"><use href="#i-oven"/></svg></span><span class="dev-nm">الأفران</span><svg class="ico chev"><use href="#i-chev"/></svg></a></li>
+        <li><a class="dev" href="/c/"><span class="dev-ic"><svg class="ico"><use href="#i-stove"/></svg></span><span class="dev-nm">البوتاجازات</span><svg class="ico chev"><use href="#i-chev"/></svg></a></li>
+        <li><a class="dev" href="/s/microwave/"><span class="dev-ic"><svg class="ico"><use href="#i-microwave"/></svg></span><span class="dev-nm">الميكروويف</span><svg class="ico chev"><use href="#i-chev"/></svg></a></li>
+        <li><a class="dev" href="/s/dryer/"><span class="dev-ic"><svg class="ico"><use href="#i-dryer"/></svg></span><span class="dev-nm">المجففات</span><svg class="ico chev"><use href="#i-chev"/></svg></a></li>
+        <li><a class="dev" href="/c/"><span class="dev-ic"><svg class="ico"><use href="#i-heater"/></svg></span><span class="dev-nm">السخانات</span><svg class="ico chev"><use href="#i-chev"/></svg></a></li>
+        <li><a class="dev" href="/c/"><span class="dev-ic"><svg class="ico"><use href="#i-vacuum"/></svg></span><span class="dev-nm">المكانس الكهربائية</span><svg class="ico chev"><use href="#i-chev"/></svg></a></li>
+        <li><a class="dev" href="/c/"><span class="dev-ic"><svg class="ico"><use href="#i-all"/></svg></span><span class="dev-nm">كل الأجهزة</span><svg class="ico chev"><use href="#i-chev"/></svg></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== أكواد الناس بتدوّر عليها ===== -->
+  <section class="sec sec-soft">
+    <div class="wrap">
+      <div class="sec-hd">
+        <div>
+          <h2>أكواد الناس بتدوّر عليها</h2>
+          <p class="sec-sub">أكثر الأكواد اللي بتوصلنا في الرسائل والتعليقات.</p>
+        </div>
+        <a class="more" href="/c/">كل الأكواد <svg class="ico"><use href="#i-chev"/></svg></a>
+      </div>
+
+      <ul class="codes">
+        <li><a class="code" href="/c/lg/washing-machine/oe/"><span class="code-top"><b class="code-k">OE</b><span class="code-br">LG</span></span><span class="code-txt">غسالة ملابس — المية مش بتصرّف</span></a></li>
+        <li><a class="code" href="/c/samsung/washing-machine/4c/"><span class="code-top"><b class="code-k">4C</b><span class="code-br">Samsung</span></span><span class="code-txt">غسالة ملابس — المية مش داخلة</span></a></li>
+        <li><a class="code" href="/c/beko/refrigerator/e1/"><span class="code-top"><b class="code-k">E1</b><span class="code-br">Beko</span></span><span class="code-txt">ثلاجة — مش بتبرّد</span></a></li>
+        <li><a class="code" href="/c/bosch/washing-machine/e19/"><span class="code-top"><b class="code-k">E19</b><span class="code-br">Bosch</span></span><span class="code-txt">غسالة ملابس — وقت التسخين</span></a></li>
+        <li><a class="code" href="/c/whirlpool/dryer/e2/"><span class="code-top"><b class="code-k">E2</b><span class="code-br">Whirlpool</span></span><span class="code-txt">مجفف ملابس — دورة مش بتخلص</span></a></li>
+        <li><a class="code" href="/c/electrolux/washing-machine/e20/"><span class="code-top"><b class="code-k">E20</b><span class="code-br">Electrolux</span></span><span class="code-txt">غسالة ملابس — التصريف</span></a></li>
+        <li><a class="code" href="/c/gree/air-conditioner/e5/"><span class="code-top"><b class="code-k">E5</b><span class="code-br">Gree</span></span><span class="code-txt">تكييف — الكباس</span></a></li>
+        <li><a class="code" href="/c/midea/air-conditioner/e3/"><span class="code-top"><b class="code-k">E3</b><span class="code-br">Midea</span></span><span class="code-txt">تكييف — الفانة الخارجية</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== الموقع بيقدم إيه ===== -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-hd">
+        <div>
+          <h2>الموقع بيقدم إيه</h2>
+          <p class="sec-sub">تسع حاجات، بنفس الترتيب اللي بيحتاجها صاحب الجهاز.</p>
+        </div>
+      </div>
+
+      <ul class="feats">
+        <li class="feat">
+          <img class="feat-img" src="assets/img/feature-01-720x405.jpg" width="720" height="405" alt="" loading="lazy">
+          <h3>معنى الكود وسببه</h3>
+          <p>الكود بيتشرح بلغة صاحب البيت: الجهاز بيقول إيه، وأشهر سبب واقف وراه.</p>
+        </li>
+        <li class="feat">
+          <img class="feat-img" src="assets/img/feature-02-720x405.jpg" width="720" height="405" alt="" loading="lazy">
+          <h3>إزاي تفحص بنفسك</h3>
+          <p>خطوات مرتبة تقدر تعملها بأمان، وكل خطوة مكتوب فيها مين اللي يعملها.</p>
+        </li>
+        <li class="feat">
+          <img class="feat-img" src="assets/img/feature-03-720x405.jpg" width="720" height="405" alt="" loading="lazy">
+          <h3>إمتى تسيبها للفني</h3>
+          <p>علامات الخطر اللي معاها توقف فورًا: كهربا، غاز، أو مية جوّه الجهاز.</p>
+        </li>
+        <li class="feat">
+          <img class="feat-img" src="assets/img/feature-04-720x405.jpg" width="720" height="405" alt="" loading="lazy">
+          <h3>كل الماركات في مكان</h3>
+          <p>99 ماركة عالمية، وكل ماركة لها صفحاتها وأكوادها المستقلة.</p>
+        </li>
+        <li class="feat">
+          <img class="feat-img" src="assets/img/feature-05-720x405.jpg" width="720" height="405" alt="" loading="lazy">
+          <h3>الأعطال والأعراض بالعربي</h3>
+          <p>بتدوّر على «الغسالة بتعمل صوت» ولا على كود؟ الاتنين موجودين.</p>
+        </li>
+        <li class="feat">
+          <img class="feat-img" src="assets/img/feature-06-720x405.jpg" width="720" height="405" alt="" loading="lazy">
+          <h3>أسعار قطع الغيار</h3>
+          <p>أسعار القطع وأماكن البيع في مصر والخليج، تعرف منها تفاوض على إيه.</p>
+        </li>
+        <li class="feat">
+          <img class="feat-img" src="assets/img/feature-07-720x405.jpg" width="720" height="405" alt="" loading="lazy">
+          <h3>صيانة دورية وتنظيف</h3>
+          <p>مقالات قصيرة تمنع العطل قبل ما يحصل: تنظيف، وقاية، وعمر أطول للجهاز.</p>
+        </li>
+        <li class="feat">
+          <img class="feat-img" src="assets/img/feature-08-720x405.jpg" width="720" height="405" alt="" loading="lazy">
+          <h3>اطلب فني معتمد</h3>
+          <p>ابعت طلبك من الموقع، ويتوصلك فني متخصص من غير ما رقمك يتنشر.</p>
+        </li>
+        <li class="feat">
+          <img class="feat-img" src="assets/img/feature-09-720x405.jpg" width="720" height="405" alt="" loading="lazy">
+          <h3>سجّل كفني في الدليل</h3>
+          <p>التسجيل مجاني، وكل طلب بيعدي على مراجعة قبل ما يظهر في الدليل.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== فهرس الصفحات ===== -->
+  <section class="sec sec-soft">
+    <div class="wrap">
+      <div class="sec-hd">
+        <div>
+          <h2>فهرس الصفحات</h2>
+          <p class="sec-sub">ابدأ من القسم اللي يخصك.</p>
+        </div>
+      </div>
+
+      <ul class="pages">
+        <li><a class="page" href="/c/"><span class="page-t">أكواد الأعطال</span><span class="page-s">كل كود بصفحته ومصدره</span><svg class="ico chev"><use href="#i-chev"/></svg></a></li>
+        <li><a class="page" href="/parts/"><span class="page-t">قطع الغيار والأسعار</span><span class="page-s">السعر ومكان البيع</span><svg class="ico chev"><use href="#i-chev"/></svg></a></li>
+        <li><a class="page" href="/parts/shops/"><span class="page-t">المحلات</span><span class="page-s">أماكن البيع في 8 أسواق</span><svg class="ico chev"><use href="#i-chev"/></svg></a></li>
+        <li><a class="page" href="/articles/"><span class="page-t">الصيانة والمقالات</span><span class="page-s">وقاية وتنظيف وإصلاح</span><svg class="ico chev"><use href="#i-chev"/></svg></a></li>
+        <li><a class="page" href="/fix/request/"><span class="page-t">اطلب فني</span><span class="page-s">طلبك بيوصل لفني متخصص</span><svg class="ico chev"><use href="#i-chev"/></svg></a></li>
+        <li><a class="page" href="/fix/join/"><span class="page-t">سجّل كفني</span><span class="page-s">التسجيل مجاني وبعد مراجعة</span><svg class="ico chev"><use href="#i-chev"/></svg></a></li>
+      </ul>
+    </div>
+  </section>
+
 </main>
 
-
-<script>
-  let last=0;
-  const hdr=document.getElementById('hdr');
-  addEventListener('scroll',()=>{
-    const y=scrollY;
-    hdr.classList.toggle('hide', y>last && y>120);
-    last=y;
-  },{passive:true});
-</script>
-<script src="/net.js?v=202612212050" defer></script>
-<script src="app.js?v=3ed286f89b"></script>
-<script src="/protect.js?v=42c99e9833" defer></script>
-<footer id="sf" style="margin:34px 0 0;padding:22px 16px 30px;border-top:1px solid #e3ebf2;background:#f6f9fc;font-size:14px;line-height:1.9;color:#4a5a6a">
-<style>@media(max-width:640px){#sf div[style*="grid-template-columns:1fr 1fr"]{grid-template-columns:1fr!important;gap:12px!important}#sf a{word-break:break-word;margin:3px 0!important}#sf{padding:16px 14px 24px!important;margin-top:26px!important}}</style>
-<div style="max-width:900px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:22px">
-  <div><b style="display:block;font-size:15px;color:#16232e;margin-bottom:6px">الأقسام</b>
-    <a href="/c/" style="display:block;color:#14507f;text-decoration:none">أكواد الأعطال</a>
-    <a href="/c/" style="display:block;color:#14507f;text-decoration:none">الأجهزة</a>
-    <a href="/parts/" style="display:block;color:#14507f;text-decoration:none">قطع الغيار</a>
-    <a href="/parts/shops/" style="display:block;color:#14507f;text-decoration:none">المحلات</a>
-    <a href="/articles/" style="display:block;color:#14507f;text-decoration:none">المقالات</a>
-    <a href="/apps/" style="display:block;color:#14507f;text-decoration:none">التطبيقات</a>
-    <a href="/jobs/" style="display:block;color:#14507f;text-decoration:none">الوظائف</a>
+<!-- ===== الفوتر ===== -->
+<footer class="ft">
+  <div class="wrap ft-in">
+    <div class="ft-brand">
+      <span class="logo-mark">خ</span>
+      <div>
+        <div class="ft-name">خبير البيت</div>
+        <p class="ft-note">مرجع عربي لأكواد أعطال الأجهزة المنزلية. الكود ممكن يختلف من موديل لموديل؛ لو الحل ما نفعش، ارجع لكتالوج الجهاز اللي جالك معاه أو اتصل بالشركة.</p>
+      </div>
+    </div>
+    <div class="ft-links">
+      <a href="/privacy.html">سياسة الخصوصية</a>
+      <a href="/terms.html">الشروط والأحكام</a>
+      <a href="/contact.html">اتصل بنا</a>
+      <span class="ft-copy">© 2026 خبير البيت</span>
+    </div>
   </div>
-  <div><b style="display:block;font-size:15px;color:#16232e;margin-bottom:6px">عن الموقع</b>
-    <a href="/about-ahmed/" style="display:block;color:#14507f;text-decoration:none">من نحن</a>
-    <a href="/privacy.html" style="display:block;color:#14507f;text-decoration:none">سياسة الخصوصية</a>
-    <a href="/terms.html" style="display:block;color:#14507f;text-decoration:none">الشروط والأحكام</a>
-    <a href="/disclaimer.html" style="display:block;color:#14507f;text-decoration:none">إخلاء المسؤولية</a>
-    <a href="/contact.html" style="display:block;color:#14507f;text-decoration:none">اتصل بنا</a>
-    <a href="mailto:ahmedhr.business@gmail.com" style="display:block;color:#14507f;text-decoration:none;direction:ltr;text-align:start">ahmedhr.business@gmail.com</a>
-  </div>
-</div>
-<div style="max-width:900px;margin:18px auto 0;text-align:center">
-  <span id="sfrate" style="font-size:20px;letter-spacing:4px;cursor:pointer" role="button" aria-label="قيّم الموقع">☆☆☆☆☆</span>
-  <span style="font-size:13px;margin-inline-start:8px;color:#5b6b7b">قيّم الموقع</span>
-  <div id="sfmsg" style="font-size:13px;color:#137a4b;min-height:18px"></div>
-</div>
-<div style="max-width:900px;margin:12px auto 0;text-align:center;color:#5b6b7b">⚠ المحتوى إرشادي ولا يغني عن فحص فني مختص.</div>
-<div style="max-width:900px;margin:8px auto 0;text-align:center;color:#5b6b7b">© 2026 خبير البيت — جميع الحقوق محفوظة</div>
-<script>(function(){var s=document.getElementById('sfrate'),m=document.getElementById('sfmsg');if(!s)return;
-var v=0;try{v=+(localStorage.getItem('sfrate')||0);}catch(e){}
-function p(n){s.textContent='★★★★★'.slice(0,n)+'☆☆☆☆☆'.slice(0,5-n);}
-if(v)p(v);
-s.addEventListener('click',function(e){var r=s.getBoundingClientRect(),x=(e.clientX-r.left)/r.width;var n=Math.max(1,Math.min(5,Math.ceil((1-x)*5)));p(n);try{localStorage.setItem('sfrate',n);}catch(_){}
-m.textContent='شكرًا لتقييمك ('+n+' من ٥)';});
-})();</script>
 </footer>
+
 </body>
 </html>
