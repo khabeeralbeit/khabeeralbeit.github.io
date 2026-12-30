@@ -470,6 +470,8 @@ let ROLE=(new URLSearchParams(location.search).get('role'))||localStorage.getIte
 let COMP_LOADING=false;
 let JOBS=null,PREVENT=null,TRADES=null,DATA=null,DOMAINS=null,TOPICS=null,TECHS=null,COURSES=null,CARE=null,SIGNS=null,DIAG=null,TESTM=null,ZAN=null,ARI=null,ELAR=null,COMP=null,COMP_Q=null,COMP_HP=null,COMP_REF=null,LANG=(()=>{/* main 2026-12-29: home (/) is always Arabic - stored lang or ?lang must not change it */
   if(location.pathname==='/'||location.pathname==='/index.html'||location.pathname==='') return 'ar';
+  /* main 2026-12-30: English tree is English - /en/ and /c/en/ always render the UI in English */
+  if(/^\/(en|c\/en)(\/|$)/.test(location.pathname)) return 'en';
   const q=new URLSearchParams(location.search).get('lang');const ok=['ar','en','ur'];const pick=(q&&ok.includes(q))?q:(localStorage.getItem('lang')||'ar');if(!ok.includes(pick)) return 'ar'; try{if(q&&ok.includes(q)) localStorage.setItem('lang',q);}catch(e){} return pick;})(),FILTER=null,FILTER_SP=null,FILTER_GOV=null,FILTER_COUNTRY=null,FILTER_REGION=null;
 const t=k=>I18N[LANG][k], T=k=>I18N[LANG].tabs[k];
 const norm=s=>(s||'').toString().toLowerCase().replace(/[\u064B-\u0652\u0670\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/\s+/g,' ').trim();
