@@ -1,7 +1,7 @@
 {
- "codes": 5041,
+ "codes": 5040,
  "brands": 99,
- "code_pairs": 5031,
+ "code_pairs": 5030,
  "verified": 2803,
  "by_slug": {
   "water-heater": 89,
@@ -12,15 +12,15 @@
   "dryer": 475,
   "air-conditioner": 1074,
   "cooker": 2,
-  "cooktop": 114,
+  "cooktop": 113,
   "microwave": 160,
   "range": 2,
   "ice-maker": 49
  },
  "notices": 0,
- "master_rows": 5041,
- "master_visible": 5038,
- "rows": 5041,
+ "master_rows": 5040,
+ "master_visible": 5037,
+ "rows": 5040,
  "brands_all": 99,
  "generated": "20261230"
 }
