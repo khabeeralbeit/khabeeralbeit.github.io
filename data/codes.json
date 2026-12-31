@@ -39543,11 +39543,11 @@
    "b": "Bosch",
    "a": "غسالة ملابس",
    "c": "E18",
-   "m": "عطل تصريف: طلمبة التصريف مسدودة أو خرطوم/ماسورة التصريف مسدودة.",
-   "k": "طلمبة تصريف مسدودة، أو سدد في خرطوم أو ماسورة التصريف.",
-   "f": "نضّف طلمبة التصريف، ونضّف خرطوم التصريف عند السيفون.",
-   "s": "Washing machine WAW32640EU - Instruction Manual and Installation Instructions",
-   "u": "https://media3.bosch-home.com/Documents/9001095401_B.pdf",
+   "m": "انسداد في الفلتر، أو انسداد أو تنية في خرطوم دخول المية الباردة.",
+   "k": "فلتر أو طلمبة تصريف مسدودة، أو خرطوم دخول المية الباردة متني أو مسدود.",
+   "f": "افصل الكهربا، افتح باب الخدمة وصفّي المية، نضّف الفلتر والطلمبة وخلي المروحة تدور بحرية، واقفل الغطاء واربطه كويس. بعدها اسكب لتر مية في درج المسحوق للتأكد إن الطلمبة سليمة ومفيش تسريب، وابدأ برنامج التصريف. لو الكود رجع، افحص خرطوم التصريف.",
+   "s": "Bosch UK — Washing machine E18 error (صفحة الدعم الرسمية لبوش)",
+   "u": "https://www.bosch-home.co.uk/en/c/spotlight/blt876dfa64cbc156ef/customer-service/get-support/washing-machines/e18",
    "l": "١ — وثيقة الشركة المصنعة",
    "lv": "1",
    "code_kind": "code",
@@ -39565,24 +39565,18 @@
    "record_type": "code",
    "sources": [
     {
-     "s": "Washing machine WAW32640EU - Instruction Manual and Installation Instructions",
-     "u": "https://media3.bosch-home.com/Documents/9001095401_B.pdf",
+     "s": "Bosch UK — Washing machine E18 error (صفحة الدعم الرسمية لبوش)",
+     "u": "https://www.bosch-home.co.uk/en/c/spotlight/blt876dfa64cbc156ef/customer-service/get-support/washing-machines/e18",
      "u2": "",
      "l": "١ — وثيقة الشركة المصنعة",
      "lv": "1"
-    },
-    {
-     "s": "الوثيقة المذكورة مش فيها الكود ده — المصدر الأصلي: Washing machine WAW32640EU - Instruction Manual and Installation Instructions",
-     "u": "https://media3.bosch-home.com/Documents/9001095401_B.pdf",
-     "u2": "",
-     "l": "٣ — مصدر واحد غير مؤكد",
-     "lv": "3"
     }
    ],
    "ba": "Bosch",
    "sa": "افصل فيش الغسالة من الكهربا قبل أي حاجة، ومتفتحش اللوحة الخلفية بنفسك، ولو شمّيت ريحة شياط أو شفت شرر اقفل الكهرباء من العمومي الأول.",
    "j": "مستخدم",
-   "x": "wgb24600uc, wgb246axuc, wqb245axuc — معنى تاني لنفس الكود (حسب الموديل)"
+   "x": "wgb24600uc, wgb246axuc, wqb245axuc — معنى تاني لنفس الكود (حسب الموديل)",
+   "doc_match": "المعنى ده متطابق مع صفحة بوش الرسمية لخطأ E18 في غسالات الملابس."
   },
   {
    "b": "Bosch",
