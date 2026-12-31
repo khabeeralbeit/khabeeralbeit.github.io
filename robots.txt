@@ -26,3 +26,4 @@ User-agent: Applebot
 Allow: /
 
 Sitemap: https://khabeeralbeit.com/sitemap.xml
+Sitemap: https://khabeeralbeit.com/sitemap-en.xml
