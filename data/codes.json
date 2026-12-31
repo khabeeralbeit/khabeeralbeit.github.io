@@ -182560,6 +182560,76 @@
   {
    "b": "Midea",
    "a": "تكييف",
+   "c": "E5",
+   "m": "في جدول سيريز Multi في دليل ميديا التقني: حماية جهد الكومبريسور (Compressor volt protection). وفي جدول تاني في نفس الدليل (سيريز مختلف، شاشة LED للوحدة الداخلية) نفس الكود معناه: دايرة حساس حرارة الهواء الخارجي مفتوحة أو مقصورة. يعني المعنى بيعتمد على السيريز — الاتنين منشورين هنا بمصدرهم.",
+   "k": "جهد الكهربا الواصل للكومبريسور بره المدى (نقص أو زيادة) في سيريز Multi، أو مشكلة في دايرة حساس حرارة الهواء الخارجي في السيريز التاني.",
+   "f": "قيس الجهد عند الوحدة الخارجية وقت التشغيل وشوف لو فيه هبوط واضح. لو الجهد سليم، افحص توصيل حساس حرارة الهواء الخارجي والضفيرة. لو الكود فضل ظاهر، محتاج فني تكييف.",
+   "s": "Midea Technical Manual Split-Type (2005) — جدول «Display contents / Malfunction or Protection»، سيريز Multi، صفحة 212-213",
+   "u": "https://www.rotek.at/produkte/pdf-aktuell/Klimaanlagen/Technische%20Manuals/Midea%20Technical%20Manual%20Split-Type%202005.pdf",
+   "l": "١ — وثيقة الشركة المصنعة",
+   "lv": "1",
+   "code_kind": "code",
+   "visible": true,
+   "code_canonical": "E5",
+   "appliance_canonical": "تكييف",
+   "code_aliases": [],
+   "merged_from": [
+    6271
+   ],
+   "status": "single",
+   "record_type": "code",
+   "sources": [
+    {
+     "s": "Midea Technical Manual Split-Type (2005) — جدول «Display contents / Malfunction or Protection»، سيريز Multi، صفحة 212-213",
+     "u": "https://www.rotek.at/produkte/pdf-aktuell/Klimaanlagen/Technische%20Manuals/Midea%20Technical%20Manual%20Split-Type%202005.pdf",
+     "u2": "",
+     "l": "١ — وثيقة الشركة المصنعة",
+     "lv": "1"
+    }
+   ],
+   "sa": "افصل الكهربا من القاطع قبل أي فحص، ومتلمسش أطراف الكومبريسور أو البوردة وهي متوصلة. لو شمّيت ريحة شياط أو شفت شرر اقفل القاطع فورًا واطلب فني تكييف.",
+   "src_kind": "official_manual_pdf",
+   "aud": 1,
+   "ba": "ميديا"
+  },
+  {
+   "b": "Midea",
+   "a": "تكييف",
+   "c": "E7",
+   "m": "عطل في الاتصال بين الوحدة الداخلية والخارجية (Outdoor inverter communication malfunction) — جدول سيريز Multi في دليل ميديا التقني.",
+   "k": "سلك الاتصال بين الوحدتين (توصيل أو ترتيب غلط)، أو لوحة الإنفرتر في الوحدة الخارجية.",
+   "f": "افصل الكهربا من القاطع، افحص سلك الاتصال بين الوحدة الداخلية والخارجية من التوصيل والترتيب. لو السلك سليم والكود فضل، محتاج فني تكييف.",
+   "s": "Midea Technical Manual Split-Type (2005) — جدول «Display contents / Malfunction or Protection»، سيريز Multi، صفحة 212-213",
+   "u": "https://www.rotek.at/produkte/pdf-aktuell/Klimaanlagen/Technische%20Manuals/Midea%20Technical%20Manual%20Split-Type%202005.pdf",
+   "l": "١ — وثيقة الشركة المصنعة",
+   "lv": "1",
+   "code_kind": "code",
+   "visible": true,
+   "code_canonical": "E7",
+   "appliance_canonical": "تكييف",
+   "code_aliases": [],
+   "merged_from": [
+    6272
+   ],
+   "status": "single",
+   "record_type": "code",
+   "sources": [
+    {
+     "s": "Midea Technical Manual Split-Type (2005) — جدول «Display contents / Malfunction or Protection»، سيريز Multi، صفحة 212-213",
+     "u": "https://www.rotek.at/produkte/pdf-aktuell/Klimaanlagen/Technische%20Manuals/Midea%20Technical%20Manual%20Split-Type%202005.pdf",
+     "u2": "",
+     "l": "١ — وثيقة الشركة المصنعة",
+     "lv": "1"
+    }
+   ],
+   "sa": "افصل الكهربا من القاطع قبل أي فحص، ومتلمسش أطراف الكومبريسور أو البوردة وهي متوصلة. لو شمّيت ريحة شياط أو شفت شرر اقفل القاطع فورًا واطلب فني تكييف.",
+   "src_kind": "official_manual_pdf",
+   "aud": 1,
+   "ba": "ميديا"
+  },
+  {
+   "b": "Midea",
+   "a": "تكييف",
    "c": "EC",
    "m": "خلل في نظام كشف تسريب الفريون.",
    "k": "تسريب فريون أو خلل في الحساس.",
