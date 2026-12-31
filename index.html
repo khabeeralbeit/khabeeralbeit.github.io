@@ -52,7 +52,33 @@
   </div>
 </header>
 
-<main>
+<main><div id="sres" data-kb="home-search" style="max-width:820px;margin:10px auto 30px;padding:0 16px"></div>
+<script data-kb="home-search">
+(function(){
+  var q=new URLSearchParams(location.search).get('q');
+  var box=document.getElementById('sres');
+  if(!q||!box) return;
+  q=q.trim();
+  box.innerHTML='<p style="color:#5a6b7b">بيدور على: <b>'+q.replace(/[<>&]/g,'')+'</b> …</p>';
+  fetch('/data/search.json').then(function(r){return r.json()}).then(function(rows){
+    var nq=q.toLowerCase().replace(/\s+/g,'');
+    var hits=[];
+    for(var i=0;i<rows.length && hits.length<60;i++){
+      var r=rows[i];
+      if(r[0].toLowerCase().replace(/\s+/g,'')===nq || r[0].toLowerCase().indexOf(nq)===0){hits.push([2,r]);continue}
+      if((r[1]+' '+r[2]+' '+r[3]).toLowerCase().indexOf(q.toLowerCase())>-1){hits.push([1,r])}
+    }
+    hits.sort(function(a,b){return b[0]-a[0]});
+    if(!hits.length){box.innerHTML='<p>مفيش نتائج لـ <b>'+q.replace(/[<>&]/g,'')+'</b>. جرّب الكود لوحده (زي E01) أو اسم الماركة.</p>';return}
+    var h='<h2 style="font-size:18px">نتايج البحث ('+hits.length+')</h2><ul>';
+    for(var j=0;j<hits.length;j++){
+      var r=hits[j][1];
+      h+='<li><a href="'+r[4]+'"><b>'+r[0]+'</b> — '+r[1]+' '+r[2]+'</a><br><span style="color:#5a6b7b;font-size:14px">'+r[3]+'</span></li>';
+    }
+    box.innerHTML=h+'</ul>';box.scrollIntoView({block:'start'});
+  }).catch(function(){box.innerHTML='<p>البحث مش متاح دلوقتي. جرّب تاني.</p>'});
+})();
+</script>
 
   <!-- العنوان الرئيسي -->
   <div class="wrap masthead">
@@ -292,32 +318,5 @@
   </div>
 </footer>
 
-<div id="sres" data-kb="home-search" style="max-width:820px;margin:10px auto 30px;padding:0 16px"></div>
-<script data-kb="home-search">
-(function(){
-  var q=new URLSearchParams(location.search).get('q');
-  var box=document.getElementById('sres');
-  if(!q||!box) return;
-  q=q.trim();
-  box.innerHTML='<p style="color:#5a6b7b">بيدور على: <b>'+q.replace(/[<>&]/g,'')+'</b> …</p>';
-  fetch('/data/search.json').then(function(r){return r.json()}).then(function(rows){
-    var nq=q.toLowerCase().replace(/\s+/g,'');
-    var hits=[];
-    for(var i=0;i<rows.length && hits.length<60;i++){
-      var r=rows[i];
-      if(r[0].toLowerCase().replace(/\s+/g,'')===nq || r[0].toLowerCase().indexOf(nq)===0){hits.push([2,r]);continue}
-      if((r[1]+' '+r[2]+' '+r[3]).toLowerCase().indexOf(q.toLowerCase())>-1){hits.push([1,r])}
-    }
-    hits.sort(function(a,b){return b[0]-a[0]});
-    if(!hits.length){box.innerHTML='<p>مفيش نتائج لـ <b>'+q.replace(/[<>&]/g,'')+'</b>. جرّب الكود لوحده (زي E01) أو اسم الماركة.</p>';return}
-    var h='<h2 style="font-size:18px">نتايج البحث ('+hits.length+')</h2><ul>';
-    for(var j=0;j<hits.length;j++){
-      var r=hits[j][1];
-      h+='<li><a href="'+r[4]+'"><b>'+r[0]+'</b> — '+r[1]+' '+r[2]+'</a><br><span style="color:#5a6b7b;font-size:14px">'+r[3]+'</span></li>';
-    }
-    box.innerHTML=h+'</ul>';
-  }).catch(function(){box.innerHTML='<p>البحث مش متاح دلوقتي. جرّب تاني.</p>'});
-})();
-</script>
 </body>
 </html>
