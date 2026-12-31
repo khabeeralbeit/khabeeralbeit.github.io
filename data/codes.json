@@ -36377,8 +36377,8 @@
    "m": "طرمبة التصريف مسدودة أو غطاء الطرمبة مش مقفول.",
    "k": "طرمبة الصرف: التفريغ مش ممكن — غطاء الطرمبة مش موجود في البلوك الهيدروليكي، أو فيه تسريب من صمام منع الرجوع. الإجراء: افحص مخرج المياه (خرطوم متعوج، ارتفاع الصرف، الغطاء) وركّب الغطاء.",
    "f": "فك الغطاء ونضّف الطرمبة واقفل الغطاء لحد ما يثبت.",
-   "s": "manufacturer_platform_doc",
-   "u": "https://www.commentreparer.com/doc/10314/codes-lave-vaisselle-bosch.pdf",
+   "s": "Bosch — صفحة كود E24 الرسمية",
+   "u": "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes/e24",
    "l": "١ — وثيقة الشركة المصنعة",
    "lv": "1",
    "code_kind": "code",
@@ -36453,7 +36453,8 @@
      "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e27/"
     }
    ],
-   "own": "افصل الكهربا والمية قبل أي حاجة. عدّل الخرطوم ونضّفه من السدد."
+   "own": "افصل الكهربا والمية قبل أي حاجة. عدّل الخرطوم ونضّفه من السدد.",
+   "src_updated": "2026-12-31"
   },
   {
    "b": "Bosch",
@@ -64617,8 +64618,8 @@
    "m": "نقص في غاز التبريد.",
    "k": "نقص فريون في النظام (Refrigerant shortage).",
    "f": "افحص التسريبات واضبط الشحن.",
-   "s": "service_manual",
-   "u": "https://hacspace.sfo3.digitaloceanspaces.com/pdfs/Daikin/ENTRA_2026/DAIKIN%20ENTRA%20FTXC-RXC_BVJU9%20SERIES%20-%20SERVICE%20MANUAL.pdf",
+   "s": "Daikin India — جدول أكواد الأعطال الرسمي",
+   "u": "https://www.daikinindia.com/error-codes",
    "l": "١ — وثيقة الشركة المصنعة",
    "lv": "1",
    "code_kind": "code",
@@ -64645,7 +64646,8 @@
    "j": "فني",
    "src_kind": "official_support_page",
    "x": "تكييف سبليت",
-   "aud": 1
+   "aud": 1,
+   "src_updated": "2026-12-31"
   },
   {
    "b": "Daikin",
