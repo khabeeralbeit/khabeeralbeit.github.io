@@ -1,15 +1,15 @@
 {
- "codes": 5038,
+ "codes": 5003,
  "brands": 99,
- "code_pairs": 5028,
- "verified": 2801,
+ "code_pairs": 4995,
+ "verified": 2780,
  "by_slug": {
   "water-heater": 89,
-  "dishwasher": 683,
-  "refrigerator": 685,
-  "washing-machine": 1310,
-  "oven": 398,
-  "dryer": 471,
+  "dishwasher": 678,
+  "refrigerator": 683,
+  "washing-machine": 1298,
+  "oven": 383,
+  "dryer": 470,
   "air-conditioner": 1076,
   "cooker": 2,
   "cooktop": 113,
@@ -18,9 +18,9 @@
   "ice-maker": 49
  },
  "notices": 0,
- "master_rows": 5038,
- "master_visible": 5035,
- "rows": 5038,
+ "master_rows": 5003,
+ "master_visible": 5002,
+ "rows": 5003,
  "brands_all": 99,
  "generated": "20261231"
 }
