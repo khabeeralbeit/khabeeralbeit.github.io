@@ -1,0 +1,894 @@
+{
+ "pages": [
+  {
+   "path": "/c/en/lg/air-conditioner/21/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/21/index.html",
+   "words": 558,
+   "code": "21",
+   "title": "LG air conditioner fault code 21: IPM fault"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/22/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/22/index.html",
+   "words": 558,
+   "code": "22",
+   "title": "LG air conditioner fault code 22: overcurrent (CT2)"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/23/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/23/index.html",
+   "words": 536,
+   "code": "23",
+   "title": "LG air conditioner fault code 23: DC link voltage low"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/24/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/24/index.html",
+   "words": 596,
+   "code": "24",
+   "title": "LG air conditioner fault code 24: pressure switch open"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/25/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/25/index.html",
+   "words": 546,
+   "code": "25",
+   "title": "LG air conditioner fault code 25: abnormal supply voltage"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/26/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/26/index.html",
+   "words": 534,
+   "code": "26",
+   "title": "LG air conditioner fault code 26: DC compressor position"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/27/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/27/index.html",
+   "words": 561,
+   "code": "27",
+   "title": "LG air conditioner fault code 27: PSC reactor fault"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/28/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/28/index.html",
+   "words": 581,
+   "code": "28",
+   "title": "LG air conditioner fault code 28: DC link voltage high"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/32/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/32/index.html",
+   "words": 726,
+   "code": "32",
+   "title": "LG air conditioner fault code 32: refrigerant or compressor problem"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/33/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/33/index.html",
+   "words": 734,
+   "code": "33",
+   "title": "LG air conditioner fault code 33: refrigerant or compressor problem"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/40/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/40/index.html",
+   "words": 598,
+   "code": "40",
+   "title": "LG air conditioner fault code 40: CT circuit fault"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/41/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/41/index.html",
+   "words": 609,
+   "code": "41",
+   "title": "LG air conditioner fault code 41: discharge sensor"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/44/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/44/index.html",
+   "words": 609,
+   "code": "44",
+   "title": "LG air conditioner fault code 44: air sensor"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/45/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/45/index.html",
+   "words": 606,
+   "code": "45",
+   "title": "LG air conditioner fault code 45: condensing sensor"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/46/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/46/index.html",
+   "words": 606,
+   "code": "46",
+   "title": "LG air conditioner fault code 46: suction sensor"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/47/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/47/index.html",
+   "words": 607,
+   "code": "47",
+   "title": "LG air conditioner fault code 47: discharge sensor"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/48/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/48/index.html",
+   "words": 570,
+   "code": "48",
+   "title": "LG air conditioner fault code 48: two sensors disconnected"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/51/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/51/index.html",
+   "words": 567,
+   "code": "51",
+   "title": "LG air conditioner fault code 51: capacity too high"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/53/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/53/index.html",
+   "words": 618,
+   "code": "53",
+   "title": "LG air conditioner fault code 53: no communication"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/60/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/60/index.html",
+   "words": 565,
+   "code": "60",
+   "title": "LG air conditioner fault code 60: EEPROM checksum"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/61/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/61/index.html",
+   "words": 616,
+   "code": "61",
+   "title": "LG air conditioner fault code 61: condensing pipe too hot"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/62/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/62/index.html",
+   "words": 582,
+   "code": "62",
+   "title": "LG air conditioner fault code 62: heat sink too hot"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/65/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/65/index.html",
+   "words": 629,
+   "code": "65",
+   "title": "LG air conditioner fault code 65: heat sink sensor"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/ch03/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/ch03/index.html",
+   "words": 578,
+   "code": "ch03",
+   "title": "LG air conditioner fault code CH03: wired remote"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/ch08/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/ch08/index.html",
+   "words": 607,
+   "code": "ch08",
+   "title": "LG air conditioner fault code CH08: indoor fan"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/ch09/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/ch09/index.html",
+   "words": 502,
+   "code": "ch09",
+   "title": "LG air conditioner fault code CH09: EEPROM checksum"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/ch38/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/ch38/index.html",
+   "words": 636,
+   "code": "ch38",
+   "title": "LG air conditioner fault code CH38: low refrigerant"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/ch54/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/ch54/index.html",
+   "words": 566,
+   "code": "ch54",
+   "title": "LG air conditioner fault code CH54: phase sequence"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/ch61/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/ch61/index.html",
+   "words": 641,
+   "code": "ch61",
+   "title": "LG air conditioner fault code CH61: overheating"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/ch66/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/ch66/index.html",
+   "words": 673,
+   "code": "ch66",
+   "title": "LG air conditioner fault code CH66: pipe connection"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/ch67/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/ch67/index.html",
+   "words": 655,
+   "code": "ch67",
+   "title": "LG air conditioner fault code CH67: outdoor fan"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/ch90/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/ch90/index.html",
+   "words": 655,
+   "code": "ch90",
+   "title": "LG air conditioner fault code CH90: test running"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/ch91/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/ch91/index.html",
+   "words": 621,
+   "code": "ch91",
+   "title": "LG air conditioner fault code CH91: test running"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/ch93/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/ch93/index.html",
+   "words": 620,
+   "code": "ch93",
+   "title": "LG air conditioner fault code CH93: no communication"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/e0/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/e0/index.html",
+   "words": 568,
+   "code": "e0",
+   "title": "LG air conditioner fault code E0: no communication"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/ef/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/ef/index.html",
+   "words": 653,
+   "code": "ef",
+   "title": "LG air conditioner fault code EF: outdoor fan"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/f4/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/f4/index.html",
+   "words": 621,
+   "code": "f4",
+   "title": "LG air conditioner fault code F4: low refrigerant"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/fl/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/fl/index.html",
+   "words": 684,
+   "code": "fl",
+   "title": "LG air conditioner fault code FL: drain problem"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/hl/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/hl/index.html",
+   "words": 643,
+   "code": "hl",
+   "title": "LG air conditioner fault code HL: float switch"
+  },
+  {
+   "path": "/c/en/lg/air-conditioner/po/",
+   "file": "/workspace/site-en/www/c/en/lg/air-conditioner/po/index.html",
+   "words": 537,
+   "code": "po",
+   "title": "LG air conditioner fault code Po: Jet Cool on"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/22/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/22/index.html",
+   "words": 807,
+   "code": "22",
+   "title": "LG refrigerator fault code 22: the control board cannot run the compressor"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/ch/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/ch/index.html",
+   "words": 992,
+   "code": "ch",
+   "title": "LG refrigerator fault code CH: refrigerant leak on the high-pressure side"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/cl/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/cl/index.html",
+   "words": 988,
+   "code": "cl",
+   "title": "LG refrigerator fault code CL: refrigerant leak on the low-pressure side"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/demo-mode/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/demo-mode/index.html",
+   "words": 848,
+   "code": "demo-mode",
+   "title": "LG refrigerator fault code Demo Mode: all cooling is switched off"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/demo/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/demo/index.html",
+   "words": 832,
+   "code": "demo",
+   "title": "LG refrigerator fault code Demo: the fridge is in display mode and not cooling"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/dhf/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/dhf/index.html",
+   "words": 852,
+   "code": "dhf",
+   "title": "LG refrigerator fault code dHF: defrost circuit fault"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/ds/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/ds/index.html",
+   "words": 975,
+   "code": "ds",
+   "title": "LG refrigerator fault code dS: defrost sensor fault"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/dsf/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/dsf/index.html",
+   "words": 702,
+   "code": "dsf",
+   "title": "LG refrigerator fault code dSF: the freezer defrost sensor is open"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/ead/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/ead/index.html",
+   "words": 739,
+   "code": "ead",
+   "title": "LG refrigerator fault code Ead: the automatic door system has failed"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/eas/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/eas/index.html",
+   "words": 660,
+   "code": "eas",
+   "title": "LG refrigerator fault code EAS: the automatic door reed switch"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/ec1/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/ec1/index.html",
+   "words": 665,
+   "code": "ec1",
+   "title": "LG refrigerator fault code EC1: display and dispenser are not talking"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/edl/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/edl/index.html",
+   "words": 663,
+   "code": "edl",
+   "title": "LG refrigerator fault code EdL: the left automatic drawer system"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/edr/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/edr/index.html",
+   "words": 665,
+   "code": "edr",
+   "title": "LG refrigerator fault code Edr: the right automatic drawer system"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/er-cf/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/er-cf/index.html",
+   "words": 1078,
+   "code": "er-cf",
+   "title": "LG refrigerator fault code Er CF: internal component fault"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/er-ci/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/er-ci/index.html",
+   "words": 1088,
+   "code": "er-ci",
+   "title": "LG refrigerator fault code Er CI: internal component fault"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/er-co/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/er-co/index.html",
+   "words": 1103,
+   "code": "er-co",
+   "title": "LG refrigerator fault code Er CO: internal component fault"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/er-d/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/er-d/index.html",
+   "words": 1112,
+   "code": "er-d",
+   "title": "LG refrigerator fault code Er d: internal component fault"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/er-d1/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/er-d1/index.html",
+   "words": 1082,
+   "code": "er-d1",
+   "title": "LG refrigerator fault code Er d1: internal component fault"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/er-d2/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/er-d2/index.html",
+   "words": 1081,
+   "code": "er-d2",
+   "title": "LG refrigerator fault code Er d2: internal component fault"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/er-dh/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/er-dh/index.html",
+   "words": 1101,
+   "code": "er-dh",
+   "title": "LG refrigerator fault code Er dH: internal component fault"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/er-e1/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/er-e1/index.html",
+   "words": 1090,
+   "code": "er-e1",
+   "title": "LG refrigerator fault code Er E1: internal component fault"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/er-e2/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/er-e2/index.html",
+   "words": 1066,
+   "code": "er-e2",
+   "title": "LG refrigerator fault code Er E2: internal component fault"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/er-f1/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/er-f1/index.html",
+   "words": 1078,
+   "code": "er-f1",
+   "title": "LG refrigerator fault code Er F1: internal component fault"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/er-f2/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/er-f2/index.html",
+   "words": 1045,
+   "code": "er-f2",
+   "title": "LG refrigerator fault code Er F2: internal component fault"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/er-ff/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/er-ff/index.html",
+   "words": 1318,
+   "code": "er-ff",
+   "title": "LG refrigerator fault code Er FF: the freezer fan is not running"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/er-fs/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/er-fs/index.html",
+   "words": 1127,
+   "code": "er-fs",
+   "title": "LG refrigerator fault code Er FS: internal component fault"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/er-gf/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/er-gf/index.html",
+   "words": 1125,
+   "code": "er-gf",
+   "title": "LG refrigerator fault code Er gF: internal component fault"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/er-gs/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/er-gs/index.html",
+   "words": 1125,
+   "code": "er-gs",
+   "title": "LG refrigerator fault code Er gS: internal component fault"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/er-h1/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/er-h1/index.html",
+   "words": 1087,
+   "code": "er-h1",
+   "title": "LG refrigerator fault code Er H1: internal component fault"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/er-id/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/er-id/index.html",
+   "words": 1097,
+   "code": "er-id",
+   "title": "LG refrigerator fault code Er Id: internal component fault"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/er-if/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/er-if/index.html",
+   "words": 1099,
+   "code": "er-if",
+   "title": "LG refrigerator fault code ER IF: internal component fault"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/er-is/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/er-is/index.html",
+   "words": 950,
+   "code": "er-is",
+   "title": "LG refrigerator fault code Er IS: the ice maker sensor"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/er-iu/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/er-iu/index.html",
+   "words": 1097,
+   "code": "er-iu",
+   "title": "LG refrigerator fault code Er IU: internal component fault"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/er-ls/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/er-ls/index.html",
+   "words": 1084,
+   "code": "er-ls",
+   "title": "LG refrigerator fault code Er LS: internal component fault"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/er-od/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/er-od/index.html",
+   "words": 1071,
+   "code": "er-od",
+   "title": "LG refrigerator fault code Er Od: internal component fault"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/er-r/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/er-r/index.html",
+   "words": 1083,
+   "code": "er-r",
+   "title": "LG refrigerator fault code Er r: internal component fault"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/er-sd/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/er-sd/index.html",
+   "words": 1083,
+   "code": "er-sd",
+   "title": "LG refrigerator fault code Er Sd: internal component fault"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/er-us/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/er-us/index.html",
+   "words": 1085,
+   "code": "er-us",
+   "title": "LG refrigerator fault code Er US: internal component fault"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/erc1/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/erc1/index.html",
+   "words": 736,
+   "code": "erc1",
+   "title": "LG refrigerator fault code ErC1: upper display and dispenser are not talking"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/euc/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/euc/index.html",
+   "words": 661,
+   "code": "euc",
+   "title": "LG refrigerator fault code EUC: the UV Nano light unit"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/fdh/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/fdh/index.html",
+   "words": 966,
+   "code": "fdh",
+   "title": "LG refrigerator fault code FdH: the defrost circuit has failed"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/fs/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/fs/index.html",
+   "words": 890,
+   "code": "fs",
+   "title": "LG refrigerator fault code FS: the freezer temperature sensor"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/gf/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/gf/index.html",
+   "words": 876,
+   "code": "gf",
+   "title": "LG refrigerator fault code gF: the water-drain sensor"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/hi/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/hi/index.html",
+   "words": 831,
+   "code": "hi",
+   "title": "LG refrigerator fault code HI: the room is above 50°C"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/hs/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/hs/index.html",
+   "words": 698,
+   "code": "hs",
+   "title": "LG refrigerator fault code HS: the humidity sensor is open"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/id/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/id/index.html",
+   "words": 956,
+   "code": "id",
+   "title": "LG refrigerator fault code Id: the ice maker sensor in the freezer"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/if/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/if/index.html",
+   "words": 935,
+   "code": "if",
+   "title": "LG refrigerator fault code IF: the ice maker fan"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/is/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/is/index.html",
+   "words": 875,
+   "code": "is",
+   "title": "LG refrigerator fault code IS: the ice maker temperature sensor"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/it/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/it/index.html",
+   "words": 879,
+   "code": "it",
+   "title": "LG refrigerator fault code It: the ice maker motor"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/iu/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/iu/index.html",
+   "words": 964,
+   "code": "iu",
+   "title": "LG refrigerator fault code IU: the freezer ice maker as a unit"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/l0/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/l0/index.html",
+   "words": 728,
+   "code": "l0",
+   "title": "LG refrigerator fault code L0: the room is very cold"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/las/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/las/index.html",
+   "words": 670,
+   "code": "las",
+   "title": "LG refrigerator fault code LAS: the left drawer reed switch"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/lo/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/lo/index.html",
+   "words": 852,
+   "code": "lo",
+   "title": "LG refrigerator fault code Lo: the room is below -10°C"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/o-ff/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/o-ff/index.html",
+   "words": 722,
+   "code": "o-ff",
+   "title": "LG refrigerator fault code O FF: display mode is on"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/od/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/od/index.html",
+   "words": 922,
+   "code": "od",
+   "title": "LG refrigerator fault code Od: the Wi-Fi modem is not connected"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/ras/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/ras/index.html",
+   "words": 669,
+   "code": "ras",
+   "title": "LG refrigerator fault code rAS: the right drawer reed switch"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/rf/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/rf/index.html",
+   "words": 1318,
+   "code": "rf",
+   "title": "LG refrigerator fault code rF: the fridge fan is not running"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/rs/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/rs/index.html",
+   "words": 917,
+   "code": "rs",
+   "title": "LG refrigerator fault code rS: the fridge-side temperature sensor"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/sb/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/sb/index.html",
+   "words": 671,
+   "code": "sb",
+   "title": "LG refrigerator fault code Sb: Sabbath mode is on"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/sd/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/sd/index.html",
+   "words": 753,
+   "code": "sd",
+   "title": "LG refrigerator fault code Sd: the two control boards are not talking"
+  },
+  {
+   "path": "/c/en/lg/refrigerator/tt/",
+   "file": "/workspace/site-en/www/c/en/lg/refrigerator/tt/index.html",
+   "words": 774,
+   "code": "tt",
+   "title": "LG refrigerator fault code tt: the water tank"
+  },
+  {
+   "path": "/c/en/lg/washing-machine/28k/",
+   "file": "/workspace/site-en/www/c/en/lg/washing-machine/28k/index.html",
+   "words": 588,
+   "code": "28k",
+   "title": "LG washing machine fault code 28K: overheat warning at 221°F"
+  },
+  {
+   "path": "/c/en/lg/washing-machine/85k/",
+   "file": "/workspace/site-en/www/c/en/lg/washing-machine/85k/index.html",
+   "words": 614,
+   "code": "85k",
+   "title": "LG washing machine fault code 85K: high temperature alert at 158°F"
+  },
+  {
+   "path": "/c/en/lg/washing-machine/de1/",
+   "file": "/workspace/site-en/www/c/en/lg/washing-machine/de1/index.html",
+   "words": 784,
+   "code": "de1",
+   "title": "LG washing machine fault code dE1: the door is open or not secured"
+  },
+  {
+   "path": "/c/en/lg/washing-machine/de2/",
+   "file": "/workspace/site-en/www/c/en/lg/washing-machine/de2/index.html",
+   "words": 1046,
+   "code": "de2",
+   "title": "LG washing machine fault code dE2: the drawer is closed but not secured"
+  },
+  {
+   "path": "/c/en/lg/washing-machine/de3/",
+   "file": "/workspace/site-en/www/c/en/lg/washing-machine/de3/index.html",
+   "words": 682,
+   "code": "de3",
+   "title": "LG washing machine fault code dE3: the lid is not properly secured"
+  },
+  {
+   "path": "/c/en/lg/washing-machine/de4/",
+   "file": "/workspace/site-en/www/c/en/lg/washing-machine/de4/index.html",
+   "words": 704,
+   "code": "de4",
+   "title": "LG washing machine fault code dE4: the drawer is closed but the lock does not work"
+  },
+  {
+   "path": "/c/en/lg/washing-machine/dl/",
+   "file": "/workspace/site-en/www/c/en/lg/washing-machine/dl/index.html",
+   "words": 790,
+   "code": "dl",
+   "title": "LG washing machine fault code DL: check the door lock switch and the lid"
+  },
+  {
+   "path": "/c/en/lg/washing-machine/e0/",
+   "file": "/workspace/site-en/www/c/en/lg/washing-machine/e0/index.html",
+   "words": 846,
+   "code": "e0",
+   "title": "LG washing machine fault code E0: the drain or the pump"
+  },
+  {
+   "path": "/c/en/lg/washing-machine/e01/",
+   "file": "/workspace/site-en/www/c/en/lg/washing-machine/e01/index.html",
+   "words": 922,
+   "code": "e01",
+   "title": "LG washing machine fault code E01: the machine cannot lock its door"
+  },
+  {
+   "path": "/c/en/lg/washing-machine/e02/",
+   "file": "/workspace/site-en/www/c/en/lg/washing-machine/e02/index.html",
+   "words": 951,
+   "code": "e02",
+   "title": "LG washing machine fault code E02: not enough water is coming in"
+  },
+  {
+   "path": "/c/en/lg/washing-machine/e03/",
+   "file": "/workspace/site-en/www/c/en/lg/washing-machine/e03/index.html",
+   "words": 1003,
+   "code": "e03",
+   "title": "LG washing machine fault code E03: the machine cannot pump the water out"
+  },
+  {
+   "path": "/c/en/lg/washing-machine/e04/",
+   "file": "/workspace/site-en/www/c/en/lg/washing-machine/e04/index.html",
+   "words": 856,
+   "code": "e04",
+   "title": "LG washing machine fault code E04: too much water in the machine"
+  },
+  {
+   "path": "/c/en/lg/washing-machine/e12/",
+   "file": "/workspace/site-en/www/c/en/lg/washing-machine/e12/index.html",
+   "words": 845,
+   "code": "e12",
+   "title": "LG washing machine fault code E12: too much water in the machine"
+  },
+  {
+   "path": "/c/en/lg/washing-machine/e21/",
+   "file": "/workspace/site-en/www/c/en/lg/washing-machine/e21/index.html",
+   "words": 985,
+   "code": "e21",
+   "title": "LG washing machine fault code E21: the machine cannot pump the water out"
+  },
+  {
+   "path": "/c/en/lg/washing-machine/e30/",
+   "file": "/workspace/site-en/www/c/en/lg/washing-machine/e30/index.html",
+   "words": 934,
+   "code": "e30",
+   "title": "LG washing machine fault code E30: the door is closed but not secured"
+  },
+  {
+   "path": "/c/en/lg/washing-machine/e33/",
+   "file": "/workspace/site-en/www/c/en/lg/washing-machine/e33/index.html",
+   "words": 910,
+   "code": "e33",
+   "title": "LG washing machine fault code E33: pressure sensor fault"
+  },
+  {
+   "path": "/c/en/lg/washing-machine/e7/",
+   "file": "/workspace/site-en/www/c/en/lg/washing-machine/e7/index.html",
+   "words": 791,
+   "code": "e7",
+   "title": "LG washing machine fault code E7: the SideKick is not mounted correctly"
+  },
+  {
+   "path": "/c/en/lg/washing-machine/eb/",
+   "file": "/workspace/site-en/www/c/en/lg/washing-machine/eb/index.html",
+   "words": 728,
+   "code": "eb",
+   "title": "LG washing machine fault code EB: clutch error"
+  },
+  {
+   "path": "/c/en/lg/washing-machine/ed/",
+   "file": "/workspace/site-en/www/c/en/lg/washing-machine/ed/index.html",
+   "words": 595,
+   "code": "ed",
+   "title": "LG washing machine fault code Ed: automatic dosing fault"
+  },
+  {
+   "path": "/c/en/lg/washing-machine/ee/",
+   "file": "/workspace/site-en/www/c/en/lg/washing-machine/ee/index.html",
+   "words": 817,
+   "code": "ee",
+   "title": "LG washing machine fault code EE: control board fault"
+  },
+  {
+   "path": "/c/en/lg/washing-machine/gas/",
+   "file": "/workspace/site-en/www/c/en/lg/washing-machine/gas/index.html",
+   "words": 695,
+   "code": "gas",
+   "title": "LG washing machine fault code GAS: the gas supply is closed"
+  },
+  {
+   "path": "/c/en/lg/washing-machine/odor/",
+   "file": "/workspace/site-en/www/c/en/lg/washing-machine/odor/index.html",
+   "words": 673,
+   "code": "odor",
+   "title": "LG washing machine fault code ODOR: a smell from the door gasket"
+  },
+  {
+   "path": "/c/en/lg/washing-machine/op/",
+   "file": "/workspace/site-en/www/c/en/lg/washing-machine/op/index.html",
+   "words": 569,
+   "code": "op",
+   "title": "LG washing machine fault code OP: automatic dosing fault"
+  },
+  {
+   "path": "/c/en/lg/washing-machine/pe/",
+   "file": "/workspace/site-en/www/c/en/lg/washing-machine/pe/index.html",
+   "words": 682,
+   "code": "pe",
+   "title": "LG washing machine fault code PE: pressure sensor fault"
+  },
+  {
+   "path": "/c/en/lg/washing-machine/se/",
+   "file": "/workspace/site-en/www/c/en/lg/washing-machine/se/index.html",
+   "words": 894,
+   "code": "se",
+   "title": "LG washing machine fault code SE: control board fault"
+  },
+  {
+   "path": "/c/en/lg/washing-machine/sud/",
+   "file": "/workspace/site-en/www/c/en/lg/washing-machine/sud/index.html",
+   "words": 684,
+   "code": "sud",
+   "title": "LG washing machine fault code SUD: too much foam"
+  }
+ ],
+ "warnings": []
+}
