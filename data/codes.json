@@ -34,13 +34,13 @@
      "c": "E05",
      "m": "تلف عنصر التسخين السفلي (موديلات كهرباء)",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/a-o-smith/water-heater/e05/"
+     "p": ""
     },
     {
      "c": "E06",
      "m": "خطأ حساس حرارة غازات العادم (موديلات الغاز)",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/a-o-smith/water-heater/e06/"
+     "p": ""
     }
    ],
    "lv": "1",
@@ -115,13 +115,13 @@
      "c": "E05",
      "m": "تلف عنصر التسخين السفلي (موديلات كهرباء)",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/a-o-smith/water-heater/e05/"
+     "p": ""
     },
     {
      "c": "E06",
      "m": "خطأ حساس حرارة غازات العادم (موديلات الغاز)",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/a-o-smith/water-heater/e06/"
+     "p": ""
     }
    ],
    "m_prev": "حساس الحرارة (الثرمستور) مفتوح أو مقصور"
@@ -185,13 +185,13 @@
      "c": "E05",
      "m": "تلف عنصر التسخين السفلي (موديلات كهرباء)",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/a-o-smith/water-heater/e05/"
+     "p": ""
     },
     {
      "c": "E06",
      "m": "خطأ حساس حرارة غازات العادم (موديلات الغاز)",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/a-o-smith/water-heater/e06/"
+     "p": ""
     }
    ],
    "m_prev": "عمل مفتاح الأمان الأعلى (ECO)"
@@ -255,13 +255,13 @@
      "c": "E05",
      "m": "تلف عنصر التسخين السفلي (موديلات كهرباء)",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/a-o-smith/water-heater/e05/"
+     "p": ""
     },
     {
      "c": "E06",
      "m": "خطأ حساس حرارة غازات العادم (موديلات الغاز)",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/a-o-smith/water-heater/e06/"
+     "p": ""
     }
    ],
    "m_prev": "تلف عنصر التسخين العلوي (موديلات كهرباء)"
@@ -7963,49 +7963,49 @@
      "c": "ER09",
      "m": "بوتنشيومتر ٢ مفصول أو مقفول (وبيتسجل كـEr 06).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er09/"
+     "p": ""
     },
     {
      "c": "ER10",
      "m": "عطل تدرّج الحرارة: حساس الفرن ملقاش تغيّر في الحرارة رغم إن عناصر التسخين شغالة (وبيتسمى كمان Er 18).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er10/"
+     "p": ""
     },
     {
      "c": "ER21",
      "m": "قراية الـNTC على بوردة القدرة غير منتظمة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er21/"
+     "p": ""
     },
     {
      "c": "ER22",
      "m": "قراية الـNTC على بوردة العرض غير منتظمة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er22/"
+     "p": ""
     },
     {
      "c": "ER60",
      "m": "خطأ EEPROM في بوردة القدرة (checksum واتصال).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er60/"
+     "p": ""
     },
     {
      "c": "ER70",
      "m": "خطأ اتصال I2C (الرسالة جاية من بوردة القدرة).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er70/"
+     "p": ""
     },
     {
      "c": "ER71",
      "m": "خطأ اتصال I2C (الرسالة جاية من بوردة العرض).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er71/"
+     "p": ""
     },
     {
      "c": "ER99",
      "m": "كود خطأ جاي من بوردة القدرة بس مش صالح، أو مش بتاع المنتج ده.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er99/"
+     "p": ""
     }
    ]
   },
@@ -8075,49 +8075,49 @@
      "c": "ER09",
      "m": "بوتنشيومتر ٢ مفصول أو مقفول (وبيتسجل كـEr 06).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er09/"
+     "p": ""
     },
     {
      "c": "ER10",
      "m": "عطل تدرّج الحرارة: حساس الفرن ملقاش تغيّر في الحرارة رغم إن عناصر التسخين شغالة (وبيتسمى كمان Er 18).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er10/"
+     "p": ""
     },
     {
      "c": "ER21",
      "m": "قراية الـNTC على بوردة القدرة غير منتظمة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er21/"
+     "p": ""
     },
     {
      "c": "ER22",
      "m": "قراية الـNTC على بوردة العرض غير منتظمة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er22/"
+     "p": ""
     },
     {
      "c": "ER60",
      "m": "خطأ EEPROM في بوردة القدرة (checksum واتصال).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er60/"
+     "p": ""
     },
     {
      "c": "ER70",
      "m": "خطأ اتصال I2C (الرسالة جاية من بوردة القدرة).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er70/"
+     "p": ""
     },
     {
      "c": "ER71",
      "m": "خطأ اتصال I2C (الرسالة جاية من بوردة العرض).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er71/"
+     "p": ""
     },
     {
      "c": "ER99",
      "m": "كود خطأ جاي من بوردة القدرة بس مش صالح، أو مش بتاع المنتج ده.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er99/"
+     "p": ""
     }
    ]
   },
@@ -8187,49 +8187,49 @@
      "c": "ER09",
      "m": "بوتنشيومتر ٢ مفصول أو مقفول (وبيتسجل كـEr 06).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er09/"
+     "p": ""
     },
     {
      "c": "ER10",
      "m": "عطل تدرّج الحرارة: حساس الفرن ملقاش تغيّر في الحرارة رغم إن عناصر التسخين شغالة (وبيتسمى كمان Er 18).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er10/"
+     "p": ""
     },
     {
      "c": "ER21",
      "m": "قراية الـNTC على بوردة القدرة غير منتظمة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er21/"
+     "p": ""
     },
     {
      "c": "ER22",
      "m": "قراية الـNTC على بوردة العرض غير منتظمة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er22/"
+     "p": ""
     },
     {
      "c": "ER60",
      "m": "خطأ EEPROM في بوردة القدرة (checksum واتصال).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er60/"
+     "p": ""
     },
     {
      "c": "ER70",
      "m": "خطأ اتصال I2C (الرسالة جاية من بوردة القدرة).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er70/"
+     "p": ""
     },
     {
      "c": "ER71",
      "m": "خطأ اتصال I2C (الرسالة جاية من بوردة العرض).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er71/"
+     "p": ""
     },
     {
      "c": "ER99",
      "m": "كود خطأ جاي من بوردة القدرة بس مش صالح، أو مش بتاع المنتج ده.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er99/"
+     "p": ""
     }
    ]
   },
@@ -8299,49 +8299,49 @@
      "c": "ER09",
      "m": "بوتنشيومتر ٢ مفصول أو مقفول (وبيتسجل كـEr 06).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er09/"
+     "p": ""
     },
     {
      "c": "ER10",
      "m": "عطل تدرّج الحرارة: حساس الفرن ملقاش تغيّر في الحرارة رغم إن عناصر التسخين شغالة (وبيتسمى كمان Er 18).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er10/"
+     "p": ""
     },
     {
      "c": "ER21",
      "m": "قراية الـNTC على بوردة القدرة غير منتظمة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er21/"
+     "p": ""
     },
     {
      "c": "ER22",
      "m": "قراية الـNTC على بوردة العرض غير منتظمة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er22/"
+     "p": ""
     },
     {
      "c": "ER60",
      "m": "خطأ EEPROM في بوردة القدرة (checksum واتصال).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er60/"
+     "p": ""
     },
     {
      "c": "ER70",
      "m": "خطأ اتصال I2C (الرسالة جاية من بوردة القدرة).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er70/"
+     "p": ""
     },
     {
      "c": "ER71",
      "m": "خطأ اتصال I2C (الرسالة جاية من بوردة العرض).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er71/"
+     "p": ""
     },
     {
      "c": "ER99",
      "m": "كود خطأ جاي من بوردة القدرة بس مش صالح، أو مش بتاع المنتج ده.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er99/"
+     "p": ""
     }
    ]
   },
@@ -8411,49 +8411,49 @@
      "c": "ER09",
      "m": "بوتنشيومتر ٢ مفصول أو مقفول (وبيتسجل كـEr 06).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er09/"
+     "p": ""
     },
     {
      "c": "ER10",
      "m": "عطل تدرّج الحرارة: حساس الفرن ملقاش تغيّر في الحرارة رغم إن عناصر التسخين شغالة (وبيتسمى كمان Er 18).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er10/"
+     "p": ""
     },
     {
      "c": "ER21",
      "m": "قراية الـNTC على بوردة القدرة غير منتظمة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er21/"
+     "p": ""
     },
     {
      "c": "ER22",
      "m": "قراية الـNTC على بوردة العرض غير منتظمة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er22/"
+     "p": ""
     },
     {
      "c": "ER60",
      "m": "خطأ EEPROM في بوردة القدرة (checksum واتصال).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er60/"
+     "p": ""
     },
     {
      "c": "ER70",
      "m": "خطأ اتصال I2C (الرسالة جاية من بوردة القدرة).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er70/"
+     "p": ""
     },
     {
      "c": "ER71",
      "m": "خطأ اتصال I2C (الرسالة جاية من بوردة العرض).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er71/"
+     "p": ""
     },
     {
      "c": "ER99",
      "m": "كود خطأ جاي من بوردة القدرة بس مش صالح، أو مش بتاع المنتج ده.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ariston/oven/er99/"
+     "p": ""
     }
    ]
   },
@@ -37586,25 +37586,25 @@
      "c": "E:21-30",
      "m": "فتحة سحب حاوية الزيوليث (Zeolith) مسدودة بأطباق.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-21-30/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e2130/"
     },
     {
      "c": "E:30-00",
      "m": "نظام حماية المية (Water protection) اشتغل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-30-00/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e3000/"
     },
     {
      "c": "E:31-00",
      "m": "نظام حماية المية (Water protection) اشتغل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-31-00/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e3100/"
     },
     {
      "c": "E:34-00",
      "m": "مية بتدخل الغسالة باستمرار.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-34-00/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e3400/"
     },
     {
      "c": "E:32-00",
@@ -37616,13 +37616,13 @@
      "c": "E:92-40",
      "m": "الفلاتر متسخة أو مسدودة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-92-40/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e9240/"
     },
     {
      "c": "E:61-03",
      "m": "المية مش بتتصرف: خرطوم الصرف مسدود أو متني، أو وصلة السيفون مقفولة، أو غطا مضخة الصرف مش مقفول.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-61-03/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e6103/"
     },
     {
      "c": "E:61-02",
@@ -37634,7 +37634,7 @@
      "c": "E:90-01",
      "m": "جهد الكهربا واطي.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-90-01/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e9001/"
     }
    ],
    "own": "افصل الكهربا والمية قبل أي حاجة. شغّل برنامج إزالة الترسبات، واستخدم الغسالة مع نظام تليين المية."
@@ -37795,7 +37795,7 @@
      "c": "E:20",
      "m": "عنصر التسخين فيه ترسيب جير.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-20/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e20/"
     },
     {
      "c": "E:31",
@@ -37819,7 +37819,7 @@
      "c": "E:61",
      "m": "طلمبة التصريف مسدودة أو غطاها مش مقفول، أو خرطوم التصريف مسدود أو متني، أو وصلة السيفون مقفولة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-61/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e61/"
     },
     {
      "c": "E:90",
@@ -37831,7 +37831,7 @@
      "c": "E:92",
      "m": "الفلاتر متسخة أو مسدودة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-92/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e92/"
     }
    ],
    "own": "افصل الكهربا والمية قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
@@ -37878,7 +37878,7 @@
      "c": "E:20",
      "m": "عنصر التسخين فيه ترسيب جير.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-20/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e20/"
     },
     {
      "c": "E:30",
@@ -37902,7 +37902,7 @@
      "c": "E:61",
      "m": "طلمبة التصريف مسدودة أو غطاها مش مقفول، أو خرطوم التصريف مسدود أو متني، أو وصلة السيفون مقفولة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-61/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e61/"
     },
     {
      "c": "E:90",
@@ -37914,7 +37914,7 @@
      "c": "E:92",
      "m": "الفلاتر متسخة أو مسدودة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-92/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e92/"
     }
    ],
    "own": "افصل الكهربا والمية قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
@@ -37961,7 +37961,7 @@
      "c": "E:20",
      "m": "عنصر التسخين فيه ترسيب جير.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-20/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e20/"
     },
     {
      "c": "E:30",
@@ -37985,7 +37985,7 @@
      "c": "E:61",
      "m": "طلمبة التصريف مسدودة أو غطاها مش مقفول، أو خرطوم التصريف مسدود أو متني، أو وصلة السيفون مقفولة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-61/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e61/"
     },
     {
      "c": "E:90",
@@ -37997,7 +37997,7 @@
      "c": "E:92",
      "m": "الفلاتر متسخة أو مسدودة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-92/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e92/"
     }
    ],
    "own": "افصل الكهربا والمية قبل أي حاجة. عدّل الخرطوم من غير تني، افتح المحبس (التدفق لازم ١٠ لتر/دقيقة على الأقل)، وافصل الكهرباء واقفل المحبس وفك فلتر مدخل المية ونضّفه وركّبه تاني، واتأكد مفيش تسريب بعدها."
@@ -38044,7 +38044,7 @@
      "c": "E:21-30",
      "m": "فتحة سحب حاوية الزيوليث (Zeolith) مسدودة بأطباق.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-21-30/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e2130/"
     },
     {
      "c": "E:21-60",
@@ -38056,31 +38056,31 @@
      "c": "E:30-00",
      "m": "نظام حماية المية (Water protection) اشتغل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-30-00/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e3000/"
     },
     {
      "c": "E:31-00",
      "m": "نظام حماية المية (Water protection) اشتغل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-31-00/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e3100/"
     },
     {
      "c": "E:34-00",
      "m": "مية بتدخل الغسالة باستمرار.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-34-00/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e3400/"
     },
     {
      "c": "E:92-40",
      "m": "الفلاتر متسخة أو مسدودة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-92-40/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e9240/"
     },
     {
      "c": "E:61-03",
      "m": "المية مش بتتصرف: خرطوم الصرف مسدود أو متني، أو وصلة السيفون مقفولة، أو غطا مضخة الصرف مش مقفول.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-61-03/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e6103/"
     },
     {
      "c": "E:61-02",
@@ -38092,7 +38092,7 @@
      "c": "E:90-01",
      "m": "جهد الكهربا واطي.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-90-01/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e9001/"
     }
    ],
    "own": "افصل الكهربا والمية قبل أي حاجة. اطفي الغسالة وافصل الفيش، اقفل المحبس، فك وصلة المية، شيل الفلتر ونضّفه ورجّعه، ركّب الوصلة تاني، واتأكد إنها مش بتسرّب، وشغّل الكهربا والغسالة. ولو المؤشر فضل شغال راجع الخرطوم نفسه."
@@ -38139,7 +38139,7 @@
      "c": "E:20",
      "m": "عنصر التسخين فيه ترسيب جير.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-20/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e20/"
     },
     {
      "c": "E:30",
@@ -38163,7 +38163,7 @@
      "c": "E:61",
      "m": "طلمبة التصريف مسدودة أو غطاها مش مقفول، أو خرطوم التصريف مسدود أو متني، أو وصلة السيفون مقفولة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-61/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e61/"
     },
     {
      "c": "E:90",
@@ -38175,7 +38175,7 @@
      "c": "E:92",
      "m": "الفلاتر متسخة أو مسدودة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-92/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e92/"
     }
    ],
    "own": "افصل الكهربا والمية قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
@@ -38222,7 +38222,7 @@
      "c": "E:21-30",
      "m": "فتحة سحب حاوية الزيوليث (Zeolith) مسدودة بأطباق.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-21-30/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e2130/"
     },
     {
      "c": "E:21-60",
@@ -38234,19 +38234,19 @@
      "c": "E:30-00",
      "m": "نظام حماية المية (Water protection) اشتغل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-30-00/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e3000/"
     },
     {
      "c": "E:31-00",
      "m": "نظام حماية المية (Water protection) اشتغل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-31-00/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e3100/"
     },
     {
      "c": "E:34-00",
      "m": "مية بتدخل الغسالة باستمرار.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-34-00/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e3400/"
     },
     {
      "c": "E:32-00",
@@ -38258,19 +38258,19 @@
      "c": "E:92-40",
      "m": "الفلاتر متسخة أو مسدودة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-92-40/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e9240/"
     },
     {
      "c": "E:61-03",
      "m": "المية مش بتتصرف: خرطوم الصرف مسدود أو متني، أو وصلة السيفون مقفولة، أو غطا مضخة الصرف مش مقفول.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-61-03/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e6103/"
     },
     {
      "c": "E:90-01",
      "m": "جهد الكهربا واطي.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-90-01/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e9001/"
     }
    ],
    "own": "افصل الكهربا والمية قبل أي حاجة. نضّف مضخة الصرف."
@@ -38317,7 +38317,7 @@
      "c": "E:20",
      "m": "عنصر التسخين فيه ترسيب جير.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-20/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e20/"
     },
     {
      "c": "E:30",
@@ -38347,13 +38347,13 @@
      "c": "E:61",
      "m": "طلمبة التصريف مسدودة أو غطاها مش مقفول، أو خرطوم التصريف مسدود أو متني، أو وصلة السيفون مقفولة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-61/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e61/"
     },
     {
      "c": "E:92",
      "m": "الفلاتر متسخة أو مسدودة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e-92/"
+     "p": "https://khabeeralbeit.com/c/bosch/dishwasher/e92/"
     }
    ],
    "own": "افصل الكهربا والمية قبل أي حاجة. ده مش عطل في الغسالة؛ راجع مصدر الكهرباء والفيوز."
@@ -39275,13 +39275,13 @@
      "c": "E21",
      "m": "",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e21/"
+     "p": ""
     },
     {
      "c": "E29",
      "m": "مشكلة في دخول المياه في مرحلة معينة في بعض الموديلات.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e29/"
+     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e-29/"
     },
     {
      "c": "E23",
@@ -39360,13 +39360,13 @@
      "c": "E21",
      "m": "",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e21/"
+     "p": ""
     },
     {
      "c": "E29",
      "m": "مشكلة في دخول المياه في مرحلة معينة في بعض الموديلات.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e29/"
+     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e-29/"
     },
     {
      "c": "E20",
@@ -39436,13 +39436,13 @@
      "c": "E21",
      "m": "",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e21/"
+     "p": ""
     },
     {
      "c": "E29",
      "m": "مشكلة في دخول المياه في مرحلة معينة في بعض الموديلات.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e29/"
+     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e-29/"
     },
     {
      "c": "E20",
@@ -39521,13 +39521,13 @@
      "c": "E21",
      "m": "",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e21/"
+     "p": ""
     },
     {
      "c": "E29",
      "m": "مشكلة في دخول المياه في مرحلة معينة في بعض الموديلات.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e29/"
+     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e-29/"
     },
     {
      "c": "E20",
@@ -39606,13 +39606,13 @@
      "c": "E21",
      "m": "",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e21/"
+     "p": ""
     },
     {
      "c": "E29",
      "m": "مشكلة في دخول المياه في مرحلة معينة في بعض الموديلات.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e29/"
+     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e-29/"
     },
     {
      "c": "E20",
@@ -40072,13 +40072,13 @@
      "c": "E:18",
      "m": "عطل تصريف: طلمبة التصريف مسدودة أو خرطوم/ماسورة التصريف مسدودة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e-18/"
+     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e18/"
     },
     {
      "c": "E:23",
      "m": "فيه مية في قاعدة الجهاز، يعني الجهاز بينقّط.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e-23/"
+     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e23/"
     },
     {
      "c": "E:30",
@@ -40191,13 +40191,13 @@
      "c": "E:18",
      "m": "عطل تصريف: طلمبة التصريف مسدودة أو خرطوم/ماسورة التصريف مسدودة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e-18/"
+     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e18/"
     },
     {
      "c": "E:23",
      "m": "فيه مية في قاعدة الجهاز، يعني الجهاز بينقّط.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e-23/"
+     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e23/"
     },
     {
      "c": "E:36",
@@ -40348,13 +40348,13 @@
      "c": "E:18",
      "m": "عطل تصريف: طلمبة التصريف مسدودة أو خرطوم/ماسورة التصريف مسدودة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e-18/"
+     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e18/"
     },
     {
      "c": "E:23",
      "m": "فيه مية في قاعدة الجهاز، يعني الجهاز بينقّط.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e-23/"
+     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e23/"
     },
     {
      "c": "E:30",
@@ -40429,13 +40429,13 @@
      "c": "E:18",
      "m": "عطل تصريف: طلمبة التصريف مسدودة أو خرطوم/ماسورة التصريف مسدودة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e-18/"
+     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e18/"
     },
     {
      "c": "E:23",
      "m": "فيه مية في قاعدة الجهاز، يعني الجهاز بينقّط.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e-23/"
+     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e23/"
     },
     {
      "c": "E:30",
@@ -40548,13 +40548,13 @@
      "c": "E:18",
      "m": "عطل تصريف: طلمبة التصريف مسدودة أو خرطوم/ماسورة التصريف مسدودة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e-18/"
+     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e18/"
     },
     {
      "c": "E:23",
      "m": "فيه مية في قاعدة الجهاز، يعني الجهاز بينقّط.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e-23/"
+     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e23/"
     },
     {
      "c": "E:30",
@@ -41009,13 +41009,13 @@
      "c": "E:18",
      "m": "عطل تصريف: طلمبة التصريف مسدودة أو خرطوم/ماسورة التصريف مسدودة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e-18/"
+     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e18/"
     },
     {
      "c": "E:23",
      "m": "فيه مية في قاعدة الجهاز، يعني الجهاز بينقّط.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e-23/"
+     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/e23/"
     },
     {
      "c": "E:30",
@@ -41651,7 +41651,7 @@
      "c": "F23",
      "m": "اكتشاف تسريب أو تفعيل نظام الحماية من المياه في موديلات معينة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/washing-machine/f23/"
+     "p": ""
     }
    ],
    "own": "افصل الكهربا والمية قبل أي حاجة. الكود ده محتاج فني — متحاولش تفتح الجهاز بنفسك."
@@ -41884,109 +41884,109 @@
      "c": "E 136",
      "m": "حرارة الإنفرتر (IGBT) عالية زيادة، والثرموستور قرأ أكتر من 75 مئوي.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-136/"
+     "p": ""
     },
     {
      "c": "E 137",
      "m": "حرارة الإنفرتر (IGBT) عالية جدا، والثرموستور قرأ أكتر من 90 مئوي.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-137/"
+     "p": ""
     },
     {
      "c": "E 138",
      "m": "عطل في توصيل الإنفرتر (H95).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-138/"
+     "p": ""
     },
     {
      "c": "E 139",
      "m": "عطل في دائرة التحكم في الإنفرتر (H96-1).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-139/"
+     "p": ""
     },
     {
      "c": "E 140",
      "m": "عطل في دائرة التحكم في الإنفرتر (H96-2).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-140/"
+     "p": ""
     },
     {
      "c": "E 141",
      "m": "عطل إنفرتر (H97).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-141/"
+     "p": ""
     },
     {
      "c": "E 142",
      "m": "عطل إنفرتر (H98).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-142/"
+     "p": ""
     },
     {
      "c": "E 143",
      "m": "عطل في نبضات الإنفرتر (H99).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-143/"
+     "p": ""
     },
     {
      "c": "E 144",
      "m": "عطل في إعدادات بوردة التحكم.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-144/"
+     "p": ""
     },
     {
      "c": "E 244",
      "m": "عطل في إعدادات بوردة التحكم.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-244/"
+     "p": ""
     },
     {
      "c": "E 300",
      "m": "تركيبة بوردات غلط أو ترميز الموديل (variant) غلط.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-300/"
+     "p": ""
     },
     {
      "c": "E 344",
      "m": "تركيبة بوردات غلط.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-344/"
+     "p": ""
     },
     {
      "c": "E 395",
      "m": "فشل في الكتابة على الـEEPROM.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-395/"
+     "p": ""
     },
     {
      "c": "E 396",
      "m": "فشل في القراية من الـEEPROM.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-396/"
+     "p": ""
     },
     {
      "c": "E 397",
      "m": "مشكلة اتصال DBUS2.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-397/"
+     "p": ""
     },
     {
      "c": "E 398",
      "m": "مشكلة اتصال DBUS2.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-398/"
+     "p": ""
     },
     {
      "c": "E 399",
      "m": "مشكلة اتصال DBUS2.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-399/"
+     "p": ""
     },
     {
      "c": "E 516",
      "m": "عطل في مسبار حرارة القلب (مسبار اللحم): المسبار مفصول أو الكابل مقطوع أو المسبار أو موديوله تالف.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-516/"
+     "p": ""
     },
     {
      "c": "E 000",
@@ -41998,37 +41998,37 @@
      "c": "E 005",
      "m": "عطل في الاتصال مع بوردة العرض.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-005/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e005/"
     },
     {
      "c": "E 009",
      "m": "عطل في اختبار الـROM.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-009/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e009/"
     },
     {
      "c": "E 010",
      "m": "عطل في ذاكرة البيانات.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-010/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e010/"
     },
     {
      "c": "E 011",
      "m": "زرار شغّال باستمرار.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-011/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e011/"
     },
     {
      "c": "E 101",
      "m": "قطع في مسبار الفرن PT500.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-101/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e101/"
     },
     {
      "c": "E 104",
      "m": "قصر في مسبار حرارة الفرن PT500.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-104/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e104/"
     },
     {
      "c": "E 107",
@@ -42040,13 +42040,13 @@
      "c": "E 115",
      "m": "حرارة عالية في الفرن والباب مش متأمّن.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-115/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e115/"
     },
     {
      "c": "E 303",
      "m": "حرارة بوردة التحكم عالية زيادة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-303/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e303/"
     },
     {
      "c": "E 305",
@@ -42064,13 +42064,13 @@
      "c": "E 310",
      "m": "عطل في ذاكرة البيانات.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-310/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e310/"
     },
     {
      "c": "E 312",
      "m": "عطل في مسبار الحرارة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-312/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e312/"
     }
    ],
    "own": "افصل الكهربا قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك.",
@@ -42124,109 +42124,109 @@
      "c": "E 136",
      "m": "حرارة الإنفرتر (IGBT) عالية زيادة، والثرموستور قرأ أكتر من 75 مئوي.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-136/"
+     "p": ""
     },
     {
      "c": "E 137",
      "m": "حرارة الإنفرتر (IGBT) عالية جدا، والثرموستور قرأ أكتر من 90 مئوي.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-137/"
+     "p": ""
     },
     {
      "c": "E 138",
      "m": "عطل في توصيل الإنفرتر (H95).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-138/"
+     "p": ""
     },
     {
      "c": "E 139",
      "m": "عطل في دائرة التحكم في الإنفرتر (H96-1).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-139/"
+     "p": ""
     },
     {
      "c": "E 140",
      "m": "عطل في دائرة التحكم في الإنفرتر (H96-2).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-140/"
+     "p": ""
     },
     {
      "c": "E 141",
      "m": "عطل إنفرتر (H97).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-141/"
+     "p": ""
     },
     {
      "c": "E 142",
      "m": "عطل إنفرتر (H98).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-142/"
+     "p": ""
     },
     {
      "c": "E 143",
      "m": "عطل في نبضات الإنفرتر (H99).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-143/"
+     "p": ""
     },
     {
      "c": "E 144",
      "m": "عطل في إعدادات بوردة التحكم.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-144/"
+     "p": ""
     },
     {
      "c": "E 244",
      "m": "عطل في إعدادات بوردة التحكم.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-244/"
+     "p": ""
     },
     {
      "c": "E 300",
      "m": "تركيبة بوردات غلط أو ترميز الموديل (variant) غلط.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-300/"
+     "p": ""
     },
     {
      "c": "E 344",
      "m": "تركيبة بوردات غلط.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-344/"
+     "p": ""
     },
     {
      "c": "E 395",
      "m": "فشل في الكتابة على الـEEPROM.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-395/"
+     "p": ""
     },
     {
      "c": "E 396",
      "m": "فشل في القراية من الـEEPROM.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-396/"
+     "p": ""
     },
     {
      "c": "E 397",
      "m": "مشكلة اتصال DBUS2.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-397/"
+     "p": ""
     },
     {
      "c": "E 398",
      "m": "مشكلة اتصال DBUS2.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-398/"
+     "p": ""
     },
     {
      "c": "E 399",
      "m": "مشكلة اتصال DBUS2.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-399/"
+     "p": ""
     },
     {
      "c": "E 516",
      "m": "عطل في مسبار حرارة القلب (مسبار اللحم): المسبار مفصول أو الكابل مقطوع أو المسبار أو موديوله تالف.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-516/"
+     "p": ""
     },
     {
      "c": "E 000",
@@ -42238,37 +42238,37 @@
      "c": "E 005",
      "m": "عطل في الاتصال مع بوردة العرض.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-005/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e005/"
     },
     {
      "c": "E 009",
      "m": "عطل في اختبار الـROM.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-009/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e009/"
     },
     {
      "c": "E 010",
      "m": "عطل في ذاكرة البيانات.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-010/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e010/"
     },
     {
      "c": "E 011",
      "m": "زرار شغّال باستمرار.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-011/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e011/"
     },
     {
      "c": "E 101",
      "m": "قطع في مسبار الفرن PT500.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-101/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e101/"
     },
     {
      "c": "E 104",
      "m": "قصر في مسبار حرارة الفرن PT500.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-104/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e104/"
     },
     {
      "c": "E 106",
@@ -42280,13 +42280,13 @@
      "c": "E 115",
      "m": "حرارة عالية في الفرن والباب مش متأمّن.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-115/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e115/"
     },
     {
      "c": "E 303",
      "m": "حرارة بوردة التحكم عالية زيادة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-303/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e303/"
     },
     {
      "c": "E 305",
@@ -42304,13 +42304,13 @@
      "c": "E 310",
      "m": "عطل في ذاكرة البيانات.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-310/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e310/"
     },
     {
      "c": "E 312",
      "m": "عطل في مسبار الحرارة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-312/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e312/"
     }
    ],
    "own": "افصل الكهربا قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك.",
@@ -42364,109 +42364,109 @@
      "c": "E 136",
      "m": "حرارة الإنفرتر (IGBT) عالية زيادة، والثرموستور قرأ أكتر من 75 مئوي.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-136/"
+     "p": ""
     },
     {
      "c": "E 137",
      "m": "حرارة الإنفرتر (IGBT) عالية جدا، والثرموستور قرأ أكتر من 90 مئوي.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-137/"
+     "p": ""
     },
     {
      "c": "E 138",
      "m": "عطل في توصيل الإنفرتر (H95).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-138/"
+     "p": ""
     },
     {
      "c": "E 139",
      "m": "عطل في دائرة التحكم في الإنفرتر (H96-1).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-139/"
+     "p": ""
     },
     {
      "c": "E 140",
      "m": "عطل في دائرة التحكم في الإنفرتر (H96-2).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-140/"
+     "p": ""
     },
     {
      "c": "E 141",
      "m": "عطل إنفرتر (H97).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-141/"
+     "p": ""
     },
     {
      "c": "E 142",
      "m": "عطل إنفرتر (H98).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-142/"
+     "p": ""
     },
     {
      "c": "E 143",
      "m": "عطل في نبضات الإنفرتر (H99).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-143/"
+     "p": ""
     },
     {
      "c": "E 144",
      "m": "عطل في إعدادات بوردة التحكم.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-144/"
+     "p": ""
     },
     {
      "c": "E 244",
      "m": "عطل في إعدادات بوردة التحكم.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-244/"
+     "p": ""
     },
     {
      "c": "E 300",
      "m": "تركيبة بوردات غلط أو ترميز الموديل (variant) غلط.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-300/"
+     "p": ""
     },
     {
      "c": "E 344",
      "m": "تركيبة بوردات غلط.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-344/"
+     "p": ""
     },
     {
      "c": "E 395",
      "m": "فشل في الكتابة على الـEEPROM.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-395/"
+     "p": ""
     },
     {
      "c": "E 396",
      "m": "فشل في القراية من الـEEPROM.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-396/"
+     "p": ""
     },
     {
      "c": "E 397",
      "m": "مشكلة اتصال DBUS2.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-397/"
+     "p": ""
     },
     {
      "c": "E 398",
      "m": "مشكلة اتصال DBUS2.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-398/"
+     "p": ""
     },
     {
      "c": "E 399",
      "m": "مشكلة اتصال DBUS2.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-399/"
+     "p": ""
     },
     {
      "c": "E 516",
      "m": "عطل في مسبار حرارة القلب (مسبار اللحم): المسبار مفصول أو الكابل مقطوع أو المسبار أو موديوله تالف.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-516/"
+     "p": ""
     },
     {
      "c": "E 000",
@@ -42478,37 +42478,37 @@
      "c": "E 005",
      "m": "عطل في الاتصال مع بوردة العرض.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-005/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e005/"
     },
     {
      "c": "E 009",
      "m": "عطل في اختبار الـROM.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-009/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e009/"
     },
     {
      "c": "E 010",
      "m": "عطل في ذاكرة البيانات.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-010/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e010/"
     },
     {
      "c": "E 011",
      "m": "زرار شغّال باستمرار.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-011/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e011/"
     },
     {
      "c": "E 101",
      "m": "قطع في مسبار الفرن PT500.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-101/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e101/"
     },
     {
      "c": "E 104",
      "m": "قصر في مسبار حرارة الفرن PT500.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-104/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e104/"
     },
     {
      "c": "E 106",
@@ -42526,13 +42526,13 @@
      "c": "E 115",
      "m": "حرارة عالية في الفرن والباب مش متأمّن.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-115/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e115/"
     },
     {
      "c": "E 303",
      "m": "حرارة بوردة التحكم عالية زيادة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-303/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e303/"
     },
     {
      "c": "E 309",
@@ -42544,13 +42544,13 @@
      "c": "E 310",
      "m": "عطل في ذاكرة البيانات.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-310/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e310/"
     },
     {
      "c": "E 312",
      "m": "عطل في مسبار الحرارة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-312/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e312/"
     }
    ],
    "own": "افصل الكهربا قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك.",
@@ -42604,109 +42604,109 @@
      "c": "E 136",
      "m": "حرارة الإنفرتر (IGBT) عالية زيادة، والثرموستور قرأ أكتر من 75 مئوي.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-136/"
+     "p": ""
     },
     {
      "c": "E 137",
      "m": "حرارة الإنفرتر (IGBT) عالية جدا، والثرموستور قرأ أكتر من 90 مئوي.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-137/"
+     "p": ""
     },
     {
      "c": "E 138",
      "m": "عطل في توصيل الإنفرتر (H95).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-138/"
+     "p": ""
     },
     {
      "c": "E 139",
      "m": "عطل في دائرة التحكم في الإنفرتر (H96-1).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-139/"
+     "p": ""
     },
     {
      "c": "E 140",
      "m": "عطل في دائرة التحكم في الإنفرتر (H96-2).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-140/"
+     "p": ""
     },
     {
      "c": "E 141",
      "m": "عطل إنفرتر (H97).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-141/"
+     "p": ""
     },
     {
      "c": "E 142",
      "m": "عطل إنفرتر (H98).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-142/"
+     "p": ""
     },
     {
      "c": "E 143",
      "m": "عطل في نبضات الإنفرتر (H99).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-143/"
+     "p": ""
     },
     {
      "c": "E 144",
      "m": "عطل في إعدادات بوردة التحكم.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-144/"
+     "p": ""
     },
     {
      "c": "E 244",
      "m": "عطل في إعدادات بوردة التحكم.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-244/"
+     "p": ""
     },
     {
      "c": "E 300",
      "m": "تركيبة بوردات غلط أو ترميز الموديل (variant) غلط.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-300/"
+     "p": ""
     },
     {
      "c": "E 344",
      "m": "تركيبة بوردات غلط.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-344/"
+     "p": ""
     },
     {
      "c": "E 395",
      "m": "فشل في الكتابة على الـEEPROM.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-395/"
+     "p": ""
     },
     {
      "c": "E 396",
      "m": "فشل في القراية من الـEEPROM.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-396/"
+     "p": ""
     },
     {
      "c": "E 397",
      "m": "مشكلة اتصال DBUS2.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-397/"
+     "p": ""
     },
     {
      "c": "E 398",
      "m": "مشكلة اتصال DBUS2.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-398/"
+     "p": ""
     },
     {
      "c": "E 399",
      "m": "مشكلة اتصال DBUS2.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-399/"
+     "p": ""
     },
     {
      "c": "E 516",
      "m": "عطل في مسبار حرارة القلب (مسبار اللحم): المسبار مفصول أو الكابل مقطوع أو المسبار أو موديوله تالف.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-516/"
+     "p": ""
     },
     {
      "c": "E 000",
@@ -42718,37 +42718,37 @@
      "c": "E 005",
      "m": "عطل في الاتصال مع بوردة العرض.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-005/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e005/"
     },
     {
      "c": "E 009",
      "m": "عطل في اختبار الـROM.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-009/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e009/"
     },
     {
      "c": "E 010",
      "m": "عطل في ذاكرة البيانات.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-010/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e010/"
     },
     {
      "c": "E 011",
      "m": "زرار شغّال باستمرار.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-011/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e011/"
     },
     {
      "c": "E 101",
      "m": "قطع في مسبار الفرن PT500.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-101/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e101/"
     },
     {
      "c": "E 104",
      "m": "قصر في مسبار حرارة الفرن PT500.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-104/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e104/"
     },
     {
      "c": "E 106",
@@ -42766,13 +42766,13 @@
      "c": "E 115",
      "m": "حرارة عالية في الفرن والباب مش متأمّن.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-115/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e115/"
     },
     {
      "c": "E 303",
      "m": "حرارة بوردة التحكم عالية زيادة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-303/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e303/"
     },
     {
      "c": "E 305",
@@ -42784,13 +42784,13 @@
      "c": "E 310",
      "m": "عطل في ذاكرة البيانات.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-310/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e310/"
     },
     {
      "c": "E 312",
      "m": "عطل في مسبار الحرارة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e-312/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e312/"
     }
    ],
    "own": "افصل الكهربا قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك.",
@@ -42844,7 +42844,7 @@
      "c": "E000",
      "m": "تركيبة موديول غلط: بوردة التحكم وواجهة المستخدم مش متطابقين، والفرن مش بيشتغل خالص.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e000/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e-000/"
     },
     {
      "c": "E005",
@@ -43014,7 +43014,7 @@
      "c": "E000",
      "m": "تركيبة موديول غلط: بوردة التحكم وواجهة المستخدم مش متطابقين، والفرن مش بيشتغل خالص.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e000/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e-000/"
     },
     {
      "c": "E005",
@@ -43129,7 +43129,7 @@
      "c": "E000",
      "m": "تركيبة موديول غلط: بوردة التحكم وواجهة المستخدم مش متطابقين، والفرن مش بيشتغل خالص.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e000/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e-000/"
     },
     {
      "c": "E005",
@@ -43250,7 +43250,7 @@
      "c": "E000",
      "m": "تركيبة موديول غلط: بوردة التحكم وواجهة المستخدم مش متطابقين، والفرن مش بيشتغل خالص.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e000/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e-000/"
     },
     {
      "c": "E005",
@@ -43357,7 +43357,7 @@
      "c": "E000",
      "m": "تركيبة موديول غلط: بوردة التحكم وواجهة المستخدم مش متطابقين، والفرن مش بيشتغل خالص.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e000/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e-000/"
     },
     {
      "c": "E005",
@@ -43458,7 +43458,7 @@
      "c": "E000",
      "m": "تركيبة موديول غلط: بوردة التحكم وواجهة المستخدم مش متطابقين، والفرن مش بيشتغل خالص.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e000/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e-000/"
     },
     {
      "c": "E005",
@@ -43559,7 +43559,7 @@
      "c": "E000",
      "m": "تركيبة موديول غلط: بوردة التحكم وواجهة المستخدم مش متطابقين، والفرن مش بيشتغل خالص.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e000/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e-000/"
     },
     {
      "c": "E005",
@@ -43660,7 +43660,7 @@
      "c": "E000",
      "m": "تركيبة موديول غلط: بوردة التحكم وواجهة المستخدم مش متطابقين، والفرن مش بيشتغل خالص.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e000/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e-000/"
     },
     {
      "c": "E005",
@@ -43761,7 +43761,7 @@
      "c": "E000",
      "m": "تركيبة موديول غلط: بوردة التحكم وواجهة المستخدم مش متطابقين، والفرن مش بيشتغل خالص.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e000/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e-000/"
     },
     {
      "c": "E005",
@@ -43902,13 +43902,13 @@
      "c": "E106",
      "m": "قفل باب التجويف مش بيقفل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e106/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e-106/"
     },
     {
      "c": "E107",
      "m": "قفل باب التجويف مش بيفتح.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e107/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e-107/"
     },
     {
      "c": "E122",
@@ -44013,13 +44013,13 @@
      "c": "E106",
      "m": "قفل باب التجويف مش بيقفل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e106/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e-106/"
     },
     {
      "c": "E107",
      "m": "قفل باب التجويف مش بيفتح.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e107/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e-107/"
     },
     {
      "c": "E122",
@@ -44148,13 +44148,13 @@
      "c": "E106",
      "m": "قفل باب التجويف مش بيقفل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e106/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e-106/"
     },
     {
      "c": "E107",
      "m": "قفل باب التجويف مش بيفتح.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e107/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e-107/"
     },
     {
      "c": "E122",
@@ -44249,13 +44249,13 @@
      "c": "E106",
      "m": "قفل باب التجويف مش بيقفل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e106/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e-106/"
     },
     {
      "c": "E107",
      "m": "قفل باب التجويف مش بيفتح.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e107/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e-107/"
     },
     {
      "c": "E122",
@@ -44350,13 +44350,13 @@
      "c": "E106",
      "m": "قفل باب التجويف مش بيقفل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e106/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e-106/"
     },
     {
      "c": "E107",
      "m": "قفل باب التجويف مش بيفتح.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e107/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e-107/"
     },
     {
      "c": "E122",
@@ -44457,13 +44457,13 @@
      "c": "E106",
      "m": "قفل باب التجويف مش بيقفل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e106/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e-106/"
     },
     {
      "c": "E107",
      "m": "قفل باب التجويف مش بيفتح.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e107/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e-107/"
     },
     {
      "c": "E123",
@@ -44558,13 +44558,13 @@
      "c": "E106",
      "m": "قفل باب التجويف مش بيقفل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e106/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e-106/"
     },
     {
      "c": "E107",
      "m": "قفل باب التجويف مش بيفتح.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e107/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e-107/"
     },
     {
      "c": "E122",
@@ -44653,13 +44653,13 @@
      "c": "E106",
      "m": "قفل باب التجويف مش بيقفل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e106/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e-106/"
     },
     {
      "c": "E107",
      "m": "قفل باب التجويف مش بيفتح.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e107/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e-107/"
     },
     {
      "c": "E122",
@@ -44754,13 +44754,13 @@
      "c": "E106",
      "m": "قفل باب التجويف مش بيقفل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e106/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e-106/"
     },
     {
      "c": "E107",
      "m": "قفل باب التجويف مش بيفتح.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e107/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e-107/"
     },
     {
      "c": "E122",
@@ -45930,13 +45930,13 @@
      "c": "E305",
      "m": "خطأ اتصال بين موديول اللمس (TCM) وبوردة التحكم، أو بين الموديول وواجهة المستخدم.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e305/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e-305/"
     },
     {
      "c": "E309",
      "m": "فشل اختبار الـROM في بوردة التحكم.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e309/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e-309/"
     },
     {
      "c": "E310",
@@ -46023,13 +46023,13 @@
      "c": "E305",
      "m": "خطأ اتصال بين موديول اللمس (TCM) وبوردة التحكم، أو بين الموديول وواجهة المستخدم.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e305/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e-305/"
     },
     {
      "c": "E309",
      "m": "فشل اختبار الـROM في بوردة التحكم.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e309/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e-309/"
     },
     {
      "c": "E310",
@@ -46210,13 +46210,13 @@
      "c": "E305",
      "m": "خطأ اتصال بين موديول اللمس (TCM) وبوردة التحكم، أو بين الموديول وواجهة المستخدم.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e305/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e-305/"
     },
     {
      "c": "E309",
      "m": "فشل اختبار الـROM في بوردة التحكم.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/bosch/oven/e309/"
+     "p": "https://khabeeralbeit.com/c/bosch/oven/e-309/"
     },
     {
      "c": "E310",
@@ -57086,7 +57086,7 @@
      "c": "E22",
      "m": "",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/candy/washing-machine/e22/"
+     "p": ""
     }
    ],
    "deg": "3"
@@ -65775,7 +65775,7 @@
      "c": "E03",
      "m": "الطلمبة بايظة أو فلترها مسدود أو توصيلها فيه مشكلة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/elba/washing-machine/e03/"
+     "p": ""
     },
     {
      "c": "E04",
@@ -65842,7 +65842,7 @@
      "c": "E03",
      "m": "الطلمبة بايظة أو فلترها مسدود أو توصيلها فيه مشكلة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/elba/washing-machine/e03/"
+     "p": ""
     },
     {
      "c": "E04",
@@ -65923,7 +65923,7 @@
      "c": "E03",
      "m": "الطلمبة بايظة أو فلترها مسدود أو توصيلها فيه مشكلة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/elba/washing-machine/e03/"
+     "p": ""
     }
    ]
   },
@@ -72119,25 +72119,25 @@
      "c": "i96",
      "m": "كود i96: أمر برمجي مش مدعوم في الهاردوير",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dishwasher/i96/"
+     "p": ""
     },
     {
      "c": "i97",
      "m": "كود i97: نسخة بروتوكول الواجهة أعلى من البوردة",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dishwasher/i97/"
+     "p": ""
     },
     {
      "c": "i98",
      "m": "كود i98: ذاكرة خارجية غير متوافقة",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dishwasher/i98/"
+     "p": ""
     },
     {
      "c": "i99",
      "m": "كود i99: تشيك سام الذاكرة الخارجية",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dishwasher/i99/"
+     "p": ""
     }
    ],
    "own": "افصل الكهربا والمية قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
@@ -72222,25 +72222,25 @@
      "c": "i96",
      "m": "كود i96: أمر برمجي مش مدعوم في الهاردوير",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dishwasher/i96/"
+     "p": ""
     },
     {
      "c": "i97",
      "m": "كود i97: نسخة بروتوكول الواجهة أعلى من البوردة",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dishwasher/i97/"
+     "p": ""
     },
     {
      "c": "i98",
      "m": "كود i98: ذاكرة خارجية غير متوافقة",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dishwasher/i98/"
+     "p": ""
     },
     {
      "c": "i99",
      "m": "كود i99: تشيك سام الذاكرة الخارجية",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dishwasher/i99/"
+     "p": ""
     }
    ],
    "own": "افصل الكهربا والمية قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
@@ -72325,25 +72325,25 @@
      "c": "i96",
      "m": "كود i96: أمر برمجي مش مدعوم في الهاردوير",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dishwasher/i96/"
+     "p": ""
     },
     {
      "c": "i97",
      "m": "كود i97: نسخة بروتوكول الواجهة أعلى من البوردة",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dishwasher/i97/"
+     "p": ""
     },
     {
      "c": "i98",
      "m": "كود i98: ذاكرة خارجية غير متوافقة",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dishwasher/i98/"
+     "p": ""
     },
     {
      "c": "i99",
      "m": "كود i99: تشيك سام الذاكرة الخارجية",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dishwasher/i99/"
+     "p": ""
     }
    ],
    "own": "افصل الكهربا والمية قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
@@ -72420,25 +72420,25 @@
      "c": "i96",
      "m": "كود i96: أمر برمجي مش مدعوم في الهاردوير",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dishwasher/i96/"
+     "p": ""
     },
     {
      "c": "i97",
      "m": "كود i97: نسخة بروتوكول الواجهة أعلى من البوردة",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dishwasher/i97/"
+     "p": ""
     },
     {
      "c": "i98",
      "m": "كود i98: ذاكرة خارجية غير متوافقة",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dishwasher/i98/"
+     "p": ""
     },
     {
      "c": "i99",
      "m": "كود i99: تشيك سام الذاكرة الخارجية",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dishwasher/i99/"
+     "p": ""
     }
    ],
    "own": "افصل الكهربا والمية قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
@@ -72515,25 +72515,25 @@
      "c": "i96",
      "m": "كود i96: أمر برمجي مش مدعوم في الهاردوير",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dishwasher/i96/"
+     "p": ""
     },
     {
      "c": "i97",
      "m": "كود i97: نسخة بروتوكول الواجهة أعلى من البوردة",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dishwasher/i97/"
+     "p": ""
     },
     {
      "c": "i98",
      "m": "كود i98: ذاكرة خارجية غير متوافقة",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dishwasher/i98/"
+     "p": ""
     },
     {
      "c": "i99",
      "m": "كود i99: تشيك سام الذاكرة الخارجية",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dishwasher/i99/"
+     "p": ""
     }
    ],
    "own": "افصل الكهربا والمية قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
@@ -72610,25 +72610,25 @@
      "c": "i96",
      "m": "كود i96: أمر برمجي مش مدعوم في الهاردوير",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dishwasher/i96/"
+     "p": ""
     },
     {
      "c": "i97",
      "m": "كود i97: نسخة بروتوكول الواجهة أعلى من البوردة",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dishwasher/i97/"
+     "p": ""
     },
     {
      "c": "i98",
      "m": "كود i98: ذاكرة خارجية غير متوافقة",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dishwasher/i98/"
+     "p": ""
     },
     {
      "c": "i99",
      "m": "كود i99: تشيك سام الذاكرة الخارجية",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dishwasher/i99/"
+     "p": ""
     }
    ],
    "own": "افصل الكهربا والمية قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
@@ -73088,13 +73088,13 @@
      "c": "iC4",
      "m": "كود iC4: تغذية وحدة NIU مقطوعة",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dishwasher/ic4/"
+     "p": ""
     },
     {
      "c": "iC5",
      "m": "كود iC5: التواصل بين الواجهة ووحدة الشبكة وقف",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dishwasher/ic5/"
+     "p": ""
     }
    ],
    "own": "افصل الكهربا والمية قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
@@ -73167,13 +73167,13 @@
      "c": "iC4",
      "m": "كود iC4: تغذية وحدة NIU مقطوعة",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dishwasher/ic4/"
+     "p": ""
     },
     {
      "c": "iC5",
      "m": "كود iC5: التواصل بين الواجهة ووحدة الشبكة وقف",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dishwasher/ic5/"
+     "p": ""
     }
    ],
    "own": "افصل الكهربا والمية قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
@@ -105232,25 +105232,25 @@
      "c": "Ex58",
      "m": "كود Ex58: الإنفرتر بيسحب تيار عالي (أكتر من ٤.٥ أمبير)",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex58/"
+     "p": ""
     },
     {
      "c": "Ex59",
      "m": "كود Ex59: مفيش إشارة من مولد السرعة",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex59/"
+     "p": ""
     },
     {
      "c": "Ex5A",
      "m": "كود Ex5A: سخونة زيادة على مشتت الإنفرتر",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex5a/"
+     "p": ""
     },
     {
      "c": "Ex5B",
      "m": "كود Ex5B: جهد تغذية بوردة FCV واطي",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex5b/"
+     "p": ""
     }
    ],
    "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
@@ -105530,25 +105530,25 @@
      "c": "Ex58",
      "m": "كود Ex58: الإنفرتر بيسحب تيار عالي (أكتر من ٤.٥ أمبير)",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex58/"
+     "p": ""
     },
     {
      "c": "Ex59",
      "m": "كود Ex59: مفيش إشارة من مولد السرعة",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex59/"
+     "p": ""
     },
     {
      "c": "Ex5A",
      "m": "كود Ex5A: سخونة زيادة على مشتت الإنفرتر",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex5a/"
+     "p": ""
     },
     {
      "c": "Ex5B",
      "m": "كود Ex5B: جهد تغذية بوردة FCV واطي",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex5b/"
+     "p": ""
     }
    ],
    "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
@@ -105784,25 +105784,25 @@
      "c": "Ex58",
      "m": "كود Ex58: الإنفرتر بيسحب تيار عالي (أكتر من ٤.٥ أمبير)",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex58/"
+     "p": ""
     },
     {
      "c": "Ex59",
      "m": "كود Ex59: مفيش إشارة من مولد السرعة",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex59/"
+     "p": ""
     },
     {
      "c": "Ex5A",
      "m": "كود Ex5A: سخونة زيادة على مشتت الإنفرتر",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex5a/"
+     "p": ""
     },
     {
      "c": "Ex5B",
      "m": "كود Ex5B: جهد تغذية بوردة FCV واطي",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/electrolux/dryer/ex5b/"
+     "p": ""
     }
    ],
    "own": "افصل الكهربا قبل أي حاجة، ونضّف فلتر الوبر. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
@@ -116018,25 +116018,25 @@
      "c": "E:2060",
      "m": "سخان التسخين متكلس",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/gaggenau/dishwasher/e-2060/"
+     "p": ""
     },
     {
      "c": "E:3100",
      "m": "عمل حماية الماء",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/gaggenau/dishwasher/e-3100/"
+     "p": ""
     },
     {
      "c": "E:3200",
      "m": "مسار الملء مسدود أو الصنبور مغلق",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/gaggenau/dishwasher/e-3200/"
+     "p": ""
     },
     {
      "c": "E:3400",
      "m": "ماء يدخل باستمرار",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/gaggenau/dishwasher/e-3400/"
+     "p": ""
     },
     {
      "c": "E:6103",
@@ -116054,7 +116054,7 @@
      "c": "E:9240",
      "m": "فلاتر متسخة أو مسدودة",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/gaggenau/dishwasher/e-9240/"
+     "p": ""
     }
    ],
    "m_prev": "غطاء مضخة التصريف أو جسم غريب"
@@ -116100,25 +116100,25 @@
      "c": "E:2060",
      "m": "سخان التسخين متكلس",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/gaggenau/dishwasher/e-2060/"
+     "p": ""
     },
     {
      "c": "E:3100",
      "m": "عمل حماية الماء",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/gaggenau/dishwasher/e-3100/"
+     "p": ""
     },
     {
      "c": "E:3200",
      "m": "مسار الملء مسدود أو الصنبور مغلق",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/gaggenau/dishwasher/e-3200/"
+     "p": ""
     },
     {
      "c": "E:3400",
      "m": "ماء يدخل باستمرار",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/gaggenau/dishwasher/e-3400/"
+     "p": ""
     },
     {
      "c": "E:6102",
@@ -116136,7 +116136,7 @@
      "c": "E:9240",
      "m": "فلاتر متسخة أو مسدودة",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/gaggenau/dishwasher/e-9240/"
+     "p": ""
     }
    ],
    "m_prev": "الماء لا يخرج"
@@ -116182,25 +116182,25 @@
      "c": "E:2060",
      "m": "سخان التسخين متكلس",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/gaggenau/dishwasher/e-2060/"
+     "p": ""
     },
     {
      "c": "E:3100",
      "m": "عمل حماية الماء",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/gaggenau/dishwasher/e-3100/"
+     "p": ""
     },
     {
      "c": "E:3200",
      "m": "مسار الملء مسدود أو الصنبور مغلق",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/gaggenau/dishwasher/e-3200/"
+     "p": ""
     },
     {
      "c": "E:3400",
      "m": "ماء يدخل باستمرار",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/gaggenau/dishwasher/e-3400/"
+     "p": ""
     },
     {
      "c": "E:6102",
@@ -116218,7 +116218,7 @@
      "c": "E:9240",
      "m": "فلاتر متسخة أو مسدودة",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/gaggenau/dishwasher/e-9240/"
+     "p": ""
     }
    ],
    "m_prev": "جهد التغذية منخفض جدًا"
@@ -116326,19 +116326,19 @@
      "c": "0001",
      "m": "حساس حرارة كابينة التبريد (FF) بيقرا بره المدى.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0001/"
+     "p": ""
     },
     {
      "c": "0002",
      "m": "N/A — الشركة كاتبة N/A في جدول الأعطال، مفيش تعريف.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0002/"
+     "p": ""
     },
     {
      "c": "0003",
      "m": "حساس حرارة الفريزر (FZ) بيقرا بره المدى.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0003/"
+     "p": ""
     },
     {
      "c": "0006",
@@ -116350,7 +116350,7 @@
      "c": "0008",
      "m": "حساس حرارة الجو المحيط بيقرا بره المدى.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0008/"
+     "p": ""
     },
     {
      "c": "0009",
@@ -116414,19 +116414,19 @@
      "c": "0001",
      "m": "حساس حرارة كابينة التبريد (FF) بيقرا بره المدى.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0001/"
+     "p": ""
     },
     {
      "c": "0002",
      "m": "N/A — الشركة كاتبة N/A في جدول الأعطال، مفيش تعريف.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0002/"
+     "p": ""
     },
     {
      "c": "0003",
      "m": "حساس حرارة الفريزر (FZ) بيقرا بره المدى.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0003/"
+     "p": ""
     },
     {
      "c": "0004",
@@ -116438,7 +116438,7 @@
      "c": "0008",
      "m": "حساس حرارة الجو المحيط بيقرا بره المدى.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0008/"
+     "p": ""
     },
     {
      "c": "0009",
@@ -116501,19 +116501,19 @@
      "c": "0001",
      "m": "حساس حرارة كابينة التبريد (FF) بيقرا بره المدى.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0001/"
+     "p": ""
     },
     {
      "c": "0002",
      "m": "N/A — الشركة كاتبة N/A في جدول الأعطال، مفيش تعريف.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0002/"
+     "p": ""
     },
     {
      "c": "0003",
      "m": "حساس حرارة الفريزر (FZ) بيقرا بره المدى.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0003/"
+     "p": ""
     },
     {
      "c": "0004",
@@ -116531,7 +116531,7 @@
      "c": "0008",
      "m": "حساس حرارة الجو المحيط بيقرا بره المدى.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0008/"
+     "p": ""
     },
     {
      "c": "0010",
@@ -116588,19 +116588,19 @@
      "c": "0001",
      "m": "حساس حرارة كابينة التبريد (FF) بيقرا بره المدى.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0001/"
+     "p": ""
     },
     {
      "c": "0002",
      "m": "N/A — الشركة كاتبة N/A في جدول الأعطال، مفيش تعريف.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0002/"
+     "p": ""
     },
     {
      "c": "0003",
      "m": "حساس حرارة الفريزر (FZ) بيقرا بره المدى.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0003/"
+     "p": ""
     },
     {
      "c": "0004",
@@ -116618,7 +116618,7 @@
      "c": "0008",
      "m": "حساس حرارة الجو المحيط بيقرا بره المدى.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0008/"
+     "p": ""
     },
     {
      "c": "0009",
@@ -116676,19 +116676,19 @@
      "c": "0001",
      "m": "حساس حرارة كابينة التبريد (FF) بيقرا بره المدى.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0001/"
+     "p": ""
     },
     {
      "c": "0002",
      "m": "N/A — الشركة كاتبة N/A في جدول الأعطال، مفيش تعريف.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0002/"
+     "p": ""
     },
     {
      "c": "0003",
      "m": "حساس حرارة الفريزر (FZ) بيقرا بره المدى.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0003/"
+     "p": ""
     },
     {
      "c": "0004",
@@ -116706,7 +116706,7 @@
      "c": "0008",
      "m": "حساس حرارة الجو المحيط بيقرا بره المدى.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0008/"
+     "p": ""
     },
     {
      "c": "0009",
@@ -116788,7 +116788,7 @@
      "c": "0105",
      "m": "مروحة الكوندنسر مش بتوصل للسرعة المطلوبة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0105/"
+     "p": ""
     },
     {
      "c": "0106",
@@ -116912,7 +116912,7 @@
      "c": "0105",
      "m": "مروحة الكوندنسر مش بتوصل للسرعة المطلوبة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0105/"
+     "p": ""
     },
     {
      "c": "0106",
@@ -117036,7 +117036,7 @@
      "c": "0105",
      "m": "مروحة الكوندنسر مش بتوصل للسرعة المطلوبة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0105/"
+     "p": ""
     },
     {
      "c": "0106",
@@ -117160,7 +117160,7 @@
      "c": "0105",
      "m": "مروحة الكوندنسر مش بتوصل للسرعة المطلوبة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0105/"
+     "p": ""
     },
     {
      "c": "0106",
@@ -117283,7 +117283,7 @@
      "c": "0105",
      "m": "مروحة الكوندنسر مش بتوصل للسرعة المطلوبة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0105/"
+     "p": ""
     },
     {
      "c": "0106",
@@ -117412,7 +117412,7 @@
      "c": "0105",
      "m": "مروحة الكوندنسر مش بتوصل للسرعة المطلوبة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0105/"
+     "p": ""
     },
     {
      "c": "0107",
@@ -117536,7 +117536,7 @@
      "c": "0105",
      "m": "مروحة الكوندنسر مش بتوصل للسرعة المطلوبة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0105/"
+     "p": ""
     },
     {
      "c": "0106",
@@ -117660,7 +117660,7 @@
      "c": "0105",
      "m": "مروحة الكوندنسر مش بتوصل للسرعة المطلوبة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0105/"
+     "p": ""
     },
     {
      "c": "0106",
@@ -117784,7 +117784,7 @@
      "c": "0105",
      "m": "مروحة الكوندنسر مش بتوصل للسرعة المطلوبة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0105/"
+     "p": ""
     },
     {
      "c": "0106",
@@ -117908,7 +117908,7 @@
      "c": "0105",
      "m": "مروحة الكوندنسر مش بتوصل للسرعة المطلوبة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0105/"
+     "p": ""
     },
     {
      "c": "0106",
@@ -118032,7 +118032,7 @@
      "c": "0105",
      "m": "مروحة الكوندنسر مش بتوصل للسرعة المطلوبة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0105/"
+     "p": ""
     },
     {
      "c": "0106",
@@ -118156,7 +118156,7 @@
      "c": "0105",
      "m": "مروحة الكوندنسر مش بتوصل للسرعة المطلوبة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0105/"
+     "p": ""
     },
     {
      "c": "0106",
@@ -118280,7 +118280,7 @@
      "c": "0105",
      "m": "مروحة الكوندنسر مش بتوصل للسرعة المطلوبة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0105/"
+     "p": ""
     },
     {
      "c": "0106",
@@ -118404,7 +118404,7 @@
      "c": "0105",
      "m": "مروحة الكوندنسر مش بتوصل للسرعة المطلوبة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0105/"
+     "p": ""
     },
     {
      "c": "0106",
@@ -119305,7 +119305,7 @@
      "c": "0524",
      "m": "عطل في حركة فوهة الصب.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0524/"
+     "p": ""
     },
     {
      "c": "0525",
@@ -119459,7 +119459,7 @@
      "c": "0524",
      "m": "عطل في حركة فوهة الصب.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0524/"
+     "p": ""
     },
     {
      "c": "0525",
@@ -119613,7 +119613,7 @@
      "c": "0524",
      "m": "عطل في حركة فوهة الصب.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0524/"
+     "p": ""
     },
     {
      "c": "0525",
@@ -119767,7 +119767,7 @@
      "c": "0524",
      "m": "عطل في حركة فوهة الصب.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0524/"
+     "p": ""
     },
     {
      "c": "0525",
@@ -119921,7 +119921,7 @@
      "c": "0524",
      "m": "عطل في حركة فوهة الصب.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0524/"
+     "p": ""
     },
     {
      "c": "0525",
@@ -120075,7 +120075,7 @@
      "c": "0524",
      "m": "عطل في حركة فوهة الصب.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0524/"
+     "p": ""
     },
     {
      "c": "0525",
@@ -120229,7 +120229,7 @@
      "c": "0524",
      "m": "عطل في حركة فوهة الصب.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0524/"
+     "p": ""
     },
     {
      "c": "0525",
@@ -120383,7 +120383,7 @@
      "c": "0524",
      "m": "عطل في حركة فوهة الصب.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0524/"
+     "p": ""
     },
     {
      "c": "0525",
@@ -120537,7 +120537,7 @@
      "c": "0524",
      "m": "عطل في حركة فوهة الصب.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0524/"
+     "p": ""
     },
     {
      "c": "0525",
@@ -120690,7 +120690,7 @@
      "c": "0524",
      "m": "عطل في حركة فوهة الصب.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0524/"
+     "p": ""
     },
     {
      "c": "0525",
@@ -120844,7 +120844,7 @@
      "c": "0524",
      "m": "عطل في حركة فوهة الصب.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0524/"
+     "p": ""
     },
     {
      "c": "0525",
@@ -120998,7 +120998,7 @@
      "c": "0524",
      "m": "عطل في حركة فوهة الصب.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0524/"
+     "p": ""
     },
     {
      "c": "0525",
@@ -121152,7 +121152,7 @@
      "c": "0524",
      "m": "عطل في حركة فوهة الصب.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0524/"
+     "p": ""
     },
     {
      "c": "0525",
@@ -121306,7 +121306,7 @@
      "c": "0524",
      "m": "عطل في حركة فوهة الصب.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0524/"
+     "p": ""
     },
     {
      "c": "0525",
@@ -121460,7 +121460,7 @@
      "c": "0524",
      "m": "عطل في حركة فوهة الصب.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0524/"
+     "p": ""
     },
     {
      "c": "0525",
@@ -121614,7 +121614,7 @@
      "c": "0524",
      "m": "عطل في حركة فوهة الصب.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0524/"
+     "p": ""
     },
     {
      "c": "0525",
@@ -121767,7 +121767,7 @@
      "c": "0524",
      "m": "عطل في حركة فوهة الصب.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0524/"
+     "p": ""
     },
     {
      "c": "0525",
@@ -121927,7 +121927,7 @@
      "c": "0524",
      "m": "عطل في حركة فوهة الصب.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0524/"
+     "p": ""
     },
     {
      "c": "0526",
@@ -122080,7 +122080,7 @@
      "c": "0524",
      "m": "عطل في حركة فوهة الصب.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0524/"
+     "p": ""
     },
     {
      "c": "0525",
@@ -122186,7 +122186,7 @@
      "c": "0722",
      "m": "عطل في بوردة العرض.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0722/"
+     "p": ""
     },
     {
      "c": "0724",
@@ -122334,7 +122334,7 @@
      "c": "0722",
      "m": "عطل في بوردة العرض.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0722/"
+     "p": ""
     },
     {
      "c": "0724",
@@ -122482,7 +122482,7 @@
      "c": "0722",
      "m": "عطل في بوردة العرض.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0722/"
+     "p": ""
     },
     {
      "c": "0724",
@@ -122630,7 +122630,7 @@
      "c": "0722",
      "m": "عطل في بوردة العرض.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0722/"
+     "p": ""
     },
     {
      "c": "0724",
@@ -122778,7 +122778,7 @@
      "c": "0722",
      "m": "عطل في بوردة العرض.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0722/"
+     "p": ""
     },
     {
      "c": "0724",
@@ -122926,7 +122926,7 @@
      "c": "0722",
      "m": "عطل في بوردة العرض.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0722/"
+     "p": ""
     },
     {
      "c": "0724",
@@ -123074,7 +123074,7 @@
      "c": "0722",
      "m": "عطل في بوردة العرض.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0722/"
+     "p": ""
     },
     {
      "c": "0724",
@@ -123222,7 +123222,7 @@
      "c": "0722",
      "m": "عطل في بوردة العرض.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0722/"
+     "p": ""
     },
     {
      "c": "0724",
@@ -123370,7 +123370,7 @@
      "c": "0722",
      "m": "عطل في بوردة العرض.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0722/"
+     "p": ""
     },
     {
      "c": "0724",
@@ -123518,7 +123518,7 @@
      "c": "0722",
      "m": "عطل في بوردة العرض.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0722/"
+     "p": ""
     },
     {
      "c": "0724",
@@ -123669,7 +123669,7 @@
      "c": "0722",
      "m": "عطل في بوردة العرض.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0722/"
+     "p": ""
     },
     {
      "c": "0725",
@@ -123814,7 +123814,7 @@
      "c": "0722",
      "m": "عطل في بوردة العرض.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0722/"
+     "p": ""
     },
     {
      "c": "0724",
@@ -123959,7 +123959,7 @@
      "c": "0722",
      "m": "عطل في بوردة العرض.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0722/"
+     "p": ""
     },
     {
      "c": "0724",
@@ -124104,7 +124104,7 @@
      "c": "0722",
      "m": "عطل في بوردة العرض.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0722/"
+     "p": ""
     },
     {
      "c": "0724",
@@ -124249,7 +124249,7 @@
      "c": "0722",
      "m": "عطل في بوردة العرض.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0722/"
+     "p": ""
     },
     {
      "c": "0724",
@@ -124394,7 +124394,7 @@
      "c": "0722",
      "m": "عطل في بوردة العرض.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0722/"
+     "p": ""
     },
     {
      "c": "0724",
@@ -124539,7 +124539,7 @@
      "c": "0722",
      "m": "عطل في بوردة العرض.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0722/"
+     "p": ""
     },
     {
      "c": "0724",
@@ -124684,7 +124684,7 @@
      "c": "0722",
      "m": "عطل في بوردة العرض.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/ge-appliances/refrigerator/0722/"
+     "p": ""
     },
     {
      "c": "0724",
@@ -128781,13 +128781,13 @@
      "c": "F04",
      "m": "عطل في الموديول الإلكتروني.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/gorenje/washing-machine/f04/"
+     "p": ""
     },
     {
      "c": "F05",
      "m": "عطل في الموديول الإلكتروني.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/gorenje/washing-machine/f05/"
+     "p": ""
     },
     {
      "c": "F06",
@@ -128799,7 +128799,7 @@
      "c": "F07",
      "m": "عطل في الموديول الإلكتروني.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/gorenje/washing-machine/f07/"
+     "p": ""
     }
    ]
   },
@@ -128849,13 +128849,13 @@
      "c": "F04",
      "m": "عطل في الموديول الإلكتروني.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/gorenje/washing-machine/f04/"
+     "p": ""
     },
     {
      "c": "F05",
      "m": "عطل في الموديول الإلكتروني.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/gorenje/washing-machine/f05/"
+     "p": ""
     },
     {
      "c": "F06",
@@ -128867,7 +128867,7 @@
      "c": "F07",
      "m": "عطل في الموديول الإلكتروني.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/gorenje/washing-machine/f07/"
+     "p": ""
     }
    ]
   },
@@ -128923,19 +128923,19 @@
      "c": "F04",
      "m": "عطل في الموديول الإلكتروني.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/gorenje/washing-machine/f04/"
+     "p": ""
     },
     {
      "c": "F05",
      "m": "عطل في الموديول الإلكتروني.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/gorenje/washing-machine/f05/"
+     "p": ""
     },
     {
      "c": "F07",
      "m": "عطل في الموديول الإلكتروني.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/gorenje/washing-machine/f07/"
+     "p": ""
     }
    ]
   },
@@ -140113,13 +140113,13 @@
      "c": "F42",
      "m": "خطأ حساس الحرارة: قراءة الثرمستور NTC خارج النطاق",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/hisense/dishwasher/f42/"
+     "p": ""
     },
     {
      "c": "F43",
      "m": "خطأ حساس مستوى الماء: إشارة مبدل الضغط أو حساس المستوى غير صحيحة",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/hisense/dishwasher/f43/"
+     "p": ""
     }
    ],
    "m_prev": "تسريب ماء الدخول: اكتشاف ماء من صمام الدخول أو وصلة الخرطوم"
@@ -140171,13 +140171,13 @@
      "c": "F42",
      "m": "خطأ حساس الحرارة: قراءة الثرمستور NTC خارج النطاق",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/hisense/dishwasher/f42/"
+     "p": ""
     },
     {
      "c": "F43",
      "m": "خطأ حساس مستوى الماء: إشارة مبدل الضغط أو حساس المستوى غير صحيحة",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/hisense/dishwasher/f43/"
+     "p": ""
     }
    ],
    "m_prev": "خطأ تسخين: حرارة الماء لم تصل لحرارة الغسيل المطلوبة"
@@ -146875,13 +146875,13 @@
      "c": "050",
      "m": "معايرة حساس الضغط AI3 فشلت.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/hobart/dishwasher/050/"
+     "p": ""
     },
     {
      "c": "051",
      "m": "معايرة حساس الضغط AI4 فشلت.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/hobart/dishwasher/051/"
+     "p": ""
     }
    ],
    "own": "افصل الكهربا واستنى المية تبرد. افحص الماسورة وقاع الحوض، نضّف الخرطوم وصرّف، واتأكد إنه مش متني ومركّب صح. لو الكود لسه ظاهر اضغط زر الطاقة ٥ ثواني."
@@ -146933,13 +146933,13 @@
      "c": "050",
      "m": "معايرة حساس الضغط AI3 فشلت.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/hobart/dishwasher/050/"
+     "p": ""
     },
     {
      "c": "051",
      "m": "معايرة حساس الضغط AI4 فشلت.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/hobart/dishwasher/051/"
+     "p": ""
     }
    ],
    "own": "اتأكد إن سلة مصفاة ASR مركّبة صح؛ لو مركّبة الكود بيروح لوحده. لو عايز تشغّل من غير ASR اضغط ENTER عشان تعدّي الكود لدورة واحدة. لو رجع ده شغل فني."
@@ -146991,13 +146991,13 @@
      "c": "050",
      "m": "معايرة حساس الضغط AI3 فشلت.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/hobart/dishwasher/050/"
+     "p": ""
     },
     {
      "c": "051",
      "m": "معايرة حساس الضغط AI4 فشلت.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/hobart/dishwasher/051/"
+     "p": ""
     }
    ],
    "own": "افتح HELP في تطبيق Smart Connect واتبع خطوات حل المشكلة في الأسئلة الشائعة."
@@ -148407,13 +148407,13 @@
      "c": "094",
      "m": "عطل في حساس ضغط حوض الشطف (PRS3).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/hobart/dishwasher/094/"
+     "p": ""
     },
     {
      "c": "095",
      "m": "عطل في حساس ضغط حوض الشطف (PRS3).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/hobart/dishwasher/095/"
+     "p": ""
     }
    ],
    "own": "افصل الكهربا والمية قبل أي حاجة. الكود ده محتاج فني — متحاولش تفتح الماكينة بنفسك."
@@ -150007,7 +150007,7 @@
      "c": "E22",
      "m": "",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/hoover/washing-machine/e22/"
+     "p": ""
     },
     {
      "c": "E21",
@@ -150056,7 +150056,7 @@
      "c": "E22",
      "m": "",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/hoover/washing-machine/e22/"
+     "p": ""
     },
     {
      "c": "E20",
@@ -150125,7 +150125,7 @@
      "c": "F06",
      "m": "كود F06: مهلة في ملء المية (Water fill timeout).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/hotpoint/dishwasher/f06/"
+     "p": ""
     },
     {
      "c": "F07",
@@ -150137,7 +150137,7 @@
      "c": "F08",
      "m": "كود F08: مهلة في الوصول لدرجة الحرارة (Temperature timeout).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/hotpoint/dishwasher/f08/"
+     "p": ""
     },
     {
      "c": "F09",
@@ -150206,7 +150206,7 @@
      "c": "F06",
      "m": "كود F06: مهلة في ملء المية (Water fill timeout).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/hotpoint/dishwasher/f06/"
+     "p": ""
     },
     {
      "c": "F07",
@@ -150218,7 +150218,7 @@
      "c": "F08",
      "m": "كود F08: مهلة في الوصول لدرجة الحرارة (Temperature timeout).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/hotpoint/dishwasher/f08/"
+     "p": ""
     },
     {
      "c": "F09",
@@ -150287,7 +150287,7 @@
      "c": "F06",
      "m": "كود F06: مهلة في ملء المية (Water fill timeout).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/hotpoint/dishwasher/f06/"
+     "p": ""
     },
     {
      "c": "F07",
@@ -150299,7 +150299,7 @@
      "c": "F08",
      "m": "كود F08: مهلة في الوصول لدرجة الحرارة (Temperature timeout).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/hotpoint/dishwasher/f08/"
+     "p": ""
     },
     {
      "c": "F09",
@@ -150368,7 +150368,7 @@
      "c": "F06",
      "m": "كود F06: مهلة في ملء المية (Water fill timeout).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/hotpoint/dishwasher/f06/"
+     "p": ""
     },
     {
      "c": "F07",
@@ -150380,7 +150380,7 @@
      "c": "F08",
      "m": "كود F08: مهلة في الوصول لدرجة الحرارة (Temperature timeout).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/hotpoint/dishwasher/f08/"
+     "p": ""
     },
     {
      "c": "F09",
@@ -150455,13 +150455,13 @@
      "c": "F06",
      "m": "كود F06: مهلة في ملء المية (Water fill timeout).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/hotpoint/dishwasher/f06/"
+     "p": ""
     },
     {
      "c": "F08",
      "m": "كود F08: مهلة في الوصول لدرجة الحرارة (Temperature timeout).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/hotpoint/dishwasher/f08/"
+     "p": ""
     },
     {
      "c": "F09",
@@ -150536,7 +150536,7 @@
      "c": "F06",
      "m": "كود F06: مهلة في ملء المية (Water fill timeout).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/hotpoint/dishwasher/f06/"
+     "p": ""
     },
     {
      "c": "F07",
@@ -150548,7 +150548,7 @@
      "c": "F08",
      "m": "كود F08: مهلة في الوصول لدرجة الحرارة (Temperature timeout).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/hotpoint/dishwasher/f08/"
+     "p": ""
     }
    ]
   },
@@ -150611,7 +150611,7 @@
      "c": "F13",
      "m": "عطل في اللوحة الرئيسية.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/hotpoint/dishwasher/f13/"
+     "p": ""
     }
    ]
   },
@@ -150674,7 +150674,7 @@
      "c": "F13",
      "m": "عطل في اللوحة الرئيسية.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/hotpoint/dishwasher/f13/"
+     "p": ""
     }
    ]
   },
@@ -150737,7 +150737,7 @@
      "c": "F13",
      "m": "عطل في اللوحة الرئيسية.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/hotpoint/dishwasher/f13/"
+     "p": ""
     }
    ]
   },
@@ -150800,7 +150800,7 @@
      "c": "F13",
      "m": "عطل في اللوحة الرئيسية.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/hotpoint/dishwasher/f13/"
+     "p": ""
     }
    ]
   },
@@ -155058,7 +155058,7 @@
      "c": "F06",
      "m": "كود F06: مهلة في ملء المية (Water fill timeout).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/indesit/dishwasher/f06/"
+     "p": ""
     },
     {
      "c": "F07",
@@ -155070,7 +155070,7 @@
      "c": "F08",
      "m": "كود F08: مهلة في الوصول لدرجة الحرارة (Temperature timeout).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/indesit/dishwasher/f08/"
+     "p": ""
     },
     {
      "c": "F09",
@@ -155140,7 +155140,7 @@
      "c": "F06",
      "m": "كود F06: مهلة في ملء المية (Water fill timeout).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/indesit/dishwasher/f06/"
+     "p": ""
     },
     {
      "c": "F07",
@@ -155152,7 +155152,7 @@
      "c": "F08",
      "m": "كود F08: مهلة في الوصول لدرجة الحرارة (Temperature timeout).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/indesit/dishwasher/f08/"
+     "p": ""
     },
     {
      "c": "F09",
@@ -155222,7 +155222,7 @@
      "c": "F06",
      "m": "كود F06: مهلة في ملء المية (Water fill timeout).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/indesit/dishwasher/f06/"
+     "p": ""
     },
     {
      "c": "F07",
@@ -155234,7 +155234,7 @@
      "c": "F08",
      "m": "كود F08: مهلة في الوصول لدرجة الحرارة (Temperature timeout).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/indesit/dishwasher/f08/"
+     "p": ""
     },
     {
      "c": "F09",
@@ -155304,7 +155304,7 @@
      "c": "F06",
      "m": "كود F06: مهلة في ملء المية (Water fill timeout).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/indesit/dishwasher/f06/"
+     "p": ""
     },
     {
      "c": "F07",
@@ -155316,7 +155316,7 @@
      "c": "F08",
      "m": "كود F08: مهلة في الوصول لدرجة الحرارة (Temperature timeout).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/indesit/dishwasher/f08/"
+     "p": ""
     },
     {
      "c": "F09",
@@ -155427,13 +155427,13 @@
      "c": "F06",
      "m": "كود F06: مهلة في ملء المية (Water fill timeout).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/indesit/dishwasher/f06/"
+     "p": ""
     },
     {
      "c": "F08",
      "m": "كود F08: مهلة في الوصول لدرجة الحرارة (Temperature timeout).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/indesit/dishwasher/f08/"
+     "p": ""
     },
     {
      "c": "F09",
@@ -155509,7 +155509,7 @@
      "c": "F06",
      "m": "كود F06: مهلة في ملء المية (Water fill timeout).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/indesit/dishwasher/f06/"
+     "p": ""
     },
     {
      "c": "F07",
@@ -155521,7 +155521,7 @@
      "c": "F08",
      "m": "كود F08: مهلة في الوصول لدرجة الحرارة (Temperature timeout).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/indesit/dishwasher/f08/"
+     "p": ""
     }
    ]
   },
@@ -160859,19 +160859,19 @@
      "c": "CH32",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch32/"
+     "p": ""
     },
     {
      "c": "CH33",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch33/"
+     "p": ""
     },
     {
      "c": "CH92",
      "m": "رموز مرتبطة باختبار التشغيل أو التوصيلات أو الحماية بحسب الموديل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch92/"
+     "p": ""
     },
     {
      "c": "CH03",
@@ -161014,19 +161014,19 @@
      "c": "CH32",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch32/"
+     "p": ""
     },
     {
      "c": "CH33",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch33/"
+     "p": ""
     },
     {
      "c": "CH92",
      "m": "رموز مرتبطة باختبار التشغيل أو التوصيلات أو الحماية بحسب الموديل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch92/"
+     "p": ""
     },
     {
      "c": "CH03",
@@ -161181,19 +161181,19 @@
      "c": "CH32",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch32/"
+     "p": ""
     },
     {
      "c": "CH33",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch33/"
+     "p": ""
     },
     {
      "c": "CH92",
      "m": "رموز مرتبطة باختبار التشغيل أو التوصيلات أو الحماية بحسب الموديل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch92/"
+     "p": ""
     },
     {
      "c": "CH09",
@@ -161335,19 +161335,19 @@
      "c": "CH32",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch32/"
+     "p": ""
     },
     {
      "c": "CH33",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch33/"
+     "p": ""
     },
     {
      "c": "CH92",
      "m": "رموز مرتبطة باختبار التشغيل أو التوصيلات أو الحماية بحسب الموديل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch92/"
+     "p": ""
     },
     {
      "c": "CH03",
@@ -161496,19 +161496,19 @@
      "c": "CH32",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch32/"
+     "p": ""
     },
     {
      "c": "CH33",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch33/"
+     "p": ""
     },
     {
      "c": "CH92",
      "m": "رموز مرتبطة باختبار التشغيل أو التوصيلات أو الحماية بحسب الموديل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch92/"
+     "p": ""
     },
     {
      "c": "CH03",
@@ -161651,19 +161651,19 @@
      "c": "CH32",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch32/"
+     "p": ""
     },
     {
      "c": "CH33",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch33/"
+     "p": ""
     },
     {
      "c": "CH92",
      "m": "رموز مرتبطة باختبار التشغيل أو التوصيلات أو الحماية بحسب الموديل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch92/"
+     "p": ""
     },
     {
      "c": "CH03",
@@ -161812,19 +161812,19 @@
      "c": "CH32",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch32/"
+     "p": ""
     },
     {
      "c": "CH33",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch33/"
+     "p": ""
     },
     {
      "c": "CH92",
      "m": "رموز مرتبطة باختبار التشغيل أو التوصيلات أو الحماية بحسب الموديل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch92/"
+     "p": ""
     },
     {
      "c": "CH03",
@@ -162014,19 +162014,19 @@
      "c": "CH32",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch32/"
+     "p": ""
     },
     {
      "c": "CH33",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch33/"
+     "p": ""
     },
     {
      "c": "CH92",
      "m": "رموز مرتبطة باختبار التشغيل أو التوصيلات أو الحماية بحسب الموديل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch92/"
+     "p": ""
     },
     {
      "c": "CH03",
@@ -162168,19 +162168,19 @@
      "c": "CH32",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch32/"
+     "p": ""
     },
     {
      "c": "CH33",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch33/"
+     "p": ""
     },
     {
      "c": "CH92",
      "m": "رموز مرتبطة باختبار التشغيل أو التوصيلات أو الحماية بحسب الموديل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch92/"
+     "p": ""
     },
     {
      "c": "CH03",
@@ -162329,19 +162329,19 @@
      "c": "CH32",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch32/"
+     "p": ""
     },
     {
      "c": "CH33",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch33/"
+     "p": ""
     },
     {
      "c": "CH92",
      "m": "رموز مرتبطة باختبار التشغيل أو التوصيلات أو الحماية بحسب الموديل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch92/"
+     "p": ""
     },
     {
      "c": "CH03",
@@ -162490,19 +162490,19 @@
      "c": "CH32",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch32/"
+     "p": ""
     },
     {
      "c": "CH33",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch33/"
+     "p": ""
     },
     {
      "c": "CH92",
      "m": "رموز مرتبطة باختبار التشغيل أو التوصيلات أو الحماية بحسب الموديل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch92/"
+     "p": ""
     },
     {
      "c": "CH03",
@@ -162651,19 +162651,19 @@
      "c": "CH32",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch32/"
+     "p": ""
     },
     {
      "c": "CH33",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch33/"
+     "p": ""
     },
     {
      "c": "CH92",
      "m": "رموز مرتبطة باختبار التشغيل أو التوصيلات أو الحماية بحسب الموديل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch92/"
+     "p": ""
     },
     {
      "c": "CH03",
@@ -162812,19 +162812,19 @@
      "c": "CH32",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch32/"
+     "p": ""
     },
     {
      "c": "CH33",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch33/"
+     "p": ""
     },
     {
      "c": "CH92",
      "m": "رموز مرتبطة باختبار التشغيل أو التوصيلات أو الحماية بحسب الموديل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch92/"
+     "p": ""
     },
     {
      "c": "CH03",
@@ -162973,19 +162973,19 @@
      "c": "CH32",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch32/"
+     "p": ""
     },
     {
      "c": "CH33",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch33/"
+     "p": ""
     },
     {
      "c": "CH92",
      "m": "رموز مرتبطة باختبار التشغيل أو التوصيلات أو الحماية بحسب الموديل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch92/"
+     "p": ""
     },
     {
      "c": "CH03",
@@ -163134,19 +163134,19 @@
      "c": "CH32",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch32/"
+     "p": ""
     },
     {
      "c": "CH33",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch33/"
+     "p": ""
     },
     {
      "c": "CH92",
      "m": "رموز مرتبطة باختبار التشغيل أو التوصيلات أو الحماية بحسب الموديل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch92/"
+     "p": ""
     },
     {
      "c": "CH03",
@@ -163295,19 +163295,19 @@
      "c": "CH32",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch32/"
+     "p": ""
     },
     {
      "c": "CH33",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch33/"
+     "p": ""
     },
     {
      "c": "CH92",
      "m": "رموز مرتبطة باختبار التشغيل أو التوصيلات أو الحماية بحسب الموديل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch92/"
+     "p": ""
     },
     {
      "c": "CH03",
@@ -163456,19 +163456,19 @@
      "c": "CH32",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch32/"
+     "p": ""
     },
     {
      "c": "CH33",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch33/"
+     "p": ""
     },
     {
      "c": "CH92",
      "m": "رموز مرتبطة باختبار التشغيل أو التوصيلات أو الحماية بحسب الموديل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch92/"
+     "p": ""
     },
     {
      "c": "CH03",
@@ -163617,19 +163617,19 @@
      "c": "CH32",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch32/"
+     "p": ""
     },
     {
      "c": "CH33",
      "m": "حماية أو مشكلة مرتبطة بدرجة حرارة الضاغط أو دائرة التبريد في بعض السلاسل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch33/"
+     "p": ""
     },
     {
      "c": "CH92",
      "m": "رموز مرتبطة باختبار التشغيل أو التوصيلات أو الحماية بحسب الموديل.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/air-conditioner/ch92/"
+     "p": ""
     },
     {
      "c": "CH03",
@@ -164787,7 +164787,7 @@
      "c": "Er H2",
      "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-h2/"
+     "p": ""
     },
     {
      "c": "Er F1",
@@ -164979,7 +164979,7 @@
      "c": "Er H2",
      "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-h2/"
+     "p": ""
     },
     {
      "c": "Er F1",
@@ -165178,7 +165178,7 @@
      "c": "Er H2",
      "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-h2/"
+     "p": ""
     },
     {
      "c": "Er F1",
@@ -165420,7 +165420,7 @@
      "c": "Er H2",
      "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-h2/"
+     "p": ""
     },
     {
      "c": "Er F1",
@@ -165613,7 +165613,7 @@
      "c": "Er H2",
      "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-h2/"
+     "p": ""
     },
     {
      "c": "Er F1",
@@ -165812,7 +165812,7 @@
      "c": "Er H2",
      "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-h2/"
+     "p": ""
     },
     {
      "c": "Er F1",
@@ -166004,7 +166004,7 @@
      "c": "Er H2",
      "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-h2/"
+     "p": ""
     },
     {
      "c": "Er F1",
@@ -166202,7 +166202,7 @@
      "c": "Er H2",
      "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-h2/"
+     "p": ""
     },
     {
      "c": "Er F1",
@@ -166395,7 +166395,7 @@
      "c": "Er H2",
      "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-h2/"
+     "p": ""
     },
     {
      "c": "Er F1",
@@ -166588,7 +166588,7 @@
      "c": "Er H2",
      "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-h2/"
+     "p": ""
     },
     {
      "c": "Er F2",
@@ -166781,7 +166781,7 @@
      "c": "Er H2",
      "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-h2/"
+     "p": ""
     },
     {
      "c": "Er F1",
@@ -166968,7 +166968,7 @@
      "c": "Er H2",
      "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-h2/"
+     "p": ""
     },
     {
      "c": "Er F1",
@@ -167165,7 +167165,7 @@
      "c": "Er H2",
      "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-h2/"
+     "p": ""
     },
     {
      "c": "Er F1",
@@ -167363,7 +167363,7 @@
      "c": "Er H2",
      "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-h2/"
+     "p": ""
     },
     {
      "c": "Er F1",
@@ -167561,7 +167561,7 @@
      "c": "Er H2",
      "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-h2/"
+     "p": ""
     },
     {
      "c": "Er F1",
@@ -167748,7 +167748,7 @@
      "c": "Er H2",
      "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-h2/"
+     "p": ""
     },
     {
      "c": "Er F1",
@@ -167947,7 +167947,7 @@
      "c": "Er H2",
      "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-h2/"
+     "p": ""
     },
     {
      "c": "Er F1",
@@ -168140,7 +168140,7 @@
      "c": "Er H2",
      "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-h2/"
+     "p": ""
     },
     {
      "c": "Er F1",
@@ -168332,7 +168332,7 @@
      "c": "Er H2",
      "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-h2/"
+     "p": ""
     },
     {
      "c": "Er F1",
@@ -168524,7 +168524,7 @@
      "c": "Er H2",
      "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-h2/"
+     "p": ""
     },
     {
      "c": "Er F1",
@@ -168723,7 +168723,7 @@
      "c": "Er H2",
      "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-h2/"
+     "p": ""
     },
     {
      "c": "Er F1",
@@ -168910,7 +168910,7 @@
      "c": "Er H2",
      "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-h2/"
+     "p": ""
     },
     {
      "c": "Er F1",
@@ -169152,7 +169152,7 @@
      "c": "Er H2",
      "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-h2/"
+     "p": ""
     },
     {
      "c": "Er F1",
@@ -169344,7 +169344,7 @@
      "c": "Er H2",
      "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-h2/"
+     "p": ""
     },
     {
      "c": "Er F1",
@@ -169536,7 +169536,7 @@
      "c": "Er H2",
      "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-h2/"
+     "p": ""
     },
     {
      "c": "Er F1",
@@ -169735,7 +169735,7 @@
      "c": "Er H2",
      "m": "التلاجة بتعرض الكود لما تحس بمشكلة في نظامها الداخلي: مكوّن تالف أو دايرة تحكم أو سلك مفصول",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/lg/refrigerator/er-h2/"
+     "p": ""
     },
     {
      "c": "Er F1",
@@ -181874,13 +181874,13 @@
      "c": "EH 30",
      "m": "حماية من انخفاض جهد مروحة الوحدة الداخلية",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/eh-30/"
+     "p": ""
     },
     {
      "c": "EH 31",
      "m": "حماية من ارتفاع جهد مروحة الوحدة الداخلية",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/eh-31/"
+     "p": ""
     }
    ],
    "aud": 1,
@@ -181962,13 +181962,13 @@
      "c": "EH 30",
      "m": "حماية من انخفاض جهد مروحة الوحدة الداخلية",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/eh-30/"
+     "p": ""
     },
     {
      "c": "EH 31",
      "m": "حماية من ارتفاع جهد مروحة الوحدة الداخلية",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/eh-31/"
+     "p": ""
     }
    ]
   },
@@ -182044,13 +182044,13 @@
      "c": "EH 30",
      "m": "حماية من انخفاض جهد مروحة الوحدة الداخلية",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/eh-30/"
+     "p": ""
     },
     {
      "c": "EH 31",
      "m": "حماية من ارتفاع جهد مروحة الوحدة الداخلية",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/eh-31/"
+     "p": ""
     }
    ]
   },
@@ -182126,13 +182126,13 @@
      "c": "EH 30",
      "m": "حماية من انخفاض جهد مروحة الوحدة الداخلية",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/eh-30/"
+     "p": ""
     },
     {
      "c": "EH 31",
      "m": "حماية من ارتفاع جهد مروحة الوحدة الداخلية",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/eh-31/"
+     "p": ""
     }
    ]
   },
@@ -182208,13 +182208,13 @@
      "c": "EH 30",
      "m": "حماية من انخفاض جهد مروحة الوحدة الداخلية",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/eh-30/"
+     "p": ""
     },
     {
      "c": "EH 31",
      "m": "حماية من ارتفاع جهد مروحة الوحدة الداخلية",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/eh-31/"
+     "p": ""
     }
    ]
   },
@@ -182290,13 +182290,13 @@
      "c": "EH 30",
      "m": "حماية من انخفاض جهد مروحة الوحدة الداخلية",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/eh-30/"
+     "p": ""
     },
     {
      "c": "EH 31",
      "m": "حماية من ارتفاع جهد مروحة الوحدة الداخلية",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/eh-31/"
+     "p": ""
     }
    ]
   },
@@ -182645,79 +182645,79 @@
      "c": "PC 42",
      "m": "خطأ في بدء تشغيل الكمبروسور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-42/"
+     "p": ""
     },
     {
      "c": "PC 49",
      "m": "حماية من زيادة تيار الكمبروسور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-49/"
+     "p": ""
     },
     {
      "c": "PC 10",
      "m": "حماية من انخفاض الجهد",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-10/"
+     "p": ""
     },
     {
      "c": "PC 11",
      "m": "حماية من ارتفاع الجهد",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-11/"
+     "p": ""
     },
     {
      "c": "PC 12",
      "m": "حماية جهد التيار المستمر",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-12/"
+     "p": ""
     },
     {
      "c": "Pc 41",
      "m": "حماية اكتشاف تيار الدخل",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-41/"
+     "p": ""
     },
     {
      "c": "PC 43",
      "m": "حماية نقص فاز (٣ فاز)",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-43/"
+     "p": ""
     },
     {
      "c": "PC 44",
      "m": "حماية عدم وجود سرعة",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-44/"
+     "p": ""
     },
     {
      "c": "PC 45",
      "m": "خطأ PWM",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-45/"
+     "p": ""
     },
     {
      "c": "PC 46",
      "m": "عطل سرعة الكمبروسور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-46/"
+     "p": ""
     },
     {
      "c": "PC 0A",
      "m": "حماية ارتفاع حرارة المكثّف",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-0a/"
+     "p": ""
     },
     {
      "c": "PC 06",
      "m": "حماية ارتفاع حرارة طرد الكمبروسور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-06/"
+     "p": ""
     },
     {
      "c": "PC 0F",
      "m": "عطل وحدة PFC",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-0f/"
+     "p": ""
     }
    ]
   },
@@ -182799,79 +182799,79 @@
      "c": "PC 42",
      "m": "خطأ في بدء تشغيل الكمبروسور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-42/"
+     "p": ""
     },
     {
      "c": "PC 49",
      "m": "حماية من زيادة تيار الكمبروسور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-49/"
+     "p": ""
     },
     {
      "c": "PC 10",
      "m": "حماية من انخفاض الجهد",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-10/"
+     "p": ""
     },
     {
      "c": "PC 11",
      "m": "حماية من ارتفاع الجهد",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-11/"
+     "p": ""
     },
     {
      "c": "PC 12",
      "m": "حماية جهد التيار المستمر",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-12/"
+     "p": ""
     },
     {
      "c": "Pc 41",
      "m": "حماية اكتشاف تيار الدخل",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-41/"
+     "p": ""
     },
     {
      "c": "PC 43",
      "m": "حماية نقص فاز (٣ فاز)",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-43/"
+     "p": ""
     },
     {
      "c": "PC 44",
      "m": "حماية عدم وجود سرعة",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-44/"
+     "p": ""
     },
     {
      "c": "PC 45",
      "m": "خطأ PWM",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-45/"
+     "p": ""
     },
     {
      "c": "PC 46",
      "m": "عطل سرعة الكمبروسور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-46/"
+     "p": ""
     },
     {
      "c": "PC 0A",
      "m": "حماية ارتفاع حرارة المكثّف",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-0a/"
+     "p": ""
     },
     {
      "c": "PC 06",
      "m": "حماية ارتفاع حرارة طرد الكمبروسور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-06/"
+     "p": ""
     },
     {
      "c": "PC 0F",
      "m": "عطل وحدة PFC",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-0f/"
+     "p": ""
     }
    ]
   },
@@ -182953,79 +182953,79 @@
      "c": "PC 42",
      "m": "خطأ في بدء تشغيل الكمبروسور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-42/"
+     "p": ""
     },
     {
      "c": "PC 49",
      "m": "حماية من زيادة تيار الكمبروسور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-49/"
+     "p": ""
     },
     {
      "c": "PC 10",
      "m": "حماية من انخفاض الجهد",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-10/"
+     "p": ""
     },
     {
      "c": "PC 11",
      "m": "حماية من ارتفاع الجهد",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-11/"
+     "p": ""
     },
     {
      "c": "PC 12",
      "m": "حماية جهد التيار المستمر",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-12/"
+     "p": ""
     },
     {
      "c": "Pc 41",
      "m": "حماية اكتشاف تيار الدخل",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-41/"
+     "p": ""
     },
     {
      "c": "PC 43",
      "m": "حماية نقص فاز (٣ فاز)",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-43/"
+     "p": ""
     },
     {
      "c": "PC 44",
      "m": "حماية عدم وجود سرعة",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-44/"
+     "p": ""
     },
     {
      "c": "PC 45",
      "m": "خطأ PWM",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-45/"
+     "p": ""
     },
     {
      "c": "PC 46",
      "m": "عطل سرعة الكمبروسور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-46/"
+     "p": ""
     },
     {
      "c": "PC 0A",
      "m": "حماية ارتفاع حرارة المكثّف",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-0a/"
+     "p": ""
     },
     {
      "c": "PC 06",
      "m": "حماية ارتفاع حرارة طرد الكمبروسور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-06/"
+     "p": ""
     },
     {
      "c": "PC 0F",
      "m": "عطل وحدة PFC",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-0f/"
+     "p": ""
     }
    ]
   },
@@ -183107,79 +183107,79 @@
      "c": "PC 42",
      "m": "خطأ في بدء تشغيل الكمبروسور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-42/"
+     "p": ""
     },
     {
      "c": "PC 49",
      "m": "حماية من زيادة تيار الكمبروسور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-49/"
+     "p": ""
     },
     {
      "c": "PC 10",
      "m": "حماية من انخفاض الجهد",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-10/"
+     "p": ""
     },
     {
      "c": "PC 11",
      "m": "حماية من ارتفاع الجهد",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-11/"
+     "p": ""
     },
     {
      "c": "PC 12",
      "m": "حماية جهد التيار المستمر",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-12/"
+     "p": ""
     },
     {
      "c": "Pc 41",
      "m": "حماية اكتشاف تيار الدخل",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-41/"
+     "p": ""
     },
     {
      "c": "PC 43",
      "m": "حماية نقص فاز (٣ فاز)",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-43/"
+     "p": ""
     },
     {
      "c": "PC 44",
      "m": "حماية عدم وجود سرعة",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-44/"
+     "p": ""
     },
     {
      "c": "PC 45",
      "m": "خطأ PWM",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-45/"
+     "p": ""
     },
     {
      "c": "PC 46",
      "m": "عطل سرعة الكمبروسور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-46/"
+     "p": ""
     },
     {
      "c": "PC 0A",
      "m": "حماية ارتفاع حرارة المكثّف",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-0a/"
+     "p": ""
     },
     {
      "c": "PC 06",
      "m": "حماية ارتفاع حرارة طرد الكمبروسور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-06/"
+     "p": ""
     },
     {
      "c": "PC 0F",
      "m": "عطل وحدة PFC",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-0f/"
+     "p": ""
     }
    ]
   },
@@ -183261,79 +183261,79 @@
      "c": "PC 42",
      "m": "خطأ في بدء تشغيل الكمبروسور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-42/"
+     "p": ""
     },
     {
      "c": "PC 49",
      "m": "حماية من زيادة تيار الكمبروسور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-49/"
+     "p": ""
     },
     {
      "c": "PC 10",
      "m": "حماية من انخفاض الجهد",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-10/"
+     "p": ""
     },
     {
      "c": "PC 11",
      "m": "حماية من ارتفاع الجهد",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-11/"
+     "p": ""
     },
     {
      "c": "PC 12",
      "m": "حماية جهد التيار المستمر",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-12/"
+     "p": ""
     },
     {
      "c": "Pc 41",
      "m": "حماية اكتشاف تيار الدخل",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-41/"
+     "p": ""
     },
     {
      "c": "PC 43",
      "m": "حماية نقص فاز (٣ فاز)",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-43/"
+     "p": ""
     },
     {
      "c": "PC 44",
      "m": "حماية عدم وجود سرعة",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-44/"
+     "p": ""
     },
     {
      "c": "PC 45",
      "m": "خطأ PWM",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-45/"
+     "p": ""
     },
     {
      "c": "PC 46",
      "m": "عطل سرعة الكمبروسور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-46/"
+     "p": ""
     },
     {
      "c": "PC 0A",
      "m": "حماية ارتفاع حرارة المكثّف",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-0a/"
+     "p": ""
     },
     {
      "c": "PC 06",
      "m": "حماية ارتفاع حرارة طرد الكمبروسور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-06/"
+     "p": ""
     },
     {
      "c": "PC 0F",
      "m": "عطل وحدة PFC",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-0f/"
+     "p": ""
     }
    ]
   },
@@ -183415,79 +183415,79 @@
      "c": "PC 42",
      "m": "خطأ في بدء تشغيل الكمبروسور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-42/"
+     "p": ""
     },
     {
      "c": "PC 49",
      "m": "حماية من زيادة تيار الكمبروسور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-49/"
+     "p": ""
     },
     {
      "c": "PC 10",
      "m": "حماية من انخفاض الجهد",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-10/"
+     "p": ""
     },
     {
      "c": "PC 11",
      "m": "حماية من ارتفاع الجهد",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-11/"
+     "p": ""
     },
     {
      "c": "PC 12",
      "m": "حماية جهد التيار المستمر",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-12/"
+     "p": ""
     },
     {
      "c": "Pc 41",
      "m": "حماية اكتشاف تيار الدخل",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-41/"
+     "p": ""
     },
     {
      "c": "PC 43",
      "m": "حماية نقص فاز (٣ فاز)",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-43/"
+     "p": ""
     },
     {
      "c": "PC 44",
      "m": "حماية عدم وجود سرعة",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-44/"
+     "p": ""
     },
     {
      "c": "PC 45",
      "m": "خطأ PWM",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-45/"
+     "p": ""
     },
     {
      "c": "PC 46",
      "m": "عطل سرعة الكمبروسور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-46/"
+     "p": ""
     },
     {
      "c": "PC 0A",
      "m": "حماية ارتفاع حرارة المكثّف",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-0a/"
+     "p": ""
     },
     {
      "c": "PC 06",
      "m": "حماية ارتفاع حرارة طرد الكمبروسور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-06/"
+     "p": ""
     },
     {
      "c": "PC 0F",
      "m": "عطل وحدة PFC",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-0f/"
+     "p": ""
     }
    ]
   },
@@ -183569,79 +183569,79 @@
      "c": "PC 42",
      "m": "خطأ في بدء تشغيل الكمبروسور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-42/"
+     "p": ""
     },
     {
      "c": "PC 49",
      "m": "حماية من زيادة تيار الكمبروسور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-49/"
+     "p": ""
     },
     {
      "c": "PC 10",
      "m": "حماية من انخفاض الجهد",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-10/"
+     "p": ""
     },
     {
      "c": "PC 11",
      "m": "حماية من ارتفاع الجهد",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-11/"
+     "p": ""
     },
     {
      "c": "PC 12",
      "m": "حماية جهد التيار المستمر",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-12/"
+     "p": ""
     },
     {
      "c": "Pc 41",
      "m": "حماية اكتشاف تيار الدخل",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-41/"
+     "p": ""
     },
     {
      "c": "PC 43",
      "m": "حماية نقص فاز (٣ فاز)",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-43/"
+     "p": ""
     },
     {
      "c": "PC 44",
      "m": "حماية عدم وجود سرعة",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-44/"
+     "p": ""
     },
     {
      "c": "PC 45",
      "m": "خطأ PWM",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-45/"
+     "p": ""
     },
     {
      "c": "PC 46",
      "m": "عطل سرعة الكمبروسور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-46/"
+     "p": ""
     },
     {
      "c": "PC 0A",
      "m": "حماية ارتفاع حرارة المكثّف",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-0a/"
+     "p": ""
     },
     {
      "c": "PC 06",
      "m": "حماية ارتفاع حرارة طرد الكمبروسور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-06/"
+     "p": ""
     },
     {
      "c": "PC 0F",
      "m": "عطل وحدة PFC",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/midea/air-conditioner/pc-0f/"
+     "p": ""
     }
    ]
   },
@@ -187075,7 +187075,7 @@
      "c": "F38",
      "m": "خطأ الوحدة الإلكترونية",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/miele/dishwasher/f38/"
+     "p": ""
     }
    ]
   },
@@ -188713,7 +188713,7 @@
      "c": "F211",
      "m": "قِصر في المزدوج الحراري TwinDos بالحاوية 1",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/miele/washing-machine/f211/"
+     "p": ""
     }
    ]
   },
@@ -197252,7 +197252,7 @@
      "c": "H17",
      "m": "حساس حرارة السحب في الوحدة الخارجية مفتوح أو مقصور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h17/"
+     "p": ""
     }
    ],
    "lv": "1",
@@ -197305,7 +197305,7 @@
      "c": "H17",
      "m": "حساس حرارة السحب في الوحدة الخارجية مفتوح أو مقصور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h17/"
+     "p": ""
     }
    ],
    "lv": "1",
@@ -197358,7 +197358,7 @@
      "c": "H17",
      "m": "حساس حرارة السحب في الوحدة الخارجية مفتوح أو مقصور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h17/"
+     "p": ""
     }
    ],
    "lv": "1",
@@ -197411,7 +197411,7 @@
      "c": "H17",
      "m": "حساس حرارة السحب في الوحدة الخارجية مفتوح أو مقصور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h17/"
+     "p": ""
     }
    ],
    "lv": "1",
@@ -197464,7 +197464,7 @@
      "c": "H17",
      "m": "حساس حرارة السحب في الوحدة الخارجية مفتوح أو مقصور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h17/"
+     "p": ""
     }
    ],
    "lv": "1",
@@ -197536,7 +197536,7 @@
      "c": "H17",
      "m": "حساس حرارة السحب في الوحدة الخارجية مفتوح أو مقصور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h17/"
+     "p": ""
     }
    ]
   },
@@ -197580,13 +197580,13 @@
      "c": "H21",
      "m": "مفتاح الطفو في الوحدة الداخلية عمل بشكل غير طبيعي (ميّة متجمعة)",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h21/"
+     "p": ""
     },
     {
      "c": "H26",
      "m": "عطل في وحدة توليد الأيونات السالبة (Minus ION)",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h26/"
+     "p": ""
     }
    ],
    "lv": "1",
@@ -197633,13 +197633,13 @@
      "c": "H21",
      "m": "مفتاح الطفو في الوحدة الداخلية عمل بشكل غير طبيعي (ميّة متجمعة)",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h21/"
+     "p": ""
     },
     {
      "c": "H26",
      "m": "عطل في وحدة توليد الأيونات السالبة (Minus ION)",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h26/"
+     "p": ""
     }
    ],
    "lv": "1",
@@ -197686,13 +197686,13 @@
      "c": "H21",
      "m": "مفتاح الطفو في الوحدة الداخلية عمل بشكل غير طبيعي (ميّة متجمعة)",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h21/"
+     "p": ""
     },
     {
      "c": "H26",
      "m": "عطل في وحدة توليد الأيونات السالبة (Minus ION)",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h26/"
+     "p": ""
     }
    ],
    "lv": "1",
@@ -197758,13 +197758,13 @@
      "c": "H21",
      "m": "مفتاح الطفو في الوحدة الداخلية عمل بشكل غير طبيعي (ميّة متجمعة)",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h21/"
+     "p": ""
     },
     {
      "c": "H26",
      "m": "عطل في وحدة توليد الأيونات السالبة (Minus ION)",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h26/"
+     "p": ""
     }
    ]
   },
@@ -197808,13 +197808,13 @@
      "c": "H21",
      "m": "مفتاح الطفو في الوحدة الداخلية عمل بشكل غير طبيعي (ميّة متجمعة)",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h21/"
+     "p": ""
     },
     {
      "c": "H26",
      "m": "عطل في وحدة توليد الأيونات السالبة (Minus ION)",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h26/"
+     "p": ""
     }
    ],
    "lv": "1",
@@ -197886,25 +197886,25 @@
      "c": "H31",
      "m": "حساس حمام السباحة (موديلات المسابح) بيقرا غلط",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h31/"
+     "p": ""
     },
     {
      "c": "H35",
      "m": "تيار ميّة عكسي بين الوحدة الداخلية والخارجية",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h35/"
+     "p": ""
     },
     {
      "c": "H36",
      "m": "حساس حرارة ماسورة الغاز في الوحدة الخارجية مفتوح أو مقصور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h36/"
+     "p": ""
     },
     {
      "c": "H37",
      "m": "حساس حرارة ماسورة السائل في الوحدة الخارجية مفتوح أو مقصور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h37/"
+     "p": ""
     }
    ]
   },
@@ -197954,25 +197954,25 @@
      "c": "H31",
      "m": "حساس حمام السباحة (موديلات المسابح) بيقرا غلط",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h31/"
+     "p": ""
     },
     {
      "c": "H35",
      "m": "تيار ميّة عكسي بين الوحدة الداخلية والخارجية",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h35/"
+     "p": ""
     },
     {
      "c": "H36",
      "m": "حساس حرارة ماسورة الغاز في الوحدة الخارجية مفتوح أو مقصور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h36/"
+     "p": ""
     },
     {
      "c": "H37",
      "m": "حساس حرارة ماسورة السائل في الوحدة الخارجية مفتوح أو مقصور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h37/"
+     "p": ""
     }
    ],
    "lv": "1",
@@ -198025,25 +198025,25 @@
      "c": "H31",
      "m": "حساس حمام السباحة (موديلات المسابح) بيقرا غلط",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h31/"
+     "p": ""
     },
     {
      "c": "H35",
      "m": "تيار ميّة عكسي بين الوحدة الداخلية والخارجية",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h35/"
+     "p": ""
     },
     {
      "c": "H36",
      "m": "حساس حرارة ماسورة الغاز في الوحدة الخارجية مفتوح أو مقصور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h36/"
+     "p": ""
     },
     {
      "c": "H37",
      "m": "حساس حرارة ماسورة السائل في الوحدة الخارجية مفتوح أو مقصور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h37/"
+     "p": ""
     }
    ],
    "lv": "1",
@@ -198096,25 +198096,25 @@
      "c": "H31",
      "m": "حساس حمام السباحة (موديلات المسابح) بيقرا غلط",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h31/"
+     "p": ""
     },
     {
      "c": "H35",
      "m": "تيار ميّة عكسي بين الوحدة الداخلية والخارجية",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h35/"
+     "p": ""
     },
     {
      "c": "H36",
      "m": "حساس حرارة ماسورة الغاز في الوحدة الخارجية مفتوح أو مقصور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h36/"
+     "p": ""
     },
     {
      "c": "H37",
      "m": "حساس حرارة ماسورة السائل في الوحدة الخارجية مفتوح أو مقصور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h37/"
+     "p": ""
     }
    ],
    "lv": "1",
@@ -198167,25 +198167,25 @@
      "c": "H31",
      "m": "حساس حمام السباحة (موديلات المسابح) بيقرا غلط",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h31/"
+     "p": ""
     },
     {
      "c": "H35",
      "m": "تيار ميّة عكسي بين الوحدة الداخلية والخارجية",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h35/"
+     "p": ""
     },
     {
      "c": "H36",
      "m": "حساس حرارة ماسورة الغاز في الوحدة الخارجية مفتوح أو مقصور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h36/"
+     "p": ""
     },
     {
      "c": "H37",
      "m": "حساس حرارة ماسورة السائل في الوحدة الخارجية مفتوح أو مقصور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h37/"
+     "p": ""
     }
    ],
    "lv": "1",
@@ -198238,25 +198238,25 @@
      "c": "H31",
      "m": "حساس حمام السباحة (موديلات المسابح) بيقرا غلط",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h31/"
+     "p": ""
     },
     {
      "c": "H35",
      "m": "تيار ميّة عكسي بين الوحدة الداخلية والخارجية",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h35/"
+     "p": ""
     },
     {
      "c": "H36",
      "m": "حساس حرارة ماسورة الغاز في الوحدة الخارجية مفتوح أو مقصور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h36/"
+     "p": ""
     },
     {
      "c": "H37",
      "m": "حساس حرارة ماسورة السائل في الوحدة الخارجية مفتوح أو مقصور",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/air-conditioner/h37/"
+     "p": ""
     }
    ],
    "lv": "1",
@@ -199234,19 +199234,19 @@
      "c": "U11",
      "m": "خطأ تصريف: الجهاز لم يصرّف الحلة في الوقت المتوقع",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/washing-machine/u11/"
+     "p": ""
     },
     {
      "c": "U12",
      "m": "خطأ حساس الباب: الباب غير مغلق جيدًا أو مفتاح الباب تالف",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/washing-machine/u12/"
+     "p": ""
     },
     {
      "c": "U14",
      "m": "خطأ إمداد الماء: الجهاز لم يصل لمستوى الماء المطلوب",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/washing-machine/u14/"
+     "p": ""
     },
     {
      "c": "U18",
@@ -199295,19 +199295,19 @@
      "c": "U11",
      "m": "خطأ تصريف: الجهاز لم يصرّف الحلة في الوقت المتوقع",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/washing-machine/u11/"
+     "p": ""
     },
     {
      "c": "U12",
      "m": "خطأ حساس الباب: الباب غير مغلق جيدًا أو مفتاح الباب تالف",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/washing-machine/u12/"
+     "p": ""
     },
     {
      "c": "U14",
      "m": "خطأ إمداد الماء: الجهاز لم يصل لمستوى الماء المطلوب",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/panasonic/washing-machine/u14/"
+     "p": ""
     },
     {
      "c": "U13",
@@ -206908,7 +206908,7 @@
      "c": "41E",
      "m": "خطأ اتصال ماكينة الثلج",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/samsung/refrigerator/41e/"
+     "p": ""
     }
    ],
    "own": "افصل الكهربا قبل أي حاجة، ومتفتحش دايرة التبريد بنفسك. اتأكد إن آخر تحديث متسطّب؛ أول مرة يظهر الرمز بعد التحديث اضغط OK. لو رجع، صيانة."
@@ -216103,7 +216103,7 @@
      "c": "DCI",
      "m": "خطأ تلامس مفتاح الباب بسبب تشوه الخطاف",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/samsung/washing-machine/dci/"
+     "p": ""
     },
     {
      "c": "DC6",
@@ -216161,7 +216161,7 @@
      "c": "DCI",
      "m": "خطأ تلامس مفتاح الباب بسبب تشوه الخطاف",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/samsung/washing-machine/dci/"
+     "p": ""
     },
     {
      "c": "DC6",
@@ -216223,7 +216223,7 @@
      "c": "DCI",
      "m": "خطأ تلامس مفتاح الباب بسبب تشوه الخطاف",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/samsung/washing-machine/dci/"
+     "p": ""
     }
    ]
   },
@@ -216510,7 +216510,7 @@
      "c": "DOC2",
      "m": "خطأ مفتاح الباب أو مفتاح التشغيل",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/samsung/washing-machine/doc2/"
+     "p": ""
     }
    ]
   },
@@ -231029,25 +231029,25 @@
      "c": "E01",
      "m": "تحذير من عطل في أحد حساسات الحرارة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sharp/refrigerator/e01/"
+     "p": ""
     },
     {
      "c": "E02",
      "m": "تحذير من عطل في أحد حساسات الحرارة (حساس تاني).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sharp/refrigerator/e02/"
+     "p": ""
     },
     {
      "c": "E03",
      "m": "تحذير من عطل في أحد حساسات الحرارة (حساس تالت).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sharp/refrigerator/e03/"
+     "p": ""
     },
     {
      "c": "E06",
      "m": "تحذير من عطل في أحد حساسات الحرارة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sharp/refrigerator/e06/"
+     "p": ""
     },
     {
      "c": "E08",
@@ -231102,25 +231102,25 @@
      "c": "E01",
      "m": "تحذير من عطل في أحد حساسات الحرارة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sharp/refrigerator/e01/"
+     "p": ""
     },
     {
      "c": "E02",
      "m": "تحذير من عطل في أحد حساسات الحرارة (حساس تاني).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sharp/refrigerator/e02/"
+     "p": ""
     },
     {
      "c": "E03",
      "m": "تحذير من عطل في أحد حساسات الحرارة (حساس تالت).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sharp/refrigerator/e03/"
+     "p": ""
     },
     {
      "c": "E06",
      "m": "تحذير من عطل في أحد حساسات الحرارة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sharp/refrigerator/e06/"
+     "p": ""
     },
     {
      "c": "E07",
@@ -231175,25 +231175,25 @@
      "c": "E01",
      "m": "تحذير من عطل في أحد حساسات الحرارة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sharp/refrigerator/e01/"
+     "p": ""
     },
     {
      "c": "E02",
      "m": "تحذير من عطل في أحد حساسات الحرارة (حساس تاني).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sharp/refrigerator/e02/"
+     "p": ""
     },
     {
      "c": "E03",
      "m": "تحذير من عطل في أحد حساسات الحرارة (حساس تالت).",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sharp/refrigerator/e03/"
+     "p": ""
     },
     {
      "c": "E06",
      "m": "تحذير من عطل في أحد حساسات الحرارة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sharp/refrigerator/e06/"
+     "p": ""
     },
     {
      "c": "E07",
@@ -231796,19 +231796,19 @@
      "c": "E06",
      "m": "عطل في سرعة ماتور الفساله",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sharp/washing-machine/e06/"
+     "p": ""
     },
     {
      "c": "E08",
      "m": "عطل في ماتور الغساله",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sharp/washing-machine/e08/"
+     "p": ""
     },
     {
      "c": "E09",
      "m": "عطل في كارتة التحكم الاليكترونيه",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sharp/washing-machine/e09/"
+     "p": ""
     }
    ]
   },
@@ -231872,19 +231872,19 @@
      "c": "E06",
      "m": "عطل في سرعة ماتور الفساله",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sharp/washing-machine/e06/"
+     "p": ""
     },
     {
      "c": "E08",
      "m": "عطل في ماتور الغساله",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sharp/washing-machine/e08/"
+     "p": ""
     },
     {
      "c": "E09",
      "m": "عطل في كارتة التحكم الاليكترونيه",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sharp/washing-machine/e09/"
+     "p": ""
     }
    ]
   },
@@ -231948,19 +231948,19 @@
      "c": "E06",
      "m": "عطل في سرعة ماتور الفساله",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sharp/washing-machine/e06/"
+     "p": ""
     },
     {
      "c": "E08",
      "m": "عطل في ماتور الغساله",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sharp/washing-machine/e08/"
+     "p": ""
     },
     {
      "c": "E09",
      "m": "عطل في كارتة التحكم الاليكترونيه",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sharp/washing-machine/e09/"
+     "p": ""
     }
    ]
   },
@@ -232032,19 +232032,19 @@
      "c": "E06",
      "m": "عطل في سرعة ماتور الفساله",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sharp/washing-machine/e06/"
+     "p": ""
     },
     {
      "c": "E08",
      "m": "عطل في ماتور الغساله",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sharp/washing-machine/e08/"
+     "p": ""
     },
     {
      "c": "E09",
      "m": "عطل في كارتة التحكم الاليكترونيه",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sharp/washing-machine/e09/"
+     "p": ""
     }
    ]
   },
@@ -232640,13 +232640,13 @@
      "c": "EE12",
      "m": "خطأ SuperSteam في موديل AX-700 (المصدر لا يوضح معناه)",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sharp/microwave/ee12/"
+     "p": ""
     },
     {
      "c": "EE15",
      "m": "خطأ SuperSteam في موديل AX-700 (المصدر لا يوضح معناه)",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sharp/microwave/ee15/"
+     "p": ""
     }
    ],
    "lv": "1",
@@ -241989,55 +241989,55 @@
      "c": "EC 07",
      "m": "ثرمستور حاوية الفريزر",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sub-zero/refrigerator/ec-07/"
+     "p": ""
     },
     {
      "c": "EC 08",
      "m": "ثرمستور مبخر الفريزر",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sub-zero/refrigerator/ec-08/"
+     "p": ""
     },
     {
      "c": "EC 10",
      "m": "إنذار ارتفاع حرارة خزانة النبيذ",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sub-zero/refrigerator/ec-10/"
+     "p": ""
     },
     {
      "c": "EC 15",
      "m": "خطأ تبريد النظام المغلق في مبردة النبيذ",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sub-zero/refrigerator/ec-15/"
+     "p": ""
     },
     {
      "c": "EC 20",
      "m": "نقص تسخين إذابة الجليد دون تغذية راجعة",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sub-zero/refrigerator/ec-20/"
+     "p": ""
     },
     {
      "c": "EC 21",
      "m": "ارتفاع حرارة زائد في إذابة الجليد",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sub-zero/refrigerator/ec-21/"
+     "p": ""
     },
     {
      "c": "EC 30",
      "m": "تشغيل زائد لصمام ماكينة الثلج",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sub-zero/refrigerator/ec-30/"
+     "p": ""
     },
     {
      "c": "EC 40",
      "m": "تشغيل زائد لكمبروسر الفريزر",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sub-zero/refrigerator/ec-40/"
+     "p": ""
     },
     {
      "c": "EC 50",
      "m": "تشغيل زائد لكمبروسر الثلاجة",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sub-zero/refrigerator/ec-50/"
+     "p": ""
     }
    ],
    "m_prev": "ثرمستور حاوية الثلاجة"
@@ -242089,55 +242089,55 @@
      "c": "EC 07",
      "m": "ثرمستور حاوية الفريزر",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sub-zero/refrigerator/ec-07/"
+     "p": ""
     },
     {
      "c": "EC 08",
      "m": "ثرمستور مبخر الفريزر",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sub-zero/refrigerator/ec-08/"
+     "p": ""
     },
     {
      "c": "EC 10",
      "m": "إنذار ارتفاع حرارة خزانة النبيذ",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sub-zero/refrigerator/ec-10/"
+     "p": ""
     },
     {
      "c": "EC 15",
      "m": "خطأ تبريد النظام المغلق في مبردة النبيذ",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sub-zero/refrigerator/ec-15/"
+     "p": ""
     },
     {
      "c": "EC 20",
      "m": "نقص تسخين إذابة الجليد دون تغذية راجعة",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sub-zero/refrigerator/ec-20/"
+     "p": ""
     },
     {
      "c": "EC 21",
      "m": "ارتفاع حرارة زائد في إذابة الجليد",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sub-zero/refrigerator/ec-21/"
+     "p": ""
     },
     {
      "c": "EC 30",
      "m": "تشغيل زائد لصمام ماكينة الثلج",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sub-zero/refrigerator/ec-30/"
+     "p": ""
     },
     {
      "c": "EC 40",
      "m": "تشغيل زائد لكمبروسر الفريزر",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sub-zero/refrigerator/ec-40/"
+     "p": ""
     },
     {
      "c": "EC 50",
      "m": "تشغيل زائد لكمبروسر الثلاجة",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/sub-zero/refrigerator/ec-50/"
+     "p": ""
     }
    ],
    "m_prev": "ثرمستور مبخر الثلاجة"
@@ -244275,7 +244275,7 @@
      "c": "E15",
      "m": "ماء في القاعدة (حماية من التسريب)",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/thermador/dishwasher/e15/"
+     "p": ""
     },
     {
      "c": "E16",
@@ -244391,7 +244391,7 @@
      "c": "E15",
      "m": "ماء في القاعدة (حماية من التسريب)",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/thermador/dishwasher/e15/"
+     "p": ""
     },
     {
      "c": "E16",
@@ -244513,7 +244513,7 @@
      "c": "E2130",
      "m": "كود E2130: مروحة الزيوليت (Crystal Dry) بايظة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/thermador/dishwasher/e2130/"
+     "p": ""
     }
    ]
   },
@@ -244571,7 +244571,7 @@
      "c": "E2130",
      "m": "كود E2130: مروحة الزيوليت (Crystal Dry) بايظة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/thermador/dishwasher/e2130/"
+     "p": ""
     }
    ]
   },
@@ -244629,7 +244629,7 @@
      "c": "E2130",
      "m": "كود E2130: مروحة الزيوليت (Crystal Dry) بايظة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/thermador/dishwasher/e2130/"
+     "p": ""
     }
    ]
   },
@@ -244913,13 +244913,13 @@
      "c": "E3100",
      "m": "كود E3100: مفتاح الأمان لقى مية في قاع الجهاز.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/thermador/dishwasher/e3100/"
+     "p": ""
     },
     {
      "c": "E3200",
      "m": "كود E3200: مية مش داخلة كفاية: المستوى واطي أو المية مش بتتضخ صح.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/thermador/dishwasher/e3200/"
+     "p": ""
     },
     {
      "c": "E3300",
@@ -244983,13 +244983,13 @@
      "c": "E3100",
      "m": "كود E3100: مفتاح الأمان لقى مية في قاع الجهاز.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/thermador/dishwasher/e3100/"
+     "p": ""
     },
     {
      "c": "E3200",
      "m": "كود E3200: مية مش داخلة كفاية: المستوى واطي أو المية مش بتتضخ صح.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/thermador/dishwasher/e3200/"
+     "p": ""
     },
     {
      "c": "E3400",
@@ -245047,13 +245047,13 @@
      "c": "E3100",
      "m": "كود E3100: مفتاح الأمان لقى مية في قاع الجهاز.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/thermador/dishwasher/e3100/"
+     "p": ""
     },
     {
      "c": "E3200",
      "m": "كود E3200: مية مش داخلة كفاية: المستوى واطي أو المية مش بتتضخ صح.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/thermador/dishwasher/e3200/"
+     "p": ""
     },
     {
      "c": "E3300",
@@ -255275,7 +255275,7 @@
      "c": "E-21",
      "m": "التصريف واخد وقت أكتر من المسموح.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/toshiba/washing-machine/e-21/"
+     "p": "https://khabeeralbeit.com/c/toshiba/washing-machine/e21/"
     },
     {
      "c": "E-12",
@@ -255339,7 +255339,7 @@
      "c": "E-21",
      "m": "التصريف واخد وقت أكتر من المسموح.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/toshiba/washing-machine/e-21/"
+     "p": "https://khabeeralbeit.com/c/toshiba/washing-machine/e21/"
     }
    ],
    "own": "افصل الكهربا والمية قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
@@ -255391,7 +255391,7 @@
      "c": "E-21",
      "m": "التصريف واخد وقت أكتر من المسموح.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/toshiba/washing-machine/e-21/"
+     "p": "https://khabeeralbeit.com/c/toshiba/washing-machine/e21/"
     },
     {
      "c": "E-12",
@@ -255441,19 +255441,19 @@
      "c": "E05",
      "m": "مشكله في سينسور الحراره",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/toshiba/washing-machine/e05/"
+     "p": ""
     },
     {
      "c": "E08",
      "m": "تعطل محرك الغساله",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/toshiba/washing-machine/e08/"
+     "p": ""
     },
     {
      "c": "E09",
      "m": "خلل في كارتة التحكم",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/toshiba/washing-machine/e09/"
+     "p": ""
     }
    ]
   },
@@ -255543,7 +255543,7 @@
      "c": "E10",
      "m": "فحص الميزان وتوصيلاته",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/toshiba/washing-machine/e10/"
+     "p": "https://khabeeralbeit.com/c/toshiba/washing-machine/e-10/"
     }
    ]
   },
@@ -264847,7 +264847,7 @@
      "c": "F2E2",
      "m": "فشل اتصال واجهة المستخدم",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dishwasher/f2e2/"
+     "p": ""
     }
    ],
    "own": "افصل الكهربا والمية قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
@@ -264991,7 +264991,7 @@
      "c": "F4E1",
      "m": "خطأ اتصال موتور مضخة التدوير",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dishwasher/f4e1/"
+     "p": ""
     }
    ],
    "own": "افصل الكهربا والمية قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
@@ -265043,7 +265043,7 @@
      "c": "F4E1",
      "m": "خطأ اتصال موتور مضخة التدوير",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dishwasher/f4e1/"
+     "p": ""
     }
    ],
    "own": "افصل الكهربا والمية قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
@@ -265181,13 +265181,13 @@
      "c": "F6E3",
      "m": "كود F6E3: رغوة زيادة",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dishwasher/f6e3/"
+     "p": ""
     },
     {
      "c": "F6E4",
      "m": "كود F6E4: عطل في عوّامة المية (Float Switch)",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dishwasher/f6e4/"
+     "p": ""
     }
    ],
    "own": "افصل الكهربا والمية قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
@@ -265837,7 +265837,7 @@
      "c": "H2O",
      "m": "كود H2O: الغسالة مش حاسة بمية",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dishwasher/h2o/"
+     "p": ""
     }
    ],
    "own": "افصل الكهربا والمية قبل أي حاجة. اتأكد إن المية مفتوحة والخرطوم مش متني."
@@ -267458,7 +267458,7 @@
      "c": "F8 E1",
      "m": "الغسالة حاسة إن تدفق المية واطي.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/washing-machine/f8-e1/"
+     "p": "https://khabeeralbeit.com/c/whirlpool/washing-machine/f8e1/"
     }
    ],
    "own": "افصل الكهربا والمية قبل أي حاجة. نضّف الدرج والخرطوشة."
@@ -268232,7 +268232,7 @@
      "c": "F09",
      "m": "خطأ ذاكرة SPI في بوردة الواجهة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/oven/f09/"
+     "p": ""
     }
    ],
    "own": "افصل الكهربا قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
@@ -268320,7 +268320,7 @@
      "c": "F09",
      "m": "خطأ ذاكرة SPI في بوردة الواجهة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/oven/f09/"
+     "p": ""
     }
    ],
    "own": "افصل الكهربا قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
@@ -268408,7 +268408,7 @@
      "c": "F09",
      "m": "خطأ ذاكرة SPI في بوردة الواجهة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/oven/f09/"
+     "p": ""
     }
    ],
    "own": "افصل الكهربا قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
@@ -268496,7 +268496,7 @@
      "c": "F09",
      "m": "خطأ ذاكرة SPI في بوردة الواجهة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/oven/f09/"
+     "p": ""
     }
    ],
    "own": "افصل الكهربا قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
@@ -268584,7 +268584,7 @@
      "c": "F09",
      "m": "خطأ ذاكرة SPI في بوردة الواجهة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/oven/f09/"
+     "p": ""
     }
    ],
    "own": "افصل الكهربا قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
@@ -268672,7 +268672,7 @@
      "c": "F09",
      "m": "خطأ ذاكرة SPI في بوردة الواجهة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/oven/f09/"
+     "p": ""
     }
    ],
    "own": "افصل الكهربا قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
@@ -268760,7 +268760,7 @@
      "c": "F09",
      "m": "خطأ ذاكرة SPI في بوردة الواجهة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/oven/f09/"
+     "p": ""
     }
    ],
    "own": "افصل الكهربا قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
@@ -268848,7 +268848,7 @@
      "c": "F09",
      "m": "خطأ ذاكرة SPI في بوردة الواجهة.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/oven/f09/"
+     "p": ""
     }
    ],
    "own": "افصل الكهربا قبل أي حاجة. الكود ده محتاج فني — متحاولش تصلّحه بنفسك."
@@ -272030,7 +272030,7 @@
      "c": "F20",
      "m": "سحب زيادة على الموتور.",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f20/"
+     "p": "https://khabeeralbeit.com/c/whirlpool/dryer/f-20/"
     },
     {
      "c": "F22",
@@ -282155,7 +282155,7 @@
      "c": "EH3",
      "m": "",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/zanussi/washing-machine/eh3/"
+     "p": ""
     },
     {
      "c": "EHO",
@@ -282211,7 +282211,7 @@
      "c": "EH3",
      "m": "",
      "l": null,
-     "p": "https://khabeeralbeit.com/c/zanussi/washing-machine/eh3/"
+     "p": ""
     }
    ]
   },
