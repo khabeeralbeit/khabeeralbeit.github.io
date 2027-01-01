@@ -1,0 +1,6840 @@
+plugins = []
+headers = []
+
+[functions]
+
+[functions."*"]
+
+[build]
+publish = "/downloads/app/www"
+publishOrigin = "default"
+
+[build.environment]
+
+[build.processing]
+
+[build.processing.css]
+
+[build.processing.html]
+
+[build.processing.images]
+
+[build.processing.js]
+
+[build.services]
+
+[[redirects]]
+from = "/.well-known/assetlinks.json"
+to = "/assetlinks.json"
+status = 200.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/best/"
+to = "/best/2027/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/best"
+to = "/best/2027/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/hi/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/hitachi/refrigerator/"
+to = "/c/hitachi/refrigerator/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/profilo/dishwasher/"
+to = "/c/profilo/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/profilo/washing-machine/"
+to = "/c/profilo/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/danby/dehumidifier/"
+to = "/c/danby/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/tefal/electric-kettle/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/tefal/toaster/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/tefal/garment-steamer/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/tefal/sandwich-maker/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/tefal/air-fryer/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/remington/hair-dryer/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/remington/hair-straightener/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/tcl/dehumidifier/"
+to = "/c/tcl/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/delonghi/dehumidifier/"
+to = "/c/delonghi/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/grundfos/water-pump/"
+to = "/c/grundfos/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/a-o-smith/electric-water-heater/"
+to = "/c/a-o-smith/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/a-o-smith/gas-water-heater/"
+to = "/c/a-o-smith/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/godrej/refrigerator/"
+to = "/c/godrej/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/amica/dishwasher/"
+to = "/c/amica/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/lasko/tower-fan/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/lasko/electric-heater/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/gree/split-air-conditioner/"
+to = "/c/gree/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/vestel/dishwasher/"
+to = "/c/vestel/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/haier/dishwasher/"
+to = "/c/haier/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/haier/water-dispenser/"
+to = "/c/haier/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/haier/refrigerator/"
+to = "/c/haier/refrigerator/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/haier/washing-machine/"
+to = "/c/haier/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/white-point/refrigerator/"
+to = "/c/white-point/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/white-point/washing-machine/"
+to = "/c/white-point/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/asko/dishwasher/"
+to = "/c/asko/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/maytag/dishwasher/"
+to = "/c/maytag/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/bosch/gas-hob/"
+to = "/c/bosch/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/bosch/dishwasher/"
+to = "/c/bosch/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/bosch/tumble-dryer/"
+to = "/c/bosch/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/bosch/blender/"
+to = "/c/bosch/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/bosch/refrigerator/"
+to = "/c/bosch/refrigerator/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/bosch/built-in-oven/"
+to = "/c/bosch/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/bosch/dryer/"
+to = "/c/bosch/dryer/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/bosch/gas-water-heater/"
+to = "/c/bosch/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/bosch/washing-machine/"
+to = "/c/bosch/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/bosch/hand-mixer/"
+to = "/c/bosch/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/hoover/dishwasher/"
+to = "/c/hoover/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/hoover/robot-vacuum/"
+to = "/c/hoover/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/hoover/washer/"
+to = "/c/hoover/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/hoover/dryer/"
+to = "/c/hoover/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/hoover/washing-machine/"
+to = "/c/hoover/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/voltas/split-air-conditioner/"
+to = "/c/voltas/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/amazon/android-tv-box/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/babyliss/hair-dryer/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/babyliss/hair-straightener/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/teka/dishwasher/"
+to = "/c/teka/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/fujitsu/split-air-conditioner/"
+to = "/c/fujitsu/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/primo/water-dispenser/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/unionaire/refrigerator/"
+to = "/c/unionaire/refrigerator/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/unionaire/split-air-conditioner/"
+to = "/c/unionaire/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/braun/hand-blender/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/worx/drill/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/worx/angle-grinder/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/smeg/dishwasher/"
+to = "/c/smeg/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/carrier/split-air-conditioner/"
+to = "/c/carrier/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/gorenje/dishwasher/"
+to = "/c/gorenje/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/toshiba/dishwasher/"
+to = "/c/toshiba/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/toshiba/refrigerator/"
+to = "/c/toshiba/refrigerator/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/toshiba/air-conditioner/"
+to = "/c/toshiba/air-conditioner/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/toshiba/split-air-conditioner/"
+to = "/c/toshiba/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/toshiba/washer/"
+to = "/c/toshiba/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/toshiba/washing-machine/"
+to = "/c/toshiba/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/hyundai/washing-machine/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/directv/satellite-receiver/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/dawlance/washing-machine/"
+to = "/c/dawlance/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/crompton/ceiling-fan/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/tornado/dishwasher/"
+to = "/c/tornado/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/tornado/split-air-conditioner/"
+to = "/c/tornado/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/tornado/washing-machine/"
+to = "/c/tornado/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/aeg/dishwasher/"
+to = "/c/aeg/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/aeg/oven/"
+to = "/c/aeg/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/aeg/dryer/"
+to = "/c/aeg/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/electrolux/dishwasher/"
+to = "/c/electrolux/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/electrolux/tumble-dryer/"
+to = "/c/electrolux/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/electrolux/oven/"
+to = "/c/electrolux/oven/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/electrolux/vacuum-cleaner/"
+to = "/c/electrolux/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/electrolux/refrigerator/"
+to = "/c/electrolux/refrigerator/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/electrolux/built-in-oven/"
+to = "/c/electrolux/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/electrolux/microwave/"
+to = "/c/electrolux/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/electrolux/dryer/"
+to = "/c/electrolux/dryer/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/electrolux/washing-machine/"
+to = "/c/electrolux/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/cda/cooker-hood/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/videocon/washing-machine/"
+to = "/c/videocon/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/rowenta/hair-dryer/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/rowenta/dry-iron/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/philips/tower-fan/"
+to = "/c/philips/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/philips/food-processor/"
+to = "/c/philips/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/philips/hair-dryer/"
+to = "/c/philips/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/philips/electric-grill/"
+to = "/c/philips/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/philips/electric-kettle/"
+to = "/c/philips/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/philips/shaver/"
+to = "/c/philips/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/philips/blender/"
+to = "/c/philips/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/philips/toaster/"
+to = "/c/philips/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/philips/hair-straightener/"
+to = "/c/philips/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/philips/garment-steamer/"
+to = "/c/philips/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/philips/steam-iron/"
+to = "/c/philips/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/philips/vacuum-cleaner/"
+to = "/c/philips/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/philips/air-purifier/"
+to = "/c/philips/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/philips/sandwich-maker/"
+to = "/c/philips/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/philips/hand-blender/"
+to = "/c/philips/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/philips/air-fryer/"
+to = "/c/philips/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/philips/espresso-machine/"
+to = "/c/philips/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/philips/juicer/"
+to = "/c/philips/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/philips/epilator/"
+to = "/c/philips/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/philips/hair-clipper/"
+to = "/c/philips/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/philips/humidifier/"
+to = "/c/philips/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/philips/hand-mixer/"
+to = "/c/philips/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/westinghouse/dishwasher/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/westinghouse/washing-machine/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/ar-elik/dishwasher/"
+to = "/c/ar-elik/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/ar-elik/washing-machine/"
+to = "/c/ar-elik/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/ocean/refrigerator/"
+to = "/c/ocean/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/google/android-tv-box/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/ariston/gas-water-heater/"
+to = "/c/ariston/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/ge-appliances/dishwasher/"
+to = "/c/ge-appliances/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/wahl/hair-clipper/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/irobot/robot-vacuum/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/kiriazi/freezer/"
+to = "/c/kiriazi/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/kiriazi/refrigerator/"
+to = "/c/kiriazi/refrigerator/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/kiriazi/washing-machine/"
+to = "/c/kiriazi/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/fisher-paykel/dishwasher/"
+to = "/c/fisher-paykel/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/keyang/drill/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/keyang/angle-grinder/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/pel/split-air-conditioner/"
+to = "/c/pel/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/elba/dishwasher/"
+to = "/c/elba/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/orient/split-air-conditioner/"
+to = "/c/orient/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/thermador/dishwasher/"
+to = "/c/thermador/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/hisense/dishwasher/"
+to = "/c/hisense/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/hisense/washer/"
+to = "/c/hisense/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/hisense/washing-machine/"
+to = "/c/hisense/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/mabe/washing-machine/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/dreo/tower-fan/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/brother/sewing-machine/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/kenmore/dishwasher/"
+to = "/c/kenmore/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/midea/dehumidifier/"
+to = "/c/midea/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/midea/split-air-conditioner/"
+to = "/c/midea/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/george-foreman/electric-grill/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/kenwood/hand-blender/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/kenwood/hand-mixer/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/sunny-health-fitness/treadmill/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/miele/dishwasher/"
+to = "/c/miele/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/kitchenaid/dishwasher/"
+to = "/c/kitchenaid/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/samsung/dishwasher/"
+to = "/c/samsung/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/samsung/tumble-dryer/"
+to = "/c/samsung/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/samsung/oven/"
+to = "/c/samsung/oven/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/samsung/air-conditioner/"
+to = "/c/samsung/air-conditioner/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/samsung/split-air-conditioner/"
+to = "/c/samsung/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/samsung/built-in-oven/"
+to = "/c/samsung/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/samsung/tv/"
+to = "/c/samsung/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/onida/split-air-conditioner/"
+to = "/c/onida/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/panasonic/dishwasher/"
+to = "/c/panasonic/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/panasonic/washing-machine/"
+to = "/c/panasonic/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/singer/sewing-machine/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/zanussi/dishwasher/"
+to = "/c/zanussi/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/zanussi/refrigerator/"
+to = "/c/zanussi/refrigerator/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/zanussi/split-air-conditioner/"
+to = "/c/zanussi/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/indesit/dishwasher/"
+to = "/c/indesit/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/indesit/washing-machine/"
+to = "/c/indesit/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/grundig/dishwasher/"
+to = "/c/grundig/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/grundig/washing-machine/"
+to = "/c/grundig/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/honeywell/tower-fan/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/fresh/refrigerator/"
+to = "/c/fresh/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/fresh/split-air-conditioner/"
+to = "/c/fresh/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/fresh/washing-machine/"
+to = "/c/fresh/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/ge/dehumidifier/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/candy/dishwasher/"
+to = "/c/candy/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/candy/washing-machine/"
+to = "/c/candy/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/frigidaire/dishwasher/"
+to = "/c/frigidaire/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/daewoo/dishwasher/"
+to = "/c/daewoo/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/lg/dishwasher/"
+to = "/c/lg/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/lg/range/"
+to = "/c/lg/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/lg/tumble-dryer/"
+to = "/c/lg/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/lg/air-conditioner/"
+to = "/c/lg/air-conditioner/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/lg/split-air-conditioner/"
+to = "/c/lg/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/lg/gas-cooker/"
+to = "/c/lg/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/lg/microwave/"
+to = "/c/lg/microwave/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/lg/tv/"
+to = "/c/lg/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/hunter/ceiling-fan/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/sharp/refrigerator/"
+to = "/c/sharp/refrigerator/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/sharp/split-air-conditioner/"
+to = "/c/sharp/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/sharp/washing-machine/"
+to = "/c/sharp/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/culligan/water-filter/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/siemens/dishwasher/"
+to = "/c/siemens/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/siemens/washing-machine/"
+to = "/c/siemens/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/whirlpool/dishwasher/"
+to = "/c/whirlpool/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/whirlpool/refrigerator/"
+to = "/c/whirlpool/refrigerator/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/whirlpool/washer/"
+to = "/c/whirlpool/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/whirlpool/microwave/"
+to = "/c/whirlpool/microwave/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/whirlpool/dryer/"
+to = "/c/whirlpool/dryer/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/whirlpool/washing-machine/"
+to = "/c/whirlpool/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/horizon-fitness/treadmill/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/daikin/split-air-conditioner/"
+to = "/c/daikin/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/hotpoint/dishwasher/"
+to = "/c/hotpoint/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/hotpoint/washing-machine/"
+to = "/c/hotpoint/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/beko/gas-hob/"
+to = "/c/beko/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/beko/dishwasher/"
+to = "/c/beko/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/beko/electric-kettle/"
+to = "/c/beko/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/beko/tumble-dryer/"
+to = "/c/beko/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/beko/electric-water-heater/"
+to = "/c/beko/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/beko/refrigerator/"
+to = "/c/beko/refrigerator/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/beko/cooker-hood/"
+to = "/c/beko/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/beko/built-in-oven/"
+to = "/c/beko/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/beko/gas-cooker/"
+to = "/c/beko/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/beko/microwave/"
+to = "/c/beko/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/ur/beko/chest-freezer/"
+to = "/c/beko/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/tr/c/samsung/dishwasher/4c/"
+to = "/c/samsung/dishwasher/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/de/"
+to = "/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/speed-queen/washing-machine/er-co/"
+to = "/c/speed-queen/washing-machine/co/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/speed-queen/washing-machine/er-do/"
+to = "/c/speed-queen/washing-machine/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/speed-queen/washing-machine/er-dr/"
+to = "/c/speed-queen/washing-machine/dr/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/speed-queen/washing-machine/er-ds/"
+to = "/c/speed-queen/washing-machine/ds/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/speed-queen/washing-machine/er-du/"
+to = "/c/speed-queen/washing-machine/du/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/speed-queen/washing-machine/er-fl/"
+to = "/c/speed-queen/washing-machine/fl/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/speed-queen/washing-machine/er-le/"
+to = "/c/speed-queen/washing-machine/le/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/speed-queen/washing-machine/er-nf/"
+to = "/c/speed-queen/washing-machine/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/speed-queen/washing-machine/er-of/"
+to = "/c/speed-queen/washing-machine/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/speed-queen/washing-machine/er-sl/"
+to = "/c/speed-queen/washing-machine/sl/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/panasonic/washing-machine/u11/"
+to = "/c/panasonic/washing-machine/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/panasonic/washing-machine/u12/"
+to = "/c/panasonic/washing-machine/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/panasonic/washing-machine/u14/"
+to = "/c/panasonic/washing-machine/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/haier/dishwasher/e4/"
+to = "/c/haier/dishwasher/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/bosch/dishwasher/e-92/"
+to = "/c/en/bosch/dishwasher/e92/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/voltas-beko/washing-machine/e3/"
+to = "/c/voltas-beko/washing-machine/e3/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/whirlpool/microwave/f8e5/"
+to = "/c/en/whirlpool/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/dawlance/washing-machine/e2/"
+to = "/c/dawlance/washing-machine/e2/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/speed-queen/washing-machine/ed/"
+to = "/c/speed-queen/washing-machine/ed/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/pel/air-conditioner/e5/"
+to = "/c/pel/air-conditioner/e5/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/electrolux/oven/f247/"
+to = "/c/electrolux/oven/f247/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/toshiba/washing-machine/e71/"
+to = "/c/toshiba/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/onida/washing-machine/e1/"
+to = "/c/onida/washing-machine/e1/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/daikin/air-conditioner/p2/"
+to = "/c/daikin/air-conditioner/p2/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/voltas-beko/washing-machine/e4/"
+to = "/c/voltas-beko/washing-machine/e4/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/onida/washing-machine/e6/"
+to = "/c/onida/washing-machine/e6/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/siemens/dishwasher/e22/"
+to = "/c/siemens/dishwasher/e22/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/daikin/air-conditioner/uh/"
+to = "/c/daikin/air-conditioner/uh/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/electrolux/oven/f239/"
+to = "/c/electrolux/oven/f239/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/beko/refrigerator/e4/"
+to = "/c/beko/refrigerator/e4/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/unionaire/refrigerator/e2/"
+to = "/c/unionaire/refrigerator/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/ifb/washing-machine/e1/"
+to = "/c/ifb/washing-machine/e1/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/fujitsu/air-conditioner/9u/"
+to = "/c/fujitsu/air-conditioner/9u/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/teka/dishwasher/e1/"
+to = "/c/teka/dishwasher/e1/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/dawlance/washing-machine/e6/"
+to = "/c/dawlance/washing-machine/e6/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/unionaire/refrigerator/e3/"
+to = "/c/unionaire/refrigerator/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/samsung/microwave/e-41/"
+to = "/c/en/samsung/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/samsung/washing-machine/h1/"
+to = "/c/samsung/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/sharp/dishwasher/f5/"
+to = "/c/sharp/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/electrolux/oven/f130/"
+to = "/c/electrolux/oven/f130/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/vestel/dishwasher/f5/"
+to = "/c/vestel/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/toshiba/washing-machine/e5/"
+to = "/c/toshiba/washing-machine/e5/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/unionaire/refrigerator/e9/"
+to = "/c/unionaire/refrigerator/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/asko/washing-machine/e3/"
+to = "/c/asko/washing-machine/e3/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/voltas-beko/washing-machine/e6/"
+to = "/c/voltas-beko/washing-machine/e6/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/gorenje/dishwasher/e1/"
+to = "/c/gorenje/dishwasher/e1/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/blue-star/air-conditioner/e3/"
+to = "/c/blue-star/air-conditioner/e3/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/gree/air-conditioner/e7/"
+to = "/c/gree/air-conditioner/e7/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/electrolux/oven/f145/"
+to = "/c/electrolux/oven/f145/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/teka/dishwasher/e3/"
+to = "/c/teka/dishwasher/e3/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/onida/washing-machine/e5/"
+to = "/c/onida/washing-machine/e5/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/hisense/dishwasher/e7/"
+to = "/c/en/hisense/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/blue-star/air-conditioner/c7/"
+to = "/c/blue-star/air-conditioner/c7/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/electrolux/oven/f8/"
+to = "/c/electrolux/oven/f8/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/godrej/air-conditioner/df/"
+to = "/c/godrej/air-conditioner/df/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/sharp/washing-machine/e4/"
+to = "/c/en/sharp/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/lg/dryer/e5/"
+to = "/c/lg/dryer/e5/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/york/air-conditioner/e5/"
+to = "/c/york/air-conditioner/e5/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/whirlpool/microwave/f1e4/"
+to = "/c/en/whirlpool/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/daikin/air-conditioner/h7/"
+to = "/c/daikin/air-conditioner/h7/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/midea/split-ac/ap/"
+to = "/c/en/midea/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/sharp/washing-machine/e1/"
+to = "/c/en/sharp/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/electrolux/oven/f917/"
+to = "/c/electrolux/oven/f917/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/fresh/chest-freezer/e0/"
+to = "/c/fresh/chest-freezer/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/electrolux/oven/c1/"
+to = "/c/electrolux/oven/c1/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/hitachi/washing-machine/e3/"
+to = "/c/hitachi/washing-machine/e3/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/bosch/oven/e215/"
+to = "/c/bosch/oven/e215/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/york/air-conditioner/e7/"
+to = "/c/york/air-conditioner/e7/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/miele/dryer/f1/"
+to = "/c/miele/dryer/f1/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/tcl/refrigerator/f2/"
+to = "/c/tcl/refrigerator/f2/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/white-point/dishwasher/f2/"
+to = "/c/white-point/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/orient/air-conditioner/f1/"
+to = "/c/orient/air-conditioner/f1/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/miele/oven/f3/"
+to = "/c/miele/oven/f3/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/amica/dishwasher/e5/"
+to = "/c/amica/dishwasher/e5/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/panasonic/air-conditioner/h70/"
+to = "/c/panasonic/air-conditioner/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/siemens/dishwasher/e-31/"
+to = "/c/en/siemens/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/bosch/oven/e-300/"
+to = "/c/en/bosch/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/daewoo/washing-machine/f2/"
+to = "/c/daewoo/washing-machine/f2/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/daikin/air-conditioner/hh/"
+to = "/c/daikin/air-conditioner/hh/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/godrej/air-conditioner/f1/"
+to = "/c/godrej/air-conditioner/f1/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/electrolux/dishwasher/i58/"
+to = "/c/electrolux/dishwasher/i58/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/toshiba/washing-machine/e2/"
+to = "/c/toshiba/washing-machine/e2/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/electrolux/oven/f111/"
+to = "/c/electrolux/oven/f111/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/hitachi/washing-machine/e1/"
+to = "/c/hitachi/washing-machine/e1/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/godrej/washing-machine/e3/"
+to = "/c/godrej/washing-machine/e3/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/universal/washing-machine/f8/"
+to = "/c/universal/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/sharp/refrigerator/cc/"
+to = "/c/sharp/refrigerator/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/ge-appliances/dryer/e7/"
+to = "/c/ge-appliances/dryer/e7/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/samsung/washing-machine/dc/"
+to = "/c/samsung/washing-machine/dc/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/gree/air-conditioner/f2/"
+to = "/c/en/gree/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/hobart/dishwasher/087/"
+to = "/c/hobart/dishwasher/087/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/whirlpool/oven/f6e6/"
+to = "/c/whirlpool/oven/f6e6/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/hisense/dishwasher/f43/"
+to = "/c/hisense/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/zanussi/washing-machine/e1/"
+to = "/c/zanussi/washing-machine/e1/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/daewoo/refrigerator/f3/"
+to = "/c/daewoo/refrigerator/f3/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/white-point/dishwasher/f8/"
+to = "/c/white-point/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/electrolux/oven/f104/"
+to = "/c/electrolux/oven/f104/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/godrej/washing-machine/e5/"
+to = "/c/godrej/washing-machine/e5/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/hobart/dishwasher/035/"
+to = "/c/hobart/dishwasher/035/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/samsung/washing-machine/e9/"
+to = "/c/samsung/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/sharp/refrigerator/e7/"
+to = "/c/sharp/refrigerator/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/orient/air-conditioner/e3/"
+to = "/c/orient/air-conditioner/e3/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/universal/washing-machine/e4/"
+to = "/c/universal/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/frigidaire/refrigerator/e1/"
+to = "/c/frigidaire/refrigerator/e1/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/mitsubishi-electric/air-conditioner/f2/"
+to = "/c/mitsubishi-electric/air-conditioner/f2/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/kiriazi/chest-freezer/e4/"
+to = "/c/kiriazi/chest-freezer/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/teka/dishwasher/e6/"
+to = "/c/teka/dishwasher/e6/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/samsung/oven/c-f2/"
+to = "/c/samsung/oven/c-f2/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/carrier/air-conditioner/e1/"
+to = "/c/carrier/air-conditioner/e1/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/siemens/dishwasher/e06/"
+to = "/c/siemens/dishwasher/e06/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/elba/washing-machine/e6/"
+to = "/c/elba/washing-machine/e6/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/daikin/air-conditioner/hf/"
+to = "/c/daikin/air-conditioner/hf/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/haier/microwave/e3/"
+to = "/c/haier/microwave/e3/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/gorenje/dishwasher/e3/"
+to = "/c/gorenje/dishwasher/e3/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/sharp/microwave/ee17/"
+to = "/c/sharp/microwave/ee17/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/zanussi/washing-machine/eh3/"
+to = "/c/zanussi/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/electrolux/oven/f603/"
+to = "/c/electrolux/oven/f603/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/tcl/refrigerator/e6/"
+to = "/c/tcl/refrigerator/e6/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/york/air-conditioner/e1/"
+to = "/c/york/air-conditioner/e1/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/daikin/air-conditioner/a4/"
+to = "/c/daikin/air-conditioner/a4/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/daikin/air-conditioner/aa/"
+to = "/c/daikin/air-conditioner/aa/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/amica/dishwasher/e1/"
+to = "/c/amica/dishwasher/e1/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/ariston/water-heater/er-25/"
+to = "/c/ariston/water-heater/er-25/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/asko/washing-machine/e6/"
+to = "/c/asko/washing-machine/e6/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/ballu/air-conditioner/e3/"
+to = "/c/ballu/air-conditioner/e3/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/ballu/air-conditioner/e5/"
+to = "/c/ballu/air-conditioner/e5/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/ballu/air-conditioner/e7/"
+to = "/c/ballu/air-conditioner/e7/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/beko/refrigerator/e3/"
+to = "/c/beko/refrigerator/e3/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/blomberg/refrigerator/e2/"
+to = "/c/blomberg/refrigerator/e2/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/blue-star/air-conditioner/dc/"
+to = "/c/blue-star/air-conditioner/dc/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/blue-star/air-conditioner/e1/"
+to = "/c/blue-star/air-conditioner/e1/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/bosch/cooktop/e5/"
+to = "/c/bosch/cooktop/e5/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/bosch/dryer/"
+to = "/c/en/bosch/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/bosch/oven/e101/"
+to = "/c/bosch/oven/e101/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/bosch/oven/e107/"
+to = "/c/en/bosch/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/bosch/oven/e11/"
+to = "/c/bosch/oven/e11/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/bosch/oven/e116/"
+to = "/c/bosch/oven/e116/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/bosch/oven/e124/"
+to = "/c/bosch/oven/e124/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/bosch/oven/e201/"
+to = "/c/bosch/oven/e201/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/bsh/cooktop/c2/"
+to = "/c/bsh/cooktop/c2/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/carrier/air-conditioner/"
+to = "/c/en/carrier/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/carrier/air-conditioner/f5/"
+to = "/c/carrier/air-conditioner/f5/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/daikin/air-conditioner/a3/"
+to = "/c/daikin/air-conditioner/a3/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/daikin/air-conditioner/cc/"
+to = "/c/daikin/air-conditioner/cc/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/daikin/air-conditioner/cj/"
+to = "/c/daikin/air-conditioner/cj/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/daikin/air-conditioner/ej/"
+to = "/c/daikin/air-conditioner/ej/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/daikin/air-conditioner/f8/"
+to = "/c/daikin/air-conditioner/f8/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/daikin/air-conditioner/fa/"
+to = "/c/daikin/air-conditioner/fa/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/daikin/air-conditioner/fe/"
+to = "/c/daikin/air-conditioner/fe/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/daikin/air-conditioner/h2/"
+to = "/c/daikin/air-conditioner/h2/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/daikin/air-conditioner/hj/"
+to = "/c/daikin/air-conditioner/hj/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/daikin/air-conditioner/j2/"
+to = "/c/daikin/air-conditioner/j2/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/daikin/air-conditioner/j4/"
+to = "/c/daikin/air-conditioner/j4/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/daikin/air-conditioner/ja/"
+to = "/c/daikin/air-conditioner/ja/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/daikin/air-conditioner/l0/"
+to = "/c/daikin/air-conditioner/l0/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/daikin/air-conditioner/la/"
+to = "/c/daikin/air-conditioner/la/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/daikin/air-conditioner/lh/"
+to = "/c/daikin/air-conditioner/lh/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/daikin/air-conditioner/p1/"
+to = "/c/daikin/air-conditioner/p1/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/daikin/air-conditioner/pa/"
+to = "/c/daikin/air-conditioner/pa/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/daikin/air-conditioner/pj/"
+to = "/c/daikin/air-conditioner/pj/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/daikin/air-conditioner/u6/"
+to = "/c/daikin/air-conditioner/u6/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/daikin/air-conditioner/uj/"
+to = "/c/daikin/air-conditioner/uj/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/danby/washing-machine/e2/"
+to = "/c/danby/washing-machine/e2/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/elba/dishwasher/e4/"
+to = "/c/elba/dishwasher/e4/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/elba/washing-machine/e5/"
+to = "/c/elba/washing-machine/e5/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/electrolux/dishwasher/i54/"
+to = "/c/electrolux/dishwasher/i54/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/electrolux/dishwasher/i5a/"
+to = "/c/electrolux/dishwasher/i5a/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/electrolux/dishwasher/ic0-ic3/"
+to = "/c/en/electrolux/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/electrolux/dishwasher/ic0/"
+to = "/c/electrolux/dishwasher/ic0/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/electrolux/dishwasher/if1/"
+to = "/c/electrolux/dishwasher/if1/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/electrolux/oven/c3/"
+to = "/c/electrolux/oven/c3/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/electrolux/oven/f102/"
+to = "/c/electrolux/oven/f102/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/electrolux/oven/f131/"
+to = "/c/electrolux/oven/f131/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/electrolux/oven/f135/"
+to = "/c/electrolux/oven/f135/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/electrolux/oven/f140/"
+to = "/c/electrolux/oven/f140/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/electrolux/oven/f146/"
+to = "/c/electrolux/oven/f146/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/electrolux/oven/f149/"
+to = "/c/electrolux/oven/f149/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/electrolux/oven/f237/"
+to = "/c/electrolux/oven/f237/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/electrolux/oven/f439/"
+to = "/c/electrolux/oven/f439/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/electrolux/oven/f495/"
+to = "/c/electrolux/oven/f495/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/electrolux/oven/f7/"
+to = "/c/electrolux/oven/f7/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/electrolux/oven/f928/"
+to = "/c/electrolux/oven/f928/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/electrolux/oven/f95/"
+to = "/c/electrolux/oven/f95/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/fisher-paykel/refrigerator/fault-42/"
+to = "/c/fisher-paykel/refrigerator/fault-42/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/fisher-paykel/washing-machine/e7/"
+to = "/c/fisher-paykel/washing-machine/e7/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/fresh/air-conditioner/e4/"
+to = "/c/fresh/air-conditioner/e4/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/fresh/air-conditioner/f2/"
+to = "/c/fresh/air-conditioner/f2/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/fresh/air-conditioner/f3/"
+to = "/c/fresh/air-conditioner/f3/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/fresh/refrigerator/"
+to = "/c/fresh/refrigerator/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/fresh/washing-machine/"
+to = "/c/fresh/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/frigidaire/refrigerator/e3/"
+to = "/c/frigidaire/refrigerator/e3/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/fujitsu/air-conditioner/e5/"
+to = "/c/fujitsu/air-conditioner/e5/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/ge-appliances/dryer/e4/"
+to = "/c/ge-appliances/dryer/e4/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/ge-appliances/dryer/e5/"
+to = "/c/ge-appliances/dryer/e5/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/ge-appliances/dryer/e6/"
+to = "/c/ge-appliances/dryer/e6/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/ge-appliances/microwave/f5/"
+to = "/c/ge-appliances/microwave/f5/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/ge-appliances/refrigerator/0801/"
+to = "/c/ge-appliances/refrigerator/0801/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/godrej/air-conditioner/e1/"
+to = "/c/godrej/air-conditioner/e1/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/godrej/washing-machine/e4/"
+to = "/c/godrej/washing-machine/e4/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/godrej/washing-machine/f5/"
+to = "/c/godrej/washing-machine/f5/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/haier/air-conditioner/f14/"
+to = "/c/haier/air-conditioner/f14/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/haier/microwave/"
+to = "/c/en/haier/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/haier/microwave/e1/"
+to = "/c/haier/microwave/e1/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/haier/microwave/e2/"
+to = "/c/haier/microwave/e2/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/haier/washing-machine/"
+to = "/c/en/haier/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/hisense/air-conditioner/"
+to = "/c/en/hisense/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/hisense/dryer/e6/"
+to = "/c/hisense/dryer/e6/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/hisense/dryer/e7/"
+to = "/c/hisense/dryer/e7/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/hisense/refrigerator/e2/"
+to = "/c/hisense/refrigerator/e2/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/hisense/refrigerator/e3/"
+to = "/c/hisense/refrigerator/e3/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/hitachi/refrigerator/"
+to = "/c/hitachi/refrigerator/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/hobart/dishwasher/007/"
+to = "/c/hobart/dishwasher/007/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/ifb/washing-machine/dlay/"
+to = "/c/ifb/washing-machine/dlay/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/indesit/dishwasher/"
+to = "/c/en/indesit/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/kelvinator/air-conditioner/e5/"
+to = "/c/kelvinator/air-conditioner/e5/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/kitchenaid/refrigerator/f3/"
+to = "/c/kitchenaid/refrigerator/f3/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/lg/microwave/e1/"
+to = "/c/lg/microwave/e1/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/lg/washing-machine/"
+to = "/c/en/lg/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/liebherr/refrigerator/"
+to = "/c/liebherr/refrigerator/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/magic-chef/washing-machine/e5/"
+to = "/c/magic-chef/washing-machine/e5/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/midea/split-ac/fc/"
+to = "/c/en/midea/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/midea/washing-machine/"
+to = "/c/en/midea/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/miele/dishwasher/f15/"
+to = "/c/miele/dishwasher/f15/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/miele/dryer/f108/"
+to = "/c/miele/dryer/f108/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/miele/washing-machine/f1/"
+to = "/c/miele/washing-machine/f1/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/mitsubishi/air-conditioner/"
+to = "/c/mitsubishi/air-conditioner/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/neff/dishwasher/"
+to = "/c/neff/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/neff/dishwasher/e15/"
+to = "/c/neff/dishwasher/e15/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/onida/washing-machine/e7/"
+to = "/c/onida/washing-machine/e7/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/orient/air-conditioner/f2/"
+to = "/c/orient/air-conditioner/f2/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/pel/air-conditioner/e1/"
+to = "/c/pel/air-conditioner/e1/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/pel/air-conditioner/e2/"
+to = "/c/pel/air-conditioner/e2/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/pel/air-conditioner/e3/"
+to = "/c/pel/air-conditioner/e3/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/samsung/microwave/e-42/"
+to = "/c/en/samsung/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/samsung/washing-machine/dc-dci/"
+to = "/c/en/samsung/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/sharp/air-conditioner/1-0/"
+to = "/c/sharp/air-conditioner/1-0/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/sharp/air-conditioner/13-2/"
+to = "/c/sharp/air-conditioner/13-2/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/sharp/microwave/"
+to = "/c/en/sharp/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/sharp/refrigerator/"
+to = "/c/en/sharp/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/sharp/split-air-conditioner/"
+to = "/c/en/sharp/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/siemens/cooktop/e5/"
+to = "/c/siemens/cooktop/e5/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/siemens/cooktop/e7/"
+to = "/c/siemens/cooktop/e7/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/siemens/dishwasher/e-03/"
+to = "/c/en/siemens/dishwasher/e03/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/siemens/dishwasher/e-10/"
+to = "/c/en/siemens/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/siemens/dishwasher/e-14/"
+to = "/c/en/siemens/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/siemens/dishwasher/e-20/"
+to = "/c/en/siemens/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/siemens/dishwasher/e-32/"
+to = "/c/en/siemens/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/siemens/dishwasher/e05/"
+to = "/c/siemens/dishwasher/e05/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/siemens/dishwasher/e09/"
+to = "/c/siemens/dishwasher/e09/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/siemens/dishwasher/e24/"
+to = "/c/siemens/dishwasher/e24/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/siemens/dishwasher/e27/"
+to = "/c/siemens/dishwasher/e27/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/siemens/washer-dryer/e-47/"
+to = "/c/en/siemens/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/siemens/washer-dryer/e-51/"
+to = "/c/en/siemens/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/siemens/washer-dryer/e-72/"
+to = "/c/en/siemens/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/smeg/dishwasher/e3/"
+to = "/c/smeg/dishwasher/e3/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/speed-queen/washing-machine/46/"
+to = "/c/speed-queen/washing-machine/46/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/speed-queen/washing-machine/er-sl/"
+to = "/c/speed-queen/washing-machine/er-sl/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/tcl/refrigerator/e1/"
+to = "/c/tcl/refrigerator/e1/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/tcl/refrigerator/e2/"
+to = "/c/tcl/refrigerator/e2/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/tcl/refrigerator/e7/"
+to = "/c/tcl/refrigerator/e7/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/tcl/refrigerator/f5/"
+to = "/c/tcl/refrigerator/f5/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/tefal/electric-kettle/"
+to = "/c/tefal/electric-kettle/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/thermador/dishwasher/"
+to = "/c/thermador/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/tornado/air-conditioner/"
+to = "/c/tornado/air-conditioner/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/tornado/dryer/f2/"
+to = "/c/tornado/dryer/f2/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/tornado/dryer/f3/"
+to = "/c/tornado/dryer/f3/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/tornado/washing-machine/e2/"
+to = "/c/tornado/washing-machine/e2/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/toshiba/air-conditioner/88/"
+to = "/c/en/toshiba/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/toshiba/dishwasher/"
+to = "/c/en/toshiba/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/true/refrigerator/do/"
+to = "/c/true/refrigerator/do/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/universal/washing-machine/e5/"
+to = "/c/universal/washing-machine/e5/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/voltas-beko/washing-machine/"
+to = "/c/voltas-beko/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/voltas-beko/washing-machine/e1/"
+to = "/c/voltas-beko/washing-machine/e1/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/voltas/air-conditioner/e1/"
+to = "/c/voltas/air-conditioner/e1/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/voltas/air-conditioner/e6/"
+to = "/c/voltas/air-conditioner/e6/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/weissgauff/washing-machine/e4/"
+to = "/c/weissgauff/washing-machine/e4/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/whirlpool/dishwasher/8-2/"
+to = "/c/en/whirlpool/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/whirlpool/dryer/e1/"
+to = "/c/whirlpool/dryer/e1/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/whirlpool/dryer/f-70/"
+to = "/c/whirlpool/dryer/f-70/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/whirlpool/microwave/"
+to = "/c/en/whirlpool/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/whirlpool/oven/"
+to = "/c/en/whirlpool/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/whirlpool/oven/c/"
+to = "/c/whirlpool/oven/c/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/whirlpool/oven/f11/"
+to = "/c/whirlpool/oven/f11/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/whirlpool/refrigerator/ff/"
+to = "/c/en/whirlpool/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/whirlpool/refrigerator/hrs/"
+to = "/c/en/whirlpool/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/white-point/washing-machine/e1/"
+to = "/c/white-point/washing-machine/e1/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/white-point/washing-machine/e2/"
+to = "/c/white-point/washing-machine/e2/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/york/air-conditioner/e3/"
+to = "/c/york/air-conditioner/e3/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/york/air-conditioner/f1/"
+to = "/c/york/air-conditioner/f1/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/en/zanussi/washing-machine/e5/"
+to = "/c/zanussi/washing-machine/e5/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/es/aeg/dryer/"
+to = "/c/aeg/dryer/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/es/aeg/oven/"
+to = "/c/aeg/oven/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/es/aeg/washing-machine/"
+to = "/c/aeg/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/es/carrier/air-conditioner/"
+to = "/c/carrier/air-conditioner/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/es/daewoo/dishwasher/"
+to = "/c/daewoo/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/es/kiriazi/freezer/"
+to = "/c/kiriazi/freezer/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/es/lg/dryer/"
+to = "/c/lg/dryer/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/es/miele/dishwasher/"
+to = "/c/miele/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/es/samsung/oven/"
+to = "/c/samsung/oven/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/es/sharp/refrigerator/"
+to = "/c/sharp/refrigerator/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/es/sharp/washing-machine/"
+to = "/c/sharp/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/es/siemens/dishwasher/"
+to = "/c/siemens/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/es/teka/dishwasher/"
+to = "/c/teka/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/es/whirlpool/dryer/"
+to = "/c/whirlpool/dryer/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/es/whirlpool/oven/"
+to = "/c/whirlpool/oven/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/es/whirlpool/washer/"
+to = "/c/whirlpool/washer/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/fisher-paykel/dryer/err-13/"
+to = "/c/fisher-paykel/dryer/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/fresh/chest-freezer/e1/"
+to = "/c/fresh/chest-freezer/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/fresh/refrigerator/e3/"
+to = "/c/fresh/refrigerator/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/fresh/refrigerator/ef/"
+to = "/c/fresh/refrigerator/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/haier/washing-machine/e4/"
+to = "/c/haier/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/hi/whirlpool/oven/"
+to = "/c/whirlpool/oven/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/hoover/washing-machine/e14/"
+to = "/c/hoover/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/hoover/washing-machine/e22/"
+to = "/c/hoover/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/kiriazi/chest-freezer/f3/"
+to = "/c/kiriazi/chest-freezer/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/kiriazi/refrigerator/e4/"
+to = "/c/kiriazi/refrigerator/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/lg/dishwasher/e12/"
+to = "/c/lg/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/lg/dishwasher/e7/"
+to = "/c/lg/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/mitsubishi/air-conditioner/p9/"
+to = "/c/mitsubishi/air-conditioner/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/samsung/dryer/dn/"
+to = "/c/samsung/dryer/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/samsung/washing-machine/eb/"
+to = "/c/samsung/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/sharp/dishwasher/f1/"
+to = "/c/sharp/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/sharp/washing-machine/e05/"
+to = "/c/sharp/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/sharp/washing-machine/e8/"
+to = "/c/sharp/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/sharp/%D9%85%D8%AC%D9%81%D9%81/"
+to = "/c/sharp/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/siemens/washer-dryer/e-35/"
+to = "/c/siemens/washer-dryer/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/toshiba/washing-machine/eb/"
+to = "/c/toshiba/washing-machine/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/tr/beko/built-in-oven/"
+to = "/c/beko/built-in-oven/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/tr/samsung/dryer/"
+to = "/c/samsung/dryer/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/tr/samsung/oven/"
+to = "/c/samsung/oven/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/tr/whirlpool/dryer/"
+to = "/c/whirlpool/dryer/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/unionaire/air-conditioner/e1/"
+to = "/c/unionaire/air-conditioner/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/unionaire/split-air-conditioner/"
+to = "/c/unionaire/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/whirlpool/dishwasher/f15/"
+to = "/c/whirlpool/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/white-point/chest-freezer/sr/"
+to = "/c/white-point/chest-freezer/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/c/white-point/dishwasher/f9/"
+to = "/c/white-point/dishwasher/"
+status = 301.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/es/"
+to = "/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/es/c/samsung/refrigerator/fridge-fan-error/"
+to = "/c/samsung/refrigerator/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/es/c/samsung/refrigerator/freezer-fan-error/"
+to = "/c/samsung/refrigerator/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/es/c/samsung/washing-machine/4c/"
+to = "/c/samsung/washing-machine/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/es/c/samsung/washing-machine/4e/"
+to = "/c/samsung/washing-machine/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/es/c/lg/refrigerator/ff/"
+to = "/c/lg/refrigerator/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/es/c/beko/washing-machine/e12/"
+to = "/c/beko/washing-machine/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/tr/"
+to = "/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/tr/c/bosch/dishwasher/e24/"
+to = "/c/bosch/dishwasher/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/tr/c/samsung/refrigerator/fridge-fan-error/"
+to = "/c/samsung/refrigerator/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/tr/c/samsung/refrigerator/freezer-fan-error/"
+to = "/c/samsung/refrigerator/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/tr/c/samsung/washing-machine/4c/"
+to = "/c/samsung/washing-machine/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/tr/c/samsung/washing-machine/4e/"
+to = "/c/samsung/washing-machine/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/tr/c/lg/refrigerator/ff/"
+to = "/c/lg/refrigerator/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/tr/c/lg/washing-machine/ue/"
+to = "/c/lg/washing-machine/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/tr/c/lg/washing-machine/le/"
+to = "/c/lg/washing-machine/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
+
+[[redirects]]
+from = "/tr/c/beko/washing-machine/e12/"
+to = "/c/beko/washing-machine/"
+status = 301.0
+force = true
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
